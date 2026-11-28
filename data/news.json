@@ -1,7 +1,43 @@
 {
-"generated_at": "2026-11-28T18:14:23+00:00",
+"generated_at": "2026-11-28T18:29:30+00:00",
 "count": 400,
 "items": [
+{
+"title": "Με ξέσπασμα στο τελευταίο οκτάλεπτο ο Ολυμπιακός",
+"url": "https://www.ertsports.gr/alla-spor/polo/water-polo-league/me-ksespasma-sto-teleytaio-oktalepto-o-olympiakos/",
+"source": "ertsports",
+"source_name": "ERT Sports",
+"official": false,
+"published": "2026-11-28T18:25+00:00",
+"sport": "polo",
+"snippet": "Ο Ολυμπιακός έκαμψε την αντίσταση του Πανιωνίου με 18-11, ενώ Απόλλων Σμύρνης και Περιστέρι εξασφάλισαν σημαντικές εκτός έδρας νίκες για τη 10η αγωνιστική της…",
+"also": [],
+"id": "fe6235ac2798"
+},
+{
+"title": "ΜακΚόλουμ για Ολυμπιακό: «Με αυτή τη χημεία, έχουν ταβάνι τον ουρανό»",
+"url": "https://www.sdna.gr/mpasket/1491438_makkoloym-gia-olympiako-me-ayti-ti-himeia-ehoyn-tabani-ton-oyrano",
+"source": "sdna",
+"source_name": "SDNA",
+"official": false,
+"published": "2026-11-28T18:23+00:00",
+"sport": "basket",
+"snippet": "Ο Έρικ ΜακΚόλουμ στάθηκε στην εξαιρετική χημεία του Ολυμπιακού, αποδίδοντάς της σημαντικό ρόλο στην εντυπωσιακή πορεία της ομάδας τη φετινή σεζόν.",
+"also": [],
+"id": "f968e58620d0"
+},
+{
+"title": "Ολυμπιακός - Τεράσα 14-13: Άντεξε και βγήκε νικητής στο ντέρμπι για το Champions League",
+"url": "https://www.gazzetta.gr/polo/len-champions-league/2590601/olympiakos-terasa-14-13-antexe-kai-bgike-nikitis-sto-ntermpi-gia",
+"source": "gazzetta",
+"source_name": "Gazzetta",
+"official": false,
+"published": "2026-11-28T18:20+00:00",
+"sport": "polo",
+"snippet": "Ο Ολυμπιακός άντεξε στην πίεση της Τεράσα, νίκησε με 14-13 στον Πειραιά κι έμεινε μόνος πρώτος στον Γ' Όμιλο του Chanpions League γυναικών.",
+"also": [],
+"id": "1e69021df4c8"
+},
 {
 "title": "Ολυμπιακός: Ο Αντόνιο Κορδόν λύνει και δένει στην Αργεντινή και φέρνει τον Φράνκο Ιμπάρα στο προσκήνιο - ΒΙΝΤΕΟ",
 "url": "https://sportime.gr/podosfairo/olimpiakos-o-antonio-kordon-lini-ke-deni-stin-argentini-ke-ferni-ton-franko-impara-sto-proskinio-vinteo?utm_source=rss&utm_medium=feed&utm_campaign=feed_all",
@@ -5066,42 +5102,6 @@
 "snippet": "Ο Κόρι Τζόσεφ πραγματοποίησε την κορυφαία εμφάνισή του με τη φανέλα του Ολυμπιακού, σταματώντας στους 27 πόντους και οδηγώντας τους «ερυθρόλευκους» στη νίκη…",
 "also": [],
 "id": "8c7a63851af2"
-},
-{
-"title": "Ολυμπιακός: Θέλεις πίσω τον Σακίλ ΜακΚίσικ;",
-"url": "https://sportime.gr/olympiakos-bc/olimpiakos-thelis-piso-ton-sakil-makkisik?utm_source=rss&utm_medium=feed&utm_campaign=feed_all",
-"source": "sportime",
-"source_name": "Sportime",
-"official": false,
-"published": "2026-11-25T21:40+00:00",
-"sport": "general",
-"snippet": "Ο Σακίλ ΜακΚίσικ αποθεώθηκε από τους φίλους του Ολυμπιακού στη SUNEL Arena. Θέλεις να επιστρέψει στους ερυθρόλευκους; Ψήφισε στη δημοσκόπηση του Sportime.",
-"also": [],
-"id": "214bfe5d4d4d"
-},
-{
-"title": "Ολυμπιακός: To πρώτο «ευρωπαϊκό» double-double του Φουρνιέ ξύπνησε μνήμες… NBA, 3.000 ημέρες μετά! (videos)",
-"url": "https://www.novasports.gr/sport/mpasket/event/euroleague/article/15252481/olympiakos-to-proto-eyropaiko-double-double-tou-fournie-ksypnise-mnimes-nba-3-000-imeres-meta-videos/",
-"source": "novasports",
-"source_name": "Novasports",
-"official": false,
-"published": "2026-11-25T21:39+00:00",
-"sport": "basket",
-"snippet": "Στην αναμέτρηση της Sunel Arena (25/11), ο Γάλλος γκαρντ-φόργουορντ συνέβαλε τα μέγιστα ώστε οι «ερυθρόλευκοι» να καλύψουν την απουσία της τελευταίας στιγμής…",
-"also": [],
-"id": "0a16b734347b"
-},
-{
-"title": "Μοντέρο: «Έτσι το κάνουμε εμείς»",
-"url": "https://www.novasports.gr/sport/mpasket/event/euroleague/article/15252551/montero-etsi-to-kanoume-emeis/",
-"source": "novasports",
-"source_name": "Novasports",
-"official": false,
-"published": "2026-11-25T21:37+00:00",
-"sport": "basket",
-"snippet": "Ο Γιαν Μοντέρο πανηγύρισε τη σημαντική νίκη του Ολυμπιακού απέναντι στη Χάποελ Τελ Αβίβ, στέλνοντας το δικό του μήνυμα μέσω των social media. «Απέρριψε πρόταση…",
-"also": [],
-"id": "a5ca90a58ebc"
 }
 ]
 }
