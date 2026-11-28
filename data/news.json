@@ -1,7 +1,31 @@
 {
-"generated_at": "2026-11-28T18:59:42+00:00",
+"generated_at": "2026-11-28T19:14:49+00:00",
 "count": 400,
 "items": [
+{
+"title": "ΠΑΟΚ – Ολυμπιακός 0-3: Κυρίαρχος στη Θεσσαλονίκη",
+"url": "https://www.novasports.gr/sport/bolei/event/volleyleague/article/15258376/paok-olympiakos-0-3-kyriarxos-sti-thessaloniki/",
+"source": "novasports",
+"source_name": "Novasports",
+"official": false,
+"published": "2026-11-28T19:12+00:00",
+"sport": "volley",
+"snippet": "Οι «ερυθρόλευκοι» δυσκολεύτηκαν μόνο στο πρώτο σετ, το οποίο κατέκτησαν με 32-30, σβήνοντας διαδοχικά σετ μπολ των γηπεδούχων. Στη συνέχεια κυριάρχησαν…",
+"also": [],
+"id": "c78edcf45542"
+},
+{
+"title": "Ολυμπιακός: Αποθεώση για Πιρόλα",
+"url": "https://sportday.gr/podosfairo/366849_olympiakos-apotheosi-gia-pirola.html",
+"source": "sportday",
+"source_name": "Sportday",
+"official": false,
+"published": "2026-11-28T19:05+00:00",
+"sport": "football",
+"snippet": "Διθύραμβοι για τον στόπερ του Ολυμπιακού από τους συμπατριώτες του, με αφορμή την εμφάνισή του κόντρα στη Μίλαν",
+"also": [],
+"id": "a5ffeb62e489"
+},
 {
 "title": "ΜακΚόλουμ για Ολυμπιακό: «Ταβάνι του ο ουρανός!» (video)",
 "url": "https://www.novasports.gr/sport/mpasket/event/euroleague/article/15258323/makkoloum-gia-olympiako-tavani-tou-o-ouranos-video/",
@@ -5070,30 +5094,6 @@
 "snippet": "Ο Γιώργος Μπαρτζώκας μίλησε για τον Τάιλερ Ντόρσεϊ μετά τη νίκη επί της Χάποελ. Τι είπε για την επιστροφή του και τους παίκτες που αγωνίζονται.",
 "also": [],
 "id": "dae8de2ce0b6"
-},
-{
-"title": "Νετζήπογλου για Ολυμπιακό: “Βρίσκομαι στη μεγαλύτερη ομάδα της Ευρώπης”",
-"url": "https://www.eurohoops.net/el/euroleague-el-2/2040895/netzipoglou-gia-olimpiako-vriskome-sti-megaliteri-omada-tis-evropis/",
-"source": "eurohoops",
-"source_name": "Eurohoops",
-"official": false,
-"published": "2026-11-25T22:27+00:00",
-"sport": "basket",
-"snippet": "Ο Όμηρος Νετζήπογλου μίλησε για τη νίκη επί της Χάποελ και υπογράμμισε ότι ο Ολυμπιακός είναι η μεγαλύτερη ομάδα της Ευρώπης. The post Νετζήπογλου για…",
-"also": [],
-"id": "d74111faa7d1"
-},
-{
-"title": "Πάρτι στα αποδυτήρια του Ολυμπιακού για το τετραήμερο ρεπό - «Δεν προλαβαίνω», είπε ο Βεζένκοφ!",
-"url": "http://www.sport-fm.gr/article/5163506",
-"source": "sport-fm",
-"source_name": "Sport FM",
-"official": false,
-"published": "2026-11-25T22:16+00:00",
-"sport": "general",
-"snippet": "Ένας μικρός χαμός επικράτησε στα αποδυτήρια του Ολυμπιακού μετά τις τέσσερις μέρες ρεπό που πήραν οι παίκτες από το τεχνικό επιτελείο, έπειτα από την σπουδαία…",
-"also": [],
-"id": "ce60ea0955e2"
 }
 ]
 }
