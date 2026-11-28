@@ -1,7 +1,19 @@
 {
-"generated_at": "2026-11-28T12:56:42+00:00",
+"generated_at": "2026-11-28T13:11:49+00:00",
 "count": 400,
 "items": [
+{
+"title": "Live streaming: Ολυμπιακός - Πάνθηρες Καβάλας (A1 Γυναικών 2026-27)",
+"url": "https://www.sdna.gr/mpasket/1491272_live-streaming-olympiakos-panthires-kabalas-a1-gynaikon-2026-27",
+"source": "sdna",
+"source_name": "SDNA",
+"official": false,
+"published": "2026-11-28T13:10+00:00",
+"sport": "basket",
+"snippet": "",
+"also": [],
+"id": "9bb7537a7a3b"
+},
 {
 "title": "Καρπετόπουλος για Πανούτσο: «Α, και ήταν Ολυμπιακός...»",
 "url": "https://www.sdna.gr/politiko-deltio/koinonia/1491322_karpetopoylos-gia-panoytso-kai-itan-olympiakos",
@@ -5090,18 +5102,6 @@
 "snippet": "Ο Ολυμπιακός νίκησε τη Χάποελ στη SUNEL Arena, με τον Κόρι Τζόσεφ να ξεχωρίζει. Δείτε τις μεγάλες φάσεις και το ξέσπασμα στο τέλος του αγώνα.",
 "also": [],
 "id": "8dec0ed0c5a7"
-},
-{
-"title": "Ολυμπιακός – Χάποελ Τελ Αβίβ 104-79: Μόνος 1ος στη βαθμολογία, δεν καταλαβαίνει από προβλήματα…",
-"url": "https://www.ertsports.gr/mpasket/euroleague/olympiakos-xapoel-tel-aviv-104-79-monos-1os-sti-vathmologia-den-katalavainei-apo-provlimata/",
-"source": "ertsports",
-"source_name": "ERT Sports",
-"official": false,
-"published": "2026-11-25T21:08+00:00",
-"sport": "basket",
-"snippet": "Ο Ολυμπιακός διέλυσε την Χάποελ Τελ Αβίβ του Δημήτρη Ιτούδη με 104-79 στη \"Sunel Arena\" παρά τα \"μύρια\" προβλήματα και πλέον βρίσκεται μόνος πρώτος στην κορυφή…",
-"also": [],
-"id": "a1c02b2b9797"
 }
 ]
 }
