@@ -1,7 +1,19 @@
 {
-"generated_at": "2026-11-28T17:13:49+00:00",
+"generated_at": "2026-11-28T17:28:56+00:00",
 "count": 400,
 "items": [
+{
+"title": "Ολυμπιακός, μεταγραφές: Στα ραντάρ των «ερυθρολεύκων» ο Νικολάς Ντομίνγκες",
+"url": "https://sportday.gr/podosfairo/366824_olympiakos-metagrafes-sta-rantar-ton-erythrolefkon-o-nikolas-ntomingkes.html",
+"source": "sportday",
+"source_name": "Sportday",
+"official": false,
+"published": "2026-11-28T17:13+00:00",
+"sport": "football",
+"snippet": "Ο Ολυμπιακός ενδιαφέρεται για την περίπτωση του Νικολάς Ντομίνγκες, σύμφωνα με δημοσιεύματα από την Αργεντινή.",
+"also": [],
+"id": "3e469cd77ded"
+},
 {
 "title": "Άρης: Ολοκληρώθηκε δίχως περαιτέρω προβλήματα η προετοιμασία ενόψει Ολυμπιακού",
 "url": "https://www.sdna.gr/podosfairo/1491414_aris-oloklirothike-dihos-peraitero-problimata-i-proetoimasia-enopsei-olympiakoy",
@@ -35,7 +47,15 @@
 "published": "2026-11-28T16:50+00:00",
 "sport": "volley",
 "snippet": "Για την 6η αγωνιστική του πρωταθλήματος της Volley League Ανδρών, ο ΠΑΟΚ φιλοξενεί στη Θεσσαλονίκη τον Ολυμπιακό, με τις δύο ομάδες να έχουν άμεση ανάγκη για…",
-"also": [],
+"also": [
+{
+"source": "sdna",
+"source_name": "SDNA",
+"url": "https://www.sdna.gr/bolei/1491420_live-paok-olympiakos",
+"title": "Live: ΠΑΟΚ - Ολυμπιακός",
+"published": "2026-11-28T17:00+00:00"
+}
+],
 "id": "2b712cbb98c9"
 },
 {
@@ -5082,18 +5102,6 @@
 "snippet": "Ο Ολυμπιακός αναμένεται να προχωρήσει σε σημαντικές αλλαγές στο ρόστερ του και ρεπορτάζ από την Ισπανία αποκαλύπτει ότι η Μπέτις παρακολουθεί έναν...",
 "also": [],
 "id": "2e633b88fad7"
-},
-{
-"title": "Τζόσεφ:Η καλύτερή του εμφάνιση με τα «ερυθρόλευκα» κόντρα στη Χάποελ Τελ Αβίβ",
-"url": "https://www.gazzetta.gr/basketball/euroleague/2589795/tzosef-petyhe-tin-kalyteri-toy-emfanisi-me-ta-erythroleyka-kontra-sti",
-"source": "gazzetta",
-"source_name": "Gazzetta",
-"official": false,
-"published": "2026-11-25T21:29+00:00",
-"sport": "basket",
-"snippet": "Ο Κόρι Τζόσεφ έκανε ρεκόρ καριέρας στην αναμέτρηση του Ολυμπιακού κόντρα στη Χάποελ Τελ Αβίβ, πραγματοποιώντας την καλύτερή του εμφάνιση με την «ερυθρόλευκη»…",
-"also": [],
-"id": "239669c6652e"
 }
 ]
 }
