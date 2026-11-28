@@ -1,7 +1,31 @@
 {
-"generated_at": "2026-11-28T13:27:04+00:00",
+"generated_at": "2026-11-28T13:42:08+00:00",
 "count": 400,
 "items": [
+{
+"title": "Ολυμπιακός-Πανιώνιος 18-11: Παρέμειναν αήττητοι οι «ερυθρόλευκοι»",
+"url": "https://www.novasports.gr/sport/alla-spor/event/ellada/article/15257361/olympiakos-panionios-18-11-paremeinan-aittitoi-oi-erythroleykoi/",
+"source": "novasports",
+"source_name": "Novasports",
+"official": false,
+"published": "2026-11-28T13:41+00:00",
+"sport": "football",
+"snippet": "Ο Πανιώνιος κατάφερε να προηγηθεί με 3-2 στο πρώτο οκτάλεπτο, με τις δυο ομάδες να πηγαίνουν ισόπαλες με 7-7 στο ημίχρονο της αναμέτρησης. Στο τρίτο οκτάλεπτο…",
+"also": [],
+"id": "f89c314d0120"
+},
+{
+"title": "Ολυμπιακός-Πανιώνιος 18-11: Οι πειραιώτες καθάρισαν στο τελευταίο οκτάλεπτο",
+"url": "https://www.gazzetta.gr/polo/a1-andron/2590521/olympiakos-panionios-18-11-oi-peiraiotes-katharisan-sto-teleytaio-oktalepto",
+"source": "gazzetta",
+"source_name": "Gazzetta",
+"official": false,
+"published": "2026-11-28T13:36+00:00",
+"sport": "polo",
+"snippet": "Ο Ολυμπιακός ζορίστηκε αρκετά, ο Πανιώνιος πάλεψε, αλλά οι «ερυθρόλευκοι» καθάρισαν στο τελευταίο οκτάλεπτο και πήραν τη 10η σερί νίκη στο πρωτάθλημα με 18-11.",
+"also": [],
+"id": "95a5a59f2a63"
+},
 {
 "title": "Live streaming: Ολυμπιακός - Πάνθηρες Καβάλας (A1 Γυναικών 2026-27)",
 "url": "https://www.sdna.gr/mpasket/1491272_live-streaming-olympiakos-panthires-kabalas-a1-gynaikon-2026-27",
@@ -5078,30 +5102,6 @@
 "snippet": "Σούπερ Ολυμπιακός στη SUNEL Arena διέλυσε τη Χάποελ Τελ Αβίβ έχοντας τον Κόρι Τζόσεφ σε απίθανη μέρα, τον Φουρνιέ σε δημιουργικό οργασμό και τον Βεζένκοφ στα…",
 "also": [],
 "id": "dddabfd79f55"
-},
-{
-"title": "Φουρνιέ και Τζόσεφ έκαναν σμπαράλια τη Χάποελ και ο διαστημικός Ολυμπιακός πάτησε κορυφή!",
-"url": "http://www.sport-fm.gr/article/5163473",
-"source": "sport-fm",
-"source_name": "Sport FM",
-"official": false,
-"published": "2026-11-25T21:09+00:00",
-"sport": "basket",
-"snippet": "Με τους Φουρνιέ και Τζόσεφ να κάνουν σμπαράλια την αντίπαλη άμυνα, ο Ολυμπιακός συνέτριψε με σκορ 104-79 τη Χάποελ στη SUNEL Arena και έμεινε πρώτος στην…",
-"also": [],
-"id": "150c71150afa"
-},
-{
-"title": "Ολυμπιακός - Χάποελ 104-79: Μαγικός Κόρι Τζόσεφ έπαιξε για δύο",
-"url": "https://sportime.gr/olympiakos-bc/olimpiakos-chapoel-104-79-magikos-kori-tzosef-epexe-gia-dio?utm_source=rss&utm_medium=feed&utm_campaign=feed_all",
-"source": "sportime",
-"source_name": "Sportime",
-"official": false,
-"published": "2026-11-25T21:09+00:00",
-"sport": "general",
-"snippet": "Ο Ολυμπιακός νίκησε τη Χάποελ στη SUNEL Arena, με τον Κόρι Τζόσεφ να ξεχωρίζει. Δείτε τις μεγάλες φάσεις και το ξέσπασμα στο τέλος του αγώνα.",
-"also": [],
-"id": "8dec0ed0c5a7"
 }
 ]
 }
