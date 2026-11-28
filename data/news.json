@@ -1,7 +1,19 @@
 {
-"generated_at": "2026-11-28T13:42:08+00:00",
+"generated_at": "2026-11-28T13:57:15+00:00",
 "count": 400,
 "items": [
+{
+"title": "Συλλυπητήρια ανακοίνωση",
+"url": "https://www.olympiacos.org/2026/11/28/syllypitiria-anakoinosi-14/",
+"source": "olympiacos-org",
+"source_name": "Olympiacos.org",
+"official": true,
+"published": "2026-11-28T13:45+00:00",
+"sport": "general",
+"snippet": "Συλλυπητήρια ανακοίνωση της ΠΑΕ Ολυμπιακός για την απώλεια του Λάκη Παπαγγελή.",
+"also": [],
+"id": "14d7d8806e10"
+},
 {
 "title": "Ολυμπιακός-Πανιώνιος 18-11: Παρέμειναν αήττητοι οι «ερυθρόλευκοι»",
 "url": "https://www.novasports.gr/sport/alla-spor/event/ellada/article/15257361/olympiakos-panionios-18-11-paremeinan-aittitoi-oi-erythroleykoi/",
@@ -13,6 +25,18 @@
 "snippet": "Ο Πανιώνιος κατάφερε να προηγηθεί με 3-2 στο πρώτο οκτάλεπτο, με τις δυο ομάδες να πηγαίνουν ισόπαλες με 7-7 στο ημίχρονο της αναμέτρησης. Στο τρίτο οκτάλεπτο…",
 "also": [],
 "id": "f89c314d0120"
+},
+{
+"title": "Ο Μπαρτζώκας είδε στον Ντόρσεϊ της Εθνικής αυτόν του Ολυμπιακού…",
+"url": "https://sportime.gr/basket/o-bartzokas-ide-ston-ntorsei-tis-ethnikis-afton-tou-olimpiakou?utm_source=rss&utm_medium=feed&utm_campaign=feed_all",
+"source": "sportime",
+"source_name": "Sportime",
+"official": false,
+"published": "2026-11-28T13:41+00:00",
+"sport": "basket",
+"snippet": "Η εμφάνιση του Τάιλερ Ντόρσεϊ με την Εθνική απέναντι στη Γεωργία, η καθοριστική φάση της παράτασης και οι προβληματισμοί του Γιώργου Μπαρτζώκα.",
+"also": [],
+"id": "6091fe9bb917"
 },
 {
 "title": "Ολυμπιακός-Πανιώνιος 18-11: Οι πειραιώτες καθάρισαν στο τελευταίο οκτάλεπτο",
@@ -5078,30 +5102,6 @@
 "snippet": "Ο Ολυμπιακός συνεχίζει στον δρόμο των νικών, φτάνοντας σε μία ακόμη, κόντρα σε έναν πολύ δυνατό αντίπαλο. Αντιμετώπισε τη Χάποελ Τελ Αβίβ στη Sunel Arena και…",
 "also": [],
 "id": "0b07ec5854c4"
-},
-{
-"title": "Βαθμολογία: Μόνος στην πρώτη θέση της Ευρωλίγκας ο Ολυμπιακός!",
-"url": "http://www.sport-fm.gr/article/5163484",
-"source": "sport-fm",
-"source_name": "Sport FM",
-"official": false,
-"published": "2026-11-25T21:10+00:00",
-"sport": "basket",
-"snippet": "Ο Ολυμπιακός επικράτησε της Χάποελ Τελ Αβίβ, ανέβηκε στο 11-3 και έμεινε μόνος στην κορυφή της Ευρωλίγκας!",
-"also": [],
-"id": "2eda33a7d68b"
-},
-{
-"title": "Ολυμπιακός-Χάποελ 104-79: Τζόσεφ όπως Μοντέρο, Φουρνιέ όπως ΜακΙντάιρ και ο Θρύλος… τη ρήμαξε παρά τις απουσίες!",
-"url": "https://sportday.gr/basket/366527_olympiakos-chapoel-104-79-tzosef-opos-montero-fournie-opos-makintair-kai-o-thrylos-ti-rimakse-para-tis-apousies.html",
-"source": "sportday",
-"source_name": "Sportday",
-"official": false,
-"published": "2026-11-25T21:10+00:00",
-"sport": "basket",
-"snippet": "Σούπερ Ολυμπιακός στη SUNEL Arena διέλυσε τη Χάποελ Τελ Αβίβ έχοντας τον Κόρι Τζόσεφ σε απίθανη μέρα, τον Φουρνιέ σε δημιουργικό οργασμό και τον Βεζένκοφ στα…",
-"also": [],
-"id": "dddabfd79f55"
 }
 ]
 }
