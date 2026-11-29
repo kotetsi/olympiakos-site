@@ -1,7 +1,31 @@
 {
-"generated_at": "2026-11-29T07:51:10+00:00",
+"generated_at": "2026-11-29T08:06:21+00:00",
 "count": 400,
 "items": [
+{
+"title": "Άρης: Με δύο αλλαγές και δύο επιθετικούς κόντρα στον Ολυμπιακό – Η πιθανή ενδεκάδα",
+"url": "https://sportime.gr/podosfairo/aris-me-dio-allages-ke-dio-epithetikous-kontra-ston-olimpiako-i-pithani-endekada?utm_source=rss&utm_medium=feed&utm_campaign=feed_all",
+"source": "sportime",
+"source_name": "Sportime",
+"official": false,
+"published": "2026-11-29T07:52+00:00",
+"sport": "football",
+"snippet": "Οι επιλογές του Μιχάλη Γρηγορίου για το ντέρμπι του Άρη με τον Ολυμπιακό, οι αναγκαστικές αλλαγές στην ενδεκάδα και η επιστροφή του Μανού Γκαρσία.",
+"also": [],
+"id": "7b598dcdcb8d"
+},
+{
+"title": "«Αετομαχία» στη Ν.Φιλαδέλφεια - Crash test για Ολυμπιακό και Παναθηναϊκό",
+"url": "https://www.sdna.gr/podosfairo/1491560_aetomahia-sti-nfiladelfeia-crash-test-gia-olympiako-kai-panathinaiko",
+"source": "sdna",
+"source_name": "SDNA",
+"official": false,
+"published": "2026-11-29T07:45+00:00",
+"sport": "football",
+"snippet": "Το μεγάλο ντέρμπι ΑΕΚ-ΠΑΟΚ κλέβει την παράσταση στο σημερινό (29/11) πρόγραμμα της Stoiximan Super League, ενώ ο Ολυμπιακός δοκιμάζεται στην έδρα του...",
+"also": [],
+"id": "dc90809c4bc8"
+},
 {
 "title": "Ολυμπιακός: Το χειρότερο που μπορεί να κάνει στο Βικελίδης είναι να κουβαλήσει μαζί του τη Μίλαν!",
 "url": "https://sportime.gr/podosfairo/olimpiakos-to-chirotero-pou-bori-na-kani-sto-vikelidis-ine-na-kouvalisi-mazi-tou-ti-milan?utm_source=rss&utm_medium=feed&utm_campaign=feed_all",
@@ -5070,30 +5094,6 @@
 "snippet": "Η πιθανή εντεκάδα του Ρούμπεν Αμορίμ για το αποψινό (26/11, 19:45) ματς της Μίλαν με τον Ολυμπιακό στο Φάληρο.",
 "also": [],
 "id": "8f7a63b8234d"
-},
-{
-"title": "Ολυμπιακός: Ο Μπαρτζώκας δεν πρέπει να αλλάξει την ομάδα του για τον Μοντέρο",
-"url": "https://sportime.gr/olimpiakos/olimpiakos-o-bartzokas-den-prepi-na-allaxi-tin-omada-tou-gia-ton-montero?utm_source=rss&utm_medium=feed&utm_campaign=feed_all",
-"source": "sportime",
-"source_name": "Sportime",
-"official": false,
-"published": "2026-11-26T07:05+00:00",
-"sport": "basket",
-"snippet": "Ο Ολυμπιακός κυριαρχεί στη EuroLeague παρά τις απουσίες του. Η πιθανή επιστροφή του Μοντέρο στα playoffs δημιουργεί ένα μεγάλο δίλημμα για τον Μπαρτζώκα.",
-"also": [],
-"id": "f6be81c9b491"
-},
-{
-"title": "Αθλητικές μεταδόσεις σήμερα: Το Ολυμπιακός-Μίλαν, το Νορντζελαντ-Παναθηναϊκός, το Gazz Floor, οι Galacticos και το Gazzetta Magazino",
-"url": "https://www.gazzetta.gr/football/europa-league/2589850/athlitikes-metadoseis-simera-olympiakos-milan-nortntzelant",
-"source": "gazzetta",
-"source_name": "Gazzetta",
-"official": false,
-"published": "2026-11-26T06:58+00:00",
-"sport": "football",
-"snippet": "Δείτε την ώρα και το κανάλι μετάδοσης των σημαντικότερων αναμετρήσεων της ημέρας αλλά και τις εκπομπές του Gazzetta.",
-"also": [],
-"id": "316d717382c8"
 }
 ]
 }
