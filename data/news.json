@@ -1,7 +1,31 @@
 {
-"generated_at": "2026-11-29T22:28:37+00:00",
+"generated_at": "2026-11-29T22:43:46+00:00",
 "count": 400,
 "items": [
+{
+"title": "Ολυμπιακός: Ο el mago Κώστας Φορτούνης!",
+"url": "https://sportday.gr/blogs/christakos/366971_olympiakos-o-el-mago-kostas-fortounis.html",
+"source": "sportday",
+"source_name": "Sportday",
+"official": false,
+"published": "2026-11-29T22:33+00:00",
+"sport": "football",
+"snippet": "Ο Ολυμπιακός πέρασε αλώβητος από το «Κλεάνθης Βικελίδης» γιατί ο Κώστας Φορτούνης βγήκε μπροστά και ο βιρτουόζος Ζότα Σίλβα δεν καταλαβαίνει από δυσκολίες…",
+"also": [],
+"id": "e0b41bf95296"
+},
+{
+"title": "Ολυμπιακός: Καθησυχαστικές οι πρώτες εκτιμήσεις για Ρέτσο και Τικνιζιάν",
+"url": "http://www.sport-fm.gr/article/5164395",
+"source": "sport-fm",
+"source_name": "Sport FM",
+"official": false,
+"published": "2026-11-29T22:27+00:00",
+"sport": "general",
+"snippet": "Τα νεότερα αναφορικά με τους τραυματισμούς των Ναΐρ Τικνιζιάν και Παναγιώτη Ρέτσου στον Ολυμπιακό.",
+"also": [],
+"id": "919202390ce6"
+},
 {
 "title": "Άρης – Ολυμπιακός: Δεν σχολίασε ο Παναγιώτης Βαρούχας τη φάση που ζητάει πέναλτι ο Άρης",
 "url": "https://sportime.gr/epo-diaitisia/aris-olimpiakos-den-scholiase-o-panagiotis-varouchas-ti-fasi-pou-zitai-penalti-o-aris?utm_source=rss&utm_medium=feed&utm_campaign=feed_all",
@@ -5094,30 +5118,6 @@
 "snippet": "Με πρωταγωνιστή τον Πιρόλα, ο Ολυμπιακός άνοιξε το σκορ κόντρα στη Μίλαν, καθώς η κεφαλιά του Ιταλού οδήγησε στο αυτογκόλ του Μενιάν και ξεσήκωσε το…",
 "also": [],
 "id": "28e76bf62688"
-},
-{
-"title": "Απόλυτος πρωταγωνιστής του πρώτου ημιχρόνου ο Πιρόλα, έσωσε τον Ολυμπιακό με τάκλιν πάνω στη γραμμή!",
-"url": "http://www.sport-fm.gr/article/5163698",
-"source": "sport-fm",
-"source_name": "Sport FM",
-"official": false,
-"published": "2026-11-26T18:33+00:00",
-"sport": "general",
-"snippet": "Ο Λορέντσο Πιρόλα πραγματοποίησε μια απίθανη αμυντική επέμβαση στο 34ο λεπτό, απομακρύνοντας την μπάλα με τάκλιν, πριν εκείνη περάσει τη γραμμή έπειτα από το…",
-"also": [],
-"id": "8a33985e3f36"
-},
-{
-"title": "Ολυμπιακός: Ο Πιρόλα σκόραρε ξανά απέναντι στη Μίλαν – Το είχε κάνει και με την Ίντερ!",
-"url": "https://www.novasports.gr/sport/podosfairo/event/uefa-europa-league/article/15254086/olympiakos-o-pirola-skorare-ksana-apenanti-sti-milan-to-eixe-kanei-kai-me-tin-inter/",
-"source": "novasports",
-"source_name": "Novasports",
-"official": false,
-"published": "2026-11-26T18:31+00:00",
-"sport": "football",
-"snippet": "Ένα ξεχωριστό στατιστικό συνόδευσε το γκολ του Λορέντσο Πιρόλα στην αναμέτρηση του Ολυμπιακού με τη Μίλαν. Ο Ιταλός κεντρικός αμυντικός βρήκε δίχτυα με κεφαλιά…",
-"also": [],
-"id": "447e607b44ec"
 }
 ]
 }
