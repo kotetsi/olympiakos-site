@@ -1,7 +1,19 @@
 {
-"generated_at": "2026-11-29T16:25:35+00:00",
+"generated_at": "2026-11-29T16:40:41+00:00",
 "count": 400,
 "items": [
+{
+"title": "Άρης: Η 11αδα απέναντι στον Ολυμπιακό και το 4-4-2",
+"url": "https://www.gazzetta.gr/football/superleague/2590844/aris-i-11ada-apenanti-ston-olympiako-kai-4-4-2",
+"source": "gazzetta",
+"source_name": "Gazzetta",
+"official": false,
+"published": "2026-11-29T16:28+00:00",
+"sport": "football",
+"snippet": "Ο Άρης θα παραταχθεί, απέναντι στον Ολυμπιακό, με το σχήμα που χρησιμοποιεί ο Μιχάλης Γρηγορίου στους τελευταίους δύο μήνες, με δίδυμο στην επίθεση του…",
+"also": [],
+"id": "27de81b170f1"
+},
 {
 "title": "Η ενδεκάδα του Ολυμπιακού για την αναμέτρηση με τον Άρη",
 "url": "https://www.ertsports.gr/super-league/i-endekada-tou-olympiakou-gia-tin-anametrisi-me-ton-ari/",
@@ -15,6 +27,18 @@
 "id": "1e4418aa7908"
 },
 {
+"title": "Η μάχη του Άρη με τον Ολυμπιακό (12η αγωνιστική της Stoiximan Super League)",
+"url": "https://www.metrosport.gr/i-machi-toy-ari-me-ton-olympiako-12i-agonistiki-tis-stoiximan-super-league-1335287",
+"source": "metrosport",
+"source_name": "Metrosport",
+"official": false,
+"published": "2026-11-29T16:15+00:00",
+"sport": "football",
+"snippet": "Ο Άρης έχει ήδη διανύσει ένα σημαντικό μέρος της διαδρομής που απαιτούνταν, προκειμένου να μπει στη σειρά των διαδοχικών ντέρμπι με τις καλύτερες ...",
+"also": [],
+"id": "84031de4830d"
+},
+{
 "title": "Ολυμπιακός: Η 11άδα του Αλγκουαθίλ με Άρη – Ο σχηματισμός",
 "url": "https://www.novasports.gr/sport/podosfairo/event/super-league-1/article/15259579/olympiakos-i-11ada-tou-algkouathil-me-ari-o-sximatismos/",
 "source": "novasports",
@@ -25,18 +49,6 @@
 "snippet": "Ο Ολυμπιακός παρατάσσεται απέναντι στον Άρη με σύστημα 4-2-3-1, με τον Ιμανόλ Αλγκουαθίλ να αλλάζει το 3-4-3 με το οποίο αγωνίστηκε απέναντι στη Μίλαν. Στην…",
 "also": [],
 "id": "ae8e6dec3443"
-},
-{
-"title": "Η ενδεκάδα του Άρη για το ματς με τον Ολυμπιακό",
-"url": "https://www.ertsports.gr/super-league/i-endekada-tou-ari-gia-to-mats-me-ton-olympiako/",
-"source": "ertsports",
-"source_name": "ERT Sports",
-"official": false,
-"published": "2026-11-29T16:12+00:00",
-"sport": "football",
-"snippet": "Ο Μιχάλης Γρηγορίου έκανε γνωστή την σύνθεση της ενδεκάδας του για το ματς με τον Ολυμπιακό, έχοντας στην κορυφή Κουαμέ και Καντεβέρε. The post Η ενδεκάδα του…",
-"also": [],
-"id": "512d32220a8d"
 },
 {
 "title": "Ολυμπιακός: Η ενδεκάδα του Ιμανόλ Αλγουαθίλ με τον Άρη",
@@ -58,7 +70,7 @@
 "official": false,
 "published": "2026-11-29T16:10+00:00",
 "sport": "football",
-"snippet": "Ο Βάσκος τεχνικός, Ιμανόλ Αλγκουαθίλ, πήρε τις αποφάσεις του για τον καταρτισμό της βασικής 11άδας του Ολυμπιακού με αντίπαλο τον Άρη.",
+"snippet": "Ο Βάσκος τεχνικός, Ιμανόλ Αλγκουαθίλ, πήρε τις αποφάσεις του για τον καταρτισμό της 11άδας του Ολυμπιακού με τον Άρη. Σμαϊλοβτς αντί Ρέτσου η αλλαγή τελευταίας…",
 "also": [],
 "id": "c2450bd6274a"
 },
@@ -73,6 +85,26 @@
 "snippet": "Δείτε τις επιλογές του Βάσκου προπονητή για την αποψινή αναμέτρηση στο «Κλεάνθης Βικελίδης» (19:00).",
 "also": [],
 "id": "d5989f98cb22"
+},
+{
+"title": "Η ενδεκάδα του Άρη για το ματς με τον Ολυμπιακό",
+"url": "http://www.sport-fm.gr/article/5164306",
+"source": "sport-fm",
+"source_name": "Sport FM",
+"official": false,
+"published": "2026-11-29T16:08+00:00",
+"sport": "general",
+"snippet": "Δείτε την ενδεκάδα που επέλεξε ο Μιχάλης Γρηγορίου για να παρατάξει τον Άρη, απέναντι στον Ολυμπιακό.",
+"also": [
+{
+"source": "ertsports",
+"source_name": "ERT Sports",
+"url": "https://www.ertsports.gr/super-league/i-endekada-tou-ari-gia-to-mats-me-ton-olympiako/",
+"title": "Η ενδεκάδα του Άρη για το ματς με τον Ολυμπιακό",
+"published": "2026-11-29T16:12+00:00"
+}
+],
+"id": "f5aa1bf8b391"
 },
 {
 "title": "Άρης: Η ενδεκάδα του Γρηγορίου για Ολυμπιακό",
@@ -209,7 +241,15 @@
 "published": "2026-11-29T15:41+00:00",
 "sport": "basket",
 "snippet": "Η ΚΑΕ Ολυμπιακός προέβη σε νέα ανακοίνωση κατά του Δημήτρη Γιαννακόπουλου.",
-"also": [],
+"also": [
+{
+"source": "sport-fm",
+"source_name": "Sport FM",
+"url": "http://www.sport-fm.gr/article/5164309",
+"title": "Ολυμπιακός: «O Γιαννακόπουλος μας κάνει μαθήματα ηθικής και έχει τιμωρηθεί με 10 χρόνια εκτός γηπέδων»",
+"published": "2026-11-29T15:45+00:00"
+}
+],
 "id": "4cd077b0a210"
 },
 {
@@ -5100,30 +5140,6 @@
 "snippet": "Ο Ολυμπιακός ετοιμάζεται για ένα μεγάλο παιχνίδι στο «Γεώργιος Καραϊσκάκης», καθώς υποδέχεται τη Μίλαν για την 5η αγωνιστική της League Phase του ...",
 "also": [],
 "id": "33cd7a6c41ae"
-},
-{
-"title": "Άρης: Ανεβαίνουν οι ρυθμοί ενόψει Ολυμπιακού",
-"url": "https://www.sdna.gr/podosfairo/1490696_aris-anebainoyn-oi-rythmoi-enopsei-olympiakoy",
-"source": "sdna",
-"source_name": "SDNA",
-"official": false,
-"published": "2026-11-26T15:03+00:00",
-"sport": "football",
-"snippet": "\"Μετά το ρεπό της Τετάρτης, επιστροφή σήμερα στις προπονήσεις για τους ποδοσφαιριστές του Άρη.",
-"also": [],
-"id": "9e79e8d2600c"
-},
-{
-"title": "ΜακΚίσικ: Μένει στην Τουρκ Τέλεκομ, παρά το ενδιαφέρον του Ολυμπιακού",
-"url": "https://www.eurohoops.net/el/euroleague-el-2/2041319/makkisisk-meni-stin-tourk-telekom-para-to-endiaferon-tou-olimpiakou/",
-"source": "eurohoops",
-"source_name": "Eurohoops",
-"official": false,
-"published": "2026-11-26T14:55+00:00",
-"sport": "basket",
-"snippet": "Ο Σακίλ ΜακΚίσικ θα παραμείνει παίκτης της Τουρκ Τέλεκομ, με τον Ολυμπιακό να στρέφεται σε άλλες λύσεις για την περιφέρειά του. The post ΜακΚίσικ: Μένει στην…",
-"also": [],
-"id": "b9bcf9b5c47e"
 }
 ]
 }
