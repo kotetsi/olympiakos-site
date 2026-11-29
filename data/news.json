@@ -1,7 +1,31 @@
 {
-"generated_at": "2026-11-29T09:36:59+00:00",
+"generated_at": "2026-11-29T09:52:06+00:00",
 "count": 400,
 "items": [
+{
+"title": "Ολυμπιακός: Με μοναδικό στόχο το «διπλό»",
+"url": "https://www.novasports.gr/sport/podosfairo/event/super-league-1/article/15259118/olympiakos-me-monadiko-stoxo-to-diplo-2/",
+"source": "novasports",
+"source_name": "Novasports",
+"official": false,
+"published": "2026-11-29T09:40+00:00",
+"sport": "football",
+"snippet": "Οι «ερυθρόλευκοι» προέρχονται από την εντός έδρας ήττα 4-2 από τη Μίλαν για τη League Phase του Europa League και θέλουν να επιστρέψουν στα θετικά…",
+"also": [],
+"id": "a8211a969423"
+},
+{
+"title": "Ολυμπιακός: Σιγά μην δεν θέλει ο Τζόζεφ να παίξει μπάσκετ και του χρόνου!",
+"url": "https://sportime.gr/basket/olimpiakos-siga-min-den-theli-o-tzozef-na-pexi-basket-ke-tou-chronou?utm_source=rss&utm_medium=feed&utm_campaign=feed_all",
+"source": "sportime",
+"source_name": "Sportime",
+"official": false,
+"published": "2026-11-29T09:40+00:00",
+"sport": "basket",
+"snippet": "Το καλοκαιρινό παρασκήνιο με τον Κόρι Τζόζεφ, η υπόθεση Γουόκαπ και η δεδομένη επιθυμία του Ολυμπιακού να κρατήσει τον Καναδό για ακόμη μία σεζόν.",
+"also": [],
+"id": "8caa017a04fd"
+},
 {
 "title": "Ολυμπιακός: Η πιο σκληρή έδρα και το εκτεταμένο rotation που κάνει πάντα ο Ιμανόλ",
 "url": "https://www.gazzetta.gr/football/2590717/olympiakos-i-pio-skliri-edra-kai-ektetameno-rotation-poy-kanei-panta-o-imanol",
@@ -5070,30 +5094,6 @@
 "snippet": "Οι παίκτριες του Μπράνκο Κοβάτσεβιτς θέλει να φύγει από το Μπόρνε με τη νίκη, προκειμένου να έχει τον πρώτο λόγο για πρόκριση, στη ρεβάνς των δυο ομάδων στο…",
 "also": [],
 "id": "3f6bab778fbb"
-},
-{
-"title": "Στο σημερινό Center Fox η τριπλή ευρω-μάχη Ολυμπιακού, Παναθηναϊκού & ΟΦΗ και οι ευρυθρόλευκοι που διέλυσαν τη Χάποελ",
-"url": "https://www.sdna.gr/genikes-eidiseis/1490572_sto-simerino-center-fox-i-tripli-eyro-mahi-olympiakoy-panathinaikoy-ofi",
-"source": "sdna",
-"source_name": "SDNA",
-"official": false,
-"published": "2026-11-26T07:55+00:00",
-"sport": "general",
-"snippet": "Δείτε στη σημερινή εκπομπή με τους Βασίλη Βέργη και Γιάννη Σερέτη, το pregame των αποψινών μεγάλων ευρωπαϊκών αναμετρήσεων Ολυμπιακού, Παναθηναϊκού &...",
-"also": [],
-"id": "315ea2dd52eb"
-},
-{
-"title": "Παπαπέτρου στο Gazz Floor by Novibet: «Ο Ολυμπιακός έκανε τη Χάποελ να φαίνεται μικρή ομάδα»",
-"url": "https://www.gazzetta.gr/basketball/euroleague/2589799/papapetroy-sto-gazz-floor-novibet-o-olympiakos-ekane-ti-hapoel-na",
-"source": "gazzetta",
-"source_name": "Gazzetta",
-"official": false,
-"published": "2026-11-26T07:53+00:00",
-"sport": "basket",
-"snippet": "Ο Ιωάννης Παπαπέτρου αναφέρθηκε στο Gazz Floor by Novibet στη μαγική εμφάνιση που πραγματοποίησε ο Ολυμπιακός εναντίον της Χάποελ Τελ Αβίβ στη «Sunel Arena».",
-"also": [],
-"id": "dd6c51ac3844"
 }
 ]
 }
