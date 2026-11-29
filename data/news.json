@@ -1,7 +1,31 @@
 {
-"generated_at": "2026-11-29T07:20:52+00:00",
+"generated_at": "2026-11-29T07:36:00+00:00",
 "count": 400,
 "items": [
+{
+"title": "Ολυμπιακός: Το χειρότερο που μπορεί να κάνει στο Βικελίδης είναι να κουβαλήσει μαζί του τη Μίλαν!",
+"url": "https://sportime.gr/podosfairo/olimpiakos-to-chirotero-pou-bori-na-kani-sto-vikelidis-ine-na-kouvalisi-mazi-tou-ti-milan?utm_source=rss&utm_medium=feed&utm_campaign=feed_all",
+"source": "sportime",
+"source_name": "Sportime",
+"official": false,
+"published": "2026-11-29T07:22+00:00",
+"sport": "football",
+"snippet": "Ο Ολυμπιακός καλείται να διαχειριστεί την ήττα από τη Μίλαν και να παρουσιάσει την απαιτούμενη αγωνιστική και πνευματική ετοιμότητα απέναντι στον Άρη.",
+"also": [],
+"id": "625300ed60ae"
+},
+{
+"title": "Ολυμπιακός: Το πλάνο που «προκρίνει» ο κόουτς Αλγκουαθίλ για τον Άρη",
+"url": "https://www.gazzetta.gr/football/superleague/2590598/olympiakos-plano-poy-prokrinei-o-kooyts-algkoyathil-gia-ton-ari",
+"source": "gazzetta",
+"source_name": "Gazzetta",
+"official": false,
+"published": "2026-11-29T07:21+00:00",
+"sport": "football",
+"snippet": "Ο Βάσκος τεχνικός της ομάδας του Ολυμπιακού δείχνει να έχει κατασταλάξει σε ένα συγκεκριμένο αγωνιστικό σχέδιο για τον Άρη. Τι σχήμα φαίνεται να είναι σε πρώτο…",
+"also": [],
+"id": "d86d4896a18c"
+},
 {
 "title": "Super League: Ντέρμπι “Δικεφάλων” στη Φιλαδέλφεια, δοκιμασίες σε Περιστέρι και Βικελίδης για Παναθηναϊκό και Ολυμπιακό",
 "url": "https://www.ertsports.gr/super-league/super-league-ntermpi-dikefalon-sti-filadelfeia-dokimasies-se-peristeri-kai-vikelidis-gia-panathinaiko-kai-olympiako/",
@@ -5070,30 +5094,6 @@
 "snippet": "Δείτε την ώρα και το κανάλι μετάδοσης των σημαντικότερων αναμετρήσεων της ημέρας αλλά και τις εκπομπές του Gazzetta.",
 "also": [],
 "id": "316d717382c8"
-},
-{
-"title": "Ολυμπιακός – Μίλαν: Φορτούνης ο τελευταίος «επιζών» από την τελευταία τους μάχη στο Καραϊσκάκη (vid)",
-"url": "https://www.sdna.gr/podosfairo/1490038_olympiakos-milan-fortoynis-o-teleytaios-epizon-apo-tin-teleytaia-toys-mahi-sto",
-"source": "sdna",
-"source_name": "SDNA",
-"official": false,
-"published": "2026-11-26T06:55+00:00",
-"sport": "football",
-"snippet": "Ο Κώστας Φορτούνης ήταν πρωταγωνιστής στην ιστορική πρόκριση του 2018 και παραμένει το πρόσωπο που συνδέει εκείνη τη βραδιά με τη νέα αναμέτρηση...",
-"also": [],
-"id": "4804fd78f14d"
-},
-{
-"title": "Ολυμπιακός: Στην τελική ευθεία η επιστροφή ΜακΚίσικ",
-"url": "https://www.novasports.gr/sport/mpasket/event/basket-league/article/15253152/olympiakos-stin-teliki-eytheia-i-epistrofi-makkisik/",
-"source": "novasports",
-"source_name": "Novasports",
-"official": false,
-"published": "2026-11-26T06:52+00:00",
-"sport": "basket",
-"snippet": "Ο Αμερικανός παίκτης τα έχει βρει σε όλα με τη διοίκηση των Πειραιωτών και το μόνο που απομένει είναι να μείνει ελεύθερος από την Τρουκ Τέλεκομ. Οι…",
-"also": [],
-"id": "dac66fbe6174"
 }
 ]
 }
