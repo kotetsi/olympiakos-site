@@ -1,7 +1,31 @@
 {
-"generated_at": "2026-11-29T15:24:58+00:00",
+"generated_at": "2026-11-29T15:40:05+00:00",
 "count": 400,
 "items": [
+{
+"title": "Σατοράνσκι: Πέφτει η αυλαία για τον Τσέχο θρύλο με τη φανέλα της Εθνικής ομάδας",
+"url": "https://www.gazzetta.gr/basketball/prokrimatika-eurobasket/2590794/satoranski-peftei-i-aylaia-gia-ton-tseho-thrylo-me-ti",
+"source": "gazzetta",
+"source_name": "Gazzetta",
+"official": false,
+"published": "2026-11-29T15:32+00:00",
+"sport": "basket",
+"snippet": "Ο «πιστός στρατιώτης» της Εθνικής Τσεχίας, Τόμας Σατοράνσκι, θα φορέσει για τελευταία φορά τη φανέλα με το εθνόσημο.",
+"also": [],
+"id": "1d852d0576c4"
+},
+{
+"title": "«Σύρραξη» στο Αναγέννηση Καρδίτσας - Ολυμπιακός Β μετά από μαρκάρισμα του Λεγκίσι (vid)",
+"url": "https://www.sdna.gr/podosfairo/1491669_syrraxi-sto-anagennisi-karditsas-olympiakos-b-meta-apo-markarisma-toy-legkisi",
+"source": "sdna",
+"source_name": "SDNA",
+"official": false,
+"published": "2026-11-29T15:31+00:00",
+"sport": "football",
+"snippet": "Μεγάλη ένταση μεταξύ παικτών μετά από μαρκάρισμα του Λεγκίσι, στο παιχνίδι της Καρδίτσας μεταξύ Αναγέννησης και Ολυμπιακού Β",
+"also": [],
+"id": "f672eed62b9f"
+},
 {
 "title": "Super League 2: Λευκή ισοπαλία στην Καρδίτσα, θρακιώτικο διπλό στην Καλαμαριά, νίκη «χρυσάφι» για τον «Ιστορικό»",
 "url": "https://www.novasports.gr/sport/podosfairo/event/super-league-2/article/15259374/super-league-2-leyki-isopalia-stin-karditsa-thrakiotiko-diplo-stin-kalamaria-niki-xrysafi-gia-ton-istoriko/",
@@ -5070,30 +5094,6 @@
 "snippet": "Ο Μουσταφά Φαλ θέλει να κατακτήσει τη EuroLeague με τον Παναθηναϊκό και να ζήσει όσα του στέρησε ο σοβαρός τραυματισμός του στον Ολυμπιακό.",
 "also": [],
 "id": "8014bd942a20"
-},
-{
-"title": "Ολυμπιακός: Τι ισχύει με την περίπτωση του ΜακΚίσικ",
-"url": "https://www.gazzetta.gr/basketball/euroleague/2589926/olympiakos-ti-ishyei-me-tin-periptosi-toy-makkisik",
-"source": "gazzetta",
-"source_name": "Gazzetta",
-"official": false,
-"published": "2026-11-26T12:05+00:00",
-"sport": "basket",
-"snippet": "Σαν ένα πιθανό σενάριο μοιάζει η επιστροφή του Σακίλ ΜακΚίσικ στον Ολυμπιακό, λίγες μέρες μετά την αποχώρησή του.",
-"also": [],
-"id": "e0c2d8a5d6da"
-},
-{
-"title": "Αταμάν: «Είχα κουραστεί λίγο στον Παναθηναϊκό, είχαμε στόχο τη Euroleague και ήμασταν διαρκώς σε μάχη με τον Ολυμπιακό»",
-"url": "http://www.sport-fm.gr/article/5163630",
-"source": "sport-fm",
-"source_name": "Sport FM",
-"official": false,
-"published": "2026-11-26T12:04+00:00",
-"sport": "basket",
-"snippet": "Ο Εργκίν Αταμάν μίλησε για την εμπειρία του στον Παναθηναϊκό, την αποχώρησή του από τους «πράσινους» και την κούραση από τα συνεχή ντέρμπι με τον Ολυμπιακό.",
-"also": [],
-"id": "acd2a02170be"
 }
 ]
 }
