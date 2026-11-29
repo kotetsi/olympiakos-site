@@ -1,7 +1,31 @@
 {
-"generated_at": "2026-11-29T15:09:51+00:00",
+"generated_at": "2026-11-29T15:24:58+00:00",
 "count": 400,
 "items": [
+{
+"title": "Super League 2: Λευκή ισοπαλία στην Καρδίτσα, θρακιώτικο διπλό στην Καλαμαριά, νίκη «χρυσάφι» για τον «Ιστορικό»",
+"url": "https://www.novasports.gr/sport/podosfairo/event/super-league-2/article/15259374/super-league-2-leyki-isopalia-stin-karditsa-thrakiotiko-diplo-stin-kalamaria-niki-xrysafi-gia-ton-istoriko/",
+"source": "novasports",
+"source_name": "Novasports",
+"official": false,
+"published": "2026-11-29T15:14+00:00",
+"sport": "football",
+"snippet": "Σε ένα ποιοτικά κακό παιχνίδι, Αναγέννηση Καρδίτσας και Ολυμπιακός ‘Β, έμειναν στη «λευκή» ισοπαλία και με τελικό αποτέλεσμα το 0-0 δεν μπορεί καμία από τις…",
+"also": [],
+"id": "cf23f9e2ec65"
+},
+{
+"title": "Παναθηναϊκός: «Τέλος η ανοχή μας στον Ολυμπιακό!»",
+"url": "https://sportime.gr/basket/panathinaikos-telos-i-anochi-mas-ston-olimpiako?utm_source=rss&utm_medium=feed&utm_campaign=feed_all",
+"source": "sportime",
+"source_name": "Sportime",
+"official": false,
+"published": "2026-11-29T15:07+00:00",
+"sport": "basket",
+"snippet": "Ο Παναθηναϊκός απαντά στον Ολυμπιακό για τις οκτώ καταγγελίες και εξαπολύει επίθεση στον Γιώργο Μπαρτζώκα. «Τέλος η ανοχή μας», τονίζει η ΚΑΕ Παναθηναϊκός.",
+"also": [],
+"id": "6c123b70bf1f"
+},
 {
 "title": "Super League: Παναθηναϊκός φαβορί, Ολυμπιακός στο κυνήγι - Πέφτουν οι πιθανότητες της ΑΕΚ και του ΠΑΟΚ",
 "url": "https://sportime.gr/podosfairo/super-league-panathinaikos-favori-olimpiakos-sto-kinigi-peftoun-i-pithanotites-tis-aek-ke-tou-paok?utm_source=rss&utm_medium=feed&utm_campaign=feed_all",
@@ -5070,30 +5094,6 @@
 "snippet": "Ο Εργκίν Αταμάν μίλησε για την εμπειρία του στον Παναθηναϊκό, την αποχώρησή του από τους «πράσινους» και την κούραση από τα συνεχή ντέρμπι με τον Ολυμπιακό.",
 "also": [],
 "id": "acd2a02170be"
-},
-{
-"title": "Φορτούνης: «Ανατριχιαστικό, από τις στιγμές που θα μείνουν για πάντα μέσα μου»",
-"url": "https://sportday.gr/podosfairo/366584_fortounis-anatrichiastiko-apo-tis-stigmes-pou-tha-meinoun-gia-panta-mesa-mou.html",
-"source": "sportday",
-"source_name": "Sportday",
-"official": false,
-"published": "2026-11-26T11:59+00:00",
-"sport": "football",
-"snippet": "Μια συνέντευξη του Κώστα Φορτούνη φιλοξενεί το πρόγραμμα της αναμέτρησης του Ολυμπιακού με τη Μίλαν, με τον αρχηγό των «ερυθρόλευκων» να γυρίζει πίσω στην…",
-"also": [],
-"id": "e19305a77b89"
-},
-{
-"title": "Ολυμπιακός - Μίλαν: Τα λόγια του Φορτούνη για το ματς και η... ανάμνηση του 2018",
-"url": "https://www.gazzetta.gr/football/europa-league/2589923/olympiakos-milan-ta-logia-toy-fortoyni-gia-mats-kai-i-anamnisi-toy",
-"source": "gazzetta",
-"source_name": "Gazzetta",
-"official": false,
-"published": "2026-11-26T11:56+00:00",
-"sport": "football",
-"snippet": "Όλα όσα δήλωσε ο Κώστας Φορτούνης στο επίσημο Μatchday Programme για τον αγώνα του Ολυμπιακού με τη Μίλαν (26/11, 19:45).",
-"also": [],
-"id": "22e30dd6e744"
 }
 ]
 }
