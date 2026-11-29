@@ -1,7 +1,19 @@
 {
-"generated_at": "2026-11-29T21:28:08+00:00",
+"generated_at": "2026-11-29T21:43:17+00:00",
 "count": 400,
 "items": [
+{
+"title": "Αυτοί φεύγουν από τον Ολυμπιακό τον Ιανουάριο",
+"url": "https://www.sdna.gr/podosfairo/1491758_aytoi-feygoyn-apo-ton-olympiako-ton-ianoyario",
+"source": "sdna",
+"source_name": "SDNA",
+"official": false,
+"published": "2026-11-29T21:40+00:00",
+"sport": "football",
+"snippet": "Ο Ολυμπιακός θα επιχειρήσει να βάλει τα πράγματα στη θέση τους τον Ιανουάριο.",
+"also": [],
+"id": "4a304a6fdf32"
+},
 {
 "title": "Βαθμολογία Stoiximan Super League: Απαράλλαχτη η κατάσταση για Παναθηναϊκό, Ολυμπιακό και ΑΕΚ, έμεινε πίσω ο ΠΑΟΚ",
 "url": "http://www.sport-fm.gr/article/5164375",
@@ -5106,18 +5118,6 @@
 "snippet": "Δεν προχωρά η επιστροφή του Σακίλ ΜακΚίσικ στον Ολυμπιακό, με τον Αμερικανό να παραμένει στην Τουρκ Τέλεκομ και τους Πειραιώτες να αναζητούν άλλες λύσεις.",
 "also": [],
 "id": "7722ba697452"
-},
-{
-"title": "Από κεφαλιά του Πιρόλα το 1-0 για τον Ολυμπιακό! (vid)",
-"url": "https://www.sdna.gr/podosfairo/1490727_apo-kefalia-toy-pirola-1-0-gia-ton-olympiako-vid",
-"source": "sdna",
-"source_name": "SDNA",
-"official": false,
-"published": "2026-11-26T18:17+00:00",
-"sport": "football",
-"snippet": "Από εκτέλεση κόρνερ του Γκουστάβο Σα, ο Ιταλός αμυντικός πήδηξε ψηλότερα από όλους και με δυνατή κεφαλιά από το ύψος της μικρής περιοχής ανοίγει το...",
-"also": [],
-"id": "928379b25b02"
 }
 ]
 }
