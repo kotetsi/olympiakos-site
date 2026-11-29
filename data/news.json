@@ -1,7 +1,19 @@
 {
-"generated_at": "2026-11-29T12:53:43+00:00",
+"generated_at": "2026-11-29T13:08:51+00:00",
 "count": 400,
 "items": [
+{
+"title": "Ολυμπιακός: «Εμμονή που δεν κρύβεται»",
+"url": "https://www.novasports.gr/sport/mpasket/event/basket-league/article/15259285/olympiakos-emmoni-pou-den-kryvetai/",
+"source": "novasports",
+"source_name": "Novasports",
+"official": false,
+"published": "2026-11-29T12:55+00:00",
+"sport": "basket",
+"snippet": "Οι «ερυθρόλευκοι» κάνουν λόγω για εμμονή της διοίκησης του «τριφυλλιού», καθώς έχουν κατατεθεί ήδη οκτώ καταγγελίες από την πλευρά του «αιωνίου» αντιπάλου. Η…",
+"also": [],
+"id": "7426f2e2e572"
+},
 {
 "title": "ΚΑΕ Ολυμπιακός για ΚΑΕ Παναθηναϊκός: «Στις οκτώ οι καταγγελίες για Μπαρτζώκα, επιβεβαίωση εμμονής»",
 "url": "https://www.ertsports.gr/omades/olympiakos/kae-olympiakos-gia-kae-panathinaikos-stis-okto-oi-kataggelies-gia-mpartzoka-epivevaiosi-emmonis/",
@@ -69,6 +81,18 @@
 "snippet": "Καυστική ανακοίνωση του Ολυμπιακού κατά του Παναθηναϊκού για τις συνεχείς καταγγελίες σε βάρος του Γιώργου Μπαρτζώκα. The post Ολυμπιακός: “Η εμμονή…",
 "also": [],
 "id": "6572bc40f73d"
+},
+{
+"title": "Ολυμπιακός: «Οκτώ καταγγελίες Παναθηναϊκού κατά ΚΑΕ και Μπαρτζώκα φέτος-Εμμονή που δεν κρύβεται»",
+"url": "http://www.sport-fm.gr/article/5164280",
+"source": "sport-fm",
+"source_name": "Sport FM",
+"official": false,
+"published": "2026-11-29T12:38+00:00",
+"sport": "general",
+"snippet": "Η ΚΑΕ Ολυμπιακός χαρακτηρίζει ως εμμονή τις καταγγελίες της ΚΑΕ Παναθηναϊκός εναντίον της ίδιας αλλά και του Γιώργου Μπαρτζώκα.",
+"also": [],
+"id": "ce519fc3cb17"
 },
 {
 "title": "Ολυμπιακός: «Οκτώ καταγγελίες από τον Παναθηναϊκό – Εμμονή που δεν κρύβεται»",
@@ -5070,30 +5094,6 @@
 "snippet": "Ο Σακίλ ΜακΚίσικ βρίσκεται πολύ κοντά στην επιστροφή του στον Ολυμπιακό. Οι πληροφορίες δείχνουν πως ο Αμερικανός γκαρντ-φόργουορντ έχει συμφωνήσει ...",
 "also": [],
 "id": "7514e29e72dd"
-},
-{
-"title": "Ολυμπιακός – Μίλαν: Η UEFA έχει αποκαλύψει την παγίδα που έστησε ο Αμορίμ στον Ιμανόλ",
-"url": "https://sportime.gr/olimpiakos/olimpiakos-milan-i-uefa-echi-apokalipsi-tin-pagida-pou-estise-o-amorim-ston-imanol?utm_source=rss&utm_medium=feed&utm_campaign=feed_all",
-"source": "sportime",
-"source_name": "Sportime",
-"official": false,
-"published": "2026-11-26T10:12+00:00",
-"sport": "general",
-"snippet": "Η επίσημη τεχνική έκθεση της UEFA αποκαλύπτει πώς είχε αντιμετωπίσει ο Αμορίμ τον Ιμανόλ και τι πρέπει να προσέξει απόψε ο Ολυμπιακός απέναντι στη Μίλαν.",
-"also": [],
-"id": "7654fcacf31f"
-},
-{
-"title": "Ολυμπιακός: Ξεκίνησε η διάθεση των εισιτηρίων για το ντέρμπι με τον Παναθηναϊκό στο Κύπελλο",
-"url": "https://www.gazzetta.gr/football/kypello-elladas/2589899/olympiakos-xekinise-i-diathesi-ton-eisitirion-gia-ntermpi-me-ton",
-"source": "gazzetta",
-"source_name": "Gazzetta",
-"official": false,
-"published": "2026-11-26T10:09+00:00",
-"sport": "football",
-"snippet": "Στη διάθεση του κόσμου του Ολυμπιακού τέθηκαν σήμερα τα εισιτήρια για το ματς με τον Παναθηναϊκό για το Κύπελλο Ελλάδος.",
-"also": [],
-"id": "286f581eebe0"
 }
 ]
 }
