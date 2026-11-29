@@ -1,7 +1,19 @@
 {
-"generated_at": "2026-11-29T11:53:12+00:00",
+"generated_at": "2026-11-29T12:08:19+00:00",
 "count": 400,
 "items": [
+{
+"title": "Ολυμπιακός: Τα επτά «κλειδιά» για την άλωση του «Κλ. Βικελίδης»",
+"url": "https://www.gazzetta.gr/football/superleague/2590716/olympiakos-ta-epta-kleidia-gia-tin-alosi-toy-kl-bikelidis",
+"source": "gazzetta",
+"source_name": "Gazzetta",
+"official": false,
+"published": "2026-11-29T11:56+00:00",
+"sport": "football",
+"snippet": "Ο Αλέξης Βιρβίλης μεταφέρει στο blog του στο gazzetta.gr ορισμένα πράγματα που έχουν συζητηθεί ήδη στο ερυθρόλευκο «στρατηγείο» για την αναμέτρηση του…",
+"also": [],
+"id": "20b6e42eb5d8"
+},
 {
 "title": "Ολυμπιακός: Πέθανε ο πατέρας του Ιμανόλ",
 "url": "https://sportday.gr/podosfairo/366894_olympiakos-pethane-o-pateras-tou-imanol.html",
@@ -13,6 +25,18 @@
 "snippet": "Πένθος για τον Βάσκο προπονητή του Ολυμπιακού, ο οποίος θα βρίσκεται κανονικά στον πάγκο των ερυθρόλευκων στο ματς με τον Άρη",
 "also": [],
 "id": "3fccc8f2f420"
+},
+{
+"title": "Άρης - Ολυμπιακός: Βροχή και 4 βαθμοί στη σέντρα!",
+"url": "https://sportime.gr/podosfairo/aris-olimpiakos-vrochi-ke-4-vathmi-sti-sentra?utm_source=rss&utm_medium=feed&utm_campaign=feed_all",
+"source": "sportime",
+"source_name": "Sportime",
+"official": false,
+"published": "2026-11-29T11:49+00:00",
+"sport": "football",
+"snippet": "Άρης - Ολυμπιακός με βροχή και μόλις 4 βαθμούς στη Θεσσαλονίκη. Η αναλυτική πρόγνωση για τη σέντρα στις 19:00 και η προειδοποίηση για ισχυρούς ανέμους.",
+"also": [],
+"id": "585a8001cca4"
 },
 {
 "title": "Ολυμπιακός: Ο Χάτσισον φέρνει 50 εκατ. στον Μαρινάκη αν και τον... πλήγωσε στο Καραϊσκάκης",
@@ -5062,38 +5086,6 @@
 "snippet": "Οι απουσίες, οι επιλογές στην ενδεκάδα και η ανάγκη για διαχείριση του ρόστερ ενόψει και του ντέρμπι με τον Άρη. Τι ανέφερε ο Μπάμπης Παπάζογλου στην ΕΡΑ ΣΠΟΡ…",
 "also": [],
 "id": "a052b1def7cc"
-},
-{
-"title": "ELABET: Απίστευτη απόδοση στα γκολ του Ολυμπιακού με την Μίλαν!",
-"url": "https://www.sdna.gr/stoihima/1490601_elabet-apisteyti-apodosi-sta-gkol-toy-olympiakoy-me-tin-milan",
-"source": "sdna",
-"source_name": "SDNA",
-"official": false,
-"published": "2026-11-26T09:17+00:00",
-"sport": "football",
-"snippet": "Αυτό το",
-"also": [
-{
-"source": "gazzetta",
-"source_name": "Gazzetta",
-"url": "https://www.gazzetta.gr/football/europa-league/2589889/apisteyti-apodosi-sta-gkol-toy-olympiakoy-me-tin-milan",
-"title": "ΑΠΙΣΤΕΥΤΗ απόδοση στα γκολ του Ολυμπιακού με την Μίλαν!",
-"published": "2026-11-26T09:33+00:00"
-}
-],
-"id": "e13d28f49a0c"
-},
-{
-"title": "Ολυμπιακός: Το σενάριο της επιστροφής ΜακΚίσικ παίρνει σάρκα και οστά",
-"url": "https://sportday.gr/basket/366565_olympiakos-to-senario-tis-epistrofis-makkisik-pairnei-sarka-kai-osta.html",
-"source": "sportday",
-"source_name": "Sportday",
-"official": false,
-"published": "2026-11-26T09:04+00:00",
-"sport": "basket",
-"snippet": "Ο Αμερικανός είναι μια ανάσα από την επιστροφή του στον Ολυμπιακό, καθώς ήρθε σε προφορική συμφωνία με τους πρωταθλητές Ευρώπης και μένει να κλείσει η συμφωνία…",
-"also": [],
-"id": "5377c1afc7e8"
 }
 ]
 }
