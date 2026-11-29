@@ -1,7 +1,31 @@
 {
-"generated_at": "2026-11-29T21:43:17+00:00",
+"generated_at": "2026-11-29T21:58:22+00:00",
 "count": 400,
 "items": [
+{
+"title": "FMD: «Ξεκάθαρο φαβορί για το πρωτάθλημα ο Παναθηναϊκός - Πιο πίσω Ολυμπιακός και ΑΕΚ!»",
+"url": "https://www.sdna.gr/podosfairo/1491789_fmd-xekatharo-fabori-gia-protathlima-o-panathinaikos-pio-piso-olympiakos-kai-aek",
+"source": "sdna",
+"source_name": "SDNA",
+"official": false,
+"published": "2026-11-29T21:54+00:00",
+"sport": "football",
+"snippet": "Το Football Meets Data έβγαλε τις πιθανότητες για την κατάκτηση του πρωταθλήματος και ο Παναθηναϊκός είναι αυτή τη στιγμή το απόλυτο φαβορί.",
+"also": [],
+"id": "52483d017c4b"
+},
+{
+"title": "Δεν χαρίστηκε σε Μάριους ο Αλγουαθίλ - Δίδυμο Τσιμίκας-Αθανασίου στον Ολυμπιακό",
+"url": "https://www.sdna.gr/podosfairo/1491785_den-haristike-se-marioys-o-algoyathil-didymo-tsimikas-athanasioy-ston-olympiako",
+"source": "sdna",
+"source_name": "SDNA",
+"official": false,
+"published": "2026-11-29T21:47+00:00",
+"sport": "football",
+"snippet": "Πώς ο Ολυμπιακός πέρασε από τον Άρη, η θέση που ταιριάζει στον Ζότα Σίλβα, η ωριμότητα του Κώστα Φορτούνη και το μήνυμα σε Γιάρεμτσουκ.",
+"also": [],
+"id": "a684a3a419b4"
+},
 {
 "title": "Αυτοί φεύγουν από τον Ολυμπιακό τον Ιανουάριο",
 "url": "https://www.sdna.gr/podosfairo/1491758_aytoi-feygoyn-apo-ton-olympiako-ton-ianoyario",
@@ -5094,30 +5118,6 @@
 "snippet": "Η Μίλαν αγγίζει την ισοφάριση, όμως ο Ιταλός αμυντικός των ερυθρόλευκων με εντυπωσιακό τρόπο γλιτώνει την ισοφάριση, διώχνοντας την μπάλα λίγο πριν...",
 "also": [],
 "id": "2ea4c4d17f78"
-},
-{
-"title": "Ολυμπιακός - Μίλαν: Το γκολ του Πιρόλα για το 1-0",
-"url": "https://www.gazzetta.gr/football/europa-league/2590069/olympiakos-milan-gkol-toy-pirola-gia-1-0",
-"source": "gazzetta",
-"source_name": "Gazzetta",
-"official": false,
-"published": "2026-11-26T18:27+00:00",
-"sport": "football",
-"snippet": "Στο 31' ο Λορέντσο Πιρόλα σήκωσε στο πόδι το «Γ. Καραϊσκάκης» κάνοντας το 1-0 για τον Ολυμπιακό απέναντι στη Μίλαν. Τέρμα που χρεώθηκε στη συνέχεια ως αυτογκόλ…",
-"also": [],
-"id": "39bd93ee4d17"
-},
-{
-"title": "Ολυμπιακός: Ανατροπή με ΜακΚίσικ – Δεν επιστρέφει ο Αμερικανός!",
-"url": "https://sportime.gr/basket/olimpiakos-anatropi-me-makkisik-den-epistrefi-o-amerikanos?utm_source=rss&utm_medium=feed&utm_campaign=feed_all",
-"source": "sportime",
-"source_name": "Sportime",
-"official": false,
-"published": "2026-11-26T18:18+00:00",
-"sport": "basket",
-"snippet": "Δεν προχωρά η επιστροφή του Σακίλ ΜακΚίσικ στον Ολυμπιακό, με τον Αμερικανό να παραμένει στην Τουρκ Τέλεκομ και τους Πειραιώτες να αναζητούν άλλες λύσεις.",
-"also": [],
-"id": "7722ba697452"
 }
 ]
 }
