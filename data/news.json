@@ -1,7 +1,31 @@
 {
-"generated_at": "2026-11-29T17:10:55+00:00",
+"generated_at": "2026-11-29T17:26:02+00:00",
 "count": 400,
 "items": [
+{
+"title": "«Χτύπησε» στο τέλος των ημιχρόνων",
+"url": "https://www.olympiacos.org/2026/11/29/xtypise-sto-telos-ton-imixronon/",
+"source": "olympiacos-org",
+"source_name": "Olympiacos.org",
+"official": true,
+"published": "2026-11-29T17:14+00:00",
+"sport": "football",
+"snippet": "Ο Ολυμπιακός Κ17 νίκησε τον Άρη στο Ρέντη με 2-0, για τη Super League Κ17.",
+"also": [],
+"id": "eff91e3ec87f"
+},
+{
+"title": "Super League βαθμολογία: Ξέφυγε ο Παναθηναϊκός, στο -7 ο Ολυμπιακός",
+"url": "https://sportime.gr/podosfairo/super-league-vathmologia-xefige-o-panathinaikos-sto-7-o-olimpiakos?utm_source=rss&utm_medium=feed&utm_campaign=feed_all",
+"source": "sportime",
+"source_name": "Sportime",
+"official": false,
+"published": "2026-11-29T17:07+00:00",
+"sport": "football",
+"snippet": "Ο Παναθηναϊκός νίκησε 4-0 τον Ατρόμητο και έφτασε τους 33 βαθμούς. Ο Ολυμπιακός ακολουθεί με 26 και έναν αγώνα λιγότερο στη Super League.",
+"also": [],
+"id": "2017383003dd"
+},
 {
 "title": "Ολυμπιακός: Για ποια μεταγραφή του Ναντίρ Ιφί μιλάμε;",
 "url": "https://sportime.gr/podosfairo/olimpiakos-gia-pia-metagrafi-tou-nantir-ifi-milame?utm_source=rss&utm_medium=feed&utm_campaign=feed_all",
@@ -5101,45 +5125,6 @@
 "snippet": "Ο Δημήτρης Ιτούδης στην αναμέτρηση του Ολυμπιακού κόντρα στη Χάποελ Τελ Αβίβ έγινε έξαλλος με τους παίκτες του σε time -out, λίγο πριν το φινάλε του πρώτου…",
 "also": [],
 "id": "ed1f0addb678"
-},
-{
-"title": "Άρης: Στο ντέρμπι με τον Ολυμπιακό και ο Αβραάμ Γκραντ",
-"url": "https://www.sdna.gr/podosfairo/1490708_aris-sto-ntermpi-me-ton-olympiako-kai-o-abraam-gkrant",
-"source": "sdna",
-"source_name": "SDNA",
-"official": false,
-"published": "2026-11-26T15:56+00:00",
-"sport": "football",
-"snippet": "Ο Αβραάμ Γκραντ θα είναι παρών στο παιχνίδι του Άρη με τον Ολυμπιακό, την ερχόμενη Κυριακή, στο Κλ. Βικελίδης",
-"also": [
-{
-"source": "gazzetta",
-"source_name": "Gazzetta",
-"url": "https://www.gazzetta.gr/football/superleague/2590052/aris-sti-thessaloniki-o-gkrant-gia-ntermpi-me-ton-olympiako",
-"title": "Άρης: Στη Θεσσαλονίκη ο Γκραντ για το ντέρμπι με τον Ολυμπιακό",
-"published": "2026-11-26T18:30+00:00"
-},
-{
-"source": "novasports",
-"source_name": "Novasports",
-"url": "https://www.novasports.gr/sport/podosfairo/event/super-league-1/article/15254109/aris-parousia-gkrant-to-ntermpi-me-olympiako/",
-"title": "Άρης: Παρουσία Γκραντ το ντέρμπι με Ολυμπιακό",
-"published": "2026-11-26T18:40+00:00"
-}
-],
-"id": "c0f40583b165"
-},
-{
-"title": "Η τρελή βραδιά στη SUNEL Arena και η αποθέωση σε Τζόσεφ-Φουρνιέ: Η παρακάμερα του Ολυμπιακού",
-"url": "http://www.sport-fm.gr/article/5163672",
-"source": "sport-fm",
-"source_name": "Sport FM",
-"official": false,
-"published": "2026-11-26T15:49+00:00",
-"sport": "general",
-"snippet": "Δείτε την παρακάμερα του Ολυμπιακού με τα όσα συνέβησαν εντός και εκτός παρκέ στην σπουδαία και μεγάλη χθεσινή εντός έδρας νίκη επί της Χάποελ Τελ Αβίβ.",
-"also": [],
-"id": "06e882df0e96"
 }
 ]
 }
