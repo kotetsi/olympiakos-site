@@ -1,7 +1,79 @@
 {
-"generated_at": "2026-11-29T16:10:26+00:00",
+"generated_at": "2026-11-29T16:25:35+00:00",
 "count": 400,
 "items": [
+{
+"title": "Η ενδεκάδα του Ολυμπιακού για την αναμέτρηση με τον Άρη",
+"url": "https://www.ertsports.gr/super-league/i-endekada-tou-olympiakou-gia-tin-anametrisi-me-ton-ari/",
+"source": "ertsports",
+"source_name": "ERT Sports",
+"official": false,
+"published": "2026-11-29T16:16+00:00",
+"sport": "football",
+"snippet": "Κανονικά στην 11άδα του Ολυμπιακού ξεκινά ο Παναγιώτης Ρέτσος για το ματς του Ολυμπιακού ενάντια στον Άρη, καθώς πριν λίγο ο Βάσκος τεχνικός, Ιμανόλ Αλγουαθίλ…",
+"also": [],
+"id": "1e4418aa7908"
+},
+{
+"title": "Ολυμπιακός: Η 11άδα του Αλγκουαθίλ με Άρη – Ο σχηματισμός",
+"url": "https://www.novasports.gr/sport/podosfairo/event/super-league-1/article/15259579/olympiakos-i-11ada-tou-algkouathil-me-ari-o-sximatismos/",
+"source": "novasports",
+"source_name": "Novasports",
+"official": false,
+"published": "2026-11-29T16:12+00:00",
+"sport": "football",
+"snippet": "Ο Ολυμπιακός παρατάσσεται απέναντι στον Άρη με σύστημα 4-2-3-1, με τον Ιμανόλ Αλγκουαθίλ να αλλάζει το 3-4-3 με το οποίο αγωνίστηκε απέναντι στη Μίλαν. Στην…",
+"also": [],
+"id": "ae8e6dec3443"
+},
+{
+"title": "Η ενδεκάδα του Άρη για το ματς με τον Ολυμπιακό",
+"url": "https://www.ertsports.gr/super-league/i-endekada-tou-ari-gia-to-mats-me-ton-olympiako/",
+"source": "ertsports",
+"source_name": "ERT Sports",
+"official": false,
+"published": "2026-11-29T16:12+00:00",
+"sport": "football",
+"snippet": "Ο Μιχάλης Γρηγορίου έκανε γνωστή την σύνθεση της ενδεκάδας του για το ματς με τον Ολυμπιακό, έχοντας στην κορυφή Κουαμέ και Καντεβέρε. The post Η ενδεκάδα του…",
+"also": [],
+"id": "512d32220a8d"
+},
+{
+"title": "Ολυμπιακός: Η ενδεκάδα του Ιμανόλ Αλγουαθίλ με τον Άρη",
+"url": "https://sportime.gr/podosfairo/olimpiakos-i-endekada-tou-imanol-algouathil-me-ton-ari?utm_source=rss&utm_medium=feed&utm_campaign=feed_all",
+"source": "sportime",
+"source_name": "Sportime",
+"official": false,
+"published": "2026-11-29T16:11+00:00",
+"sport": "football",
+"snippet": "Ο Ολυμπιακός αντιμετωπίζει τον Άρη στο Κλεάνθης Βικελίδης. Η αρχική ενδεκάδα που επέλεξε ο Ιμανόλ Αλγουαθίλ για τη 12η αγωνιστική της Super League.",
+"also": [],
+"id": "abe5c0e18e32"
+},
+{
+"title": "Ολυμπιακός: Οι 11 του Αλγκουαθίλ για το ματς τον Άρη",
+"url": "https://www.gazzetta.gr/football/superleague/2590826/olympiakos-oi-11-toy-algkoyathil-gia-mats-ton-ari",
+"source": "gazzetta",
+"source_name": "Gazzetta",
+"official": false,
+"published": "2026-11-29T16:10+00:00",
+"sport": "football",
+"snippet": "Ο Βάσκος τεχνικός, Ιμανόλ Αλγκουαθίλ, πήρε τις αποφάσεις του για τον καταρτισμό της βασικής 11άδας του Ολυμπιακού με αντίπαλο τον Άρη.",
+"also": [],
+"id": "c2450bd6274a"
+},
+{
+"title": "Ολυμπιακός: Αυτή είναι η ενδεκάδα που επέλεξε ο Ιμανόλ για τον αγώνα με τον Αρη",
+"url": "https://sportday.gr/podosfairo/366923_olympiakos-afti-einai-i-endekada-pou-epelekse-o-imanol-gia-ton-agona-me-ton-ari.html",
+"source": "sportday",
+"source_name": "Sportday",
+"official": false,
+"published": "2026-11-29T16:10+00:00",
+"sport": "football",
+"snippet": "Δείτε τις επιλογές του Βάσκου προπονητή για την αποψινή αναμέτρηση στο «Κλεάνθης Βικελίδης» (19:00).",
+"also": [],
+"id": "d5989f98cb22"
+},
 {
 "title": "Άρης: Η ενδεκάδα του Γρηγορίου για Ολυμπιακό",
 "url": "https://www.novasports.gr/sport/podosfairo/event/super-league-1/article/15259577/aris-i-endekada-tou-grigoriou-gia-olympiako/",
@@ -10,9 +82,29 @@
 "official": false,
 "published": "2026-11-29T16:07+00:00",
 "sport": "football",
-"snippet": "Άρης (Γρηγορίου): Βέλιο, Ρίτσαρντς, Φαμπιάνο, Σούταλο, Φαντιγκά, Χόνγκλα, Γένσεν, Γιαννιώτας, Γκαρέ, Κουαμέ, Καντεβέρε.",
+"snippet": "Ο Άρης υποδέχεται τον Ολυμπιακό στο «Novibet Stadium Κλεάνθης Βικελίδης», με τον Μιχάλη Γρηγορίου να καταλήγει στους έντεκα ποδοσφαιριστές που θα ξεκινήσουν…",
 "also": [],
 "id": "4f625f2480f7"
+},
+{
+"title": "Με Ρέτσο η ενδεκάδα του Ολυμπιακού κόντρα στον Άρη!",
+"url": "http://www.sport-fm.gr/article/5164308",
+"source": "sport-fm",
+"source_name": "Sport FM",
+"official": false,
+"published": "2026-11-29T16:07+00:00",
+"sport": "general",
+"snippet": "Οι επιλογές του Ιμανόλ Αλγουαθίλ στην εκτός έδρας δοκιμασία του Ολυμπιακού με τον Άρη.",
+"also": [
+{
+"source": "sdna",
+"source_name": "SDNA",
+"url": "https://www.sdna.gr/podosfairo/1491681_me-retso-i-11ada-toy-olympiakoy-kontra-ston-ari",
+"title": "Με Ρέτσο η 11άδα του Ολυμπιακού κόντρα στον Άρη",
+"published": "2026-11-29T16:10+00:00"
+}
+],
+"id": "d5925d241f67"
 },
 {
 "title": "Αρης-Ολυμπιακός: Οι εκλεκτοί του Γρηγορίου",
@@ -85,6 +177,13 @@
 "url": "https://sportime.gr/basket/olimpiakos-10-chronia-ektos-gipedon-o-dimitris-giannakopoulos?utm_source=rss&utm_medium=feed&utm_campaign=feed_all",
 "title": "Ολυμπιακός: «10 χρόνια εκτός γηπέδων ο Δημήτρης Γιαννακόπουλος»",
 "published": "2026-11-29T15:50+00:00"
+},
+{
+"source": "sportday",
+"source_name": "Sportday",
+"url": "https://sportday.gr/basket/366921_kae-olympiakos-10-chronia-ektos-o-dimitris-giannakopoulos.html",
+"title": "ΚΑΕ Ολυμπιακός: «10 χρόνια εκτός ο Δημήτρης Γιαννακόπουλος»",
+"published": "2026-11-29T16:16+00:00"
 }
 ],
 "id": "838814d3909b"
@@ -5025,90 +5124,6 @@
 "snippet": "Ο Σακίλ ΜακΚίσικ θα παραμείνει παίκτης της Τουρκ Τέλεκομ, με τον Ολυμπιακό να στρέφεται σε άλλες λύσεις για την περιφέρειά του. The post ΜακΚίσικ: Μένει στην…",
 "also": [],
 "id": "b9bcf9b5c47e"
-},
-{
-"title": "Ολυμπιακός – Μίλαν: Ιστορικές συναντήσεις και κοινές ποδοσφαιρικές διαδρομές(vid,pic)",
-"url": "https://www.sdna.gr/podosfairo/1490695_olympiakos-milan-istorikes-synantiseis-kai-koines-podosfairikes-diadromesvidpic",
-"source": "sdna",
-"source_name": "SDNA",
-"official": false,
-"published": "2026-11-26T14:54+00:00",
-"sport": "football",
-"snippet": "Από το ιστορικό 2-2 του 1959 και τη μεγάλη πρόκριση του 2018 μέχρι τον θρίαμβο στο Youth League το 2024, η Μίλαν αποτελεί αναπόσπαστο κομμάτι της...",
-"also": [],
-"id": "43ce6efbe3c8"
-},
-{
-"title": "Έτοιμος να επαναλάβει το 2018 ο Ολυμπιακός!",
-"url": "https://www.gazzetta.gr/football/2589960/etoimos-na-epanalabei-2018-o-olympiakos",
-"source": "gazzetta",
-"source_name": "Gazzetta",
-"official": false,
-"published": "2026-11-26T14:48+00:00",
-"sport": "football",
-"snippet": "Ο Ολυμπιακός υποδέχεται τη Μίλαν στο «Γεώργιος Καραϊσκάκης» για την 5η αγωνιστική της League Phase του Europa League, θέλοντας να δώσει συνέχεια στην αήττητη…",
-"also": [],
-"id": "4618fef2d86d"
-},
-{
-"title": "Ολυμπιακός: Ο Βεζένκοφ δεν ξεχνά τι του έκανε ο Μίτσιτς",
-"url": "https://sportime.gr/olimpiakos/olimpiakos-o-vezenkof-den-xechna-ti-tou-ekane-o-mitsits?utm_source=rss&utm_medium=feed&utm_campaign=feed_all",
-"source": "sportime",
-"source_name": "Sportime",
-"official": false,
-"published": "2026-11-26T14:26+00:00",
-"sport": "basket",
-"snippet": "Ο Σάσα Βεζένκοφ συνάντησε ξανά τον Βασίλιε Μίτσιτς, τον άνθρωπο που με ένα τρίποντο στέρησε από τον Ολυμπιακό την πρόκριση στον τελικό της EuroLeague το 2022.",
-"also": [],
-"id": "70da886bd7c5"
-},
-{
-"title": "Παναθηναϊκός & Ολυμπιακός: Οι “Αιώνιοι” παίζουν άμυνα με αποδείξεις!",
-"url": "https://www.eurohoops.net/el/euroleague-el-2/2040096/panathinaikos-olimpiakos-i-eonii-pezoun-amina-me-apodixis/",
-"source": "eurohoops",
-"source_name": "Eurohoops",
-"official": false,
-"published": "2026-11-26T14:25+00:00",
-"sport": "basket",
-"snippet": "Η άμυνα δεν αποτελεί πρόβλημα για τον Παναθηναϊκό και τον Ολυμπιακό. Αυτό μαρτυρούν οι αριθμοί. The post Παναθηναϊκός & Ολυμπιακός: Οι “Αιώνιοι” παίζουν άμυνα…",
-"also": [],
-"id": "9596bf9dd725"
-},
-{
-"title": "Ολυμπιακός: Το 4-3-3 της Μίλαν και οι δεύτερες σκέψεις του Ιμανόλ",
-"url": "https://www.sdna.gr/podosfairo/1490677_olympiakos-4-3-3-tis-milan-kai-oi-deyteres-skepseis-toy-imanol",
-"source": "sdna",
-"source_name": "SDNA",
-"official": false,
-"published": "2026-11-26T14:22+00:00",
-"sport": "football",
-"snippet": "Η πιθανή αλλαγή συστήματος της Μίλαν επηρεάζει τις τελευταίες τακτικές σκέψεις του Ιμανόλ Αλγουαθίλ, με τον Γκονσάλες να έχει το προβάδισμα για την...",
-"also": [],
-"id": "17ae19faec3d"
-},
-{
-"title": "Παπαδογιάννης στο Gazz Floor by Novibet: «Με Τζόσεφ, Βεζένκοβ & Φουρνιέ εκτός, ο Ολυμπιακός είχε τον Μιλουτίνοφ μέσα και έμοιαζε να παίζει με τέσσερις παίκτες»",
-"url": "https://www.gazzetta.gr/basketball/euroleague/2589953/papadogiannis-sto-gazz-floor-novibet-me-tzosef-bezenkob-foyrnie-ektos",
-"source": "gazzetta",
-"source_name": "Gazzetta",
-"official": false,
-"published": "2026-11-26T14:18+00:00",
-"sport": "basket",
-"snippet": "Ο Νίκος Παπαδογιάννης τοποθετήθηκε στο Gazz Floor by Novibet για τη μεγάλη νίκη του Ολυμπιακού απέναντι στη Χάποελ Τελ Αβίβ.",
-"also": [],
-"id": "b7b0e9d1737d"
-},
-{
-"title": "Από το «τρέχουμε περισσότερο από όλους» στο «δεν περνάει κανείς»: Ο Ολυμπιακός άλλαξε πρόσωπο, αλλά όχι επίπεδο!",
-"url": "http://www.sport-fm.gr/article/5163651",
-"source": "sport-fm",
-"source_name": "Sport FM",
-"official": false,
-"published": "2026-11-26T14:15+00:00",
-"sport": "basket",
-"snippet": "Ο τραυματισμός του Ζαν Μοντέρο έφερε μια εντυπωσιακή αγωνιστική μεταμόρφωση στον Ολυμπιακό, που από ομάδα υψηλού ρυθμού εξελίχθηκε σε αμυντικό σημείο αναφοράς…",
-"also": [],
-"id": "a496b740a34f"
 }
 ]
 }
