@@ -1,7 +1,63 @@
 {
-"generated_at": "2026-11-29T16:40:41+00:00",
+"generated_at": "2026-11-29T16:55:48+00:00",
 "count": 400,
 "items": [
+{
+"title": "Ολυμπιακός: Νοκ άουτ ο Ρέτσος πριν τη σέντρα με τον Άρη!",
+"url": "https://www.novasports.gr/sport/podosfairo/event/super-league-1/article/15259824/olympiakos-nok-aout-o-retsos-prin-ti-sentra-me-ton-ari/",
+"source": "novasports",
+"source_name": "Novasports",
+"official": false,
+"published": "2026-11-29T16:49+00:00",
+"sport": "football",
+"snippet": "Πρόβλημα της τελευταίας στιγμής προέκυψε στον Ολυμπιακό λίγο πριν από την έναρξη της αναμέτρησης με τον Άρη για τη 12η αγωνιστική της Stoiximan Super League…",
+"also": [],
+"id": "0767c0fa089a"
+},
+{
+"title": "Ολυμπιακός: Πρόβλημα με Ρέτσο, ένιωσε ενοχλήσεις στο ζέσταμα - Μπήκε ο Σμαΐλοβιτς",
+"url": "https://www.sdna.gr/podosfairo/1491689_olympiakos-problima-me-retso-eniose-enohliseis-sto-zestama-mpike-o-smailobits",
+"source": "sdna",
+"source_name": "SDNA",
+"official": false,
+"published": "2026-11-29T16:46+00:00",
+"sport": "football",
+"snippet": "Πρόβλημα της τελευταίας στιγμής με τον Παναγιώτη Ρέτσο, με τον στόπερ του Ολυμπιακού να μένει τελικά εκτός 11άδας για το ματς κόντρα στον Άρη.",
+"also": [],
+"id": "923d7032fe7c"
+},
+{
+"title": "Ολυμπιακός: Ξαφνικό πρόβλημα με τον Παναγιώτη Ρέτσο",
+"url": "https://sportime.gr/podosfairo/olimpiakos-xafniko-provlima-me-ton-panagioti-retso?utm_source=rss&utm_medium=feed&utm_campaign=feed_all",
+"source": "sportime",
+"source_name": "Sportime",
+"official": false,
+"published": "2026-11-29T16:42+00:00",
+"sport": "football",
+"snippet": "Ο Παναγιώτης Ρέτσος ένιωσε ενοχλήσεις στην προθέρμανση πριν από το Άρης – Ολυμπιακός και έμεινε εκτός ενδεκάδας. Ο Ζινεντίν Σμαΐλοβιτς πήρε τη θέση του.",
+"also": [],
+"id": "090a0e2daee7"
+},
+{
+"title": "Live: Άρης - Ολυμπιακός",
+"url": "https://www.sdna.gr/podosfairo/1489815_live-aris-olympiakos",
+"source": "sdna",
+"source_name": "SDNA",
+"official": false,
+"published": "2026-11-29T16:40+00:00",
+"sport": "football",
+"snippet": "Ήταν μέχρι να... πάρει μπροστά: ο Λιβάι Γκαρσία σκόραρε και κόντρα στον Ατρόμητο, βρίσκοντας έτσι δίχτυα για δεύτερη συνεχόμενη αγωνιστική.",
+"also": [
+{
+"source": "ertsports",
+"source_name": "ERT Sports",
+"url": "https://www.ertsports.gr/super-league/live-aris-olympiakos-0-0-audio/",
+"title": "Live: Άρης – Ολυμπιακός 0-0 (audio)",
+"published": "2026-11-29T16:55+00:00"
+}
+],
+"id": "eb0471fe2907"
+},
 {
 "title": "Άρης: Η 11αδα απέναντι στον Ολυμπιακό και το 4-4-2",
 "url": "https://www.gazzetta.gr/football/superleague/2590844/aris-i-11ada-apenanti-ston-olympiako-kai-4-4-2",
@@ -87,6 +143,18 @@
 "id": "d5989f98cb22"
 },
 {
+"title": "Με Ρέτσο η 11άδα του Ολυμπιακού κόντρα στον Άρη",
+"url": "https://www.sdna.gr/podosfairo/1491681_me-retso-i-11ada-toy-olympiakoy-kontra-ston-ari",
+"source": "sdna",
+"source_name": "SDNA",
+"official": false,
+"published": "2026-11-29T16:10+00:00",
+"sport": "football",
+"snippet": "Κανονικά στην 11άδα του Ολυμπιακού ξεκινά ο Παναγιώτης Ρέτσος για το ματς του Ολυμπιακού ενάντια στον Άρη.",
+"also": [],
+"id": "a510ea6f0f42"
+},
+{
 "title": "Η ενδεκάδα του Άρη για το ματς με τον Ολυμπιακό",
 "url": "http://www.sport-fm.gr/article/5164306",
 "source": "sport-fm",
@@ -119,7 +187,7 @@
 "id": "4f625f2480f7"
 },
 {
-"title": "Με Ρέτσο η ενδεκάδα του Ολυμπιακού κόντρα στον Άρη!",
+"title": "Ολυμπιακός: Η ενδεκάδα κόντρα στον Άρη",
 "url": "http://www.sport-fm.gr/article/5164308",
 "source": "sport-fm",
 "source_name": "Sport FM",
@@ -127,15 +195,7 @@
 "published": "2026-11-29T16:07+00:00",
 "sport": "general",
 "snippet": "Οι επιλογές του Ιμανόλ Αλγουαθίλ στην εκτός έδρας δοκιμασία του Ολυμπιακού με τον Άρη.",
-"also": [
-{
-"source": "sdna",
-"source_name": "SDNA",
-"url": "https://www.sdna.gr/podosfairo/1491681_me-retso-i-11ada-toy-olympiakoy-kontra-ston-ari",
-"title": "Με Ρέτσο η 11άδα του Ολυμπιακού κόντρα στον Άρη",
-"published": "2026-11-29T16:10+00:00"
-}
-],
+"also": [],
 "id": "d5925d241f67"
 },
 {
@@ -5080,66 +5140,6 @@
 "snippet": "Παρά την αμοιβαία επιθυμία για εκ νέου συνεργασία, υπάρχουν δυσκολίες στην επανένωση Ολυμπιακού και ΜακΚίσικ.",
 "also": [],
 "id": "678d4174e645"
-},
-{
-"title": "Ολυμπιακός: Με την ερυθρόλευκη φανέλα απέναντι στη Μίλαν!",
-"url": "https://www.novasports.gr/sport/podosfairo/event/uefa-europa-league/article/15253693/olympiakos-me-tin-erythroleyki-fanela-apenanti-sti-milan/",
-"source": "novasports",
-"source_name": "Novasports",
-"official": false,
-"published": "2026-11-26T15:21+00:00",
-"sport": "football",
-"snippet": "Ευρωπαϊκή αναμέτρηση για τον Ολυμπιακό κόντρα στη Μίλαν (26/11, 19:45, MC Novasports.gr) για την 5η Αγωνιστική της League Phase του Europa League. Οι…",
-"also": [],
-"id": "55f3be57a804"
-},
-{
-"title": "Ολυμπιακός: Μεταγραφικό «μπαμ» με 20χρονο φορ που «σκάει» σύντομα στο λιμάνι",
-"url": "https://www.sdna.gr/monimes-stiles/paraskinia/1490634_olympiakos-metagrafiko-mpam-me-20hrono-poy-skaei-syntoma-sto",
-"source": "sdna",
-"source_name": "SDNA",
-"official": false,
-"published": "2026-11-26T15:15+00:00",
-"sport": "football",
-"snippet": "Ποιος είναι και τι παίζει με την περίπτωσή του.",
-"also": [],
-"id": "84ca2dd60610"
-},
-{
-"title": "Ολυμπιακός: Οι τρεις λόγοι που ο Πιρόλα θέλει τόσο πολύ το ματς με τη Μίλαν!",
-"url": "https://sportime.gr/podosfairo/olimpiakos-i-tris-logi-pou-o-pirola-theli-toso-poli-to-mats-me-ti-milan?utm_source=rss&utm_medium=feed&utm_campaign=feed_all",
-"source": "sportime",
-"source_name": "Sportime",
-"official": false,
-"published": "2026-11-26T15:13+00:00",
-"sport": "football",
-"snippet": "Ο Λορέντσο Πιρόλα έχει τρεις σημαντικούς λόγους να θέλει τη νίκη του Ολυμπιακού απέναντι στη Μίλαν, με το βλέμμα στην Ιταλία και την Εθνική ομάδα.",
-"also": [],
-"id": "ebc51a46bbbb"
-},
-{
-"title": "Με την παραδοσιακή ερυθρόλευκη φανέλα κόντρα στη Μίλαν ο Ολυμπιακός",
-"url": "http://www.sport-fm.gr/article/5163663",
-"source": "sport-fm",
-"source_name": "Sport FM",
-"official": false,
-"published": "2026-11-26T15:05+00:00",
-"sport": "football",
-"snippet": "Με την παραδοσιακή ερυθρόλευκη φανέλα θα αγωνιστεί απόψε το βράδυ ο Ολυμπιακός στο σπουδαίο εντός έδρας παιχνίδι με αντίπαλο τη Μίλαν για τη League Phase του…",
-"also": [],
-"id": "360b79bc590f"
-},
-{
-"title": "Ολυμπιακός-Μίλαν: Η άτυπη ρεβάνς του Αλγουαθίλ κόντρα στον Αμορίμ",
-"url": "https://www.metrosport.gr/olympiakos-milan-1334936",
-"source": "metrosport",
-"source_name": "Metrosport",
-"official": false,
-"published": "2026-11-26T15:05+00:00",
-"sport": "football",
-"snippet": "Ο Ολυμπιακός ετοιμάζεται για ένα μεγάλο παιχνίδι στο «Γεώργιος Καραϊσκάκης», καθώς υποδέχεται τη Μίλαν για την 5η αγωνιστική της League Phase του ...",
-"also": [],
-"id": "33cd7a6c41ae"
 }
 ]
 }
