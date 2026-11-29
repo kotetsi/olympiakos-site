@@ -1,7 +1,19 @@
 {
-"generated_at": "2026-11-29T06:50:39+00:00",
+"generated_at": "2026-11-29T07:05:47+00:00",
 "count": 400,
 "items": [
+{
+"title": "Ολυμπιακός: Τέσσερις παίκτες στο όριο καρτών ενόψει Άρη",
+"url": "http://www.sport-fm.gr/article/5164185",
+"source": "sport-fm",
+"source_name": "Sport FM",
+"official": false,
+"published": "2026-11-29T06:58+00:00",
+"sport": "football",
+"snippet": "Τέσσερις ποδοσφαιριστές του Ολυμπιακού βρίσκονται στο όριο καρτών πριν από την αναμέτρηση με τον Άρη στη Θεσσαλονίκη. Ποιοι κινδυνεύουν με τιμωρία και οι…",
+"also": [],
+"id": "68897e86ffc7"
+},
 {
 "title": "Super League 2: Επικίνδυνη έξοδος στη Σύρο για την ΑΕΛ, ψάχνουν “τρίποντο” από χρυσάφι ΑΣΑ και Ολυμπιακός Β’",
 "url": "https://www.ertsports.gr/podosfairo/super-league-2/super-league-2-epikindyni-eksodos-sti-syro-gia-tin-ael-psaxnoun-triponto-apo-xrysafi-asa-kai-olympiakos-v/",
@@ -95,7 +107,15 @@
 "published": "2026-11-29T05:34+00:00",
 "sport": "basket",
 "snippet": "Τα ματς για τη Super League και το κρίσιμο παιχνίδι της Ελλάδας με την Ισπανία για τα προκριματικά του Παγκόσμιου Κυπέλλου Μπάσκετ 2027 ξεχωρίζουν...",
-"also": [],
+"also": [
+{
+"source": "sportday",
+"source_name": "Sportday",
+"url": "https://sportday.gr/podosfairo/366878_athlitikes-metadoseis-pou-tha-deite-aek-paok-aris-olympiakos-atromitos-pao-kai-ispania-ellada.html",
+"title": "Αθλητικές Μεταδόσεις: Πού θα δείτε ΑΕΚ-ΠΑΟΚ, Άρης-Ολυμπιακός, Ατρόμητος-ΠΑΟ και Ισπανία-Ελλάδα",
+"published": "2026-11-29T07:00+00:00"
+}
+],
 "id": "b52461ba263a"
 },
 {
@@ -5074,18 +5094,6 @@
 "snippet": "Ο Στέφανος Μακρής αναλύει με την βοήθεια του Hudl Instat την νίκη του Ολυμπιακού επί της Χάποελ Τελ Αβίβ. Ο μαγικός Τζόζεφ, που έκανε την αρχή, ο δημιουργός…",
 "also": [],
 "id": "5363231e750a"
-},
-{
-"title": "ΜακΚίσικ: Πιθανή η επιστροφή του στον Ολυμπιακό!",
-"url": "https://www.eurohoops.net/el/euroleague-el-2/2040979/makkisik-konta-stin-epistrofi-tou-ston-olimpiako/",
-"source": "eurohoops",
-"source_name": "Eurohoops",
-"official": false,
-"published": "2026-11-26T06:16+00:00",
-"sport": "basket",
-"snippet": "O Σακίλ ΜακΚίσικ κοντά στην επιστροφή του στον Ολυμπιακό! The post ΜακΚίσικ: Πιθανή η επιστροφή του στον Ολυμπιακό! appeared first on Eurohoops .",
-"also": [],
-"id": "78d76cc2983b"
 }
 ]
 }
