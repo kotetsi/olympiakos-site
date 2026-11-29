@@ -1,7 +1,31 @@
 {
-"generated_at": "2026-11-29T17:56:18+00:00",
+"generated_at": "2026-11-29T18:11:24+00:00",
 "count": 400,
 "items": [
+{
+"title": "Ολυμπιακός: Τι τελειώματα είναι αυτά από τον Μάριους;",
+"url": "https://sportime.gr/podosfairo/olimpiakos-ti-teliomata-ine-afta-apo-ton-marious?utm_source=rss&utm_medium=feed&utm_campaign=feed_all",
+"source": "sportime",
+"source_name": "Sportime",
+"official": false,
+"published": "2026-11-29T17:59+00:00",
+"sport": "football",
+"snippet": "Ο Μάριους έχασε δύο μεγάλες ευκαιρίες στο Άρης – Ολυμπιακός. Το τελείωμα με το γόνατο και η κεφαλιά μπροστά σε κενή εστία που προβλημάτισαν.",
+"also": [],
+"id": "137b53f986f1"
+},
+{
+"title": "Άρης – Ολυμπιακός: Δεν γέμισε το «Βικελίδης», αλλά...",
+"url": "https://sportime.gr/podosfairo/aris-olimpiakos-den-gemise-to-vikelidis-alla?utm_source=rss&utm_medium=feed&utm_campaign=feed_all",
+"source": "sportime",
+"source_name": "Sportime",
+"official": false,
+"published": "2026-11-29T17:52+00:00",
+"sport": "football",
+"snippet": "Ο κόσμος του Άρη δεν γέμισε το «Κλεάνθης Βικελίδης» στο ντέρμπι με τον Ολυμπιακό, αλλά οι καιρικές συνθήκες δεν επιτρέπουν ασφαλή συμπεράσματα.",
+"also": [],
+"id": "f7a71859083a"
+},
 {
 "title": "Ρούμπιο: «Είμαι σίγουρος πως συνεχώς γινόμαστε καλύτεροι»",
 "url": "https://www.olympiacos.org/2026/11/29/roumpio-eimai-sigouros-pos-synexos-ginomaste-kalyteroi/",
@@ -5101,30 +5125,6 @@
 "snippet": "Γνωστές έγιναν οι επιλογές του Ιμανόλ Αλγουαθίλ για την αναμέτρηση του Ολυμπιακού με τη Μίλαν στο «Γ. Καραϊσκάκης».",
 "also": [],
 "id": "667ef6e1d92b"
-},
-{
-"title": "Όσα δεν έδειξαν οι κάμερες από την «μαγική» βραδιά του Ολυμπιακού (video)",
-"url": "https://www.ertsports.gr/mpasket/osa-den-edeiksan-oi-kameres-apo-tin-magiki-vradia-tou-olympiakou-video/",
-"source": "ertsports",
-"source_name": "ERT Sports",
-"official": false,
-"published": "2026-11-26T16:20+00:00",
-"sport": "basket",
-"snippet": "Μια απολαυστική παράσταση πρόσφερε ο Ολυμπιακός απέναντι στην Χάποελ Τελ Αβίβ, επικρατώντας με το εντυπωσιακό 104-79 στη SUNEL Arena, στο πλαίσιο της 14ης…",
-"also": [],
-"id": "a9534a901401"
-},
-{
-"title": "Ολυμπιακός: Οι πιθανότητες πρόκρισης από την 5η αγωνιστική του Europa League",
-"url": "https://www.novasports.gr/sport/podosfairo/event/uefa-europa-league/article/15253872/olympiakos-oi-pithanotites-prokrisis-apo-tin-5i-agonistiki-tou-europa-league/",
-"source": "novasports",
-"source_name": "Novasports",
-"official": false,
-"published": "2026-11-26T16:11+00:00",
-"sport": "football",
-"snippet": "Ο Ολυμπιακός μπορεί να εξασφαλίσει την ευρωπαϊκή του συνέχεια και την πρόκριση στα νοκ άουτ του Europa League από την 5η αγωνιστική της League Phase κόντρα στη…",
-"also": [],
-"id": "b819d197ea5f"
 }
 ]
 }
