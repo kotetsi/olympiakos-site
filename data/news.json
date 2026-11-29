@@ -1,7 +1,31 @@
 {
-"generated_at": "2026-11-29T13:54:16+00:00",
+"generated_at": "2026-11-29T14:09:22+00:00",
 "count": 400,
 "items": [
+{
+"title": "Παναθηναϊκός: “Κακομαθημένος ο Ολυμπιακός – Καταδίκες να μετράτε, όχι καταγγελίες”",
+"url": "https://www.eurohoops.net/el/heba-el/2042517/panathinaikos-kakomathimenos-o-olimpiakos-katadikes-na-metrate-ochi-katangelies/",
+"source": "eurohoops",
+"source_name": "Eurohoops",
+"official": false,
+"published": "2026-11-29T13:55+00:00",
+"sport": "basket",
+"snippet": "Ο Παναθηναϊκός απάντησε στο ίδιο ύφος στον Ολυμπιακό για την ανακοίνωση αναφορικά με τις καταγγελίες σε βάρος της \"ερυθρόλευκης\" ΚΑΕ και του Γιώργου Μπαρτζώκα…",
+"also": [],
+"id": "b954dd1958b2"
+},
+{
+"title": "Κ19: Αναβλήθηκε ο αγώνας Άρης - Ολυμπιακός",
+"url": "https://www.metrosport.gr/k19-anavlithike-o-agonas-aris-olympiakos-1335285",
+"source": "metrosport",
+"source_name": "Metrosport",
+"official": false,
+"published": "2026-11-29T13:45+00:00",
+"sport": "general",
+"snippet": "Σε αναβολή οδηγήθηκε η αναμέτρηση της Κ19 του Άρη με αντίπαλο τον Ολυμπιακό, ο οποίος επρόκειτο να διεξαχθεί στο Λάκκωμα, εξαιτίας των καιρικών ...",
+"also": [],
+"id": "8a4444d692a5"
+},
 {
 "title": "Ολυμπιακός: Η ποδοσφαιρική Ρώμη στα πόδια του Λορέντσο Πιρόλα",
 "url": "https://sportime.gr/podosfairo/olimpiakos-i-podosferiki-romi-sta-podia-tou-lorentso-pirola?utm_source=rss&utm_medium=feed&utm_campaign=feed_all",
@@ -5070,30 +5094,6 @@
 "snippet": "Ο Παναγιώτης Ραμαντάνης γράφει για τη σπουδαία εμφάνιση του Ολυμπιακού κόντρα στη Χάποελ, το σερί εκτός... λογικής, αλλά και το μεταγραφικό πλάνο της ομάδας.",
 "also": [],
 "id": "1e5e0416c4fb"
-},
-{
-"title": "Το Matchday Programme του αγώνα Ολυμπιακός – AC Milan",
-"url": "https://www.olympiacos.org/2026/11/26/to-matchday-programme-tou-agona-olympiakos-ac-milan/",
-"source": "olympiacos-org",
-"source_name": "Olympiacos.org",
-"official": true,
-"published": "2026-11-26T10:28+00:00",
-"sport": "football",
-"snippet": "Διαβάστε το Matchday Programme της αναμέτρησης Ολυμπιακός – AC Milan, της 5ης αγωνιστικής της League Phase του UEFA Europa League.",
-"also": [],
-"id": "dc6b43d9db49"
-},
-{
-"title": "Το «μαύρο κουτί» της ευρωπαϊκής Μίλαν: Οι αντιφάσεις, τα αγωνιστικά αδιέξοδα και η πρόκληση του Ολυμπιακού",
-"url": "https://www.gazzetta.gr/football/europa-league/2589903/mayro-koyti-tis-eyropaikis-milan-oi-antifaseis-ta-agonistika",
-"source": "gazzetta",
-"source_name": "Gazzetta",
-"official": false,
-"published": "2026-11-26T10:24+00:00",
-"sport": "football",
-"snippet": "Η Μίλαν αναζητά ευρωπαϊκή επανεκκίνηση, αλλά οι αγωνιστικές της αντιφάσεις εξακολουθούν να αποκαλύπτουν μια ομάδα με δύο εντελώς διαφορετικά πρόσωπα.",
-"also": [],
-"id": "214a2804678c"
 }
 ]
 }
