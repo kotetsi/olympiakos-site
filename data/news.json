@@ -1,7 +1,67 @@
 {
-"generated_at": "2026-11-29T15:55:13+00:00",
+"generated_at": "2026-11-29T16:10:26+00:00",
 "count": 400,
 "items": [
+{
+"title": "Άρης: Η ενδεκάδα του Γρηγορίου για Ολυμπιακό",
+"url": "https://www.novasports.gr/sport/podosfairo/event/super-league-1/article/15259577/aris-i-endekada-tou-grigoriou-gia-olympiako/",
+"source": "novasports",
+"source_name": "Novasports",
+"official": false,
+"published": "2026-11-29T16:07+00:00",
+"sport": "football",
+"snippet": "Άρης (Γρηγορίου): Βέλιο, Ρίτσαρντς, Φαμπιάνο, Σούταλο, Φαντιγκά, Χόνγκλα, Γένσεν, Γιαννιώτας, Γκαρέ, Κουαμέ, Καντεβέρε.",
+"also": [],
+"id": "4f625f2480f7"
+},
+{
+"title": "Αρης-Ολυμπιακός: Οι εκλεκτοί του Γρηγορίου",
+"url": "https://sportday.gr/podosfairo/366919_aris-olympiakos-oi-eklektoi-tou-grigoriou.html",
+"source": "sportday",
+"source_name": "Sportday",
+"official": false,
+"published": "2026-11-29T16:05+00:00",
+"sport": "football",
+"snippet": "Αυτή είναι η ενδεκάδα του Αρη για το αποψινό ντέρμπι",
+"also": [],
+"id": "69e31254f3ce"
+},
+{
+"title": "Άρης: Ενδεκάδα με Γιαννιώτα και Φαντικά απέναντι στον Ολυμπιακό",
+"url": "https://www.sdna.gr/podosfairo/1491677_aris-endekada-me-gianniota-kai-fantika-apenanti-ston-olympiako",
+"source": "sdna",
+"source_name": "SDNA",
+"official": false,
+"published": "2026-11-29T16:02+00:00",
+"sport": "football",
+"snippet": "Η αρχική ενδεκάδα του Άρη για την αναμέτρηση απέναντι στον Ολυμπιακό",
+"also": [],
+"id": "9042a6da9d66"
+},
+{
+"title": "Έτσι θα παραταχθεί ο Άρης κόντρα στον Ολυμπιακό",
+"url": "https://www.metrosport.gr/etsi-tha-paratachthei-o-aris-kontra-ston-olympiako-1335297",
+"source": "metrosport",
+"source_name": "Metrosport",
+"official": false,
+"published": "2026-11-29T16:00+00:00",
+"sport": "general",
+"snippet": "Ο Άρης έχει αποδείξει το τελευταίο διάστημα πως διαθέτει την ικανότητα να παίρνει αποτελέσματα ακόμη και σε αναμετρήσεις στις οποίες δεν παρουσιάζει ...",
+"also": [],
+"id": "5bc7782ddcb3"
+},
+{
+"title": "Ολυμπιακός: Ο Νικολάς Ντομίνγκες προβληματίζει",
+"url": "https://sportime.gr/podosfairo/olimpiakos-o-nikolas-ntomingkes-provlimatizi?utm_source=rss&utm_medium=feed&utm_campaign=feed_all",
+"source": "sportime",
+"source_name": "Sportime",
+"official": false,
+"published": "2026-11-29T15:55+00:00",
+"sport": "football",
+"snippet": "Ολυμπιακός και Νικολάς Ντομίνγκες: Τρεις συμμετοχές, 164 λεπτά και τραυματισμός. Γιατί η αγωνιστική ετοιμότητα του μέσου προκαλεί ερωτήματα.",
+"also": [],
+"id": "e85ef6a7a332"
+},
 {
 "title": "ΚΑΕ Ολυμπιακός: «10 χρόνια εκτός γηπέδων ο Δημήτρης Γιαννακόπουλος»",
 "url": "https://www.ertsports.gr/omades/olympiakos/kae-olympiakos-10-xronia-ektos-gipedon-o-dimitris-giannakopoulos/",
@@ -18,6 +78,13 @@
 "url": "https://www.sdna.gr/mpasket/1491673_kae-olympiakos-10-hronia-ektos-gipedon-o-d-giannakopoylos",
 "title": "ΚΑΕ Ολυμπιακός: «10 χρόνια εκτός γηπέδων ο Δ. Γιαννακόπουλος»",
 "published": "2026-11-29T15:49+00:00"
+},
+{
+"source": "sportime",
+"source_name": "Sportime",
+"url": "https://sportime.gr/basket/olimpiakos-10-chronia-ektos-gipedon-o-dimitris-giannakopoulos?utm_source=rss&utm_medium=feed&utm_campaign=feed_all",
+"title": "Ολυμπιακός: «10 χρόνια εκτός γηπέδων ο Δημήτρης Γιαννακόπουλος»",
+"published": "2026-11-29T15:50+00:00"
 }
 ],
 "id": "838814d3909b"
@@ -5042,66 +5109,6 @@
 "snippet": "Ο τραυματισμός του Ζαν Μοντέρο έφερε μια εντυπωσιακή αγωνιστική μεταμόρφωση στον Ολυμπιακό, που από ομάδα υψηλού ρυθμού εξελίχθηκε σε αμυντικό σημείο αναφοράς…",
 "also": [],
 "id": "a496b740a34f"
-},
-{
-"title": "«Δεν πάει Ολυμπιακό ο ΜακΚίσικ»",
-"url": "https://www.sdna.gr/mpasket/1490671_den-paei-olympiako-o-makkisik",
-"source": "sdna",
-"source_name": "SDNA",
-"official": false,
-"published": "2026-11-26T13:54+00:00",
-"sport": "basket",
-"snippet": "Σύμφωνα με πληροφορίες από το εξωτερικό, η μετακίνηση του Σακίελ ΜακΚίσικ στον Ολυμπιακό δεν πρόκειται να συμβεί.",
-"also": [],
-"id": "0b64f67d5e8e"
-},
-{
-"title": "Ολυμπιακός – Μίλαν με SUPER Ενισχυμένη Απόδοση* στο 3.25* για τον Ζότα Σίλβα!",
-"url": "https://www.sdna.gr/stoihima/1490665_olympiakos-milan-me-super-enishymeni-apodosi-sto-325-gia-ton-zota-silba",
-"source": "sdna",
-"source_name": "SDNA",
-"official": false,
-"published": "2026-11-26T13:47+00:00",
-"sport": "football",
-"snippet": "Η σέντρα ήταν του Κώστα Φορτούνη, το ψαλιδάκι του Ζότα Σίλβα. Λίγες μέρες μετά το γκολ που έφερε το ματς με τον Ηρακλή στα ίσα...",
-"also": [],
-"id": "9f630b533db6"
-},
-{
-"title": "Ολυμπιακός: Μία μεγάλη ευρωπαϊκή βραδιά μπορεί να αναδείξει νέους πρωταγωνιστές",
-"url": "https://sportday.gr/podosfairo/366548_olympiakos-mia-megali-evropaiki-vradia-mporei-na-anadeiksei-neous-protagonistes.html",
-"source": "sportday",
-"source_name": "Sportday",
-"official": false,
-"published": "2026-11-26T13:35+00:00",
-"sport": "football",
-"snippet": "Ο Ολυμπιακός δεν έχει περιθώριο να... κλάψει για εκείνους που λείπουν και ετοιμάζεται για το μεγάλο ραντεβού με τη Μίλαν.",
-"also": [],
-"id": "0ab00039eb89"
-},
-{
-"title": "Άρης: Τακτική και ανάλυση Ολυμπιακού στο Ρύσιο",
-"url": "https://www.metrosport.gr/aris-taktiki-kai-analysi-olympiakoy-sto-rysio-1334970",
-"source": "metrosport",
-"source_name": "Metrosport",
-"official": false,
-"published": "2026-11-26T13:25+00:00",
-"sport": "football",
-"snippet": "Η αντίστροφη μέτρηση για το ντέρμπι με τον Ολυμπιακό άρχισε στον Άρη, με τους ποδοσφαιριστές του Μιχάλη Γρηγορίου να επιστρέφουν το πρωί της Πέμπτης ...",
-"also": [],
-"id": "ed28ae0e6cc8"
-},
-{
-"title": "Το ΣΕΦ στον Ολυμπιακό αλλά ο ελληνικός λαός χρεώθηκε 37.200€ για… κάμερες - Είναι μέρος της… ενεργειακής αναβάθμισης;",
-"url": "https://www.sdna.gr/genikes-eidiseis/1490657_sef-ston-olympiako-alla-o-ellinikos-laos-hreothike-37200eu-gia-kameres",
-"source": "sdna",
-"source_name": "SDNA",
-"official": false,
-"published": "2026-11-26T13:11+00:00",
-"sport": "basket",
-"snippet": "Νέα στοιχεία φέρνει στο φως σήμερα το SDNA για το ΣΕΦ που έχει περάσει στην ΚΑΕ Ολυμπιακός αλλά στη «Διαύγεια» καταγράφεται τον Οκτώβριο του 2026...",
-"also": [],
-"id": "a583591a5774"
 }
 ]
 }
