@@ -1,7 +1,31 @@
 {
-"generated_at": "2026-11-29T10:37:32+00:00",
+"generated_at": "2026-11-29T10:52:39+00:00",
 "count": 400,
 "items": [
+{
+"title": "Ολυμπιακός: Θρήνος για τον Αλγουαθίλ",
+"url": "https://www.novasports.gr/sport/podosfairo/event/super-league-1/article/15259178/olympiakos-thrinos-gia-ton-algouathil/",
+"source": "novasports",
+"source_name": "Novasports",
+"official": false,
+"published": "2026-11-29T10:48+00:00",
+"sport": "football",
+"snippet": "Συγκεκριμένα, ο πατέρας του Βάσκου τεχνικού «έφυγε» από τη ζωή την Πέμπτη στο Σαν Σεμπαστιάν, σε ηλικία 87 ετών. Στο πλευρό του βρίσκονταν η οικογένειά του. Ο…",
+"also": [],
+"id": "8daeb045dc5b"
+},
+{
+"title": "Βέλιο για το Άρης - Ολυμπιακός: «Δεν υπάρχει κάτι άλλο, πρέπει να παίξουμε καλά»",
+"url": "https://www.metrosport.gr/velio-gia-to-aris-olympiakos-den-yparchei-kati-allo-prepei-na-paixoyme-kala-1335265",
+"source": "metrosport",
+"source_name": "Metrosport",
+"official": false,
+"published": "2026-11-29T10:40+00:00",
+"sport": "general",
+"snippet": "Για το αποψινό (29/11. 19:00) παιχνίδι με τον Ολυμπιακό στο «Κλ. Βικελίδης» μίλησε ο κίπερ του Άρη, Ρικάρντο Βέλιο. Ο Πορτογάλος, ο οποίος έχει ...",
+"also": [],
+"id": "aef5a2669f7f"
+},
 {
 "title": "Ζέρβας: «Πολύ παγωμένο του ΜακΚίσικ – Τι ισχύει με Ιφί, Μπάτλερ και Ντόρσεϊ στον Ολυμπιακό»",
 "url": "http://www.sport-fm.gr/article/5164255",
@@ -5070,30 +5094,6 @@
 "snippet": "Οι «ερυθρόλευκοι» παραμένουν αήττητοι στη φετινή διοργάνωση, καθώς μετρούν τρεις νίκες επί των Γιαγκελόνια, Μαρσέιγ και Σπάρτα Πράγας και μια ισοπαλία με τη…",
 "also": [],
 "id": "6988d7999a83"
-},
-{
-"title": "Ζέρβας: «Αξίζει σεβασμό γι' αυτό που κάνει ο Ολυμπιακός - Πώς προέκυψε η επιστροφή ΜακΚίσικ και τι ακολουθεί»",
-"url": "http://www.sport-fm.gr/article/5163591",
-"source": "sport-fm",
-"source_name": "Sport FM",
-"official": false,
-"published": "2026-11-26T08:48+00:00",
-"sport": "general",
-"snippet": "Το ρεπορτάζ του Ολυμπιακού, όπως το μετέφερε στον αέρα του bwinΣΠΟΡ FM 94,6 ο Νίκος Ζέρβας.",
-"also": [],
-"id": "807fe2d080a3"
-},
-{
-"title": "Ολυμπιακός - Μίλαν: Το εντυπωσιακό βίντεο των Πειραιωτών για το ματς (vid)",
-"url": "https://www.gazzetta.gr/football/europa-league/2589874/olympiakos-milan-entyposiako-binteo-ton-peiraioton-gia-mats-vid",
-"source": "gazzetta",
-"source_name": "Gazzetta",
-"official": false,
-"published": "2026-11-26T08:42+00:00",
-"sport": "football",
-"snippet": "Ο Ολυμπιακός υποδέχεται απόψε (26/11, 19:45) τη Μίλαν για το Europa League και οι άνθρωποί του ετοίμασαν ένα εντυπωσιακό βίντεο.",
-"also": [],
-"id": "7a5a8515572e"
 }
 ]
 }
