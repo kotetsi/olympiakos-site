@@ -1,7 +1,31 @@
 {
-"generated_at": "2026-11-29T20:42:48+00:00",
+"generated_at": "2026-11-29T20:57:53+00:00",
 "count": 400,
 "items": [
+{
+"title": "Superleague, η βαθμολογία: Ο Παναθηναϊκός στο +4 από Ολυμπιακό, +7 από ΑΕΚ- Στο -11 ο ΠΑΟΚ!",
+"url": "https://www.gazzetta.gr/football/superleague/2590930/superleague-i-bathmologia-o-panathinaikos-sto-4-apo-olympiako-7-apo",
+"source": "gazzetta",
+"source_name": "Gazzetta",
+"official": false,
+"published": "2026-11-29T20:56+00:00",
+"sport": "football",
+"snippet": "Μετά το πέρας της 12ης αγωνιστικής η διαφορά του πρωτοπόρου Παναθηναϊκού από τον δεύτερο Ολυμπιακό έμεινε στους 4 βαθμούς, όπως και με την τρίτη ΑΕΚ στους 7.",
+"also": [],
+"id": "795f8e027f26"
+},
+{
+"title": "Ολυμπιακός: Τελικά ο Ζότα Σίλβα δεν ήταν και τόσο... βύσμα",
+"url": "https://sportime.gr/podosfairo/olimpiakos-telika-o-zota-silva-den-itan-ke-toso-visma?utm_source=rss&utm_medium=feed&utm_campaign=feed_all",
+"source": "sportime",
+"source_name": "Sportime",
+"official": false,
+"published": "2026-11-29T20:44+00:00",
+"sport": "football",
+"snippet": "Ο Ζότα Σίλβα απαντά στην αμφισβήτηση με τα γκολ του στον Ολυμπιακό. Τα δύο τέρματα απέναντι στον Άρη και η αξία του Πορτογάλου στη μάχη για τον τίτλο.",
+"also": [],
+"id": "00b8fe4c11d4"
+},
 {
 "title": "Ολυμπιακός: Η «μηχανή» των γκολ Ζότα, η ποιότητα του «Φόρτου» και η συγκίνηση του Ιμανόλ",
 "url": "https://www.gazzetta.gr/football/superleague/2590906/olympiakos-i-mihani-ton-gkol-zota-i-poiotita-toy-fortoy-kai-i",
@@ -5087,30 +5111,6 @@
 "snippet": "Η αναφορά στο προηγούμενο ματς των δύο ομάδων στο ίδιο γήπεδο",
 "also": [],
 "id": "ef59750ae31f"
-},
-{
-"title": "Ολυμπιακός: Το εντυπωσιακό κορεό με μνήμες από το 2018",
-"url": "https://www.ertsports.gr/podosfairo/europa-league/olympiakos-to-entyposiako-koreo-me-mnimes-apo-to-2018/",
-"source": "ertsports",
-"source_name": "ERT Sports",
-"official": false,
-"published": "2026-11-26T17:59+00:00",
-"sport": "football",
-"snippet": "Οι φίλοι του Ολυμπιακού με ένα εντυπωσιακό κορεό εμπνευσμένο από την γνωστή ισπανική τηλεοπτική σειρά θέλησαν να θυμήσουν στη Μίλαν το παιχνίδι που είχαν δώσει…",
-"also": [],
-"id": "cab880f81094"
-},
-{
-"title": "Κύπελλο Ελλάδας: Πού θα μεταδοθεί το Ολυμπιακός - Παναθηναϊκός και τι ισχύει για τις υπόλοιπες αναμετρήσεις",
-"url": "https://www.gazzetta.gr/football/kypello-elladas/2590062/kypello-elladas-poy-tha-metadothoyn-olympiakos-panathinaikos-kai",
-"source": "gazzetta",
-"source_name": "Gazzetta",
-"official": false,
-"published": "2026-11-26T17:55+00:00",
-"sport": "football",
-"snippet": "Από την πλατφόρμα του ΣΠΟΡ FM TV θα μεταδοθούν και οι οκτώ αναμετρήσεις της τελευταίας αγωνιστικής της League Phase του Κυπέλλου Ελλάδας, ενώ το ντέρμπι αωνίων…",
-"also": [],
-"id": "886ab2c0e37c"
 }
 ]
 }
