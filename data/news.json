@@ -1,7 +1,31 @@
 {
-"generated_at": "2026-11-29T07:05:47+00:00",
+"generated_at": "2026-11-29T07:20:52+00:00",
 "count": 400,
 "items": [
+{
+"title": "Super League: Ντέρμπι “Δικεφάλων” στη Φιλαδέλφεια, δοκιμασίες σε Περιστέρι και Βικελίδης για Παναθηναϊκό και Ολυμπιακό",
+"url": "https://www.ertsports.gr/super-league/super-league-ntermpi-dikefalon-sti-filadelfeia-dokimasies-se-peristeri-kai-vikelidis-gia-panathinaiko-kai-olympiako/",
+"source": "ertsports",
+"source_name": "ERT Sports",
+"official": false,
+"published": "2026-11-29T07:13+00:00",
+"sport": "football",
+"snippet": "Ολοκληρώνεται η δράση στην 12η αγωνιστική στη Super League με τέσσερα δυνατά παιχνίδια. Σε Περιστέρι και Βικελίδης φιλοξενούνται Παναθηναϊκός (17:00, ΕΡΑ…",
+"also": [],
+"id": "5a518b0ce032"
+},
+{
+"title": "Άρης: Δεν έρχεται μόνο για τον Ολυμπιακό ο Γκραντ",
+"url": "http://www.sport-fm.gr/article/5164186",
+"source": "sport-fm",
+"source_name": "Sport FM",
+"official": false,
+"published": "2026-11-29T07:06+00:00",
+"sport": "general",
+"snippet": "Στη Θεσσαλονίκη αναμένεται ο Άβραμ Γκραντ για το ντέρμπι του Άρη με τον Ολυμπιακό. Ο Ισραηλινός θα συναντηθεί με τον Θόδωρο Καρυπίδη για το νέο γήπεδο και την…",
+"also": [],
+"id": "dcebfbb35699"
+},
 {
 "title": "Ολυμπιακός: Τέσσερις παίκτες στο όριο καρτών ενόψει Άρη",
 "url": "http://www.sport-fm.gr/article/5164185",
@@ -5070,30 +5094,6 @@
 "snippet": "Ο Αμερικανός παίκτης τα έχει βρει σε όλα με τη διοίκηση των Πειραιωτών και το μόνο που απομένει είναι να μείνει ελεύθερος από την Τρουκ Τέλεκομ. Οι…",
 "also": [],
 "id": "dac66fbe6174"
-},
-{
-"title": "Ολυμπιακός: Οι μοιρολάτρες και της τελειότητας οι λάτρες",
-"url": "https://sportday.gr/blogs/depollas/366545_olympiakos-oi-moirolatres-kai-tis-teleiotitas-oi-latres.html",
-"source": "sportday",
-"source_name": "Sportday",
-"official": false,
-"published": "2026-11-26T06:30+00:00",
-"sport": "basket",
-"snippet": "Πίσω από τα ρεκόρ των Τζόζεφ και Φουρνιέ. Το απίθανο (βάσει λιγοστού χρόνου) +27 του Χολ, ο απόλυτο έλεγχος στον ρυθμό και τις ρακέτες με το 25-7 στους πόντους…",
-"also": [],
-"id": "f59657d14f14"
-},
-{
-"title": "Ολυμπιακός - Χάποελ Τελ Αβίβ: Το απίθανο +32 του Τζόζεφ, οι 48 πόντοι του Φουρνιέ και ο σταθερός Βεζένκοβ",
-"url": "https://www.gazzetta.gr/basketball/euroleague/2589836/olympiakos-hapoel-tel-abib-apithano-32-toy-tzozef-oi-48-pontoi-toy",
-"source": "gazzetta",
-"source_name": "Gazzetta",
-"official": false,
-"published": "2026-11-26T06:25+00:00",
-"sport": "basket",
-"snippet": "Ο Στέφανος Μακρής αναλύει με την βοήθεια του Hudl Instat την νίκη του Ολυμπιακού επί της Χάποελ Τελ Αβίβ. Ο μαγικός Τζόζεφ, που έκανε την αρχή, ο δημιουργός…",
-"also": [],
-"id": "5363231e750a"
 }
 ]
 }
