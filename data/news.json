@@ -1,5 +1,5 @@
 {
-"generated_at": "2026-11-29T20:12:29+00:00",
+"generated_at": "2026-11-29T20:27:38+00:00",
 "count": 400,
 "items": [
 {
@@ -13,6 +13,18 @@
 "snippet": "Με δύο γκολ του Ζότα Σίλβα ο Ολυμπιακός πέρασε νικηφόρα από το «Novibet Stadium Κλεάνθης Βικελίδης».",
 "also": [],
 "id": "d9c7e0455ce0"
+},
+{
+"title": "Άρης - Ολυμπιακός: Ήταν πέναλτι του Ζότα Σίλβα;",
+"url": "https://sportime.gr/podosfairo/aris-olimpiakos-itan-penalti-tou-zota-silva?utm_source=rss&utm_medium=feed&utm_campaign=feed_all",
+"source": "sportime",
+"source_name": "Sportime",
+"official": false,
+"published": "2026-11-29T20:11+00:00",
+"sport": "football",
+"snippet": "Η φάση του Ζότα Σίλβα στο Άρης - Ολυμπιακός και η σύγκρουση με τις τάπες. Τι προβλέπει ο κανονισμός και γιατί δεν προκύπτει ξεκάθαρο πέναλτι από την εικόνα.",
+"also": [],
+"id": "ccc1989b573c"
 },
 {
 "title": "Νικολακόπουλος: «Ο Ολυμπιακός είναι σκληρό καρύδι»",
@@ -5099,18 +5111,6 @@
 "snippet": "Οι οπαδοί του Ολυμπιακού στη Θύρα 7 έφτιαξαν ένα κορεό με θέμα το Casa de Papel που παρέπεμπε στην τελευταία αναμέτρηση με την Μίλαν το 2018 με τον...",
 "also": [],
 "id": "047365da6433"
-},
-{
-"title": "Ολυμπιακός - Μίλαν: Το εντυπωσιακό κορεό από τους οπαδούς των Πειραιωτών",
-"url": "https://www.gazzetta.gr/football/europa-league/2590060/olympiakos-milan-entyposiako-koreo-apo-toys-opadoys-ton-peiraioton",
-"source": "gazzetta",
-"source_name": "Gazzetta",
-"official": false,
-"published": "2026-11-26T17:45+00:00",
-"sport": "football",
-"snippet": "Ο Ολυμπιακός αντιμετωπίζει τη Μίλαν για την 5η αγωνιστική της League Phase του Europa League και οι οπαδοί του επιφύλλαξαν ένα εντυπωσιακό κορεό.",
-"also": [],
-"id": "0a59b18216ea"
 }
 ]
 }
