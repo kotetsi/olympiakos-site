@@ -1,7 +1,19 @@
 {
-"generated_at": "2026-11-29T12:23:26+00:00",
+"generated_at": "2026-11-29T12:38:34+00:00",
 "count": 400,
 "items": [
+{
+"title": "ΚΑΕ Ολυμπιακός: «Ο Παναθηναϊκός έχει κάνει 8 καταγγελίες ως τώρα για τον Μπαρτζώκα»",
+"url": "https://www.sdna.gr/mpasket/1491618_kae-olympiakos-o-panathinaikos-ehei-kanei-8-kataggelies-os-tora-gia-ton-mpartzoka",
+"source": "sdna",
+"source_name": "SDNA",
+"official": false,
+"published": "2026-11-29T12:30+00:00",
+"sport": "basket",
+"snippet": "Η ΚΑΕ Ολυμπιακός σε ανακοίνωσή της ανέφερε ότι η ΚΑΕ Παναθηναϊκός AKTOR έχει κάνει 8 καταγγελίες ως τώρα για τον Γιώργο Μπαρτζώκα.",
+"also": [],
+"id": "a3e4939a2593"
+},
 {
 "title": "Ολυμπιακός: Γι αυτό δεν βάζει τον Αρμάντο Γκονσάλες ο Ιμανόλ Αλγουαθίλ",
 "url": "https://sportime.gr/podosfairo/olimpiakos-gi-afto-den-vazi-ton-armanto-gkonsales-o-imanol-algouathil?utm_source=rss&utm_medium=feed&utm_campaign=feed_all",
@@ -5074,18 +5086,6 @@
 "snippet": "Ο Ολυμπιακός δημοσίευσε ένα βίντεο για τον αποψινό αγώνα (19:45) με τη Μίλαν για το Europa League, με το λιοντάρι να μπαίνει μέσα στο Καραϊσκάκη.",
 "also": [],
 "id": "fa597eb08be3"
-},
-{
-"title": "Ολυμπιακός, Παναθηναϊκός, ΟΦΗ και Εθνική σε μια βραδιά που θέλει δύο τηλεοράσεις",
-"url": "https://sportime.gr/media/olimpiakos-panathinaikos-ofi-ke-ethniki-se-mia-vradia-pou-theli-dio-tileorasis?utm_source=rss&utm_medium=feed&utm_campaign=feed_all",
-"source": "sportime",
-"source_name": "Sportime",
-"official": false,
-"published": "2026-11-26T09:25+00:00",
-"sport": "general",
-"snippet": "Ολυμπιακός, Παναθηναϊκός, ΟΦΗ και Εθνική Ελλάδας αγωνίζονται σήμερα 26 Νοεμβρίου. Δείτε τις ώρες και τα κανάλια των μεγάλων ελληνικών αναμετρήσεων.",
-"also": [],
-"id": "c6fb652b01e6"
 }
 ]
 }
