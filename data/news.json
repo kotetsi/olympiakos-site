@@ -1,7 +1,39 @@
 {
-"generated_at": "2026-11-29T19:42:14+00:00",
+"generated_at": "2026-11-29T19:57:21+00:00",
 "count": 400,
 "items": [
+{
+"title": "Ολυμπιακός: Είναι πλέον βέβαιο πως ο Λορέντσο Σιπιόνι είναι ο πιο αδικημένος, αλλά δεν... μασάει",
+"url": "https://sportime.gr/podosfairo/olimpiakos-ine-pleon-veveo-pos-o-lorentso-sipioni-ine-o-pio-adikimenos-alla-den-masai?utm_source=rss&utm_medium=feed&utm_campaign=feed_all",
+"source": "sportime",
+"source_name": "Sportime",
+"official": false,
+"published": "2026-11-29T19:39+00:00",
+"sport": "football",
+"snippet": "Ο Λορέντσο Σιπιόνι ξεχώρισε στο Άρης - Ολυμπιακός 0-2 με 12 αμυντικές συνεισφορές και έξι κερδισμένες εναέριες μονομαχίες. Αξίζει περισσότερες ευκαιρίες.",
+"also": [],
+"id": "972ab56298e4"
+},
+{
+"title": "Γρηγορίου: «Μας ενοχλεί η ήττα, η ποιότητα του Ολυμπιακού έκρινε το παιχνίδι»",
+"url": "http://www.sport-fm.gr/article/5164352",
+"source": "sport-fm",
+"source_name": "Sport FM",
+"official": false,
+"published": "2026-11-29T19:36+00:00",
+"sport": "general",
+"snippet": "Οι δηλώσεις του Μιχάλη Γρηγορίου μετά την ήττα του Άρη από τον Ολυμπιακό.",
+"also": [
+{
+"source": "ertsports",
+"source_name": "ERT Sports",
+"url": "https://www.ertsports.gr/omades/aris/grigoriou-i-poiotita-kai-i-apotelesmatikotita-tou-olympiakou-ekrine-to-paixnidi-i-itta-mas-enoxlei/",
+"title": "Γρηγορίου: «Η ποιότητα και η αποτελεσματικότητα του Ολυμπιακού έκρινε το παιχνίδι, η ήττα μάς ενοχλεί»",
+"published": "2026-11-29T19:52+00:00"
+}
+],
+"id": "a0b224df909c"
+},
 {
 "title": "«Διπλό» του Θρύλου με πρωταγωνιστή τον Ζότα Σίλβα",
 "url": "https://www.olympiacos.org/2026/11/29/diplo-tou-thrylou-me-protagonisti-ton-zota-silva/",
@@ -5079,30 +5111,6 @@
 "snippet": "Οκτώ αγωνιστικές, τέσσερις διαφορετικές μπασκετικές φιλοσοφίες και μια κορυφή που παρουσιάζει εξαιρετικό ενδιαφέρον. Το Gazzetta αναλύει μέσα από τους αριθμούς…",
 "also": [],
 "id": "89f1ba2f38ce"
-},
-{
-"title": "«Ti ricordi di me?»: Οι οπαδοί του Ολυμπιακού θύμισαν στη Μίλαν τον «ερυθρόλευκο» θρίαμβο του 2018!",
-"url": "http://www.sport-fm.gr/article/5163687",
-"source": "sport-fm",
-"source_name": "Sport FM",
-"official": false,
-"published": "2026-11-26T17:40+00:00",
-"sport": "football",
-"snippet": "Οι φίλοι του Ολυμπιακού σήκωσαν πανό με την ατάκα «Ti ricordi di me?» («Με θυμάσαι;»), στέλνοντας ένα ξεχωριστό μήνυμα στη Μίλαν και ξυπνώντας αναμνήσεις από…",
-"also": [],
-"id": "a9256c6f423c"
-},
-{
-"title": "Ολυμπιακός: Τα σενάρια κόντρα στη Μίλαν για την 24άδα του Europa League",
-"url": "https://sportday.gr/podosfairo/366609_olympiakos-ta-senaria-kontra-sti-milan-gia-tin-24ada-tou-europa-league.html",
-"source": "sportday",
-"source_name": "Sportday",
-"official": false,
-"published": "2026-11-26T17:38+00:00",
-"sport": "football",
-"snippet": "Ο Ολυμπιακός υποδέχεται τη Μίλαν (26/11, 19:45) στο «Γ. Καραϊσκάκης», για την 5η αγωνιστική της League Phase του Europa League. Τι χρειάζεται η ομάδα του…",
-"also": [],
-"id": "a91494583fa6"
 }
 ]
 }
