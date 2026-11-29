@@ -1,7 +1,31 @@
 {
-"generated_at": "2026-11-29T06:05:16+00:00",
+"generated_at": "2026-11-29T06:20:23+00:00",
 "count": 400,
 "items": [
+{
+"title": "Άρης - Ολυμπιακός: Η ώρα και το κανάλι μετάδοσης του αγώνα",
+"url": "https://www.gazzetta.gr/football/superleague/2590290/aris-olympiakos-i-ora-kai-kanali-metadosis-toy-agona",
+"source": "gazzetta",
+"source_name": "Gazzetta",
+"official": false,
+"published": "2026-11-29T06:11+00:00",
+"sport": "football",
+"snippet": "Η ώρα και το κανάλι μετάδοσης του σημερινού (29/11) ντέρμπι του Άρη με τον Ολυμπιακό για τη Superleague.",
+"also": [],
+"id": "04c3c1c8f612"
+},
+{
+"title": "Άρης-Ολυμπιακός: Με ανεβασμένοι ψυχολογία οι Θεσσαλονικείς, ψάχνουν αντίδραση μετά τη Μίλαν οι «ερυθρόλευκοι»",
+"url": "http://www.sport-fm.gr/article/5164091",
+"source": "sport-fm",
+"source_name": "Sport FM",
+"official": false,
+"published": "2026-11-29T06:00+00:00",
+"sport": "football",
+"snippet": "Άρης και Ολυμπιακός κοντράρονται απόψε (19:00) στη Θεσσαλονίκη και στο «Κλεάνθης Βικελίδης», για τη 12η αγωνιστική τη Stoiximan Super League!",
+"also": [],
+"id": "2b8fc252c2d6"
+},
 {
 "title": "Οι αθλητικές μεταδόσεις της ημέρας (29/11): Πού θα δούμε Ισπανία-Ελλάδα, ΑΕΚ-ΠΑΟΚ, Ατρόμητος-Παναθηναϊκός και Άρης-Ολυμπιακός",
 "url": "https://www.sdna.gr/monimes-stiles/metadoseis-tv/1491548_oi-athlitikes-metadoseis-tis-imeras-29/11-poy-tha-doyme",
@@ -5070,30 +5094,6 @@
 "snippet": "Ο Ολυμπιακός υποδέχεται τη Μίλαν για την 5η αγωνιστική της League Phase του Europa League.",
 "also": [],
 "id": "693ff24e5804"
-},
-{
-"title": "Το πρόστιμο του Μπαρτζώκα που οδήγησε και στην τιμωρία της έδρας του Ολυμπιακού",
-"url": "https://sportime.gr/basket-league/to-prostimo-tou-bartzoka-pou-odigise-ke-stin-timoria-tis-edras-tou-olimpiakou?utm_source=rss&utm_medium=feed&utm_campaign=feed_all",
-"source": "sportime",
-"source_name": "Sportime",
-"official": false,
-"published": "2026-11-26T05:27+00:00",
-"sport": "basket",
-"snippet": "Οι δηλώσεις του Γιώργου Μπαρτζώκα για το πρόστιμο των 50.000 ευρώ και οι αποφάσεις της ΔΕΑΒ που το συνδέουν με την τιμωρία της έδρας του Ολυμπιακού.",
-"also": [],
-"id": "f7910430998f"
-},
-{
-"title": "Οι αθλητικές μεταδόσεις της ημέρας (26/11): Πού θα δούμε το Ελλάδα-Γεωργία και τις μάχες των Ολυμπιακού, Παναθηναϊκού, ΟΦΗ",
-"url": "https://www.sdna.gr/monimes-stiles/metadoseis-tv/1490558_oi-athlitikes-metadoseis-tis-imeras-26/11-poy-tha-doyme-ellada",
-"source": "sdna",
-"source_name": "SDNA",
-"official": false,
-"published": "2026-11-26T05:14+00:00",
-"sport": "general",
-"snippet": "Δείτε αναλυτικά το σημερινό πρόγραμμα των αθλητικών μεταδόσεων.",
-"also": [],
-"id": "4cdb35f2bb02"
 }
 ]
 }
