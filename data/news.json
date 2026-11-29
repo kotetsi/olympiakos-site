@@ -1,5 +1,5 @@
 {
-"generated_at": "2026-11-29T22:58:58+00:00",
+"generated_at": "2026-11-29T23:14:04+00:00",
 "count": 400,
 "items": [
 {
@@ -35,7 +35,15 @@
 "published": "2026-11-29T22:27+00:00",
 "sport": "general",
 "snippet": "Τα νεότερα αναφορικά με τους τραυματισμούς των Ναΐρ Τικνιζιάν και Παναγιώτη Ρέτσου στον Ολυμπιακό.",
-"also": [],
+"also": [
+{
+"source": "sdna",
+"source_name": "SDNA",
+"url": "https://www.sdna.gr/podosfairo/1491828_kathisyhastikes-oi-protes-ektimiseis-gia-retso-tiknizian-ston-olympiako",
+"title": "Καθησυχαστικές οι πρώτες εκτιμήσεις για Ρέτσο-Τικνιζιάν στον Ολυμπιακό",
+"published": "2026-11-29T22:59+00:00"
+}
+],
 "id": "919202390ce6"
 },
 {
