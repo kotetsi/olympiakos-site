@@ -1,7 +1,19 @@
 {
-"generated_at": "2026-11-30T06:48:00+00:00",
+"generated_at": "2026-11-30T07:03:08+00:00",
 "count": 400,
 "items": [
+{
+"title": "Ολυμπιακός: Το «μενού» είχε Ζότα, Φορτούνη, Τικνιζιάν, αλλά είχε και... Μάριους!",
+"url": "https://www.gazzetta.gr/football/superleague/2590933/olympiakos-menoy-eihe-zota-fortoyni-tiknizian-alla-eihe-kai-marioys",
+"source": "gazzetta",
+"source_name": "Gazzetta",
+"official": false,
+"published": "2026-11-30T07:00+00:00",
+"sport": "football",
+"snippet": "Ο Αλέξης Βιρβίλης αναλύει στο blog του στο gazzetta.gr τα όσα συνέβησαν στο 2-0 του Ολυμπιακού επί του Άρη στο «Κλ. Βικελίδης».",
+"also": [],
+"id": "ee1a9927189f"
+},
 {
 "title": "Superleague: Οι πιθανότητες τίτλου μετά τις νίκες Παναθηναϊκού, Ολυμπιακού και ΑΕΚ",
 "url": "https://www.gazzetta.gr/football/superleague/2590979/superleague-oi-pithanotites-titloy-meta-tis-nikes-panathinaikoy",
@@ -5114,18 +5126,6 @@
 "snippet": "Στις καθυστερήσεις του πρώτου μέρους στο Φάληρο, ο Πιρόλα είχε μια μεγάλη στιγμή για να σκοράρει και δεύτερο γκολ απέναντι στη Μίλαν.",
 "also": [],
 "id": "19ae34dd0a99"
-},
-{
-"title": "Πάλι ο Πιρόλα: Τεράστια χαμένη ευκαιρία για το 2-0 του Ολυμπιακού!",
-"url": "http://www.sport-fm.gr/article/5163699",
-"source": "sport-fm",
-"source_name": "Sport FM",
-"official": false,
-"published": "2026-11-26T18:43+00:00",
-"sport": "general",
-"snippet": "Οι «ερυθρόλευκοι» δημιούργησαν μια σπουδαία ευκαιρία στις καθυστερήσεις του πρώτου ημιχρόνου, με τον Πιρόλα να μην καταφέρνει να βρει στόχο από πλεονεκτική…",
-"also": [],
-"id": "fabb2509f02e"
 }
 ]
 }
