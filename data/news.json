@@ -1,7 +1,31 @@
 {
-"generated_at": "2026-11-30T12:05:50+00:00",
+"generated_at": "2026-11-30T12:20:56+00:00",
 "count": 400,
 "items": [
+{
+"title": "Νέο ΣΕΦ: Η πρώτη συναυλία που ανακοινώθηκε για το ανακαινισμένο γήπεδο του Ολυμπιακού",
+"url": "https://www.gazzetta.gr/plus/2591072/neo-sef-i-proti-synaylia-poy-anakoinothike-gia-anakainismeno-gipedo-toy-olympiakoy",
+"source": "gazzetta",
+"source_name": "Gazzetta",
+"official": false,
+"published": "2026-11-30T12:12+00:00",
+"sport": "basket",
+"snippet": "Οι φίλοι του Ολυμπιακού περιμένουν να δουν τη νέα μορφή του γηπέδου τους, όμως η πρώτη μεγάλη ανακοίνωση για το ανακαινισμένο ΣΕΦ ήρθε μέσα από τη συναυλία του…",
+"also": [],
+"id": "a7e25032dd61"
+},
+{
+"title": "Ολυμπιακός–ΑΕΚ: Το Κύπελλο κρίνει αν το ντέρμπι θα γίνει με τις μεταγραφές του Ιανουαρίου",
+"url": "https://sportime.gr/olimpiakos/olimpiakos-aek-to-kipello-krini-an-to-ntermpi-tha-gini-me-tis-metagrafes-tou-ianouariou?utm_source=rss&utm_medium=feed&utm_campaign=feed_all",
+"source": "sportime",
+"source_name": "Sportime",
+"official": false,
+"published": "2026-11-30T12:08+00:00",
+"sport": "football",
+"snippet": "Το Κύπελλο Ελλάδας επηρεάζει την ημερομηνία του Ολυμπιακός–ΑΕΚ και δημιουργεί το ενδεχόμενο διεξαγωγής του ντέρμπι μετά την έναρξη των μεταγραφών.",
+"also": [],
+"id": "ea1dc860fda1"
+},
 {
 "title": "Ολυμπιακός: Ο όρος που έβαλαν οι Σλοβένοι στην πώληση των εισιτηρίων και πρέπει να γνωρίζουν όσοι ταξιδέψουν για τον Ολυμπιακό.",
 "url": "https://sportime.gr/olimpiakos/olimpiakos-o-oros-pou-evalan-i-sloveni-stin-polisi-ton-isitirion-ke-prepi-na-gnorizoun-osi-taxidepsoun-gia-ton?utm_source=rss&utm_medium=feed&utm_campaign=feed_all",
@@ -5102,30 +5126,6 @@
 "snippet": "Στο 95' η Μίλαν έγραψε το τελικό 2-4 στο Φάληρο, με τον Μορέιρα να σκοράρει στην αντεπίθεση.",
 "also": [],
 "id": "c64d0d4ae59f"
-},
-{
-"title": "Ολυμπιακός: Η βαθμολογία στο Europa League και τα τρία παιχνίδια που απομένουν στη League Phase",
-"url": "http://www.sport-fm.gr/article/5163714",
-"source": "sport-fm",
-"source_name": "Sport FM",
-"official": false,
-"published": "2026-11-26T19:48+00:00",
-"sport": "football",
-"snippet": "Ο Ολυμπιακός παραμένει στους 10 βαθμούς μετά την ήττα από τη Μίλαν και έχει μπροστά του τρία ακόμη παιχνίδια για να εξασφαλίσει την καλύτερη δυνατή θέση στη…",
-"also": [],
-"id": "9b5e44156893"
-},
-{
-"title": "Ο Ιφί ξεκαθάρισε τη θέση του μετά τον «θόρυβο» με τον Ολυμπιακό: «Δεν έχω καμία πρόθεση να φύγω από την Παρί»!",
-"url": "http://www.sport-fm.gr/article/5163713",
-"source": "sport-fm",
-"source_name": "Sport FM",
-"official": false,
-"published": "2026-11-26T19:45+00:00",
-"sport": "general",
-"snippet": "Ο Ναντίρ Ιφί ξεκαθάρισε πως παραμένει προσηλωμένος στην Παρί, διαψεύδοντας τα σενάρια αποχώρησης μέσα στη σεζόν, μετά τον θόρυβο που προκάλεσε η αναφορά του…",
-"also": [],
-"id": "a9f4d91b9b2e"
 }
 ]
 }
