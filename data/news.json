@@ -1,7 +1,19 @@
 {
-"generated_at": "2026-11-30T16:08:10+00:00",
+"generated_at": "2026-11-30T16:23:19+00:00",
 "count": 400,
 "items": [
+{
+"title": "Ολυμπιακός: Ο Υβ Τριαντάφυλλος επισκέφθηκε το μουσείο των «ερυθρολεύκων»",
+"url": "https://sportday.gr/podosfairo/367050_olympiakos-o-yv-triantafyllos-episkefthike-to-mouseio-ton-erythrolefkon.html",
+"source": "sportday",
+"source_name": "Sportday",
+"official": false,
+"published": "2026-11-30T16:10+00:00",
+"sport": "football",
+"snippet": "Ο παλαίμαχος ποδοσφαιριστής της ΠΑΕ Ολυμπιακός, Υβ Τριαντάφυλλος, βρέθηκε στο μουσείο των Πειραιωτών στο «Γεώργιος Καραϊσκάκης»",
+"also": [],
+"id": "2905f61911e6"
+},
 {
 "title": "Ανακοίνωση θέσεων για άτομα με οπτική αναπηρία στον αγώνα με τον Παναθηναϊκό",
 "url": "https://www.olympiacos.org/2026/11/30/anakoinosi-theseon-gia-atoma-me-optiki-anapiria-ston-agona-me-ton-panathinaiko-10/",
@@ -5114,18 +5126,6 @@
 "snippet": "Ο Ολυμπιακός γνώρισε την ήττα με 2-4 από τη Μίλαν, πληρώνοντας το μπλακ άουτ του δευτέρου ημιχρόνου. Κορυφαίος των «ερυθρολεύκων» ο Ζότα Σίλβα.",
 "also": [],
 "id": "8cad87284281"
-},
-{
-"title": "Ολυμπιακός: Το επόμενο παιχνίδι του στη League Phase του Europa",
-"url": "https://www.gazzetta.gr/football/europa-league/2589805/olympiakos-epomeno-paihnidi-toy-sti-league-phase-toy-europa",
-"source": "gazzetta",
-"source_name": "Gazzetta",
-"official": false,
-"published": "2026-11-26T20:00+00:00",
-"sport": "football",
-"snippet": "Ο Ολυμπιακός μετά τη Μίλαν έχει μπροστά του το εκτός έδρας παιχνίδι με αντίπαλο την ομάδα της Τσέλιε, που θα γίνει παρουσία του προέδρου της UEFA.",
-"also": [],
-"id": "e69367264fbd"
 }
 ]
 }
