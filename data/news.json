@@ -1,7 +1,43 @@
 {
-"generated_at": "2026-11-30T19:55:23+00:00",
+"generated_at": "2026-11-30T20:10:32+00:00",
 "count": 400,
 "items": [
+{
+"title": "Παίκτης του Ολυμπιακού ζήτησε άδεια μόλις έμαθε ότι δεν θα παίζει",
+"url": "https://www.sdna.gr/podosfairo/1492084_paiktis-toy-olympiakoy-zitise-adeia-molis-emathe-oti-den-tha-paizei",
+"source": "sdna",
+"source_name": "SDNA",
+"official": false,
+"published": "2026-11-30T20:08+00:00",
+"sport": "football",
+"snippet": "Η unfair κίνηση απέναντι στον προπονητή από ακριβοπληρωμένο άσο και ποιο θα είναι το μέλλον του τον Ιανουάριο.",
+"also": [],
+"id": "dd42b6ab1f13"
+},
+{
+"title": "Εκδικάζεται την Τρίτη η καταγγελία του Παναθηναϊκού κατά του Ολυμπιακού για τη στοχοποίηση της Δικαιοσύνης",
+"url": "https://www.sdna.gr/mpasket/1492083_ekdikazetai-tin-triti-i-kataggelia-toy-panathinaikoy-kata-toy-olympiakoy-gia-ti",
+"source": "sdna",
+"source_name": "SDNA",
+"official": false,
+"published": "2026-11-30T20:03+00:00",
+"sport": "basket",
+"snippet": "Την Τρίτη (1/12) η εκδίκαση της υπόθεσης που αφορά την ανακοίνωση της ΚΑΕ Ολυμπιακός, η οποία στοχοποίησε την δικαιοσύνη μετά τις αποφάσεις του ΑΣΕΑΔ...",
+"also": [],
+"id": "96a8c2368e9d"
+},
+{
+"title": "Ολυμπιακός: Χαμόγελα για Έσε",
+"url": "https://sportday.gr/podosfairo/367086_olympiakos-chamogela-gia-ese.html",
+"source": "sportday",
+"source_name": "Sportday",
+"official": false,
+"published": "2026-11-30T19:58+00:00",
+"sport": "football",
+"snippet": "Ευχάριστα τα νέα από την προπόνηση της Δευτέρας",
+"also": [],
+"id": "3335e76dfdf1"
+},
 {
 "title": "Ολυμπιακός: Αγώνας δρόμου για Έσε με στόχο την Τσέλιε",
 "url": "https://www.gazzetta.gr/football/2591184/olympiakos-agonas-dromoy-gia-ese-me-stoho-tin-tselie",
@@ -5098,42 +5134,6 @@
 "snippet": "Ο Ολυμπιακός κατέρρευσε αμυντικά κόντρα στη Μίλαν. Οι αργές επιστροφές, το κενό του Έσε και οι ευθύνες του Ιμανόλ Αλγουαθίλ στο ματς.",
 "also": [],
 "id": "17ff95ef843d"
-},
-{
-"title": "Αλγουαθίλ: «Για 65 λεπτά πραγματικά παίξαμε καλό ποδόσφαιρο»",
-"url": "https://www.olympiacos.org/2026/11/26/algouathil-gia-65-lepta-pragmatika-paiksame-kalo-podosfairo/",
-"source": "olympiacos-org",
-"source_name": "Olympiacos.org",
-"official": true,
-"published": "2026-11-26T21:15+00:00",
-"sport": "football",
-"snippet": "Η συνέντευξη Τύπου του Βάσκου τεχνικού μετά τον αγώνα με την AC Milan στο «Γ. Καραϊσκάκης».",
-"also": [],
-"id": "321abe6441de"
-},
-{
-"title": "Απόλλο 8 – Ολυμπιακός 2-3: Νέα επική ανατροπή από τις «ερυθρόλευκες»",
-"url": "https://www.gazzetta.gr/volleyball/challenge-cup/2590129/apollo-8-olympiakos-2-3-nea-epiki-anatropi-apo-tis-erythroleykes",
-"source": "gazzetta",
-"source_name": "Gazzetta",
-"official": false,
-"published": "2026-11-26T21:12+00:00",
-"sport": "volley",
-"snippet": "Νέα σπουδαία ανατροπή για τον Ολυμπιακό με τις «ερυθρόλευκες» να επικρατούν της Απόλλο 8 στην Ολλανδία με 3-2 παρότι έχαναν με 2-0 και πλέον στο Ρέντη θέλουν…",
-"also": [],
-"id": "4c2c1a4ae3a9"
-},
-{
-"title": "Ιμανόλ Αλγουαθίλ: «Κρατάμε τα πρώτα 60 λεπτά του αγώνα»",
-"url": "https://www.sdna.gr/podosfairo/1490771_imanol-algoyathil-kratame-ta-prota-60-lepta-toy-agona",
-"source": "sdna",
-"source_name": "SDNA",
-"official": false,
-"published": "2026-11-26T21:10+00:00",
-"sport": "football",
-"snippet": "Ο Ιμανόλ Αλγκουαθίλ μίλησε μετά την ήττα του Ολυμπιακού από τη Μίλαν, εστιάζοντας στην εικόνα των «ερυθρολεύκων» στα πρώτα 60 λεπτά της αναμέτρησης.",
-"also": [],
-"id": "392b1da8c740"
 }
 ]
 }
