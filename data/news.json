@@ -1,7 +1,31 @@
 {
-"generated_at": "2026-11-30T07:18:15+00:00",
+"generated_at": "2026-11-30T07:33:22+00:00",
 "count": 400,
 "items": [
+{
+"title": "Ολυμπιακός: Με Φορτούνη και Ζότα δεν μπλέκεις!",
+"url": "https://www.novasports.gr/category/the-experts/article/15261361/olympiakos-me-fortouni-kai-zota-den-mplekeis/",
+"source": "novasports",
+"source_name": "Novasports",
+"official": false,
+"published": "2026-11-30T07:28+00:00",
+"sport": "general",
+"snippet": "Ο Ολυμπιακός είχε αρκετούς λόγους για να μπλέξει στη Θεσσαλονίκη κόντρα στον Άρη. Είχε αδειάσει σωματικά και πνευματικά απέναντι στη Μίλαν μόλις τρεις ημέρες…",
+"also": [],
+"id": "924dc20dd4ca"
+},
+{
+"title": "Ολυμπιακός: Όταν οι άλλοι σταματούν ο Ζότα συνεχίζει και συνεχίζει",
+"url": "https://www.gazzetta.gr/football/superleague/2590920/olympiakos-otan-oi-alloi-stamatoyn-o-zota-synehizei-kai-synehizei",
+"source": "gazzetta",
+"source_name": "Gazzetta",
+"official": false,
+"published": "2026-11-30T07:21+00:00",
+"sport": "football",
+"snippet": "Από τη γκολάρα με τον Ηρακλή στα 2 τέρματα με τον Άρη ο Πορτογάλος μεσοεπιθετικός της ομάδας του Ολυμπιακού σκοράρει εκεί που οι άλλοι χάνουν ευκαιρίες.",
+"also": [],
+"id": "1a9956118b80"
+},
 {
 "title": "Ολυμπιακός: Το «μενού» είχε Ζότα, Φορτούνη, Τικνιζιάν, αλλά είχε και... Μάριους!",
 "url": "https://www.gazzetta.gr/football/superleague/2590933/olympiakos-menoy-eihe-zota-fortoyni-tiknizian-alla-eihe-kai-marioys",
@@ -5102,30 +5126,6 @@
 "snippet": "Οι ερυθρόλευκοι ξεκινούν με ιδανικό τρόπο το δεύτερο ημίχρονο, αφού μετά από κλέψιμο ψηλά, ο Ζότα Σίλβα κάνει το 2-0 στο 49ο λεπτό!",
 "also": [],
 "id": "a409394179b0"
-},
-{
-"title": "Τάιλερ Ντόρσεϊ: Τα δύσκολα σουτ και η καλή αρχή δείχνει πως είναι έτοιμος για την επιστροφή απλά... όχι στον Ολυμπιακό",
-"url": "https://sportime.gr/ethniki-omada/tailer-ntorsei-ta-diskola-sout-ke-i-kali-archi-dichni-pos-ine-etimos-gia-tin-epistrofi-apla-ochi-ston-olimpiako?utm_source=rss&utm_medium=feed&utm_campaign=feed_all",
-"source": "sportime",
-"source_name": "Sportime",
-"official": false,
-"published": "2026-11-26T18:51+00:00",
-"sport": "general",
-"snippet": "Ο Τάιλερ Ντόρσεϊ άρχισε με δύο τρίποντα απέναντι στη Γεωργία, όμως η πίεση τον δυσκόλεψε αρκετά στη συνέχεια της αναμέτρησης για την Εθνική.",
-"also": [],
-"id": "e2353dc024a2"
-},
-{
-"title": "Ολυμπιακός - Μίλαν: Η τεράστια ευκαιρία του Πιρόλα για δεύτερο τέρμα",
-"url": "https://www.gazzetta.gr/football/europa-league/2590077/olympiakos-milan-i-terastia-eykairia-toy-pirola-gia-deytero-terma",
-"source": "gazzetta",
-"source_name": "Gazzetta",
-"official": false,
-"published": "2026-11-26T18:43+00:00",
-"sport": "football",
-"snippet": "Στις καθυστερήσεις του πρώτου μέρους στο Φάληρο, ο Πιρόλα είχε μια μεγάλη στιγμή για να σκοράρει και δεύτερο γκολ απέναντι στη Μίλαν.",
-"also": [],
-"id": "19ae34dd0a99"
 }
 ]
 }
