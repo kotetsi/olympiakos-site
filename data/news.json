@@ -1,18 +1,38 @@
 {
-"generated_at": "2026-11-30T18:24:32+00:00",
+"generated_at": "2026-11-30T18:39:38+00:00",
 "count": 400,
 "items": [
 {
-"title": "Ολυμπιακός: Λίγο πριν το sold out στο ντέρμπι με τον Παναθηναϊκό",
-"url": "https://sportday.gr/podosfairo/367070_olympiakos-ligo-prin-to-sold-out-sto-ntermpi-me-ton-panathinaiko.html",
+"title": "Έφυγαν ήδη 30.000 εισιτήρια για το ντέρμπι “αιωνίων” στο Κύπελλο Ελλάδος",
+"url": "https://www.ertsports.gr/omades/olympiakos/efygan-idi-30-000-eisitiria-gia-to-ntermpi-aionion-sto-kypello-ellados/",
+"source": "ertsports",
+"source_name": "ERT Sports",
+"official": false,
+"published": "2026-11-30T18:30+00:00",
+"sport": "football",
+"snippet": "Ιδιαίτερα αυξημένο είναι το ενδιαφέρον των φίλων του Ολυμπιακού για το μεγάλο παιχνίδι απέναντι στον Παναθηναϊκό, καθώς ήδη 30.000 εισιτήρια έχουν διατεθεί…",
+"also": [],
+"id": "16ea845c0c00"
+},
+{
+"title": "Μια ανάσα από το sold out το ντέρμπι του Ολυμπιακού με τον Παναθηναϊκό!",
+"url": "http://www.sport-fm.gr/article/5164554",
+"source": "sport-fm",
+"source_name": "Sport FM",
+"official": false,
+"published": "2026-11-30T18:01+00:00",
+"sport": "football",
+"snippet": "Κατάμεστο αναμένεται να είναι το «Γεώργιος Καραϊσκάκης» στο μεθαυριανό ντέρμπι του Ολυμπιακού με τον Παναθηναϊκό!",
+"also": [
+{
 "source": "sportday",
 "source_name": "Sportday",
-"official": false,
-"published": "2026-11-30T18:10+00:00",
-"sport": "football",
-"snippet": "Με τον κόσμο στο πλευρό του για ακόμα μία φορά ο Ολυμπιακός",
-"also": [],
-"id": "68498f0c32ec"
+"url": "https://sportday.gr/podosfairo/367070_olympiakos-ligo-prin-to-sold-out-sto-ntermpi-me-ton-panathinaiko.html",
+"title": "Ολυμπιακός: Λίγο πριν το sold out στο ντέρμπι με τον Παναθηναϊκό",
+"published": "2026-11-30T18:10+00:00"
+}
+],
+"id": "4fe2a34b2140"
 },
 {
 "title": "Ολυμπιακός: Έφυγαν 30.000 εισιτήρια για το ντέρμπι με τον Παναθηναϊκό",
@@ -5114,26 +5134,6 @@
 "snippet": "Ο μέσος του Ολυμπιακού τόνισε ότι οι «ερυθρόλευκοι» κυριάρχησαν για 60-65 λεπτά στο παιχνίδι.",
 "also": [],
 "id": "602524d20ff4"
-},
-{
-"title": "Τα highlights της αναμέτρησης Ολυμπιακός – Μίλαν (vid)",
-"url": "https://www.sdna.gr/podosfairo/1490755_ta-highlights-tis-anametrisis-olympiakos-milan-vid",
-"source": "sdna",
-"source_name": "SDNA",
-"official": false,
-"published": "2026-11-26T20:20+00:00",
-"sport": "football",
-"snippet": "Ο Ολυμπιακός προηγήθηκε με 2-0 απέναντι στη Μίλαν, αλλά γνώρισε την ήττα με 4-2 στο «Γ. Καραϊσκάκης» για τη League Phase του Europa League.",
-"also": [
-{
-"source": "gazzetta",
-"source_name": "Gazzetta",
-"url": "https://www.gazzetta.gr/football/europa-league/2590104/olympiakos-milan-ta-highlights-toy-mats-vid",
-"title": "Ολυμπιακός - Μίλαν: Τα highlights του ματς (vid)",
-"published": "2026-11-26T20:22+00:00"
-}
-],
-"id": "06b8f1383da0"
 }
 ]
 }
