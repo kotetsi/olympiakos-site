@@ -1,7 +1,19 @@
 {
-"generated_at": "2026-11-30T18:09:19+00:00",
+"generated_at": "2026-11-30T18:24:32+00:00",
 "count": 400,
 "items": [
+{
+"title": "Ολυμπιακός: Λίγο πριν το sold out στο ντέρμπι με τον Παναθηναϊκό",
+"url": "https://sportday.gr/podosfairo/367070_olympiakos-ligo-prin-to-sold-out-sto-ntermpi-me-ton-panathinaiko.html",
+"source": "sportday",
+"source_name": "Sportday",
+"official": false,
+"published": "2026-11-30T18:10+00:00",
+"sport": "football",
+"snippet": "Με τον κόσμο στο πλευρό του για ακόμα μία φορά ο Ολυμπιακός",
+"also": [],
+"id": "68498f0c32ec"
+},
 {
 "title": "Ολυμπιακός: Έφυγαν 30.000 εισιτήρια για το ντέρμπι με τον Παναθηναϊκό",
 "url": "https://www.novasports.gr/sport/podosfairo/event/greece-kipello-elladas/article/15261983/olympiakos-efygan-30-000-eisitiria-gia-to-ntermpi-me-ton-panathinaiko/",
@@ -5122,18 +5134,6 @@
 }
 ],
 "id": "06b8f1383da0"
-},
-{
-"title": "Αμορίμ: «Γλιτώσαμε το 0-3 και στο 2-1 άλλαξε όλο το ματς»",
-"url": "http://www.sport-fm.gr/article/5163718",
-"source": "sport-fm",
-"source_name": "Sport FM",
-"official": false,
-"published": "2026-11-26T20:18+00:00",
-"sport": "football",
-"snippet": "Στο πως το 2-1 της Μίλαν κόντρα στον Ολυμπιακό άλλαξε το ματς στάθηκε ο Ρούμπεν Αμορίμ μετά τη λήξη της αναμέτρησης στο «Καραϊσκάκης».",
-"also": [],
-"id": "a441ee344ae9"
 }
 ]
 }
