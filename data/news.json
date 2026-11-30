@@ -1,7 +1,31 @@
 {
-"generated_at": "2026-11-30T12:36:04+00:00",
+"generated_at": "2026-11-30T12:51:14+00:00",
 "count": 400,
 "items": [
+{
+"title": "Ολυμπιακός και ΑΕΚ επιμένουν",
+"url": "https://www.gazzetta.gr/football/superleague/2591019/olympiakos-kai-aek-epimenoyn",
+"source": "gazzetta",
+"source_name": "Gazzetta",
+"official": false,
+"published": "2026-11-30T12:50+00:00",
+"sport": "football",
+"snippet": "Ο Αντώνης Καρπετόπουλος τονίζει τις μικρές λεπτομέρειες των ματς της δωδέκατης αγωνιστικής που υπήρξε πολύ σημαντική για την συνέχεια του πρωταθλήματος.",
+"also": [],
+"id": "6c001a01a166"
+},
+{
+"title": "Ολυμπιακός: Ο Σπανούλης έδωσε στον Πλώτα την ευκαιρία που χρειάζεται ο Μπαρτζώκας",
+"url": "https://sportime.gr/olimpiakos/olimpiakos-o-spanoulis-edose-ston-plota-tin-efkeria-pou-chriazete-o-bartzokas?utm_source=rss&utm_medium=feed&utm_campaign=feed_all",
+"source": "sportime",
+"source_name": "Sportime",
+"official": false,
+"published": "2026-11-30T12:43+00:00",
+"sport": "general",
+"snippet": "Ο Νίκος Πλώτας έκανε το ντεμπούτο του στην Εθνική Ανδρών και ο Γιώργος Μπαρτζώκας έχει έναν επιπλέον λόγο να τον αξιοποιήσει στην περιφέρεια του Ολυμπιακού.",
+"also": [],
+"id": "902794e34e16"
+},
 {
 "title": "Νέο ΣΕΦ: Η πρώτη συναυλία που ανακοινώθηκε για το ανακαινισμένο γήπεδο του Ολυμπιακού",
 "url": "https://www.gazzetta.gr/plus/2591072/neo-sef-i-proti-synaylia-poy-anakoinothike-gia-anakainismeno-gipedo-toy-olympiakoy",
@@ -5102,30 +5126,6 @@
 "snippet": "",
 "also": [],
 "id": "91e1efc13d18"
-},
-{
-"title": "Ολυμπιακός: Παραμένει στην οκτάδα παρά την ήττα",
-"url": "https://sportime.gr/podosfairo/olimpiakos-parameni-stin-oktada-para-tin-itta?utm_source=rss&utm_medium=feed&utm_campaign=feed_all",
-"source": "sportime",
-"source_name": "Sportime",
-"official": false,
-"published": "2026-11-26T19:50+00:00",
-"sport": "football",
-"snippet": "Δείτε τη βαθμολογία του Europa League με όλες τις 36 ομάδες, τις θέσεις της πρώτης οκτάδας, τη ζώνη των playoffs και τη μάχη για την πρόκριση στα νοκ άουτ.",
-"also": [],
-"id": "83256c733727"
-},
-{
-"title": "Ολυμπιακός - Μίλαν: Το γκολ του Μορέιρα για το 2-4",
-"url": "https://www.gazzetta.gr/football/europa-league/2590098/olympiakos-milan-gkol-toy-moreira-gia-2-4",
-"source": "gazzetta",
-"source_name": "Gazzetta",
-"official": false,
-"published": "2026-11-26T19:49+00:00",
-"sport": "football",
-"snippet": "Στο 95' η Μίλαν έγραψε το τελικό 2-4 στο Φάληρο, με τον Μορέιρα να σκοράρει στην αντεπίθεση.",
-"also": [],
-"id": "c64d0d4ae59f"
 }
 ]
 }
