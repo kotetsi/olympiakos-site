@@ -1,7 +1,31 @@
 {
-"generated_at": "2026-11-30T16:38:29+00:00",
+"generated_at": "2026-11-30T16:53:36+00:00",
 "count": 400,
 "items": [
+{
+"title": "Ολυμπιακός: Η «έκρηξη» του Ζότα σε γκολ και… σπριντ!",
+"url": "https://www.novasports.gr/sport/podosfairo/event/super-league-1/article/15261910/olympiakos-i-ekriksi-tou-zota-se-gkol-kai-sprint/",
+"source": "novasports",
+"source_name": "Novasports",
+"official": false,
+"published": "2026-11-30T16:48+00:00",
+"sport": "football",
+"snippet": "Ο Ζότα Σίλβα δεν σταματά να τρέχει και αυτή την περίοδο δεν σταματά ούτε να σκοράρει. Ο Πορτογάλος έκλεισε τον Νοέμβριο ως πρώτος σκόρερ του Ολυμπιακού, πέτυχε…",
+"also": [],
+"id": "e0e1e62583e3"
+},
+{
+"title": "Ολυμπιακός: Ο Αλγουαθίλ βρήκε στο Novibet Stadium Κλεάνθης Βικελίδης έναν λόγο να μην χωρίσει Φορτούνη και Ρόκα",
+"url": "https://sportime.gr/olimpiakos/olimpiakos-o-algouathil-vrike-sto-novibet-stadium-kleanthis-vikelidis-enan-logo-na-min-chorisi-fortouni-ke-roka?utm_source=rss&utm_medium=feed&utm_campaign=feed_all",
+"source": "sportime",
+"source_name": "Sportime",
+"official": false,
+"published": "2026-11-30T16:39+00:00",
+"sport": "general",
+"snippet": "Ο Αλγουαθίλ βρήκε στο Novibet Stadium Κλεάνθης Βικελίδης μια ενδιαφέρουσα λύση με τη συνύπαρξη Φορτούνη, Ρόκα στην ενδεκάδα του Ολυμπιακού ενόψει Παναθηναϊκού.",
+"also": [],
+"id": "45614bd3d8c9"
+},
 {
 "title": "Ολυμπιακός: Ο Υβ Τριαντάφυλλος επισκέφθηκε το μουσείο των «ερυθρολεύκων»",
 "url": "https://sportday.gr/podosfairo/367050_olympiakos-o-yv-triantafyllos-episkefthike-to-mouseio-ton-erythrolefkon.html",
@@ -5102,30 +5126,6 @@
 "snippet": "Ο Ολυμπιακός ηττήθηκε από τη Μίλαν με 4-2 στο «Γ. Καραϊσκάκης», στην 5η αγωνιστική της League Phase του Europa League, αλλά ο στόχος παραμένει ολοζώντανος…",
 "also": [],
 "id": "8fdb950f1b82"
-},
-{
-"title": "Ολυμπιακός: Οι βαθμοί που χρειάζεται για την οκτάδα",
-"url": "https://www.gazzetta.gr/football/europa-league/2590100/olympiakos-oi-bathmoi-poy-hreiazetai-gia-tin-oktada",
-"source": "gazzetta",
-"source_name": "Gazzetta",
-"official": false,
-"published": "2026-11-26T20:05+00:00",
-"sport": "football",
-"snippet": "Ο Ολυμπιακός με 7 βαθμούς στα υπόλοιπα τρία παιχνίδια θα είναι λογικά στην οκτάδα της League Phase του Europa League.",
-"also": [],
-"id": "13a1c7f5d389"
-},
-{
-"title": "Η κριτική των παικτών του Ολυμπιακού: Ο Ζότα ξεχώρισε, η άμυνα κατέρρευσε",
-"url": "https://www.sdna.gr/podosfairo/1490751_i-kritiki-ton-paikton-toy-olympiakoy-o-zota-xehorise-i-amyna-katerreyse",
-"source": "sdna",
-"source_name": "SDNA",
-"official": false,
-"published": "2026-11-26T20:03+00:00",
-"sport": "football",
-"snippet": "Ο Ολυμπιακός γνώρισε την ήττα με 2-4 από τη Μίλαν, πληρώνοντας το μπλακ άουτ του δευτέρου ημιχρόνου. Κορυφαίος των «ερυθρολεύκων» ο Ζότα Σίλβα.",
-"also": [],
-"id": "8cad87284281"
 }
 ]
 }
