@@ -1,7 +1,31 @@
 {
-"generated_at": "2026-12-01T11:18:52+00:00",
+"generated_at": "2026-12-01T11:34:02+00:00",
 "count": 400,
 "items": [
+{
+"title": "Κύπελλο Ελλάδας: Ποιος περιγράφει το Παναθηναϊκός – Ολυμπιακός και τα άλλα επτά ματς της League Phase",
+"url": "https://www.sdna.gr/monimes-stiles/media/1492265_kypello-elladas-poios-perigrafei-panathinaikos-olympiakos-kai-ta-alla",
+"source": "sdna",
+"source_name": "SDNA",
+"official": false,
+"published": "2026-12-01T11:29+00:00",
+"sport": "general",
+"snippet": "Το πρόγραμμα, οι σπίκερ και οι ρεπόρτερ των οκτώ ταυτόχρονων μεταδόσεων. Γράφει ο Μιντιάρχης, Νίκος Μποζιονέλος",
+"also": [],
+"id": "000f355aa7fb"
+},
+{
+"title": "Παναθηναϊκός: Με τον Πελίστρι και τους νεαρούς Τερζή – Ιωάννου η αποστολή για το ντέρμπι “αιωνίων”",
+"url": "https://www.ertsports.gr/podosfairo/kypello-podosfairo/panathinaikos-me-ton-pelistri-kai-tous-nearous-terzi-ioannou-i-apostoli-gia-to-ntermpi-aionion/",
+"source": "ertsports",
+"source_name": "ERT Sports",
+"official": false,
+"published": "2026-12-01T11:25+00:00",
+"sport": "football",
+"snippet": "Ο Παναθηναϊκός αντιμετωπίζει αύριο (2/12, 19:00, ΕΡΑ ΣΠΟΡ) τον Ολυμπιακό στο \"Γεώργιος Καραϊσκάκης\" για την 5η και τελευταία αγωνιστική της League Phase του…",
+"also": [],
+"id": "e4175665e889"
+},
 {
 "title": "Παναθηναϊκός: Με Πελίστρι και Ιωάννου, αλλά χωρίς Πάλμερ-Μπράουν κόντρα στον Ολυμπιακό",
 "url": "https://www.gazzetta.gr/football/kypello-elladas/2591330/panathinaikos-me-pelistri-kai-ioannoy-alla-horis-palmer-mpraoyn",
@@ -25,6 +49,26 @@
 "snippet": "Σε εξέλιξη βρίσκονται οι εργασίες αναβάθμισης στο Στάδιο Ειρήνης και Φιλίας, με την ΚΑΕ Ολυμπιακός να «τρέχει» τις αλλαγές στο νέο ΣΕΦ. Ωστόσο, το φαληρικό…",
 "also": [],
 "id": "a751f241dcf3"
+},
+{
+"title": "Παναθηναϊκός: Με «γεμάτη» αποστολή στο ντέρμπι με Ολυμπιακό",
+"url": "http://www.sport-fm.gr/article/5164696",
+"source": "sport-fm",
+"source_name": "Sport FM",
+"official": false,
+"published": "2026-12-01T11:12+00:00",
+"sport": "general",
+"snippet": "Άπαντες πλην των τραυματιών και του Πάλμερ-Μπράουν συμπεριλαμβάνονται στην αποστολή του Παναθηναϊκού για το ντέρμπι του Superbet Κυπέλλου απέναντι στον…",
+"also": [
+{
+"source": "novasports",
+"source_name": "Novasports",
+"url": "https://www.novasports.gr/sport/podosfairo/event/super-league-1/article/15262813/panathinaikos-me-pelistri-i-apostoli-gia-to-ntermpi-me-ton-olympiako/",
+"title": "Παναθηναϊκός: Με Πελίστρι η αποστολή για το ντέρμπι με τον Ολυμπιακό",
+"published": "2026-12-01T11:21+00:00"
+}
+],
+"id": "2c0caf681e9c"
 },
 {
 "title": "Παναθηναϊκός: Επέστρεψε ο Πελίστρι για Ολυμπιακό, εκτός ο Κυριακόπουλος",
@@ -5089,42 +5133,6 @@
 "snippet": "Το λάθος του Ζέλσον κόντρα στη Μίλαν αποδείχθηκε καθοριστικό, όμως το διαχρονικό πρόβλημα του Ολυμπιακού στα άκρα της άμυνας παραμένει.",
 "also": [],
 "id": "5d33bd79f1bc"
-},
-{
-"title": "Με τι παίκτες θέλει να πάει στον τελικό ο Ολυμπιακός;",
-"url": "https://www.sdna.gr/podosfairo/1490927_me-ti-paiktes-thelei-na-paei-ston-teliko-o-olympiakos",
-"source": "sdna",
-"source_name": "SDNA",
-"official": false,
-"published": "2026-11-27T11:04+00:00",
-"sport": "football",
-"snippet": "Η Μίλαν ξεγύμνωσε έναν μεταγραφικό σχεδιασμό που απέχει πολύ από τις μεγάλες φιλοδοξίες του Ολυμπιακού. Γράφει ο Χρ. Σταθόπουλος.",
-"also": [],
-"id": "5fd6c5772b7a"
-},
-{
-"title": "Ολυμπιακός: Το παράπονο του Ντόρσεϊ που του γύρισε μπούμερανγκ",
-"url": "https://sportime.gr/olimpiakos/olimpiakos-to-parapono-tou-ntorsei-pou-tou-girise-boumerangk?utm_source=rss&utm_medium=feed&utm_campaign=feed_all",
-"source": "sportime",
-"source_name": "Sportime",
-"official": false,
-"published": "2026-11-27T11:03+00:00",
-"sport": "general",
-"snippet": "Το παλιό παράπονο του Τάιλερ Ντόρσεϊ στον Ολυμπιακό αποκτά νέα σημασία μετά τη μεγάλη εμφάνιση του Κόρι Τζόσεφ και την ήττα της Εθνικής από τη Γεωργία.",
-"also": [],
-"id": "3f595b9a2367"
-},
-{
-"title": "Ολυμπιακός: Ο άλλος πήρε τη ρεβάνς μέσα στο ίδιο το παιχνίδι…",
-"url": "https://www.gazzetta.gr/football/2590253/olympiakos-o-allos-pire-ti-rebans-mesa-sto-idio-paihnidi",
-"source": "gazzetta",
-"source_name": "Gazzetta",
-"official": false,
-"published": "2026-11-27T10:15+00:00",
-"sport": "football",
-"snippet": "Ο Κώστας Νικολακόπουλος εξηγεί μέσα από το blog του στο Gazzetta πώς προέκυψε αυτό το 2-4 από 2-0 του Ολυμπιακού από τη Μίλαν στο Καραϊσκάκη.",
-"also": [],
-"id": "51d2bbfdd828"
 }
 ]
 }
