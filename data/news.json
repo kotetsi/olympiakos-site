@@ -1,7 +1,31 @@
 {
-"generated_at": "2026-12-01T15:06:00+00:00",
+"generated_at": "2026-12-01T15:21:07+00:00",
 "count": 400,
 "items": [
+{
+"title": "Παναθηναϊκός: Σε γενική διάθεση τα εισιτήρια με τον Ολυμπιακό",
+"url": "https://www.sdna.gr/mpasket/1492324_panathinaikos-se-geniki-diathesi-ta-eisitiria-me-ton-olympiako",
+"source": "sdna",
+"source_name": "SDNA",
+"official": false,
+"published": "2026-12-01T15:12+00:00",
+"sport": "basket",
+"snippet": "Η ΚΑΕ Παναθηναϊκός ανακοίνωσε πως τέθηκαν πλέον προς γενική διάθεση τα εισιτήρια για το παιχνίδι με τον Ολυμπιακό (11/12, 21:15).",
+"also": [],
+"id": "4ed1d20ebbc6"
+},
+{
+"title": "Παναθηναϊκός: Ξεκίνησε η διάθεση των εισιτηρίων για τον Ολυμπιακό",
+"url": "https://www.gazzetta.gr/basketball/euroleague/2591399/panathinaikos-xekinise-i-diathesi-ton-eisitirion-gia-ton-olympiako",
+"source": "gazzetta",
+"source_name": "Gazzetta",
+"official": false,
+"published": "2026-12-01T15:09+00:00",
+"sport": "basket",
+"snippet": "Η ΚΑΕ Παναθηναϊκός έκανε γνωστό πως βγήκαν στον «αέρα» τα εισιτήρια ενόψει της αναμέτρησης κόντρα στον Ολυμπιακό.",
+"also": [],
+"id": "62decf7c779d"
+},
 {
 "title": "Ολυμπιακός: Η εξίσωση της ενδεκάδας για το ντέρμπι με τον Παναθηναϊκό",
 "url": "https://www.sdna.gr/podosfairo/1492321_olympiakos-i-exisosi-tis-endekadas-gia-ntermpi-me-ton-panathinaiko",
@@ -39,14 +63,14 @@
 "id": "a77dad693492"
 },
 {
-"title": "Ολυμπιακός: Η Άμι έκανε 19.000 χιλιόμετρα από την Ιαπωνία με αγάπη για τους “ερυθρόλευκους”",
+"title": "Ολυμπιακός: Η Άμι από την Ιαπωνία έκανε 19.000 χιλιόμετρα με αγάπη για τους “ερυθρόλευκους”",
 "url": "https://www.eurohoops.net/el/euroleague-el-2/2043398/apo-tin-iaponia-me-agapi-gia-ton-olimpiako-i-ami-ekane-19-000-chiliometra-gia-tous-erithrolefkous/",
 "source": "eurohoops",
 "source_name": "Eurohoops",
 "official": false,
 "published": "2026-12-01T13:17+00:00",
 "sport": "basket",
-"snippet": "Μία απίστευτη ιστορία συνοδεύει την Άμι από την Ιαπωνία και τον Ολυμπιακό. The post Ολυμπιακός: Η Άμι έκανε 19.000 χιλιόμετρα από την Ιαπωνία με αγάπη για τους…",
+"snippet": "Μία απίστευτη ιστορία συνοδεύει την Άμι από την Ιαπωνία και τον Ολυμπιακό. The post Ολυμπιακός: Η Άμι από την Ιαπωνία έκανε 19.000 χιλιόμετρα με αγάπη για τους…",
 "also": [],
 "id": "03dfe4c3892b"
 },
@@ -5102,30 +5126,6 @@
 "snippet": "Ο Γιαν Μοντέρο συνεχίζει τη διαδικασία αποθεραπείας του έπειτα από την εγχείρηση στην οποία υποβλήθηκε για να ξεπεράσει το πρόβλημα στον μηνίσκο, με στόχο να…",
 "also": [],
 "id": "79bc5d048e83"
-},
-{
-"title": "Τα εισιτήρια του αγώνα Celje – Ολυμπιακός",
-"url": "https://www.olympiacos.org/2026/11/27/ta-eisitiria-tou-agona-celje-olympiakos/",
-"source": "olympiacos-org",
-"source_name": "Olympiacos.org",
-"official": true,
-"published": "2026-11-27T15:59+00:00",
-"sport": "general",
-"snippet": "Ενημέρωση της ΠΑΕ Ολυμπιακός για τα εισιτήρια του εκτός έδρας αγώνα απέναντι στην Celje.",
-"also": [],
-"id": "ddec02833454"
-},
-{
-"title": "Την... είπε στους οπαδούς του Ολυμπιακού ο Χάτσισον, που τον πληρώνει ο Μαρινάκης - Αλλά μπορεί να το έκανε και επίτηδες!",
-"url": "https://sportime.gr/podosfairo/tin-ipe-stous-opadous-tou-olimpiakou-o-chatsison-pou-ton-plironi-o-marinakis-alla-bori-na-to-ekane-ke-epitides?utm_source=rss&utm_medium=feed&utm_campaign=feed_all",
-"source": "sportime",
-"source_name": "Sportime",
-"official": false,
-"published": "2026-11-27T15:47+00:00",
-"sport": "football",
-"snippet": "Ο Ομάρι Χάτσισον σχολίασε τους οπαδούς του Ολυμπιακού μετά το 2-4 από τη Μίλαν. Μήπως θέλησε να κόψει τη συζήτηση για πιθανό δανεισμό του;",
-"also": [],
-"id": "7363b6c6f477"
 }
 ]
 }
