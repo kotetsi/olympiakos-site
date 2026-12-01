@@ -1,7 +1,31 @@
 {
-"generated_at": "2026-12-01T16:36:48+00:00",
+"generated_at": "2026-12-01T16:52:03+00:00",
 "count": 400,
 "items": [
+{
+"title": "Ολυμπιακός: Πρόβλημα με Ρόκα!",
+"url": "https://www.novasports.gr/sport/podosfairo/event/super-league-1/article/15263147/olympiakos-provlima-me-roka/",
+"source": "novasports",
+"source_name": "Novasports",
+"official": false,
+"published": "2026-12-01T16:39+00:00",
+"sport": "football",
+"snippet": "Ακόμη ένα πρόβλημα τραυματισμού στον Ολυμπιακό και για τον Ιμανόλ Αλγκουαθίλ, καθώς ο Ζοέλ Ρόκα ταλαιπωρείται με ενοχλήσεις. Ο Ισπανός εξτρέμ δέχθηκε κλωτσιά…",
+"also": [],
+"id": "ae449a5f3d0e"
+},
+{
+"title": "Ολυμπιακός: Ο Έσε είναι πιο απαραίτητος με την Τσέλιε παρά με τον Παναθηναϊκό",
+"url": "https://sportime.gr/olimpiakos/olimpiakos-o-ese-ine-pio-aparetitos-me-tin-tselie-para-me-ton-panathinaiko?utm_source=rss&utm_medium=feed&utm_campaign=feed_all",
+"source": "sportime",
+"source_name": "Sportime",
+"official": false,
+"published": "2026-12-01T16:35+00:00",
+"sport": "general",
+"snippet": "Η ευρωπαϊκή λίστα του Ολυμπιακού και η βαθμολογία του Κυπέλλου εξηγούν γιατί ο Σαντιάγκο Έσε είναι πιο απαραίτητος απέναντι στην Τσέλιε.",
+"also": [],
+"id": "bd5193075756"
+},
 {
 "title": "Το Σάββατο (5/12) το Ολυμπιακός - Παναθηναϊκός",
 "url": "https://www.sdna.gr/bolei/1492355_sabbato-5/12-olympiakos-panathinaikos",
@@ -5078,38 +5102,6 @@
 "snippet": "Το κορεό του Ολυμπιακού απέναντι στη Μίλαν κέρδισε διεθνή προβολή. Το Ultras Clips αναδεικνύει το «Με θυμάσαι;» και τη σύνδεση με το ιστορικό 3-1 του 2018.",
 "also": [],
 "id": "c522c49756cf"
-},
-{
-"title": "Παναθηναϊκός: Καταγγελία κατά του Ολυμπιακού στην Euroleague",
-"url": "https://sportime.gr/panathinaikos-bc/panathinaikos-katangelia-kata-tou-olimpiakou-stin-euroleague?utm_source=rss&utm_medium=feed&utm_campaign=feed_all",
-"source": "sportime",
-"source_name": "Sportime",
-"official": false,
-"published": "2026-11-27T16:26+00:00",
-"sport": "basket",
-"snippet": "Ο Παναθηναϊκός κατήγγειλε τον Ολυμπιακό στην EuroLeague για πανό και συνθήματα στη SUNEL Arena, στον αγώνα με τη Χάποελ Τελ Αβίβ της Αθήνας.",
-"also": [
-{
-"source": "gazzetta",
-"source_name": "Gazzetta",
-"url": "https://www.gazzetta.gr/basketball/euroleague/2590363/panathinaikos-kataggelia-sti-euroleague-gia-ton-olympiako",
-"title": "Παναθηναϊκός: Καταγγελία στη Euroleague για τον Ολυμπιακό",
-"published": "2026-11-27T16:29+00:00"
-}
-],
-"id": "67d1e3e551ed"
-},
-{
-"title": "Ολυμπιακός: Αναβολή στο ντέρμπι με την ΑΕΚ – Πότε αναμένεται να γίνει",
-"url": "https://sportday.gr/podosfairo/366745_olympiakos-anavoli-sto-ntermpi-me-tin-aek-pote-anamenetai-na-ginei.html",
-"source": "sportday",
-"source_name": "Sportday",
-"official": false,
-"published": "2026-11-27T16:21+00:00",
-"sport": "football",
-"snippet": "Ο Ολυμπιακός έκανε χρήση του δικαιώματος αναβολής αγώνα πρωταθλήματος, αλλάζει ημερομηνία το ντέρμπι με την ΑΕΚ...",
-"also": [],
-"id": "0b2ddb9f9098"
 }
 ]
 }
