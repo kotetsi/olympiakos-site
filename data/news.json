@@ -1,7 +1,55 @@
 {
-"generated_at": "2026-12-01T15:21:07+00:00",
+"generated_at": "2026-12-01T15:36:14+00:00",
 "count": 400,
 "items": [
+{
+"title": "Παναθηναϊκός: Η αποστολή κόντρα στον Ολυμπιακό",
+"url": "https://sportday.gr/podosfairo/367145_panathinaikos-i-apostoli-kontra-ston-olympiako.html",
+"source": "sportday",
+"source_name": "Sportday",
+"official": false,
+"published": "2026-12-01T15:31+00:00",
+"sport": "football",
+"snippet": "Δείτε ποιους παίκτες επέλεξε ο Τζέικομπ Νίστρουπ για την αποστολή στο ντέρμπι Ολυμπιακός - Παναθηναϊκός (2/12, 19:00), για λογαριασμό της 5ης αγωνιστικής της…",
+"also": [],
+"id": "046fd5719a62"
+},
+{
+"title": "Το 2027 το Ολυμπιακός – Παναθηναϊκός, αργότερα τον Ιανουάριο το πρώτο ντέρμπι Παναθηναϊκός – ΑΕΚ!",
+"url": "https://www.novasports.gr/pingk-pongk/article/15263014/to-2027-to-olympiakos-panathinaikos-argotera-ton-ianouario-to-proto-ntermpi-panathinaikos-aek/",
+"source": "novasports",
+"source_name": "Novasports",
+"official": false,
+"published": "2026-12-01T15:29+00:00",
+"sport": "general",
+"snippet": "Αναμενόταν με ζωηρό ενδιαφέρον το συμπλήρωμα ημερομηνιών για αγωνιστικές εκδηλώσεις του 2027, καθώς έπρεπε να υπολογιστούν νωρίτερα διοργανώσεις της Παγκόσμιας…",
+"also": [],
+"id": "d3883ef1a957"
+},
+{
+"title": "Παναθηναϊκός: Τα εισιτήρια για το ντέρμπι με Ολυμπιακό στην Ευρωλίγκα",
+"url": "https://www.eurohoops.net/el/euroleague-el-2/2043439/panathinaikos-ta-isitiria-gia-to-ntermpi-me-olimpiako-stin-evroligka/",
+"source": "eurohoops",
+"source_name": "Eurohoops",
+"official": false,
+"published": "2026-12-01T15:22+00:00",
+"sport": "basket",
+"snippet": "Ξεκίνησε η γενική προπώληση των μεμονωμένων εισιτηρίων για το ντέρμπι του Παναθηναϊκού κόντρα στον Ολυμπιακό στο ΟΑΚΑ (11/12) για την Ευρωλίγκα. The post…",
+"also": [],
+"id": "38a4a3c136cb"
+},
+{
+"title": "EuroLeague: Στον «αέρα» τα εισιτήρια για το ντέρμπι Παναθηναϊκός – Ολυμπιακός!",
+"url": "https://www.novasports.gr/sport/mpasket/event/euroleague/article/15263021/euroleague-ston-aera-ta-eisitiria-gia-to-ntermpi-panathinaikos-olympiakos/",
+"source": "novasports",
+"source_name": "Novasports",
+"official": false,
+"published": "2026-12-01T15:21+00:00",
+"sport": "basket",
+"snippet": "Η ΚΑΕ Παναθηναϊκός γνωστοποίησε επίσημα πως τέθηκαν σε κυκλοφορία τα εισιτήρια ενόψει της αναμέτρησης κόντρα στον Ολυμπιακό, η οποία θα διεξαχθεί στις 11…",
+"also": [],
+"id": "da7cd537b364"
+},
 {
 "title": "Παναθηναϊκός: Σε γενική διάθεση τα εισιτήρια με τον Ολυμπιακό",
 "url": "https://www.sdna.gr/mpasket/1492324_panathinaikos-se-geniki-diathesi-ta-eisitiria-me-ton-olympiako",
@@ -5070,62 +5118,6 @@
 "snippet": "Ο Ολυμπιακός είναι με το «ένα πόδι» στους «16» του EHF European Cup, μετά την άνετη επικράτηση της Σλόγκα Ντομπόζ με το ευρύ 50-39.",
 "also": [],
 "id": "3a31575a3267"
-},
-{
-"title": "Καταγγελία του Παναθηναϊκού στην EuroLeague κατά του Ολυμπιακού για πανό και συνθήματα στο ματς με Χάποελ",
-"url": "http://www.sport-fm.gr/article/5163891",
-"source": "sport-fm",
-"source_name": "Sport FM",
-"official": false,
-"published": "2026-11-27T16:15+00:00",
-"sport": "basket",
-"snippet": "Ο Παναθηναϊκός AKTOR και ο Δημήτρης Γιαννακόπουλος κατέθεσαν καταγγελία στην EuroLeague, με αντικείμενο όσα συνέβησαν στη SUNEL Arena, στην αναμέτρηση του…",
-"also": [],
-"id": "27765d1316a1"
-},
-{
-"title": "Επίσημη η αναβολή του Ολυμπιακός-ΑΕΚ",
-"url": "http://www.sport-fm.gr/article/5163890",
-"source": "sport-fm",
-"source_name": "Sport FM",
-"official": false,
-"published": "2026-11-27T16:15+00:00",
-"sport": "general",
-"snippet": "Επισημοποιήθηκε η αναβολή του ντέρμπι ανάμεσα στον Ολυμπιακό και την ΑΕΚ για τη 13η αγωνιστικη.",
-"also": [
-{
-"source": "sdna",
-"source_name": "SDNA",
-"url": "https://www.sdna.gr/podosfairo/1491080_episimi-i-anaboli-toy-olympiakos-aek",
-"title": "Επίσημη η αναβολή του Ολυμπιακός-ΑΕΚ",
-"published": "2026-11-27T16:24+00:00"
-}
-],
-"id": "f2c84cbedc9b"
-},
-{
-"title": "Ο Γιώργος Σίμος αναλύει: Τι θα δούμε στα ντέρμπι ΑΕΚ-ΠΑΟΚ και Άρης-Ολυμπιακός",
-"url": "https://www.metrosport.gr/o-giorgos-simos-analyei-ti-tha-doyme-sta-ntermpi-aek-paok-kai-aris-olympiakos-1335068",
-"source": "metrosport",
-"source_name": "Metrosport",
-"official": false,
-"published": "2026-11-27T16:05+00:00",
-"sport": "general",
-"snippet": "Τις σκέψεις του για τη 12η αγωνιστική και τα ντέρμπι που έχει με τον Άρη να υποδέχεται τον Ολυμπιακό και την ΑΕΚ να φιλοξενεί τον ΠΑΟΚ κατέθεσε στο ...",
-"also": [],
-"id": "e69b02eb8e0f"
-},
-{
-"title": "Ολυμπιακός: Προχωράει η αποκατάσταση του Μοντέρο!",
-"url": "https://www.novasports.gr/sport/mpasket/event/euroleague/article/15255929/olympiakos-proxoraei-i-apokatastasi-tou-montero/",
-"source": "novasports",
-"source_name": "Novasports",
-"official": false,
-"published": "2026-11-27T16:02+00:00",
-"sport": "basket",
-"snippet": "Ο Γιαν Μοντέρο συνεχίζει τη διαδικασία αποθεραπείας του έπειτα από την εγχείρηση στην οποία υποβλήθηκε για να ξεπεράσει το πρόβλημα στον μηνίσκο, με στόχο να…",
-"also": [],
-"id": "79bc5d048e83"
 }
 ]
 }
