@@ -1,7 +1,19 @@
 {
-"generated_at": "2026-12-01T17:07:13+00:00",
+"generated_at": "2026-12-01T17:22:25+00:00",
 "count": 400,
 "items": [
+{
+"title": "Ολυμπιακός: Εκτός με Παναθηναϊκό λόγω τραυματισμού ο Ρόκα",
+"url": "https://www.gazzetta.gr/football/kypello-elladas/2591441/olympiakos-ektos-me-panathinaiko-logo-traymatismoy-o-roka",
+"source": "gazzetta",
+"source_name": "Gazzetta",
+"official": false,
+"published": "2026-12-01T17:21+00:00",
+"sport": "football",
+"snippet": "Ο Γιοέλ Ρόκα έχει θέμα τραυματισμού μετά από κλωτσιά που δέχθηκε στον αγώνα με τον Άρη την περασμένη Κυριακή.",
+"also": [],
+"id": "08d93d9b5f27"
+},
 {
 "title": "Ολυμπιακός: Πρόβλημα με Ρόκα!",
 "url": "https://www.novasports.gr/sport/podosfairo/event/super-league-1/article/15263147/olympiakos-provlima-me-roka/",
@@ -5090,18 +5102,6 @@
 "snippet": "Αναβλήθηκε το ντέρμπι Ολυμπιακός - ΑΕΚ της 5ης Δεκεμβρίου μετά το αίτημα των Πειραιωτών. Πότε μπορεί να γίνει ο αγώνας της 13ης αγωνιστικής της Super League.",
 "also": [],
 "id": "99167363ce5a"
-},
-{
-"title": "Ολυμπιακός: Θέμα στο Ultras Clips το κορεό με τη Μίλαν",
-"url": "https://sportime.gr/podosfairo/olimpiakos-thema-sto-ultras-clips-to-koreo-me-ti-milan?utm_source=rss&utm_medium=feed&utm_campaign=feed_all",
-"source": "sportime",
-"source_name": "Sportime",
-"official": false,
-"published": "2026-11-27T16:27+00:00",
-"sport": "football",
-"snippet": "Το κορεό του Ολυμπιακού απέναντι στη Μίλαν κέρδισε διεθνή προβολή. Το Ultras Clips αναδεικνύει το «Με θυμάσαι;» και τη σύνδεση με το ιστορικό 3-1 του 2018.",
-"also": [],
-"id": "c522c49756cf"
 }
 ]
 }
