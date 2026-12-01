@@ -1,7 +1,31 @@
 {
-"generated_at": "2026-12-01T10:18:18+00:00",
+"generated_at": "2026-12-01T10:33:25+00:00",
 "count": 400,
 "items": [
+{
+"title": "Εξάντληση θέσεων ΑμεΑ για τον αγώνα Ολυμπιακός – Παναθηναϊκός",
+"url": "https://www.olympiacos.org/2026/12/01/eksantlisi-theseon-amea-gia-ton-agona-olympiakos-panathinaikos-10/",
+"source": "olympiacos-org",
+"source_name": "Olympiacos.org",
+"official": true,
+"published": "2026-12-01T10:32+00:00",
+"sport": "football",
+"snippet": "Ενημέρωση της ΠΑΕ Ολυμπιακός για τις θέσεις ΑμεΑ της αναμέτρησης στο «Γ. Καραϊσκάκης».",
+"also": [],
+"id": "a6ff6358bde6"
+},
+{
+"title": "Ολυμπιακός: Ο Ντόρσεϊ κινδυνεύει να κοστίσει δύο μεταγραφές στους Αγγελόπουλους",
+"url": "https://sportime.gr/olimpiakos/olimpiakos-o-ntorsei-kindinevi-na-kostisi-dio-metagrafes-stous-angelopoulous?utm_source=rss&utm_medium=feed&utm_campaign=feed_all",
+"source": "sportime",
+"source_name": "Sportime",
+"official": false,
+"published": "2026-12-01T10:19+00:00",
+"sport": "football",
+"snippet": "Η πιθανή αποχώρηση του Τάιλερ Ντόρσεϊ από τον Ολυμπιακό κρύβει μια μεταγραφική παγίδα για τους Αγγελόπουλους και τον σχεδιασμό του Γιώργου Μπαρτζώκα.",
+"also": [],
+"id": "87fc469fde3b"
+},
 {
 "title": "Άρης: Η συγκυρία για Βοριαζίδη και τα λεπτά του Νινγκ με Ολυμπιακό",
 "url": "https://www.metrosport.gr/aris-i-sygkyria-gia-voriazidi-kai-ta-lepta-toy-ningk-me-olympiako-1335463",
@@ -5094,38 +5118,6 @@
 "snippet": "Ο Ολυμπιακός ετοιμάζεται να κάνει απόψε το πρώτο αποφασιστικό βήμα για την εξασφάλιση της παρουσίας του στις 16 κορυφαίες ομάδες του EHF European...",
 "also": [],
 "id": "ed399aa6546d"
-},
-{
-"title": "«Έκραξε» τον παίκτη του ο Αμορίμ για τον πανηγυρισμό μπροστά στον κόσμο του Ολυμπιακού: «Πρέπει να ωριμάσει...»",
-"url": "https://www.sdna.gr/podosfairo/1490940_ekraxe-ton-paikti-toy-o-amorim-gia-ton-panigyrismo-mprosta-ston-kosmo-toy",
-"source": "sdna",
-"source_name": "SDNA",
-"official": false,
-"published": "2026-11-27T08:40+00:00",
-"sport": "football",
-"snippet": "Ο τεχνικός της Μίλαν απολογήθηκε για τη συμπεριφορά του Ντιέγκο Μορέιρα μετά το τέταρτο γκολ που πέτυχε στο Καραϊσκάκη.",
-"also": [
-{
-"source": "sport-fm",
-"source_name": "Sport FM",
-"url": "http://www.sport-fm.gr/article/5163819",
-"title": "«Πρέπει να ωριμάσει»: Απολογήθηκε ο Αμορίμ για τον πανηγυρισμό του Μορέιρα μπροστά στον κόσμο του Ολυμπιακού",
-"published": "2026-11-27T09:00+00:00"
-}
-],
-"id": "dba99d0289f6"
-},
-{
-"title": "«Ο Ολυμπιακός δεν είχε αλλαγή στο κέντρο, έμεινε από δυνάμεις» (audio)",
-"url": "https://www.ertsports.gr/omades/olympiakos/o-olympiakos-den-eixe-allagi-sto-kentro-emeine-apo-dynameis-audio/",
-"source": "ertsports",
-"source_name": "ERT Sports",
-"official": false,
-"published": "2026-11-27T08:38+00:00",
-"sport": "football",
-"snippet": "Σε μια βραδιά που έμοιαζε ιδανική για τον Ολυμπιακό, η ομάδα του Ιμανόλ Αλγουαθίλ υπέστη μια οδυνηρή ήττα με ανατροπή από τη Μίλαν (από 2-0 σε 2-4)…",
-"also": [],
-"id": "973246265d46"
 }
 ]
 }
