@@ -1,7 +1,19 @@
 {
-"generated_at": "2026-12-01T06:31:06+00:00",
+"generated_at": "2026-12-01T06:46:13+00:00",
 "count": 400,
 "items": [
+{
+"title": "Ολυμπιακός: Η παγίδα που κρύβει η ανταλλαγή του Ντόρσεϊ",
+"url": "https://sportime.gr/olimpiakos/olimpiakos-i-pagida-pou-krivi-i-antallagi-tou-ntorsei?utm_source=rss&utm_medium=feed&utm_campaign=feed_all",
+"source": "sportime",
+"source_name": "Sportime",
+"official": false,
+"published": "2026-12-01T06:34+00:00",
+"sport": "general",
+"snippet": "Η πιθανή ανταλλαγή του Τάιλερ Ντόρσεϊ δημιουργεί ένα δεύτερο πρόβλημα στον Ολυμπιακό και αλλάζει τις ανάγκες του Γιώργου Μπαρτζώκα στην περιφέρεια.",
+"also": [],
+"id": "521db91548d3"
+},
 {
 "title": "Ολυμπιακός: Ώρα αποφάσεων για ενίσχυση – Τα λένε Μονκαντά και Αλγκουαθίλ",
 "url": "https://www.sdna.gr/podosfairo/1492186_olympiakos-ora-apofaseon-gia-enishysi-ta-lene-monkanta-kai-algkoyathil",
@@ -5129,18 +5141,6 @@
 "snippet": "Στο επίκεντρο μεταγραφικών σεναρίων βρίσκεται ο Παναγιώτης Ανδρέου, καθώς δημοσιεύματα από την Κύπρο αναφέρουν πως ο Ολυμπιακός παρακολουθεί την περίπτωσή του…",
 "also": [],
 "id": "e6308ac9e92d"
-},
-{
-"title": "Τα σχόλια στον bwinΣΠΟΡ FM 94,6 για τις ήττες Ολυμπιακού, Παναθηναϊκού και ΟΦΗ",
-"url": "http://www.sport-fm.gr/article/5163763",
-"source": "sport-fm",
-"source_name": "Sport FM",
-"official": false,
-"published": "2026-11-26T23:18+00:00",
-"sport": "general",
-"snippet": "Ακούστε όλα όσα σχολίασαν οι παραγωγοί και οι ρεπόρτερ του bwinΣΠΟΡ FM 94,6 μετά τις ήττες του Ολυμπιακού από τη Μίλαν, του Παναθηναϊκού από τη Νόρτζελαντ και…",
-"also": [],
-"id": "9478f637593d"
 }
 ]
 }
