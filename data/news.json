@@ -1,7 +1,19 @@
 {
-"generated_at": "2026-12-01T20:54:27+00:00",
+"generated_at": "2026-12-01T21:09:36+00:00",
 "count": 400,
 "items": [
+{
+"title": "CAS: Η εξέλιξη για την περίπτωση του Ολυμπιακού και της Αγίας Άννας για Κωστούλα",
+"url": "https://www.gazzetta.gr/football/superleague/2591526/cas-i-exelixi-gia-tin-periptosi-toy-olympiakoy-kai-tis-agias-annas-gia",
+"source": "gazzetta",
+"source_name": "Gazzetta",
+"official": false,
+"published": "2026-12-01T21:05+00:00",
+"sport": "football",
+"snippet": "Το CAS δεν έκανε σύμφωνα με πληροφορίες δεκτό το αίτημα του Ολυμπιακού για την περίπτωση Κωστούλα και απεφάνθη υπέρ του σωματείου της Θεσσαλίας και του…",
+"also": [],
+"id": "f4572681a10d"
+},
 {
 "title": "Ο Μόρο της Μπολόνια προτάθηκε σε Ολυμπιακό, Παναθηναϊκό και ΑΕΚ",
 "url": "https://www.sdna.gr/podosfairo/1492395_o-moro-tis-mpolonia-protathike-se-olympiako-panathinaiko-kai-aek",
@@ -5065,18 +5077,6 @@
 "snippet": "Ο Μιχάλης Γρηγορίου μίλησε για τη δύσκολη αναμέτρηση του Άρη με τον Ολυμπιακό, τονίζοντας την ανάγκη για μια αψεγάδιαστη εμφάνιση και τη στήριξη του κόσμου.",
 "also": [],
 "id": "ac7c1bf00a13"
-},
-{
-"title": "Παναθηναϊκός: Κατήγγειλε στον Αθλητικό Δικαστή, Ολυμπιακό και Μπαρτζώκα",
-"url": "https://sportday.gr/basket/366768_panathinaikos-katingeile-ston-athlitiko-dikasti-olympiako-kai-mpartzoka.html",
-"source": "sportday",
-"source_name": "Sportday",
-"official": false,
-"published": "2026-11-27T18:41+00:00",
-"sport": "basket",
-"snippet": "Ο Παναθηναϊκός στέλνει στον αθλητικό δικαστή του ΕΣΑΚΕ τον Ολυμπιακό και τον Μπαρτζώκα",
-"also": [],
-"id": "f071b3e0a713"
 }
 ]
 }
