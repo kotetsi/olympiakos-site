@@ -1,7 +1,55 @@
 {
-"generated_at": "2026-12-01T11:03:46+00:00",
+"generated_at": "2026-12-01T11:18:52+00:00",
 "count": 400,
 "items": [
+{
+"title": "Παναθηναϊκός: Με Πελίστρι και Ιωάννου, αλλά χωρίς Πάλμερ-Μπράουν κόντρα στον Ολυμπιακό",
+"url": "https://www.gazzetta.gr/football/kypello-elladas/2591330/panathinaikos-me-pelistri-kai-ioannoy-alla-horis-palmer-mpraoyn",
+"source": "gazzetta",
+"source_name": "Gazzetta",
+"official": false,
+"published": "2026-12-01T11:14+00:00",
+"sport": "football",
+"snippet": "Ο Τζέικομπ Νίστρουπ συμπεριέλαβε στην αποστολή για τον αγώνα Κυπέλλου με τον Ολυμπιακό τον Πελίστρι και τον νεαρό Ιωάννου, αλλά όχι τον Πάλμερ-Μπράουν.",
+"also": [],
+"id": "0c5c0804e36e"
+},
+{
+"title": "Ολυμπιακός: Η αφίσα της συναυλίας του Sting αποκαλύπτει τη νέα διαρρύθμιση του ΣΕΦ!",
+"url": "https://www.novasports.gr/sport/mpasket/event/euroleague/article/15262804/olympiakos-i-afisa-tis-synaylias-tou-sting-apokalyptei-ti-nea-diarrythmisi-tou-sef/",
+"source": "novasports",
+"source_name": "Novasports",
+"official": false,
+"published": "2026-12-01T11:14+00:00",
+"sport": "basket",
+"snippet": "Σε εξέλιξη βρίσκονται οι εργασίες αναβάθμισης στο Στάδιο Ειρήνης και Φιλίας, με την ΚΑΕ Ολυμπιακός να «τρέχει» τις αλλαγές στο νέο ΣΕΦ. Ωστόσο, το φαληρικό…",
+"also": [],
+"id": "a751f241dcf3"
+},
+{
+"title": "Παναθηναϊκός: Επέστρεψε ο Πελίστρι για Ολυμπιακό, εκτός ο Κυριακόπουλος",
+"url": "https://www.sdna.gr/podosfairo/1492258_panathinaikos-epestrepse-o-pelistri-gia-olympiako-ektos-o-kyriakopoylos",
+"source": "sdna",
+"source_name": "SDNA",
+"official": false,
+"published": "2026-12-01T11:08+00:00",
+"sport": "football",
+"snippet": "Στην αποστολή του Τριφυλλιού για τον αγώνα με τον Ολυμπιακό στο Superbet Κύπελλο Ελλάδας επέστρεψε ο Φακούντο Πελίστρι. Χάνει ακόμη ένα παιχνίδι ο...",
+"also": [],
+"id": "aa816883093f"
+},
+{
+"title": "Δεσύλλας: «Έχει έξτρα κίνητρο με Ολυμπιακό ο Παναθηναϊκός-Εκτιμώ θα γίνουν 4-5 αλλαγές»",
+"url": "http://www.sport-fm.gr/article/5164694",
+"source": "sport-fm",
+"source_name": "Sport FM",
+"official": false,
+"published": "2026-12-01T11:01+00:00",
+"sport": "general",
+"snippet": "Ο Διονύσης Δεσύλλας μίλησε για το αυριανό ντέρμπι Κυπέλλου του Παναθηναϊκού με τον Ολυμπιακό στο Φάληρο.",
+"also": [],
+"id": "e51e33ea10f9"
+},
 {
 "title": "Ολυμπιακός: Από το χαμηλό βαρομετρικό στο 50% ευστοχίας!",
 "url": "https://www.gazzetta.gr/football/superleague/2591303/olympiakos-apo-hamilo-barometriko-sto-50-eystohias",
@@ -198,6 +246,13 @@
 "url": "https://www.novasports.gr/category/every-day-bet/article/15262007/to-ntermpi-tou-kypellou-olympiakos-panathinaikos-me-enisxymenes-apodoseis-apo-to-pame-stoixima/",
 "title": "Το ντέρμπι του Κυπέλλου Ολυμπιακός-Παναθηναϊκός με ενισχυμένες αποδόσεις από το ΠΑΜΕ ΣΤΟΙΧΗΜΑ",
 "published": "2026-12-01T08:00+00:00"
+},
+{
+"source": "sportime",
+"source_name": "Sportime",
+"url": "https://sportime.gr/sportime-bet/to-ntermpi-tou-kipellou-olimpiakos-panathinaikos-me-enischimenes-apodosis-apo-to-pame-stichima?utm_source=rss&utm_medium=feed&utm_campaign=feed_all",
+"title": "Το ντέρμπι του Κυπέλλου Ολυμπιακός-Παναθηναϊκός με ενισχυμένες αποδόσεις από το ΠΑΜΕ ΣΤΟΙΧΗΜΑ",
+"published": "2026-12-01T11:03+00:00"
 }
 ],
 "id": "a553723dabda"
@@ -5070,54 +5125,6 @@
 "snippet": "Ο Κώστας Νικολακόπουλος εξηγεί μέσα από το blog του στο Gazzetta πώς προέκυψε αυτό το 2-4 από 2-0 του Ολυμπιακού από τη Μίλαν στο Καραϊσκάκη.",
 "also": [],
 "id": "51d2bbfdd828"
-},
-{
-"title": "ΚΑΕ Ολυμπιακός: «Υπηρέτησε με πάθος και αφοσίωση τη δημοσιογραφία μέσα από το ξεχωριστό του ύφος»",
-"url": "http://www.sport-fm.gr/article/5163834",
-"source": "sport-fm",
-"source_name": "Sport FM",
-"official": false,
-"published": "2026-11-27T10:09+00:00",
-"sport": "general",
-"snippet": "Το αντίο της ΚΑΕ Ολυμπιακός στον Αντώνη Πανούτσο.",
-"also": [],
-"id": "e8142214a644"
-},
-{
-"title": "Ολυμπιακός: Η βραδιά που «σημάδεψε» ο Πιρόλα",
-"url": "https://sportday.gr/podosfairo/366709_olympiakos-i-vradia-pou-simadepse-o-pirola.html",
-"source": "sportday",
-"source_name": "Sportday",
-"official": false,
-"published": "2026-11-27T10:04+00:00",
-"sport": "football",
-"snippet": "Ο Ολυμπιακός ήταν ονειρικός στο πρώτο ημίχρονο κόντρα στη Μίλαν έχοντας κορυφαίο τον Λορέντσο Πιρόλα, για τον οποίο ήταν κάτι παραπάνω από ένα ματς",
-"also": [],
-"id": "8b53bdbcdc46"
-},
-{
-"title": "Ολυμπιακός: Τι να την κάνει ο Ζότα Σίλβα τη Νότιγχαμ;",
-"url": "https://sportime.gr/olimpiakos/olimpiakos-ti-na-tin-kani-o-zota-silva-ti-notigcham?utm_source=rss&utm_medium=feed&utm_campaign=feed_all",
-"source": "sportime",
-"source_name": "Sportime",
-"official": false,
-"published": "2026-11-27T09:53+00:00",
-"sport": "general",
-"snippet": "Ο Ζότα Σίλβα βρήκε στον Ολυμπιακό όσα στερήθηκε στη Νότιγχαμ και κυνηγά την επιστροφή του στην Εθνική Πορτογαλίας μέσα από τις εμφανίσεις του στον Πειραιά.",
-"also": [],
-"id": "37215887823c"
-},
-{
-"title": "Europa League: Οι πιθανότητες πρόκρισης Ολυμπιακού και ΟΦΗ",
-"url": "https://www.novasports.gr/sport/podosfairo/event/uefa-europa-league/article/15255338/europa-league-oi-pithanotites-prokrisis-olympiakou-kai-ofi/",
-"source": "novasports",
-"source_name": "Novasports",
-"official": false,
-"published": "2026-11-27T09:45+00:00",
-"sport": "football",
-"snippet": "Οι Πειραιώτες ηττήθηκαν 4-2 από τη Μίλαν, ενώ οι Κρητικοί ηττήθηκαν 3-1 από την Άντερλεχτ. Οι συγκεκριμένες ήττες μείωσαν τις πιθανότητες πρόκρισης των δυο…",
-"also": [],
-"id": "c298400ca0dd"
 }
 ]
 }
