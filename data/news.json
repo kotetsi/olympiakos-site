@@ -1,7 +1,43 @@
 {
-"generated_at": "2026-12-01T19:38:47+00:00",
+"generated_at": "2026-12-01T19:53:55+00:00",
 "count": 400,
 "items": [
+{
+"title": "Απορρίφθηκε η προσφυγή του Ολυμπιακού στο CAS για Κωστούλα",
+"url": "https://www.novasports.gr/sport/podosfairo/event/super-league-1/article/15263562/aporrifthike-i-prosfygi-tou-olympiakou-sto-cas-gia-kostoula/",
+"source": "novasports",
+"source_name": "Novasports",
+"official": false,
+"published": "2026-12-01T19:50+00:00",
+"sport": "football",
+"snippet": "Περισσότερα σε λίγο…",
+"also": [],
+"id": "bb436a987f0c"
+},
+{
+"title": "Ολυμπιακός: Ξεφεύγει η τιμή του Αντρέ Λουίζ",
+"url": "https://sportime.gr/podosfairo/olimpiakos-xefevgi-i-timi-tou-antre-louiz?utm_source=rss&utm_medium=feed&utm_campaign=feed_all",
+"source": "sportime",
+"source_name": "Sportime",
+"official": false,
+"published": "2026-12-01T19:45+00:00",
+"sport": "football",
+"snippet": "Ο Ολυμπιακός βλέπει την τιμή του Αντρέ Λουίζ να ξεπερνά τα 20 εκατ. ευρώ. Η νέα διοίκηση της Κορίνθιανς και τα εμπόδια στη μεταγραφή του Βραζιλιάνου πλέον.",
+"also": [],
+"id": "c63d82c28401"
+},
+{
+"title": "Τσανάκας: «Τα διλήμματα και η πιθανή ενδεκάδα του Ολυμπιακού»",
+"url": "http://www.sport-fm.gr/article/5164758",
+"source": "sport-fm",
+"source_name": "Sport FM",
+"official": false,
+"published": "2026-12-01T19:35+00:00",
+"sport": "general",
+"snippet": "Τα τελευταία νέα από το ρεπορτάζ του Ολυμπιακού ενόψει του μεγάλου ντέρμπι του με τον Παναθηναϊκό, μετέφερε στον αέρα του bwinΣΠΟΡ FM 94,6 ο Γιώργος Τσανάκας.",
+"also": [],
+"id": "6f117345aaa9"
+},
 {
 "title": "Aπορρίφθηκε η προσφυγή του Ολυμπιακού στο CAS για τον Κωστούλα: Πληρώνει πάνω από 1 εκατ. ευρώ στην Αγία Άννα",
 "url": "https://www.sdna.gr/podosfairo/1492384_aporrifthike-i-prosfygi-toy-olympiakoy-sto-cas-gia-ton-kostoyla-plironei-pano",
@@ -35,20 +71,23 @@
 "published": "2026-12-01T19:10+00:00",
 "sport": "basket",
 "snippet": "Ο υποψήφιος για την προεδρία της ΕΟΚ, Μάνος Παπαδόπουλος, μίλησε για την απόφασή του να διεκδικήσει την ηγεσία της Ομοσπονδίας, την ανάγκη...",
-"also": [],
-"id": "7611d68828bf"
+"also": [
+{
+"source": "novasports",
+"source_name": "Novasports",
+"url": "https://www.novasports.gr/sport/mpasket/event/basket-league/article/15263554/manos-papadopoulos-to-elliniko-mpasket-den-einai-panathinaikos-kai-olympiakos-den-ypostirizo-kapoion-apo-tous-dyo/",
+"title": "Μάνος Παπαδόπουλος: «Το ελληνικό μπάσκετ δεν είναι Παναθηναϊκός και Ολυμπιακός – Δεν υποστηρίζω κάποιον από τους δύο»!",
+"published": "2026-12-01T19:40+00:00"
 },
 {
-"title": "Τσανάκας: «Τα διλήμματα και η πιθανή ενδεκάδα του Ολυμπιακού»",
-"url": "http://www.sport-fm.gr/article/5164758",
-"source": "sport-fm",
-"source_name": "Sport FM",
-"official": false,
-"published": "2026-12-01T18:47+00:00",
-"sport": "general",
-"snippet": "Τα τελευταία νέα από το ρεπορτάζ του Ολυμπιακού ενόψει του μεγάλου ντέρμπι του με τον Παναθηναϊκό, μετέφερε στον αέρα του bwinΣΠΟΡ FM 94,6 ο Γιώργος Τσανάκας.",
-"also": [],
-"id": "6f117345aaa9"
+"source": "gazzetta",
+"source_name": "Gazzetta",
+"url": "https://www.gazzetta.gr/basketball/basket-league/2591514/papadopoylos-elliniko-mpasket-den-einai-o-panathinaikos-kai-o",
+"title": "Παπαδόπουλος: «Το ελληνικό μπάσκετ δεν είναι ο Παναθηναϊκός και ο Ολυμπιακός, είναι όλα τα σωματεία»",
+"published": "2026-12-01T19:53+00:00"
+}
+],
+"id": "7611d68828bf"
 },
 {
 "title": "Ολυμπιακός - Απόλλο 8 3-0: Ερυθρόλευκος... περίπατος και πρόκριση στους «16»",
@@ -5039,45 +5078,6 @@
 "snippet": "Το επερχόμενο Ολυμπιακός - Παναθηναϊκός στο Κύπελλο μπορεί να επαναπροσδιορίσει χρονικά τον αναβληθέντα αγώνα των Πειραιωτών με την ΑΕΚ.",
 "also": [],
 "id": "b0cccfa0026d"
-},
-{
-"title": "Έρχεται άμεσα… Ιμπόρα στον Ολυμπιακό",
-"url": "https://www.sdna.gr/monimes-stiles/paraskinia/1491091_erhetai-amesa-impora-ston-olympiako",
-"source": "sdna",
-"source_name": "SDNA",
-"official": false,
-"published": "2026-11-27T17:20+00:00",
-"sport": "general",
-"snippet": "Στο Λιμάνι γίνεται ήδη προσπάθεια για παίκτη που θα μπορεί να δώσει βοήθεια άμεσα, με το που θα μπει δηλαδή ο Ιανουάριος.",
-"also": [],
-"id": "1f9fc79458f3"
-},
-{
-"title": "Άρης: Σε φουλ πρόγραμμα ο Μανού Γκαρθία ενόψει Ολυμπιακού",
-"url": "https://www.sdna.gr/podosfairo/1491095_aris-se-foyl-programma-o-manoy-gkarthia-enopsei-olympiakoy",
-"source": "sdna",
-"source_name": "SDNA",
-"official": false,
-"published": "2026-11-27T17:13+00:00",
-"sport": "football",
-"snippet": "Το πρόγραμμα της Παρασκευής περιλάμβανε ασκήσεις νευρομυϊκής ενεργοποίησης, τακτική και στατικές φάσεις σε άμυνα και επίθεση.",
-"also": [
-{
-"source": "sport-fm",
-"source_name": "Sport FM",
-"url": "http://www.sport-fm.gr/article/5163910",
-"title": "Άρης: Κανονικά ο Μάνου Γκαρθία ενόψει Ολυμπιακού",
-"published": "2026-11-27T17:41+00:00"
-},
-{
-"source": "metrosport",
-"source_name": "Metrosport",
-"url": "https://www.metrosport.gr/aris-sto-foyl-oi-michanes-enopsei-olympiakoy-mesa-kai-o-manoy-gkarthia-1335102",
-"title": "Άρης: Στο φουλ οι... μηχανές ενόψει Ολυμπιακού-«Μέσα» και ο Μανού Γκαρθία",
-"published": "2026-11-27T18:05+00:00"
-}
-],
-"id": "aab91253201e"
 }
 ]
 }
