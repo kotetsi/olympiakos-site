@@ -1,7 +1,31 @@
 {
-"generated_at": "2026-12-01T20:09:02+00:00",
+"generated_at": "2026-12-01T20:24:12+00:00",
 "count": 400,
 "items": [
+{
+"title": "Το πρώτο πραγματικό δείγμα ομάδας",
+"url": "https://www.sdna.gr/bolei/1492391_proto-pragmatiko-deigma-omadas",
+"source": "sdna",
+"source_name": "SDNA",
+"official": false,
+"published": "2026-12-01T20:18+00:00",
+"sport": "general",
+"snippet": "Πρώτη μέρα του χειμώνα και ουσιαστικά τώρα έκανε τα… αποκαλυπτήριά του ο Ολυμπιακός. Οι ερυθρόλευκες έκαναν ίσως το πρώτο τους πραγματικά καλό...",
+"also": [],
+"id": "2735c31cce41"
+},
+{
+"title": "Μάνος Παπαδόπουλος: “Δεν υποστηρίζω Παναθηναϊκό ή Ολυμπιακό”",
+"url": "https://www.eurohoops.net/el/heba-el/2043530/manos-papadopoulos-den-ipostirizo-panathinaiko-i-olimpiako/",
+"source": "eurohoops",
+"source_name": "Eurohoops",
+"official": false,
+"published": "2026-12-01T20:11+00:00",
+"sport": "basket",
+"snippet": "Ο Μάνος Παπαδόπουλος αναφέρθηκε στην υποψηφιότητά του ως πρόεδρος της ΕΟΚ. The post Μάνος Παπαδόπουλος: “Δεν υποστηρίζω Παναθηναϊκό ή Ολυμπιακό” appeared first…",
+"also": [],
+"id": "24d52a8aba37"
+},
 {
 "title": "Απορρίφθηκε η προσφυγή του Ολυμπιακού στο CAS για Κωστούλα",
 "url": "https://www.novasports.gr/sport/podosfairo/event/super-league-1/article/15263562/aporrifthike-i-prosfygi-tou-olympiakou-sto-cas-gia-kostoula/",
@@ -10,7 +34,7 @@
 "official": false,
 "published": "2026-12-01T19:50+00:00",
 "sport": "football",
-"snippet": "Περισσότερα σε λίγο…",
+"snippet": "Τέλος στην οικονομική διαμάχη μεταξύ Ολυμπιακό και Αγίας Άννας έβαλε το Διεθνές Αθλητικό Διαιτητικό Δικαστήριο. To CAS απέρριψε την προσφυγή των «ερυθρόλευκων»…",
 "also": [],
 "id": "bb436a987f0c"
 },
@@ -5061,30 +5085,6 @@
 "snippet": "Η ΚΑΕ Παναθηναϊκός κατήγγειλε την ΚΑΕ Ολυμπιακός και τον Γιώργο Μπαρτζώκα σε Ευρωλίγκα και ΕΣΑΚΕ. The post Παναθηναϊκός: Νέα διπλή καταγγελία εναντίον…",
 "also": [],
 "id": "549640190598"
-},
-{
-"title": "Ολυμπιακός: «Όχι» από τον Κώστα Τσιμίκα",
-"url": "https://sportime.gr/podosfairo/olimpiakos-ochi-apo-ton-kosta-tsimika?utm_source=rss&utm_medium=feed&utm_campaign=feed_all",
-"source": "sportime",
-"source_name": "Sportime",
-"official": false,
-"published": "2026-11-27T18:07+00:00",
-"sport": "football",
-"snippet": "Ο Κώστας Τσιμίκας είπε όχι στον Ολυμπιακό, καθώς έχει δύο προτάσεις από την Ισπανία. Αλλάζουν τα δεδομένα για το αριστερό άκρο της άμυνας.",
-"also": [],
-"id": "8094908576f3"
-},
-{
-"title": "Ο Παναθηναϊκός στέλνει στον αθλητικό δικαστή του ΕΣΑΚΕ τον Ολυμπιακό για «στοχοποίηση δικαστών» και τον Μπαρτζώκα για τις δηλώσεις του!",
-"url": "https://www.sdna.gr/mpasket/1491079_o-panathinaikos-stelnei-ston-athlitiko-dikasti-toy-esake-ton-olympiako-gia",
-"source": "sdna",
-"source_name": "SDNA",
-"official": false,
-"published": "2026-11-27T17:45+00:00",
-"sport": "basket",
-"snippet": "«Στο σκαμνί» σε όλα τα όργανα του μπάσκετ στέλνει τον Ολυμπιακό η ΚΑΕ Παναθηναϊκός. Την Παρασκευή (27/11) το «τριφύλλι» κατέθεσε καταγγελία ζητώντας...",
-"also": [],
-"id": "5cb91eab8bcf"
 }
 ]
 }
