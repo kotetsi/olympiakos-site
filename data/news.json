@@ -1,16 +1,28 @@
 {
-"generated_at": "2026-12-01T21:24:44+00:00",
+"generated_at": "2026-12-01T21:39:54+00:00",
 "count": 400,
 "items": [
 {
-"title": "CAS: Η εξέλιξη για την περίπτωση του Ολυμπιακού και της Αγίας Άννας για Κωστούλα",
+"title": "Ολυμπιακός: Επιστρέφει ο Ζοφρέ Μονκαδά με τη μεταγραφική λίστα",
+"url": "https://sportime.gr/podosfairo/olimpiakos-epistrefi-o-zofre-monkada-me-ti-metagrafiki-lista?utm_source=rss&utm_medium=feed&utm_campaign=feed_all",
+"source": "sportime",
+"source_name": "Sportime",
+"official": false,
+"published": "2026-12-01T21:25+00:00",
+"sport": "football",
+"snippet": "Ο Ζοφρέ Μονκαδά επιστρέφει με τη μεταγραφική λίστα από τη Βραζιλία. Η ενημέρωση στον Αντόνιο Κορδόν και οι στόχοι του Ολυμπιακού για Γενάρη.",
+"also": [],
+"id": "df9e14074b9d"
+},
+{
+"title": "CAS: Η εξέλιξη για το story Ολυμπιακού και Αγίας Άννας για Κωστούλα",
 "url": "https://www.gazzetta.gr/football/superleague/2591526/cas-i-exelixi-gia-tin-periptosi-toy-olympiakoy-kai-tis-agias-annas-gia",
 "source": "gazzetta",
 "source_name": "Gazzetta",
 "official": false,
 "published": "2026-12-01T21:05+00:00",
 "sport": "football",
-"snippet": "Το CAS δεν έκανε σύμφωνα με πληροφορίες δεκτό το αίτημα του Ολυμπιακού για την περίπτωση Κωστούλα και απεφάνθη υπέρ του σωματείου της Θεσσαλίας και του…",
+"snippet": "Το CAS δεν έχει κάνει σύμφωνα με πληροφορίες δεκτό το αίτημα της ομάδας του Ολυμπιακού για την περίπτωση Κωστούλα. Τι προέκυπτε από πηγές κοντά στους…",
 "also": [],
 "id": "f4572681a10d"
 },
@@ -5065,18 +5077,6 @@
 "snippet": "Το ρεπορτάζ του Ολυμπιακού από τον Γιώργο Τσανάκα.",
 "also": [],
 "id": "98c5ed9e25e8"
-},
-{
-"title": "Πρώτο βήμα πρόκρισης για τον Ολυμπιακό",
-"url": "https://www.ertsports.gr/omades/olympiakos/proto-vima-prokrisis-gia-ton-olympiako-2/",
-"source": "ertsports",
-"source_name": "ERT Sports",
-"official": false,
-"published": "2026-11-27T18:50+00:00",
-"sport": "handball",
-"snippet": "Η ομάδα χάντμπολ του Ολυμπιακού έκανε το πρώτο βήμα για την πρόκρισή της στους «16» του European Cup ανδρών, καθώς νίκησε 50-39 τη Σλόγκα Ντομπόι στο κλειστό…",
-"also": [],
-"id": "c1f3662cd687"
 }
 ]
 }
