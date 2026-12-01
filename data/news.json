@@ -1,7 +1,31 @@
 {
-"generated_at": "2026-12-01T06:00:47+00:00",
+"generated_at": "2026-12-01T06:15:56+00:00",
 "count": 400,
 "items": [
+{
+"title": "Παναθηναϊκός: Με αλλαγές κόντρα στον Ολυμπιακό",
+"url": "http://www.sport-fm.gr/article/5164616",
+"source": "sport-fm",
+"source_name": "Sport FM",
+"official": false,
+"published": "2026-12-01T06:06+00:00",
+"sport": "general",
+"snippet": "Οι σίγουροι Κάτρης και Κοντούρης και οι παίκτες που διεκδικούν θέση στην ενδεκάδα του Παναθηναϊκού για το αυριανό ντέρμπι του Superbet Κυπέλλου απέναντι στον…",
+"also": [],
+"id": "082db30fd9fd"
+},
+{
+"title": "Ολυμπιακός: Έρχεται ο Μονκαδά και φέρνει εξελίξεις στα μεταγραφικά",
+"url": "http://www.sport-fm.gr/article/5164615",
+"source": "sport-fm",
+"source_name": "Sport FM",
+"official": false,
+"published": "2026-12-01T06:00+00:00",
+"sport": "football",
+"snippet": "Στην Ελλάδα επιστρέφει σήμερα ο Τζέφρι Μονκαδά, δρομολογώντας εξελίξεις στον μεταγραφικό σχεδιασμό του Ολυμπιακού.",
+"also": [],
+"id": "c2b4376a4db5"
+},
 {
 "title": "Παναθηναϊκός: Ο Νίστρουπ έχει λόγο να ρίξει τον Τερζή στα βαθιά στο Καραϊσκάκη",
 "url": "https://sportime.gr/panathinaikos/panathinaikos-o-nistroup-echi-logo-na-rixi-ton-terzi-sta-vathia-sto-karaiskaki?utm_source=rss&utm_medium=feed&utm_campaign=feed_all",
@@ -5117,30 +5141,6 @@
 "snippet": "Ο Αλγουαθίλ παραδέχθηκε ότι ο Ολυμπιακός ξέμεινε από δυνάμεις απέναντι στη Μίλαν, ενώ ο Θεοφάνης Μπακούλας έμεινε στον πάγκο σε όλο το παιχνίδι.",
 "also": [],
 "id": "817b6ef859de"
-},
-{
-"title": "Βαθμολογίες Γιουρόπα και Κόνφερενς: 9ος ο Ολυμπιακός, εντός στόχων ΟΦΗ και Παναθηναϊκός",
-"url": "https://sportday.gr/podosfairo/366684_vathmologies-giouropa-kai-konferens-9os-o-olympiakos-entos-stochon-ofi-kai-panathinaikos.html",
-"source": "sportday",
-"source_name": "Sportday",
-"official": false,
-"published": "2026-11-26T22:14+00:00",
-"sport": "football",
-"snippet": "Τρεις ήττες, αλλά όχι καταστροφικές για τους στόχους τους, σημείωσαν Ολυμπιακός, ΟΦΗ και Παναθηναϊκός.",
-"also": [],
-"id": "66637c42d3d4"
-},
-{
-"title": "Γιατί κατέρρευσε ο Ολυμπιακός και ο... παλαίμαχος",
-"url": "https://www.sdna.gr/monimes-stiles/paraskinia/1490788_giati-katerreyse-o-olympiakos-kai-o-palaimahos",
-"source": "sdna",
-"source_name": "SDNA",
-"official": false,
-"published": "2026-11-26T22:10+00:00",
-"sport": "football",
-"snippet": "Η εξήγηση γιατί το 2-0 του Ολυμπιακού με τη Μίλαν έγινε 2-3, το... καμπανάκι ενόψει των αναμετρήσεων με Άρη, Παναθηναϊκό και ΑΕΚ και οι μεταγραφές...",
-"also": [],
-"id": "e231b30e0d18"
 }
 ]
 }
