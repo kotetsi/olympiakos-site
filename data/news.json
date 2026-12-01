@@ -1,7 +1,31 @@
 {
-"generated_at": "2026-12-01T17:37:37+00:00",
+"generated_at": "2026-12-01T17:52:42+00:00",
 "count": 400,
 "items": [
+{
+"title": "Παναθηναϊκός AKTOR: Άρχισε η διάθεση των εισιτηρίων για το ματς με τον Ολυμπιακό",
+"url": "https://sportday.gr/basket/367164_panathinaikos-aktor-archise-i-diathesi-ton-eisitirion-gia-to-mats-me-ton-olympiako.html",
+"source": "sportday",
+"source_name": "Sportday",
+"official": false,
+"published": "2026-12-01T17:43+00:00",
+"sport": "basket",
+"snippet": "Ο Παναθηναϊκός AKTOR ενημέρωσε πως τα εισιτήρια για την αναμέτρηση με τον Ολυμπιακό (11/12, 21:15) είναι διαθέσιμα.",
+"also": [],
+"id": "58c479b4500f"
+},
+{
+"title": "Από το Τόκιο στην Καρδίτσα για τον Ολυμπιακό: Η ιστορία της Άμι από την Ιαπωνία που έκανε 19.000 χιλιόμετρα!",
+"url": "https://www.sdna.gr/mpasket/1492304_apo-tokio-stin-karditsa-gia-ton-olympiako-i-istoria-tis-ami-apo-tin-iaponia-poy",
+"source": "sdna",
+"source_name": "SDNA",
+"official": false,
+"published": "2026-12-01T17:37+00:00",
+"sport": "basket",
+"snippet": "Ο Πρωταθλητής Ευρώπης Ολυμπιακός έχει οπαδούς σε όλο τον κόσμο. Η ιστορία της Άμι από την Ιαπωνία όμως ξεχωρίζει, λόγω της αφοσίωσής της από την......",
+"also": [],
+"id": "570a9bdc53c8"
+},
 {
 "title": "Ολυμπιακός: Εκτός με Παναθηναϊκό λόγω τραυματισμού ο Ρόκα",
 "url": "https://www.gazzetta.gr/football/kypello-elladas/2591441/olympiakos-ektos-me-panathinaiko-logo-traymatismoy-o-roka",
@@ -5078,30 +5102,6 @@
 }
 ],
 "id": "e9bcdff66f1b"
-},
-{
-"title": "Προβάδισμα πρόκρισης για τον Ολυμπιακό απέναντι στη Σλόγκα Ντομπόζ",
-"url": "https://www.sdna.gr/hantmpol/1491081_probadisma-prokrisis-gia-ton-olympiako-apenanti-sti-slogka-ntompoz",
-"source": "sdna",
-"source_name": "SDNA",
-"official": false,
-"published": "2026-11-27T16:34+00:00",
-"sport": "general",
-"snippet": "Ο Ολυμπιακός επικράτησε με 50-39 της Σλόγκα Ντομπόζ, αποκτώντας σημαντικό προβάδισμα ενόψει της αυριανής (28/11) ρεβάνς για την πρόκριση στους «16»...",
-"also": [],
-"id": "ed5b48b27ac4"
-},
-{
-"title": "Ολυμπιακός - ΑΕΚ: Αναβλήθηκε το ντέρμπι μετά από αίτημα του Ολυμπιακού",
-"url": "https://sportime.gr/podosfairo/olimpiakos-aek-anavlithike-to-ntermpi-meta-apo-etima-tou-olimpiakou?utm_source=rss&utm_medium=feed&utm_campaign=feed_all",
-"source": "sportime",
-"source_name": "Sportime",
-"official": false,
-"published": "2026-11-27T16:33+00:00",
-"sport": "football",
-"snippet": "Αναβλήθηκε το ντέρμπι Ολυμπιακός - ΑΕΚ της 5ης Δεκεμβρίου μετά το αίτημα των Πειραιωτών. Πότε μπορεί να γίνει ο αγώνας της 13ης αγωνιστικής της Super League.",
-"also": [],
-"id": "99167363ce5a"
 }
 ]
 }
