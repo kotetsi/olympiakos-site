@@ -1,7 +1,31 @@
 {
-"generated_at": "2026-12-01T08:47:26+00:00",
+"generated_at": "2026-12-01T09:02:35+00:00",
 "count": 400,
 "items": [
+{
+"title": "Ολυμπιακός: Το ντέρμπι με τον Παναθηναϊκό, ο Μονκαντά και οι μεταγραφικές αποφάσεις του Ιανουαρίου (audio)",
+"url": "https://www.ertsports.gr/era-spor/olympiakos-to-ntermpi-me-ton-panathinaiko-o-monkanta-kai-oi-metagrafikes-apofaseis-tou-ianouariou-audio/",
+"source": "ertsports",
+"source_name": "ERT Sports",
+"official": false,
+"published": "2026-12-01T08:59+00:00",
+"sport": "football",
+"snippet": "Ο Ολυμπιακός αντιμετωπίζει το ντέρμπι με τον Παναθηναϊκό με την ίδια αγωνιστική νοοτροπία που έχει καθιερώσει ο Ιμανόλ Αλγουαθίλ, την ώρα που η προσοχή του…",
+"also": [],
+"id": "cd3bb833b5d5"
+},
+{
+"title": "Μίλαν: Ενεργοποιεί τη ρήτρα του Χάτσινσον από την Νότιγχαμ",
+"url": "https://www.sdna.gr/podosfairo/1492215_milan-energopoiei-ti-ritra-toy-hatsinson-apo-tin-notigham",
+"source": "sdna",
+"source_name": "SDNA",
+"official": false,
+"published": "2026-12-01T08:40+00:00",
+"sport": "football",
+"snippet": "Έτοιμη να πληρώσει τη ρήτρα για να κάνει δικό της τον... δήμιο του Ολυμπιακού στο Καραϊσκάκη, Ομάρι Χάτσινσον, είναι η Μίλαν.",
+"also": [],
+"id": "9a34e562870f"
+},
 {
 "title": "Ολυμπιακός: Ο Ζότα Σίλβα χρειάζεται έναν φορ που δεν του μοιάζει",
 "url": "https://sportime.gr/olimpiakos/olimpiakos-o-zota-silva-chriazete-enan-for-pou-den-tou-miazi?utm_source=rss&utm_medium=feed&utm_campaign=feed_all",
@@ -5110,30 +5134,6 @@
 "snippet": "Δείτε στη σημερινή εκπομπή με τους Βασίλη Βέργη και Γιάννη Σερέτη, τον απόηχο των χθεσινών ευρωπαϊκών αγώνων, το κάζο της Εθνικής μπάσκετ, αλλά και...",
 "also": [],
 "id": "62a47b7eb652"
-},
-{
-"title": "Ολυμπιακός και Παναθηναϊκός έκαναν τη Μαρμίτα να περάσει από τα πανηγύρια στο κράξιμο",
-"url": "https://sportime.gr/podosfairo/olimpiakos-ke-panathinaikos-ekanan-ti-marmita-na-perasi-apo-ta-panigiria-sto-kraximo?utm_source=rss&utm_medium=feed&utm_campaign=feed_all",
-"source": "sportime",
-"source_name": "Sportime",
-"official": false,
-"published": "2026-11-27T07:53+00:00",
-"sport": "football",
-"snippet": "Απίθανες αντιδράσεις στη Μαρμίτα για τον Ολυμπιακό και τον Παναθηναϊκό, που προηγήθηκαν με 2-0 αλλά γνώρισαν οδυνηρές ήττες από Μίλαν και Νόρτζελαντ.",
-"also": [],
-"id": "709a3eb6c2af"
-},
-{
-"title": "Ολυμπιακός: Προς αναβολή το ντέρμπι της 5ης Δεκεμβρίου με την ΑΕΚ",
-"url": "https://www.metrosport.gr/olympiakos-pros-anavoli-to-ntermpi-tis-5is-dekemvrioy-me-tin-aek-1335034",
-"source": "metrosport",
-"source_name": "Metrosport",
-"official": false,
-"published": "2026-11-27T07:45+00:00",
-"sport": "football",
-"snippet": "Σε εφιάλτη εξελίχθηκε η αναμέτρηση της Πέμπτης για τον Ολυμπιακό που ηττήθηκε εντός έδρας από τη Μίλαν με 4-2 για τη League Phase του Europa ...",
-"also": [],
-"id": "b03de0cbef76"
 }
 ]
 }
