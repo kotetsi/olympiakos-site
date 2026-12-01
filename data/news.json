@@ -1,7 +1,31 @@
 {
-"generated_at": "2026-12-01T16:06:32+00:00",
+"generated_at": "2026-12-01T16:21:40+00:00",
 "count": 400,
 "items": [
+{
+"title": "Το Σάββατο (5/12) το Ολυμπιακός - Παναθηναϊκός",
+"url": "https://www.sdna.gr/bolei/1492355_sabbato-5/12-olympiakos-panathinaikos",
+"source": "sdna",
+"source_name": "SDNA",
+"official": false,
+"published": "2026-12-01T16:11+00:00",
+"sport": "volley",
+"snippet": "Το Σάββατο 5 Δεκεμβρίου θα διεξαχθεί το ντέρμπι της 9ης αγωνιστικής της Volley League Γυναικών, μεταξύ Ολυμπιακού και Παναθηναϊκού.",
+"also": [],
+"id": "fbac7b18ec01"
+},
+{
+"title": "Άρης – Ολυμπιακός: Άλλη οπτική είχε ο Σπάθας για τη βουτιά του Γιαννιώτα",
+"url": "https://sportime.gr/podosfairo/aris-olimpiakos-alli-optiki-iche-o-spathas-gia-ti-voutia-tou-gianniota?utm_source=rss&utm_medium=feed&utm_campaign=feed_all",
+"source": "sportime",
+"source_name": "Sportime",
+"official": false,
+"published": "2026-12-01T16:09+00:00",
+"sport": "football",
+"snippet": "Ο Ηλίας Σπάθας είχε μια εντελώς διαφορετική προσέγγιση στο MEGA για την πτώση του Γιάννη Γιαννιώτα στην περιοχή του Ολυμπιακού.",
+"also": [],
+"id": "9fce08a42756"
+},
 {
 "title": "Παναθηναϊκός: Η αποστολή κόντρα στον Ολυμπιακό",
 "url": "https://sportday.gr/podosfairo/367145_panathinaikos-i-apostoli-kontra-ston-olympiako.html",
@@ -5086,38 +5110,6 @@
 "snippet": "Η Λίγκα ανακοίνωσε επίσημα την αναβολή του αγώνα του Ολυμπιακού με την ΑΕΚ που με βάση το πρόγραμμα θα γινόταν στις 5 Δεκεμβρίου στο γήπεδο Καραϊσκάκη.",
 "also": [],
 "id": "fa6c87cec6d7"
-},
-{
-"title": "Καταγγελία Παναθηναϊκού και Γιαννακόπουλου σε Euroleague για το Ολυμπιακός-Χάποελ",
-"url": "https://sportday.gr/basket/366747_katangelia-panathinaikou-kai-giannakopoulou-se-euroleague-gia-to-olympiakos-chapoel.html",
-"source": "sportday",
-"source_name": "Sportday",
-"official": false,
-"published": "2026-11-27T16:20+00:00",
-"sport": "basket",
-"snippet": "Καταγγελία κατά του Ολυμπιακού",
-"also": [
-{
-"source": "metrosport",
-"source_name": "Metrosport",
-"url": "https://www.metrosport.gr/kataggelia-toy-panathinaikoy-se-euroleague-gia-synthimata-kai-pano-sto-olympiakos-chapoel-1335093",
-"title": "Καταγγελία Παναθηναϊκού σε EuroLeague για... Ολυμπιακό",
-"published": "2026-11-27T16:55+00:00"
-}
-],
-"id": "839582cac553"
-},
-{
-"title": "Ολυμπιακός: Άνετα το πρώτο βήμα-πρόκριση στους «16» του European Cup",
-"url": "https://www.gazzetta.gr/handball/2590360/olympiakos-aneta-proto-bima-prokrisi-stoys-16-toy-european-cup",
-"source": "gazzetta",
-"source_name": "Gazzetta",
-"official": false,
-"published": "2026-11-27T16:18+00:00",
-"sport": "handball",
-"snippet": "Ο Ολυμπιακός είναι με το «ένα πόδι» στους «16» του EHF European Cup, μετά την άνετη επικράτηση της Σλόγκα Ντομπόζ με το ευρύ 50-39.",
-"also": [],
-"id": "3a31575a3267"
 }
 ]
 }
