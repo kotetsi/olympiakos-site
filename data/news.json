@@ -1,18 +1,18 @@
 {
-"generated_at": "2026-12-01T08:32:17+00:00",
+"generated_at": "2026-12-01T08:47:26+00:00",
 "count": 400,
 "items": [
 {
-"title": "Το ντέρμπι του Κυπέλλου Ολυμπιακός-Παναθηναϊκός με ενισχυμένες αποδόσεις από το ΠΑΜΕ ΣΤΟΙΧΗΜΑ",
-"url": "https://www.novasports.gr/category/every-day-bet/article/15262007/to-ntermpi-tou-kypellou-olympiakos-panathinaikos-me-enisxymenes-apodoseis-apo-to-pame-stoixima/",
-"source": "novasports",
-"source_name": "Novasports",
+"title": "Ολυμπιακός: Ο Ζότα Σίλβα χρειάζεται έναν φορ που δεν του μοιάζει",
+"url": "https://sportime.gr/olimpiakos/olimpiakos-o-zota-silva-chriazete-enan-for-pou-den-tou-miazi?utm_source=rss&utm_medium=feed&utm_campaign=feed_all",
+"source": "sportime",
+"source_name": "Sportime",
 "official": false,
-"published": "2026-12-01T08:00+00:00",
-"sport": "general",
-"snippet": "H League Phase του Κυπέλλου Ελλάδας ολοκληρώνεται την Τετάρτη. Τα 8 παιχνίδια της τελευταίας αγωνιστικής αρχίζουν την ίδια ώρα, στις 19:00. Ξεχωρίζει το…",
+"published": "2026-12-01T08:26+00:00",
+"sport": "football",
+"snippet": "Ο Ζότα Σίλβα αλλάζει τις ανάγκες του Ολυμπιακού στην επίθεση και τα χαρακτηριστικά του φορ που χρειάζεται η ομάδα στη μεταγραφική περίοδο του Ιανουαρίου.",
 "also": [],
-"id": "547a8f412e18"
+"id": "752cf8749cc4"
 },
 {
 "title": "Στο σημερινό Center Fox τα προπονητικά διλήμματα Ολυμπιακού & Παναθηναϊκού, τα \"πρέπει\" ΑΕΚ, ΠΑΟΚ & οι μπασκετικές εξελίξεις",
@@ -25,6 +25,26 @@
 "snippet": "Δείτε στη σημερινή εκπομπή με τους Βασίλη Βέργη και Γιάννη Σερέτη όλο το ρεπορτάζ ενόψει Κυπέλλου, αλλά και όλες οι εξελίξεις στο μπάσκετ.",
 "also": [],
 "id": "0a2172377cdb"
+},
+{
+"title": "Το ντέρμπι του Κυπέλλου Ολυμπιακός-Παναθηναϊκός με ενισχυμένες αποδόσεις από το ΠΑΜΕ ΣΤΟΙΧΗΜΑ",
+"url": "https://www.gazzetta.gr/2591277/ntermpi-toy-kypelloy-olympiakos-panathinaikos-me-enishymenes-apodoseis-apo-pame-stoihima",
+"source": "gazzetta",
+"source_name": "Gazzetta",
+"official": false,
+"published": "2026-12-01T07:12+00:00",
+"sport": "general",
+"snippet": "Στα καταστήματα Allwyn σε περιμένουν Super Βοοsted Odds, Promos και Αποστολές μέσα από το καθημερινό Πάμε Στοίχημα Calendar.",
+"also": [
+{
+"source": "novasports",
+"source_name": "Novasports",
+"url": "https://www.novasports.gr/category/every-day-bet/article/15262007/to-ntermpi-tou-kypellou-olympiakos-panathinaikos-me-enisxymenes-apodoseis-apo-to-pame-stoixima/",
+"title": "Το ντέρμπι του Κυπέλλου Ολυμπιακός-Παναθηναϊκός με ενισχυμένες αποδόσεις από το ΠΑΜΕ ΣΤΟΙΧΗΜΑ",
+"published": "2026-12-01T08:00+00:00"
+}
+],
+"id": "a553723dabda"
 },
 {
 "title": "Ολυμπιακός: Το πρόβλημα της Λάτσιο στην υπόθεση Πιρόλα",
@@ -5114,18 +5134,6 @@
 "snippet": "Σε εφιάλτη εξελίχθηκε η αναμέτρηση της Πέμπτης για τον Ολυμπιακό που ηττήθηκε εντός έδρας από τη Μίλαν με 4-2 για τη League Phase του Europa ...",
 "also": [],
 "id": "b03de0cbef76"
-},
-{
-"title": "Αμορίμ για τον πανηγυρισμό του Μορέιρα μπροστά στους φίλους του Ολυμπιακού: «Πρέπει να ωριμάσει, δεν θα ξανά συμβεί»",
-"url": "https://www.gazzetta.gr/football/europa-league/2590214/amorim-gia-ton-panigyrismo-toy-moreira-mprosta-stoys-filoys-toy",
-"source": "gazzetta",
-"source_name": "Gazzetta",
-"official": false,
-"published": "2026-11-27T07:42+00:00",
-"sport": "football",
-"snippet": "Ο Ρούμπεν Αμορίμ απολογήθηκε για τον έντονο πανηγυρισμό του Μορέιρα μπροστά στους φίλους του Ολυμπιακού μετά το 2-4.",
-"also": [],
-"id": "5e6e523923e1"
 }
 ]
 }
