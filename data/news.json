@@ -1,5 +1,5 @@
 {
-"generated_at": "2026-12-01T19:53:55+00:00",
+"generated_at": "2026-12-01T20:09:02+00:00",
 "count": 400,
 "items": [
 {
@@ -13,6 +13,18 @@
 "snippet": "Περισσότερα σε λίγο…",
 "also": [],
 "id": "bb436a987f0c"
+},
+{
+"title": "CAS: Οριστικό «όχι» στην προσφυγή του Ολυμπιακού-Πληρώνει μεγάλο ποσό στην Αγία Άννα για τον Κωστούλα",
+"url": "https://www.metrosport.gr/cas-oristiko-ochi-stin-prosfygi-toy-olympiakoy-plironei-megalo-poso-stin-agia-anna-gia-ton-kostoyla-1335567",
+"source": "metrosport",
+"source_name": "Metrosport",
+"official": false,
+"published": "2026-12-01T19:50+00:00",
+"sport": "football",
+"snippet": "Νέα δεδομένα προκύπτουν στην υπόθεση της μεταγραφής του Χαράλαμπου Κωστούλα. Το Διαιτητικό Αθλητικό Δικαστήριο (CAS) απέρριψε την προσφυγή που είχε ...",
+"also": [],
+"id": "c0e0949557b6"
 },
 {
 "title": "Ολυμπιακός: Ξεφεύγει η τιμή του Αντρέ Λουίζ",
@@ -39,6 +51,18 @@
 "id": "6f117345aaa9"
 },
 {
+"title": "5+2 μεταγραφές ο Ολυμπιακός τον Ιανουάριο - Κίνηση για κορυφαίο Έλληνα",
+"url": "https://www.sdna.gr/monimes-stiles/paraskinia/1492387_52-metagrafes-o-olympiakos-ton-ianoyario-kinisi-gia-koryfaio",
+"source": "sdna",
+"source_name": "SDNA",
+"official": false,
+"published": "2026-12-01T19:30+00:00",
+"sport": "football",
+"snippet": "Η συνάντηση κορυφής στον Ολυμπιακό ενόψει Ιανουαρίου, οι παίκτες που θα έρθουν και ποιοι θα φύγουν, αλλά και τα ονόματα που ήδη απασχολούν",
+"also": [],
+"id": "ab659342432b"
+},
+{
 "title": "Aπορρίφθηκε η προσφυγή του Ολυμπιακού στο CAS για τον Κωστούλα: Πληρώνει πάνω από 1 εκατ. ευρώ στην Αγία Άννα",
 "url": "https://www.sdna.gr/podosfairo/1492384_aporrifthike-i-prosfygi-toy-olympiakoy-sto-cas-gia-ton-kostoyla-plironei-pano",
 "source": "sdna",
@@ -47,7 +71,15 @@
 "published": "2026-12-01T19:17+00:00",
 "sport": "football",
 "snippet": "Το CAS απέρριψε την προσφυγή του Ολυμπιακού και έτσι πλέον οι Πειραιώτες καλούνται να πληρώσουν πάνω από 1 εκατ. ευρώ στην Αγία Άννα για την...",
-"also": [],
+"also": [
+{
+"source": "ertsports",
+"source_name": "ERT Sports",
+"url": "https://www.ertsports.gr/super-league/to-cas-aperripse-tin-prosfygi-tou-olympiakou-gia-kostoula-plironei-1-ekatommyrio-eyro-stin-agia-anna/",
+"title": "Το CAS απέρριψε την προσφυγή του Ολυμπιακού για Κωστούλα, πληρώνει 1 εκατομμύριο ευρώ στην Αγία Άννα",
+"published": "2026-12-01T19:55+00:00"
+}
+],
 "id": "833697b69fb5"
 },
 {
@@ -85,6 +117,13 @@
 "url": "https://www.gazzetta.gr/basketball/basket-league/2591514/papadopoylos-elliniko-mpasket-den-einai-o-panathinaikos-kai-o",
 "title": "Παπαδόπουλος: «Το ελληνικό μπάσκετ δεν είναι ο Παναθηναϊκός και ο Ολυμπιακός, είναι όλα τα σωματεία»",
 "published": "2026-12-01T19:53+00:00"
+},
+{
+"source": "sport-fm",
+"source_name": "Sport FM",
+"url": "http://www.sport-fm.gr/article/5164770",
+"title": "Παπαδόπουλος: «Το ελληνικό μπάσκετ δεν είναι ο Παναθηναϊκός και ο Ολυμπιακός»",
+"published": "2026-12-01T19:58+00:00"
 }
 ],
 "id": "7611d68828bf"
@@ -5046,38 +5085,6 @@
 "snippet": "«Στο σκαμνί» σε όλα τα όργανα του μπάσκετ στέλνει τον Ολυμπιακό η ΚΑΕ Παναθηναϊκός. Την Παρασκευή (27/11) το «τριφύλλι» κατέθεσε καταγγελία ζητώντας...",
 "also": [],
 "id": "5cb91eab8bcf"
-},
-{
-"title": "Πότε κυκλοφορούν τα εισιτήρια για το Τσέλιε-Ολυμπιακός",
-"url": "http://www.sport-fm.gr/article/5163909",
-"source": "sport-fm",
-"source_name": "Sport FM",
-"official": false,
-"published": "2026-11-27T17:37+00:00",
-"sport": "general",
-"snippet": "Την ερχόμενη Δευτέρα θα τεθούν στη διάθεση του κόσμου του Ολυμπιακού τα εισιτήρια του εκτός έδρας αγώνα με την Τσέλιε.",
-"also": [
-{
-"source": "novasports",
-"source_name": "Novasports",
-"url": "https://www.novasports.gr/sport/podosfairo/event/uefa-europa-league/article/15256220/olympiakos-kykloforoun-ti-deytera-30-11-ta-eisitiria-me-tselie/",
-"title": "Ολυμπιακός: Κυκλοφορούν τη Δευτέρα (30/11) τα εισιτήρια με Τσέλιε!",
-"published": "2026-11-27T17:57+00:00"
-}
-],
-"id": "50750b3b4e93"
-},
-{
-"title": "Ολυμπιακός - ΑΕΚ: Με ποια προϋπόθεση μπορεί να παιχθεί το ντέρμπι στις αρχές Γενάρη",
-"url": "https://www.gazzetta.gr/football/superleague/2590382/olympiakos-aek-me-poia-proypothesi-mporei-na-paihthei-ntermpi-stis",
-"source": "gazzetta",
-"source_name": "Gazzetta",
-"official": false,
-"published": "2026-11-27T17:28+00:00",
-"sport": "football",
-"snippet": "Το επερχόμενο Ολυμπιακός - Παναθηναϊκός στο Κύπελλο μπορεί να επαναπροσδιορίσει χρονικά τον αναβληθέντα αγώνα των Πειραιωτών με την ΑΕΚ.",
-"also": [],
-"id": "b0cccfa0026d"
 }
 ]
 }
