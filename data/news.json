@@ -1,7 +1,19 @@
 {
-"generated_at": "2026-12-01T06:15:56+00:00",
+"generated_at": "2026-12-01T06:31:06+00:00",
 "count": 400,
 "items": [
+{
+"title": "Ολυμπιακός: Ώρα αποφάσεων για ενίσχυση – Τα λένε Μονκαντά και Αλγκουαθίλ",
+"url": "https://www.sdna.gr/podosfairo/1492186_olympiakos-ora-apofaseon-gia-enishysi-ta-lene-monkanta-kai-algkoyathil",
+"source": "sdna",
+"source_name": "SDNA",
+"official": false,
+"published": "2026-12-01T06:19+00:00",
+"sport": "football",
+"snippet": "Τις μεταγραφικές κινήσεις του Ιανουαρίου θα αποφασίσουν στον Ολυμπιακό.",
+"also": [],
+"id": "9a4da758c751"
+},
 {
 "title": "Παναθηναϊκός: Με αλλαγές κόντρα στον Ολυμπιακό",
 "url": "http://www.sport-fm.gr/article/5164616",
@@ -5129,18 +5141,6 @@
 "snippet": "Ακούστε όλα όσα σχολίασαν οι παραγωγοί και οι ρεπόρτερ του bwinΣΠΟΡ FM 94,6 μετά τις ήττες του Ολυμπιακού από τη Μίλαν, του Παναθηναϊκού από τη Νόρτζελαντ και…",
 "also": [],
 "id": "9478f637593d"
-},
-{
-"title": "Ολυμπιακός: Ο Αλγουαθίλ έχει λόγο να μετανιώνει που δεν τόλμησε με τον Μπακούλα",
-"url": "https://sportime.gr/olimpiakos/olimpiakos-o-algouathil-echi-logo-na-metanioni-pou-den-tolmise-me-ton-bakoula?utm_source=rss&utm_medium=feed&utm_campaign=feed_all",
-"source": "sportime",
-"source_name": "Sportime",
-"official": false,
-"published": "2026-11-26T22:38+00:00",
-"sport": "general",
-"snippet": "Ο Αλγουαθίλ παραδέχθηκε ότι ο Ολυμπιακός ξέμεινε από δυνάμεις απέναντι στη Μίλαν, ενώ ο Θεοφάνης Μπακούλας έμεινε στον πάγκο σε όλο το παιχνίδι.",
-"also": [],
-"id": "817b6ef859de"
 }
 ]
 }
