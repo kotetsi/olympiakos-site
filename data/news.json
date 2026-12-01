@@ -1,7 +1,31 @@
 {
-"generated_at": "2026-12-01T21:55:02+00:00",
+"generated_at": "2026-12-01T22:10:11+00:00",
 "count": 400,
 "items": [
+{
+"title": "Ολυμπιακός: Τα τελευταία δεδομένα για την υπόθεση της Αγίας Άννας και του Κωστούλα",
+"url": "https://www.gazzetta.gr/football/superleague/2591536/olympiakos-ta-teleytaia-dedomena-gia-tin-periptosi-tis-agias-annas-kai",
+"source": "gazzetta",
+"source_name": "Gazzetta",
+"official": false,
+"published": "2026-12-01T22:06+00:00",
+"sport": "football",
+"snippet": "Μετά τις πληροφορίες που προέκυψαν για απόφαση του CAS επί της περίπτωσης της Αγίας Άννας, του Κωστούλα και του Ολυμπιακού υπάρχουν συγκεκριμένα δεδομένα.",
+"also": [],
+"id": "2d17cb9bbd29"
+},
+{
+"title": "ΠΑΟΚ: 14 εκατ. ευρώ για τον Τάιλερ Ντόρσεϊ αλλά ο Ολυμπιακός δεν έχει πει το «ναι»",
+"url": "https://sportime.gr/basket/paok-14-ekat-evro-gia-ton-tailer-ntorsei-alla-o-olimpiakos-den-echi-pi-to-ne?utm_source=rss&utm_medium=feed&utm_campaign=feed_all",
+"source": "sportime",
+"source_name": "Sportime",
+"official": false,
+"published": "2026-12-01T21:48+00:00",
+"sport": "basket",
+"snippet": "Ο ΠΑΟΚ ετοιμάζει μεγάλη πρόταση για τον Τάιλερ Ντόρσεϊ. Το πακέτο των 13,7 εκατ. ευρώ, οι απαιτήσεις του Ολυμπιακού και η κρίσιμη ημερομηνία.",
+"also": [],
+"id": "569c84e9a6b7"
+},
 {
 "title": "Ο μικρός που ξεκινάει στην 11αδα του Ολυμπιακού και τα… τρικ Αλγκουαθίλ για Παναθηναϊκό",
 "url": "https://www.sdna.gr/monimes-stiles/paraskinia/1492400_o-mikros-poy-xekinaei-stin-11ada-toy-olympiakoy-kai-ta-trik",
@@ -58,7 +82,7 @@
 "official": false,
 "published": "2026-12-01T21:05+00:00",
 "sport": "football",
-"snippet": "Το CAS δεν έχει κάνει σύμφωνα με πληροφορίες δεκτό το αίτημα της ομάδας του Ολυμπιακού για την περίπτωση Κωστούλα. Τι προέκυπτε από πηγές κοντά στους…",
+"snippet": "Το CAS δεν έχει κάνει σύμφωνα με πληροφορίες δεκτό το αίτημα της ομάδας του Ολυμπιακού για την περίπτωση του Μπάμπη Κωστούλα.",
 "also": [],
 "id": "f4572681a10d"
 },
@@ -5053,30 +5077,6 @@
 "snippet": "Μπασκετμπολίστας της Φενέρμπαχτσε και ποδοσφαιριστής της Μίλαν, δυσφημούν τον Ολυμπιακό και την δύναμη της έδρας του.",
 "also": [],
 "id": "404b521e500d"
-},
-{
-"title": "UEFA Rankings: Η θέση της Ελλάδας και η πρωτιά του Ολυμπιακού",
-"url": "https://sportday.gr/podosfairo/366742_uefa-rankings-i-thesi-tis-elladas-kai-i-protia-tou-olympiakou.html",
-"source": "sportday",
-"source_name": "Sportday",
-"official": false,
-"published": "2026-11-27T20:29+00:00",
-"sport": "football",
-"snippet": "Πως διαμορφώνεται η κατάταξη σε πρωταθλήματα και ομάδες μετά τα αποτελέσματα των ελληνικών ομάδων στην Ευρώπη.",
-"also": [],
-"id": "3b718de393de"
-},
-{
-"title": "Ολυμπιακός Μεταγραφές: Ο πρωταθλητής NBA που μπορεί να αλλάξει τα πάντα",
-"url": "https://sportime.gr/olympiakos-bc/olimpiakos-metagrafes-o-protathlitis-nba-pou-bori-na-allaxi-ta-panta?utm_source=rss&utm_medium=feed&utm_campaign=feed_all",
-"source": "sportime",
-"source_name": "Sportime",
-"official": false,
-"published": "2026-11-27T20:29+00:00",
-"sport": "football",
-"snippet": "Ο Ολυμπιακός κοιτάζει λύσεις στην περιφέρεια και όνομα του Μπρους Μπράουν συζητείται. Τα στοιχεία του άσου NBA και όσα μπορεί να προσφέρει.",
-"also": [],
-"id": "ab85f279b3e1"
 }
 ]
 }
