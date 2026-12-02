@@ -1,7 +1,19 @@
 {
-"generated_at": "2026-12-02T15:34:58+00:00",
+"generated_at": "2026-12-02T15:50:06+00:00",
 "count": 400,
 "items": [
+{
+"title": "Γιατί αρέσει ο Ιμπάρα στον Ολυμπιακό",
+"url": "https://www.sdna.gr/monimes-stiles/paraskinia/1492617_giati-aresei-o-impara-ston-olympiako",
+"source": "sdna",
+"source_name": "SDNA",
+"official": false,
+"published": "2026-12-02T15:32+00:00",
+"sport": "general",
+"snippet": "Ποιος είναι ο Αργεντινός που αρέσει πολύ, το εντυπωσιακό 99% σε αμυντικές ενέργειες και το συμβόλαιο που ολοκληρώνεται σε έναν χρόνο.",
+"also": [],
+"id": "06bfb8116ff0"
+},
 {
 "title": "Ολυμπιακός – Παναθηναϊκός: Το φτωχό διακύβευμα, το γόητρο και οι δύο μεγάλες απορίες!",
 "url": "https://sportime.gr/podosfairo/olimpiakos-panathinaikos-to-ftocho-diakivevma-to-goitro-ke-i-dio-megales-apories?utm_source=rss&utm_medium=feed&utm_campaign=feed_all",
@@ -5034,18 +5046,6 @@
 "snippet": "Μόλις 48 ώρες μετά τη διάψευση των μεταγραφικών σεναρίων, ο Ναντίρ Ιφί αναφέρθηκε στο ενδεχόμενο να αγωνιστεί στο πλευρό του Εβάν Φουρνιέ.",
 "also": [],
 "id": "93184d63e698"
-},
-{
-"title": "Διατήρησε το απόλυτο ο Ολυμπιακός, ανέβηκε δεύτερος ο Απόλλων Σμύρνης",
-"url": "https://www.sdna.gr/polo/1491367_diatirise-apolyto-o-olympiakos-anebike-deyteros-o-apollon-smyrnis",
-"source": "sdna",
-"source_name": "SDNA",
-"official": false,
-"published": "2026-11-28T15:07+00:00",
-"sport": "polo",
-"snippet": "Ο Ολυμπιακός επικράτησε με 18-11 του Πανιωνίου, κάνοντας το 10/10 στη Waterpolo League Ανδρών, την ώρα που ο Απόλλων Σμύρνης πέρασε άνετα από τη...",
-"also": [],
-"id": "e542cade3e11"
 }
 ]
 }
