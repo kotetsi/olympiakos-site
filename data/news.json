@@ -1,7 +1,19 @@
 {
-"generated_at": "2026-12-02T12:02:45+00:00",
+"generated_at": "2026-12-02T12:18:00+00:00",
 "count": 400,
 "items": [
+{
+"title": "Ολυμπιακός: Προτάθηκε ο Λέστερ Κινιόνες",
+"url": "https://www.gazzetta.gr/basketball/euroleague/2591629/olympiakos-protathike-o-lester-kiniones",
+"source": "gazzetta",
+"source_name": "Gazzetta",
+"official": false,
+"published": "2026-12-02T12:06+00:00",
+"sport": "basket",
+"snippet": "Ο Ολυμπιακός βρίσκεται στην αγορά για να ενισχύσει την περιφέρειά του με τον Λέστερ Κινιόνες να είναι ένα απο τα προτεινόμενα ονόματα.",
+"also": [],
+"id": "049abb7645b2"
+},
 {
 "title": "Ολυμπιακός: Σενάρια για Κινιόνες",
 "url": "https://www.novasports.gr/sport/mpasket/event/nba/article/15264362/olympiakos-senaria-gia-kiniones/",
@@ -5034,18 +5046,6 @@
 "snippet": "Παναθηναϊκός και Ολυμπιακός έχουν ζητήσει τη χρήση του ΟΑΚΑ για τη νέα σεζόν και ίσως χρειαστεί να συγκατοικήσουν για ένα διάστημα.",
 "also": [],
 "id": "0972089767c8"
-},
-{
-"title": "Η αποστολή του Ολυμπιακού για το παιχνίδι με τον Άρη στη Θεσσαλονίκη",
-"url": "https://www.ertsports.gr/super-league/i-apostoli-tou-olympiakou-gia-to-paixnidi-me-ton-ari-sti-thessaloniki/",
-"source": "ertsports",
-"source_name": "ERT Sports",
-"official": false,
-"published": "2026-11-28T12:00+00:00",
-"sport": "football",
-"snippet": "Ο Ολυμπιακός γνωστοποίησε τους 23 ποδοσφαιριστές που θα πάρει μαζί του ο Ιμανόλ Αλγουαθίλ για την αυριανή (29/11, 19:00, ΕΡΑ ΣΠΟΡ) εκτός έδρας αναμέτρηση με…",
-"also": [],
-"id": "39864b140d70"
 }
 ]
 }
