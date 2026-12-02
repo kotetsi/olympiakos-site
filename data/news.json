@@ -1,7 +1,55 @@
 {
-"generated_at": "2026-12-02T17:36:11+00:00",
+"generated_at": "2026-12-02T17:51:20+00:00",
 "count": 400,
 "items": [
+{
+"title": "Παναθηναϊκός - Ολυμπιακός: Τότε θα γίνουν οι τελικοί του League Cup",
+"url": "https://www.sdna.gr/bolei/1492653_panathinaikos-olympiakos-tote-tha-ginoyn-oi-telikoi-toy-league-cup",
+"source": "sdna",
+"source_name": "SDNA",
+"official": false,
+"published": "2026-12-02T17:48+00:00",
+"sport": "football",
+"snippet": "Ο πρώτος τελικός θα γίνει στο Μετς και ο δεύτερος στο κλειστό του Ρέντη",
+"also": [],
+"id": "018397d329bc"
+},
+{
+"title": "Παναθηναϊκός: Το πρώτο sold out με τον Ολυμπιακό",
+"url": "https://www.eurohoops.net/el/euroleague-el-2/2043861/panathinaikos-to-proto-sold-out-me-ton-olimpiako/",
+"source": "eurohoops",
+"source_name": "Eurohoops",
+"official": false,
+"published": "2026-12-02T17:41+00:00",
+"sport": "basket",
+"snippet": "Sold out το ντέρμπι του Παναθηναϊκού με τον Ολυμπιακό για την Ευρωλίγκα. The post Παναθηναϊκός: Το πρώτο sold out με τον Ολυμπιακό appeared first on Eurohoops .",
+"also": [],
+"id": "581ed956e12d"
+},
+{
+"title": "Ολυμπιακός: Με πατερίτσες στο «Γ. Καραϊσκάκης» ο Τσικίνιο (photos)",
+"url": "https://www.novasports.gr/sport/podosfairo/event/greece-kipello-elladas/article/15264819/olympiakos-me-pateritses-sto-g-karaiskakis-o-tsikinio-photos/",
+"source": "novasports",
+"source_name": "Novasports",
+"official": false,
+"published": "2026-12-02T17:40+00:00",
+"sport": "football",
+"snippet": "Στο Φάληρο ο Τσικίνιο με πατερίτσες για την αναμέτρηση του Ολυμπιακού με τον Παναθηναϊκό για την 5η Αγωνιστική της League Phase του Κυπέλλου Ελλάδας. Ο…",
+"also": [],
+"id": "7da07c73bb70"
+},
+{
+"title": "Ολυμπιακός – Παναθηναϊκός: Δόθηκε πέναλτι στους Πειραιώτες – Ορθώς πάρθηκε πίσω μέσω VAR!",
+"url": "https://sportime.gr/podosfairo/olimpiakos-panathinaikos-dothike-penalti-stous-pireotes-orthos-parthike-piso-meso-var?utm_source=rss&utm_medium=feed&utm_campaign=feed_all",
+"source": "sportime",
+"source_name": "Sportime",
+"official": false,
+"published": "2026-12-02T17:40+00:00",
+"sport": "football",
+"snippet": "Ο Βασίλης Φωτιάς καταλόγισε πέναλτι υπέρ του Ολυμπιακού σε μαρκάρισμα του Πένια στον Φίλη, αλλά η απόφαση ανατράπηκε μέσω VAR λόγω οφσάιντ.",
+"also": [],
+"id": "a6c01cfd5794"
+},
 {
 "title": "Παναθηναϊκός - Ολυμπιακός: Sold out το ντέρμπι των «αιωνίων»!",
 "url": "https://www.gazzetta.gr/basketball/euroleague/2591724/panathinaikos-olympiakos-sold-out-ntermpi-ton-aionion",
@@ -11,8 +59,28 @@
 "published": "2026-12-02T17:31+00:00",
 "sport": "basket",
 "snippet": "Εξαντλήθηκαν τα εισιτήρια του μεγάλου ντέρμπι μεταξύ Παναθηναϊκού - Ολυμπιακού στο «Telekom Center Athens» για την 16η αγωνιστική της Euroleague.",
-"also": [],
+"also": [
+{
+"source": "ertsports",
+"source_name": "ERT Sports",
+"url": "https://www.ertsports.gr/mpasket/euroleague/sold-out-to-panathinaikos-olympiakos-2/",
+"title": "Sold out το Παναθηναϊκός – Ολυμπιακός",
+"published": "2026-12-02T17:43+00:00"
+}
+],
 "id": "52177db3c571"
+},
+{
+"title": "Καταπράσινο το «T-Center»: Sold out το Παναθηναϊκός-Ολυμπιακός (pic)",
+"url": "https://www.sdna.gr/mpasket/1492651_kataprasino-t-center-sold-out-panathinaikos-olympiakos-pic",
+"source": "sdna",
+"source_name": "SDNA",
+"official": false,
+"published": "2026-12-02T17:31+00:00",
+"sport": "basket",
+"snippet": "Ο «πράσινος» κόσμος θα βρεθεί ξανά στο πλευρό της ομάδας του Ζέλικο Ομπράντοβιτς, με την ΚΑΕ Παναθηναϊκός AKTOR να ανακοινώνει sold out για το...",
+"also": [],
+"id": "b0b7b8339a2b"
 },
 {
 "title": "Ακυρώθηκε μέσω VAR πέναλτι του Ολυμπιακού για οριακό οφσάιντ του Φίλη",
@@ -4986,66 +5054,6 @@
 "snippet": "Με κυριαρχική εμφάνιση, ο Ολυμπιακός πέρασε νικηφόρα από την PAOK Sports Arena, επικρατώντας με 3-0 του ΠΑΟΚ, στο παιχνίδι με το οποίο ολοκληρώθηκε η 6η…",
 "also": [],
 "id": "c03f11b383cb"
-},
-{
-"title": "Ολυμπιακός: Η αλήθεια είναι ότι χωρίς τον Χοσέ Λουίς Μεντιλίμπαρ δεν θα υπήρχαν αυτά τα Golden Boys",
-"url": "https://sportime.gr/podosfairo/olimpiakos-i-alithia-ine-oti-choris-ton-chose-louis-mentilimpar-den-tha-ipirchan-afta-ta-golden-boys?utm_source=rss&utm_medium=feed&utm_campaign=feed_all",
-"source": "sportime",
-"source_name": "Sportime",
-"official": false,
-"published": "2026-11-28T21:45+00:00",
-"sport": "football",
-"snippet": "Ο Χοσέ Λουίς Μεντιλίμπαρ εμπιστεύτηκε τους Χρήστο Μουζακίτη και Χαράλαμπο Κωστούλα, ανοίγοντας τον δρόμο για τις διακρίσεις τους ως Golden Boys.",
-"also": [],
-"id": "6774702d7773"
-},
-{
-"title": "«Πράσινο φως» από ΟΑΚΑ: Κοινή χρήση για Ολυμπιακό και Παναθηναϊκό",
-"url": "https://www.metrosport.gr/prasino-fos-apo-to-oaka-gia-koini-chrisi-apo-olympiako-kai-panathinaiko-1335162",
-"source": "metrosport",
-"source_name": "Metrosport",
-"official": false,
-"published": "2026-11-28T21:35+00:00",
-"sport": "general",
-"snippet": "Θετική στάση τηρεί η διοίκηση του ΟΑΚΑ στο ενδεχόμενο να παραχωρηθεί το κεντρικό στάδιο τόσο στον Ολυμπιακό, όσο και στον Παναθηναϊκό, για την επόμενη...",
-"also": [],
-"id": "d1219d409b3c"
-},
-{
-"title": "Ολυμπιακός: Η στόχευση για τις μεταγραφές και το «σκανάρισμα» στο Μουντιάλ των μικρών",
-"url": "https://www.gazzetta.gr/football/superleague/2590590/olympiakos-i-stoheysi-gia-tis-metagrafes-kai-skanarisma-sto-moyntial",
-"source": "gazzetta",
-"source_name": "Gazzetta",
-"official": false,
-"published": "2026-11-28T21:31+00:00",
-"sport": "football",
-"snippet": "Τα ονόματα που διαρρέονται για την ενδεχόμενη ενίσχυση της μεσαίας γραμμής της ομάδας του Ολυμπιακού ολοένα και αυξάνονται ενόψει Γενάρη.",
-"also": [],
-"id": "aae238124c34"
-},
-{
-"title": "Τσανάκας: «Στο μυαλό του Ιμανόλ το φρεσκάρισμα - Τα κλειδιά για το διπλό του Ολυμπιακού στη Θεσσαλονίκη»",
-"url": "http://www.sport-fm.gr/article/5164151",
-"source": "sport-fm",
-"source_name": "Sport FM",
-"official": false,
-"published": "2026-11-28T20:44+00:00",
-"sport": "general",
-"snippet": "Το ρεπορτάζ του Ολυμπιακού, όπως το μετέφερε στον αέρα του bwinΣΠΟΡ FM 94,6 ο Γιώργος Τσανάκας.",
-"also": [],
-"id": "e123f0389815"
-},
-{
-"title": "Ολυμπιακός: Τι αλλάζει με τον Ναντίρ Χίφι",
-"url": "https://sportime.gr/basket/olimpiakos-ti-allazi-me-ton-nantir-chifi?utm_source=rss&utm_medium=feed&utm_campaign=feed_all",
-"source": "sportime",
-"source_name": "Sportime",
-"official": false,
-"published": "2026-11-28T20:42+00:00",
-"sport": "basket",
-"snippet": "Ο Ναντίρ Χίφι άνοιξε την πόρτα στον Ολυμπιακό. Η ανάλυση για τα στοιχεία που μπορεί να προσφέρει στον Γιώργο Μπαρτζώκα και τη συνύπαρξη με τον Φουρνιέ.",
-"also": [],
-"id": "bf07592c734e"
 }
 ]
 }
