@@ -1,7 +1,31 @@
 {
-"generated_at": "2026-12-02T10:01:36+00:00",
+"generated_at": "2026-12-02T10:16:44+00:00",
 "count": 400,
 "items": [
+{
+"title": "Ολυμπιακός: Τι κερδίζει ο Αλγουαθίλ αν κρατήσει τον Ζέλσον στον πάγκο στο ντέρμπι",
+"url": "https://sportime.gr/olimpiakos/olimpiakos-ti-kerdizi-o-algouathil-an-kratisi-ton-zelson-ston-pagko-sto-ntermpi?utm_source=rss&utm_medium=feed&utm_campaign=feed_all",
+"source": "sportime",
+"source_name": "Sportime",
+"official": false,
+"published": "2026-12-02T10:06+00:00",
+"sport": "general",
+"snippet": "Η αλλαγή του Ζέλσον Μαρτίνς απέναντι στον Άρη και το μάθημα της Μίλαν δίνουν στον Αλγουαθίλ μια διαφορετική επιλογή για το ντέρμπι με τον Παναθηναϊκό.",
+"also": [],
+"id": "fabee17a57c2"
+},
+{
+"title": "Το Matchday Programme του αγώνα Ολυμπιακός – Παναθηναϊκός",
+"url": "https://www.olympiacos.org/2026/12/02/to-matchday-programme-tou-agona-olympiakos-panathinaikos-4/",
+"source": "olympiacos-org",
+"source_name": "Olympiacos.org",
+"official": true,
+"published": "2026-12-02T10:00+00:00",
+"sport": "general",
+"snippet": "Διαβάστε το Matchday Programme της αναμέτρησης Ολυμπιακός – Παναθηναϊκός, της 5ης αγωνιστικής της League Phase του Κυπέλλου Ελλάδας.",
+"also": [],
+"id": "476eb8b011db"
+},
 {
 "title": "Ολυμπιακός: Το πλάνο των μεταγραφών και ο Τιάγκο Νους",
 "url": "https://sportday.gr/podosfairo/367234_olympiakos-to-plano-ton-metagrafon-kai-o-tiagko-nous.html",
@@ -5045,30 +5069,6 @@
 }
 ],
 "id": "0652e5d6715a"
-},
-{
-"title": "Για το απόλυτο Ολυμπιακός και Βουλιαγμένη, την πρώτη νίκη αναζητά ο Εθνικός",
-"url": "https://www.ertsports.gr/alla-spor/polo/gia-to-apolyto-olympiakos-kai-vouliagmeni-tin-proti-niki-anazita-o-ethnikos/",
-"source": "ertsports",
-"source_name": "ERT Sports",
-"official": false,
-"published": "2026-11-28T11:03+00:00",
-"sport": "polo",
-"snippet": "Στα μισά του δρόμου φτάνει σήμερα (28/11) η φάση των ομίλων του Champions League υδατοσφαίρισης γυναικών, με τον Ολυμπιακό και τη Βουλιαγμένη να έχουν κάνει ως…",
-"also": [],
-"id": "81915566341f"
-},
-{
-"title": "Στους «16» ο Ολυμπιακός με δεύτερη νίκη επί της Σλόγκα Ντομπόζ",
-"url": "https://www.sdna.gr/hantmpol/1491300_stoys-16-o-olympiakos-me-deyteri-niki-epi-tis-slogka-ntompoz",
-"source": "sdna",
-"source_name": "SDNA",
-"official": false,
-"published": "2026-11-28T11:02+00:00",
-"sport": "general",
-"snippet": "Την πρόκρισή του στη φάση των «16» του EHF European Cup εξασφάλισε ο Ολυμπιακός, επικρατώντας με 37-20 της Σλόγκα Ντομπόζ στη δεύτερη αναμέτρηση των...",
-"also": [],
-"id": "3e1b0bb2c2bc"
 }
 ]
 }
