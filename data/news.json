@@ -1,7 +1,67 @@
 {
-"generated_at": "2026-12-02T20:53:22+00:00",
+"generated_at": "2026-12-02T21:08:31+00:00",
 "count": 400,
 "items": [
+{
+"title": "Ολυμπιακός: Τα παιδιά του Πειραιά έκαναν μία μπουκιά τον Παναθηναϊκό κόντρα στον προκλητικό Φωτιά!",
+"url": "https://sportday.gr/podosfairo/367338_olympiakos-ta-paidia-tou-peiraia-ekanan-mia-mpoukia-ton-panathinaiko-kontra-ston-proklitiko-fotia.html",
+"source": "sportday",
+"source_name": "Sportday",
+"official": false,
+"published": "2026-12-02T21:06+00:00",
+"sport": "football",
+"snippet": "Ο Ολυμπιακός έδειξε ξανά ποια είναι η καλύτερη ομάδα φέτος, διέλυσε τον Παναθηναϊκό, έκανε fair play και «ξεγύμνωσε» τον προκλητικό Φωτιά, σε μία απολαυστική…",
+"also": [],
+"id": "d2d755ce1d16"
+},
+{
+"title": "Οντιάσε: «Είχαμε χρόνο για να μάθουμε μετά τη βαριά ήττα από τον Ολυμπιακό»",
+"url": "https://www.sdna.gr/mpasket/1492593_ontiase-eihame-hrono-gia-na-mathoyme-meta-ti-baria-itta-apo-ton-olympiako",
+"source": "sdna",
+"source_name": "SDNA",
+"official": false,
+"published": "2026-12-02T21:02+00:00",
+"sport": "basket",
+"snippet": "Ο Τάι Οντιάσε αναφέρθηκε στο παιχνίδι της Πέμπτης κόντρα στην Αρμάνι Μιλάνο, αναφερόμενος και στη βαριά ήττα από τον Ολυμπιακό με 104-79 την...",
+"also": [],
+"id": "7fe638077c40"
+},
+{
+"title": "Ολυμπιακός: Ανατροπή δεδομένων, πλησιάζει η επιστροφή ΜακΚίσικ!",
+"url": "https://www.novasports.gr/sport/mpasket/event/diethneis-eurocup-mpasket/article/15265528/olympiakos-anatropi-dedomenon-plisiazei-i-epistrofi-makkisik/",
+"source": "novasports",
+"source_name": "Novasports",
+"official": false,
+"published": "2026-12-02T20:57+00:00",
+"sport": "basket",
+"snippet": "Ολυμπιακός και Σακίλ ΜακΚίσικ, η επανένωση! Κάποιες σχέσεις δεν τελειώνουν ποτέ, πέντε μήνες άντεξαν χωριστά οι δύο πλευρές και από ό,τι φαίνεται ήταν ήδη…",
+"also": [],
+"id": "68068f29f5cf"
+},
+{
+"title": "Αλγουαθίλ: «Δείξαμε ότι είμαστε καλύτεροι από τον Παναθηναϊκό» – Η σπόντα για τη διαιτησία",
+"url": "https://sportday.gr/podosfairo/367349_algouathil-deiksame-oti-eimaste-kalyteroi-apo-ton-panathinaiko-i-sponta-gia-ti-diaitisia.html",
+"source": "sportday",
+"source_name": "Sportday",
+"official": false,
+"published": "2026-12-02T20:57+00:00",
+"sport": "football",
+"snippet": "Τα λόγια του Ιμανόλ Αλγουαθίλ κατόπιν της εντυπωσιακής νίκης του Ολυμπιακού ενάντια στον Παναθηναϊκό με 3-0 στο «Γ. Καραϊσκάκης», στη League Phase του Superbet…",
+"also": [],
+"id": "0951ccc17587"
+},
+{
+"title": "Ολυμπιακός: Το απίθανο ρεκόρ κόντρα στον Παναθηναϊκό μες στο 2026!",
+"url": "https://sportday.gr/podosfairo/367337_olympiakos-to-apithano-rekor-kontra-ston-panathinaiko-mes-sto-2026.html",
+"source": "sportday",
+"source_name": "Sportday",
+"official": false,
+"published": "2026-12-02T20:53+00:00",
+"sport": "football",
+"snippet": "Με το αποψινό επιβλητικό 3-0 για τη League Phase του Κυπέλλου ο Ολυμπιακός έφτασε για πρώτη φορά στην ιστορία του τις τέσσερις νίκες επί του Παναθηναϊκού μέσα…",
+"also": [],
+"id": "61361c5b3445"
+},
 {
 "title": "Ολυμπιακός - Παναθηναϊκός: Ο Κοντούρης τραυματίστηκε στον αστράγαλο",
 "url": "https://www.gazzetta.gr/football/kypello-elladas/2591796/olympiakos-panathinaikos-o-kontoyris-traymatistike-ston-astragalo",
@@ -39,14 +99,14 @@
 "id": "5f5d203f2cfb"
 },
 {
-"title": "Αθηναϊκός: Ήττα στη Γαλλία, συνεχίζει στο EuroCup μαζί με Ολυμπιακό, Παναθηναϊκό",
+"title": "Αθηναϊκός: Εκτός Ευρωλίγκας μετά την στη Γαλλία – Συνεχίζει στο EuroCup μαζί με Ολυμπιακό & Παναθηναϊκό",
 "url": "https://www.eurohoops.net/el/others-el/2043890/athinaikos-itta-sti-gallia-sinechizi-sto-eurocup-mazi-me-olimpiako-panathinaiko/",
 "source": "eurohoops",
 "source_name": "Eurohoops",
 "official": false,
 "published": "2026-12-02T20:23+00:00",
 "sport": "basket",
-"snippet": "Ήττα για τον Αθηναϊκό και από την Ευρωλίγκα θα αγωνίζεται στο EuroCup Γυναικών. The post Αθηναϊκός: Ήττα στη Γαλλία, συνεχίζει στο EuroCup μαζί με Ολυμπιακό…",
+"snippet": "Ήττα για τον Αθηναϊκό και από την Ευρωλίγκα θα αγωνίζεται στο EuroCup Γυναικών. The post Αθηναϊκός: Εκτός Ευρωλίγκας μετά την στη Γαλλία – Συνεχίζει στο…",
 "also": [],
 "id": "fc5091c3b8c0"
 },
@@ -4994,66 +5054,6 @@
 "snippet": "Ο Παναθηναϊκός προηγείται στις πιθανότητες τίτλου με 45%, ο Ολυμπιακός ακολουθεί με 28% και η ΑΕΚ με 21%. Η εικόνα για ΠΑΟΚ, Άρη και Champions League.",
 "also": [],
 "id": "1b5851d3e57d"
-},
-{
-"title": "Όρθιος στην Καρδίτσα ο Ολυμπιακός Β - Ανατροπή και 2η θέση για Πανιώνιο",
-"url": "http://www.sport-fm.gr/article/5164302",
-"source": "sport-fm",
-"source_name": "Sport FM",
-"official": false,
-"published": "2026-11-29T14:56+00:00",
-"sport": "general",
-"snippet": "Ο Ολυμπιακός Β πήρε τον βαθμό στον βούρκο της Καρδίτσας απέναντι στην Αναγέννηση (0-0), την ώρα που ο Πανιώνιος «τούμπαρε» τον Νέστο για να ανέβει στη 2η θέση…",
-"also": [],
-"id": "2f4535b17438"
-},
-{
-"title": "Άρης – Ολυμπιακός: Το κανάλι και η ώρα του μεγάλου ντέρμπι της Super League",
-"url": "https://sportime.gr/podosfairo/aris-olimpiakos-to-kanali-ke-i-ora-tou-megalou-ntermpi-tis-super-league?utm_source=rss&utm_medium=feed&utm_campaign=feed_all",
-"source": "sportime",
-"source_name": "Sportime",
-"official": false,
-"published": "2026-11-29T14:49+00:00",
-"sport": "football",
-"snippet": "Ο Άρης υποδέχεται τον Ολυμπιακό στο «Κλεάνθης Βικελίδης» για τη 12η αγωνιστική της Super League. Η ώρα έναρξης και το κανάλι μετάδοσης του ντέρμπι.",
-"also": [],
-"id": "8bdf9b855104"
-},
-{
-"title": "Ολυμπιακός Β': Άγρια σύρραξη στην Καρδίτσα - ΒΙΝΤΕΟ",
-"url": "https://sportime.gr/podosfairo/olimpiakos-v-agria-sirraxi-stin-karditsa-vinteo?utm_source=rss&utm_medium=feed&utm_campaign=feed_all",
-"source": "sportime",
-"source_name": "Sportime",
-"official": false,
-"published": "2026-11-29T14:49+00:00",
-"sport": "football",
-"snippet": "Ένταση στην Καρδίτσα στο ματς Αναγέννηση – Ολυμπιακός Β', με τους ποδοσφαιριστές να πιάνονται στα χέρια μετά από σκληρό φάουλ του Λεγκίσι στον Νόνη.",
-"also": [],
-"id": "6897c2d3fbfc"
-},
-{
-"title": "Αναγέννηση Καρδίτσας - Ολυμπιακός Β' 0-0: Κόλλησαν στο βροχή",
-"url": "https://www.gazzetta.gr/football/superleague-2/2590784/anagennisi-karditsas-olympiakos-b-0-0-kollisan-sto-brohi",
-"source": "gazzetta",
-"source_name": "Gazzetta",
-"official": false,
-"published": "2026-11-29T14:42+00:00",
-"sport": "football",
-"snippet": "Αναγέννηση Καρδίτσας και Ολυμπιακός Β' ήρθαν ισόπαλοι 0-0.",
-"also": [],
-"id": "0004225b235f"
-},
-{
-"title": "Κόλλησαν στην λάσπη Αναγέννηση και Ολυμπιακός Β’",
-"url": "https://www.ertsports.gr/podosfairo/super-league-2/kollisan-stin-laspi-anagennisi-kai-olympiakos-v/",
-"source": "ertsports",
-"source_name": "ERT Sports",
-"official": false,
-"published": "2026-11-29T14:42+00:00",
-"sport": "football",
-"snippet": "Σε έναν αρκετά βαρύ αγωνιστικό χώρο, η Αναγέννηση Καρδίτσας με τον Ολυμπιακό Β΄έμειναν ισόπαλοι χωρίς τέρματα, με τις δυο ομάδες να είναι αρκετά καλές στο…",
-"also": [],
-"id": "5d386258ff5c"
 }
 ]
 }
