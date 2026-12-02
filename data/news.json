@@ -1,9 +1,33 @@
 {
-"generated_at": "2026-12-02T21:38:50+00:00",
+"generated_at": "2026-12-02T21:53:59+00:00",
 "count": 400,
 "items": [
 {
-"title": "Ολυμπιακος: Κυριαρχικός, ισοπεδωτικός και με έναν Γιάρεμτσουκ από άλλον πλανήτη!",
+"title": "Ολυμπιακός – Παναθηναϊκός: Πότε μπορούν να διασταυρωθούν ξανά στο Κύπελλο",
+"url": "https://sportday.gr/podosfairo/367352_olympiakos-panathinaikos-pote-mporoun-na-diastavrothoun-ksana-sto-kipello.html",
+"source": "sportday",
+"source_name": "Sportday",
+"official": false,
+"published": "2026-12-02T21:47+00:00",
+"sport": "football",
+"snippet": "Ο Ολυμπιακός έφτασε σε μία εντυπωσιακή νίκη με 3-0, αφού ο Παναθηναϊκός έμοιαζε να μη μπορεί να αντιδράσει. Πότε μπορούν να βρεθούν ξανά στο Superbet Κύπελλο…",
+"also": [],
+"id": "b0155a484aad"
+},
+{
+"title": "Ολυμπιακός: Βρέθηκε η χρυσή τομή και ρχεται η μεγάλη επιστροφή του Σακίλ ΜακΚίσικ",
+"url": "https://sportime.gr/basket/olimpiakos-vrethike-i-chrisi-tomi-ke-rchete-i-megali-epistrofi-tou-sakil-makkisik?utm_source=rss&utm_medium=feed&utm_campaign=feed_all",
+"source": "sportime",
+"source_name": "Sportime",
+"official": false,
+"published": "2026-12-02T21:41+00:00",
+"sport": "basket",
+"snippet": "Ο Ολυμπιακός ετοιμάζεται για τη μεγάλη επιστροφή του Σακίλ ΜακΚίσικ, με τις νέες συζητήσεις να ανοίγουν τον δρόμο για την ολοκλήρωση της συμφωνίας.",
+"also": [],
+"id": "3a1a36f135ba"
+},
+{
+"title": "Ολυμπιακός: Κυριαρχικός, ισοπεδωτικός και με έναν Γιάρεμτσουκ από άλλον πλανήτη!",
 "url": "https://www.gazzetta.gr/football/kypello-elladas/2591797/olympiakos-kyriarhikos-isopedotikos-kai-me-enan-giaremtsoyk-apo",
 "source": "gazzetta",
 "source_name": "Gazzetta",
@@ -5030,30 +5054,6 @@
 }
 ],
 "id": "4cd077b0a210"
-},
-{
-"title": "Ολυμπιακός: «10 χρόνια εκτός γηπέδων ο Δ. Γιαννακόπουλος – Δεν θα γίνουμε ποτέ ίδιοι»",
-"url": "https://www.novasports.gr/sport/mpasket/event/basket-league/article/15259587/olympiakos-10-xronia-ektos-gipedon-o-d-giannakopoulos-den-tha-ginoume-pote-idioi/",
-"source": "novasports",
-"source_name": "Novasports",
-"official": false,
-"published": "2026-11-29T15:40+00:00",
-"sport": "basket",
-"snippet": "Με ανακοίνωση υπό τον τίτλο «10 χρόνια εκτός γηπέδων ο Δ. Γιαννακόπουλος», η ΚΑΕ Ολυμπιακός απάντησε στην ΚΑΕ Παναθηναϊκός AKTOR κατηγορώντας την ότι…",
-"also": [],
-"id": "8f6086351f49"
-},
-{
-"title": "Σατοράνσκι: Πέφτει η αυλαία για τον Τσέχο θρύλο με τη φανέλα της Εθνικής ομάδας",
-"url": "https://www.gazzetta.gr/basketball/prokrimatika-eurobasket/2590794/satoranski-peftei-i-aylaia-gia-ton-tseho-thrylo-me-ti",
-"source": "gazzetta",
-"source_name": "Gazzetta",
-"official": false,
-"published": "2026-11-29T15:32+00:00",
-"sport": "basket",
-"snippet": "Ο «πιστός στρατιώτης» της Εθνικής Τσεχίας, Τόμας Σατοράνσκι, θα φορέσει για τελευταία φορά τη φανέλα με το εθνόσημο.",
-"also": [],
-"id": "1d852d0576c4"
 }
 ]
 }
