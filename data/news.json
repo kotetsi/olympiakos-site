@@ -1,5 +1,5 @@
 {
-"generated_at": "2026-12-02T23:09:39+00:00",
+"generated_at": "2026-12-02T23:24:52+00:00",
 "count": 400,
 "items": [
 {
@@ -119,7 +119,15 @@
 "published": "2026-12-02T20:57+00:00",
 "sport": "football",
 "snippet": "Τα λόγια του Ιμανόλ Αλγουαθίλ κατόπιν της εντυπωσιακής νίκης του Ολυμπιακού ενάντια στον Παναθηναϊκό με 3-0 στο «Γ. Καραϊσκάκης», στη League Phase του Superbet…",
-"also": [],
+"also": [
+{
+"source": "sdna",
+"source_name": "SDNA",
+"url": "https://www.sdna.gr/podosfairo/1492748_algoyathil-deixame-oti-eimaste-kalyteroi-apo-ton-panathinaiko",
+"title": "Αλγουαθίλ: «Δείξαμε ότι είμαστε καλύτεροι από τον Παναθηναϊκό»",
+"published": "2026-12-02T23:14+00:00"
+}
+],
 "id": "0951ccc17587"
 },
 {
