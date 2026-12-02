@@ -317,5 +317,19 @@
   "sport": "basket",
   "b_team": false,
   "comp": "EuroLeague 2026/27"
+ },
+ "2026-12-09-zirineios-aon-olympiakos": {
+  "title": "Ζηρίνειος ΑΟΝ - Ολυμπιακός",
+  "home": "Ζηρίνειος ΑΟΝ",
+  "away": "Ολυμπιακός",
+  "opp": "Ζηρίνειος ΑΟΝ",
+  "oly_home": false,
+  "start": "2026-12-09T16:00+00:00",
+  "channels": [
+   "ΕΡΤ2"
+  ],
+  "sport": "volley",
+  "b_team": false,
+  "comp": "Α1 Γυναικών Volley League 2026-27"
  }
 }
