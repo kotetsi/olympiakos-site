@@ -1,7 +1,19 @@
 {
-"generated_at": "2026-12-02T08:00:30+00:00",
+"generated_at": "2026-12-02T08:15:39+00:00",
 "count": 400,
 "items": [
+{
+"title": "Άρης: ΑΕΚ και Ολυμπιακός τσεκάρουν τον Πετρίς, σύμφωνα με βουλγαρικό μέσο",
+"url": "https://www.gazzetta.gr/football/superleague/2591578/aris-aek-kai-olympiakos-tsekaroyn-ton-petris-symfona-me-boylgariko",
+"source": "gazzetta",
+"source_name": "Gazzetta",
+"official": false,
+"published": "2026-12-02T08:09+00:00",
+"sport": "football",
+"snippet": "Δημοσίευμα από τη Βουλγαρία κάνει λόγο για ενδιαφέρον των ΑΕΚ και Ολυμπιακού για τον Ζερεμί Πετρίς του Άρη.",
+"also": [],
+"id": "ca1bfeae7925"
+},
 {
 "title": "Αρης Μεταγραφές: Οι Βούλγαροι βάζουν τον Πετρίς στο στόχαστρο ΑΕΚ και Ολυμπιακού",
 "url": "https://sportday.gr/podosfairo/367224_aris-metagrafes-oi-voulgaroi-vazoun-ton-petris-sto-stochastro-aek-kai-olympiakou.html",
@@ -58,7 +70,7 @@
 "official": false,
 "published": "2026-12-02T07:35+00:00",
 "sport": "football",
-"snippet": "Πάνω από έξι χρόνια πέρασαν, προκειμένου ένα ντέρμπι ανάμεσα στον Ολυμπιακό και τον Παναθηναϊκό να διεξαχθεί με Έλληνα διαιτητή στον αγωνιστικό χώρο. Ο Βασίλης…",
+"snippet": "Πάνω από έξι χρόνια πέρασαν, προκειμένου ένα ντέρμπι ανάμεσα στον Ολυμπιακό και τον Παναθηναϊκό να διεξαχθεί με Έλληνα διαιτητή στον αγωνιστικό χώρο. Ντέρμπι…",
 "also": [],
 "id": "8ec9ea2781f2"
 },
@@ -5065,18 +5077,6 @@
 "snippet": "Ο Βαγγέλης Μαρινάκης επιμένει για τον Αντρέ Λουίζ της Κορίνθιανς. Τα 15 εκατ. ευρώ, η πρόθεση του Ολυμπιακού και οι νέες εκλογές στη Βραζιλία για τη διοίκηση.",
 "also": [],
 "id": "e0444c029bca"
-},
-{
-"title": "EHF European Cup: Για την ανατροπή ΠΑΟΚ και ΑΕΚ, για την επικύρωση της πρόκρισης ο Ολυμπιακός",
-"url": "https://www.sdna.gr/hantmpol/1491254_ehf-european-cup-gia-tin-anatropi-paok-kai-aek-gia-tin-epikyrosi-tis-prokrisis-o",
-"source": "sdna",
-"source_name": "SDNA",
-"official": false,
-"published": "2026-11-28T08:06+00:00",
-"sport": "general",
-"snippet": "Ώρα ρεβάνς για τις τρεις ελληνικές ομάδες στο EHF European Cup ανδρών, με ΠΑΟΚ, ΑΕΚ και Ολυμπιακό να διεκδικούν σήμερα (28/11) την παρουσία τους στη...",
-"also": [],
-"id": "a1855f276dd5"
 }
 ]
 }
