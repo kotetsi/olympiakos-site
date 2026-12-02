@@ -1,7 +1,19 @@
 {
-"generated_at": "2026-12-02T06:59:56+00:00",
+"generated_at": "2026-12-02T07:15:00+00:00",
 "count": 400,
 "items": [
+{
+"title": "Ολυμπιακός: Ο Τζόζεφ έχει και άλλη δουλειά να κάνει για τον Μπαρτζώκα",
+"url": "https://sportime.gr/olimpiakos/olimpiakos-o-tzozef-echi-ke-alli-doulia-na-kani-gia-ton-bartzoka?utm_source=rss&utm_medium=feed&utm_campaign=feed_all",
+"source": "sportime",
+"source_name": "Sportime",
+"official": false,
+"published": "2026-12-02T07:05+00:00",
+"sport": "general",
+"snippet": "Ο Κόρι Τζόζεφ έδειξε απέναντι στη Χάποελ πώς ο Γιώργος Μπαρτζώκας θα μπορούσε να αξιοποιήσει ακόμη περισσότερο το σουτ του ενόψει του ευρωπαϊκού ντέρμπι.",
+"also": [],
+"id": "90479e83c032"
+},
 {
 "title": "Κύπελλο: Τα σενάρια της τελευταίας αγωνιστικής για Ολυμπιακό, Παναθηναϊκό, ΑΕΚ και ΠΑΟΚ",
 "url": "https://sportday.gr/podosfairo/367215_kypello-ta-senaria-tis-teleftaias-agonistikis-gia-olympiako-panathinaiko-aek-kai-paok.html",
@@ -5065,18 +5077,6 @@
 "snippet": "Η αγωνιστική δράση επιστρέφει στην Α1 Γυναικών, με το παιχνίδι του Ολυμπιακού με τους Πάνθηρες Καβάλας.",
 "also": [],
 "id": "c44a416244f8"
-},
-{
-"title": "Ολυμπιακός: Δύσκολα ο Ρέτσος στη Θεσσαλονίκη",
-"url": "https://www.sdna.gr/podosfairo/1491235_olympiakos-dyskola-o-retsos-sti-thessaloniki",
-"source": "sdna",
-"source_name": "SDNA",
-"official": false,
-"published": "2026-11-28T06:19+00:00",
-"sport": "football",
-"snippet": "Ενοχλήσεις αισθάνεται ο Ρέτσος και αναμένεται να προφυλαχθεί στο παιχνίδι με τον Άρη στο «Κλ. Βικελίδης».",
-"also": [],
-"id": "392b48ebe144"
 }
 ]
 }
