@@ -1,7 +1,19 @@
 {
-"generated_at": "2026-12-02T20:38:14+00:00",
+"generated_at": "2026-12-02T20:53:22+00:00",
 "count": 400,
 "items": [
+{
+"title": "Ολυμπιακός - Παναθηναϊκός: Ο Κοντούρης τραυματίστηκε στον αστράγαλο",
+"url": "https://www.gazzetta.gr/football/kypello-elladas/2591796/olympiakos-panathinaikos-o-kontoyris-traymatistike-ston-astragalo",
+"source": "gazzetta",
+"source_name": "Gazzetta",
+"official": false,
+"published": "2026-12-02T20:41+00:00",
+"sport": "football",
+"snippet": "Ο Κοντούρης έχει τραυματιστεί στον αστράγαλο και θα υποβληθεί σε μαγνητική.",
+"also": [],
+"id": "469d17c2c05b"
+},
 {
 "title": "Αλγουαθίλ: «Έχουμε δείξει ότι είμαστε καλύτεροι, δουλεύουμε για περισσότερα»",
 "url": "https://www.olympiacos.org/2026/12/02/algouathil-exoume-deiksei-oti-eimaste-kalyteroi-douleyoume-gia-perissotera/",
@@ -5042,18 +5054,6 @@
 "snippet": "Σε έναν αρκετά βαρύ αγωνιστικό χώρο, η Αναγέννηση Καρδίτσας με τον Ολυμπιακό Β΄έμειναν ισόπαλοι χωρίς τέρματα, με τις δυο ομάδες να είναι αρκετά καλές στο…",
 "also": [],
 "id": "5d386258ff5c"
-},
-{
-"title": "Ολυμπιακός: Υπό το βάρος της απώλειας του πατέρα του θα κοουτσάρει με Άρη ο Αλγκουαθίλ",
-"url": "https://www.gazzetta.gr/football/superleague/2590782/olympiakos-ypo-baros-tis-apoleias-toy-patera-toy-tha-kooytsarei-me-ari",
-"source": "gazzetta",
-"source_name": "Gazzetta",
-"official": false,
-"published": "2026-11-29T14:40+00:00",
-"sport": "football",
-"snippet": "Ο Άνχελ Αλγκουαθίλ Μαρτίνεθ, πατέρας του ερυθρόλευκου κόουτς Ιμανόλ Αλγκουαθίλ, απεβίωσε την Πέμπτη, ανήμερα του αγώνα Ολυμπιακός - Μίλαν.",
-"also": [],
-"id": "cbf9ebca09be"
 }
 ]
 }
