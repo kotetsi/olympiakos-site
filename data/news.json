@@ -1,7 +1,19 @@
 {
-"generated_at": "2026-12-02T14:34:19+00:00",
+"generated_at": "2026-12-02T14:49:32+00:00",
 "count": 400,
 "items": [
+{
+"title": "Ολυμπιακός: Στο προσκήνιο ο Λέστερ Κινιόνες για την ενίσχυση της περιφέρειας",
+"url": "https://www.metrosport.gr/olympiakos-sto-proskinio-o-lester-kiniones-gia-tin-enischysi-tis-perifereias-1335631",
+"source": "metrosport",
+"source_name": "Metrosport",
+"official": false,
+"published": "2026-12-02T14:39+00:00",
+"sport": "general",
+"snippet": "Οι «ερυθρόλευκοι» εξετάζουν σοβαρά τον 26χρονο Δομινικανό γκαρντ, ο οποίος ξεχωρίζει για το επιθετικό του ταλέντο και βρίσκεται ψηλά στις επιλογές του...",
+"also": [],
+"id": "99668fda86e9"
+},
 {
 "title": "Ολυμπιακός - Παναθηναϊκός: Η «αιώνια» προϊστορία στο Κύπελλο Ελλάδος",
 "url": "https://www.sdna.gr/podosfairo/1492583_olympiakos-panathinaikos-i-aionia-proistoria-sto-kypello-ellados",
@@ -5034,18 +5046,6 @@
 "snippet": "Με εμφατικό τρόπο εξασφάλισε την παρουσία του στους «16» του EHF European Cup ο Ολυμπιακός, με την ομάδα χάντμπολ ανδρών των Πειραιωτών να επικρατεί το…",
 "also": [],
 "id": "b346ec49890b"
-},
-{
-"title": "Συλλυπητήρια ανακοίνωση",
-"url": "https://www.olympiacos.org/2026/11/28/syllypitiria-anakoinosi-14/",
-"source": "olympiacos-org",
-"source_name": "Olympiacos.org",
-"official": true,
-"published": "2026-11-28T13:45+00:00",
-"sport": "general",
-"snippet": "Συλλυπητήρια ανακοίνωση της ΠΑΕ Ολυμπιακός για την απώλεια του Λάκη Παπαγγελή.",
-"also": [],
-"id": "14d7d8806e10"
 }
 ]
 }
