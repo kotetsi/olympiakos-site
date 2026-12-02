@@ -1,7 +1,67 @@
 {
-"generated_at": "2026-12-02T17:51:20+00:00",
+"generated_at": "2026-12-02T18:06:29+00:00",
 "count": 400,
 "items": [
+{
+"title": "Ολυμπιακός: Έκλεισε τα μάτια ο Φωτιάς σε αποβολή του Παναθηναϊκού",
+"url": "https://sportday.gr/podosfairo/367302_olympiakos-ekleise-ta-matia-o-fotias-se-apovoli-tou-panathinaikou.html",
+"source": "sportday",
+"source_name": "Sportday",
+"official": false,
+"published": "2026-12-02T17:59+00:00",
+"sport": "football",
+"snippet": "Ο διαιτητής Φωτιάς χάρισε στον Λιβάι Γκαρσία δεύτερη κίτρινη κάρτα για αποβολή και ο Παναθηναϊκός συνεχίζει με «11».",
+"also": [],
+"id": "d7a3b3e975f4"
+},
+{
+"title": "Ολυμπιακός: Ο Ρόμαν Γιάρεμτσουκ εξέθεσε τον Μάριους",
+"url": "https://sportime.gr/podosfairo/olimpiakos-o-roman-giaremtsouk-exethese-ton-marious?utm_source=rss&utm_medium=feed&utm_campaign=feed_all",
+"source": "sportime",
+"source_name": "Sportime",
+"official": false,
+"published": "2026-12-02T17:57+00:00",
+"sport": "football",
+"snippet": "Ο Ρόμαν Γιάρεμτσουκ έκανε ό,τι ήθελε απέναντι στον Παναθηναϊκό και έδωσε απαντήσεις για τη θέση του βασικού επιθετικού στην ομάδα του Πειραιά.",
+"also": [],
+"id": "12ce6e93c940"
+},
+{
+"title": "Ολυμπιακός - Παναθηναϊκός: Ο Γιάρεμτσουκ έβαλε γκολάρα, αλλά ήταν οφσάιντ",
+"url": "https://www.gazzetta.gr/football/kypello-elladas/2591734/olympiakos-panathinaikos-o-giaremtsoyk-ebale-gkolara-alla-itan",
+"source": "gazzetta",
+"source_name": "Gazzetta",
+"official": false,
+"published": "2026-12-02T17:52+00:00",
+"sport": "football",
+"snippet": "Ο Γιάρεμτσουκ σκόραρε, αλλά το γκολ ακυρώθηκε, έπειτα από έλεγχο στο VAR.",
+"also": [],
+"id": "af7cf3b89caa"
+},
+{
+"title": "Ολυμπιακός – Παναθηναϊκός: Ο Γιάρεμτσουκ στέλνει ξανά την μπάλα στα δίχτυα αλλά το γκολ ακυρώνεται για οφσάιντ μέσω VAR",
+"url": "https://sportday.gr/video/367303_olympiakos-panathinaikos-o-giaremtsouk-stelnei-ksana-tin-mpala-sta-dichtya-alla-to-gkol-akyronetai-gia-ofsaint-meso-var.html",
+"source": "sportday",
+"source_name": "Sportday",
+"official": false,
+"published": "2026-12-02T17:52+00:00",
+"sport": "football",
+"snippet": "",
+"also": [],
+"id": "0da04ac7d8fc"
+},
+{
+"title": "Η χαμένη ευκαιρία του Ραστόντερ και το τέρμα του Γιάρεμτσουκ που δεν μέτρησε (vids)",
+"url": "https://www.sdna.gr/podosfairo/1492655_i-hameni-eykairia-toy-rastonter-kai-terma-toy-giaremtsoyk-poy-den-metrise-vids",
+"source": "sdna",
+"source_name": "SDNA",
+"official": false,
+"published": "2026-12-02T17:50+00:00",
+"sport": "football",
+"snippet": "O Ραστόντερ... σπατάλησε μεγάλη ευκαιρία ολομόναχος μέσα στην περιοχή του Ολυμπιακού, οι «ερυθρόλευκοι» σκόραραν για το 2-0 και πάλι με τον...",
+"also": [],
+"id": "e26d9291a3c2"
+},
 {
 "title": "Παναθηναϊκός - Ολυμπιακός: Τότε θα γίνουν οι τελικοί του League Cup",
 "url": "https://www.sdna.gr/bolei/1492653_panathinaikos-olympiakos-tote-tha-ginoyn-oi-telikoi-toy-league-cup",
@@ -79,7 +139,15 @@
 "published": "2026-12-02T17:31+00:00",
 "sport": "basket",
 "snippet": "Ο «πράσινος» κόσμος θα βρεθεί ξανά στο πλευρό της ομάδας του Ζέλικο Ομπράντοβιτς, με την ΚΑΕ Παναθηναϊκός AKTOR να ανακοινώνει sold out για το...",
-"also": [],
+"also": [
+{
+"source": "novasports",
+"source_name": "Novasports",
+"url": "https://www.novasports.gr/sport/mpasket/event/euroleague/article/15264895/panathinaikos-olympiakos-to-proto-prasino-sold-out-sto-telekom-center-pic/",
+"title": "Παναθηναϊκός-Ολυμπιακός: Το πρώτο «πράσινο» sold-out στο Telekom Center (pic)",
+"published": "2026-12-02T17:51+00:00"
+}
+],
 "id": "b0b7b8339a2b"
 },
 {
@@ -4986,74 +5054,6 @@
 "snippet": "Στη μεταγραφική λίστα του Ολυμπιακού βρίσκεται ξανά ο Νίκο Ντομίνγκες, με τον Αργεντινό χαφ να αναζητά περισσότερο χρόνο συμμετοχής και τους Πειραιώτες να…",
 "also": [],
 "id": "6945494b1955"
-},
-{
-"title": "Άρης - Ολυμπιακός: Η ώρα και το κανάλι μετάδοσης του αγώνα",
-"url": "https://www.gazzetta.gr/football/superleague/2590290/aris-olympiakos-i-ora-kai-kanali-metadosis-toy-agona",
-"source": "gazzetta",
-"source_name": "Gazzetta",
-"official": false,
-"published": "2026-11-29T06:11+00:00",
-"sport": "football",
-"snippet": "Η ώρα και το κανάλι μετάδοσης του σημερινού (29/11) ντέρμπι του Άρη με τον Ολυμπιακό για τη Superleague.",
-"also": [],
-"id": "04c3c1c8f612"
-},
-{
-"title": "Άρης-Ολυμπιακός: Με ανεβασμένοι ψυχολογία οι Θεσσαλονικείς, ψάχνουν αντίδραση μετά τη Μίλαν οι «ερυθρόλευκοι»",
-"url": "http://www.sport-fm.gr/article/5164091",
-"source": "sport-fm",
-"source_name": "Sport FM",
-"official": false,
-"published": "2026-11-29T06:00+00:00",
-"sport": "football",
-"snippet": "Άρης και Ολυμπιακός κοντράρονται απόψε (19:00) στη Θεσσαλονίκη και στο «Κλεάνθης Βικελίδης», για τη 12η αγωνιστική τη Stoiximan Super League!",
-"also": [],
-"id": "2b8fc252c2d6"
-},
-{
-"title": "Οι αθλητικές μεταδόσεις της ημέρας (29/11): Πού θα δούμε Ισπανία-Ελλάδα, ΑΕΚ-ΠΑΟΚ, Ατρόμητος-Παναθηναϊκός και Άρης-Ολυμπιακός",
-"url": "https://www.sdna.gr/monimes-stiles/metadoseis-tv/1491548_oi-athlitikes-metadoseis-tis-imeras-29/11-poy-tha-doyme",
-"source": "sdna",
-"source_name": "SDNA",
-"official": false,
-"published": "2026-11-29T05:34+00:00",
-"sport": "basket",
-"snippet": "Τα ματς για τη Super League και το κρίσιμο παιχνίδι της Ελλάδας με την Ισπανία για τα προκριματικά του Παγκόσμιου Κυπέλλου Μπάσκετ 2027 ξεχωρίζουν...",
-"also": [
-{
-"source": "sportday",
-"source_name": "Sportday",
-"url": "https://sportday.gr/podosfairo/366878_athlitikes-metadoseis-pou-tha-deite-aek-paok-aris-olympiakos-atromitos-pao-kai-ispania-ellada.html",
-"title": "Αθλητικές Μεταδόσεις: Πού θα δείτε ΑΕΚ-ΠΑΟΚ, Άρης-Ολυμπιακός, Ατρόμητος-ΠΑΟ και Ισπανία-Ελλάδα",
-"published": "2026-11-29T07:00+00:00"
-}
-],
-"id": "b52461ba263a"
-},
-{
-"title": "Άστραψε, βρόντηξε και «καθάρισε»",
-"url": "https://www.sdna.gr/bolei/1491493_astrapse-brontixe-kai-katharise",
-"source": "sdna",
-"source_name": "SDNA",
-"official": false,
-"published": "2026-11-28T22:15+00:00",
-"sport": "general",
-"snippet": "Η νίκη του Ολυμπιακού επί του Πανιωνίου μια βδομάδα πριν δεν ήταν ένα «ξεμπούκωμα» αλλά ένα νέο ξεκίνημα. Οι ερυθρόλευκοι είχαν ανάλογη εικόνα κόντρα...",
-"also": [],
-"id": "db572d527e05"
-},
-{
-"title": "Οι σημαντικότερες στιγμές του ΠΑΟΚ – Ολυμπιακός (videos)",
-"url": "https://www.ertsports.gr/bolei/volley-league/oi-simantikoteres-stigmes-tou-paok-olympiakos-videos/",
-"source": "ertsports",
-"source_name": "ERT Sports",
-"official": false,
-"published": "2026-11-28T21:45+00:00",
-"sport": "volley",
-"snippet": "Με κυριαρχική εμφάνιση, ο Ολυμπιακός πέρασε νικηφόρα από την PAOK Sports Arena, επικρατώντας με 3-0 του ΠΑΟΚ, στο παιχνίδι με το οποίο ολοκληρώθηκε η 6η…",
-"also": [],
-"id": "c03f11b383cb"
 }
 ]
 }
