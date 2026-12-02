@@ -1,7 +1,19 @@
 {
-"generated_at": "2026-12-02T21:53:59+00:00",
+"generated_at": "2026-12-02T22:09:07+00:00",
 "count": 400,
 "items": [
+{
+"title": "Παναθηναϊκός: Αποχώρησε με πατερίτσες και δεμένο πόδι ο Κοντούρης από το Καραϊσκάκη",
+"url": "http://www.sport-fm.gr/article/5165045",
+"source": "sport-fm",
+"source_name": "Sport FM",
+"official": false,
+"published": "2026-12-02T21:59+00:00",
+"sport": "football",
+"snippet": "Ο Σωτήρης Κοντούρης έφυγε λαβωμένος από το «Γ. Καραϊσκάκης» μετά το Ολυμπιακός-Παναθηναϊκός. Δείτε το video του bwinΣΠΟΡ FM.",
+"also": [],
+"id": "c1904e21b97f"
+},
 {
 "title": "Ολυμπιακός – Παναθηναϊκός: Πότε μπορούν να διασταυρωθούν ξανά στο Κύπελλο",
 "url": "https://sportday.gr/podosfairo/367352_olympiakos-panathinaikos-pote-mporoun-na-diastavrothoun-ksana-sto-kipello.html",
@@ -5034,26 +5046,6 @@
 "snippet": "Δεύτερη ανακοίνωση μέσα σε λίγη ώρα από την ΚΑΕ Ολυμπιακός. The post Ολυμπιακός: “Ο Γιαννακόπουλος σε 13 χρόνια έχει τιμωρηθεί με 10 χρόνια αποκλεισμού”…",
 "also": [],
 "id": "907a67e6a566"
-},
-{
-"title": "ΚΑΕ Ολυμπιακός: «Ο Δ. Γιαννακόπουλος μας κάνει μαθήματα ηθικής, σε 13 χρόνια έχει τιμωρηθεί με 10 χρόνια αποκλεισμού από τα γήπεδα!»",
-"url": "https://www.gazzetta.gr/basketball/basket-league/2590795/kae-olympiakos-o-d-giannakopoylos-mas-kanei-mathimata-ithikis-se",
-"source": "gazzetta",
-"source_name": "Gazzetta",
-"official": false,
-"published": "2026-11-29T15:41+00:00",
-"sport": "basket",
-"snippet": "Η ΚΑΕ Ολυμπιακός προέβη σε νέα ανακοίνωση κατά του Δημήτρη Γιαννακόπουλου.",
-"also": [
-{
-"source": "sport-fm",
-"source_name": "Sport FM",
-"url": "http://www.sport-fm.gr/article/5164309",
-"title": "Ολυμπιακός: «Ο Γιαννακόπουλος μας κάνει μαθήματα ηθικής, ενώ έχει τιμωρηθεί με 10 χρόνια αποκλεισμού από τα γήπεδα»",
-"published": "2026-11-29T15:45+00:00"
-}
-],
-"id": "4cd077b0a210"
 }
 ]
 }
