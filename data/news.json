@@ -1,7 +1,31 @@
 {
-"generated_at": "2026-12-02T09:16:09+00:00",
+"generated_at": "2026-12-02T09:31:19+00:00",
 "count": 400,
 "items": [
+{
+"title": "Ολυμπιακός: Περί Τικνιζιάν και άκρων…",
+"url": "https://www.gazzetta.gr/football/superleague/2591593/olympiakos-peri-tiknizian-kai-akron",
+"source": "gazzetta",
+"source_name": "Gazzetta",
+"official": false,
+"published": "2026-12-02T09:27+00:00",
+"sport": "football",
+"snippet": "Ο Κώστας Νικολακόπουλος σχολιάζει στο blog του στο Gazzetta την εικόνα του Τικνιζιάν και γενικά των άκρων του Ολυμπιακού αμυντικά.",
+"also": [],
+"id": "10d35ee03ce5"
+},
+{
+"title": "Παναθηναϊκός: Οι σκέψεις του Νέστρουπ για το ντέρμπι με τον Ολυμπιακό και η καταγγελία κατά Καραπαπά (audio)",
+"url": "https://www.ertsports.gr/era-spor/panathinaikos-oi-skepseis-tou-nestroup-gia-to-ntermpi-me-ton-olympiako-kai-i-kataggelia-kata-karapapa-audio/",
+"source": "ertsports",
+"source_name": "ERT Sports",
+"official": false,
+"published": "2026-12-02T09:20+00:00",
+"sport": "football",
+"snippet": "Ο Άρης Γάτας μετέφερε μέσω της ΕΡΑ ΣΠΟΡ τα τελευταία νέα από το «πράσινο» ρεπορτάζ, αναφέρθηκε στην πειθαρχική δίωξη σε βάρος του Κώστα Καραπαπά, αλλά και στις…",
+"also": [],
+"id": "14574ed39eeb"
+},
 {
 "title": "Σταματέλος: «Όλα ανοιχτά για την ενδεκάδα του Ολυμπιακού – Τι ισχύει με Ρέτσο και οι σκέψεις Αλγκουαθίλ»",
 "url": "http://www.sport-fm.gr/article/5164878",
@@ -5045,30 +5069,6 @@
 "snippet": "Σε ρυθμούς ντέρμπι κινείται ο ΠΑΟΚ mateco, καθώς υποδέχεται σήμερα (28/11, 19:00) τον Ολυμπιακό στο «Παλατάκι» στο πλαίσιο της 6ης αγωνιστικής της ...",
 "also": [],
 "id": "27c975a16c3a"
-},
-{
-"title": "Ντέρμπι για την 6η αγωνιστική της Volley League Ανδρών | ΠΑΟΚ – Ολυμπιακός στην ΕΡΤ2 ΣΠΟΡ",
-"url": "https://www.ertsports.gr/bolei/ntermpi-gia-tin-6i-agonistiki-tis-volley-league-andron-paok-olympiakos-stin-ert2-spor/",
-"source": "ertsports",
-"source_name": "ERT Sports",
-"official": false,
-"published": "2026-11-28T10:30+00:00",
-"sport": "volley",
-"snippet": "Με το παραδοσιακό ντέρμπι μεταξύ του ΠΑΟΚ και του Ολυμπιακού θα ολοκληρωθεί σήμερα (28/11) η 6η αγωνιστική στο πρωτάθλημα της Volley League Ανδρών και μπορείτε…",
-"also": [],
-"id": "89230c3c08bb"
-},
-{
-"title": "Βιρβίλης στο Gazzetta Magazino: «Αν είχε Έσε και Πουέρτα ο Ολυμπιακός, η διακοπή ίσως πήγαινε για το ματς με τον Παναθηναϊκό τον Γενάρη»",
-"url": "https://www.gazzetta.gr/football/superleague/2590494/birbilis-sto-gazzetta-magazino-eihe-ese-kai-poyerta-o-olympiakos-i",
-"source": "gazzetta",
-"source_name": "Gazzetta",
-"official": false,
-"published": "2026-11-28T10:13+00:00",
-"sport": "football",
-"snippet": "Ο Αλέξης Βιρβίλης μίλησε στο Gazzetta Magazino by Elabet για την αναβολή που ζήτησε ο Ολυμπιακός στο επερχόμενο ντέρμπι κόντρα στην ΑΕΚ.",
-"also": [],
-"id": "ceb97f06bf34"
 }
 ]
 }
