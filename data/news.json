@@ -1,7 +1,19 @@
 {
-"generated_at": "2026-12-02T11:17:22+00:00",
+"generated_at": "2026-12-02T11:32:30+00:00",
 "count": 400,
 "items": [
+{
+"title": "Φαβορί ο Ολυμπιακός με Παναθηναϊκό – Οι πιθανότητες νίκης",
+"url": "https://www.novasports.gr/sport/podosfairo/event/greece-kipello-elladas/article/15264357/favori-o-olympiakos-me-panathinaiko-oi-pithanotites-nikis/",
+"source": "novasports",
+"source_name": "Novasports",
+"official": false,
+"published": "2026-12-02T11:28+00:00",
+"sport": "football",
+"snippet": "Στο μεγάλο παιχνίδι της αγωνιστικής στρέφεται το ενδιαφέρον στην τελευταία «στροφή» της League Phase του Κυπέλλου Ελλάδας, με τον Ολυμπιακό να υποδέχεται τον…",
+"also": [],
+"id": "2285297e7583"
+},
 {
 "title": "Ο Ολυμπιακός εξετάζει (για τα καλά) και τον Λέστερ Κινιόνες!",
 "url": "https://www.sdna.gr/mpasket/1492544_o-olympiakos-exetazei-gia-ta-kala-kai-ton-lester-kiniones",
@@ -5034,26 +5046,6 @@
 "snippet": "Ο Ιμανόλ Αλγκουαθίλ έκανε γνωστή την αποστολή που θα έχει μαζί του ενόψει της μάχης του Ολυμπιακού με τον Άρη.",
 "also": [],
 "id": "1a02e4e97cda"
-},
-{
-"title": "Η αποστολή του Ολυμπιακού για το ματς με τον Άρη",
-"url": "http://www.sport-fm.gr/article/5164055",
-"source": "sport-fm",
-"source_name": "Sport FM",
-"official": false,
-"published": "2026-11-28T11:43+00:00",
-"sport": "general",
-"snippet": "Δείτε την αποστολή του Ολυμπιακού για την αναμέτρηση με τον Άρη.",
-"also": [
-{
-"source": "sportday",
-"source_name": "Sportday",
-"url": "https://sportday.gr/podosfairo/366805_olympiakos-i-apostoli-gia-to-mats-me-ton-ari-me-ena-erotimatiko.html",
-"title": "Ολυμπιακός: Η αποστολή για το ματς με τον Άρη με ένα ερωτηματικό",
-"published": "2026-11-28T11:45+00:00"
-}
-],
-"id": "19bf8c4509a7"
 }
 ]
 }
