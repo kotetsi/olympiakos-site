@@ -1,7 +1,19 @@
 {
-"generated_at": "2026-12-02T07:45:29+00:00",
+"generated_at": "2026-12-02T08:00:30+00:00",
 "count": 400,
 "items": [
+{
+"title": "Αρης Μεταγραφές: Οι Βούλγαροι βάζουν τον Πετρίς στο στόχαστρο ΑΕΚ και Ολυμπιακού",
+"url": "https://sportday.gr/podosfairo/367224_aris-metagrafes-oi-voulgaroi-vazoun-ton-petris-sto-stochastro-aek-kai-olympiakou.html",
+"source": "sportday",
+"source_name": "Sportday",
+"official": false,
+"published": "2026-12-02T07:49+00:00",
+"sport": "football",
+"snippet": "Δημοσίευμα από τη Βουλγαρία παρουσιάζει τον Ζερεμί Πετρίς του Αρη ως μεταγραφικό στόχο της ΑΕΚ και του Ολυμπιακού στη μεταγραφική περίοδο του Ιανουαρίου",
+"also": [],
+"id": "1e6ce2e373d5"
+},
 {
 "title": "Παναθηναϊκός: Οι «εκλεκτοί» νεαροί και οι υπόλοιπες επιλογές του Νίστρουπ για το ματς με τον Ολυμπιακό",
 "url": "https://www.gazzetta.gr/football/kypello-elladas/2591573/panathinaikos-oi-eklektoi-nearoi-kai-oi-ypoloipes-epiloges-toy",
@@ -13,6 +25,18 @@
 "snippet": "Τα δεδομένα που έχει στα χέρια του ο Τζέικομπ Νίστρουπ και ο καταρτισμός της ενδεκάδας του Παναθηναϊκού για τον αγώνα με τον Ολυμπιακό στο Φάληρο.",
 "also": [],
 "id": "2a0f3431ea83"
+},
+{
+"title": "Panathinaikos στην Ευρώπη – Κορυφή μπροστά από ΑΕΚ, Ολυμπιακό, ΟΦΗ και ΠΑΟΚ!",
+"url": "https://www.novasports.gr/sport/podosfairo/event/super-league-1/article/15264151/panathinaikos-stin-eyropi-koryfi-mprosta-apo-aek-olympiako-ofi-kai-paok/",
+"source": "novasports",
+"source_name": "Novasports",
+"official": false,
+"published": "2026-12-02T07:44+00:00",
+"sport": "football",
+"snippet": "Σημαντική είναι η συνεισφορά των ελληνικών ομάδων στη βαθμολογία της UEFA για τη σεζόν 2026/27, με τον Παναθηναϊκό να έχει συγκεντρώσει μέχρι στιγμής τους…",
+"also": [],
+"id": "9258afee921c"
 },
 {
 "title": "Champions League: O Ολυμπιακός στο Χέρτσεγκ Νόβι για να τελειώσει την πρόκριση",
@@ -5053,30 +5077,6 @@
 "snippet": "Ώρα ρεβάνς για τις τρεις ελληνικές ομάδες στο EHF European Cup ανδρών, με ΠΑΟΚ, ΑΕΚ και Ολυμπιακό να διεκδικούν σήμερα (28/11) την παρουσία τους στη...",
 "also": [],
 "id": "a1855f276dd5"
-},
-{
-"title": "Ο Σακίλ ΜακΚίσικ στο Gazzetta: «Ευλογημένος με ό,τι έζησα στον Ολυμπιακό, τώρα ζω το επόμενο κεφάλαιο στη ζωή μου»",
-"url": "https://www.gazzetta.gr/basketball/euroleague/2590432/o-sakil-makkisik-sto-gazzetta-eylogimenos-me-oti-ezisa-ston-olympiako",
-"source": "gazzetta",
-"source_name": "Gazzetta",
-"official": false,
-"published": "2026-11-28T08:00+00:00",
-"sport": "basket",
-"snippet": "Ο Σακίλ ΜακΚίσικ άνοιξε την καρδιά του και το σπίτι του στο Gazzetta. Η επταετής διαδρομή στον Ολυμπιακό, η στιγμή που σήκωσε την EuroLeague , ο Γιώργος…",
-"also": [],
-"id": "17aa04a3b42f"
-},
-{
-"title": "Ολυμπιακός: Ο Ομάρι Χάτσισον απάντησε με... Casa de Papel!",
-"url": "https://sportime.gr/podosfairo/olimpiakos-o-omari-chatsison-apantise-me-casa-de-papel?utm_source=rss&utm_medium=feed&utm_campaign=feed_all",
-"source": "sportime",
-"source_name": "Sportime",
-"official": false,
-"published": "2026-11-28T07:49+00:00",
-"sport": "football",
-"snippet": "Ο Ομάρι Χάτσισον έγινε θέμα στα social media μετά το κορεό του Ολυμπιακού. Η εικόνα με το «You'll remember me» και το μήνυμα των οπαδών.",
-"also": [],
-"id": "3a189303c4c8"
 }
 ]
 }
