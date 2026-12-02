@@ -1,7 +1,91 @@
 {
-"generated_at": "2026-12-02T17:05:52+00:00",
+"generated_at": "2026-12-02T17:21:01+00:00",
 "count": 400,
 "items": [
+{
+"title": "Ολυμπιακός - Παναθηναϊκός: Στο γήπεδο με πατερίτσες ο Τσικίνιο",
+"url": "https://www.gazzetta.gr/football/kypello-elladas/2591730/olympiakos-panathinaikos-sto-gipedo-me-pateritses-o-tsikinio",
+"source": "gazzetta",
+"source_name": "Gazzetta",
+"official": false,
+"published": "2026-12-02T17:20+00:00",
+"sport": "football",
+"snippet": "Ο Πορτογάλος μεσοεπιθετικός παρότι βρίσκεται σε περίοδο τραυματισμού βρέθηκε στο φαληρικό γήπεδο για να στηρίξει και αυτός τον Ολυμπιακό με τον τρόπο του.",
+"also": [],
+"id": "ec6e9466044b"
+},
+{
+"title": "Ολυμπιακός – Παναθηναϊκός | 1-0, δεσπόζει στον αέρα ο Γιάρεμτσουκ και ανοίγει το σκορ με κεφαλιά!",
+"url": "https://sportday.gr/video/367294_olympiakos-panathinaikos-1-0-despozei-ston-aera-o-giaremtsouk-kai-anoigei-to-skor-me-kefalia.html",
+"source": "sportday",
+"source_name": "Sportday",
+"official": false,
+"published": "2026-12-02T17:19+00:00",
+"sport": "football",
+"snippet": "",
+"also": [],
+"id": "aecfca8dd48b"
+},
+{
+"title": "Ολυμπιακός - Παναθηναϊκός: Άνοιξε το σκορ ο Γιάρεμτσουκ, ακυρώθηκε πέναλτι των Πειραιωτών για οφσάιντ",
+"url": "https://www.gazzetta.gr/football/kypello-elladas/2591729/olympiakos-panathinaikos-anoixe-skor-o-giaremtsoyk-akyrothike",
+"source": "gazzetta",
+"source_name": "Gazzetta",
+"official": false,
+"published": "2026-12-02T17:17+00:00",
+"sport": "football",
+"snippet": "Ο Ολυμπιακός προηγήθηκε στο 8ο λεπτό του ντέρμπι με τον Παναθηναϊκό, με σκόρερ των Γιάρεμτσουκ, ενώ λίγο αργότερα ακυρώθηκε πέναλτι των Πειραιωτών λόγω οφσάιντ.",
+"also": [],
+"id": "740617059d41"
+},
+{
+"title": "Ο Κρίστοφερ Νόλαν για τον Μάικλ Κέιν: «Πόσο τυχερός ήμουν που πέρασα χρόνο με έναν θρύλο;»",
+"url": "https://sportday.gr/epikairotita/367284_o-kristofer-nolan-gia-ton-maikl-kein-poso-tycheros-imoun-pou-perasa-chrono-me-enan-thrylo.html",
+"source": "sportday",
+"source_name": "Sportday",
+"official": false,
+"published": "2026-12-02T17:15+00:00",
+"sport": "general",
+"snippet": "Τι ανέφερε ο σπουδαίος σκηνοθέτης",
+"also": [],
+"id": "1347ebdd4a77"
+},
+{
+"title": "ΠΑΟΚ - Ολυμπιακός 32-32: Ισόπαλο το ντέρμπι, με χαμένο τον «Δικέφαλο»",
+"url": "https://www.gazzetta.gr/handball/a1-andron/2591728/paok-olympiakos-32-32-isopalo-ntermpi-me-hameno-ton-dikefalo",
+"source": "gazzetta",
+"source_name": "Gazzetta",
+"official": false,
+"published": "2026-12-02T17:07+00:00",
+"sport": "handball",
+"snippet": "Ο ΠΑΟΚ υποχρέωσε τον Ολυμπιακό στην πρώτη φετινή απώλεια στη Handball Premier, όμως το τελικό 32-32 στο ντέρμπι στη Μίκρα, αφήνει τη γεύση της χαμένης…",
+"also": [],
+"id": "2d4b18db7c0c"
+},
+{
+"title": "Ο ΠΑΟΚ έβαλε “φρένο” στον Ολυμπιακό (highlights)",
+"url": "https://www.ertsports.gr/alla-spor/xantmpol/handball-premier/o-paok-evale-freno-ston-olympiako-highlights/",
+"source": "ertsports",
+"source_name": "ERT Sports",
+"official": false,
+"published": "2026-12-02T17:06+00:00",
+"sport": "handball",
+"snippet": "Στο «Σπίτι του Χάντμπολ» σταμάτησε το απόλυτο του -κατόχου του τίτλου- Ολυμπιακού/Ομίλου Ξυνή στην εφετινή Α1 χάντμπολ των ανδρών, μετά την ισοπαλία με 32-32…",
+"also": [],
+"id": "9b27b42d4428"
+},
+{
+"title": "ΠΑΟΚ - Ολυμπιακός/Όμιλος Ξυνή 32-32",
+"url": "https://www.sdna.gr/hantmpol/1492644_paok-olympiakos/omilos-xyni-32-32",
+"source": "sdna",
+"source_name": "SDNA",
+"official": false,
+"published": "2026-12-02T17:03+00:00",
+"sport": "handball",
+"snippet": "Χωρίς νικητή ολοκληρώθηκε το μεγάλο ντέρμπι της 10ης αγωνιστικής της Handball Premier, με τον ΠΑΟΚ και τον Ολυμπιακό/Όμιλο Ξυνή να αναδεικνύονται...",
+"also": [],
+"id": "037b70f84638"
+},
 {
 "title": "Ιτούδης: «Για να κερδίσουμε το Μιλάνο πρέπει να παίξουμε 40 λεπτά και όχι 30 όπως με τον Ολυμπιακό»",
 "url": "https://www.novasports.gr/sport/mpasket/event/euroleague/article/15264743/itoudis-gia-na-kerdisoume-to-milano-prepei-na-paiksoume-40-lepta-kai-oxi-30-opos-me-ton-olympiako/",
@@ -37,6 +121,18 @@
 "snippet": "Ο Τσικίνιο βρίσκεται στο «Γ. Καραϊσκάκης» για να παρακολουθήσει το ντέρμπι μεταξύ Ολυμπιακού και Παναθηναϊκού.",
 "also": [],
 "id": "3f897ce63a2c"
+},
+{
+"title": "ΠΑΟΚ – Ολυμπιακός 32-32: Ισοπαλία μετά από ματς-θρίλερ στη Μίκρα",
+"url": "https://www.novasports.gr/xantmpol/article/15264714/paok-olympiakos-32-32-isopalia-meta-apo-mats-thriler-sti-mikra/",
+"source": "novasports",
+"source_name": "Novasports",
+"official": false,
+"published": "2026-12-02T16:45+00:00",
+"sport": "handball",
+"snippet": "Στο ντέρμπι, που κράτησε αμείωτο το ενδιαφέρον μέχρι το τελευταίο δευτερόλεπτο, ΠΑΟΚ και Ολυμπιακός αναδείχθηκαν ισόπαλοι 32-32 στη Μίκρα, στην αναμέτρηση που…",
+"also": [],
+"id": "0cbf8f14a266"
 },
 {
 "title": "Live: Ολυμπιακός - Παναθηναϊκός",
@@ -4942,102 +5038,6 @@
 "snippet": "Οι «ερυθρόλευκοι» δυσκολεύτηκαν μόνο στο πρώτο σετ, το οποίο κατέκτησαν με 32-30, σβήνοντας διαδοχικά σετ μπολ των γηπεδούχων. Στη συνέχεια κυριάρχησαν…",
 "also": [],
 "id": "c78edcf45542"
-},
-{
-"title": "Ολυμπιακός: Αποθεώση για Πιρόλα",
-"url": "https://sportday.gr/podosfairo/366849_olympiakos-apotheosi-gia-pirola.html",
-"source": "sportday",
-"source_name": "Sportday",
-"official": false,
-"published": "2026-11-28T19:05+00:00",
-"sport": "football",
-"snippet": "Διθύραμβοι για τον στόπερ του Ολυμπιακού από τους συμπατριώτες του, με αφορμή την εμφάνισή του κόντρα στη Μίλαν",
-"also": [],
-"id": "a5ffeb62e489"
-},
-{
-"title": "ΜακΚόλουμ για Ολυμπιακό: «Ταβάνι του ο ουρανός!» (video)",
-"url": "https://www.novasports.gr/sport/mpasket/event/euroleague/article/15258323/makkoloum-gia-olympiako-tavani-tou-o-ouranos-video/",
-"source": "novasports",
-"source_name": "Novasports",
-"official": false,
-"published": "2026-11-28T18:57+00:00",
-"sport": "basket",
-"snippet": "Ο Έρικ ΜακΚόλουμ έχουμε δει και στο παρελθόν ότι δεν μασάει τα λόγια του, αρέσκεται να σχολιάζει τα τεκταινόμενα στην Euroleague και αυτό έπραξε και στην…",
-"also": [],
-"id": "8abd478b4fa4"
-},
-{
-"title": "Άρης: Έτοιμος για το ντέρμπι με τον Ολυμπιακό",
-"url": "https://www.metrosport.gr/aris-etoimos-gia-to-ntermpi-me-ton-olympiako-1335225",
-"source": "metrosport",
-"source_name": "Metrosport",
-"official": false,
-"published": "2026-11-28T18:54+00:00",
-"sport": "general",
-"snippet": "Χωρίς απρόοπτα ολοκληρώθηκε η προετοιμασία του Άρη για το μεγάλο ντέρμπι με τον Ολυμπιακό, το οποίο είναι προγραμματισμένο για την Κυριακή (29/11, ...",
-"also": [],
-"id": "dc31375a50b6"
-},
-{
-"title": "ΠΑΟΚ - Ολυμπιακός 0-3: Νέα ήττα για τον Δικέφαλο, καθοριστική η απώλεια του πρώτου σετ",
-"url": "https://www.metrosport.gr/paok-olympiakos-0-3-nea-itta-gia-ton-dikefalo-kathoristiki-i-apoleia-toy-protoy-set-1335227",
-"source": "metrosport",
-"source_name": "Metrosport",
-"official": false,
-"published": "2026-11-28T18:53+00:00",
-"sport": "general",
-"snippet": "Ο ΠΑΟΚ ξεκίνησε με ενθουσιασμό και αποφασιστικότητα την αναμέτρηση με τον Ολυμπιακό, έφτασε μια ανάσα από το να κατακτήσει το πρώτο σετ, αλλά η ...",
-"also": [],
-"id": "f7fa61ff8c11"
-},
-{
-"title": "Κυρίαρχος κόντρα στον ΠΑΟΚ ο Ολυμπιακός (highlights)",
-"url": "https://www.ertsports.gr/bolei/volley-league/kyriarxos-kontra-ston-paok-o-olympiakos-highlights/",
-"source": "ertsports",
-"source_name": "ERT Sports",
-"official": false,
-"published": "2026-11-28T18:52+00:00",
-"sport": "volley",
-"snippet": "Έπειτα από ένα συγκλονιστικό πρώτο σετ, ο Ολυμπιακός επέβαλε την ανωτερότητά του στο \"PAOK Aports Arena\" και πανηγύρισε μια σπουδαία νίκη με 3-0 σετ (30-32…",
-"also": [],
-"id": "465f9dbc39bd"
-},
-{
-"title": "ΜακΚόλουμ για Ολυμπιακό: «Με τέτοια χημεία και συντροφικότητα ταβάνι του είναι ο ουρανός»!",
-"url": "http://www.sport-fm.gr/article/5164132",
-"source": "sport-fm",
-"source_name": "Sport FM",
-"official": false,
-"published": "2026-11-28T18:47+00:00",
-"sport": "general",
-"snippet": "Ο Έρικ ΜακΚόλουμ μιλώντας σε podcast αποθέωσε τον Ολυμπιακό και τη χημεία που έχει σαν σύνολο, πέραν της αδιαμφησβήτητης ποιότητάς του.",
-"also": [],
-"id": "e057818309cc"
-},
-{
-"title": "ΠΑΟΚ – Ολυμπιακός 0-3: Ποιο... ντέρμπι;",
-"url": "https://sportime.gr/volei/paok-olimpiakos-0-3-pio-ntermpi?utm_source=rss&utm_medium=feed&utm_campaign=feed_all",
-"source": "sportime",
-"source_name": "Sportime",
-"official": false,
-"published": "2026-11-28T18:43+00:00",
-"sport": "volley",
-"snippet": "Ο Ολυμπιακός επικράτησε 3-0 σετ του ΠΑΟΚ στο Παλατάκι. Το πρώτο σετ κρίθηκε στο 32-30 και στη συνέχεια, οι ερυθρόλευκοι κυριάρχησαν απόλυτα.",
-"also": [],
-"id": "48d47789648b"
-},
-{
-"title": "ΠΑΟΚ – Ολυμπιακός 0-3: Ντέρμπι στο πρώτο και «ερυθρόλευκος» περίπατος στα άλλα δύο",
-"url": "https://www.gazzetta.gr/volleyball/volley-league/2590606/paok-olympiakos-0-3-ntermpi-sto-proto-kai-erythroleykos-peripatos",
-"source": "gazzetta",
-"source_name": "Gazzetta",
-"official": false,
-"published": "2026-11-28T18:39+00:00",
-"sport": "volley",
-"snippet": "Ντέρμπι μόνο στο πρώτο σετ στο Παλατάκι με τον Ολυμπιακό να το κατακτά στις λεπτομέρειες και μετά να κάνει υγιεινό περίπατο επικρατώντας του ΠΑΟΚ με 3-0 για…",
-"also": [],
-"id": "497e3af0f03c"
 }
 ]
 }
