@@ -1,7 +1,19 @@
 {
-"generated_at": "2026-12-02T05:29:08+00:00",
+"generated_at": "2026-12-02T05:44:16+00:00",
 "count": 400,
 "items": [
+{
+"title": "Ο Ολυμπιακός θα αδικήσει τον Φίλη αν τον βλέπει ως αλλαγή του Φορτούνη",
+"url": "https://sportime.gr/olimpiakos/o-olimpiakos-tha-adikisi-ton-fili-an-ton-vlepi-os-allagi-tou-fortouni?utm_source=rss&utm_medium=feed&utm_campaign=feed_all",
+"source": "sportime",
+"source_name": "Sportime",
+"official": false,
+"published": "2026-12-02T05:33+00:00",
+"sport": "football",
+"snippet": "Ο Κώστας Φορτούνης και ο Χρήστος Φίλης δίνουν στον Αλγουαθίλ μια σημαντική ευκαιρία για το αγωνιστικό και μεταγραφικό μέλλον του Ολυμπιακού.",
+"also": [],
+"id": "3d48e4ec9d3e"
+},
 {
 "title": "Ολυμπιακός: Ώρα αποφάσεων για τις μεταγραφές - Η σύσκεψη με Μονκάδα, οι τρεις προτεραιότητες και ο Αντρέ Λουίζ!",
 "url": "http://www.sport-fm.gr/article/5164810",
@@ -5065,18 +5077,6 @@
 "snippet": "Ο Ιμανόλ Αλγκουαθίλ βλέπει τα προβλήματά του να μην μειώνονται και επιδιώκει την καλύτερη δυνατή κατάρτιση 11άδας για το Ολυμπιακός - Άρης.",
 "also": [],
 "id": "8806ba938e63"
-},
-{
-"title": "Έκανε σπουδαίο παιχνίδι με τον Ολυμπιακό κόντρα στη Μίλαν και παίρνει μεταγραφή",
-"url": "https://www.sdna.gr/monimes-stiles/paraskinia/1491128_ekane-spoydaio-paihnidi-me-ton-olympiako-kontra-sti-milan-kai",
-"source": "sdna",
-"source_name": "SDNA",
-"official": false,
-"published": "2026-11-27T21:20+00:00",
-"sport": "football",
-"snippet": "Ο παίκτης που ξεχώρισε για τους Πειραιώτες παρά τη βαριά ήττα και οι ομάδες που ετοιμάζουν πρόταση για την απόκτησή του.",
-"also": [],
-"id": "bc62f5416145"
 }
 ]
 }
