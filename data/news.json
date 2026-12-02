@@ -1,7 +1,31 @@
 {
-"generated_at": "2026-12-02T09:31:19+00:00",
+"generated_at": "2026-12-02T09:46:27+00:00",
 "count": 400,
 "items": [
+{
+"title": "Ολυμπιακός: Το πλάνο των μεταγραφών και ο Τιάγκο Νους",
+"url": "https://sportday.gr/podosfairo/367234_olympiakos-to-plano-ton-metagrafon-kai-o-tiagko-nous.html",
+"source": "sportday",
+"source_name": "Sportday",
+"official": false,
+"published": "2026-12-02T09:38+00:00",
+"sport": "football",
+"snippet": "Ο Ολυμπιακός ξεκίνησε τις επαφές με τους παίκτες που στοχεύει να ενισχυθεί στο χειμερινό μεταγραφικό παζάρι, ενώ υπάρχει και η περίπτωση του Τιάγκο Νους",
+"also": [],
+"id": "021a623b1ad9"
+},
+{
+"title": "Ολυμπιακός: To πλάνο του Αλγουαθίλ για το ντέρμπι με τον Παναθηναϊκό, οι αλλαγές και τα μεταγραφικά (audio)",
+"url": "https://www.ertsports.gr/era-spor/olympiakos-to-plano-tou-algouathil-gia-to-ntermpi-me-ton-panathinaiko-oi-allages-kai-ta-metagrafika-audio/",
+"source": "ertsports",
+"source_name": "ERT Sports",
+"official": false,
+"published": "2026-12-02T09:36+00:00",
+"sport": "football",
+"snippet": "Ο Μπάμπης Παπάζογλου μετέφερε μέσω της ΕΡΑ ΣΠΟΡ τα τελευταία νέα από το «ερυθρόλευκο» στρατόπεδο, αναφέρθηκε στις επιλογές του Ιμανόλ Αλγουαθίλ για το παιχνίδι…",
+"also": [],
+"id": "0fb1d9caea29"
+},
 {
 "title": "Ολυμπιακός: Περί Τικνιζιάν και άκρων…",
 "url": "https://www.gazzetta.gr/football/superleague/2591593/olympiakos-peri-tiknizian-kai-akron",
@@ -5045,30 +5069,6 @@
 "snippet": "Την πρόκρισή του στη φάση των «16» του EHF European Cup εξασφάλισε ο Ολυμπιακός, επικρατώντας με 37-20 της Σλόγκα Ντομπόζ στη δεύτερη αναμέτρηση των...",
 "also": [],
 "id": "3e1b0bb2c2bc"
-},
-{
-"title": "Νικολακόπουλος: «Με πέντε-έξι αλλαγές κόντρα στον Άρη ο Ολυμπιακός»",
-"url": "http://www.sport-fm.gr/article/5164046",
-"source": "sport-fm",
-"source_name": "Sport FM",
-"official": false,
-"published": "2026-11-28T11:02+00:00",
-"sport": "general",
-"snippet": "Ακούστε το ρεπορτάζ του Ολυμπιακού από τον Κώστα Νικολακόπουλο στον bwinΣΠΟΡ FM 94,6.",
-"also": [],
-"id": "f4ee492d0e07"
-},
-{
-"title": "«Όλοι Παλατάκι!»: Το κάλεσμα του ΠΑΟΚ για το ντέρμπι με τον Ολυμπιακό",
-"url": "https://www.metrosport.gr/oloi-palataki-to-kalesma-toy-paok-gia-to-ntermpi-me-ton-olympiako-1335142",
-"source": "metrosport",
-"source_name": "Metrosport",
-"official": false,
-"published": "2026-11-28T10:45+00:00",
-"sport": "general",
-"snippet": "Σε ρυθμούς ντέρμπι κινείται ο ΠΑΟΚ mateco, καθώς υποδέχεται σήμερα (28/11, 19:00) τον Ολυμπιακό στο «Παλατάκι» στο πλαίσιο της 6ης αγωνιστικής της ...",
-"also": [],
-"id": "27c975a16c3a"
 }
 ]
 }
