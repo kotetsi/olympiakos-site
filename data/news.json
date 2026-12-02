@@ -1,7 +1,19 @@
 {
-"generated_at": "2026-12-02T18:06:29+00:00",
+"generated_at": "2026-12-02T18:21:45+00:00",
 "count": 400,
 "items": [
+{
+"title": "Ολυμπιακός: «Αφήστε ήσυχη την Τσίβας, πήρατε ήδη τον Αρμάντο»",
+"url": "https://sportime.gr/podosfairo/olimpiakos-afiste-isichi-tin-tsivas-pirate-idi-ton-armanto?utm_source=rss&utm_medium=feed&utm_campaign=feed_all",
+"source": "sportime",
+"source_name": "Sportime",
+"official": false,
+"published": "2026-12-02T18:12+00:00",
+"sport": "football",
+"snippet": "Ο Ολυμπιακός συνδέεται με τον Μεξικανό τερματοφύλακα Ραούλ Ρανχέλ και οι οπαδοί της Τσίβας αντιδρούν μετά την αποχώρηση του επιθετικού Αρμάντο Γκονσάλες.",
+"also": [],
+"id": "4bc3d388262d"
+},
 {
 "title": "Ολυμπιακός: Έκλεισε τα μάτια ο Φωτιάς σε αποβολή του Παναθηναϊκού",
 "url": "https://sportday.gr/podosfairo/367302_olympiakos-ekleise-ta-matia-o-fotias-se-apovoli-tou-panathinaikou.html",
@@ -13,6 +25,18 @@
 "snippet": "Ο διαιτητής Φωτιάς χάρισε στον Λιβάι Γκαρσία δεύτερη κίτρινη κάρτα για αποβολή και ο Παναθηναϊκός συνεχίζει με «11».",
 "also": [],
 "id": "d7a3b3e975f4"
+},
+{
+"title": "Ολυμπιακός – Παναθηναϊκός: Έπρεπε να αποβληθεί ο Λιβάι Γκαρσία με δεύτερη κίτρινη;",
+"url": "https://sportime.gr/epo-diaitisia/olimpiakos-panathinaikos-eprepe-na-apovlithi-o-livai-gkarsia-me-defteri-kitrini?utm_source=rss&utm_medium=feed&utm_campaign=feed_all",
+"source": "sportime",
+"source_name": "Sportime",
+"official": false,
+"published": "2026-12-02T17:59+00:00",
+"sport": "general",
+"snippet": "Ο Λιβάι Γκαρσία κινδύνευσε με αποβολή στο πρώτο ημίχρονο του Ολυμπιακός – Παναθηναϊκός. Τι τον έσωσε από τη δεύτερη κίτρινη κάρτα.",
+"also": [],
+"id": "b927e0c2cd5e"
 },
 {
 "title": "Ολυμπιακός: Ο Ρόμαν Γιάρεμτσουκ εξέθεσε τον Μάριους",
@@ -5030,30 +5054,6 @@
 "snippet": "Ο Ολυμπιακός αντιμετωπίζει στο «Κλεάνθης Βικελίδης» τον Άρη σε μία κομβική αγωνιστική στη μάχη του πρωταθλήματος.",
 "also": [],
 "id": "bf2db8a46bf5"
-},
-{
-"title": "Άρης: Για το μεγάλο βήμα με Ολυμπιακό και «όπλο» την έδρα του - Η δοκιμασία του 4-4-2",
-"url": "https://www.metrosport.gr/aris-gia-to-megalo-vima-me-olympiako-kai-oplo-tin-edra-toy-i-dokimasia-toy-4-4-2-1335186",
-"source": "metrosport",
-"source_name": "Metrosport",
-"official": false,
-"published": "2026-11-29T06:30+00:00",
-"sport": "general",
-"snippet": "Ο Άρης έχει κάνει σημαντικό μέρος της δουλειάς που απαιτούνταν για να φτάσει στην αφετηρία των διαδοχικών ντέρμπι υπό ευνοϊκές βαθμολογικές και ...",
-"also": [],
-"id": "4a25f98033f9"
-},
-{
-"title": "Ολυμπιακός: Επανέρχεται στο προσκήνιο ο Ντομίνγκες για τον Ιανουάριο",
-"url": "http://www.sport-fm.gr/article/5164180",
-"source": "sport-fm",
-"source_name": "Sport FM",
-"official": false,
-"published": "2026-11-29T06:20+00:00",
-"sport": "football",
-"snippet": "Στη μεταγραφική λίστα του Ολυμπιακού βρίσκεται ξανά ο Νίκο Ντομίνγκες, με τον Αργεντινό χαφ να αναζητά περισσότερο χρόνο συμμετοχής και τους Πειραιώτες να…",
-"also": [],
-"id": "6945494b1955"
 }
 ]
 }
