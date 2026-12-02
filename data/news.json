@@ -1,7 +1,19 @@
 {
-"generated_at": "2026-12-02T15:04:41+00:00",
+"generated_at": "2026-12-02T15:19:55+00:00",
 "count": 400,
 "items": [
+{
+"title": "Φήμες (2/12): «Τα τρία μεταγραφικά μέτωπα του Ολυμπιακού – Τι θα κάνει ο Καρυπίδης»",
+"url": "https://www.sdna.gr/podosfairo/1492571_fimes-2/12-ta-tria-metagrafika-metopa-toy-olympiakoy-ti-tha-kanei-o-karypidis",
+"source": "sdna",
+"source_name": "SDNA",
+"official": false,
+"published": "2026-12-02T15:15+00:00",
+"sport": "football",
+"snippet": "Η οδηγία της ΟΥΕΦΑ για τα πέναλτι, η αποχώρηση-έκπληξη, η αναζήτηση προπονητή. Ανεβάζουν τη θερμοκρασία οι Φήμες.",
+"also": [],
+"id": "a820bd45a878"
+},
 {
 "title": "Ολυμπιακός: Στο προσκήνιο ο Λέστερ Κινιόνες για την ενίσχυση της περιφέρειας",
 "url": "https://www.metrosport.gr/olympiakos-sto-proskinio-o-lester-kiniones-gia-tin-enischysi-tis-perifereias-1335631",
@@ -5034,18 +5046,6 @@
 "snippet": "Με αρκετά νέα πρόσωπα στην ενδεκάδα αναμένεται να παραταχθεί ο Ολυμπιακός απέναντι στον Άρη, αναζητώντας την επιστροφή στις νίκες σε μια έδρα που...",
 "also": [],
 "id": "4d75636f3dd5"
-},
-{
-"title": "Ολυμπιακός: Συνεχίζει στους «16» European Cup μετά το νέο… περίπατο με την Σλόγκα",
-"url": "https://sportday.gr/chantmpol/366803_olympiakos-synechizei-stous-16-european-cup-meta-to-neo-peripato-me-tin-slogka.html",
-"source": "sportday",
-"source_name": "Sportday",
-"official": false,
-"published": "2026-11-28T13:57+00:00",
-"sport": "handball",
-"snippet": "Με εμφατικό τρόπο εξασφάλισε την παρουσία του στους «16» του EHF European Cup ο Ολυμπιακός, με την ομάδα χάντμπολ ανδρών των Πειραιωτών να επικρατεί το…",
-"also": [],
-"id": "b346ec49890b"
 }
 ]
 }
