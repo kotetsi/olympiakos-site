@@ -1,7 +1,31 @@
 {
-"generated_at": "2026-12-02T05:14:02+00:00",
+"generated_at": "2026-12-02T05:29:08+00:00",
 "count": 400,
 "items": [
+{
+"title": "Ολυμπιακός: Ώρα αποφάσεων για τις μεταγραφές - Η σύσκεψη με Μονκάδα, οι τρεις προτεραιότητες και ο Αντρέ Λουίζ!",
+"url": "http://www.sport-fm.gr/article/5164810",
+"source": "sport-fm",
+"source_name": "Sport FM",
+"official": false,
+"published": "2026-12-02T05:18+00:00",
+"sport": "football",
+"snippet": "Ο Ολυμπιακός ανοίγει τον μεταγραφικό φάκελο του Ιανουαρίου, με Μονκάδα, Κορδόν και Αλγουαθίλ να εξετάζουν τις ανάγκες της ομάδας. Οι προτεραιότητες και η…",
+"also": [],
+"id": "21a97933a5bf"
+},
+{
+"title": "Οι αθλητικές μεταδόσεις της ημέρας (2/12): Πού θα δούμε το Ολυμπιακός-Παναθηναϊκός και τα άλλα ματς του Superbet Κυπέλλου Ελλάδας",
+"url": "https://www.sdna.gr/monimes-stiles/metadoseis-tv/1492479_oi-athlitikes-metadoseis-tis-imeras-2/12-poy-tha-doyme",
+"source": "sdna",
+"source_name": "SDNA",
+"official": false,
+"published": "2026-12-02T05:14+00:00",
+"sport": "general",
+"snippet": "Δείτε αναλυτικά το σημερινό πρόγραμμα των αθλητικών μεταδόσεων.",
+"also": [],
+"id": "6b36263518fc"
+},
 {
 "title": "Ολυμπιακός: Τα τελευταία δεδομένα για την υπόθεση της Αγίας Άννας και του Κωστούλα",
 "url": "https://www.gazzetta.gr/football/superleague/2591536/olympiakos-ta-teleytaia-dedomena-gia-tin-periptosi-tis-agias-annas-kai",
@@ -5053,30 +5077,6 @@
 "snippet": "Ο παίκτης που ξεχώρισε για τους Πειραιώτες παρά τη βαριά ήττα και οι ομάδες που ετοιμάζουν πρόταση για την απόκτησή του.",
 "also": [],
 "id": "bc62f5416145"
-},
-{
-"title": "Σκληρή κριτική στον Εστουπινιάν μετά το Ολυμπιακός – Μίλαν: «Έχει ζωγραφισμένο τον τρόμο στο πρόσωπό του»",
-"url": "https://www.novasports.gr/sport/podosfairo/event/uefa-europa-league/article/15256449/skliri-kritiki-ston-estoupinian-meta-to-olympiakos-milan-exei-zografismeno-ton-tromo-sto-prosopo-tou/",
-"source": "novasports",
-"source_name": "Novasports",
-"official": false,
-"published": "2026-11-27T20:53+00:00",
-"sport": "football",
-"snippet": "Μέσα από τη στήλη του στην Corriere dello Sport, ο έμπειρος Ιταλός δημοσιογράφος Φράνκο Ορντίνε σχολίασε τις ατομικές επιδόσεις των παικτών της Μίλαν μετά τη…",
-"also": [],
-"id": "fb35e03e655d"
-},
-{
-"title": "«Υπερεκτιμημένο» το ΣΕΦ, «όχι κάτι ιδιαίτερο» το «Καραϊσκάκης»",
-"url": "https://www.sdna.gr/podosfairo/1491093_yperektimimeno-sef-ohi-kati-idiaitero-karaiskakis",
-"source": "sdna",
-"source_name": "SDNA",
-"official": false,
-"published": "2026-11-27T20:48+00:00",
-"sport": "football",
-"snippet": "Μπασκετμπολίστας της Φενέρμπαχτσε και ποδοσφαιριστής της Μίλαν, δυσφημούν τον Ολυμπιακό και την δύναμη της έδρας του.",
-"also": [],
-"id": "404b521e500d"
 }
 ]
 }
