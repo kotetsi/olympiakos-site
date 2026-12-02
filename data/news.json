@@ -1,7 +1,31 @@
 {
-"generated_at": "2026-12-02T10:47:09+00:00",
+"generated_at": "2026-12-02T11:02:14+00:00",
 "count": 400,
 "items": [
+{
+"title": "Ο Ολυμπιακός εξετάζει (για τα καλά) και τον Λέστερ Κινιόνες!",
+"url": "https://www.sdna.gr/mpasket/1492544_o-olympiakos-exetazei-gia-ta-kala-kai-ton-lester-kiniones",
+"source": "sdna",
+"source_name": "SDNA",
+"official": false,
+"published": "2026-12-02T10:49+00:00",
+"sport": "basket",
+"snippet": "Σύμφωνα με πληροφορίες του SDNA ο Ολυμπιακός έχει τοποθετήσει και τον Λέστερ Κινιόνες ψηλά στην λίστα του, με τους «ερυθρόλευκους» να κλείνουν τις...",
+"also": [],
+"id": "4dcd2dacb474"
+},
+{
+"title": "Pamestoixima.gr: Σούπερ προσφορά* και ενισχυμένες αποδόσεις για το ντέρμπι του Κυπέλλου Ολυμπιακός-Παναθηναϊκός",
+"url": "https://sportime.gr/sportime-bet/pamestoiximagr-souper-prosfora-ke-enischimenes-apodosis-gia-to-ntermpi-tou-kipellou-olimpiakos-panathinaikos?utm_source=rss&utm_medium=feed&utm_campaign=feed_all",
+"source": "sportime",
+"source_name": "Sportime",
+"official": false,
+"published": "2026-12-02T10:49+00:00",
+"sport": "general",
+"snippet": "Ολυμπιακός και Παναθηναϊκός αναμετρώνται στο Κύπελλο Ελλάδας. Το πρόγραμμα της τελευταίας αγωνιστικής και οι αποδόσεις του Pamestoixima.gr.",
+"also": [],
+"id": "25ec2e11055c"
+},
 {
 "title": "ΑΠΟΕΛ: Νέο μεταγραφικό εμπάργκο από την UEFA λόγω πρώην παίκτη του Ολυμπιακού",
 "url": "https://www.novasports.gr/sport/podosfairo/event/diethneis-pagkosmio-podosfairo/article/15264332/apoel-neo-metagrafiko-empargko-apo-tin-uefa-logo-proin-paikti-tou-olympiakou/",
@@ -5030,30 +5054,6 @@
 }
 ],
 "id": "19bf8c4509a7"
-},
-{
-"title": "Δεύτερη νίκη για τον Ολυμπιακό και επιβλητική πρόκριση στους “16” του EHF European Cup",
-"url": "https://www.ertsports.gr/alla-spor/xantmpol/deyteri-niki-gia-ton-olympiako-kai-epivlitiki-prokrisi-stous-16-tou-ehf-european-cup/",
-"source": "ertsports",
-"source_name": "ERT Sports",
-"official": false,
-"published": "2026-11-28T11:42+00:00",
-"sport": "handball",
-"snippet": "Την πρόκρισή της στους \"16\" του EHF European Cup σφράγισε η ομάδα χάντμπολ Ανδρών του Ολυμπιακού. Οι \"ερυθρόλευκοι\" νίκησαν 37-20 την Σλόγκα Ντομπόι και στο…",
-"also": [],
-"id": "f487596632db"
-},
-{
-"title": "Ολυμπιακός: Για το 3Χ3 κόντρα στην Τεράσα",
-"url": "https://sportday.gr/sports/polo/366799_olympiakos-gia-to-3ch3-kontra-stin-terasa.html",
-"source": "sportday",
-"source_name": "Sportday",
-"official": false,
-"published": "2026-11-28T11:21+00:00",
-"sport": "polo",
-"snippet": "Η ομάδα πόλο Γυναικών του Ολυμπιακού υποδέχεται την Τεράσα, το Σάββατο (28/11, 17:30 – MEGA News) στο Εθνικό Κολυμβητήριο Πειραιά «Π. Καπαγέρωφ», για την 3η…",
-"also": [],
-"id": "17c20b8c9767"
 }
 ]
 }
