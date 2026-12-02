@@ -1,7 +1,31 @@
 {
-"generated_at": "2026-12-02T12:18:00+00:00",
+"generated_at": "2026-12-02T12:33:07+00:00",
 "count": 400,
 "items": [
+{
+"title": "«Στην pole position ο Κινιόνες – Στη λίστα και ο Αγκμπάτζι»",
+"url": "https://www.novasports.gr/sport/mpasket/event/nba/article/15264416/stin-pole-position-o-kiniones-sti-lista-kai-o-agkmpatzi/",
+"source": "novasports",
+"source_name": "Novasports",
+"official": false,
+"published": "2026-12-02T12:20+00:00",
+"sport": "basket",
+"snippet": "Για σημαντική εξέλιξη στην υπόθεση του Λέστερ Κινιόνες και τον Ολυμπιακό κάνει λόγο ο Ματέο Αντρεάνι, μιας και όπως τονίζει οι δύο πλευρές βρίσκονται σε…",
+"also": [],
+"id": "1da5db7fe822"
+},
+{
+"title": "Ολυμπιακός Μεταγραφές: Αρέσει στον Μπαρτζώκα ο Λέστερ Κινιόνες!",
+"url": "https://sportday.gr/basket/367249_olympiakos-metagrafes-aresei-ston-mpartzoka-o-lester-kiniones.html",
+"source": "sportday",
+"source_name": "Sportday",
+"official": false,
+"published": "2026-12-02T12:19+00:00",
+"sport": "basket",
+"snippet": "Ο Ολυμπιακός έχει βάλει ψηλά στην λίστα του για την ενίσχυση στα γκαρντ ο Λέστερ Κινιόνες, τον οποίο ξεχώρισε ο Γιώργος Μπαρτζώκας.",
+"also": [],
+"id": "dfa3a84112f4"
+},
 {
 "title": "Ολυμπιακός: Προτάθηκε ο Λέστερ Κινιόνες",
 "url": "https://www.gazzetta.gr/basketball/euroleague/2591629/olympiakos-protathike-o-lester-kiniones",
@@ -13,6 +37,18 @@
 "snippet": "Ο Ολυμπιακός βρίσκεται στην αγορά για να ενισχύσει την περιφέρειά του με τον Λέστερ Κινιόνες να είναι ένα απο τα προτεινόμενα ονόματα.",
 "also": [],
 "id": "049abb7645b2"
+},
+{
+"title": "Αρέσει στον Ολυμπιακό ο Κινιόνες",
+"url": "http://www.sport-fm.gr/article/5164917",
+"source": "sport-fm",
+"source_name": "Sport FM",
+"official": false,
+"published": "2026-12-02T12:05+00:00",
+"sport": "general",
+"snippet": "Ο Λέστερ Κινιόνες είναι ψηλά στη λίστα του Ολυμπιακού για τις θέσεις «2»-«3».",
+"also": [],
+"id": "5ffda52c23f1"
 },
 {
 "title": "Ολυμπιακός: Σενάρια για Κινιόνες",
@@ -5010,42 +5046,6 @@
 "snippet": "Ανακοίνωση από τον Γιώργο Γεραπετρίτη αναφορικά με την αναφορά του ονόματός στην υπόθεση με τα σπιτάκια ανακύκλωσης της ΤΕΧΑΝ.",
 "also": [],
 "id": "9bb7537a7a3b"
-},
-{
-"title": "Καρπετόπουλος για Πανούτσο: «Α, και ήταν Ολυμπιακός...»",
-"url": "https://www.sdna.gr/politiko-deltio/koinonia/1491322_karpetopoylos-gia-panoytso-kai-itan-olympiakos",
-"source": "sdna",
-"source_name": "SDNA",
-"official": false,
-"published": "2026-11-28T12:40+00:00",
-"sport": "general",
-"snippet": "Ο Αντώνης Καρπετόπουλος ραδιοφωνικό ταίρι επί χρόνια του Αντώνη Πανούτσου αποχαιρετά με ένα πολύ συγκινητικό κείμενο τον φίλο και συνάδελφό του, ο...",
-"also": [],
-"id": "e79723b24b45"
-},
-{
-"title": "Ολυμπιακός: Καθάρισε έυκολα ξανά τη Ντομπόι και έφυγε για τους «16»",
-"url": "https://www.gazzetta.gr/handball/2590511/olympiakos-katharise-eykola-xana-ti-ntompoi-kai-efyge-gia-toys-16",
-"source": "gazzetta",
-"source_name": "Gazzetta",
-"official": false,
-"published": "2026-11-28T12:24+00:00",
-"sport": "handball",
-"snippet": "Ο Ολυμπιακός καθάρισε την Σλόγκα Ντομπόι στην Ηλιούπολη και με άνεση πήρε το εισιτήριο για τη φάση των «16» του EHF European Cup.",
-"also": [],
-"id": "3442879aef76"
-},
-{
-"title": "Κατ’ αρχήν θετικό το ΟΑΚΑ για… συγκατοίκηση Παναθηναϊκού και Ολυμπιακού τη νέα σεζόν",
-"url": "https://www.sdna.gr/podosfairo/1491317_kat-arhin-thetiko-oaka-gia-sygkatoikisi-panathinaikoy-kai-olympiakoy-ti-nea",
-"source": "sdna",
-"source_name": "SDNA",
-"official": false,
-"published": "2026-11-28T12:16+00:00",
-"sport": "football",
-"snippet": "Παναθηναϊκός και Ολυμπιακός έχουν ζητήσει τη χρήση του ΟΑΚΑ για τη νέα σεζόν και ίσως χρειαστεί να συγκατοικήσουν για ένα διάστημα.",
-"also": [],
-"id": "0972089767c8"
 }
 ]
 }
