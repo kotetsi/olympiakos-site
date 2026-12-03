@@ -331,5 +331,18 @@
   "sport": "volley",
   "b_team": false,
   "comp": "Α1 Γυναικών Volley League 2026-27"
+ },
+ "2026-12-13-atromitos-olympiakos": {
+  "title": "Ατρόμητος - Ολυμπιακός",
+  "home": "Ατρόμητος",
+  "away": "Ολυμπιακός",
+  "opp": "Ατρόμητος",
+  "oly_home": false,
+  "start": "2026-12-13T15:00+00:00",
+  "channels": [],
+  "sport": "football",
+  "b_team": false,
+  "no_time": false,
+  "comp": "Super League"
  }
 }

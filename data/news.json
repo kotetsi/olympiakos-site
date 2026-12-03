@@ -1,7 +1,19 @@
 {
-"generated_at": "2026-12-03T14:48:22+00:00",
+"generated_at": "2026-12-03T15:03:34+00:00",
 "count": 400,
 "items": [
+{
+"title": "Ο Καραπαπάς και η «κοινή ανακοίνωση με Μπαρτζώκα!»",
+"url": "https://www.novasports.gr/sport/mpasket/event/euroleague/article/15266760/o-karapapas-kai-i-koini-anakoinosi-me-mpartzoka/",
+"source": "novasports",
+"source_name": "Novasports",
+"official": false,
+"published": "2026-12-03T14:55+00:00",
+"sport": "basket",
+"snippet": "Ο αντιπρόεδρος της ΠΑΕ Ολυμπιακός, Κώστας Καραπαπάς, τοποθετήθηκε σχετικά με την καταγγελία που κατέθεσε σε βάρος του ο Παναθηναϊκός, μιλώντας στο ραδιόφωνο…",
+"also": [],
+"id": "3f4056158c72"
+},
 {
 "title": "Ολυμπιακός: Αθώωση ΚΑΕ και Μπαρτζώκα στις καταγγελίες του Παναθηναϊκού",
 "url": "https://www.gazzetta.gr/basketball/basket-league/2591959/olympiakos-athoosi-kae-kai-mpartzoka-stis-kataggelies-toy",
@@ -11,7 +23,15 @@
 "published": "2026-12-03T14:19+00:00",
 "sport": "basket",
 "snippet": "Η ΚΑΕ Ολυμπιακός και ο Γιώργος Μπαρτζώκας αθωώθηκαν από τον Αθλητικό Δικαστή του ΕΣΑΚΕ, για τις δηλώσεις του Έλληνα προπονητή μετά τον αγώνα με τη Χάποελ Τελ…",
-"also": [],
+"also": [
+{
+"source": "sport-fm",
+"source_name": "Sport FM",
+"url": "http://www.sport-fm.gr/article/5165175",
+"title": "Αθώωση από ΕΣΑΚΕ σε Μπαρτζώκα και Ολυμπιακό για καταγγελίες του Παναθηναϊκού",
+"published": "2026-12-03T14:25+00:00"
+}
+],
 "id": "291a2a73a824"
 },
 {
@@ -4975,33 +4995,6 @@
 "snippet": "",
 "also": [],
 "id": "80d52e091eb1"
-},
-{
-"title": "Γρηγορίου: «Η ποιότητα και η αποτελεσματικότητα του Ολυμπιακού έκριναν το παιχνίδι»",
-"url": "https://www.metrosport.gr/grigorioy-1335318",
-"source": "metrosport",
-"source_name": "Metrosport",
-"official": false,
-"published": "2026-11-29T19:25+00:00",
-"sport": "general",
-"snippet": "Ο Μιχάλης Γρηγορίου στάθηκε στην ποιότητα και την αποτελεσματικότητα του Ολυμπιακού, που χαρακτήρισε καθοριστικά στοιχεία για την έκβαση της ...",
-"also": [
-{
-"source": "novasports",
-"source_name": "Novasports",
-"url": "https://www.novasports.gr/sport/podosfairo/event/super-league-1/article/15260349/grigoriou-i-poiotita-kai-i-apotelesmatikotita-tou-olympiakou-ekrinan-to-mats-video/",
-"title": "Γρηγορίου: «Η ποιότητα και η αποτελεσματικότητα του Ολυμπιακού έκριναν το ματς» (video)",
-"published": "2026-11-29T19:26+00:00"
-},
-{
-"source": "sportday",
-"source_name": "Sportday",
-"url": "https://sportday.gr/podosfairo/366973_grigoriou-den-einai-efkolo-na-dimiourgeis-apenanti-ston-olympiako-i-poiotita-kai-i-apotelesmatikotita-tou-ekrinan-to-paichnidi.html",
-"title": "Γρηγορίου: «Δεν είναι εύκολο να δημιουργείς απέναντι στον Ολυμπιακό – Η ποιότητα και η αποτελεσματικότητα του έκριναν το παιχνίδι»",
-"published": "2026-11-29T21:23+00:00"
-}
-],
-"id": "4c0698482df2"
 }
 ]
 }
