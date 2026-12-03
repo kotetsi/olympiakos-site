@@ -1,7 +1,31 @@
 {
-"generated_at": "2026-12-03T10:00:50+00:00",
+"generated_at": "2026-12-03T10:15:52+00:00",
 "count": 400,
 "items": [
+{
+"title": "Δόξα Λευκάδας ELABET: Ανακοίνωσε sold out με τον Ολυμπιακό",
+"url": "https://www.gazzetta.gr/basketball/2591890/doxa-leykadas-elabet-anakoinose-sold-out-me-ton-olympiako",
+"source": "gazzetta",
+"source_name": "Gazzetta",
+"official": false,
+"published": "2026-12-03T10:08+00:00",
+"sport": "basket",
+"snippet": "Η Δόξα Λευκάδας ELABET ανακοίνωσε πως όλα τα διαθέσιμα εισιτήρια για τον αγώνα με τον Ολυμπιακό εξαντλήθηκαν.",
+"also": [],
+"id": "ccc962a01c10"
+},
+{
+"title": "Ολυμπιακός: Το show Γιάρεμτσουκ και η εντυπωσιακή επίδοση κόντρα στον Παναθηναϊκό",
+"url": "https://www.metrosport.gr/olymiakos-neo-sooy-toy-giaremtsoyk-apenanti-ston-panathinaiko-1335722",
+"source": "metrosport",
+"source_name": "Metrosport",
+"official": false,
+"published": "2026-12-03T10:05+00:00",
+"sport": "general",
+"snippet": "Ο Ολυμπιακός νίκησε με 3-0 τον Παναθηναϊκό στο ντέρμπι «αιωνίων» και τερμάτισε στην κορυφή της League Phase του Superbet Κυπέλλου Ελλάδας. Οι ...",
+"also": [],
+"id": "01ce23691d40"
+},
 {
 "title": "Ολυμπιακός: Ο Γιάρεμτσουκ αφηνιάζει όταν βλέπει Παναθηναϊκό",
 "url": "https://sportday.gr/podosfairo/367306_olympiakos-o-giaremtsouk-afiniazei-otan-vlepei-panathinaiko.html",
@@ -4978,30 +5002,6 @@
 "snippet": "Ο Ρέτσος δεν θα αγωνιστεί τελικά κόντρα στον Άρη παρότι δηλώθηκε στην ενδεκάδα και ο Σμαΐλοβιτς θα πάρει τη θέση του.",
 "also": [],
 "id": "e3e8dc5ac0b7"
-},
-{
-"title": "Ολυμπιακός: Πρόβλημα με Ρέτσο, ένιωσε ενοχλήσεις στο ζέσταμα - Μπήκε ο Σμαΐλοβιτς",
-"url": "https://www.sdna.gr/podosfairo/1491689_olympiakos-problima-me-retso-eniose-enohliseis-sto-zestama-mpike-o-smailobits",
-"source": "sdna",
-"source_name": "SDNA",
-"official": false,
-"published": "2026-11-29T16:46+00:00",
-"sport": "football",
-"snippet": "Πρόβλημα της τελευταίας στιγμής με τον Παναγιώτη Ρέτσο, με τον στόπερ του Ολυμπιακού να μένει τελικά εκτός 11άδας για το ματς κόντρα στον Άρη.",
-"also": [],
-"id": "923d7032fe7c"
-},
-{
-"title": "Ολυμπιακός: Ξαφνικό πρόβλημα με τον Παναγιώτη Ρέτσο",
-"url": "https://sportime.gr/podosfairo/olimpiakos-xafniko-provlima-me-ton-panagioti-retso?utm_source=rss&utm_medium=feed&utm_campaign=feed_all",
-"source": "sportime",
-"source_name": "Sportime",
-"official": false,
-"published": "2026-11-29T16:42+00:00",
-"sport": "football",
-"snippet": "Ο Παναγιώτης Ρέτσος ένιωσε ενοχλήσεις στην προθέρμανση πριν από το Άρης – Ολυμπιακός και έμεινε εκτός ενδεκάδας. Ο Ζινεντίν Σμαΐλοβιτς πήρε τη θέση του.",
-"also": [],
-"id": "090a0e2daee7"
 }
 ]
 }
