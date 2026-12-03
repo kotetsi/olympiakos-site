@@ -1,7 +1,19 @@
 {
-"generated_at": "2026-12-03T13:02:22+00:00",
+"generated_at": "2026-12-03T13:17:27+00:00",
 "count": 400,
 "items": [
+{
+"title": "Ολυμπιακός: Το κάλεσμα του Φουρνιέ στον κόσμο ενόψει Βιλερμπάν",
+"url": "https://www.gazzetta.gr/basketball/euroleague/2591942/olympiakos-kalesma-toy-foyrnie-ston-kosmo-enopsei-bilermpan",
+"source": "gazzetta",
+"source_name": "Gazzetta",
+"official": false,
+"published": "2026-12-03T13:08+00:00",
+"sport": "basket",
+"snippet": "Ο Ολυμπιακός φιλοξενεί τη Βιλερμπάν (04/12, 21:15, LIVE στο Gazzetta) για την 15η αγωνιστική της EuroLeague και ο Εβάν Φουρνιέ έδωσε το... έναυσμα στους…",
+"also": [],
+"id": "da730081f3c7"
+},
 {
 "title": "Ολυμπιακός: Κάποιος τα έχει εξηγήσει καλά",
 "url": "https://sportday.gr/podosfairo/367366_olympiakos-kapoios-ta-echei-eksigisei-kala.html",
@@ -4990,18 +5002,6 @@
 "snippet": "Ο Zότα Σίλβατο πήρε επάνω του αφού με δυο δικά του τέρματα, ο Ολυμπιακό πέρασε από την έδρα του Άρη με σκορ 2-0 και συνεχίζει το κυνήγι της κορυφής!",
 "also": [],
 "id": "32682180537c"
-},
-{
-"title": "Άρης - Ολυμπιακός 0-2",
-"url": "https://www.sdna.gr/podosfairo/1491729_aris-olympiakos-0-2",
-"source": "sdna",
-"source_name": "SDNA",
-"official": false,
-"published": "2026-11-29T19:01+00:00",
-"sport": "football",
-"snippet": "Η παράδοση διατηρήθηκε. Ο Ολυμπιακός πέρασε από το Βικελίδης με 0-2 και έμεινε ζωντανός στη μάχη του τίτλου. Υστέρησαν όλα τα βασικά ατού του Άρη που...",
-"also": [],
-"id": "686015b90b2e"
 }
 ]
 }
