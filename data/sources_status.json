@@ -1,5 +1,5 @@
 {
- "checked_at": "2026-12-03T04:27:29+00:00",
+ "checked_at": "2026-12-03T04:42:34+00:00",
  "sources": {
   "olympiacos-org": {
    "name": "Olympiacos.org",
@@ -136,12 +136,12 @@
     {
      "feed": "https://www.metrosport.gr/feed",
      "raw": 50,
-     "newest": "2026-12-02T23:34"
+     "newest": "2026-12-03T04:30"
     },
     {
      "feed": "https://www.metrosport.gr/feed/atom",
      "raw": 50,
-     "newest": "2026-12-02T23:34"
+     "newest": "2026-12-03T04:30"
     }
    ]
   },
