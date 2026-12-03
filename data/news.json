@@ -1,7 +1,39 @@
 {
-"generated_at": "2026-12-03T17:35:19+00:00",
+"generated_at": "2026-12-03T17:50:28+00:00",
 "count": 400,
 "items": [
+{
+"title": "Ολυμπιακός Β΄: Παρελθόν ο Ρούμπιο, αναζητείται ο διάδοχός του",
+"url": "https://www.sdna.gr/podosfairo/1493003_olympiakos-b-parelthon-o-roympio-anaziteitai-o-diadohos-toy",
+"source": "sdna",
+"source_name": "SDNA",
+"official": false,
+"published": "2026-12-03T17:46+00:00",
+"sport": "football",
+"snippet": "Ο Άλβαρο Ρούμπιο αποτελεί παρελθόν από την τεχνική ηγεσία του Ολυμπιακού Β’, με τον Νίκο Αναστόπουλο να βρίσκεται μεταξύ των υποψηφίων για τη διαδοχή...",
+"also": [],
+"id": "c51fd40b8b87"
+},
+{
+"title": "Έτσι θα είναι το νέο ΣΕΦ! (photos)",
+"url": "https://www.novasports.gr/sport/mpasket/event/euroleague/article/15267083/etsi-tha-einai-to-neo-sef-photos/",
+"source": "novasports",
+"source_name": "Novasports",
+"official": false,
+"published": "2026-12-03T17:43+00:00",
+"sport": "basket",
+"snippet": "Ο Ολυμπιακός αποκάλυψε την εικόνα του νέου ΣΕΦ, παρουσιάζοντας μέσα από επίσημη ανακοίνωσή του το πως θα είναι το γήπεδο της ομάδας! Ολυμπιακός: «Το ΣΕΦ…",
+"also": [
+{
+"source": "gazzetta",
+"source_name": "Gazzetta",
+"url": "https://www.gazzetta.gr/basketball/euroleague/2592023/olympiakos-etsi-tha-einai-neo-sef",
+"title": "Ολυμπιακός: Έτσι θα είναι το νέο ΣΕΦ!",
+"published": "2026-12-03T17:46+00:00"
+}
+],
+"id": "0811d4adda24"
+},
 {
 "title": "Ολυμπιακός – Παναθηναϊκός: Θα έπαιρνε πίσω το πέναλτι ο Φωτιάς ακόμα κι αν δεν υπήρχε οφσάιντ;",
 "url": "https://sportime.gr/epo-diaitisia/olimpiakos-panathinaikos-tha-eperne-piso-to-penalti-o-fotias-akoma-ki-an-den-ipirche-ofsaint?utm_source=rss&utm_medium=feed&utm_campaign=feed_all",
@@ -61,6 +93,13 @@
 "url": "https://www.ertsports.gr/podosfairo/super-league-2/telos-o-roumpio-apo-ton-pagko-tou-olympiakou-v/",
 "title": "Τέλος ο Ρούμπιο από τον πάγκο του Ολυμπιακού Β’",
 "published": "2026-12-03T17:27+00:00"
+},
+{
+"source": "sportday",
+"source_name": "Sportday",
+"url": "https://sportday.gr/podosfairo/367450_olympiakos-v-telos-o-alvaro-roumpio.html",
+"title": "Ολυμπιακός Β’: Τέλος ο Άλβαρο Ρούμπιο",
+"published": "2026-12-03T17:40+00:00"
 }
 ],
 "id": "a1e8cb3d9d5b"
@@ -5015,30 +5054,6 @@
 "snippet": "Μετά το πέρας της 12ης αγωνιστικής η διαφορά του πρωτοπόρου Παναθηναϊκού από τον δεύτερο Ολυμπιακό έμεινε στους 4 βαθμούς, όπως και με την τρίτη ΑΕΚ στους 7.",
 "also": [],
 "id": "795f8e027f26"
-},
-{
-"title": "Ολυμπιακός: Τελικά ο Ζότα Σίλβα δεν ήταν και τόσο... βύσμα",
-"url": "https://sportime.gr/podosfairo/olimpiakos-telika-o-zota-silva-den-itan-ke-toso-visma?utm_source=rss&utm_medium=feed&utm_campaign=feed_all",
-"source": "sportime",
-"source_name": "Sportime",
-"official": false,
-"published": "2026-11-29T20:44+00:00",
-"sport": "football",
-"snippet": "Ο Ζότα Σίλβα απαντά στην αμφισβήτηση με τα γκολ του στον Ολυμπιακό. Τα δύο τέρματα απέναντι στον Άρη και η αξία του Πορτογάλου στη μάχη για τον τίτλο.",
-"also": [],
-"id": "00b8fe4c11d4"
-},
-{
-"title": "Ολυμπιακός: Η «μηχανή» των γκολ Ζότα, η ποιότητα του «Φόρτου» και η συγκίνηση του Ιμανόλ",
-"url": "https://www.gazzetta.gr/football/superleague/2590906/olympiakos-i-mihani-ton-gkol-zota-i-poiotita-toy-fortoy-kai-i",
-"source": "gazzetta",
-"source_name": "Gazzetta",
-"official": false,
-"published": "2026-11-29T20:40+00:00",
-"sport": "football",
-"snippet": "Ο Ολυμπιακός πήρε αυτό που ήθελε στο «Novibet Stadium Κλεάνθης Βικελίδης» χάρις στην ποιότητα δύο πολύ σπουδαίων παικτών του. Γράφει ο Δημήτρης Τομαράς.",
-"also": [],
-"id": "129622862b6f"
 }
 ]
 }
