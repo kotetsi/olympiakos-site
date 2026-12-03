@@ -1,7 +1,43 @@
 {
-"generated_at": "2026-12-03T10:31:01+00:00",
+"generated_at": "2026-12-03T10:46:09+00:00",
 "count": 400,
 "items": [
+{
+"title": "Νικοπολίδης στο Gazzetta Magazino: «Ο Παναθηναϊκός δεν εμφανίστηκε σε κανένα από τα δύο ντέρμπι στο Καραϊσκάκης»",
+"url": "https://www.gazzetta.gr/football/kypello-elladas/2591904/nikopolidis-sto-gazzetta-magazino-o-panathinaikos-den-emfanistike",
+"source": "gazzetta",
+"source_name": "Gazzetta",
+"official": false,
+"published": "2026-12-03T10:41+00:00",
+"sport": "football",
+"snippet": "Ο Αντώνης Νικοπολίδης εξέφραασε στο Gazzetta Magazino τον προβληματισμό του για την εικόνα του Παναθηναϊκού στα δύο φετινά ντέρμπι με τον Ολυμπιακό στο…",
+"also": [],
+"id": "e016e4ddaae8"
+},
+{
+"title": "Ολυμπιακός: Ούτε με Βιλερμπάν ο Ντόρσεϊ",
+"url": "https://www.sdna.gr/mpasket/1492889_olympiakos-oyte-me-bilermpan-o-ntorsei",
+"source": "sdna",
+"source_name": "SDNA",
+"official": false,
+"published": "2026-12-03T10:34+00:00",
+"sport": "basket",
+"snippet": "Ο Τάιλερ Ντόρσεϊ δεν υπολογίζεται από τον Γιώργο Μπαρτζώκα ούτε για το αυριανό ματς του Ολυμπιακού με τη Βιλερμπάν.",
+"also": [],
+"id": "1e44891c62ec"
+},
+{
+"title": "Ολυμπιακός: Κάποιος τα έχει εξηγήσει καλά",
+"url": "https://sportday.gr/podosfairo/367366_olympiakos-kapoios-ta-echei-eksigisei-kala.html",
+"source": "sportday",
+"source_name": "Sportday",
+"official": false,
+"published": "2026-12-03T10:32+00:00",
+"sport": "football",
+"snippet": "Κόντρα στον Παναθηναϊκό, φέτος, οι παίκτες του Ολυμπιακού ξέρουν ακριβώς μα ακριβώς τις ανάγκες της περίστασης.",
+"also": [],
+"id": "012a05d98bbd"
+},
 {
 "title": "Πως έφτασε ο Ολυμπιακός στον θρίαμβο, με καλεσμένο Κ. Κωνσταντινίδη | Gazzetta Magazino by Elabet",
 "url": "https://www.gazzetta.gr/football/2591902/pos-eftase-o-olympiakos-ston-thriambo-me-kalesmeno-k-konstantinidi-gazzetta",
@@ -4966,42 +5002,6 @@
 "snippet": "Ο Ολυμπιακός Κ17 νίκησε τον Άρη στο Ρέντη με 2-0, για τη Super League Κ17.",
 "also": [],
 "id": "eff91e3ec87f"
-},
-{
-"title": "Super League βαθμολογία: Ξέφυγε ο Παναθηναϊκός, στο -7 ο Ολυμπιακός",
-"url": "https://sportime.gr/podosfairo/super-league-vathmologia-xefige-o-panathinaikos-sto-7-o-olimpiakos?utm_source=rss&utm_medium=feed&utm_campaign=feed_all",
-"source": "sportime",
-"source_name": "Sportime",
-"official": false,
-"published": "2026-11-29T17:07+00:00",
-"sport": "football",
-"snippet": "Ο Παναθηναϊκός νίκησε 4-0 τον Ατρόμητο και έφτασε τους 33 βαθμούς. Ο Ολυμπιακός ακολουθεί με 26 και έναν αγώνα λιγότερο στη Super League.",
-"also": [],
-"id": "2017383003dd"
-},
-{
-"title": "Ολυμπιακός: Για ποια μεταγραφή του Ναντίρ Ιφί μιλάμε;",
-"url": "https://sportime.gr/podosfairo/olimpiakos-gia-pia-metagrafi-tou-nantir-ifi-milame?utm_source=rss&utm_medium=feed&utm_campaign=feed_all",
-"source": "sportime",
-"source_name": "Sportime",
-"official": false,
-"published": "2026-11-29T17:02+00:00",
-"sport": "football",
-"snippet": "Ο Ναντίρ Ιφί συζητά μεταγραφή το καλοκαίρι, αλλά ο Ολυμπιακός θέλει γκαρντ από τώρα. Ο Ζαν Μοντέρο αναμένεται να επιστρέψει την άνοιξη 2027.",
-"also": [],
-"id": "292537ef6f1e"
-},
-{
-"title": "Άνετοι οι Παίδες κόντρα στον Άρη",
-"url": "https://www.olympiacos.org/2026/11/29/anetoi-oi-paides-kontra-ston-ari/",
-"source": "olympiacos-org",
-"source_name": "Olympiacos.org",
-"official": true,
-"published": "2026-11-29T17:01+00:00",
-"sport": "general",
-"snippet": "Νίκη του Ολυμπιακού Κ15 επί του Άρη με 4-1.",
-"also": [],
-"id": "de7a4707b915"
 }
 ]
 }
