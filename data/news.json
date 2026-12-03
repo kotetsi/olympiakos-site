@@ -1,7 +1,31 @@
 {
-"generated_at": "2026-12-03T06:43:51+00:00",
+"generated_at": "2026-12-03T06:58:58+00:00",
 "count": 400,
 "items": [
+{
+"title": "Ολυμπιακός: Νέα διαπραγμάτευση με τον Σακίλ ΜακΚίσικ",
+"url": "https://www.eurohoops.net/el/euroleague-el-2/2044007/olimpiakos-nea-diapragmatefsi-me-ton-sakil-makkisik/",
+"source": "eurohoops",
+"source_name": "Eurohoops",
+"official": false,
+"published": "2026-12-03T06:49+00:00",
+"sport": "basket",
+"snippet": "Ο πρώην παίκτης του Ολυμπιακού, ο οποίος αυτή τη στιγμή δεσμεύεται με την Τουρκ Τέλεκομ, και οι Ερυθρόλευκοι επέστρεψαν στο τραπέζι των διαπραγματεύσεων. The…",
+"also": [],
+"id": "246b362e1e21"
+},
+{
+"title": "Ολυμπιακός: Τους «πάτησε», τους προβλημάτισε και τους άφησε να ψάχνονται!",
+"url": "https://www.gazzetta.gr/football/kypello-elladas/2591810/olympiakos-toys-patise-toys-problimatise-kai-toys-afise-na",
+"source": "gazzetta",
+"source_name": "Gazzetta",
+"official": false,
+"published": "2026-12-03T06:45+00:00",
+"sport": "football",
+"snippet": "Ο Αλέξης Βιρβίλης εξηγεί στο blog του στο gazzetta.gr και τα παράπλευρα κέρδη του Ολυμπιακού από το 3-0 επί του Παναθηναϊκού.",
+"also": [],
+"id": "938bc4df17a5"
+},
 {
 "title": "EuroCup Γυναικών: Δοκιμασίες για Παναθηναϊκό και Ολυμπιακό στην αυλαία των ομίλων",
 "url": "https://www.sdna.gr/mpasket/1492606_eurocup-gynaikon-dokimasies-gia-panathinaiko-kai-olympiako-stin-aylaia-ton-omilon",
@@ -5008,30 +5032,6 @@
 "snippet": "Οι επιλογές του Ιμανόλ Αλγουαθίλ στην εκτός έδρας δοκιμασία του Ολυμπιακού με τον Άρη.",
 "also": [],
 "id": "d5925d241f67"
-},
-{
-"title": "Αρης-Ολυμπιακός: Οι εκλεκτοί του Γρηγορίου",
-"url": "https://sportday.gr/podosfairo/366919_aris-olympiakos-oi-eklektoi-tou-grigoriou.html",
-"source": "sportday",
-"source_name": "Sportday",
-"official": false,
-"published": "2026-11-29T16:05+00:00",
-"sport": "football",
-"snippet": "Αυτή είναι η ενδεκάδα του Αρη για το αποψινό ντέρμπι",
-"also": [],
-"id": "69e31254f3ce"
-},
-{
-"title": "Άρης: Ενδεκάδα με Γιαννιώτα και Φαντικά απέναντι στον Ολυμπιακό",
-"url": "https://www.sdna.gr/podosfairo/1491677_aris-endekada-me-gianniota-kai-fantika-apenanti-ston-olympiako",
-"source": "sdna",
-"source_name": "SDNA",
-"official": false,
-"published": "2026-11-29T16:02+00:00",
-"sport": "football",
-"snippet": "Η αρχική ενδεκάδα του Άρη για την αναμέτρηση απέναντι στον Ολυμπιακό",
-"also": [],
-"id": "9042a6da9d66"
 }
 ]
 }
