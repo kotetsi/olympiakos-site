@@ -1,7 +1,31 @@
 {
-"generated_at": "2026-12-03T18:20:46+00:00",
+"generated_at": "2026-12-03T18:35:55+00:00",
 "count": 400,
 "items": [
+{
+"title": "Ολυμπιακός: Σε κάθε ευκαιρία θα του δείχνει ποιος είναι το αφεντικό",
+"url": "https://sportday.gr/podosfairo/367406_olympiakos-se-kathe-efkairia-tha-tou-deichnei-poios-einai-to-afentiko.html",
+"source": "sportday",
+"source_name": "Sportday",
+"official": false,
+"published": "2026-12-03T18:30+00:00",
+"sport": "football",
+"snippet": "Ο Ολυμπιακός συνεχίζει το σερί νικών επί του Παναθηναϊκού και δείχνει την πραγματική εικόνα των δύο ομάδων φέτος.",
+"also": [],
+"id": "7af9d9b10539"
+},
+{
+"title": "Ολυμπιακός Β΄: Με ισπανική συνταγή και νέο προπονητή τον Παγιαρές",
+"url": "https://www.sdna.gr/podosfairo/1493014_olympiakos-b-me-ispaniki-syntagi-kai-neo-proponiti-ton-pagiares",
+"source": "sdna",
+"source_name": "SDNA",
+"official": false,
+"published": "2026-12-03T18:29+00:00",
+"sport": "football",
+"snippet": "Ο Ολυμπιακός Β’ παραμένει πιστός στην ισπανική σχολή, με τον 47χρονο Άλεξ Παγιαρές να αναμένεται να διαδεχθεί τον Άλβαρο Ρούμπιο στην τεχνική ηγεσία.",
+"also": [],
+"id": "573e2f68a07a"
+},
 {
 "title": "Ολυμπιακός: Οι πρώτες εικόνες από το νέο ΣΕΦ",
 "url": "https://sportday.gr/basket/367458_olympiakos-oi-protes-eikones-apo-to-neo-sef.html",
@@ -5038,30 +5062,6 @@
 }
 ],
 "id": "919202390ce6"
-},
-{
-"title": "Άρης – Ολυμπιακός: Δεν σχολίασε ο Παναγιώτης Βαρούχας τη φάση που ζητάει πέναλτι ο Άρης",
-"url": "https://sportime.gr/epo-diaitisia/aris-olimpiakos-den-scholiase-o-panagiotis-varouchas-ti-fasi-pou-zitai-penalti-o-aris?utm_source=rss&utm_medium=feed&utm_campaign=feed_all",
-"source": "sportime",
-"source_name": "Sportime",
-"official": false,
-"published": "2026-11-29T22:15+00:00",
-"sport": "general",
-"snippet": "Καλή χαρακτήρισε τη διαιτησία του Άρης – Ολυμπιακός ο Παναγιώτης Βαρούχας, χωρίς ωστόσο να σχολιαστεί η φάση για την οποία διαμαρτύρονται οι «κιτρινόμαυροι».",
-"also": [],
-"id": "3f1299c5de95"
-},
-{
-"title": "FMD: «Ξεκάθαρο φαβορί για το πρωτάθλημα ο Παναθηναϊκός - Πιο πίσω Ολυμπιακός και ΑΕΚ!»",
-"url": "https://www.sdna.gr/podosfairo/1491789_fmd-xekatharo-fabori-gia-protathlima-o-panathinaikos-pio-piso-olympiakos-kai-aek",
-"source": "sdna",
-"source_name": "SDNA",
-"official": false,
-"published": "2026-11-29T21:54+00:00",
-"sport": "football",
-"snippet": "Το Football Meets Data έβγαλε τις πιθανότητες για την κατάκτηση του πρωταθλήματος και ο Παναθηναϊκός είναι αυτή τη στιγμή το απόλυτο φαβορί.",
-"also": [],
-"id": "52483d017c4b"
 }
 ]
 }
