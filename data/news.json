@@ -1,7 +1,19 @@
 {
-"generated_at": "2026-12-03T20:22:03+00:00",
+"generated_at": "2026-12-03T20:37:11+00:00",
 "count": 400,
 "items": [
+{
+"title": "«Πεντάρα» της Τσέλιε πριν από τον Ολυμπιακό",
+"url": "https://www.novasports.gr/sport/podosfairo/event/uefa-europa-league/article/15267367/pentara-tis-tselie-prin-apo-ton-olympiako/",
+"source": "novasports",
+"source_name": "Novasports",
+"official": false,
+"published": "2026-12-03T20:34+00:00",
+"sport": "football",
+"snippet": "Σε εξαιρετική κατάσταση βρίσκεται η Τσέλιε, μία εβδομάδα πριν από την αναμέτρηση με τον Ολυμπιακό για την 6η αγωνιστική της League Phase του Europa League…",
+"also": [],
+"id": "836a9b051b02"
+},
 {
 "title": "Γιάρεμτσουκ: Ανάρτηση με Καρρά και «Γύρισε»!",
 "url": "https://www.novasports.gr/sport/podosfairo/event/super-league-1/article/15267318/giaremtsouk-anartisi-me-karra-kai-gyrise/",
@@ -10,7 +22,7 @@
 "official": false,
 "published": "2026-12-03T20:20+00:00",
 "sport": "football",
-"snippet": "Ο Ρόμαν Γιάρεμτσουκ ήταν από τους μεγάλους πρωταγωνιστές στη νίκη του Ολυμπιακού επί του Παναθηναϊκού για το Κύπελλο Ελλάδας, πετυχαίνοντας δύο γκολ! Μία ημέρα…",
+"snippet": "Ο Ρόμαν Γιάρεμτσουκ ήταν από τους μεγάλους πρωταγωνιστές στη νίκη του Ολυμπιακού επί του Παναθηναϊκού για το Κύπελλο Ελλάδας, πετυχαίνοντας δύο γκολ! Στην…",
 "also": [],
 "id": "be149c819841"
 },
@@ -5050,18 +5062,6 @@
 "snippet": "Ενημέρωση της ΠΑΕ Ολυμπιακός για τις θέσεις ΑμεΑ της αναμέτρησης στο «Γ. Καραϊσκάκης».",
 "also": [],
 "id": "93062973460e"
-},
-{
-"title": "Ολυμπιακός: Τέλος στο μερίδιο του Δημοσίου από τα εισιτήρια του Καραϊσκάκη",
-"url": "https://sportime.gr/olimpiakos/olimpiakos-telos-sto-meridio-tou-dimosiou-apo-ta-isitiria-tou-karaiskaki?utm_source=rss&utm_medium=feed&utm_campaign=feed_all",
-"source": "sportime",
-"source_name": "Sportime",
-"official": false,
-"published": "2026-11-30T10:23+00:00",
-"sport": "football",
-"snippet": "Η νέα νομοθετική ρύθμιση για το Καραϊσκάκη καταργεί το ποσοστό του Δημοσίου στα εισιτήρια και προβλέπει συμψηφισμό ενδεχόμενων παλαιών οφειλών.",
-"also": [],
-"id": "2d19a12822b6"
 }
 ]
 }
