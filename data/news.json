@@ -1,7 +1,19 @@
 {
-"generated_at": "2026-12-03T17:50:28+00:00",
+"generated_at": "2026-12-03T18:05:39+00:00",
 "count": 400,
 "items": [
+{
+"title": "Ολυμπιακός Β’: Νέος προπονητής ο Παγιαρές",
+"url": "https://sportday.gr/podosfairo/367454_olympiakos-v-neos-proponitis-o-pagiares.html",
+"source": "sportday",
+"source_name": "Sportday",
+"official": false,
+"published": "2026-12-03T17:50+00:00",
+"sport": "football",
+"snippet": "Στο πρόσωπο του Άλεξ Παγιαρές βρήκε ο Ολυμπιακός Β’ τον αντικαταστάτη του Άλβαρο Ρούμπιο, η συνεργασία του οποίου με τους Πειραιώτες ολοκληρώθηκε έπειτα από…",
+"also": [],
+"id": "093d5068208a"
+},
 {
 "title": "Ολυμπιακός Β΄: Παρελθόν ο Ρούμπιο, αναζητείται ο διάδοχός του",
 "url": "https://www.sdna.gr/podosfairo/1493003_olympiakos-b-parelthon-o-roympio-anaziteitai-o-diadohos-toy",
@@ -13,6 +25,38 @@
 "snippet": "Ο Άλβαρο Ρούμπιο αποτελεί παρελθόν από την τεχνική ηγεσία του Ολυμπιακού Β’, με τον Νίκο Αναστόπουλο να βρίσκεται μεταξύ των υποψηφίων για τη διαδοχή...",
 "also": [],
 "id": "c51fd40b8b87"
+},
+{
+"title": "Αυτό θα είναι το νέο σπίτι του Ολυμπιακού: Οι εντυπωσιακές μακέτες του ΣΕΦ!",
+"url": "http://www.sport-fm.gr/article/5165199",
+"source": "sport-fm",
+"source_name": "Sport FM",
+"official": false,
+"published": "2026-12-03T17:45+00:00",
+"sport": "basket",
+"snippet": "Η ΚΑΕ Ολυμπιακός δημοσίευσε τις πρώτες φωτογραφίες από το πώς θα είναι το νέο ΣΕΦ!",
+"also": [],
+"id": "8d3fcabbb26f"
+},
+{
+"title": "Αποκάλυψε το νέο ΣΕΦ ο Ολυμπιακός (pics)",
+"url": "https://www.sdna.gr/mpasket/1493007_apokalypse-neo-sef-o-olympiakos-pics",
+"source": "sdna",
+"source_name": "SDNA",
+"official": false,
+"published": "2026-12-03T17:44+00:00",
+"sport": "basket",
+"snippet": "Ο Ολυμπιακός δημοσίευσε φωτογραφίες και αποκάλυψε το πώς θα είναι το νέο ΣΕΦ.",
+"also": [
+{
+"source": "ertsports",
+"source_name": "ERT Sports",
+"url": "https://www.ertsports.gr/omades/olympiakos/olympiakos-oi-eikones-apo-to-neo-sef-pics/",
+"title": "Ολυμπιακός: Οι εικόνες από το νέο ΣΕΦ (pics)",
+"published": "2026-12-03T17:51+00:00"
+}
+],
+"id": "f9530f9b6a52"
 },
 {
 "title": "Έτσι θα είναι το νέο ΣΕΦ! (photos)",
@@ -99,7 +143,7 @@
 "source_name": "Sportday",
 "url": "https://sportday.gr/podosfairo/367450_olympiakos-v-telos-o-alvaro-roumpio.html",
 "title": "Ολυμπιακός Β’: Τέλος ο Άλβαρο Ρούμπιο",
-"published": "2026-12-03T17:40+00:00"
+"published": "2026-12-03T17:30+00:00"
 }
 ],
 "id": "a1e8cb3d9d5b"
@@ -5018,42 +5062,6 @@
 "snippet": "Πώς ο Ολυμπιακός πέρασε από τον Άρη, η θέση που ταιριάζει στον Ζότα Σίλβα, η ωριμότητα του Κώστα Φορτούνη και το μήνυμα σε Γιάρεμτσουκ.",
 "also": [],
 "id": "a684a3a419b4"
-},
-{
-"title": "Αυτοί φεύγουν από τον Ολυμπιακό τον Ιανουάριο",
-"url": "https://www.sdna.gr/podosfairo/1491758_aytoi-feygoyn-apo-ton-olympiako-ton-ianoyario",
-"source": "sdna",
-"source_name": "SDNA",
-"official": false,
-"published": "2026-11-29T21:40+00:00",
-"sport": "football",
-"snippet": "Ο Ολυμπιακός θα επιχειρήσει να βάλει τα πράγματα στη θέση τους τον Ιανουάριο.",
-"also": [],
-"id": "4a304a6fdf32"
-},
-{
-"title": "Βαθμολογία Stoiximan Super League: Απαράλλαχτη η κατάσταση για Παναθηναϊκό, Ολυμπιακό και ΑΕΚ, έμεινε πίσω ο ΠΑΟΚ",
-"url": "http://www.sport-fm.gr/article/5164375",
-"source": "sport-fm",
-"source_name": "Sport FM",
-"official": false,
-"published": "2026-11-29T21:00+00:00",
-"sport": "football",
-"snippet": "Δείτε πώς διαμορφώθηκε η βαθμολογία της Stoiximan Super League μετά την ολοκλήρωση της 12ης αγωνιστικής.",
-"also": [],
-"id": "44ebd44bbe60"
-},
-{
-"title": "Superleague, η βαθμολογία: Ο Παναθηναϊκός στο +4 από Ολυμπιακό, +7 από ΑΕΚ- Στο -11 ο ΠΑΟΚ!",
-"url": "https://www.gazzetta.gr/football/superleague/2590930/superleague-i-bathmologia-o-panathinaikos-sto-4-apo-olympiako-7-apo",
-"source": "gazzetta",
-"source_name": "Gazzetta",
-"official": false,
-"published": "2026-11-29T20:56+00:00",
-"sport": "football",
-"snippet": "Μετά το πέρας της 12ης αγωνιστικής η διαφορά του πρωτοπόρου Παναθηναϊκού από τον δεύτερο Ολυμπιακό έμεινε στους 4 βαθμούς, όπως και με την τρίτη ΑΕΚ στους 7.",
-"also": [],
-"id": "795f8e027f26"
 }
 ]
 }
