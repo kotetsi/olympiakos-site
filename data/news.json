@@ -1,7 +1,19 @@
 {
-"generated_at": "2026-12-03T14:18:02+00:00",
+"generated_at": "2026-12-03T14:33:13+00:00",
 "count": 400,
 "items": [
+{
+"title": "Ολυμπιακός: Αθώωση ΚΑΕ και Μπαρτζώκα στις καταγγελίες του Παναθηναϊκού",
+"url": "https://www.gazzetta.gr/basketball/basket-league/2591959/olympiakos-athoosi-kae-kai-mpartzoka-stis-kataggelies-toy",
+"source": "gazzetta",
+"source_name": "Gazzetta",
+"official": false,
+"published": "2026-12-03T14:19+00:00",
+"sport": "basket",
+"snippet": "Η ΚΑΕ Ολυμπιακός και ο Γιώργος Μπαρτζώκας αθωώθηκαν από τον Αθλητικό Δικαστή του ΕΣΑΚΕ, για τις δηλώσεις του Έλληνα προπονητή μετά τον αγώνα με τη Χάποελ Τελ…",
+"also": [],
+"id": "291a2a73a824"
+},
 {
 "title": "Ολυμπιακός: Ιστορικό ρεκόρ στα ντέρμπι αιωνίων",
 "url": "https://www.sdna.gr/podosfairo/1492940_olympiakos-istoriko-rekor-sta-ntermpi-aionion",
@@ -15,6 +27,18 @@
 "id": "ea5e731bc1a8"
 },
 {
+"title": "Ο αθλητικός δικαστής του ΕΣΑΚΕ αθώωσε τον Ολυμπιακό και τον Γιώργο Μπαρτζώκα",
+"url": "https://www.ertsports.gr/mpasket/o-athlitikos-dikastis-tou-esake-athoose-ton-olympiako-kai-ton-giorgo-mpartzoka/",
+"source": "ertsports",
+"source_name": "ERT Sports",
+"official": false,
+"published": "2026-12-03T14:15+00:00",
+"sport": "basket",
+"snippet": "",
+"also": [],
+"id": "05461878d714"
+},
+{
 "title": "Ολυμπιακός & Μπαρτζώκας: Απαλλαγή από ΕΣΑΚΕ για τις καταγγελίες Παναθηναϊκού",
 "url": "https://www.eurohoops.net/el/heba-el/2044190/olimpiakos-bartzokas-apallagi-apo-esake-gia-tis-katangelies-panathinaikou/",
 "source": "eurohoops",
@@ -23,7 +47,15 @@
 "published": "2026-12-03T14:09+00:00",
 "sport": "basket",
 "snippet": "Η Αθλητικός Δικαστής του ΕΣΑΚΕ απάλλαξε τον Ολυμπιακό και τον προπονητή της ομάδας, Γιώργο Μπαρτζώκα, για τις καταγγελίες του Παναθηναϊκού. The post Ολυμπιακός…",
-"also": [],
+"also": [
+{
+"source": "novasports",
+"source_name": "Novasports",
+"url": "https://www.novasports.gr/sport/mpasket/event/basket-league/article/15266661/athoothikan-olympiakos-kai-mpartzokas-gia-tis-kataggelies-tou-panathinaikou/",
+"title": "Αθωώθηκαν Ολυμπιακός και Μπαρτζώκας για τις καταγγελίες του Παναθηναϊκού!",
+"published": "2026-12-03T14:30+00:00"
+}
+],
 "id": "f286cf077ef2"
 },
 {
@@ -4970,30 +5002,6 @@
 }
 ],
 "id": "4c0698482df2"
-},
-{
-"title": "Ολυμπιακός: Κανονικός ο Ναΐρ Τικνιζιάν μετά από καιρό και... τραυματίστηκε",
-"url": "https://sportime.gr/podosfairo/olimpiakos-kanonikos-o-nair-tiknizian-meta-apo-kero-ke-travmatistike?utm_source=rss&utm_medium=feed&utm_campaign=feed_all",
-"source": "sportime",
-"source_name": "Sportime",
-"official": false,
-"published": "2026-11-29T19:24+00:00",
-"sport": "football",
-"snippet": "Ο Ναΐρ Τικνιζιάν επέστρεψε βασικός με τον Άρη αλλά αποχώρησε με ενοχλήσεις στο 57'. Μπρούνο Ονιεμαέτσι πέρασε αμέσως στη θέση του αμυντικού.",
-"also": [],
-"id": "56ab75d2ddf3"
-},
-{
-"title": "Ολυμπιακός: Τα επόμενα παιχνίδια μετά τον Άρη μέχρι το τέλος του 2026 – Πότε παίζει με την ΑΕΚ",
-"url": "https://sportime.gr/podosfairo/olimpiakos-ta-epomena-pechnidia-meta-ton-ari-mechri-to-telos-tou-2026-pote-pezi-me-tin-aek?utm_source=rss&utm_medium=feed&utm_campaign=feed_all",
-"source": "sportime",
-"source_name": "Sportime",
-"official": false,
-"published": "2026-11-29T19:16+00:00",
-"sport": "football",
-"snippet": "Το πρόγραμμα του Ολυμπιακού μετά τον Άρη σε Ελλάδα και Ευρώπη μέχρι το τέλος του 2026 και η πιθανότερη ημερομηνία διεξαγωγής του ντέρμπι με την ΑΕΚ.",
-"also": [],
-"id": "f110f3592b56"
 }
 ]
 }
