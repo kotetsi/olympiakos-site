@@ -1,7 +1,31 @@
 {
-"generated_at": "2026-12-03T21:52:54+00:00",
+"generated_at": "2026-12-03T22:08:02+00:00",
 "count": 400,
 "items": [
+{
+"title": "EuroLeague: Η βαθμολογία και οι θέσεις των Ολυμπιακού-Παναθηναϊκού",
+"url": "https://www.novasports.gr/sport/mpasket/event/euroleague/article/15267455/euroleague-i-vathmologia-kai-oi-theseis-ton-olympiakou-panathinaikou/",
+"source": "novasports",
+"source_name": "Novasports",
+"official": false,
+"published": "2026-12-03T21:55+00:00",
+"sport": "basket",
+"snippet": "Τα αποτελέσματα: Η βαθμολογία: Η επόμενη αγωνιστική:",
+"also": [],
+"id": "34dc134fdd58"
+},
+{
+"title": "Ολυμπιακός: Ο Γιάρεμτσουκ ανέβασε πανηγυρικό post με Βασίλη Καρρά",
+"url": "https://www.gazzetta.gr/football/kypello-elladas/2592066/olympiakos-o-giaremtsoyk-anebase-panigyriko-post-me-basili-karra",
+"source": "gazzetta",
+"source_name": "Gazzetta",
+"official": false,
+"published": "2026-12-03T21:52+00:00",
+"sport": "football",
+"snippet": "Το τραγούδι «Γύρισε» του Βασίλη Καρρά διάλεξε ο Ουκρανός διεθνής στράικερ σε έναν εκ των Insta Stories του μετά το Ολυμπιακός - Παναθηναϊκός.",
+"also": [],
+"id": "b9de92d7ea5e"
+},
 {
 "title": "Ολυμπιακός: Τι συμβαίνει με τον Μπάλσα Πόποβιτς;",
 "url": "https://sportime.gr/podosfairo/olimpiakos-ti-simveni-me-ton-balsa-popovits?utm_source=rss&utm_medium=feed&utm_campaign=feed_all",
@@ -5038,30 +5062,6 @@
 "snippet": "Ο Ζότα Σίλβα εντυπωσιάζει στον Ολυμπιακό και ο οικονομικός κανονισμός της UEFA έχει ιδιαίτερη σημασία για ενδεχόμενη αγορά του από τη Νότιγχαμ.",
 "also": [],
 "id": "2a5798e26d94"
-},
-{
-"title": "Μοντέρο: «Επιστρέφω σύντομα» – Το μήνυμα στους φίλους του Ολυμπιακού",
-"url": "https://www.metrosport.gr/33-1796025191-51csdrwwbe-1335371",
-"source": "metrosport",
-"source_name": "Metrosport",
-"official": false,
-"published": "2026-11-30T11:00+00:00",
-"sport": "general",
-"snippet": "Ο Ζαν Μοντέρο έστειλε μήνυμα αισιοδοξίας στους φίλους του Ολυμπιακού, αναφορικά με την πορεία της αποθεραπείας του, εκφράζοντας την πεποίθηση πως θα ...",
-"also": [],
-"id": "18bf67732fc7"
-},
-{
-"title": "Κάλεσμα του Ολυμπιακού στον κόσμο του ενόψει Βιλερμπάν: «Μία ακόμη ερυθρόλευκη γιορτή» (vid",
-"url": "https://www.sdna.gr/mpasket/1491952_kalesma-toy-olympiakoy-ston-kosmo-toy-enopsei-bilermpan-mia-akomi-erythroleyki",
-"source": "sdna",
-"source_name": "SDNA",
-"official": false,
-"published": "2026-11-30T10:57+00:00",
-"sport": "basket",
-"snippet": "Η ΚΑΕ Ολυμπιακός απηύθυνε κάλεσμα στους φιλάθλους της ομάδας ενόψει της αναμέτρησης με τη Βιλερμπάν στη SUNEL Arena, με ένα βίντεο στα μέσα...",
-"also": [],
-"id": "c3d5526a9dc1"
 }
 ]
 }
