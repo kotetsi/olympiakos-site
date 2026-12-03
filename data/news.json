@@ -1,7 +1,19 @@
 {
-"generated_at": "2026-12-03T19:21:33+00:00",
+"generated_at": "2026-12-03T19:36:37+00:00",
 "count": 400,
 "items": [
+{
+"title": "Ολυμπιακός: Παίζει με Τσέλιε ο Έσε!",
+"url": "https://www.gazzetta.gr/football/europa-league/2592041/olympiakos-paizei-me-tselie-o-ese",
+"source": "gazzetta",
+"source_name": "Gazzetta",
+"official": false,
+"published": "2026-12-03T19:30+00:00",
+"sport": "football",
+"snippet": "Ο Σαντιάγκο Έσε, εκτός απροόπτου, θα μπει στο αεροπλάνο για Σλοβενία και θα ενισχύσει τον Ολυμπιακό στο ματς με την Τσέλιε.",
+"also": [],
+"id": "4a0735051dbc"
+},
 {
 "title": "Ολυμπιακός: Καρφιά για Μάνο Παπαδόπουλο και τα 22.418 ευρώ",
 "url": "https://sportime.gr/olympiakos-bc/olimpiakos-karfia-gia-mano-papadopoulo-ke-ta-22418-evro?utm_source=rss&utm_medium=feed&utm_campaign=feed_all",
@@ -49,6 +61,18 @@
 "snippet": "Ο Ολυμπιακός επιμένει για την επιστροφή του Σακίλ ΜακΚίσικ, με την υπόθεση του Αμερικανού γκαρντ να βρίσκεται πλέον στο επίκεντρο της επικαιρότητας.",
 "also": [],
 "id": "8300161217bc"
+},
+{
+"title": "Ζέρβας: «Οι λεπτομέρειες σχετικά με τις μακέτες του νέου ΣΕΦ - Τι ισχύει με ΜακΚίσικ και Ντόρσεϊ»",
+"url": "http://www.sport-fm.gr/article/5165208",
+"source": "sport-fm",
+"source_name": "Sport FM",
+"official": false,
+"published": "2026-12-03T19:05+00:00",
+"sport": "basket",
+"snippet": "Ο Νίκος Ζέρβας μίλησε στον bwinΣΠΟΡ FM για τις μακέτες του νέου ΣΕΦ, για τα μεταγραφικά και τη διαφαινόμενη επιστροφή ΜακΚίσικ, για τον Ντόρσεϊ, αλλά και για…",
+"also": [],
+"id": "2ea041101ce9"
 },
 {
 "title": "Μερσίν – Ολυμπιακός 73-62: Ανώδυνη ήττα για τις «ερυθρόλευκες»",
@@ -5053,30 +5077,6 @@
 "snippet": "Ο Ολυμπιακός υποδέχεται τη Βιλερμπάν (04/12, 21:15, LIVE στο Gazzetta) στη SUNEL Arena για την 15η αγωνιστική της EuroLeague και η ερυθρόλευκη ΚΑΕ απηύθυνε…",
 "also": [],
 "id": "938032107a4f"
-},
-{
-"title": "Ολυμπιακός: Το μήνυμα του Μοντέρο για την επιστροφή του στα παρκέ",
-"url": "https://sportday.gr/basket/367008_olympiakos-to-minyma-tou-montero-gia-tin-epistrofi-tou-sta-parke.html",
-"source": "sportday",
-"source_name": "Sportday",
-"official": false,
-"published": "2026-11-30T09:03+00:00",
-"sport": "basket",
-"snippet": "Ο Γιαν Μοντέρο μίλησε για την αποκατάστασή του, την επιστροφή του στα παρκέ τη φετινή σεζόν και την επιθυμία του να κατακτήσει τίτλους με τον Ολυμπιακό.",
-"also": [],
-"id": "18339fb98413"
-},
-{
-"title": "Ολυμπιακός: Αναμονή για τον Ρέτσο στο λιμάνι",
-"url": "https://www.novasports.gr/sport/podosfairo/event/super-league-1/article/15261412/olympiakos-anamoni-gia-ton-retso-sto-limani-2/",
-"source": "novasports",
-"source_name": "Novasports",
-"official": false,
-"published": "2026-11-30T08:42+00:00",
-"sport": "football",
-"snippet": "Ο Βάσκος τεχνικός θέλει να έχει στη διάθεσή του τον Έλληνα κεντρικό αμυντικό, στην αναμέτρηση των δυο ομάδων για τη LeaguePhase του Κυπέλλου Ελλάδος. Ο Ρέτσος…",
-"also": [],
-"id": "bfe8783bff35"
 }
 ]
 }
