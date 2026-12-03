@@ -1,7 +1,19 @@
 {
-"generated_at": "2026-12-03T11:01:16+00:00",
+"generated_at": "2026-12-03T11:16:24+00:00",
 "count": 400,
 "items": [
+{
+"title": "Ολυμπιακός: Χωρίς Ντόρσεϊ κόντρα στη Βιλερμπάν",
+"url": "https://www.gazzetta.gr/basketball/euroleague/2591912/olympiakos-horis-ntorsei-kontra-sti-bilermpan",
+"source": "gazzetta",
+"source_name": "Gazzetta",
+"official": false,
+"published": "2026-12-03T11:06+00:00",
+"sport": "basket",
+"snippet": "Ο Γιώργος Μπαρτζώκας αποκάλυψε ότι ο Τάιλερ Ντόρσεϊ δεν θα παίξει κόντρα στη Βιλερμπάν.",
+"also": [],
+"id": "f3a900ae402c"
+},
 {
 "title": "Ολυμπιακός: Πώς ο Ιμανόλ έκανε πλεονέκτημα το μειονέκτημα που είχε σε σχέση με τον Νίστρουπ",
 "url": "https://www.gazzetta.gr/football/superleague/2591909/olympiakos-pos-o-imanol-ekane-pleonektima-meionektima-poy-eihe-se",
@@ -4990,18 +5002,6 @@
 "snippet": "Ο Μάριους έχασε δύο μεγάλες ευκαιρίες στο Άρης – Ολυμπιακός. Το τελείωμα με το γόνατο και η κεφαλιά μπροστά σε κενή εστία που προβλημάτισαν.",
 "also": [],
 "id": "137b53f986f1"
-},
-{
-"title": "Άρης – Ολυμπιακός: Δεν γέμισε το «Βικελίδης», αλλά...",
-"url": "https://sportime.gr/podosfairo/aris-olimpiakos-den-gemise-to-vikelidis-alla?utm_source=rss&utm_medium=feed&utm_campaign=feed_all",
-"source": "sportime",
-"source_name": "Sportime",
-"official": false,
-"published": "2026-11-29T17:52+00:00",
-"sport": "football",
-"snippet": "Ο κόσμος του Άρη δεν γέμισε το «Κλεάνθης Βικελίδης» στο ντέρμπι με τον Ολυμπιακό, αλλά οι καιρικές συνθήκες δεν επιτρέπουν ασφαλή συμπεράσματα.",
-"also": [],
-"id": "f7a71859083a"
 }
 ]
 }
