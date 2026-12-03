@@ -1,7 +1,18 @@
 {
-"generated_at": "2026-12-03T17:20:09+00:00",
-"count": 80,
+"generated_at": "2026-12-03T17:35:21+00:00",
+"count": 81,
 "items": [
+{
+"id": "JbzvSuFVhek",
+"title": "Το ΣΕΦ ξαναγεννιέται!",
+"published": "2026-12-03T17:21:59+00:00",
+"views": 176,
+"channel": "olympiacos-bc",
+"channel_name": "Olympiacos BC",
+"official": true,
+"sport": "basket",
+"highlights": false
+},
 {
 "id": "dg5WxjpBiLw",
 "title": "Οι δηλώσεις των Μπαρτζώκα & Βεζένκοφ για την ASVEL",
@@ -17,7 +28,7 @@
 "id": "Ag7MD91nu-U",
 "title": "LIVE - H Συνέντευξη Τύπου μετά τον αγώνα με τον Παναθηναϊκό!",
 "published": "2026-12-02T20:16:10+00:00",
-"views": 2060,
+"views": 2067,
 "channel": "olympiacos-fc",
 "channel_name": "Olympiacos FC",
 "official": true,
@@ -182,7 +193,7 @@
 "id": "vPhbFf3wnk8",
 "title": "Η παρακάμερα του Ολυμπιακός - Ρέαλ Μ. (20/11/26)",
 "published": "2026-11-21T13:41:38+00:00",
-"views": 42504,
+"views": 42514,
 "channel": "olympiacos-bc",
 "channel_name": "Olympiacos BC",
 "official": true,
@@ -303,7 +314,7 @@
 "id": "j_Glg0Iy_Ao",
 "title": "Οι δηλώσεις των Μπαρτζώκα & Παπανικολάου για την Μακάμπι",
 "published": "2026-11-16T16:12:05+00:00",
-"views": 22158,
+"views": 22159,
 "channel": "olympiacos-bc",
 "channel_name": "Olympiacos BC",
 "official": true,

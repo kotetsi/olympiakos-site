@@ -1,7 +1,19 @@
 {
-"generated_at": "2026-12-03T17:20:06+00:00",
+"generated_at": "2026-12-03T17:35:19+00:00",
 "count": 400,
 "items": [
+{
+"title": "Ολυμπιακός – Παναθηναϊκός: Θα έπαιρνε πίσω το πέναλτι ο Φωτιάς ακόμα κι αν δεν υπήρχε οφσάιντ;",
+"url": "https://sportime.gr/epo-diaitisia/olimpiakos-panathinaikos-tha-eperne-piso-to-penalti-o-fotias-akoma-ki-an-den-ipirche-ofsaint?utm_source=rss&utm_medium=feed&utm_campaign=feed_all",
+"source": "sportime",
+"source_name": "Sportime",
+"official": false,
+"published": "2026-12-03T17:13+00:00",
+"sport": "general",
+"snippet": "Ο Βασίλης Φωτιάς πιθανότατα θα ανακαλούσε την απόφαση για το πέναλτι υπέρ του Ολυμπιακού, ακόμα κι αν δεν είχε προηγηθεί οφσάιντ του Φίλη.",
+"also": [],
+"id": "1149b85ca2d7"
+},
 {
 "title": "Ολυμπιακός: «Το ΣΕΦ ξαναγιεννιέται»!",
 "url": "https://www.novasports.gr/sport/mpasket/event/euroleague/article/15267006/olympiakos-to-sef-ksanagiennietai/",
@@ -15,6 +27,18 @@
 "id": "797525499408"
 },
 {
+"title": "Ολυμπιακός: «Το ΣΕΦ ξαναγεννιέται»!",
+"url": "https://www.novasports.gr/sport/mpasket/event/euroleague/article/15267006/olympiakos-to-sef-ksanagennietai/",
+"source": "novasports",
+"source_name": "Novasports",
+"official": false,
+"published": "2026-12-03T17:08+00:00",
+"sport": "basket",
+"snippet": "Με ένα video στους λογαριασμούς της στα social media, η ΚΑΕ Ολυμπιακός έδωσε το σύνθημα για την επιστροφή της ομάδας στο φαληρικό γήπεδο, στέλνοντας ένα…",
+"also": [],
+"id": "836df24c8fa7"
+},
+{
 "title": "Ολυμπιακός Β': Τέλος ο Ρούμπιο",
 "url": "https://www.gazzetta.gr/football/superleague-2/2592011/olympiakos-b-telos-o-roympio",
 "source": "gazzetta",
@@ -23,7 +47,22 @@
 "published": "2026-12-03T17:00+00:00",
 "sport": "football",
 "snippet": "Λύθηκε η συνεργασία του Ολυμπιακού Β' με τον κόουτς Ρούμπιο και ήδη βρίσκεται στην Αθήνα Ισπανός τεχνικός για να τον διαδεχθεί στον πάγκο του συλλόγου.",
-"also": [],
+"also": [
+{
+"source": "novasports",
+"source_name": "Novasports",
+"url": "https://www.novasports.gr/sport/podosfairo/event/super-league-2/article/15267061/olympiakos-v-telos-o-roumpio/",
+"title": "Ολυμπιακός Β’: Τέλος ο Ρούμπιο",
+"published": "2026-12-03T17:24+00:00"
+},
+{
+"source": "ertsports",
+"source_name": "ERT Sports",
+"url": "https://www.ertsports.gr/podosfairo/super-league-2/telos-o-roumpio-apo-ton-pagko-tou-olympiakou-v/",
+"title": "Τέλος ο Ρούμπιο από τον πάγκο του Ολυμπιακού Β’",
+"published": "2026-12-03T17:27+00:00"
+}
+],
 "id": "a1e8cb3d9d5b"
 },
 {
@@ -37,18 +76,6 @@
 "snippet": "",
 "also": [],
 "id": "4df99de09e54"
-},
-{
-"title": "Ολυμπιακός: “Σπίτι είναι ο Πειραιάς – Το ΣΕΦ ξαναγεννιέται” (video)",
-"url": "https://www.eurohoops.net/el/euroleague-el-2/2044277/olimpiakos-spiti-ine-o-pireas-to-sef-xanagenniete-video/",
-"source": "eurohoops",
-"source_name": "Eurohoops",
-"official": false,
-"published": "2026-12-03T16:54+00:00",
-"sport": "basket",
-"snippet": "Το πρώτο βίντεο-προαναγγελία της νέας εποχής του ΣΕΦ έδωσε στην δημοσιότητα ο Ολυμπιακός. The post Ολυμπιακός: “Σπίτι είναι ο Πειραιάς – Το ΣΕΦ ξαναγεννιέται”…",
-"also": [],
-"id": "3e13dbb2f711"
 },
 {
 "title": "«Το ΣΕΦ ξαναγεννιέται»: Το εντυπωσιακό teaser του Ολυμπιακού για το νέο γήπεδο!",
@@ -84,6 +111,13 @@
 "sport": "basket",
 "snippet": "Η ΚΑΕ Ολυμπιακός ανάρτησε βίντεο αφιερωμένο στο ΣΕΦ που ξαναγεννιέται.",
 "also": [
+{
+"source": "eurohoops",
+"source_name": "Eurohoops",
+"url": "https://www.eurohoops.net/el/euroleague-el-2/2044277/olimpiakos-spiti-ine-o-pireas-to-sef-xanagenniete-video/",
+"title": "Ολυμπιακός: “Σπίτι είναι… Το ΣΕΦ ξαναγεννιέται!” (video)",
+"published": "2026-12-03T16:54+00:00"
+},
 {
 "source": "ertsports",
 "source_name": "ERT Sports",
@@ -5005,18 +5039,6 @@
 "snippet": "Ο Ολυμπιακός πήρε αυτό που ήθελε στο «Novibet Stadium Κλεάνθης Βικελίδης» χάρις στην ποιότητα δύο πολύ σπουδαίων παικτών του. Γράφει ο Δημήτρης Τομαράς.",
 "also": [],
 "id": "129622862b6f"
-},
-{
-"title": "ΑΕΚ: Τα επόμενα παιχνίδια μετά τον ΠΑΟΚ μέχρι το τέλος του 2026 – Πότε παίζει με τον Ολυμπιακό",
-"url": "https://sportime.gr/podosfairo/aek-ta-epomena-pechnidia-meta-ton-paok-mechri-to-telos-tou-2026-pote-pezi-me-ton-olimpiako?utm_source=rss&utm_medium=feed&utm_campaign=feed_all",
-"source": "sportime",
-"source_name": "Sportime",
-"official": false,
-"published": "2026-11-29T20:34+00:00",
-"sport": "football",
-"snippet": "Το πρόγραμμα της ΑΕΚ μετά το ντέρμπι με τον ΠΑΟΚ σε Ελλάδα και Champions League και η πιθανή νέα ημερομηνία του αγώνα με τον Ολυμπιακό.",
-"also": [],
-"id": "2acf5bcd295f"
 }
 ]
 }
