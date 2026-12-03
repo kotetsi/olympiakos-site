@@ -1,7 +1,19 @@
 {
-"generated_at": "2026-12-03T20:06:54+00:00",
+"generated_at": "2026-12-03T20:22:03+00:00",
 "count": 400,
 "items": [
+{
+"title": "Γιάρεμτσουκ: Ανάρτηση με Καρρά και «Γύρισε»!",
+"url": "https://www.novasports.gr/sport/podosfairo/event/super-league-1/article/15267318/giaremtsouk-anartisi-me-karra-kai-gyrise/",
+"source": "novasports",
+"source_name": "Novasports",
+"official": false,
+"published": "2026-12-03T20:20+00:00",
+"sport": "football",
+"snippet": "Ο Ρόμαν Γιάρεμτσουκ ήταν από τους μεγάλους πρωταγωνιστές στη νίκη του Ολυμπιακού επί του Παναθηναϊκού για το Κύπελλο Ελλάδας, πετυχαίνοντας δύο γκολ! Μία ημέρα…",
+"also": [],
+"id": "be149c819841"
+},
 {
 "title": "Ολυμπιακός: Νέο «όχι» Γιώργου Μπαρτζώκα για Τάιλερ Ντόρσεϊ",
 "url": "https://sportime.gr/basket/olimpiakos-neo-ochi-giorgou-bartzoka-gia-tailer-ntorsei?utm_source=rss&utm_medium=feed&utm_campaign=feed_all",
@@ -5050,33 +5062,6 @@
 "snippet": "Η νέα νομοθετική ρύθμιση για το Καραϊσκάκη καταργεί το ποσοστό του Δημοσίου στα εισιτήρια και προβλέπει συμψηφισμό ενδεχόμενων παλαιών οφειλών.",
 "also": [],
 "id": "2d19a12822b6"
-},
-{
-"title": "Ξεκινά η προπώληση μεμονωμένων εισιτηρίων για το Παναθηναϊκός - Ολυμπιακός",
-"url": "http://www.sport-fm.gr/article/5164484",
-"source": "sport-fm",
-"source_name": "Sport FM",
-"official": false,
-"published": "2026-11-30T10:21+00:00",
-"sport": "general",
-"snippet": "Η ΚΑΕ Παναθηναϊκός ενημέρωσε για την έναρξη της προπώλησης των μεμονωμένων εισιτηρίων του ντέρμπι με τον Ολυμπιακό ενόψει της 11ης Δεκεμβρίου.",
-"also": [
-{
-"source": "sdna",
-"source_name": "SDNA",
-"url": "https://www.sdna.gr/mpasket/1491943_panathinaikos-xekina-i-propolisi-ton-eisitirion-gia-ntermpi-me-ton-olympiako",
-"title": "Παναθηναϊκός: Ξεκινά η προπώληση των εισιτηρίων για το ντέρμπι με τον Ολυμπιακό",
-"published": "2026-11-30T10:27+00:00"
-},
-{
-"source": "gazzetta",
-"source_name": "Gazzetta",
-"url": "https://www.gazzetta.gr/basketball/euroleague/2591039/panathinaikos-xekinise-i-propolisi-memonomenon-eisitirion-enopsei",
-"title": "Παναθηναϊκός: Ξεκίνησε η προπώληση μεμονωμένων εισιτηριών ενόψει Ολυμπιακού",
-"published": "2026-11-30T10:28+00:00"
-}
-],
-"id": "2c1a8f9751d8"
 }
 ]
 }
