@@ -1,7 +1,55 @@
 {
-"generated_at": "2026-12-03T19:06:10+00:00",
+"generated_at": "2026-12-03T19:21:33+00:00",
 "count": 400,
 "items": [
+{
+"title": "Ολυμπιακός: Καρφιά για Μάνο Παπαδόπουλο και τα 22.418 ευρώ",
+"url": "https://sportime.gr/olympiakos-bc/olimpiakos-karfia-gia-mano-papadopoulo-ke-ta-22418-evro?utm_source=rss&utm_medium=feed&utm_campaign=feed_all",
+"source": "sportime",
+"source_name": "Sportime",
+"official": false,
+"published": "2026-12-03T19:15+00:00",
+"sport": "general",
+"snippet": "Ο Ολυμπιακός στρέφεται κατά του Μάνου Παπαδόπουλου για την ΕΟΚ, με αιχμές για την απόκτηση της ΚΑΕ Παναθηναϊκός και το τίμημα που δόθηκε.",
+"also": [],
+"id": "062c4cd3887a"
+},
+{
+"title": "Μερσίν (Γ) - Ολυμπιακός (Γ) 73-62: «Πάλεψε» αλλά ηττήθηκε",
+"url": "https://www.gazzetta.gr/basketball/eurocup/2592039/mersin-g-olympiakos-g-73-62-palepse-alla-ittithike",
+"source": "gazzetta",
+"source_name": "Gazzetta",
+"official": false,
+"published": "2026-12-03T19:12+00:00",
+"sport": "basket",
+"snippet": "Ο Ολυμπιακός «πάλεψε» αλλά ηττήθηκε στην Τουρκία από τη Μέρσιν με 73-62.",
+"also": [],
+"id": "788a590b3bab"
+},
+{
+"title": "Εντυπωσιάζει το νέο ΣΕΦ-Πώς είναι οι μακέτες (vid)",
+"url": "https://www.metrosport.gr/entyposiazei-to-neo-sef-pos-einai-oi-maketes-vid-1335807",
+"source": "metrosport",
+"source_name": "Metrosport",
+"official": false,
+"published": "2026-12-03T19:12+00:00",
+"sport": "basket",
+"snippet": "Στην αποκάλυψη των μακετών του νέου ΣΕΦ που ετοιμάζεται προχώρησε η ΚΑΕ Ολυμπιακός το βράδυ της Πέμπτης (3/12) μέσω δημοσίευσης στα social media της ...",
+"also": [],
+"id": "2e013efff624"
+},
+{
+"title": "Ολυμπιακός: Και οι Τούρκοι για την επιστροφή του Σακίλ ΜακΚίσικ",
+"url": "https://sportime.gr/olympiakos-bc/olimpiakos-ke-i-tourki-gia-tin-epistrofi-tou-sakil-makkisik?utm_source=rss&utm_medium=feed&utm_campaign=feed_all",
+"source": "sportime",
+"source_name": "Sportime",
+"official": false,
+"published": "2026-12-03T19:06+00:00",
+"sport": "general",
+"snippet": "Ο Ολυμπιακός επιμένει για την επιστροφή του Σακίλ ΜακΚίσικ, με την υπόθεση του Αμερικανού γκαρντ να βρίσκεται πλέον στο επίκεντρο της επικαιρότητας.",
+"also": [],
+"id": "8300161217bc"
+},
 {
 "title": "Μερσίν – Ολυμπιακός 73-62: Ανώδυνη ήττα για τις «ερυθρόλευκες»",
 "url": "https://sportday.gr/basket/367468_mersin-olympiakos-73-62-anodyni-itta-gia-tis-erythrolefkes.html",
@@ -11,7 +59,22 @@
 "published": "2026-12-03T19:02+00:00",
 "sport": "basket",
 "snippet": "Την ήττα με 73-62 από την κάτοχο του τίτλου Μερσίν γνώρισε ο Ολυμπιακός στην Τουρκία, στο πλαίσιο της τελευταίας αγωνιστικής των ομίλων του EuroCup Γυναικών.",
-"also": [],
+"also": [
+{
+"source": "novasports",
+"source_name": "Novasports",
+"url": "https://www.novasports.gr/sport/mpasket/event/diethneis-eurocup-mpasket/article/15267215/mersin-olympiakos-73-62-prokrisi-para-tin-itta-gia-tis-erythroleykes/",
+"title": "Μερσίν – Ολυμπιακός 73-62: Πρόκριση παρά την ήττα για τις «ερυθρόλευκες»!",
+"published": "2026-12-03T19:07+00:00"
+},
+{
+"source": "ertsports",
+"source_name": "ERT Sports",
+"url": "https://www.ertsports.gr/omades/olympiakos/anodyni-itta-gia-ton-olympiako-apo-ti-mersin/",
+"title": "Ανώδυνη ήττα για τον Ολυμπιακό από τη Μερσίν",
+"published": "2026-12-03T19:20+00:00"
+}
+],
 "id": "7521fe47e692"
 },
 {
@@ -71,7 +134,15 @@
 "published": "2026-12-03T18:47+00:00",
 "sport": "football",
 "snippet": "Στις προπονήσεις επέστρεψαν την Πέμπτη (3/12) οι ποδοσφαιριστές του Παναθηναϊκού, μία ημέρα μετά τη βαριά ήττα με 3-0 από τον Ολυμπιακό στο «Γεώργιος…",
-"also": [],
+"also": [
+{
+"source": "sportday",
+"source_name": "Sportday",
+"url": "https://sportday.gr/podosfairo/367470_panathinaikos-vary-diastremma-o-kontouris-eksetaseis-gia-ton-ioannou.html",
+"title": "Παναθηναϊκός: Βαρύ διάστρεμμα ο Κοντούρης – Εξετάσεις για τον Ιωάννου",
+"published": "2026-12-03T19:04+00:00"
+}
+],
 "id": "ae745d32de0e"
 },
 {
@@ -5006,54 +5077,6 @@
 "snippet": "Ο Βάσκος τεχνικός θέλει να έχει στη διάθεσή του τον Έλληνα κεντρικό αμυντικό, στην αναμέτρηση των δυο ομάδων για τη LeaguePhase του Κυπέλλου Ελλάδος. Ο Ρέτσος…",
 "also": [],
 "id": "bfe8783bff35"
-},
-{
-"title": "Στο σημερινό Center Fox η ΑΕΚ που πήρε το ντέρμπι στο νήμα κόντρα στον σούπερ ΠΑΟΚ, το τσουνάμι του Παναθηναϊκού & το διπλό του Ολυμπιακού με Ζότα",
-"url": "https://www.sdna.gr/genikes-eidiseis/1491909_sto-simerino-center-fox-i-aek-poy-pire-ntermpi-sto-nima-kontra-ston-soyper",
-"source": "sdna",
-"source_name": "SDNA",
-"official": false,
-"published": "2026-11-30T07:55+00:00",
-"sport": "general",
-"snippet": "Δείτε στη σημερινή εκπομπή με τους Βασίλη Βέργη και Γιάννη Σερέτη, τον απόηχο της 12ης αγωνιστικής του πρωταθλήματος και τον οριστικό αποκλεισμό της...",
-"also": [],
-"id": "ea7854564f96"
-},
-{
-"title": "Water Polo League Ανδρών: Σταθερά στην κορυφή ο Ολυμπιακός, νίκες για Παναθηναϊκό και ΠΑΟΚ",
-"url": "https://www.sdna.gr/polo/1491685_water-polo-league-andron-stathera-stin-koryfi-o-olympiakos-nikes-gia-panathinaiko-kai",
-"source": "sdna",
-"source_name": "SDNA",
-"official": false,
-"published": "2026-11-30T07:49+00:00",
-"sport": "polo",
-"snippet": "Χωρίς αλλαγές στην κορυφή ολοκληρώθηκε η 10η αγωνιστική της Water Polo League Ανδρών, με τον Ολυμπιακό να διατηρεί το απόλυτο και τους Παναθηναϊκό,...",
-"also": [],
-"id": "5d999665e636"
-},
-{
-"title": "Ολυμπιακός: Με Φορτούνη και Ζότα δεν μπλέκεις!",
-"url": "https://www.novasports.gr/category/the-experts/article/15261361/olympiakos-me-fortouni-kai-zota-den-mplekeis/",
-"source": "novasports",
-"source_name": "Novasports",
-"official": false,
-"published": "2026-11-30T07:28+00:00",
-"sport": "general",
-"snippet": "Ο Ολυμπιακός είχε αρκετούς λόγους για να μπλέξει στη Θεσσαλονίκη κόντρα στον Άρη. Είχε αδειάσει σωματικά και πνευματικά απέναντι στη Μίλαν μόλις τρεις ημέρες…",
-"also": [],
-"id": "924dc20dd4ca"
-},
-{
-"title": "Ολυμπιακός: Όταν οι άλλοι σταματούν ο Ζότα συνεχίζει και συνεχίζει",
-"url": "https://www.gazzetta.gr/football/superleague/2590920/olympiakos-otan-oi-alloi-stamatoyn-o-zota-synehizei-kai-synehizei",
-"source": "gazzetta",
-"source_name": "Gazzetta",
-"official": false,
-"published": "2026-11-30T07:21+00:00",
-"sport": "football",
-"snippet": "Από τη γκολάρα με τον Ηρακλή στα 2 τέρματα με τον Άρη ο Πορτογάλος μεσοεπιθετικός της ομάδας του Ολυμπιακού σκοράρει εκεί που οι άλλοι χάνουν ευκαιρίες.",
-"also": [],
-"id": "1a9956118b80"
 }
 ]
 }
