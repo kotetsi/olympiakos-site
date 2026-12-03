@@ -1,7 +1,19 @@
 {
-"generated_at": "2026-12-03T12:47:10+00:00",
+"generated_at": "2026-12-03T13:02:22+00:00",
 "count": 400,
 "items": [
+{
+"title": "Ολυμπιακός: Κάποιος τα έχει εξηγήσει καλά",
+"url": "https://sportday.gr/podosfairo/367366_olympiakos-kapoios-ta-echei-eksigisei-kala.html",
+"source": "sportday",
+"source_name": "Sportday",
+"official": false,
+"published": "2026-12-03T12:59+00:00",
+"sport": "football",
+"snippet": "Κόντρα στον Παναθηναϊκό, φέτος, οι παίκτες του Ολυμπιακού ξέρουν ακριβώς μα ακριβώς τις ανάγκες της περίστασης.",
+"also": [],
+"id": "012a05d98bbd"
+},
 {
 "title": "Μετά από Καλαμάτα, Μπέο: Κι ο… Καραπαπάς για το πέναλτι του ΠΑΟΚ!",
 "url": "https://www.sdna.gr/podosfairo/1492916_meta-apo-kalamata-mpeo-ki-o-karapapas-gia-penalti-toy-paok",
@@ -169,18 +181,6 @@
 "snippet": "Ο Τάιλερ Ντόρσεϊ δεν υπολογίζεται από τον Γιώργο Μπαρτζώκα ούτε για το αυριανό ματς του Ολυμπιακού με τη Βιλερμπάν.",
 "also": [],
 "id": "1e44891c62ec"
-},
-{
-"title": "Ολυμπιακός: Κάποιος τα έχει εξηγήσει καλά",
-"url": "https://sportday.gr/podosfairo/367366_olympiakos-kapoios-ta-echei-eksigisei-kala.html",
-"source": "sportday",
-"source_name": "Sportday",
-"official": false,
-"published": "2026-12-03T10:32+00:00",
-"sport": "football",
-"snippet": "Κόντρα στον Παναθηναϊκό, φέτος, οι παίκτες του Ολυμπιακού ξέρουν ακριβώς μα ακριβώς τις ανάγκες της περίστασης.",
-"also": [],
-"id": "012a05d98bbd"
 },
 {
 "title": "Πως έφτασε ο Ολυμπιακός στον θρίαμβο, με καλεσμένο Κ. Κωνσταντινίδη | Gazzetta Magazino by Elabet",
