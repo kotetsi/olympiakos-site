@@ -1,7 +1,31 @@
 {
-"generated_at": "2026-12-03T16:34:35+00:00",
+"generated_at": "2026-12-03T16:49:45+00:00",
 "count": 400,
 "items": [
+{
+"title": "Πολύ οφ σάιντ ο Γιάρεμτσουκ με αυτό που έκανε στον Ολυμπιακό",
+"url": "https://www.sdna.gr/podosfairo/1492992_poly-saint-o-giaremtsoyk-me-ayto-poy-ekane-ston-olympiako",
+"source": "sdna",
+"source_name": "SDNA",
+"official": false,
+"published": "2026-12-03T16:44+00:00",
+"sport": "football",
+"snippet": "Ο Ρόμαν Γιάρεμτσουκ είναι πικραμένος και αισθάνεται ξανά αδικημένος. Ωστόσο τα δεδομένα πλέον έχουν αλλάξει και όσα έκανε ήταν αχαρακτήριστα μετά το...",
+"also": [],
+"id": "a40f8767d6b3"
+},
+{
+"title": "ΚΑΕ Ολυμπιακός: «Σπίτι είναι ο Ολυμπιακός, το ΣΕΦ ξαναγεννιέται!»",
+"url": "https://www.gazzetta.gr/basketball/euroleague/2592008/kae-olympiakos-spiti-einai-o-olympiakos-sef-xanagennietai",
+"source": "gazzetta",
+"source_name": "Gazzetta",
+"official": false,
+"published": "2026-12-03T16:38+00:00",
+"sport": "basket",
+"snippet": "Η ΚΑΕ Ολυμπιακός ανάρτησε βίντεο αφιερωμένο στο ΣΕΦ που ξαναγεννιέται.",
+"also": [],
+"id": "00d4ef26b8af"
+},
 {
 "title": "Ολυμπιακός για Μ. Παπαδόπουλο: «Χαιρετίζουμε την υποψηφιότητα εκείνου που απέκτησε την ΚΑΕ Παναθηναϊκός με 22.418.70 ευρώ»",
 "url": "https://www.ertsports.gr/mpasket/olympiakos-gia-m-papadopoulo-xairetizoume-tin-ypopsifiotita-ekeinou-pou-apektise-tin-kae-panathinaikos-me-22-418-70-eyro/",
@@ -4985,30 +5009,6 @@
 "snippet": "Η συνέντευξη Τύπου του Ιμανόλ Αλγουαθίλ, μετά τη νίκη επί του Άρη.",
 "also": [],
 "id": "5966b1d3f8c8"
-},
-{
-"title": "Ολυμπιακός: Ο Ιμανόλ Αλγουαθίλ πρέπει να τραβήξει το αυτί του Αρμάντο Γκονσάλες και γρήγορα",
-"url": "https://sportime.gr/podosfairo/olimpiakos-o-imanol-algouathil-prepi-na-travixi-to-afti-tou-armanto-gkonsales-ke-grigora?utm_source=rss&utm_medium=feed&utm_campaign=feed_all",
-"source": "sportime",
-"source_name": "Sportime",
-"official": false,
-"published": "2026-11-29T19:59+00:00",
-"sport": "football",
-"snippet": "Ο Αρμάντο Γκονσάλες ψάχνει συνεχώς το γκολ αλλά αγνοεί συμπαίκτες σε καλύτερη θέση. Τι πρέπει να διορθώσει ο Ιμανόλ Αλγουαθίλ στον νεαρό επιθετικό του.",
-"also": [],
-"id": "82bb0c572c8f"
-},
-{
-"title": "Το σόου του Ζότα Σίλβα και όλα τα στιγμιότυπα από τη νίκη του Ολυμπιακού στην έδρα του Άρη",
-"url": "http://www.sport-fm.gr/article/5164356",
-"source": "sport-fm",
-"source_name": "Sport FM",
-"official": false,
-"published": "2026-11-29T19:56+00:00",
-"sport": "general",
-"snippet": "Δείτε τα highlights από τη νίκη του Ολυμπιακού στην έδρα του Άρη.",
-"also": [],
-"id": "8b1547f0a2a0"
 }
 ]
 }
