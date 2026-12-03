@@ -1,7 +1,31 @@
 {
-"generated_at": "2026-12-03T09:15:15+00:00",
+"generated_at": "2026-12-03T09:30:23+00:00",
 "count": 400,
 "items": [
+{
+"title": "Ολυμπιακός: Ο Γιάρεμτσουκ αφηνιάζει όταν βλέπει Παναθηναϊκό",
+"url": "https://sportday.gr/podosfairo/367306_olympiakos-o-giaremtsouk-afiniazei-otan-vlepei-panathinaiko.html",
+"source": "sportday",
+"source_name": "Sportday",
+"official": false,
+"published": "2026-12-03T09:28+00:00",
+"sport": "football",
+"snippet": "Ο μεγάλος πρωταγωνιστής του χθεσινού ντέρμπι, Ρόμαν Γιάρεμτσουκ, «πυροβολεί» τον Παναθηναϊκό ξανά και ξανά!",
+"also": [],
+"id": "037edc289a5d"
+},
+{
+"title": "Ολυμπιακός : Ο Μπαρτζώκας ψάχνει γκαρντ, αλλά ο παίκτης που κινδυνεύει να χάσει τη θέση του στην Ελλάδα δεν είναι γκαρντ.",
+"url": "https://sportime.gr/olimpiakos/olimpiakos-o-bartzokas-psachni-gkarnt-alla-o-pektis-pou-kindinevi-na-chasi-ti-thesi-tou-stin-ellada-den-ine-gkarnt?utm_source=rss&utm_medium=feed&utm_campaign=feed_all",
+"source": "sportime",
+"source_name": "Sportime",
+"official": false,
+"published": "2026-12-03T09:13+00:00",
+"sport": "general",
+"snippet": "Ο Ταϊρίκ Τζόουνς πρωταγωνιστεί στην Ευρώπη, αλλά η αναζήτηση νέου ξένου γκαρντ στον Ολυμπιακό απειλεί τη θέση του στο ελληνικό πρωτάθλημα.",
+"also": [],
+"id": "e2e7c575852d"
+},
 {
 "title": "Σταματέλος: «Εμφάνιση-δήλωση του Ολυμπιακού, ο Αλγουαθίλ ξεπερνά και τα προβλήματα»",
 "url": "http://www.sport-fm.gr/article/5165135",
@@ -4978,52 +5002,6 @@
 "snippet": "Ο Παναγιώτης Ρέτσος ένιωσε ενοχλήσεις στην προθέρμανση πριν από το Άρης – Ολυμπιακός και έμεινε εκτός ενδεκάδας. Ο Ζινεντίν Σμαΐλοβιτς πήρε τη θέση του.",
 "also": [],
 "id": "090a0e2daee7"
-},
-{
-"title": "Live: Άρης - Ολυμπιακός",
-"url": "https://www.sdna.gr/podosfairo/1489815_live-aris-olympiakos",
-"source": "sdna",
-"source_name": "SDNA",
-"official": false,
-"published": "2026-11-29T16:40+00:00",
-"sport": "football",
-"snippet": "Ήταν μέχρι να... πάρει μπροστά: ο Λιβάι Γκαρσία σκόραρε και κόντρα στον Ατρόμητο, βρίσκοντας έτσι δίχτυα για δεύτερη συνεχόμενη αγωνιστική.",
-"also": [
-{
-"source": "ertsports",
-"source_name": "ERT Sports",
-"url": "https://www.ertsports.gr/super-league/live-aris-olympiakos-0-0-audio/",
-"title": "Live: Άρης – Ολυμπιακός 0-0 (audio)",
-"published": "2026-11-29T16:55+00:00"
-},
-{
-"source": "ertsports",
-"source_name": "ERT Sports",
-"url": "https://www.ertsports.gr/super-league/live-aris-olympiakos-0-1-audio/",
-"title": "Live: Άρης – Ολυμπιακός 0-1 (audio)",
-"published": "2026-11-29T16:55+00:00"
-},
-{
-"source": "ertsports",
-"source_name": "ERT Sports",
-"url": "https://www.ertsports.gr/super-league/live-aris-olympiakos-0-2-audio/",
-"title": "Live: Άρης – Ολυμπιακός 0-2 (audio)",
-"published": "2026-11-29T16:55+00:00"
-}
-],
-"id": "eb0471fe2907"
-},
-{
-"title": "Άρης: Η 11αδα απέναντι στον Ολυμπιακό και το 4-4-2",
-"url": "https://www.gazzetta.gr/football/superleague/2590844/aris-i-11ada-apenanti-ston-olympiako-kai-4-4-2",
-"source": "gazzetta",
-"source_name": "Gazzetta",
-"official": false,
-"published": "2026-11-29T16:28+00:00",
-"sport": "football",
-"snippet": "Ο Άρης θα παραταχθεί, απέναντι στον Ολυμπιακό, με το σχήμα που χρησιμοποιεί ο Μιχάλης Γρηγορίου στους τελευταίους δύο μήνες, με δίδυμο στην επίθεση του…",
-"also": [],
-"id": "27de81b170f1"
 }
 ]
 }
