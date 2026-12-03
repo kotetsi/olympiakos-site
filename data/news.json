@@ -1,7 +1,19 @@
 {
-"generated_at": "2026-12-03T18:05:39+00:00",
+"generated_at": "2026-12-03T18:20:46+00:00",
 "count": 400,
 "items": [
+{
+"title": "Ολυμπιακός: Οι πρώτες εικόνες από το νέο ΣΕΦ",
+"url": "https://sportday.gr/basket/367458_olympiakos-oi-protes-eikones-apo-to-neo-sef.html",
+"source": "sportday",
+"source_name": "Sportday",
+"official": false,
+"published": "2026-12-03T18:07+00:00",
+"sport": "basket",
+"snippet": "Ο Ολυμπιακός ενημέρωσε τον κόσμο των «ερυθρολεύκων», για το πως θα μοιάζει το νέο ΣΕΦ. Δείτε τις εν λόγο εικόνες.",
+"also": [],
+"id": "e5dbc3b68816"
+},
 {
 "title": "Ολυμπιακός Β’: Νέος προπονητής ο Παγιαρές",
 "url": "https://sportday.gr/podosfairo/367454_olympiakos-v-neos-proponitis-o-pagiares.html",
@@ -5050,18 +5062,6 @@
 "snippet": "Το Football Meets Data έβγαλε τις πιθανότητες για την κατάκτηση του πρωταθλήματος και ο Παναθηναϊκός είναι αυτή τη στιγμή το απόλυτο φαβορί.",
 "also": [],
 "id": "52483d017c4b"
-},
-{
-"title": "Δεν χαρίστηκε σε Μάριους ο Αλγουαθίλ - Δίδυμο Τσιμίκας-Αθανασίου στον Ολυμπιακό",
-"url": "https://www.sdna.gr/podosfairo/1491785_den-haristike-se-marioys-o-algoyathil-didymo-tsimikas-athanasioy-ston-olympiako",
-"source": "sdna",
-"source_name": "SDNA",
-"official": false,
-"published": "2026-11-29T21:47+00:00",
-"sport": "football",
-"snippet": "Πώς ο Ολυμπιακός πέρασε από τον Άρη, η θέση που ταιριάζει στον Ζότα Σίλβα, η ωριμότητα του Κώστα Φορτούνη και το μήνυμα σε Γιάρεμτσουκ.",
-"also": [],
-"id": "a684a3a419b4"
 }
 ]
 }
