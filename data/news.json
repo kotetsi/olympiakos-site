@@ -1,7 +1,31 @@
 {
-"generated_at": "2026-12-03T13:32:36+00:00",
+"generated_at": "2026-12-03T13:47:43+00:00",
 "count": 400,
 "items": [
+{
+"title": "Μια γροθιά το μπλοκ: Ολυμπιακός, Καλαμάτα, Βόλος «βαράνε» αλύπητα όποιον δεν τους κάνει τα κέφια",
+"url": "https://www.sdna.gr/podosfairo/1492904_mia-grothia-mplok-olympiakos-kalamata-bolos-barane-alypita-opoion-den-toys-kanei",
+"source": "sdna",
+"source_name": "SDNA",
+"official": false,
+"published": "2026-12-03T13:38+00:00",
+"sport": "football",
+"snippet": "Η Καλαμάτα βγήκε με ανακοίνωση-κατηγορητήριο. Ο Ντάουλας «ανακάλυψε» πέναλτι, ο VAR «κοιμόταν», ο Λανουά πρέπει να απολογηθεί δημόσια και ο...",
+"also": [],
+"id": "d0c6f8547f9e"
+},
+{
+"title": "Κινιόνες: «Σάρωσε» στη G-League και αναδείχθηκε παίκτης του μήνα – Στο στόχαστρο του Ολυμπιακού!",
+"url": "https://sportday.gr/basket/367386_kiniones-sarose-sti-g-league-kai-anadeichthike-paiktis-tou-mina-sto-stochastro-tou-olympiakou.html",
+"source": "sportday",
+"source_name": "Sportday",
+"official": false,
+"published": "2026-12-03T13:28+00:00",
+"sport": "basket",
+"snippet": "Συνεχίζει να εντυπωσιάζει με τις εμφανίσεις του στη G-League ο Λέστερ Κινιόνες, ο οποίος εξαργύρωσε το εξαιρετικό του ξεκίνημα στη σεζόν με μία σημαντική…",
+"also": [],
+"id": "7e653c7c3fc7"
+},
 {
 "title": "Ολυμπιακός: Συνεχίζει το ίδιο τροπάρι ο Ντόρσεϊ!",
 "url": "https://sportime.gr/basket/olimpiakos-sinechizi-to-idio-tropari-o-ntorsei?utm_source=rss&utm_medium=feed&utm_campaign=feed_all",
@@ -4978,30 +5002,6 @@
 "snippet": "Ο Ολυμπιακός με μεγάλο πρωταγωνιστή τον Ζότα Σίλβα, ο οποίος πέτυχε και τα δύο γκολ της ομάδας του επικράτησε του Άρη με 2-0 στο «Κλεάνθης Βικελίδης»...",
 "also": [],
 "id": "ae173554ddf5"
-},
-{
-"title": "Superleague, βαθμολογία: Ο Ολυμπιακός ξαναπήγε στο -4 τη διαφορά από τον Παναθηναϊκό",
-"url": "https://www.gazzetta.gr/football/superleague/2590889/superleague-bathmologia-o-olympiakos-xanapige-sto-4-ti-diafora-apo-ton",
-"source": "gazzetta",
-"source_name": "Gazzetta",
-"official": false,
-"published": "2026-11-29T19:02+00:00",
-"sport": "football",
-"snippet": "Ο Ολυμπιακός πέρασε νικηφόρα από το «Νοvibet Stadium Κλέανθης Βικελίδης» κι επανέφερε στο -4 τη διαφορά του από τον πρωτοπόρο Παναθηναϊκό.",
-"also": [],
-"id": "25ee205a60ba"
-},
-{
-"title": "Άρης-Ολυμπιακός 0-2: Τρίποντο… «Ζοτικής» σημασίας με όργια του Σίλβα και σούπερ Φορτούνη",
-"url": "https://sportday.gr/podosfairo/366934_aris-olympiakos-0-2-triponto-zotikis-simasias-me-orgia-tou-silva-kai-souper-fortouni.html",
-"source": "sportday",
-"source_name": "Sportday",
-"official": false,
-"published": "2026-11-29T19:02+00:00",
-"sport": "football",
-"snippet": "Με δύο γκολ του ασταμάτητου Ζότα Σίλβα, ο Ολυμπιακός πήρε δύσκολη νίκη στο «Βικελίδης» επί του Άρη!",
-"also": [],
-"id": "32676c03a9de"
 }
 ]
 }
