@@ -1,14 +1,26 @@
 {
-"generated_at": "2026-12-03T15:03:34+00:00",
+"generated_at": "2026-12-03T15:18:40+00:00",
 "count": 400,
 "items": [
+{
+"title": "Ολυμπιακός: Τα πολλαπλά κέρδη μιας μεγάλης νίκης",
+"url": "https://www.sdna.gr/podosfairo/1492966_olympiakos-ta-pollapla-kerdi-mias-megalis-nikis",
+"source": "sdna",
+"source_name": "SDNA",
+"official": false,
+"published": "2026-12-03T15:03+00:00",
+"sport": "football",
+"snippet": "Η επικράτηση με 3-0 επί του Παναθηναϊκού προσέφερε στον Ολυμπιακό σημαντικά αγωνιστικά και ψυχολογικά οφέλη, αλλά και πολύτιμες λύσεις στον Ιμανόλ...",
+"also": [],
+"id": "2b7450bb9085"
+},
 {
 "title": "Ο Καραπαπάς και η «κοινή ανακοίνωση με Μπαρτζώκα!»",
 "url": "https://www.novasports.gr/sport/mpasket/event/euroleague/article/15266760/o-karapapas-kai-i-koini-anakoinosi-me-mpartzoka/",
 "source": "novasports",
 "source_name": "Novasports",
 "official": false,
-"published": "2026-12-03T14:55+00:00",
+"published": "2026-12-03T14:58+00:00",
 "sport": "basket",
 "snippet": "Ο αντιπρόεδρος της ΠΑΕ Ολυμπιακός, Κώστας Καραπαπάς, τοποθετήθηκε σχετικά με την καταγγελία που κατέθεσε σε βάρος του ο Παναθηναϊκός, μιλώντας στο ραδιόφωνο…",
 "also": [],
@@ -4983,18 +4995,6 @@
 "snippet": "Ο Ζότα Σίλβα ευχαρίστησε τον Ιμανόλ Αλγουαθίλ που έμεινε στον Ολυμπιακό παρά την απώλεια του πατέρα του. Το κίνητρο πίσω από το 2-0 με Άρη!",
 "also": [],
 "id": "9a98cd696c09"
-},
-{
-"title": "Μπάμπης Χριστόγλου: Ο Ολυμπιακός άργησε να πάρει μπροστά, αλλά η δουλειά έγινε",
-"url": "https://sportday.gr/video/366961_mpampis-christoglou-o-olympiakos-argise-na-parei-mprosta-alla-i-douleia-egine.html",
-"source": "sportday",
-"source_name": "Sportday",
-"official": false,
-"published": "2026-11-29T19:25+00:00",
-"sport": "football",
-"snippet": "",
-"also": [],
-"id": "80d52e091eb1"
 }
 ]
 }
