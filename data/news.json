@@ -1,7 +1,19 @@
 {
-"generated_at": "2026-12-03T12:01:47+00:00",
+"generated_at": "2026-12-03T12:16:55+00:00",
 "count": 400,
 "items": [
+{
+"title": "Παναθηναϊκός: Κοτσόλης και Νίστρουπ κατσάδιασαν τους παίκτες στα αποδυτήρια του «Γ. Καραϊσκάκης»",
+"url": "https://www.gazzetta.gr/football/kypello-elladas/2591927/panathinaikos-kotsolis-kai-nistroyp-katsadiasan-toys-paiktes-sta",
+"source": "gazzetta",
+"source_name": "Gazzetta",
+"official": false,
+"published": "2026-12-03T12:11+00:00",
+"sport": "football",
+"snippet": "Τόσο ο Στέφανος Κοτσόλης όσο και ο Τζέικομπ Νίστρουπ τα... έψαλλαν στους ποδοσφαιριστές του Παναθηναϊκού στα αποδυτήρια, μετά την ήττα από τον Ολυμπιακό με 3-0.",
+"also": [],
+"id": "d5321a408528"
+},
 {
 "title": "Νικολακόπουλος: «Η αναβολή του Ολυμπιακός-ΑΕΚ είχε στόχο και τον Παναθηναϊκό…»",
 "url": "http://www.sport-fm.gr/article/5165160",
@@ -4990,18 +5002,6 @@
 "snippet": "Με μεγάλο πρωταγωνιστή τον Ζότα Σίλβα, που σκόραρε δύο γκολ, ο Ολυμπιακός πέρασε από την έδρα του Άρη με 2-0 για τη 12η αγωνιστική της Stoiximan Super League…",
 "also": [],
 "id": "9f99c1025e28"
-},
-{
-"title": "Άρης - Ολυμπιακός 0-2: Ο Ζότα Σίλβα καθάρισε στο Βικελίδης",
-"url": "https://sportime.gr/podosfairo/aris-olimpiakos-0-2-o-zota-silva-katharise-sto-vikelidis?utm_source=rss&utm_medium=feed&utm_campaign=feed_all",
-"source": "sportime",
-"source_name": "Sportime",
-"official": false,
-"published": "2026-11-29T19:01+00:00",
-"sport": "football",
-"snippet": "Ο Ζότα Σίλβα πέτυχε δύο γκολ απέναντι στον Άρη και έφερε τον Ολυμπιακό στο 0-2. Οι φάσεις, οι αλλαγές του Αλγουαθίλ και οι μεγάλες ευκαιρίες.",
-"also": [],
-"id": "70750a25fdf8"
 }
 ]
 }
