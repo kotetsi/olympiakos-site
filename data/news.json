@@ -1,7 +1,19 @@
 {
-"generated_at": "2026-12-03T13:17:27+00:00",
+"generated_at": "2026-12-03T13:32:36+00:00",
 "count": 400,
 "items": [
+{
+"title": "Ολυμπιακός: Συνεχίζει το ίδιο τροπάρι ο Ντόρσεϊ!",
+"url": "https://sportime.gr/basket/olimpiakos-sinechizi-to-idio-tropari-o-ntorsei?utm_source=rss&utm_medium=feed&utm_campaign=feed_all",
+"source": "sportime",
+"source_name": "Sportime",
+"official": false,
+"published": "2026-12-03T13:24+00:00",
+"sport": "basket",
+"snippet": "Ο Τάιλερ Ντόρσεϊ δεν έχει αλλάξει στάση στις προπονήσεις του Ολυμπιακού μετά την επιστροφή του από την Εθνική Ελλάδας, έχοντας στο μυαλό του τον ΠΑΟΚ.",
+"also": [],
+"id": "95e2e2fca2ba"
+},
 {
 "title": "Ολυμπιακός: Το κάλεσμα του Φουρνιέ στον κόσμο ενόψει Βιλερμπάν",
 "url": "https://www.gazzetta.gr/basketball/euroleague/2591942/olympiakos-kalesma-toy-foyrnie-ston-kosmo-enopsei-bilermpan",
@@ -219,7 +231,7 @@
 "id": "7e40294bbd2b"
 },
 {
-"title": "Νικολακόπουλος: «Θα μπορούσε να είναι 3-0 στο ημίχρονο, ο Ολυμπιακός σταμάτησε» | Galacticos by Elabet",
+"title": "Ισοπεδωτικός Ολυμπιακός, απογοητευτικός Παναθηναϊκός και τωρα... πρωτάθλημα | Galacticos by Elabet",
 "url": "https://www.gazzetta.gr/football/kypello-elladas/2591900/isopedotikos-olympiakos-apogoiteytikos-panathinaikos-kai-tora",
 "source": "gazzetta",
 "source_name": "Gazzetta",
@@ -4990,18 +5002,6 @@
 "snippet": "Με δύο γκολ του ασταμάτητου Ζότα Σίλβα, ο Ολυμπιακός πήρε δύσκολη νίκη στο «Βικελίδης» επί του Άρη!",
 "also": [],
 "id": "32676c03a9de"
-},
-{
-"title": "Μίδας Ζότα και διπλό χαρακτήρα για τον Ολυμπιακό στη Θεσσαλονίκη!",
-"url": "http://www.sport-fm.gr/article/5164305",
-"source": "sport-fm",
-"source_name": "Sport FM",
-"official": false,
-"published": "2026-11-29T19:02+00:00",
-"sport": "general",
-"snippet": "Ο Zότα Σίλβατο πήρε επάνω του αφού με δυο δικά του τέρματα, ο Ολυμπιακό πέρασε από την έδρα του Άρη με σκορ 2-0 και συνεχίζει το κυνήγι της κορυφής!",
-"also": [],
-"id": "32682180537c"
 }
 ]
 }
