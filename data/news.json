@@ -1,7 +1,31 @@
 {
-"generated_at": "2026-12-03T15:18:40+00:00",
+"generated_at": "2026-12-03T15:33:57+00:00",
 "count": 400,
 "items": [
+{
+"title": "Ολυμπιακός: Ο Γιώργος Μπαρτζώκας και οι «ερυθρόλευκη» ΚΑΕ αθωώθηκαν από τον ΕΣΑΚΕ για τις καταγγελίες της ΚΑΕ Παναθηναϊκός AKTOR",
+"url": "https://sportday.gr/basket/367417_olympiakos-o-giorgos-mpartzokas-kai-oi-erythrolefki-kae-athoothikan-apo-ton-esake-gia-tis-katangelies-tis-kae-panathinaikos-aktor.html",
+"source": "sportday",
+"source_name": "Sportday",
+"official": false,
+"published": "2026-12-03T15:29+00:00",
+"sport": "basket",
+"snippet": "Η ΚΑΕ Ολυμπιακός και ο Γιώργος Μπαρτζώκας κρίθηκαν αθώοι από τον Αθλητικό Δικαστή του ΕΣΑΚΕ, για τις καταγγελίες από την ΚΑΕ Παναθηναϊκός AKTOR.",
+"also": [],
+"id": "03f7fb1ad33d"
+},
+{
+"title": "Ολυμπιακός: «Ζήτησαν χρόνο οι Κινιόνες και Αγκμπάτζι»",
+"url": "https://www.novasports.gr/sport/mpasket/event/euroleague/article/15266891/olympiakos-zitisan-xrono-oi-kiniones-kai-agkmpatzi/",
+"source": "novasports",
+"source_name": "Novasports",
+"official": false,
+"published": "2026-12-03T15:23+00:00",
+"sport": "basket",
+"snippet": "Ο Ολυμπιακός βρίσκεται στην αγορά για την ενίσχυσή του στις θέσεις των γκαρντ, με τους Λέστερ Κινιόνες και Οτσάι Αγκμπάτζι να είναι τα τελευταία ονόματα που…",
+"also": [],
+"id": "fe584992a04a"
+},
 {
 "title": "Ολυμπιακός: Τα πολλαπλά κέρδη μιας μεγάλης νίκης",
 "url": "https://www.sdna.gr/podosfairo/1492966_olympiakos-ta-pollapla-kerdi-mias-megalis-nikis",
@@ -4971,30 +4995,6 @@
 "snippet": "Ο Ιμανόλ Αλγουαθίλ συγκίνησε μιλώντας για τις δύσκολες μέρες που περνά μετά τον θάνατο του πατέρα του.",
 "also": [],
 "id": "7c0fe8843622"
-},
-{
-"title": "Άρης - Ολυμπιακός: Ο Ζότα έκανε το 2-0 σε ασίστ του Φορτούνη",
-"url": "https://www.gazzetta.gr/football/superleague/2590899/aris-olympiakos-o-zota-ekane-2-0-se-asist-toy-fortoyni",
-"source": "gazzetta",
-"source_name": "Gazzetta",
-"official": false,
-"published": "2026-11-29T19:31+00:00",
-"sport": "football",
-"snippet": "Το 2-0 του Ζότα Σίλβα στη νίκη του Ολυμπιακού.",
-"also": [],
-"id": "f8972303bde7"
-},
-{
-"title": "Ολυμπιακός: Ο Ζότα Σίλβα αποκάλυψε το κίνητρο της νίκης και είναι πολύ ανθρώπινο",
-"url": "https://sportime.gr/podosfairo/olimpiakos-o-zota-silva-apokalipse-to-kinitro-tis-nikis-ke-ine-poli-anthropino?utm_source=rss&utm_medium=feed&utm_campaign=feed_all",
-"source": "sportime",
-"source_name": "Sportime",
-"official": false,
-"published": "2026-11-29T19:29+00:00",
-"sport": "football",
-"snippet": "Ο Ζότα Σίλβα ευχαρίστησε τον Ιμανόλ Αλγουαθίλ που έμεινε στον Ολυμπιακό παρά την απώλεια του πατέρα του. Το κίνητρο πίσω από το 2-0 με Άρη!",
-"also": [],
-"id": "9a98cd696c09"
 }
 ]
 }
