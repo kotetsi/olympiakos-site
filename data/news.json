@@ -1,9 +1,9 @@
 {
-"generated_at": "2026-12-03T22:23:09+00:00",
+"generated_at": "2026-12-03T22:38:21+00:00",
 "count": 400,
 "items": [
 {
-"title": "Βαθμολογία Ευρωλίγκα: Στις νίκες του Ολυμπιακού η Βαλένθια με παιχνίδι περισσότερο, περιμένει και Παναθηναϊκό",
+"title": "Βαθμολογία Ευρωλίγκα: Στις νίκες του Ολυμπιακού η Βαλένθια με παιχνίδι περισσότερο, περιμένει & Παναθηναϊκό",
 "url": "https://www.eurohoops.net/el/euroleague-el-2/2044448/vathmologia-evroligka-stis-nikes-tou-olimpiakou-i-valenthia-me-pechnidi-perissotero-perimeni-ke-panathinaiko/",
 "source": "eurohoops",
 "source_name": "Eurohoops",
@@ -13,6 +13,18 @@
 "snippet": "Στις περισσότερες νίκες κι η Βαλένθια στην Ευρωλίγκα, αλλά με ένα παιχνίδι περισσότερο. The post Βαθμολογία Ευρωλίγκα: Στις νίκες του Ολυμπιακού η Βαλένθια με…",
 "also": [],
 "id": "bb2725afb77a"
+},
+{
+"title": "Υψηλή τηλεθέαση το ντέρμπι Ολυμπιακός – Παναθηναϊκός",
+"url": "https://www.metrosport.gr/ypsili-tiletheasi-to-ntermpi-olympiakos-panathinaikos-1335744",
+"source": "metrosport",
+"source_name": "Metrosport",
+"official": false,
+"published": "2026-12-03T22:20+00:00",
+"sport": "general",
+"snippet": "Ιδιαίτερα υψηλές επιδόσεις στους πίνακες τηλεθέασης σημείωσε η χθεσινή αναμέτρηση του Ολυμπιακού με τον Παναθηναϊκό για το Superbet Κύπελλο Ελλάδος, ...",
+"also": [],
+"id": "fd9cdbd36ffb"
 },
 {
 "title": "Βαθμολογία EuroLeague: Έτσι διαμορφώθηκε πριν τα παιχνίδια Παναθηναϊκού και Ολυμπιακού",
@@ -131,7 +143,15 @@
 "published": "2026-12-03T20:34+00:00",
 "sport": "football",
 "snippet": "Σε εξαιρετική κατάσταση βρίσκεται η Τσέλιε, μία εβδομάδα πριν από την αναμέτρηση με τον Ολυμπιακό για την 6η αγωνιστική της League Phase του Europa League…",
-"also": [],
+"also": [
+{
+"source": "sdna",
+"source_name": "SDNA",
+"url": "https://www.sdna.gr/podosfairo/1493048_pentara-tis-tselie-mia-ebdomada-prin-ton-olympiako",
+"title": "«Πεντάρα» της Τσέλιε μία εβδομάδα πριν τον Ολυμπιακό",
+"published": "2026-12-03T22:35+00:00"
+}
+],
 "id": "836a9b051b02"
 },
 {
@@ -5050,18 +5070,6 @@
 "snippet": "Ο Υβ Τριαντάφυλλος θυμάται τα χρόνια στον Ολυμπιακό, το γκολ στον Γκόρντον Μπανκς, τη Σεντ Ετιέν και την Καλλιθέα, σε μια ξεχωριστή συνέντευξη στον Ωρίωνα…",
 "also": [],
 "id": "3587b4c80337"
-},
-{
-"title": "Παναθηναϊκός: Πρώτη προπόνηση για το ματς με τον Ολυμπιακό",
-"url": "https://www.ertsports.gr/podosfairo/kypello-podosfairo/panathinaikos-proti-proponisi-gia-to-mats-me-ton-olympiako/",
-"source": "ertsports",
-"source_name": "ERT Sports",
-"official": false,
-"published": "2026-11-30T11:19+00:00",
-"sport": "football",
-"snippet": "Με προπόνηση σε δύο γκρουπ ξεκίνησε η προετοιμασία του Παναθηναϊκού στο «Γεώργιος Καλαφάτης», για το ντέρμπι του Κυπέλλου κόντρα στον Ολυμπιακό (02/12, 19:00…",
-"also": [],
-"id": "8b7f5855dc0f"
 }
 ]
 }
