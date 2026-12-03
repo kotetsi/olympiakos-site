@@ -1,5 +1,5 @@
 {
-"generated_at": "2026-12-03T07:59:27+00:00",
+"generated_at": "2026-12-03T08:14:44+00:00",
 "count": 400,
 "items": [
 {
@@ -13,6 +13,18 @@
 "snippet": "Δείτε στη σημερινή εκπομπή με τους Βασίλη Βέργη και Γιάννη Σερέτη, τα απόνερα της βαριάς ήττας του Παναθηναϊκού από τον Ολυμπιακό και το πανόραμα του...",
 "also": [],
 "id": "ac415c4b1c79"
+},
+{
+"title": "Ντόρσεϊ : Στη Λευκάδα η καλύτερη ευκαιρία να επιστρέψει στον Ολυμπιακό",
+"url": "https://sportime.gr/olimpiakos/ntorsei-sti-lefkada-i-kaliteri-efkeria-na-epistrepsi-ston-olimpiako?utm_source=rss&utm_medium=feed&utm_campaign=feed_all",
+"source": "sportime",
+"source_name": "Sportime",
+"official": false,
+"published": "2026-12-03T07:54+00:00",
+"sport": "general",
+"snippet": "Η αναμέτρηση του Ολυμπιακού στη Λευκάδα προσφέρει στον Μπαρτζώκα την ευκαιρία να επανεντάξει τον Ντόρσεϊ πριν από τα παιχνίδια με Παναθηναϊκό και ΠΑΟΚ.",
+"also": [],
+"id": "7989f4f0da40"
 },
 {
 "title": "FMD: Ο «υπερυπολογιστής» βγάζει φαβορί τον Ολυμπιακό, σε... μάχη με την ΑΕΚ για την κούπα",
@@ -5012,18 +5024,6 @@
 "snippet": "Ο Ολυμπιακός παρατάσσεται απέναντι στον Άρη με σύστημα 4-2-3-1, με τον Ιμανόλ Αλγκουαθίλ να αλλάζει το 3-4-3 με το οποίο αγωνίστηκε απέναντι στη Μίλαν. Στην…",
 "also": [],
 "id": "ae8e6dec3443"
-},
-{
-"title": "Ολυμπιακός: Η ενδεκάδα του Ιμανόλ Αλγουαθίλ με τον Άρη",
-"url": "https://sportime.gr/podosfairo/olimpiakos-i-endekada-tou-imanol-algouathil-me-ton-ari?utm_source=rss&utm_medium=feed&utm_campaign=feed_all",
-"source": "sportime",
-"source_name": "Sportime",
-"official": false,
-"published": "2026-11-29T16:11+00:00",
-"sport": "football",
-"snippet": "Ο Ολυμπιακός αντιμετωπίζει τον Άρη στο Κλεάνθης Βικελίδης. Η αρχική ενδεκάδα που επέλεξε ο Ιμανόλ Αλγουαθίλ για τη 12η αγωνιστική της Super League.",
-"also": [],
-"id": "abe5c0e18e32"
 }
 ]
 }
