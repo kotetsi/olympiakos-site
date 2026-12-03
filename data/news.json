@@ -1,7 +1,55 @@
 {
-"generated_at": "2026-12-03T14:02:52+00:00",
+"generated_at": "2026-12-03T14:18:02+00:00",
 "count": 400,
 "items": [
+{
+"title": "Ολυμπιακός: Ιστορικό ρεκόρ στα ντέρμπι αιωνίων",
+"url": "https://www.sdna.gr/podosfairo/1492940_olympiakos-istoriko-rekor-sta-ntermpi-aionion",
+"source": "sdna",
+"source_name": "SDNA",
+"official": false,
+"published": "2026-12-03T14:16+00:00",
+"sport": "football",
+"snippet": "Ο Ολυμπιακός με τη νίκη του με 3-0 στο Κύπελλο Ελλάδας έφτασε για πρώτη φορά τις τέσσερις νίκες επί του Παναθηναϊκού μέσα στο ίδιο ημερολογιακό έτος.",
+"also": [],
+"id": "ea5e731bc1a8"
+},
+{
+"title": "Ολυμπιακός & Μπαρτζώκας: Απαλλαγή από ΕΣΑΚΕ για τις καταγγελίες Παναθηναϊκού",
+"url": "https://www.eurohoops.net/el/heba-el/2044190/olimpiakos-bartzokas-apallagi-apo-esake-gia-tis-katangelies-panathinaikou/",
+"source": "eurohoops",
+"source_name": "Eurohoops",
+"official": false,
+"published": "2026-12-03T14:09+00:00",
+"sport": "basket",
+"snippet": "Η Αθλητικός Δικαστής του ΕΣΑΚΕ απάλλαξε τον Ολυμπιακό και τον προπονητή της ομάδας, Γιώργο Μπαρτζώκα, για τις καταγγελίες του Παναθηναϊκού. The post Ολυμπιακός…",
+"also": [],
+"id": "f286cf077ef2"
+},
+{
+"title": "Η δικαστής του ΕΣΑΚΕ που τιμώρησε με 10 μήνες τον Γιαννακόπουλο για ένα story απάλλαξε Ολυμπιακό και Μπαρτζώκα",
+"url": "https://www.sdna.gr/mpasket/1492933_i-dikastis-toy-esake-poy-timorise-me-10-mines-ton-giannakopoylo-gia-ena-story",
+"source": "sdna",
+"source_name": "SDNA",
+"official": false,
+"published": "2026-12-03T14:06+00:00",
+"sport": "basket",
+"snippet": "Την απαλλαγή της ΚΑΕ ΟΣΦΠ και του Γιώργου Μπαρτζώκα αποφάσισε η δικαστής του ΕΣΑΚΕ θεωρώντας πως ο προπονητής του Ολυμπιακού εξέφρασε απλά την κρίση...",
+"also": [],
+"id": "2ff5db011b2b"
+},
+{
+"title": "Ολυμπιακός: Εκτός αποστολής ξανά ο Τάιλερ Ντόρσεϊ!",
+"url": "https://sportday.gr/basket/367399_olympiakos-ektos-apostolis-ksana-o-tailer-ntorsei.html",
+"source": "sportday",
+"source_name": "Sportday",
+"official": false,
+"published": "2026-12-03T13:59+00:00",
+"sport": "basket",
+"snippet": "Για ακόμη μία αναμέτρηση του Ολυμπιακού θα απουσιάσει ο Τάιλερ Ντόρσεϊ, καθώς ο Γιώργος Μπαρτζώκας επιβεβαίωσε πως ο διεθνής γκαρντ δεν θα βρίσκεται στη…",
+"also": [],
+"id": "96a089941d14"
+},
 {
 "title": "Μια γροθιά το μπλοκ: Ολυμπιακός, Καλαμάτα, Βόλος «βαράνε» αλύπητα όποιον δεν τους κάνει τα κέφια",
 "url": "https://www.sdna.gr/podosfairo/1492904_mia-grothia-mplok-olympiakos-kalamata-bolos-barane-alypita-opoion-den-toys-kanei",
@@ -4946,62 +4994,6 @@
 "snippet": "Το πρόγραμμα του Ολυμπιακού μετά τον Άρη σε Ελλάδα και Ευρώπη μέχρι το τέλος του 2026 και η πιθανότερη ημερομηνία διεξαγωγής του ντέρμπι με την ΑΕΚ.",
 "also": [],
 "id": "f110f3592b56"
-},
-{
-"title": "Άρης - Ολυμπιακός: Ο Ζότα άνοιξε το σκορ",
-"url": "https://www.gazzetta.gr/football/superleague/2590892/aris-olympiakos-o-zota-anoixe-skor",
-"source": "gazzetta",
-"source_name": "Gazzetta",
-"official": false,
-"published": "2026-11-29T19:13+00:00",
-"sport": "football",
-"snippet": "Το 1-0 του Ολυμπιακού με τον Ζότα κόντρα στον Άρη.",
-"also": [],
-"id": "5b7c07f1365b"
-},
-{
-"title": "Stoiximan Super League: Η βαθμολογία μετά τη νίκη του Ολυμπιακού επί του Άρη",
-"url": "https://www.novasports.gr/sport/podosfairo/event/super-league-1/article/15260386/stoiximan-super-league-i-vathmologia-meta-ti-niki-tou-olympiakou-epi-tou-ari/",
-"source": "novasports",
-"source_name": "Novasports",
-"official": false,
-"published": "2026-11-29T19:13+00:00",
-"sport": "football",
-"snippet": "Τα αποτελέσματα: Η βαθμολογία: Η επόμενη αγωνιστική:",
-"also": [
-{
-"source": "sportday",
-"source_name": "Sportday",
-"url": "https://sportday.gr/podosfairo/366947_super-league-i-vathmologia-meta-ti-niki-tou-olympiakou-10.html",
-"title": "Super League: Η βαθμολογία μετά τη νίκη του Ολυμπιακού",
-"published": "2026-11-29T19:14+00:00"
-}
-],
-"id": "1ea6f095969e"
-},
-{
-"title": "Ολυμπιακός: Γιατί στράβωσε η συμφωνία με τον Σακίλ ΜακΚίσικ",
-"url": "https://sportime.gr/olympiakos-bc/olimpiakos-giati-stravose-i-simfonia-me-ton-sakil-makkisik?utm_source=rss&utm_medium=feed&utm_campaign=feed_all",
-"source": "sportime",
-"source_name": "Sportime",
-"official": false,
-"published": "2026-11-29T19:13+00:00",
-"sport": "general",
-"snippet": "Ο Σακίλ ΜακΚίσικ συζήτησε με τον Ολυμπιακό για την επιστροφή του αλλά ζήτησε διετές συμβόλαιο. Γιατί οι δύο πλευρές δεν έφτασαν σε συμφωνία.",
-"also": [],
-"id": "2a52142d7eac"
-},
-{
-"title": "Η κριτική του Ολυμπιακού: Τον «ξελάσπωσε» ο Ζότα, έλαμψε ο Φορτούνης στο δεύτερο ημίχρονο!",
-"url": "https://www.sdna.gr/podosfairo/1491718_i-kritiki-toy-olympiakoy-ton-xelaspose-o-zota-elampse-o-fortoynis-sto-deytero",
-"source": "sdna",
-"source_name": "SDNA",
-"official": false,
-"published": "2026-11-29T19:07+00:00",
-"sport": "football",
-"snippet": "Ο Ολυμπιακός με μεγάλο πρωταγωνιστή τον Ζότα Σίλβα, ο οποίος πέτυχε και τα δύο γκολ της ομάδας του επικράτησε του Άρη με 2-0 στο «Κλεάνθης Βικελίδης»...",
-"also": [],
-"id": "ae173554ddf5"
 }
 ]
 }
