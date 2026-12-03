@@ -1,7 +1,19 @@
 {
-"generated_at": "2026-12-03T18:35:55+00:00",
+"generated_at": "2026-12-03T18:51:04+00:00",
 "count": 400,
 "items": [
+{
+"title": "Παναθηναϊκός: Βαρύ διάστρεμμα ο Κοντούρης, εξετάσεις για τον Ιωάννου",
+"url": "https://www.novasports.gr/sport/podosfairo/event/super-league-1/article/15267197/panathinaikos-vary-diastremma-o-kontouris-eksetaseis-gia-ton-ioannou/",
+"source": "novasports",
+"source_name": "Novasports",
+"official": false,
+"published": "2026-12-03T18:47+00:00",
+"sport": "football",
+"snippet": "Στις προπονήσεις επέστρεψαν την Πέμπτη (3/12) οι ποδοσφαιριστές του Παναθηναϊκού, μία ημέρα μετά τη βαριά ήττα με 3-0 από τον Ολυμπιακό στο «Γεώργιος…",
+"also": [],
+"id": "ae745d32de0e"
+},
 {
 "title": "Ολυμπιακός: Σε κάθε ευκαιρία θα του δείχνει ποιος είναι το αφεντικό",
 "url": "https://sportday.gr/podosfairo/367406_olympiakos-se-kathe-efkairia-tha-tou-deichnei-poios-einai-to-afentiko.html",
@@ -5042,26 +5054,6 @@
 "snippet": "Ο Ολυμπιακός πέρασε αλώβητος από το «Κλεάνθης Βικελίδης» γιατί ο Κώστας Φορτούνης βγήκε μπροστά και ο βιρτουόζος Ζότα Σίλβα δεν καταλαβαίνει από δυσκολίες…",
 "also": [],
 "id": "e0b41bf95296"
-},
-{
-"title": "Ολυμπιακός: Καθησυχαστικές οι πρώτες εκτιμήσεις για Ρέτσο και Τικνιζιάν",
-"url": "http://www.sport-fm.gr/article/5164395",
-"source": "sport-fm",
-"source_name": "Sport FM",
-"official": false,
-"published": "2026-11-29T22:27+00:00",
-"sport": "general",
-"snippet": "Τα νεότερα αναφορικά με τους τραυματισμούς των Ναΐρ Τικνιζιάν και Παναγιώτη Ρέτσου στον Ολυμπιακό.",
-"also": [
-{
-"source": "sdna",
-"source_name": "SDNA",
-"url": "https://www.sdna.gr/podosfairo/1491828_kathisyhastikes-oi-protes-ektimiseis-gia-retso-tiknizian-ston-olympiako",
-"title": "Καθησυχαστικές οι πρώτες εκτιμήσεις για Ρέτσο-Τικνιζιάν στον Ολυμπιακό",
-"published": "2026-11-29T22:59+00:00"
-}
-],
-"id": "919202390ce6"
 }
 ]
 }
