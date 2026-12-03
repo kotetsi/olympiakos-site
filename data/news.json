@@ -1,7 +1,31 @@
 {
-"generated_at": "2026-12-03T08:29:52+00:00",
+"generated_at": "2026-12-03T08:44:58+00:00",
 "count": 400,
 "items": [
+{
+"title": "Ολυμπιακός: Αρκετοί σκάουτερ στο «Γ. Καραϊσκάκης»",
+"url": "https://www.novasports.gr/sport/podosfairo/event/greece-kipello-elladas/article/15266280/olympiakos-arketoi-skaouter-sto-g-karaiskakis/",
+"source": "novasports",
+"source_name": "Novasports",
+"official": false,
+"published": "2026-12-03T08:31+00:00",
+"sport": "football",
+"snippet": "Στις εξέδρες του γηπέδου βρέθηκε άνθρωπος της Χόνφενχαϊμ, προκειμένου να παρακολουθήσει από κοντά τους «ερυθρόλευκους». Οι Πειραιώτες θα αντιμετωπίσουν τη…",
+"also": [],
+"id": "b3062c403e59"
+},
+{
+"title": "ΑΕΚ: Βάλτε τον Μπρινιόλι απέναντι στον Ολυμπιακό",
+"url": "https://sportime.gr/aek/aek-valte-ton-brinioli-apenanti-ston-olimpiako?utm_source=rss&utm_medium=feed&utm_campaign=feed_all",
+"source": "sportime",
+"source_name": "Sportime",
+"official": false,
+"published": "2026-12-03T08:30+00:00",
+"sport": "general",
+"snippet": "Ο Μπρινιόλι βοήθησε την ΑΕΚ να προκριθεί στο Κύπελλο και αξίζει από τον Νίκολιτς μια μεγάλη ευκαιρία στο ντέρμπι του πρωταθλήματος με τον Ολυμπιακό.",
+"also": [],
+"id": "cc4935ed2ce4"
+},
 {
 "title": "Στο σημερινό Center Fox η τριάρα του Ολυμπιακού στον Παναθηναϊκό, ο λυτρωτής Γιόβιτς και ο ΠΑΟΚ εκτός τετράδας",
 "url": "https://www.sdna.gr/genikes-eidiseis/1492850_sto-simerino-center-fox-i-triara-toy-olympiakoy-ston-panathinaiko-o",
@@ -5000,30 +5024,6 @@
 "snippet": "Κανονικά στην 11άδα του Ολυμπιακού ξεκινά ο Παναγιώτης Ρέτσος για το ματς του Ολυμπιακού ενάντια στον Άρη, καθώς πριν λίγο ο Βάσκος τεχνικός, Ιμανόλ Αλγουαθίλ…",
 "also": [],
 "id": "1e4418aa7908"
-},
-{
-"title": "Η μάχη του Άρη με τον Ολυμπιακό (12η αγωνιστική της Stoiximan Super League)",
-"url": "https://www.metrosport.gr/i-machi-toy-ari-me-ton-olympiako-12i-agonistiki-tis-stoiximan-super-league-1335287",
-"source": "metrosport",
-"source_name": "Metrosport",
-"official": false,
-"published": "2026-11-29T16:15+00:00",
-"sport": "football",
-"snippet": "Ο Άρης έχει ήδη διανύσει ένα σημαντικό μέρος της διαδρομής που απαιτούνταν, προκειμένου να μπει στη σειρά των διαδοχικών ντέρμπι με τις καλύτερες ...",
-"also": [],
-"id": "84031de4830d"
-},
-{
-"title": "Ολυμπιακός: Η 11άδα του Αλγκουαθίλ με Άρη – Ο σχηματισμός",
-"url": "https://www.novasports.gr/sport/podosfairo/event/super-league-1/article/15259579/olympiakos-i-11ada-tou-algkouathil-me-ari-o-sximatismos/",
-"source": "novasports",
-"source_name": "Novasports",
-"official": false,
-"published": "2026-11-29T16:12+00:00",
-"sport": "football",
-"snippet": "Ο Ολυμπιακός παρατάσσεται απέναντι στον Άρη με σύστημα 4-2-3-1, με τον Ιμανόλ Αλγκουαθίλ να αλλάζει το 3-4-3 με το οποίο αγωνίστηκε απέναντι στη Μίλαν. Στην…",
-"also": [],
-"id": "ae8e6dec3443"
 }
 ]
 }
