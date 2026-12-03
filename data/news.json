@@ -1,7 +1,31 @@
 {
-"generated_at": "2026-12-03T15:49:02+00:00",
+"generated_at": "2026-12-03T16:04:16+00:00",
 "count": 400,
 "items": [
+{
+"title": "Ολυμπιακός για Μ. Παπαδόπουλο: «Χαιρετίζουμε την υποψηφιότητα εκείνου που απέκτησε την ΚΑΕ Παναθηναϊκός με 22.418.70 ευρώ»",
+"url": "https://www.ertsports.gr/mpasket/olympiakos-gia-m-papadopoulo-xairetizoume-tin-ypopsifiotita-ekeinou-pou-apektise-tin-kae-panathinaikos-me-22-418-70-eyro/",
+"source": "ertsports",
+"source_name": "ERT Sports",
+"official": false,
+"published": "2026-12-03T15:49+00:00",
+"sport": "basket",
+"snippet": "Η ΚΑΕ Ολυμπιακός εξέδωσε ανακοίνωση σχετικά με την υποψηφιότητα του Μάνο Παπαδόπουλου για την Προεδρία της ΕΟΚ. The post Ολυμπιακός για Μ. Παπαδόπουλο…",
+"also": [],
+"id": "bbf375dd039a"
+},
+{
+"title": "Ολυμπιακός για υποψηφιότητα Παπαδόπουλου: «Ποιος ικανότερος από κάποιον που απέκτησε τον Παναθηναϊκό για 22.418,70€;»",
+"url": "http://www.sport-fm.gr/article/5165184",
+"source": "sport-fm",
+"source_name": "Sport FM",
+"official": false,
+"published": "2026-12-03T15:39+00:00",
+"sport": "general",
+"snippet": "Με μια ανακοίνωση γεμάτη αιχμές και σκωπτική διάθεση, ο Ολυμπιακός σχολίασε την υποψηφιότητα του Μάνου Παπαδόπουλου για την προεδρία της ΕΟΚ.",
+"also": [],
+"id": "9fea2c58c506"
+},
 {
 "title": "Εγένετο θαύμα: Ο Ολυμπιακός αναφέρθηκε για πρώτη φορά στην ΕΟΚ!",
 "url": "https://www.sdna.gr/mpasket/1492972_egeneto-thayma-o-olympiakos-anaferthike-gia-proti-fora-stin-eok",
@@ -4978,38 +5002,6 @@
 "snippet": "Δείτε τα highlights από τη νίκη του Ολυμπιακού στην έδρα του Άρη.",
 "also": [],
 "id": "8b1547f0a2a0"
-},
-{
-"title": "Ολυμπιακός: Είναι πλέον βέβαιο πως ο Λορέντσο Σιπιόνι είναι ο πιο αδικημένος, αλλά δεν... μασάει",
-"url": "https://sportime.gr/podosfairo/olimpiakos-ine-pleon-veveo-pos-o-lorentso-sipioni-ine-o-pio-adikimenos-alla-den-masai?utm_source=rss&utm_medium=feed&utm_campaign=feed_all",
-"source": "sportime",
-"source_name": "Sportime",
-"official": false,
-"published": "2026-11-29T19:39+00:00",
-"sport": "football",
-"snippet": "Ο Λορέντσο Σιπιόνι ξεχώρισε στο Άρης - Ολυμπιακός 0-2 με 12 αμυντικές συνεισφορές και έξι κερδισμένες εναέριες μονομαχίες. Αξίζει περισσότερες ευκαιρίες.",
-"also": [],
-"id": "972ab56298e4"
-},
-{
-"title": "Γρηγορίου: «Μας ενοχλεί η ήττα, η ποιότητα του Ολυμπιακού έκρινε το παιχνίδι»",
-"url": "http://www.sport-fm.gr/article/5164352",
-"source": "sport-fm",
-"source_name": "Sport FM",
-"official": false,
-"published": "2026-11-29T19:36+00:00",
-"sport": "general",
-"snippet": "Οι δηλώσεις του Μιχάλη Γρηγορίου μετά την ήττα του Άρη από τον Ολυμπιακό.",
-"also": [
-{
-"source": "ertsports",
-"source_name": "ERT Sports",
-"url": "https://www.ertsports.gr/omades/aris/grigoriou-i-poiotita-kai-i-apotelesmatikotita-tou-olympiakou-ekrine-to-paixnidi-i-itta-mas-enoxlei/",
-"title": "Γρηγορίου: «Η ποιότητα και η αποτελεσματικότητα του Ολυμπιακού έκρινε το παιχνίδι, η ήττα μάς ενοχλεί»",
-"published": "2026-11-29T19:52+00:00"
-}
-],
-"id": "a0b224df909c"
 }
 ]
 }
