@@ -1,7 +1,19 @@
 {
-"generated_at": "2026-12-03T08:44:58+00:00",
+"generated_at": "2026-12-03T09:00:06+00:00",
 "count": 400,
 "items": [
+{
+"title": "Σταματέλος: «Εμφάνιση-δήλωση του Ολυμπιακού, ο Αλγουαθίλ ξεπερνά και τα προβλήματα»",
+"url": "http://www.sport-fm.gr/article/5165135",
+"source": "sport-fm",
+"source_name": "Sport FM",
+"official": false,
+"published": "2026-12-03T08:57+00:00",
+"sport": "general",
+"snippet": "Το ρεπορτάζ του Ολυμπιακού από τον Νίκο Σταματέλο.",
+"also": [],
+"id": "25fe1f977448"
+},
 {
 "title": "Ολυμπιακός: Αρκετοί σκάουτερ στο «Γ. Καραϊσκάκης»",
 "url": "https://www.novasports.gr/sport/podosfairo/event/greece-kipello-elladas/article/15266280/olympiakos-arketoi-skaouter-sto-g-karaiskakis/",
@@ -5012,18 +5024,6 @@
 "snippet": "Ο Άρης θα παραταχθεί, απέναντι στον Ολυμπιακό, με το σχήμα που χρησιμοποιεί ο Μιχάλης Γρηγορίου στους τελευταίους δύο μήνες, με δίδυμο στην επίθεση του…",
 "also": [],
 "id": "27de81b170f1"
-},
-{
-"title": "Η ενδεκάδα του Ολυμπιακού για την αναμέτρηση με τον Άρη",
-"url": "https://www.ertsports.gr/super-league/i-endekada-tou-olympiakou-gia-tin-anametrisi-me-ton-ari/",
-"source": "ertsports",
-"source_name": "ERT Sports",
-"official": false,
-"published": "2026-11-29T16:16+00:00",
-"sport": "football",
-"snippet": "Κανονικά στην 11άδα του Ολυμπιακού ξεκινά ο Παναγιώτης Ρέτσος για το ματς του Ολυμπιακού ενάντια στον Άρη, καθώς πριν λίγο ο Βάσκος τεχνικός, Ιμανόλ Αλγουαθίλ…",
-"also": [],
-"id": "1e4418aa7908"
 }
 ]
 }
