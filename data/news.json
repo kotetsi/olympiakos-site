@@ -1,7 +1,31 @@
 {
-"generated_at": "2026-12-04T15:34:15+00:00",
+"generated_at": "2026-12-04T15:49:23+00:00",
 "count": 400,
 "items": [
+{
+"title": "Ολυμπιακός: Νέος ρόλος για τον Φουστέρ στη δεύτερη ομάδα",
+"url": "https://www.sdna.gr/podosfairo/1493311_olympiakos-neos-rolos-gia-ton-foyster-sti-deyteri-omada",
+"source": "sdna",
+"source_name": "SDNA",
+"official": false,
+"published": "2026-12-04T15:42+00:00",
+"sport": "football",
+"snippet": "Ο Νταβίντ Φουστέρ αναλαμβάνει αυξημένες αρμοδιότητες στον Ολυμπιακό Β’, με τον Άλεξ Παγιάρες να πραγματοποιεί την πρώτη του προπόνηση στον Ρέντη.",
+"also": [],
+"id": "78a44f38310a"
+},
+{
+"title": "Ισόπαλο το ντέρμπι Ολυμπιακού - ΑΕΚ",
+"url": "https://www.sdna.gr/podosfairo/1493310_isopalo-ntermpi-olympiakoy-aek",
+"source": "sdna",
+"source_name": "SDNA",
+"official": false,
+"published": "2026-12-04T15:34+00:00",
+"sport": "football",
+"snippet": "Δεν ανέδειξε νικητή το ντέρμπι των «μικρών», με Ολυμπιακό και ΑΕΚ να μένουν στο 1-1 σε αναμέτρηση που διεξήχθη στο πλαίσιο της 13ης αγωνιστικής του...",
+"also": [],
+"id": "bc230c776360"
+},
 {
 "title": "Ολυμπιακός: Το καμπανάκι του Γιώργου Μπαρτζώκα",
 "url": "https://sportime.gr/basket/olimpiakos-to-kampanaki-tou-giorgou-bartzoka?utm_source=rss&utm_medium=feed&utm_campaign=feed_all",
@@ -5070,30 +5094,6 @@
 "snippet": "Ενημέρωση της ΠΑΕ Ολυμπιακός για τις θέσεις ΑμεΑ της αναμέτρησης στο «Γ. Καραϊσκάκης».",
 "also": [],
 "id": "a6ff6358bde6"
-},
-{
-"title": "Ολυμπιακός: Ο Ντόρσεϊ κινδυνεύει να κοστίσει δύο μεταγραφές στους Αγγελόπουλους",
-"url": "https://sportime.gr/olimpiakos/olimpiakos-o-ntorsei-kindinevi-na-kostisi-dio-metagrafes-stous-angelopoulous?utm_source=rss&utm_medium=feed&utm_campaign=feed_all",
-"source": "sportime",
-"source_name": "Sportime",
-"official": false,
-"published": "2026-12-01T10:19+00:00",
-"sport": "football",
-"snippet": "Η πιθανή αποχώρηση του Τάιλερ Ντόρσεϊ από τον Ολυμπιακό κρύβει μια μεταγραφική παγίδα για τους Αγγελόπουλους και τον σχεδιασμό του Γιώργου Μπαρτζώκα.",
-"also": [],
-"id": "87fc469fde3b"
-},
-{
-"title": "Άρης: Η συγκυρία για Βοριαζίδη και τα λεπτά του Νινγκ με Ολυμπιακό",
-"url": "https://www.metrosport.gr/aris-i-sygkyria-gia-voriazidi-kai-ta-lepta-toy-ningk-me-olympiako-1335463",
-"source": "metrosport",
-"source_name": "Metrosport",
-"official": false,
-"published": "2026-12-01T10:00+00:00",
-"sport": "football",
-"snippet": "Το παιχνίδι με τον Πανσερραϊκό έχει μπροστά του ο Άρης, πριν συνεχίσει το κολύμπι στα βαθιά στη Stoiximan Super League, παίζοντας τη 13η αγωνιστική με...",
-"also": [],
-"id": "adfa34104897"
 }
 ]
 }
