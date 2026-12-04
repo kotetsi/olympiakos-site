@@ -1,7 +1,43 @@
 {
-"generated_at": "2026-12-04T22:23:07+00:00",
+"generated_at": "2026-12-04T22:38:14+00:00",
 "count": 400,
 "items": [
+{
+"title": "ΟΑΚΑ: Η συζήτηση του Ολυμπιακού με τους ανθρώπους του γηπέδου για τη νέα σεζόν",
+"url": "https://www.gazzetta.gr/football/superleague/2592419/oaka-i-syzitisi-toy-olympiakoy-me-toys-anthropoys-toy-gipedoy-gia-ti",
+"source": "gazzetta",
+"source_name": "Gazzetta",
+"official": false,
+"published": "2026-12-04T22:26+00:00",
+"sport": "football",
+"snippet": "Στον Ολυμπιακό έχουν ήδη κινηθεί για τις επαφές τους με τους ανθρώπους του ΟΑΚΑ ως προς τη χρήση της νέας σεζόν και ενόψει της έναρξης των εργασιών για το νέο…",
+"also": [],
+"id": "f340e9447a5a"
+},
+{
+"title": "Χολ στο Eurohoops για Ολυμπιακό και Παναθηναϊκό: “Έξτρα κίνητρο για αυτούς οι 11 σερί νίκες μας”",
+"url": "https://www.eurohoops.net/el/euroleague-el-2/2045018/chol-sto-eurohoops-gia-olimpiako-ke-panathinaiko-extra-kinitro-gia-aftous-i-11-seri-nikes-mas/",
+"source": "eurohoops",
+"source_name": "Eurohoops",
+"official": false,
+"published": "2026-12-04T22:25+00:00",
+"sport": "basket",
+"snippet": "Ο Ντόντα Χολ μίλησε στο Eurohoops και αναφέρθηκε στο προσεχές ντέρμπι του Ολυμπιακού με τον Παναθηναϊκό στο ΟΑΚΑ (11/12, 21:15) για την Ευρωλίγκα και…",
+"also": [],
+"id": "b0ced7a27b99"
+},
+{
+"title": "Παράσταση για έναν ρόλο με καυτό Φουρνιέ: Τα highlights από τη νίκη του Ολυμπιακού επί της Βιλερμπάν",
+"url": "http://www.sport-fm.gr/article/5165471",
+"source": "sport-fm",
+"source_name": "Sport FM",
+"official": false,
+"published": "2026-12-04T22:23+00:00",
+"sport": "general",
+"snippet": "Δείτε τις καλύτερες στιγμές από τη νίκη του Ολυμπιακού με σκορ 97-81 επί της Βιλερμπάν.",
+"also": [],
+"id": "1a367344367f"
+},
 {
 "title": "Ολυμπιακός - Βιλερμπάν: Τα highlights της αναμέτρησης (vid)",
 "url": "https://www.gazzetta.gr/basketball/euroleague/2592416/olympiakos-bilermpan-ta-highlights-tis-anametrisis-vid",
@@ -131,7 +167,15 @@
 "published": "2026-12-04T21:28+00:00",
 "sport": "basket",
 "snippet": "Ολοκληρώθηκε η 15η αγωνιστική της Euroleague με τον Παναθηναϊκό και τον Ολυμπιακό να παίρνουν νικηφόρα αποτελέσματα.",
-"also": [],
+"also": [
+{
+"source": "sport-fm",
+"source_name": "Sport FM",
+"url": "http://www.sport-fm.gr/article/5165470",
+"title": "Τα σχόλια στον bwinΣΠΟΡ FM 94,6 για τις νίκες Ολυμπιακού και Παναθηναϊκού στη Euroleague",
+"published": "2026-12-04T22:15+00:00"
+}
+],
 "id": "8036ecb16de1"
 },
 {
@@ -5005,42 +5049,6 @@
 "snippet": "Δείτε αναλυτικά το σημερινό πρόγραμμα των αθλητικών μεταδόσεων.",
 "also": [],
 "id": "6b36263518fc"
-},
-{
-"title": "Ολυμπιακός: Τα τελευταία δεδομένα για την υπόθεση της Αγίας Άννας και του Κωστούλα",
-"url": "https://www.gazzetta.gr/football/superleague/2591536/olympiakos-ta-teleytaia-dedomena-gia-tin-periptosi-tis-agias-annas-kai",
-"source": "gazzetta",
-"source_name": "Gazzetta",
-"official": false,
-"published": "2026-12-01T22:06+00:00",
-"sport": "football",
-"snippet": "Μετά τις πληροφορίες που προέκυψαν για απόφαση του CAS επί της περίπτωσης της Αγίας Άννας, του Κωστούλα και του Ολυμπιακού υπάρχουν συγκεκριμένα δεδομένα.",
-"also": [],
-"id": "2d17cb9bbd29"
-},
-{
-"title": "ΠΑΟΚ: 14 εκατ. ευρώ για τον Τάιλερ Ντόρσεϊ αλλά ο Ολυμπιακός δεν έχει πει το «ναι»",
-"url": "https://sportime.gr/basket/paok-14-ekat-evro-gia-ton-tailer-ntorsei-alla-o-olimpiakos-den-echi-pi-to-ne?utm_source=rss&utm_medium=feed&utm_campaign=feed_all",
-"source": "sportime",
-"source_name": "Sportime",
-"official": false,
-"published": "2026-12-01T21:48+00:00",
-"sport": "basket",
-"snippet": "Ο ΠΑΟΚ ετοιμάζει μεγάλη πρόταση για τον Τάιλερ Ντόρσεϊ. Το πακέτο των 13,7 εκατ. ευρώ, οι απαιτήσεις του Ολυμπιακού και η κρίσιμη ημερομηνία.",
-"also": [],
-"id": "569c84e9a6b7"
-},
-{
-"title": "Ο μικρός που ξεκινάει στην 11αδα του Ολυμπιακού και τα… τρικ Αλγκουαθίλ για Παναθηναϊκό",
-"url": "https://www.sdna.gr/monimes-stiles/paraskinia/1492400_o-mikros-poy-xekinaei-stin-11ada-toy-olympiakoy-kai-ta-trik",
-"source": "sdna",
-"source_name": "SDNA",
-"official": false,
-"published": "2026-12-01T21:40+00:00",
-"sport": "general",
-"snippet": "Ο Ιμανόλ Αλγκουαθίλ πήρε τέσσερις νεαρούς στην αποστολή του Ολυμπιακού για το ντέρμπι του κυπέλλου με τον Παναθηναϊκό, όπου δύο από αυτούς θα...",
-"also": [],
-"id": "aed2e8c6fca2"
 }
 ]
 }
