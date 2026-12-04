@@ -1,7 +1,31 @@
 {
-"generated_at": "2026-12-04T09:00:50+00:00",
+"generated_at": "2026-12-04T09:15:51+00:00",
 "count": 400,
 "items": [
+{
+"title": "Πρωινός Τύπος (4/12): «Δεν έβαλε μυαλό ο Νίστρουπ - Έβγαλε χαρακτήρα ο Ολυμπιακός»",
+"url": "https://www.sdna.gr/podosfairo/1493175_proinos-typos-4/12-den-ebale-myalo-o-nistroyp-ebgale-haraktira-o-olympiakos",
+"source": "sdna",
+"source_name": "SDNA",
+"official": false,
+"published": "2026-12-04T09:10+00:00",
+"sport": "football",
+"snippet": "Τα όσα συνέβησαν στο Ολυμπιακός-Παναθηναϊκός συνεχίζουν να αναλύονται από τον Τύπο, μαζί με τα αποψινά ματς των «αιωνίων» στη Euroleague.",
+"also": [],
+"id": "bdd1d35459bb"
+},
+{
+"title": "Ζέρβας: «Αλλάζει επίπεδο με το νέο ΣΕΦ ο Ολυμπιακός-Ανεβαίνει στη λίστα ο Κινιόνες»",
+"url": "http://www.sport-fm.gr/article/5165322",
+"source": "sport-fm",
+"source_name": "Sport FM",
+"official": false,
+"published": "2026-12-04T08:51+00:00",
+"sport": "basket",
+"snippet": "Ο Νίκος Ζέρβας μίλησε για τις μακέτες του νέου ΣΕΦ, τα μεταγραφικά και την αναμέτρηση του Ολυμπιακού με την Βιλερμπάν.",
+"also": [],
+"id": "16ee605b53f3"
+},
 {
 "title": "Ολυμπιακός: Επιστροφές εν όψει της Τσέλιε",
 "url": "https://www.novasports.gr/sport/podosfairo/event/super-league-1/article/15268143/olympiakos-epistrofes-en-opsei-tis-tselie/",
@@ -5031,30 +5055,6 @@
 "snippet": "Τα ανανεωμένα power rankings της EuroLeague φανερώνουν την δυναμική Ολυμπιακού και Παναθηναϊκού. The post Ευρωλίγκα: Ολυμπιακός στο #1, Παναθηναϊκός στο #2 των…",
 "also": [],
 "id": "3defb1ba4695"
-},
-{
-"title": "Δεσύλλας: «Πρωταθλητισμός παντού για τον Παναθηναϊκό - Αλλαγές στο ντέρμπι με τον Ολυμπιακό»",
-"url": "http://www.sport-fm.gr/article/5164559",
-"source": "sport-fm",
-"source_name": "Sport FM",
-"official": false,
-"published": "2026-11-30T18:51+00:00",
-"sport": "general",
-"snippet": "Τα τελευταία νέα του Παναθηναϊκού από τον Διονύση Δεσύλλα στον bwinΣΠΟΡ FM.",
-"also": [],
-"id": "b23a6500b636"
-},
-{
-"title": "Ολυμπιακός: Ο Ιμανόλ έχει όσα χρειάζονται για να αγαπηθεί",
-"url": "https://sportday.gr/podosfairo/367059_olympiakos-o-imanol-echei-osa-chreiazontai-gia-na-agapithei.html",
-"source": "sportday",
-"source_name": "Sportday",
-"official": false,
-"published": "2026-11-30T18:49+00:00",
-"sport": "football",
-"snippet": "Δε θα αργήσει η στιγμή που ο Ιμανόλ Αλγουαθίλ θα ακούσει σε σύνθημα το όνομά του από τις κερκίδες του Καραϊσκάκη...",
-"also": [],
-"id": "855a34f4fb36"
 }
 ]
 }
