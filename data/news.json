@@ -1,7 +1,19 @@
 {
-"generated_at": "2026-12-04T22:38:14+00:00",
+"generated_at": "2026-12-04T22:53:25+00:00",
 "count": 400,
 "items": [
+{
+"title": "Μιτσούο Τσουκαχάρα: Πέθανε ο θρύλος της γυμναστικής",
+"url": "https://www.metrosport.gr/mitsoyo-tsoykachara-pethane-o-thrylos-tis-gymnastikis-1335883",
+"source": "metrosport",
+"source_name": "Metrosport",
+"official": false,
+"published": "2026-12-04T22:45+00:00",
+"sport": "general",
+"snippet": "Ο παγκόσμιος αθλητισμός αποχαιρετά έναν από τους μεγαλύτερους πρωτοπόρους του. Ο Ιάπωνας θρύλος της ενόργανης γυμναστικής, Μιτσούο Τσουκαχάρα, έφυγε ...",
+"also": [],
+"id": "7ace3783dbaf"
+},
 {
 "title": "ΟΑΚΑ: Η συζήτηση του Ολυμπιακού με τους ανθρώπους του γηπέδου για τη νέα σεζόν",
 "url": "https://www.gazzetta.gr/football/superleague/2592419/oaka-i-syzitisi-toy-olympiakoy-me-toys-anthropoys-toy-gipedoy-gia-ti",
@@ -5037,18 +5049,6 @@
 "snippet": "Ο Ολυμπιακός ανοίγει τον μεταγραφικό φάκελο του Ιανουαρίου, με Μονκάδα, Κορδόν και Αλγουαθίλ να εξετάζουν τις ανάγκες της ομάδας. Οι προτεραιότητες και η…",
 "also": [],
 "id": "21a97933a5bf"
-},
-{
-"title": "Οι αθλητικές μεταδόσεις της ημέρας (2/12): Πού θα δούμε το Ολυμπιακός-Παναθηναϊκός και τα άλλα ματς του Superbet Κυπέλλου Ελλάδας",
-"url": "https://www.sdna.gr/monimes-stiles/metadoseis-tv/1492479_oi-athlitikes-metadoseis-tis-imeras-2/12-poy-tha-doyme",
-"source": "sdna",
-"source_name": "SDNA",
-"official": false,
-"published": "2026-12-02T05:14+00:00",
-"sport": "general",
-"snippet": "Δείτε αναλυτικά το σημερινό πρόγραμμα των αθλητικών μεταδόσεων.",
-"also": [],
-"id": "6b36263518fc"
 }
 ]
 }
