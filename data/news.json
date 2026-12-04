@@ -1,7 +1,19 @@
 {
-"generated_at": "2026-12-04T20:22:01+00:00",
+"generated_at": "2026-12-04T20:37:08+00:00",
 "count": 400,
 "items": [
+{
+"title": "Ενδιαφέρον του Ολυμπιακού για Τσιμίκα ενόψει Ιανουαρίου!",
+"url": "http://www.sport-fm.gr/article/5165442",
+"source": "sport-fm",
+"source_name": "Sport FM",
+"official": false,
+"published": "2026-12-04T20:29+00:00",
+"sport": "general",
+"snippet": "Ο Κώστας Νικολακόπουλος μετέφερε στον bwinΣΠΟΡ FM 94,6 την πληροφορία από την Αγγλία για τις νέες σκέψεις του Ολυμπιακού για τον Κώστα Τσιμίκα ενόψει…",
+"also": [],
+"id": "a2c9d065332c"
+},
 {
 "title": "Ολυμπιακός: Το μεταγραφικό ψάξιμο σε Αργεντινή και Βραζιλία",
 "url": "https://www.gazzetta.gr/football/superleague/2592258/olympiakos-metagrafiko-psaximo-se-argentini-kai-brazilia",
@@ -5059,18 +5071,6 @@
 "snippet": "Η ΚΑΕ Παναθηναϊκός ανακοίνωσε πως τέθηκαν πλέον προς γενική διάθεση τα εισιτήρια για το παιχνίδι με τον Ολυμπιακό (11/12, 21:15).",
 "also": [],
 "id": "4ed1d20ebbc6"
-},
-{
-"title": "Παναθηναϊκός: Ξεκίνησε η διάθεση των εισιτηρίων για τον Ολυμπιακό",
-"url": "https://www.gazzetta.gr/basketball/euroleague/2591399/panathinaikos-xekinise-i-diathesi-ton-eisitirion-gia-ton-olympiako",
-"source": "gazzetta",
-"source_name": "Gazzetta",
-"official": false,
-"published": "2026-12-01T15:09+00:00",
-"sport": "basket",
-"snippet": "Η ΚΑΕ Παναθηναϊκός έκανε γνωστό πως βγήκαν στον «αέρα» τα εισιτήρια ενόψει της αναμέτρησης κόντρα στον Ολυμπιακό.",
-"also": [],
-"id": "62decf7c779d"
 }
 ]
 }
