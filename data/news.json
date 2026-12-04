@@ -1,7 +1,19 @@
 {
-"generated_at": "2026-12-04T08:15:17+00:00",
+"generated_at": "2026-12-04T08:30:23+00:00",
 "count": 400,
 "items": [
+{
+"title": "Βιρβίλης στο Gazzetta Magazino για το Ολυμπιακός - ΑΕΚ: Οριστικά το ματς της αναβολής πριν τα Χριστούγεννα",
+"url": "https://www.gazzetta.gr/football/superleague/2592121/birbilis-sto-gazzetta-magazino-oristiko-mats-tis-anabolis-prin-ta",
+"source": "gazzetta",
+"source_name": "Gazzetta",
+"official": false,
+"published": "2026-12-04T08:07+00:00",
+"sport": "football",
+"snippet": "Ο Αλέξης Βιρβίλης ενημέρωσε στο χθεσινό (3/12) Gazzetta Magazino πως το εξ αναβολής ντέρμπι ανάμεσα στον Ολυμπιακό και την ΑΕΚ ορίστηκε για τις 23/12.",
+"also": [],
+"id": "1fa06b26e691"
+},
 {
 "title": "Ολυμπιακός: Με σούπερ Γιαμπουσέλε & Φαλ το μοναδικό “διπλό” της Βιλερμπάν",
 "url": "https://www.eurohoops.net/el/euroleague-el-2/2044226/olimpiakos-me-souper-giampousele-fal-to-monadiko-diplo-tis-vilermpan/",
@@ -5043,33 +5055,6 @@
 "snippet": "Ιδιαίτερα αυξημένο είναι το ενδιαφέρον των φίλων του Ολυμπιακού για το μεγάλο παιχνίδι απέναντι στον Παναθηναϊκό, καθώς ήδη 30.000 εισιτήρια έχουν διατεθεί…",
 "also": [],
 "id": "16ea845c0c00"
-},
-{
-"title": "Μια ανάσα από το sold out το ντέρμπι του Ολυμπιακού με τον Παναθηναϊκό!",
-"url": "http://www.sport-fm.gr/article/5164554",
-"source": "sport-fm",
-"source_name": "Sport FM",
-"official": false,
-"published": "2026-11-30T18:01+00:00",
-"sport": "football",
-"snippet": "Κατάμεστο αναμένεται να είναι το «Γεώργιος Καραϊσκάκης» στο μεθαυριανό ντέρμπι του Ολυμπιακού με τον Παναθηναϊκό!",
-"also": [
-{
-"source": "sportday",
-"source_name": "Sportday",
-"url": "https://sportday.gr/podosfairo/367070_olympiakos-ligo-prin-to-sold-out-sto-ntermpi-me-ton-panathinaiko.html",
-"title": "Ολυμπιακός: Λίγο πριν το sold out στο ντέρμπι με τον Παναθηναϊκό",
-"published": "2026-11-30T18:10+00:00"
-},
-{
-"source": "sdna",
-"source_name": "SDNA",
-"url": "https://www.sdna.gr/podosfairo/1492097_olympiakos-olotahos-gia-sold-out-sto-ntermpi-me-ton-panathinaiko",
-"title": "Ολυμπιακός: Ολοταχώς για sold out στο ντέρμπι με τον Παναθηναϊκό",
-"published": "2026-11-30T20:37+00:00"
-}
-],
-"id": "4fe2a34b2140"
 }
 ]
 }
