@@ -1,7 +1,19 @@
 {
-"generated_at": "2026-12-04T12:47:43+00:00",
+"generated_at": "2026-12-04T13:02:51+00:00",
 "count": 400,
 "items": [
+{
+"title": "ΜακΚίσικ: «Ο Ολυμπιακός με ωρίμασε»",
+"url": "https://www.gazzetta.gr/basketball/euroleague/2592191/makkisik-o-olympiakos-me-orimase",
+"source": "gazzetta",
+"source_name": "Gazzetta",
+"official": false,
+"published": "2026-12-04T12:59+00:00",
+"sport": "basket",
+"snippet": "Ο Σακίλ ΜακΚίσικ, μιλώντας σε μέσο της Τουρκίας ανέφερε ότι πριν τον Ολυμπιακό δεν πίστευε πως μπορεί να κατακτήσει τη Euroleague.",
+"also": [],
+"id": "c5e0495e2668"
+},
 {
 "title": "Σοκ για τον Ιμράν Λούζα – Έπεσε θύμα διάρρηξης το βράδυ του ντέρμπι με τον Ολυμπιακό",
 "url": "https://sportday.gr/podosfairo/367497_sok-gia-ton-imran-louza-epese-thyma-diarriksis-to-vrady-tou-ntermpi-me-ton-olympiako.html",
@@ -5066,18 +5078,6 @@
 "snippet": "Στην Ελλάδα επιστρέφει σήμερα ο Τζέφρι Μονκαδά, δρομολογώντας εξελίξεις στον μεταγραφικό σχεδιασμό του Ολυμπιακού.",
 "also": [],
 "id": "c2b4376a4db5"
-},
-{
-"title": "Παναθηναϊκός: Ο Νίστρουπ έχει λόγο να ρίξει τον Τερζή στα βαθιά στο Καραϊσκάκη",
-"url": "https://sportime.gr/panathinaikos/panathinaikos-o-nistroup-echi-logo-na-rixi-ton-terzi-sta-vathia-sto-karaiskaki?utm_source=rss&utm_medium=feed&utm_campaign=feed_all",
-"source": "sportime",
-"source_name": "Sportime",
-"official": false,
-"published": "2026-12-01T05:48+00:00",
-"sport": "football",
-"snippet": "Ο Σωτήρης Τερζής αποτελεί μια ενδιαφέρουσα επιλογή για τον Νίστρουπ στο ντέρμπι με τον Ολυμπιακό και δίνει λύση στη διαχείριση της πράσινης ενδεκάδας.",
-"also": [],
-"id": "bc4a8cb16455"
 }
 ]
 }
