@@ -1,7 +1,79 @@
 {
-"generated_at": "2026-12-04T19:06:11+00:00",
+"generated_at": "2026-12-04T19:21:31+00:00",
 "count": 400,
 "items": [
+{
+"title": "Εβάν Φουρνιέ: Τήρησε την υπόσχεσή του σε νεαρό φίλαθλο του Ολυμπιακού",
+"url": "https://www.gazzetta.gr/basketball/euroleague/2592324/eban-foyrnie-tirise-tin-yposhesi-toy-se-nearo-filathlo-toy-olympiakoy",
+"source": "gazzetta",
+"source_name": "Gazzetta",
+"official": false,
+"published": "2026-12-04T19:19+00:00",
+"sport": "basket",
+"snippet": "Ο Εβάν Φουρνιέ, τήρησε την υπόσχεσή του και έδωσε τα παπούτσια του σε έναν νεαρό φίλο του Ολυμπιακού.",
+"also": [],
+"id": "0b0b222ce2b2"
+},
+{
+"title": "Παναθηναϊκός - Ολυμπιακός: Πότε είναι το πρώτο μεγάλο ντέρμπι των «αιωνίων» για τη EuroLeague",
+"url": "https://www.gazzetta.gr/basketball/euroleague/2592323/panathinaikos-olympiakos-pote-einai-proto-megalo-ntermpi-ton-aionion",
+"source": "gazzetta",
+"source_name": "Gazzetta",
+"official": false,
+"published": "2026-12-04T19:19+00:00",
+"sport": "basket",
+"snippet": "Δείτε τη μέρα και την ώρα του πρώτου ντέρμπι ανάμεσα στον Παναθηναϊκό και τον Ολυμπιακό για τη EuroLeague.",
+"also": [],
+"id": "1691a9459df4"
+},
+{
+"title": "Ολυμπιακός: Ο Φουρνιέ κράτησε την υπόσχεσή του και έκανε ένα ξεχωριστό δώρο σε μικρό φίλο της ομάδας",
+"url": "https://www.novasports.gr/sport/mpasket/event/euroleague/article/15269515/olympiakos-o-fournie-kratise-tin-yposxesi-tou-kai-ekane-ena-ksexoristo-doro-se-mikro-filo-tis-omadas/",
+"source": "novasports",
+"source_name": "Novasports",
+"official": false,
+"published": "2026-12-04T19:17+00:00",
+"sport": "basket",
+"snippet": "Η ιστορία ξεκίνησε στον αγώνα απέναντι στη Χάποελ Τελ Αβίβ, όπου ο μικρός φίλος του Ολυμπιακού βρέθηκε στις εξέδρες κρατώντας ένα πανό αφιερωμένο στον Γάλλο…",
+"also": [],
+"id": "9030dc98e4c7"
+},
+{
+"title": "Βαθμολογία EuroLeague: Οι θέσεις των Παναθηναϊκού και Ολυμπιακού",
+"url": "https://www.novasports.gr/sport/mpasket/event/euroleague/article/15268916/vathmologia-euroleague-oi-theseis-ton-panathinaikou-kai-olympiakou/",
+"source": "novasports",
+"source_name": "Novasports",
+"official": false,
+"published": "2026-12-04T19:15+00:00",
+"sport": "basket",
+"snippet": "Τα αποτελέσματα: Η βαθμολογία: Η επόμενη αγωνιστική:",
+"also": [],
+"id": "5a2c9b08fa0f"
+},
+{
+"title": "LIVE: Ολυμπιακός – Βιλερμπάν (audio)",
+"url": "https://www.ertsports.gr/mpasket/euroleague/live-olympiakos-vilermpan-audio/",
+"source": "ertsports",
+"source_name": "ERT Sports",
+"official": false,
+"published": "2026-12-04T19:15+00:00",
+"sport": "basket",
+"snippet": "Ο Ολυμπιακός υποδέχεται τη Βιλερμπάν στα Άνω Λιόσια για την 15η αγωνιστική της EuroLeague, θέλοντας να επιβεβαιώσει τον τίτλο του φαβορί και να πάρει άλλη μία…",
+"also": [],
+"id": "a069a41f58e2"
+},
+{
+"title": "Παναθηναϊκός – Ολυμπιακός: Πότε παίζουν το μεγάλο ντέρμπι της Euroleague – Ώρα και κανάλι",
+"url": "https://sportime.gr/basket/panathinaikos-olimpiakos-pote-pezoun-to-megalo-ntermpi-tis-euroleague-ora-ke-kanali?utm_source=rss&utm_medium=feed&utm_campaign=feed_all",
+"source": "sportime",
+"source_name": "Sportime",
+"official": false,
+"published": "2026-12-04T19:04+00:00",
+"sport": "basket",
+"snippet": "Παναθηναϊκός και Ολυμπιακός αναμετρώνται στο ΟΑΚΑ για τη 16η αγωνιστική της Euroleague. Πότε διεξάγεται το μεγάλο ευρωπαϊκό ντέρμπι.",
+"also": [],
+"id": "f2461746d38a"
+},
 {
 "title": "Διπλό post game με σούπερ αναλύσεις από τις «μάχες» Παναθηναϊκού & Ολυμπιακού | Gazz Floor by Novibet",
 "url": "https://www.gazzetta.gr/basketball/euroleague/2592147/diplo-post-game-me-soyper-analyseis-apo-tis-mahes-panathinaikoy",
@@ -4999,93 +5071,6 @@
 "snippet": "Ο Ολυμπιακός ανακοίνωσε την αποστολή του για τη μεγάλη αναμέτρηση με τον Παναθηναϊκό, η οποία θα διεξαχθεί την Τετάρτη (2/12, 19:00) στο «Γεώργιος…",
 "also": [],
 "id": "a77dad693492"
-},
-{
-"title": "Ολυμπιακός: Η Άμι από την Ιαπωνία έκανε 19.000 χιλιόμετρα με αγάπη για τους “ερυθρόλευκους”",
-"url": "https://www.eurohoops.net/el/euroleague-el-2/2043398/apo-tin-iaponia-me-agapi-gia-ton-olimpiako-i-ami-ekane-19-000-chiliometra-gia-tous-erithrolefkous/",
-"source": "eurohoops",
-"source_name": "Eurohoops",
-"official": false,
-"published": "2026-12-01T13:14+00:00",
-"sport": "basket",
-"snippet": "Μία απίστευτη ιστορία συνοδεύει την Άμι από την Ιαπωνία και τον Ολυμπιακό. The post Ολυμπιακός: Η Άμι από την Ιαπωνία έκανε 19.000 χιλιόμετρα με αγάπη για τους…",
-"also": [],
-"id": "03dfe4c3892b"
-},
-{
-"title": "«Άρρωστος» Ολυμπιακός ο Γιάννης Βαρδής, αλλά: «Πούλησα το διαρκείας μου μετά το γκολ του Κατσουράνη» (vid)",
-"url": "https://www.gazzetta.gr/plus/2591367/arrostos-olympiakos-o-giannis-bardis-alla-poylisa-diarkeias-moy-meta-gkol-toy",
-"source": "gazzetta",
-"source_name": "Gazzetta",
-"official": false,
-"published": "2026-12-01T12:57+00:00",
-"sport": "football",
-"snippet": "Ο Γιάννης Βαρδής εξομολογήθηκε στο «All In» την αγάπη του για τον Ολυμπιακό και γιατί πούλησε το διαρκείας του μετά το ακυρωθέν γκολ του Κώστα Κατσουράνη.",
-"also": [],
-"id": "4a948004c592"
-},
-{
-"title": "Ολυμπιακός: Το πλάνο της συναυλίας του STING δείχνει τη διαρρύθμιση του νέου ΣΕΦ (pic)",
-"url": "https://www.sdna.gr/mpasket/1492255_olympiakos-plano-tis-synaylias-toy-sting-deihnei-ti-diarrythmisi-toy-neoy-sef-pic",
-"source": "sdna",
-"source_name": "SDNA",
-"official": false,
-"published": "2026-12-01T12:55+00:00",
-"sport": "basket",
-"snippet": "Η αφίσα και το πλάνο θέσεων για τη συναυλία του STING στο Στάδιο Ειρήνης και Φιλίας αποκαλύπτουν στοιχεία για τη νέα διαρρύθμιση του φαληρικού...",
-"also": [],
-"id": "d13f7d8ae389"
-},
-{
-"title": "Η Ami έκανε 19.000 χιλιόμετρα σε μια εβδομάδα για τον Ολυμπιακό!",
-"url": "https://www.novasports.gr/sport/mpasket/event/euroleague/article/15262885/i-ami-ekane-19-000-xiliometra-se-mia-evdomada-gia-ton-olympiako/",
-"source": "novasports",
-"source_name": "Novasports",
-"official": false,
-"published": "2026-12-01T12:43+00:00",
-"sport": "basket",
-"snippet": "Από το Final Four του Λονδίνου το 2013 μέχρι τον θρίαμβο στην Αθήνα το 2025, η Ami έχει συνδέσει τη ζωή της με τον Ολυμπιακό, παρότι κατοικεί στο Τόκιο, 9.500…",
-"also": [
-{
-"source": "sport-fm",
-"source_name": "Sport FM",
-"url": "http://www.sport-fm.gr/article/5164725",
-"title": "Η Ami διένυσε 19.000 χιλιόμετρα σε μία εβδομάδα για χάρη του Ολυμπιακού!",
-"published": "2026-12-01T13:45+00:00"
-},
-{
-"source": "gazzetta",
-"source_name": "Gazzetta",
-"url": "https://www.gazzetta.gr/basketball/2591382/olympiakos-i-ami-ekane-19000-hiliometra-se-mia-ebdomada-gia-ton-olympiako",
-"title": "Ολυμπιακός: Η Ami έκανε 19.000 χιλιόμετρα σε μια εβδομάδα για την ομάδα του Πειραιά",
-"published": "2026-12-01T13:58+00:00"
-}
-],
-"id": "b38029ef3080"
-},
-{
-"title": "Ο Ολυμπιακός έβαλε στο παιχνίδι για τον Ιφί και τον Ντόρσεϊ…",
-"url": "https://sportime.gr/basket/o-olimpiakos-evale-sto-pechnidi-gia-ton-ifi-ke-ton-ntorsei?utm_source=rss&utm_medium=feed&utm_campaign=feed_all",
-"source": "sportime",
-"source_name": "Sportime",
-"official": false,
-"published": "2026-12-01T12:38+00:00",
-"sport": "basket",
-"snippet": "Ο Ολυμπιακός φέρεται να έχει βάλει στο τραπέζι και τον Τάιλερ Ντόρσεϊ, εξαντλώντας τα περιθώρια για την απόκτηση του Ναντίρ Ιφί από την Παρί.",
-"also": [],
-"id": "d33e312c002e"
-},
-{
-"title": "Ολυμπιακός: Κι όμως στηρίζεται σε πέντε νέα παιδιά…",
-"url": "https://www.gazzetta.gr/football/superleague/2591329/olympiakos-ki-omos-stirizetai-se-pente-nea-paidia",
-"source": "gazzetta",
-"source_name": "Gazzetta",
-"official": false,
-"published": "2026-12-01T12:30+00:00",
-"sport": "football",
-"snippet": "Ο Κώστας Νικολακόπουλος ασχολείται μέσα από το blog του στο Gazzetta με κάτι που έχει περάσει μάλλον απαρατήρητο.",
-"also": [],
-"id": "bd8b3e98ec9f"
 }
 ]
 }
