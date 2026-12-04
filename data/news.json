@@ -1,7 +1,31 @@
 {
-"generated_at": "2026-12-04T15:19:06+00:00",
+"generated_at": "2026-12-04T15:34:15+00:00",
 "count": 400,
 "items": [
+{
+"title": "Ολυμπιακός: Το καμπανάκι του Γιώργου Μπαρτζώκα",
+"url": "https://sportime.gr/basket/olimpiakos-to-kampanaki-tou-giorgou-bartzoka?utm_source=rss&utm_medium=feed&utm_campaign=feed_all",
+"source": "sportime",
+"source_name": "Sportime",
+"official": false,
+"published": "2026-12-04T15:13+00:00",
+"sport": "basket",
+"snippet": "Ο Γιώργος Μπαρτζώκας προειδοποιεί τον Ολυμπιακό για τους κινδύνους απέναντι στη Βιλερμπάν και ο Σάσα Βεζένκοφ στέλνει το δικό του μήνυμα πριν από τον αγώνα.",
+"also": [],
+"id": "72eb7575abad"
+},
+{
+"title": "Ορίστηκε το εξ αναβολής ντέρμπι: Πότε θα γίνει το Ολυμπιακός-ΑΕΚ",
+"url": "https://www.metrosport.gr/oristike-to-olympiakos-aek-1335894",
+"source": "metrosport",
+"source_name": "Metrosport",
+"official": false,
+"published": "2026-12-04T15:10+00:00",
+"sport": "football",
+"snippet": "Η Super League ανακοίνωσε την νέα ημερομηνία διεξαγωγής του εξ αναβολής ντέρμπι της 13ης αγωνιστικής ανάμεσα σε Ολυμπιακό και ΑΕΚ στο «Γεώργιος ...",
+"also": [],
+"id": "bbea41aa5e60"
+},
 {
 "title": "Ολυμπιακός: Το πρόγραμμα των ερυθρόλευκων μέχρι το τέλος του χρόνου",
 "url": "https://www.sdna.gr/podosfairo/1493300_olympiakos-programma-ton-erythroleykon-mehri-telos-toy-hronoy",
@@ -255,7 +279,15 @@
 "published": "2026-12-04T12:45+00:00",
 "sport": "football",
 "snippet": "Ο Ιμράν Λούζα αναφέρθηκε στο σοκαριστικό περιστατικό της διάρρηξης του σπιτιού του, το βράδυ του Ολυμπιακός - Παναθηναϊκός και τόνισε πως είναι καλά ο ίδιος…",
-"also": [],
+"also": [
+{
+"source": "ertsports",
+"source_name": "ERT Sports",
+"url": "https://www.ertsports.gr/omades/panathinaikos/o-louza-epese-thyma-diarriksis-to-vrady-tou-ntermpi-kypellou-me-ton-olympiako/",
+"title": "Ο Λούζα έπεσε θύμα διάρρηξης το βράδυ του ντέρμπι Κυπέλλου με τον Ολυμπιακό",
+"published": "2026-12-04T15:08+00:00"
+}
+],
 "id": "c583ef535890"
 },
 {
@@ -5062,30 +5094,6 @@
 "snippet": "Το παιχνίδι με τον Πανσερραϊκό έχει μπροστά του ο Άρης, πριν συνεχίσει το κολύμπι στα βαθιά στη Stoiximan Super League, παίζοντας τη 13η αγωνιστική με...",
 "also": [],
 "id": "adfa34104897"
-},
-{
-"title": "Νικολακόπουλος: Ο μάνατζερ του Πιρόλα δουλεύει για να φέρει πρόταση στον Ολυμπιακό | Galacticos by Elabet",
-"url": "https://www.gazzetta.gr/football/superleague/2591309/i-thesi-toy-zota-kastro-tis-aek-pisteyo-toy-lisi-galacticos-elabet",
-"source": "gazzetta",
-"source_name": "Gazzetta",
-"official": false,
-"published": "2026-12-01T09:24+00:00",
-"sport": "football",
-"snippet": "Συντονιστείτε στις 13:30 στους Galacticos by Elabet, που έχουν όλο το ρεπορτάζ των ομάδων της Superleague.",
-"also": [],
-"id": "1a9d33a34da3"
-},
-{
-"title": "Ο Ολυμπιακός δεν γίνεται να παίζει κορόνα γράμματα την Ευρώπη με τον Ορτέγκα",
-"url": "https://sportime.gr/olimpiakos/o-olimpiakos-den-ginete-na-pezi-korona-grammata-tin-evropi-me-ton-ortegka?utm_source=rss&utm_medium=feed&utm_campaign=feed_all",
-"source": "sportime",
-"source_name": "Sportime",
-"official": false,
-"published": "2026-12-01T09:23+00:00",
-"sport": "football",
-"snippet": "Ο Ολυμπιακός στηρίζεται στον Στέφαν Ορτέγκα στην Ευρώπη και η περίπτωση του Πόποβιτς επηρεάζει ακόμη και τις μεταγραφικές επιλογές του Ιανουαρίου.",
-"also": [],
-"id": "fe98b62ae573"
 }
 ]
 }
