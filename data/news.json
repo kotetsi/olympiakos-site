@@ -1,7 +1,43 @@
 {
-"generated_at": "2026-12-04T18:20:48+00:00",
+"generated_at": "2026-12-04T18:35:58+00:00",
 "count": 400,
 "items": [
+{
+"title": "Η 12άδα του Ολυμπιακού απέναντι στη Βιλερμπάν",
+"url": "https://www.ertsports.gr/mpasket/euroleague/i-12ada-tou-olympiakou-apenanti-sti-vilermpan/",
+"source": "ertsports",
+"source_name": "ERT Sports",
+"official": false,
+"published": "2026-12-04T18:34+00:00",
+"sport": "basket",
+"snippet": "Έγινε γνωστή η 12άδα του Ολυμπιακού για την αναμέτρηση με τη Βιλερμπάν στη \"SUNEL Arena\", με τον Κόντι Μίλερ-Μακιντάιρ να επιστρέφει στη διάθεση του Γιώργου…",
+"also": [],
+"id": "b70811840a72"
+},
+{
+"title": "Ολυμπιακός: Η δωδεκάδα για το ματς με τη Βιλερμπάν – Επιστροφή ΜακΙντάιρ",
+"url": "https://www.novasports.gr/sport/mpasket/event/euroleague/article/15269298/olympiakos-i-dodekada-gia-to-mats-me-ti-vilermpan-epistrofi-makintair/",
+"source": "novasports",
+"source_name": "Novasports",
+"official": false,
+"published": "2026-12-04T18:29+00:00",
+"sport": "basket",
+"snippet": "Επιστροφή του Μίλερ-ΜακΙντάιρ στη 12άδα του Ολυμπιακού για το ματς με τη Βιλερμπάν. Ο Αμερικανός γκαρντ ξεπέρασε την ίωση που τον ταλαιπώρησε και βρίσκεται…",
+"also": [],
+"id": "a022413c6698"
+},
+{
+"title": "Ολυμπιακός - Βιλερμπάν: Η «ερυθρόλευκη» δωδεκάδα",
+"url": "https://www.gazzetta.gr/basketball/euroleague/2592292/olympiakos-bilermpan-i-erythroleyki-dodekada",
+"source": "gazzetta",
+"source_name": "Gazzetta",
+"official": false,
+"published": "2026-12-04T18:22+00:00",
+"sport": "basket",
+"snippet": "Γνωστή έγινε η δωδεκάδα του Ολυμπιακού ενόψει της εντός έδρας αναμέτρησης κόντρα στη Βιλερμπάν.",
+"also": [],
+"id": "38e15df30bf2"
+},
 {
 "title": "Υπεράνω Όλων: Ο Ολυμπιακός δεν φοβάται κανέναν, απλά τους σέβεται όλους",
 "url": "https://sportday.gr/podosfairo/367517_yperano-olon-o-olympiakos-den-fovatai-kanenan-apla-tous-sevetai-olous.html",
@@ -5058,42 +5094,6 @@
 }
 ],
 "id": "f5bf262aa453"
-},
-{
-"title": "Ολυμπιακός: Όλοι οι διαθέσιμοι στην αποστολή για το ντέρμπι!",
-"url": "http://www.sport-fm.gr/article/5164704",
-"source": "sport-fm",
-"source_name": "Sport FM",
-"official": false,
-"published": "2026-12-01T11:50+00:00",
-"sport": "football",
-"snippet": "Άπαντες παρόντες, από τους διαθέσιμους ποδοσφαιριστές, στην αποστολή του Ολυμπιακού για το ντέρμπι με τον Παναθηναϊκό. Μέσα και ο νεαρός Αβραμούλης.",
-"also": [],
-"id": "0ab382f39388"
-},
-{
-"title": "Νικολακόπουλος: «Και στις τρεις γραμμές θα ψαχτεί μεταγραφικά ο Ολυμπιακός»",
-"url": "http://www.sport-fm.gr/article/5164703",
-"source": "sport-fm",
-"source_name": "Sport FM",
-"official": false,
-"published": "2026-12-01T11:47+00:00",
-"sport": "football",
-"snippet": "Ακούστε το ρεπορτάζ του Κώστα Νικολακόπουλου στον bwinΣΠΟΡ FM 94,6 για τον Ολυμπιακό.",
-"also": [],
-"id": "126189d5c688"
-},
-{
-"title": "Ολυμπιακός: Ο Ρέτσος δεν χρειάζεται να πάρει πίσω τη θέση του",
-"url": "https://sportime.gr/olimpiakos/olimpiakos-o-retsos-den-chriazete-na-pari-piso-ti-thesi-tou?utm_source=rss&utm_medium=feed&utm_campaign=feed_all",
-"source": "sportime",
-"source_name": "Sportime",
-"official": false,
-"published": "2026-12-01T11:43+00:00",
-"sport": "general",
-"snippet": "Ο Παναγιώτης Ρέτσος δίνει στον Αλγουαθίλ τη δυνατότητα να λύσει ένα σημαντικό πρόβλημα του Ολυμπιακού στη μεσαία γραμμή ενόψει των ευρωπαϊκών αγώνων.",
-"also": [],
-"id": "fa0f9beb6123"
 }
 ]
 }
