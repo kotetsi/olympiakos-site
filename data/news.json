@@ -1,7 +1,19 @@
 {
-"generated_at": "2026-12-04T08:30:23+00:00",
+"generated_at": "2026-12-04T08:45:36+00:00",
 "count": 400,
 "items": [
+{
+"title": "Ολυμπιακός: Επιστροφές εν όψει της Τσέλιε",
+"url": "https://www.novasports.gr/sport/podosfairo/event/super-league-1/article/15268143/olympiakos-epistrofes-en-opsei-tis-tselie/",
+"source": "novasports",
+"source_name": "Novasports",
+"official": false,
+"published": "2026-12-04T08:31+00:00",
+"sport": "football",
+"snippet": "Οι «ερυθρόλευκοι» θα αντιμετωπίσουν τη σλοβένικη ομάδα εκτός έδρας την ερχόμενη Πέμπτη στις 19:45, με στόχο την επιστροφή στις νίκες, μετά την εντός έδρας ήττα…",
+"also": [],
+"id": "35633dcd95d3"
+},
 {
 "title": "Βιρβίλης στο Gazzetta Magazino για το Ολυμπιακός - ΑΕΚ: Οριστικά το ματς της αναβολής πριν τα Χριστούγεννα",
 "url": "https://www.gazzetta.gr/football/superleague/2592121/birbilis-sto-gazzetta-magazino-oristiko-mats-tis-anabolis-prin-ta",
@@ -5043,18 +5055,6 @@
 "snippet": "Δε θα αργήσει η στιγμή που ο Ιμανόλ Αλγουαθίλ θα ακούσει σε σύνθημα το όνομά του από τις κερκίδες του Καραϊσκάκη...",
 "also": [],
 "id": "855a34f4fb36"
-},
-{
-"title": "Έφυγαν ήδη 30.000 εισιτήρια για το ντέρμπι “αιωνίων” στο Κύπελλο Ελλάδος",
-"url": "https://www.ertsports.gr/omades/olympiakos/efygan-idi-30-000-eisitiria-gia-to-ntermpi-aionion-sto-kypello-ellados/",
-"source": "ertsports",
-"source_name": "ERT Sports",
-"official": false,
-"published": "2026-11-30T18:30+00:00",
-"sport": "football",
-"snippet": "Ιδιαίτερα αυξημένο είναι το ενδιαφέρον των φίλων του Ολυμπιακού για το μεγάλο παιχνίδι απέναντι στον Παναθηναϊκό, καθώς ήδη 30.000 εισιτήρια έχουν διατεθεί…",
-"also": [],
-"id": "16ea845c0c00"
 }
 ]
 }
