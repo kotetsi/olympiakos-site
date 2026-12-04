@@ -1,7 +1,31 @@
 {
-"generated_at": "2026-12-04T17:20:18+00:00",
+"generated_at": "2026-12-04T17:35:24+00:00",
 "count": 400,
 "items": [
+{
+"title": "Ολυμπιακός – Βιλερμπάν: Τι ώρα παίζουν και ποιο κανάλι δείχνει το ματς",
+"url": "https://sportime.gr/basket/olimpiakos-vilermpan-ti-ora-pezoun-ke-pio-kanali-dichni-to-mats?utm_source=rss&utm_medium=feed&utm_campaign=feed_all",
+"source": "sportime",
+"source_name": "Sportime",
+"official": false,
+"published": "2026-12-04T17:28+00:00",
+"sport": "basket",
+"snippet": "Ο Ολυμπιακός υποδέχεται τη Βιλερμπάν στη SUNEL Arena για τη 15η αγωνιστική της Euroleague. Η ώρα έναρξης και το κανάλι της τηλεοπτικής μετάδοσης.",
+"also": [],
+"id": "96cd4a667a99"
+},
+{
+"title": "ΜακΚίσικ: «Ποιος μεταδίδει ψευδείς πληροφορίες για τη ζωη μου; Καλή τύχη στον Ολυμπιακό σήμερα!»",
+"url": "https://www.gazzetta.gr/basketball/euroleague/2592273/makkisik-poios-metadidei-pseydeis-plirofories-gia-ti-zoi-moy-kali",
+"source": "gazzetta",
+"source_name": "Gazzetta",
+"official": false,
+"published": "2026-12-04T17:24+00:00",
+"sport": "basket",
+"snippet": "Ο Σακίλ ΜακΚίσικ πήρε θέση μέσω των social media, αφήνοντας αιχμές για δημοσιεύματα εθνικών Μέσων που θεωρεί πως πλήττουν την εικόνα του, ενώ παράλληλα έστειλε…",
+"also": [],
+"id": "4b7e841b3ec8"
+},
 {
 "title": "Ολυμπιακός – ΜακΚίσικ: Το «εμπόδιο» και η επιθυμία!",
 "url": "https://www.novasports.gr/sport/mpasket/event/playmakers/article/15268835/olympiakos-makkisik-to-empodio-kai-i-epithymia/",
@@ -35,7 +59,15 @@
 "published": "2026-12-04T15:54+00:00",
 "sport": "football",
 "snippet": "Ο Ολυμπιακός μέσα σε διάστημα 13 ημέρων θα δώσει τα 4 τελευταία του παιχνίδια για το 2026, εκ των οποίων τα τρία εντός Αττικής.",
-"also": [],
+"also": [
+{
+"source": "sportday",
+"source_name": "Sportday",
+"url": "https://sportday.gr/podosfairo/367515_olympiakos-etsi-diamorfonetai-to-programma-eos-to-telos-tis-chronias-meta-ton-orismo-tou-ntermpi-me-tin-aek.html",
+"title": "Ολυμπιακός: Έτσι διαμορφώνεται το πρόγραμμα έως το τέλος της χρονιάς μετά τον ορισμό του ντέρμπι με την ΑΕΚ",
+"published": "2026-12-04T17:26+00:00"
+}
+],
 "id": "4e0f9eaf4ec7"
 },
 {
@@ -5062,30 +5094,6 @@
 "snippet": "Το πρόγραμμα, οι σπίκερ και οι ρεπόρτερ των οκτώ ταυτόχρονων μεταδόσεων. Γράφει ο Μιντιάρχης, Νίκος Μποζιονέλος",
 "also": [],
 "id": "000f355aa7fb"
-},
-{
-"title": "Superbet Κύπελλο Ελλάδας: Ποιος περιγράφει το Παναθηναϊκός – Ολυμπιακός και τα άλλα επτά ματς της League Phase",
-"url": "https://www.sdna.gr/monimes-stiles/media/1492265_superbet-kypello-elladas-poios-perigrafei-panathinaikos-olympiakos-kai",
-"source": "sdna",
-"source_name": "SDNA",
-"official": false,
-"published": "2026-12-01T11:29+00:00",
-"sport": "general",
-"snippet": "Το πρόγραμμα, οι σπίκερ και οι ρεπόρτερ των οκτώ ταυτόχρονων μεταδόσεων. Γράφει ο Μιντιάρχης, Νίκος Μποζιονέλος",
-"also": [],
-"id": "54e1435203e9"
-},
-{
-"title": "Παναθηναϊκός: Με τον Πελίστρι και τους νεαρούς Τερζή – Ιωάννου η αποστολή για το ντέρμπι “αιωνίων”",
-"url": "https://www.ertsports.gr/podosfairo/kypello-podosfairo/panathinaikos-me-ton-pelistri-kai-tous-nearous-terzi-ioannou-i-apostoli-gia-to-ntermpi-aionion/",
-"source": "ertsports",
-"source_name": "ERT Sports",
-"official": false,
-"published": "2026-12-01T11:25+00:00",
-"sport": "football",
-"snippet": "Ο Παναθηναϊκός αντιμετωπίζει αύριο (2/12, 19:00, ΕΡΑ ΣΠΟΡ) τον Ολυμπιακό στο \"Γεώργιος Καραϊσκάκης\" για την 5η και τελευταία αγωνιστική της League Phase του…",
-"also": [],
-"id": "e4175665e889"
 }
 ]
 }
