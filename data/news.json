@@ -1,7 +1,19 @@
 {
-"generated_at": "2026-12-04T05:43:59+00:00",
+"generated_at": "2026-12-04T05:59:07+00:00",
 "count": 400,
 "items": [
+{
+"title": "Ολυμπιακός: Με Γιάρεμτσουκ και Έσε στο Τσέλιε",
+"url": "http://www.sport-fm.gr/article/5165278",
+"source": "sport-fm",
+"source_name": "Sport FM",
+"official": false,
+"published": "2026-12-04T05:53+00:00",
+"sport": "general",
+"snippet": "Ο Ολυμπιακός γεμίζει μπαταρίες και στρέφεται στο ματς της Πέμπτης με την Τσέλιε στη Σλοβενία.",
+"also": [],
+"id": "2a9fcae1f77e"
+},
 {
 "title": "Οι αθλητικές μεταδόσεις της ημέρας (4/12): Πού θα δούμε το Ελλάδα-Σενεγάλη, το Μπεσίκτας-Παναθηναϊκός και το Ολυμπιακός-Βιλερμπάν",
 "url": "https://www.sdna.gr/monimes-stiles/metadoseis-tv/1493144_oi-athlitikes-metadoseis-tis-imeras-4/12-poy-tha-doyme-ellada",
@@ -5058,18 +5070,6 @@
 "snippet": "Ο Νίκος Πλώτας έκανε το ντεμπούτο του στην Εθνική Ανδρών και ο Γιώργος Μπαρτζώκας έχει έναν επιπλέον λόγο να τον αξιοποιήσει στην περιφέρεια του Ολυμπιακού.",
 "also": [],
 "id": "902794e34e16"
-},
-{
-"title": "Νέο ΣΕΦ: Η πρώτη συναυλία που ανακοινώθηκε για το ανακαινισμένο γήπεδο του Ολυμπιακού",
-"url": "https://www.gazzetta.gr/plus/2591072/neo-sef-i-proti-synaylia-poy-anakoinothike-gia-anakainismeno-gipedo-toy-olympiakoy",
-"source": "gazzetta",
-"source_name": "Gazzetta",
-"official": false,
-"published": "2026-11-30T12:12+00:00",
-"sport": "basket",
-"snippet": "Οι φίλοι του Ολυμπιακού περιμένουν να δουν τη νέα μορφή του γηπέδου τους, όμως η πρώτη μεγάλη ανακοίνωση για το ανακαινισμένο ΣΕΦ ήρθε μέσα από τη συναυλία του…",
-"also": [],
-"id": "a7e25032dd61"
 }
 ]
 }
