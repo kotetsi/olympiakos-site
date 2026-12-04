@@ -1,5 +1,5 @@
 {
-"generated_at": "2026-12-04T16:04:39+00:00",
+"generated_at": "2026-12-04T16:19:39+00:00",
 "count": 400,
 "items": [
 {
@@ -157,6 +157,18 @@
 "snippet": "Οι θύρες 5 και 6 εξαιρέθηκαν από την αρχική προκράτηση διαρκείας του νέου ΣΕΦ, με την ΚΑΕ Ολυμπιακός να έχει προαναγγείλει ξεχωριστή ενημέρωση.",
 "also": [],
 "id": "4fefe03dda47"
+},
+{
+"title": "Ορίστηκε το Ολυμπιακός-ΑΕΚ για τις 23/12",
+"url": "https://www.ertsports.gr/super-league/oristike-to-olympiakos-aek-gia-tis-23-12/",
+"source": "ertsports",
+"source_name": "ERT Sports",
+"official": false,
+"published": "2026-12-04T15:00+00:00",
+"sport": "football",
+"snippet": "Η αρχική ημερομηνία του αγώνα Ολυμπιακός-ΑΕΚ ήταν το Σάββατο 5 Δεκεμβρίου, στις 20:00, στο «Γ. Καραϊσκάκης». Ωστόσο, ο Ολυμπιακός ζήτησε τη μετάθεσή του…",
+"also": [],
+"id": "b5d958424e04"
 },
 {
 "title": "Ισόπαλοι οι Νέοι με ΑΕΚ",
@@ -5074,26 +5086,6 @@
 "snippet": "Σε εξέλιξη βρίσκονται οι εργασίες αναβάθμισης στο Στάδιο Ειρήνης και Φιλίας, με την ΚΑΕ Ολυμπιακός να «τρέχει» τις αλλαγές στο νέο ΣΕΦ. Ωστόσο, το φαληρικό…",
 "also": [],
 "id": "a751f241dcf3"
-},
-{
-"title": "Παναθηναϊκός: Με «γεμάτη» αποστολή στο ντέρμπι με Ολυμπιακό",
-"url": "http://www.sport-fm.gr/article/5164696",
-"source": "sport-fm",
-"source_name": "Sport FM",
-"official": false,
-"published": "2026-12-01T11:12+00:00",
-"sport": "general",
-"snippet": "Άπαντες πλην των τραυματιών και του Πάλμερ-Μπράουν συμπεριλαμβάνονται στην αποστολή του Παναθηναϊκού για το ντέρμπι του Superbet Κυπέλλου απέναντι στον…",
-"also": [
-{
-"source": "novasports",
-"source_name": "Novasports",
-"url": "https://www.novasports.gr/sport/podosfairo/event/super-league-1/article/15262813/panathinaikos-me-pelistri-i-apostoli-gia-to-ntermpi-me-ton-olympiako/",
-"title": "Παναθηναϊκός: Με Πελίστρι η αποστολή για το ντέρμπι με τον Ολυμπιακό",
-"published": "2026-12-01T11:21+00:00"
-}
-],
-"id": "2c0caf681e9c"
 }
 ]
 }
