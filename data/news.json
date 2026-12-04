@@ -1,7 +1,83 @@
 {
-"generated_at": "2026-12-04T14:48:50+00:00",
+"generated_at": "2026-12-04T15:03:58+00:00",
 "count": 400,
 "items": [
+{
+"title": "Ισόπαλοι οι Νέοι με ΑΕΚ",
+"url": "https://www.olympiacos.org/2026/12/04/isopaloi-oi-neoi-me-aek/",
+"source": "olympiacos-org",
+"source_name": "Olympiacos.org",
+"official": true,
+"published": "2026-12-04T14:58+00:00",
+"sport": "football",
+"snippet": "Η Κ19 του Ολυμπιακού έμεινε στο 1-1 με την ΑΕΚ στο Ρέντη.",
+"also": [],
+"id": "c63d1ce2b5cd"
+},
+{
+"title": "Ολυμπιακός: Επιστρέφει με Τσέλιε ο Έσε – Αγώνας δρόμου για Μπέιλι ενόψει ΑΕΚ",
+"url": "https://www.novasports.gr/sport/podosfairo/event/uefa-europa-league/article/15268621/olympiakos-epistrefei-me-tselie-o-ese-agonas-dromou-gia-mpeili-enopsei-aek/",
+"source": "novasports",
+"source_name": "Novasports",
+"official": false,
+"published": "2026-12-04T14:54+00:00",
+"sport": "football",
+"snippet": "Ο Αργεντινός μέσος έχει ανεβάσει στροφές στις εγκαταστάσεις του Ρέντη και αναμένεται να βρεθεί στην αποστολή για το ταξίδι στη Σλοβενία. Ο Σαντιάγκο Έσε είχε…",
+"also": [],
+"id": "b4dd441946cf"
+},
+{
+"title": "Ολυμπιακός - ΑΕΚ: Η μέρα και η ώρα του εξ αναβολής ντέρμπι",
+"url": "https://www.gazzetta.gr/football/superleague/2592222/olympiakos-aek-i-mera-kai-i-ora-toy-ex-anabolis-ntermpi",
+"source": "gazzetta",
+"source_name": "Gazzetta",
+"official": false,
+"published": "2026-12-04T14:52+00:00",
+"sport": "football",
+"snippet": "Η Super League επισημοποίησε ότι το εξ αναβολής ντέρμπι μεταξύ του Ολυμπιακού και της ΑΕΚ θα γίνει στις 23 Δεκεμβρίου, στις 20:00.",
+"also": [
+{
+"source": "sportday",
+"source_name": "Sportday",
+"url": "https://sportday.gr/podosfairo/367502_olympiakos-aek-i-mera-kai-i-ora-tou-ntermpi.html",
+"title": "Ολυμπιακός-ΑΕΚ: Η μέρα και η ώρα του ντέρμπι",
+"published": "2026-12-04T14:55+00:00"
+}
+],
+"id": "0620816996f3"
+},
+{
+"title": "Την Τετάρτη (23/12) το Ολυμπιακός - ΑΕΚ",
+"url": "https://www.sdna.gr/podosfairo/1493293_tin-tetarti-23/12-olympiakos-aek",
+"source": "sdna",
+"source_name": "SDNA",
+"official": false,
+"published": "2026-12-04T14:46+00:00",
+"sport": "football",
+"snippet": "Με ανακοίνωση που εξέδωσε η Super League γνωστοποίησε πως ορίστηκε το εξ αναβολής ντέρμπι του Ολυμπιακού με την ΑΕΚ στο Γ. Καραϊσκάκης. Το μεγάλο...",
+"also": [],
+"id": "62a048497321"
+},
+{
+"title": "Ορίστηκε το εξ’ αναβολής Ολυμπιακός – ΑΕΚ",
+"url": "https://www.novasports.gr/sport/podosfairo/event/super-league-1/article/15268706/oristike-to-eks-anavolis-olympiakos-aek/",
+"source": "novasports",
+"source_name": "Novasports",
+"official": false,
+"published": "2026-12-04T14:46+00:00",
+"sport": "football",
+"snippet": "Την Τετάρτη 23 Δεκεμβρίου και ώρα 20:00 θα διεξαχθεί στο «Γ. Καραϊσκάκης» το ντέρμπι Ολυμπιακός – ΑΕΚ για τη 13η αγωνιστική του πρωταθλήματος. Η αναμέτρηση…",
+"also": [
+{
+"source": "sport-fm",
+"source_name": "Sport FM",
+"url": "http://www.sport-fm.gr/article/5165388",
+"title": "Ορίστηκε το Ολυμπιακός-ΑΕΚ!",
+"published": "2026-12-04T14:52+00:00"
+}
+],
+"id": "9db3403c36ac"
+},
 {
 "title": "Βιλερμπάν: Με σημαντικές απουσίες κόντρα στον Ολυμπιακό",
 "url": "https://www.novasports.gr/sport/mpasket/event/euroleague/article/15268616/vilermpan-me-simantikes-apousies-kontra-ston-olympiako/",
@@ -5010,66 +5086,6 @@
 "snippet": "Ακούστε το ρεπορτάζ του Νίκου Σταματέλου στον bwinΣΠΟΡ FM 94,6 για τον Ολυμπιακό.",
 "also": [],
 "id": "c18714ea562b"
-},
-{
-"title": "Ολυμπιακός: Το ντέρμπι με τον Παναθηναϊκό, ο Μονκαντά και οι μεταγραφικές αποφάσεις του Ιανουαρίου (audio)",
-"url": "https://www.ertsports.gr/era-spor/olympiakos-to-ntermpi-me-ton-panathinaiko-o-monkanta-kai-oi-metagrafikes-apofaseis-tou-ianouariou-audio/",
-"source": "ertsports",
-"source_name": "ERT Sports",
-"official": false,
-"published": "2026-12-01T08:59+00:00",
-"sport": "football",
-"snippet": "Ο Ολυμπιακός αντιμετωπίζει το ντέρμπι με τον Παναθηναϊκό με την ίδια αγωνιστική νοοτροπία που έχει καθιερώσει ο Ιμανόλ Αλγουαθίλ, την ώρα που η προσοχή του…",
-"also": [],
-"id": "cd3bb833b5d5"
-},
-{
-"title": "Μίλαν: Ενεργοποιεί τη ρήτρα του Χάτσινσον από την Νότιγχαμ",
-"url": "https://www.sdna.gr/podosfairo/1492215_milan-energopoiei-ti-ritra-toy-hatsinson-apo-tin-notigham",
-"source": "sdna",
-"source_name": "SDNA",
-"official": false,
-"published": "2026-12-01T08:40+00:00",
-"sport": "football",
-"snippet": "Έτοιμη να πληρώσει τη ρήτρα για να κάνει δικό της τον... δήμιο του Ολυμπιακού στο Καραϊσκάκη, Ομάρι Χάτσινσον, είναι η Μίλαν.",
-"also": [],
-"id": "9a34e562870f"
-},
-{
-"title": "Ολυμπιακός: Ο Ζότα Σίλβα χρειάζεται έναν φορ που δεν του μοιάζει",
-"url": "https://sportime.gr/olimpiakos/olimpiakos-o-zota-silva-chriazete-enan-for-pou-den-tou-miazi?utm_source=rss&utm_medium=feed&utm_campaign=feed_all",
-"source": "sportime",
-"source_name": "Sportime",
-"official": false,
-"published": "2026-12-01T08:26+00:00",
-"sport": "football",
-"snippet": "Ο Ζότα Σίλβα αλλάζει τις ανάγκες του Ολυμπιακού στην επίθεση και τα χαρακτηριστικά του φορ που χρειάζεται η ομάδα στη μεταγραφική περίοδο του Ιανουαρίου.",
-"also": [],
-"id": "752cf8749cc4"
-},
-{
-"title": "Στο σημερινό Center Fox τα προπονητικά διλήμματα Ολυμπιακού & Παναθηναϊκού, τα \"πρέπει\" ΑΕΚ, ΠΑΟΚ & οι μπασκετικές εξελίξεις",
-"url": "https://www.sdna.gr/genikes-eidiseis/1492201_sto-simerino-center-fox-ta-proponitika-dilimmata-olympiakoy-panathinaikoy",
-"source": "sdna",
-"source_name": "SDNA",
-"official": false,
-"published": "2026-12-01T07:55+00:00",
-"sport": "basket",
-"snippet": "Δείτε στη σημερινή εκπομπή με τους Βασίλη Βέργη και Γιάννη Σερέτη όλο το ρεπορτάζ ενόψει Κυπέλλου, αλλά και όλες οι εξελίξεις στο μπάσκετ.",
-"also": [],
-"id": "0a2172377cdb"
-},
-{
-"title": "Έρχεται μεταγραφή στον Ολυμπιακό πριν την Βιλερμπάν; Τι γίνεται με Ντόρσεϊ; | Gazz Floor by Novibet",
-"url": "https://www.gazzetta.gr/basketball/euroleague/2591285/metagrafologia-se-pao-osfp-ari-paok-dyskolo-programma-toy-dekembrioy",
-"source": "gazzetta",
-"source_name": "Gazzetta",
-"official": false,
-"published": "2026-12-01T07:46+00:00",
-"sport": "basket",
-"snippet": "Συντονιστείτε στις 11:00 στο Gazz Floor by Novibet για όλο το μεταγραφικό ρεπορτάζ των ομάδων της Basket League, αλλά και για όλες τις εξελίξεις για τις…",
-"also": [],
-"id": "1b7c5fcd0592"
 }
 ]
 }
