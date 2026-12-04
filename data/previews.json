@@ -344,5 +344,20 @@
   "b_team": false,
   "no_time": false,
   "comp": "Super League"
+ },
+ "2026-12-10-tselie-olympiakos": {
+  "title": "Τσέλιε - Ολυμπιακός",
+  "home": "Τσέλιε",
+  "away": "Ολυμπιακός",
+  "opp": "Τσέλιε",
+  "oly_home": false,
+  "start": "2026-12-10T17:45+00:00",
+  "channels": [
+   "COSMOTE SPORT 3",
+   "COSMOTE SPORT START"
+  ],
+  "sport": "football",
+  "b_team": false,
+  "comp": "UEFA Europa League 2026-27"
  }
 }

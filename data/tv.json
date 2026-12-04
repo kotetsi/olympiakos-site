@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-03T18:05:45+00:00",
- "count": 2,
+ "generated_at": "2026-12-04T00:09:15+00:00",
+ "count": 3,
  "items": [
   {
    "title": "Μπάσκετ: Ολυμπιακός - Βιλερμπάν",
@@ -21,10 +21,21 @@
    ],
    "sport": "volley",
    "info": "Α1 Γυναικών Volley League 2026-27. 8η Αγωνιστική. Η Volley League γυναικών διεξάγεται με τη συμμετοχή 12 ομάδων και υπόσχεται πλούσιο θέαμα και συγκινήσεις. Ο πρωταθλητής Παναθηναϊκός και ο φιναλίστ Ο"
+  },
+  {
+   "title": "Ποδόσφαιρο: Τσέλιε - Ολυμπιακός",
+   "start": "2026-12-10T17:45+00:00",
+   "end": "2026-12-10T20:00+00:00",
+   "channels": [
+    "COSMOTE SPORT 3",
+    "COSMOTE SPORT START"
+   ],
+   "sport": "football",
+   "info": "UEFA Europa League 2026-27. League Phase, 6η Αγωνιστική."
   }
  ],
  "checked": {
-  "programs": 3310,
+  "programs": 3318,
   "errors": []
  }
 }
