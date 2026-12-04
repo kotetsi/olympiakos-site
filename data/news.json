@@ -1,7 +1,31 @@
 {
-"generated_at": "2026-12-04T19:36:34+00:00",
+"generated_at": "2026-12-04T19:51:47+00:00",
 "count": 400,
 "items": [
+{
+"title": "Ολυμπιακός: Το μεταγραφικό ψάξιμο σε Αργεντινή και Βραζιλία",
+"url": "https://www.gazzetta.gr/football/superleague/2592258/olympiakos-metagrafiko-psaximo-se-argentini-kai-brazilia",
+"source": "gazzetta",
+"source_name": "Gazzetta",
+"official": false,
+"published": "2026-12-04T19:49+00:00",
+"sport": "football",
+"snippet": "Ο Ολυμπιακός παραμένει ενεργός στο μεταγραφικό παζάρι ενόψει του Γενάρη και με τσεκάρισμα και σε συγκεκριμένες αγορές εκτός της Ευρώπης.",
+"also": [],
+"id": "b90d9f579393"
+},
+{
+"title": "Φρανσίσκο is back! Πρώτος σκόρερ στην Πόλη και: “Ανυπομονώ για το ντέρμπι με Ολυμπιακό”",
+"url": "https://www.eurohoops.net/el/euroleague-el-2/2044821/fransisko-is-back-protos-skorer-stin-poli-ke-anipomono-gia-to-ntermpi-me-olimpiako/",
+"source": "eurohoops",
+"source_name": "Eurohoops",
+"official": false,
+"published": "2026-12-04T19:43+00:00",
+"sport": "basket",
+"snippet": "Ο Σιλβέν Φρανσίσκο επέστρεψε σε διψήφια νούμερα στο σκοράρισμα (21π.) στη νίκη του Παναθηναϊκού επί της Μπεσίκτας και δήλωσε ανυπόμονος για το ντέρμπι με τον…",
+"also": [],
+"id": "b61beee5095b"
+},
 {
 "title": "Εβάν Φουρνιέ: Τήρησε την υπόσχεσή του σε νεαρό φίλαθλο του Ολυμπιακού",
 "url": "https://www.gazzetta.gr/basketball/euroleague/2592324/eban-foyrnie-tirise-tin-yposhesi-toy-se-nearo-filathlo-toy-olympiakoy",
@@ -5047,30 +5071,6 @@
 "snippet": "Η ΚΑΕ Παναθηναϊκός έκανε γνωστό πως βγήκαν στον «αέρα» τα εισιτήρια ενόψει της αναμέτρησης κόντρα στον Ολυμπιακό.",
 "also": [],
 "id": "62decf7c779d"
-},
-{
-"title": "Ολυμπιακός: Η εξίσωση της ενδεκάδας για το ντέρμπι με τον Παναθηναϊκό",
-"url": "https://www.sdna.gr/podosfairo/1492321_olympiakos-i-exisosi-tis-endekadas-gia-ntermpi-me-ton-panathinaiko",
-"source": "sdna",
-"source_name": "SDNA",
-"official": false,
-"published": "2026-12-01T15:02+00:00",
-"sport": "football",
-"snippet": "Αρκετές αλλαγές ετοιμάζει ο Ιμανόλ Αλγκουαθίλ για το ντέρμπι Κυπέλλου με τον Παναθηναϊκό, με ανοιχτές θέσεις σε όλες τις γραμμές του Ολυμπιακού.",
-"also": [],
-"id": "02ab74abceab"
-},
-{
-"title": "Για τη βουτιά του Γιαννιώτα μίλησε ο Κουτσιαύτης – Τι άλλο είπε για τη διαιτησία του Άρης – Ολυμπιακός",
-"url": "https://sportime.gr/epo-diaitisia/gia-ti-voutia-tou-gianniota-milise-o-koutsiaftis-ti-allo-ipe-gia-ti-dietisia-tou-aris-olimpiakos?utm_source=rss&utm_medium=feed&utm_campaign=feed_all",
-"source": "sportime",
-"source_name": "Sportime",
-"official": false,
-"published": "2026-12-01T13:45+00:00",
-"sport": "general",
-"snippet": "Ο Αριστομένης Κουτσιαύτης σχολίασε στο OPEN τη βουτιά του Γιαννιώτα και τη φάση με τον Μπρούνο για την οποία διαμαρτύρεται ο Άρης.",
-"also": [],
-"id": "2eb524311d69"
 }
 ]
 }
