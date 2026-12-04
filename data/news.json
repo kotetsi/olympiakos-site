@@ -1,7 +1,31 @@
 {
-"generated_at": "2026-12-04T13:18:00+00:00",
+"generated_at": "2026-12-04T13:33:11+00:00",
 "count": 400,
 "items": [
+{
+"title": "ΜακΚίσικ για Ολυμπιακό: “Ένιωσα μία τεράστια ανακούφιση όταν κατακτήσαμε την Ευρωλίγκα”",
+"url": "https://www.eurohoops.net/el/euroleague-el-2/2044656/makkisik-gia-olimpiako-eniosa-mia-terastia-anakoufisi-otan-kataktisame-tin-evroligka/",
+"source": "eurohoops",
+"source_name": "Eurohoops",
+"official": false,
+"published": "2026-12-04T13:22+00:00",
+"sport": "basket",
+"snippet": "Ο Σακίλ ΜακΚίσικ παραχώρησε συνέντευξη στο τουρκικό πρακτορείο ειδήσεων Αναντολού. The post ΜακΚίσικ για Ολυμπιακό: “Ένιωσα μία τεράστια ανακούφιση όταν…",
+"also": [],
+"id": "6f236c37672a"
+},
+{
+"title": "ΜακΚίσικ: «Έζησα κορυφαίες στιγμές στον Ολυμπιακό, ένιωσα τεράστια ανακούφιση όταν κατέκτησα την Ευρωλίγκα»",
+"url": "http://www.sport-fm.gr/article/5165372",
+"source": "sport-fm",
+"source_name": "Sport FM",
+"official": false,
+"published": "2026-12-04T13:08+00:00",
+"sport": "basket",
+"snippet": "Για τον Ολυμπιακό, τη ζωή στην Τουρκία και την Τουρκ Τέλεκομ μίλησε ο Σακίλ ΜακΚίσικ σε συνέντευξη που παραχώρησε.",
+"also": [],
+"id": "8bff8b0498f3"
+},
 {
 "title": "ΜακΚίσικ: «Ο Ολυμπιακός με ωρίμασε»",
 "url": "https://www.gazzetta.gr/basketball/euroleague/2592191/makkisik-o-olympiakos-me-orimase",
@@ -5046,38 +5070,6 @@
 "snippet": "Τις μεταγραφικές κινήσεις του Ιανουαρίου θα αποφασίσουν στον Ολυμπιακό.",
 "also": [],
 "id": "9a4da758c751"
-},
-{
-"title": "Παναθηναϊκός: Με αλλαγές κόντρα στον Ολυμπιακό",
-"url": "http://www.sport-fm.gr/article/5164616",
-"source": "sport-fm",
-"source_name": "Sport FM",
-"official": false,
-"published": "2026-12-01T06:06+00:00",
-"sport": "general",
-"snippet": "Οι σίγουροι Κάτρης και Κοντούρης και οι παίκτες που διεκδικούν θέση στην ενδεκάδα του Παναθηναϊκού για το αυριανό ντέρμπι του Superbet Κυπέλλου απέναντι στον…",
-"also": [
-{
-"source": "metrosport",
-"source_name": "Metrosport",
-"url": "https://www.metrosport.gr/o-1335465",
-"title": "Παναθηναϊκός: Ροτέισον Νίστρουπ και αλλαγές κόντρα στον Ολυμπιακό",
-"published": "2026-12-01T14:45+00:00"
-}
-],
-"id": "082db30fd9fd"
-},
-{
-"title": "Ολυμπιακός: Έρχεται ο Μονκαδά και φέρνει εξελίξεις στα μεταγραφικά",
-"url": "http://www.sport-fm.gr/article/5164615",
-"source": "sport-fm",
-"source_name": "Sport FM",
-"official": false,
-"published": "2026-12-01T06:00+00:00",
-"sport": "football",
-"snippet": "Στην Ελλάδα επιστρέφει σήμερα ο Τζέφρι Μονκαδά, δρομολογώντας εξελίξεις στον μεταγραφικό σχεδιασμό του Ολυμπιακού.",
-"also": [],
-"id": "c2b4376a4db5"
 }
 ]
 }
