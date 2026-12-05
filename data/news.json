@@ -1,7 +1,19 @@
 {
-"generated_at": "2026-12-05T11:14:41+00:00",
+"generated_at": "2026-12-05T11:29:50+00:00",
 "count": 400,
 "items": [
+{
+"title": "ΑΕΚ: Οι Τούρκοι ασχολήθηκαν με την αναβολή του αγώνα της με τον Ολυμπιακό!",
+"url": "https://sportday.gr/podosfairo/367569_aek-oi-tourkoi-ascholithikan-me-tin-anavoli-tou-agona-tis-me-ton-olympiako.html",
+"source": "sportday",
+"source_name": "Sportday",
+"official": false,
+"published": "2026-12-05T11:16+00:00",
+"sport": "football",
+"snippet": "Αντιδράσεις στον τουρκικό Τύπο έχει προκαλέσει η μετάθεση του ντέρμπι ανάμεσα στον Ολυμπιακό και την ΑΕΚ.",
+"also": [],
+"id": "8df72431acd6"
+},
 {
 "title": "Φρανσίσκο για ντέρμπι με Ολυμπιακό: “Το πιο σημαντικό είναι να φέρουμε μία νίκη στο σπίτι μας”",
 "url": "https://www.eurohoops.net/el/euroleague-el-2/2045152/fransisko-gia-ntermpi-me-olimpiako-to-pio-simantiko-ine-na-feroume-mia-niki-sto-spiti-mas/",
@@ -5052,18 +5064,6 @@
 "snippet": "Ο Ολυμπιακός ξεκίνησε τις επαφές με τους παίκτες που στοχεύει να ενισχυθεί στο χειμερινό μεταγραφικό παζάρι, ενώ υπάρχει και η περίπτωση του Τιάγκο Νους",
 "also": [],
 "id": "021a623b1ad9"
-},
-{
-"title": "Ολυμπιακός: To πλάνο του Αλγουαθίλ για το ντέρμπι με τον Παναθηναϊκό, οι αλλαγές και τα μεταγραφικά (audio)",
-"url": "https://www.ertsports.gr/era-spor/olympiakos-to-plano-tou-algouathil-gia-to-ntermpi-me-ton-panathinaiko-oi-allages-kai-ta-metagrafika-audio/",
-"source": "ertsports",
-"source_name": "ERT Sports",
-"official": false,
-"published": "2026-12-02T09:36+00:00",
-"sport": "football",
-"snippet": "Ο Μπάμπης Παπάζογλου μετέφερε μέσω της ΕΡΑ ΣΠΟΡ τα τελευταία νέα από το «ερυθρόλευκο» στρατόπεδο, αναφέρθηκε στις επιλογές του Ιμανόλ Αλγουαθίλ για το παιχνίδι…",
-"also": [],
-"id": "0fb1d9caea29"
 }
 ]
 }
