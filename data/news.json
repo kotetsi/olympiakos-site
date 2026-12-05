@@ -1,7 +1,31 @@
 {
-"generated_at": "2026-12-05T07:12:40+00:00",
+"generated_at": "2026-12-05T07:27:49+00:00",
 "count": 400,
 "items": [
+{
+"title": "Ο Μπαρτζώκας επιβεβαίωσε ότι ο Ντόρσεϊ είναι ξένο σώμα για τον Ολυμπιακό",
+"url": "https://www.metrosport.gr/o-mpartzokas-epivevaiose-oti-o-ntorsei-einai-xeno-soma-gia-ton-olympiako-1335960",
+"source": "metrosport",
+"source_name": "Metrosport",
+"official": false,
+"published": "2026-12-05T07:15+00:00",
+"sport": "general",
+"snippet": "Πέρασαν σχεδόν δύο μήνες από εκείνο το βράδυ της 13ης Οκτωβρίου στη Βαλένθια, όταν ο Τάιλερ Ντόρσεϊ περιορίστηκε σε μία πεντάλεπτο συμμετοχή για να ...",
+"also": [],
+"id": "b4946038ebfe"
+},
+{
+"title": "Ολυμπιακός: Στην τελική ευθεία το σχέδιο για το ΟΑΚΑ - Οι εξελίξεις για το νέο Καραϊσκάκη",
+"url": "http://www.sport-fm.gr/article/5165510",
+"source": "sport-fm",
+"source_name": "Sport FM",
+"official": false,
+"published": "2026-12-05T07:10+00:00",
+"sport": "football",
+"snippet": "Ο Ολυμπιακός προχωρά τον σχεδιασμό για τη μετακόμισή του στο ΟΑΚΑ, με τις επαφές να έχουν ήδη ξεκινήσει. Το χρονοδιάγραμμα για την ανακατασκευή του Καραϊσκάκη…",
+"also": [],
+"id": "5e79ae86548c"
+},
 {
 "title": "Ολυμπιακός: Ποια Βιλερμπάν, μπροστά σε τέτοιον Εβάν!",
 "url": "https://sportday.gr/blogs/depollas/367555_olympiakos-poia-vilermpan-mprosta-se-tetoion-evan.html",
@@ -5025,30 +5049,6 @@
 "snippet": "Το μενού περιλαμβάνει ντέρμπι «αιωνίων» – που είναι και πρωτοπόροι – στο «Γεώργιος Καραϊσκάκης» αλλά και τεράστιο ενδιαφέρον για το ποιες ομάδες θα…",
 "also": [],
 "id": "675609bf3523"
-},
-{
-"title": "Αθλητικές μεταδόσεις: Πού θα δείτε Ολυμπιακός-Παναθηναϊκός και τα ματς σε Κύπελλο Ελλάδας, Premier League και LaLiga",
-"url": "https://www.novasports.gr/sport/podosfairo/event/greece-kipello-elladas/article/15264092/athlitikes-metadoseis-pou-tha-deite-olympiakos-panathinaikos-kai-ta-mats-se-kypello-elladas-premier-league-kai-laliga/",
-"source": "novasports",
-"source_name": "Novasports",
-"official": false,
-"published": "2026-12-02T06:18+00:00",
-"sport": "football",
-"snippet": "Πλούσιο είναι το σημερινό πρόγραμμα των αθλητικών μεταδόσεων, με σημαντικές αναμετρήσεις σε ποδόσφαιρο και χάντμπολ. Το ενδιαφέρον στρέφεται στο Κύπελλο…",
-"also": [],
-"id": "c9f8552efad8"
-},
-{
-"title": "Ολυμπιακός - Παναθηναϊκός: Η ώρα και τα κανάλια μετάδοσης του αγώνα",
-"url": "https://www.gazzetta.gr/football/kypello-elladas/2591282/olympiakos-panathinaikos-i-ora-kai-ta-kanalia-metadosis-toy-agona",
-"source": "gazzetta",
-"source_name": "Gazzetta",
-"official": false,
-"published": "2026-12-02T06:07+00:00",
-"sport": "football",
-"snippet": "Η ώρα και τα κανάλια μετάδοσης του αποψινού (2/12) ντέρμπι αιωνίων Ολυμπιακός - Παναθηναϊκός για το Κύπελλο Ελλάδας.",
-"also": [],
-"id": "0b12c4453344"
 }
 ]
 }
