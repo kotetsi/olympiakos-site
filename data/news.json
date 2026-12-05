@@ -1,7 +1,19 @@
 {
-"generated_at": "2026-12-05T07:42:56+00:00",
+"generated_at": "2026-12-05T07:58:01+00:00",
 "count": 400,
 "items": [
+{
+"title": "«Εξετάζει τον Ιμπάρα για τη μεσαία γραμμή ο Ολυμπιακός»",
+"url": "https://www.sdna.gr/podosfairo/1493510_exetazei-ton-impara-gia-ti-mesaia-grammi-o-olympiakos",
+"source": "sdna",
+"source_name": "SDNA",
+"official": false,
+"published": "2026-12-05T07:46+00:00",
+"sport": "football",
+"snippet": "Στο στόχαστρο του Ολυμπιακού βρίσκεται ο Φρανκ Ιμπάρα, σύμφωνα με τον Εκρέμ Κονούρ.",
+"also": [],
+"id": "7fa79a2d1c94"
+},
 {
 "title": "Ο Μπαρτζώκας επιβεβαίωσε ότι ο Ντόρσεϊ είναι ξένο σώμα για τον Ολυμπιακό",
 "url": "https://www.metrosport.gr/o-mpartzokas-epivevaiose-oti-o-ntorsei-einai-xeno-soma-gia-ton-olympiako-1335960",
@@ -5037,18 +5049,6 @@
 "snippet": "Η μάχη για την πρώτη τετράδα και την απευθείας πρόκριση στα προημιτελικά και το αποψινό πρόγραμμα με τις τηλεοπτικές μεταδόσεις.",
 "also": [],
 "id": "cbd0c1a2bda8"
-},
-{
-"title": "Ντέρμπι «αιωνίων» με διακύβευμα την πρωτιά στο Κύπελλο!",
-"url": "https://www.novasports.gr/sport/podosfairo/event/greece-kipello-elladas/article/15264100/ntermpi-aionion-me-diakyveyma-tin-protia-sto-kypello/",
-"source": "novasports",
-"source_name": "Novasports",
-"official": false,
-"published": "2026-12-02T06:26+00:00",
-"sport": "football",
-"snippet": "Το μενού περιλαμβάνει ντέρμπι «αιωνίων» – που είναι και πρωτοπόροι – στο «Γεώργιος Καραϊσκάκης» αλλά και τεράστιο ενδιαφέρον για το ποιες ομάδες θα…",
-"also": [],
-"id": "675609bf3523"
 }
 ]
 }
