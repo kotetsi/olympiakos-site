@@ -1,7 +1,31 @@
 {
-"generated_at": "2026-12-05T15:01:36+00:00",
+"generated_at": "2026-12-05T15:16:41+00:00",
 "count": 400,
 "items": [
+{
+"title": "Ολυμπιακός: Με 13 παίκτες στη Λευκάδα, εκτός Ντόρσεϊ και Φουρνιέ",
+"url": "https://www.gazzetta.gr/basketball/basket-league/2592557/olympiakos-me-13-paiktes-sti-leykada-ektos-ntorsei-kai-foyrnie",
+"source": "gazzetta",
+"source_name": "Gazzetta",
+"official": false,
+"published": "2026-12-05T15:14+00:00",
+"sport": "basket",
+"snippet": "Χωρίς τον Τάιλερ Ντόρσεϊ και τον Εβάν Φουρνιέ ταξιδεύει ο Ολυμπιακός στη Λευκάδα, ενόψει της αναμέτρησης κόντρα στη Δόξα για την 9η αγωνιστική της GBL.",
+"also": [],
+"id": "18aca6644271"
+},
+{
+"title": "Χωρίς Φουρνιέ ο Ολυμπιακός στην Λευκάδα",
+"url": "https://www.sdna.gr/mpasket/1493629_horis-foyrnie-o-olympiakos-stin-leykada",
+"source": "sdna",
+"source_name": "SDNA",
+"official": false,
+"published": "2026-12-05T15:10+00:00",
+"sport": "basket",
+"snippet": "Με 13 παίκτες και χωρίς τον Εβάν Φουρνιέ θα ταξιδέψει ο Ολυμπιακός στην Λευκάδα για την αναμέτρηση με την Δόξα (17:30).",
+"also": [],
+"id": "33f6be52c990"
+},
 {
 "title": "Σπουδαίο «διπλό» για τον ΠΑΟΚ, συνεχίζει αήττητος ο Ολυμπιακός",
 "url": "https://www.sdna.gr/polo/1493621_spoydaio-diplo-gia-ton-paok-synehizei-aittitos-o-olympiakos",
@@ -5040,30 +5064,6 @@
 "snippet": "Ο Ολυμπιακός έχει βάλει ψηλά στην λίστα του για την ενίσχυση στα γκαρντ ο Λέστερ Κινιόνες, τον οποίο ξεχώρισε ο Γιώργος Μπαρτζώκας.",
 "also": [],
 "id": "dfa3a84112f4"
-},
-{
-"title": "Ολυμπιακός: Προτάθηκε ο Λέστερ Κινιόνες",
-"url": "https://www.gazzetta.gr/basketball/euroleague/2591629/olympiakos-protathike-o-lester-kiniones",
-"source": "gazzetta",
-"source_name": "Gazzetta",
-"official": false,
-"published": "2026-12-02T12:06+00:00",
-"sport": "basket",
-"snippet": "Ο Ολυμπιακός βρίσκεται στην αγορά για να ενισχύσει την περιφέρειά του με τον Λέστερ Κινιόνες να είναι ένα απο τα προτεινόμενα ονόματα.",
-"also": [],
-"id": "049abb7645b2"
-},
-{
-"title": "Αρέσει στον Ολυμπιακό ο Κινιόνες",
-"url": "http://www.sport-fm.gr/article/5164917",
-"source": "sport-fm",
-"source_name": "Sport FM",
-"official": false,
-"published": "2026-12-02T12:05+00:00",
-"sport": "general",
-"snippet": "Ο Λέστερ Κινιόνες είναι ψηλά στη λίστα του Ολυμπιακού για τις θέσεις «2»-«3».",
-"also": [],
-"id": "5ffda52c23f1"
 }
 ]
 }
