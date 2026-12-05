@@ -1,7 +1,19 @@
 {
-"generated_at": "2026-12-05T11:44:59+00:00",
+"generated_at": "2026-12-05T12:00:06+00:00",
 "count": 400,
 "items": [
+{
+"title": "Ολυμπιακός, Παναθηναϊκός: Νίκησαν τα «δύσκολα» και πλέον πάνε για το «εύκολο»!",
+"url": "https://www.gazzetta.gr/basketball/euroleague/2592505/olympiakos-panathinaikos-nikisan-ta-dyskola-kai-pleon-pane-gia-eykolo",
+"source": "gazzetta",
+"source_name": "Gazzetta",
+"official": false,
+"published": "2026-12-05T11:47+00:00",
+"sport": "basket",
+"snippet": "Ο Αντώνης Καλκαβούρας σχολιάζει το 5/5 του Ολυμπιακού και το 3/3 του Παναθηναϊκού στην Euroleague και «προθερμαίνεται» για το πρώτο εφετινό «αιώνιο»…",
+"also": [],
+"id": "0859c43772b0"
+},
 {
 "title": "ΑΕΚ: Οι Τούρκοι ασχολήθηκαν με την αναβολή του αγώνα της με τον Ολυμπιακό!",
 "url": "https://sportday.gr/podosfairo/367569_aek-oi-tourkoi-ascholithikan-me-tin-anavoli-tou-agona-tis-me-ton-olympiako.html",
@@ -5052,18 +5064,6 @@
 "snippet": "Διαβάστε το Matchday Programme της αναμέτρησης Ολυμπιακός – Παναθηναϊκός, της 5ης αγωνιστικής της League Phase του Κυπέλλου Ελλάδας.",
 "also": [],
 "id": "476eb8b011db"
-},
-{
-"title": "Ολυμπιακός: Το πλάνο των μεταγραφών και ο Τιάγκο Νους",
-"url": "https://sportday.gr/podosfairo/367234_olympiakos-to-plano-ton-metagrafon-kai-o-tiagko-nous.html",
-"source": "sportday",
-"source_name": "Sportday",
-"official": false,
-"published": "2026-12-02T09:38+00:00",
-"sport": "football",
-"snippet": "Ο Ολυμπιακός ξεκίνησε τις επαφές με τους παίκτες που στοχεύει να ενισχυθεί στο χειμερινό μεταγραφικό παζάρι, ενώ υπάρχει και η περίπτωση του Τιάγκο Νους",
-"also": [],
-"id": "021a623b1ad9"
 }
 ]
 }
