@@ -1,7 +1,19 @@
 {
-"generated_at": "2026-12-05T20:19:18+00:00",
+"generated_at": "2026-12-05T20:34:27+00:00",
 "count": 400,
 "items": [
+{
+"title": "Ολυμπιακός – Παναθηναϊκός 1-3 σετ: Τα highlights του ντέρμπι του βόλεϊ",
+"url": "https://sportday.gr/video/367620_olympiakos-panathinaikos-1-3-set-ta-highlights-tou-ntermpi-tou-volei.html",
+"source": "sportday",
+"source_name": "Sportday",
+"official": false,
+"published": "2026-12-05T20:28+00:00",
+"sport": "volley",
+"snippet": "",
+"also": [],
+"id": "2d38985a2184"
+},
 {
 "title": "Ολυμπιακός – Παναθηναϊκός 1-3: Κυρίαρχος και «πράσινο» το ντέρμπι!",
 "url": "https://www.novasports.gr/sport/bolei/event/ellada-volleyleague-women/article/15271806/olympiakos-panathinaikos-1-3-kyriarxos-kai-prasino-to-ntermpi/",
@@ -9,8 +21,8 @@
 "source_name": "Novasports",
 "official": false,
 "published": "2026-12-05T20:15+00:00",
-"sport": "general",
-"snippet": "Περισσότερα σε λίγο…",
+"sport": "volley",
+"snippet": "Μεγάλος νικητής στου Ρέντη ο Παναθηναϊκός, ο οποίος επιβλήθηκε με 3-1 σετ του Ολυμπιακού για την 9η Αγωνιστική της Volley League Γυναικών. Οι «πράσινες» ήταν…",
 "also": [],
 "id": "ab58537fab3c"
 },
@@ -5075,18 +5087,6 @@
 "snippet": "Το εισιτήριο για τους διπλούς τελικούς του Novibet League Cup «Νίκος Σαμαράς» εξασφάλισε ο Ολυμπιακός. Η ομάδα του Πειραιά νίκησε με 3-0 σετ τον Μίλωνα στο…",
 "also": [],
 "id": "4f70bfb778ca"
-},
-{
-"title": "Ολυμπιακός – Παναθηναϊκός: Βασικός ο Κρίστιανσεν – Η ιδιαίτερη επιλογή του Νίστρουπ!",
-"url": "https://sportime.gr/podosfairo/olimpiakos-panathinaikos-vasikos-o-kristiansen-i-idieteri-epilogi-tou-nistroup?utm_source=rss&utm_medium=feed&utm_campaign=feed_all",
-"source": "sportime",
-"source_name": "Sportime",
-"official": false,
-"published": "2026-12-02T16:08+00:00",
-"sport": "football",
-"snippet": "Με τρεις ακραίους μπακ στο αρχικό σχήμα παρατάσσει ο Τζέικομπ Νίστρουπ τον Παναθηναϊκό στο ντέρμπι με τον Ολυμπιακό για το Κύπελλο Ελλάδας.",
-"also": [],
-"id": "6aabc310df3c"
 }
 ]
 }
