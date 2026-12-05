@@ -359,5 +359,19 @@
   "sport": "football",
   "b_team": false,
   "comp": "UEFA Europa League 2026-27"
+ },
+ "2026-12-11-panathinaikos-olympiakos": {
+  "title": "Παναθηναϊκός - Ολυμπιακός",
+  "home": "Παναθηναϊκός",
+  "away": "Ολυμπιακός",
+  "opp": "Παναθηναϊκός",
+  "oly_home": false,
+  "start": "2026-12-11T19:15+00:00",
+  "channels": [
+   "Novasports Prime"
+  ],
+  "sport": "basket",
+  "b_team": false,
+  "comp": "EuroLeague 2026/27"
  }
 }
