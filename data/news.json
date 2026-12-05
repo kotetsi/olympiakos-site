@@ -1,7 +1,31 @@
 {
-"generated_at": "2026-12-05T18:48:32+00:00",
+"generated_at": "2026-12-05T19:03:38+00:00",
 "count": 400,
 "items": [
+{
+"title": "Ολυμπιακός: Στο μικροσκόπιο του Ιμανόλ η Τσέλιε",
+"url": "https://www.sdna.gr/podosfairo/1493691_olympiakos-sto-mikroskopio-toy-imanol-i-tselie",
+"source": "sdna",
+"source_name": "SDNA",
+"official": false,
+"published": "2026-12-05T19:01+00:00",
+"sport": "football",
+"snippet": "Ο Ιμανόλ Αλγκουαθίλ και οι συνεργάτες του έχουν ξεκινήσει την ανάλυση της Τσέλιε, προετοιμάζοντας το αγωνιστικό πλάνο του Ολυμπιακού για την...",
+"also": [],
+"id": "28e001aa1ee9"
+},
+{
+"title": "Τερζής ενόψει Ολυμπιακού: «Να ευχαριστηθούμε ένα υψηλού επιπέδου αγώνα»",
+"url": "https://www.sdna.gr/mpasket/1493680_terzis-enopsei-olympiakoy-na-eyharistithoyme-ena-ypsiloy-epipedoy-agona",
+"source": "sdna",
+"source_name": "SDNA",
+"official": false,
+"published": "2026-12-05T18:52+00:00",
+"sport": "basket",
+"snippet": "Ο Θοδωρής Τερζής σε δηλώσεις του ενόψει της αναμέτρησης της Δόξας Λευκάδας κόντρα στον Ολυμπιακό στάθηκε στα σημεία που πρέπει να προσέξει η ομάδα...",
+"also": [],
+"id": "9dee283a340b"
+},
 {
 "title": "Stoiximan GBL: Μύκονος - Παναθηναϊκός και Δόξα Λευκάδας ELABET - Ολυμπιακός το αυριανό πρόγραμμα",
 "url": "https://www.sdna.gr/mpasket/1493663_stoiximan-gbl-mykonos-panathinaikos-kai-doxa-leykadas-elabet-olympiakos-ayriano",
@@ -5063,30 +5087,6 @@
 "snippet": "Δείτε την ενδεκάδα του Ολυμπιακού κόντρα στον Παναθηναϊκό.",
 "also": [],
 "id": "29cbf74294d8"
-},
-{
-"title": "Η ενδεκάδα του Ολυμπιακού απέναντι στον Παναθηναϊκό",
-"url": "https://www.ertsports.gr/podosfairo/kypello-podosfairo/i-endekada-tou-olympiakou-apenanti-ston-panathinaiko-2/",
-"source": "ertsports",
-"source_name": "ERT Sports",
-"official": false,
-"published": "2026-12-02T15:58+00:00",
-"sport": "football",
-"snippet": "Έγιναν γνωστές οι επιλογές του Ιμανόλ Αλγουαθίλ για την αρχική σύνθεση του Ολυμπιακού στο ντέρμπι με τον Παναθηναϊκό στο \"Γ.Καραϊσκάκης\" (02/12, 19:00, ΕΡΑ…",
-"also": [],
-"id": "1bcf1daea5dd"
-},
-{
-"title": "Με Φίλη και Τουφάκη ο Ολυμπιακός κόντρα στον Παναθηναϊκό",
-"url": "https://www.sdna.gr/podosfairo/1492624_me-fili-kai-toyfaki-o-olympiakos-kontra-ston-panathinaiko",
-"source": "sdna",
-"source_name": "SDNA",
-"official": false,
-"published": "2026-12-02T15:54+00:00",
-"sport": "football",
-"snippet": "Γνωστή έγινε η 11άδα του Ολυμπιακού για το ντέρμπι με τον Παναθηναϊκό.",
-"also": [],
-"id": "76c229d8fe83"
 }
 ]
 }
