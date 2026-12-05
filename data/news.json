@@ -1,7 +1,43 @@
 {
-"generated_at": "2026-12-05T19:18:50+00:00",
+"generated_at": "2026-12-05T19:33:55+00:00",
 "count": 400,
 "items": [
+{
+"title": "Ντόρσεϊ: Ο ΠΑΟΚ έχει ρίξει στο τραπέζι την τελική του πρόταση - Οι νέες σκέψεις στον Ολυμπιακό",
+"url": "https://www.gazzetta.gr/basketball/euroleague/2592642/ntorsei-o-paok-ehei-rixei-sto-trapezi-tin-teliki-toy-protasi-oi-nees",
+"source": "gazzetta",
+"source_name": "Gazzetta",
+"official": false,
+"published": "2026-12-05T19:30+00:00",
+"sport": "basket",
+"snippet": "Ο ΠΑΟΚ έχει καταθέσει την τελική του πρόταση στον Ολυμπιακό για την απόκτηση του Τάιλερ Ντόρσεϊ, την ώρα που οι «ερυθρόλευκοι» επανεξετάζουν τις οικονομικές…",
+"also": [],
+"id": "54b3383e7822"
+},
+{
+"title": "Επίδειξη δύναμης από τον Ολυμπιακό σε 79 λεπτά επί του Φοίνικα",
+"url": "https://www.ertsports.gr/bolei/volley-league/epideiksi-dynamis-apo-ton-olympiako-se-79-lepta-epi-tou-foinika/",
+"source": "ertsports",
+"source_name": "ERT Sports",
+"official": false,
+"published": "2026-12-05T19:29+00:00",
+"sport": "volley",
+"snippet": "Ο Ολυμπιακός συνέχισε με νίκη τις υποχρεώσεις του στη Volley League, καθώς επικράτησε με 3-0 σετ του Φοίνικα Σύρου και πανηγύρισε την τρίτη συνεχόμενη επιτυχία…",
+"also": [],
+"id": "f48d71accc4b"
+},
+{
+"title": "Handball Premier: Με άνετες νίκες έκλεισαν ο Ολυμπιακός και η ΑΕΚ τον 1ο γύρο",
+"url": "https://www.gazzetta.gr/handball/a1-andron/2592639/handball-premier-me-anetes-nikes-ekleisan-o-olympiakos-kai-i-aek-ton-1o",
+"source": "gazzetta",
+"source_name": "Gazzetta",
+"official": false,
+"published": "2026-12-05T19:25+00:00",
+"sport": "handball",
+"snippet": "Ο Ολυμπιακός και η ΑΕΚ είχαν εύκολες αποστολές στο κλείσιμο του 1ου γύρου της κανονικής περιόδου στη Handball Premier.",
+"also": [],
+"id": "57790bbd40c1"
+},
 {
 "title": "Ολυμπιακός: Στο μικροσκόπιο του Ιμανόλ η Τσέλιε",
 "url": "https://www.sdna.gr/podosfairo/1493691_olympiakos-sto-mikroskopio-toy-imanol-i-tselie",
@@ -5051,42 +5087,6 @@
 "snippet": "Δείτε τις επιλογές του Τζέικομπ Νίστρουπ για το βασικό σχήμα του Παναθηναϊκού στο παιχνίδι του Κυπέλλου με τον Ολυμπιακό, που αρχίζει σε σχεδόν μια ώρα, στο…",
 "also": [],
 "id": "1c1fb6c42ae5"
-},
-{
-"title": "Η σύνθεση του Παναθηναϊκού κόντρα στον Ολυμπιακό",
-"url": "https://www.ertsports.gr/podosfairo/kypello-podosfairo/i-synthesi-tou-panathinaikou-kontra-ston-olympiako/",
-"source": "ertsports",
-"source_name": "ERT Sports",
-"official": false,
-"published": "2026-12-02T16:02+00:00",
-"sport": "football",
-"snippet": "Ο Τζέικομπ Νέστρουπ έκανε γνωστές τις επιλογές του για τη βασική ενδεκάδα του Παναθηναϊκού στο ντέρμπι με τον Ολυμπιακό στο \"Γ.Καραϊσκάκης\" (02/12, 19:00, ΕΡΑ…",
-"also": [],
-"id": "cdb9daad8664"
-},
-{
-"title": "Ολυμπιακός - Παναθηναϊκός: Οι 11 του Αλγκουαθίλ για το ντέρμπι",
-"url": "https://www.gazzetta.gr/football/kypello-elladas/2591522/olympiakos-oi-11-toy-algkoyathil-gia-ntermpi-me-ton-panathinaiko",
-"source": "gazzetta",
-"source_name": "Gazzetta",
-"official": false,
-"published": "2026-12-02T15:59+00:00",
-"sport": "football",
-"snippet": "Ο Βάσκος τεχνικός πήρε τις αποφάσεις του για τον καταρτισμό της βασικής 11άδας της ομάδας του Ολυμπιακού με τον Παναθηναϊκό.",
-"also": [],
-"id": "0dcc22bc96d3"
-},
-{
-"title": "Με εκπλήξεις η ενδεκάδα του Ολυμπιακού κόντρα στον Παναθηναϊκό!",
-"url": "http://www.sport-fm.gr/article/5164962",
-"source": "sport-fm",
-"source_name": "Sport FM",
-"official": false,
-"published": "2026-12-02T15:59+00:00",
-"sport": "general",
-"snippet": "Δείτε την ενδεκάδα του Ολυμπιακού κόντρα στον Παναθηναϊκό.",
-"also": [],
-"id": "29cbf74294d8"
 }
 ]
 }
