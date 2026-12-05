@@ -1,7 +1,43 @@
 {
-"generated_at": "2026-12-05T21:50:05+00:00",
+"generated_at": "2026-12-05T22:05:13+00:00",
 "count": 400,
 "items": [
+{
+"title": "Ολυμπιακός: Το πιο μεγάλο κέρδος του Ιμανόλ",
+"url": "https://sportday.gr/blogs/stavros-georgakopoulos/367622_olympiakos-to-pio-megalo-kerdos-tou-imanol.html",
+"source": "sportday",
+"source_name": "Sportday",
+"official": false,
+"published": "2026-12-05T21:59+00:00",
+"sport": "football",
+"snippet": "Εχει βρει λύσεις εκεί που δεν υπήρχαν και, κυρίως, έχει περάσει στους ποδοσφαιριστές του το μήνυμα ότι άπαντες είναι χρήσιμοι...",
+"also": [],
+"id": "bfb0ceeb88d0"
+},
+{
+"title": "Ολυμπιακός: Η Λιόν θέλει πίσω τον Ρόμαν Γιάρεμτσουκ και υπάρχει κίνδυνος να χάσει πάλι το μυαλό του",
+"url": "https://sportime.gr/podosfairo/olimpiakos-i-lion-theli-piso-ton-roman-giaremtsouk-ke-iparchi-kindinos-na-chasi-pali-to-mialo-tou?utm_source=rss&utm_medium=feed&utm_campaign=feed_all",
+"source": "sportime",
+"source_name": "Sportime",
+"official": false,
+"published": "2026-12-05T21:53+00:00",
+"sport": "football",
+"snippet": "Η Λιόν αναζητά επιθετικό για τη χειμερινή μεταγραφική περίοδο και εξετάζει την επιστροφή του Ρόμαν Γιάρεμτσουκ από τον Ολυμπιακό με νέο εξάμηνο δανεισμό.",
+"also": [],
+"id": "515d0a8872d1"
+},
+{
+"title": "Παναθηναϊκός: Έκανε δικό του το ντέρμπι στου Ρέντη",
+"url": "https://sportime.gr/volei/panathinaikos-ekane-diko-tou-to-ntermpi-stou-renti?utm_source=rss&utm_medium=feed&utm_campaign=feed_all",
+"source": "sportime",
+"source_name": "Sportime",
+"official": false,
+"published": "2026-12-05T21:48+00:00",
+"sport": "volley",
+"snippet": "Ο Παναθηναϊκός πανηγύρισε μεγάλη εκτός έδρας νίκη με 3-1 σετ απέναντι στον Ολυμπιακό στο ντέρμπι των αιωνίων αντιπάλων στο ελληνικό βόλεϊ γυναικών.",
+"also": [],
+"id": "432924655c1e"
+},
 {
 "title": "Παίκτης με 92 γκολ στην Premier για Ολυμπιακό",
 "url": "https://www.sdna.gr/podosfairo/1493721_paiktis-me-92-gkol-stin-premier-gia-olympiako",
@@ -5051,42 +5087,6 @@
 "snippet": "Ο Τσικίνιο βρίσκεται στο «Γ. Καραϊσκάκης» για να παρακολουθήσει το ντέρμπι μεταξύ Ολυμπιακού και Παναθηναϊκού.",
 "also": [],
 "id": "3f897ce63a2c"
-},
-{
-"title": "ΠΑΟΚ – Ολυμπιακός 32-32: Ισοπαλία μετά από ματς-θρίλερ στη Μίκρα",
-"url": "https://www.novasports.gr/xantmpol/article/15264714/paok-olympiakos-32-32-isopalia-meta-apo-mats-thriler-sti-mikra/",
-"source": "novasports",
-"source_name": "Novasports",
-"official": false,
-"published": "2026-12-02T16:45+00:00",
-"sport": "handball",
-"snippet": "Στο ντέρμπι, που κράτησε αμείωτο το ενδιαφέρον μέχρι το τελευταίο δευτερόλεπτο, ΠΑΟΚ και Ολυμπιακός αναδείχθηκαν ισόπαλοι 32-32 στη Μίκρα, στην αναμέτρηση που…",
-"also": [],
-"id": "0cbf8f14a266"
-},
-{
-"title": "Live: Ολυμπιακός - Παναθηναϊκός",
-"url": "https://www.sdna.gr/podosfairo/1490803_live-olympiakos-panathinaikos",
-"source": "sdna",
-"source_name": "SDNA",
-"official": false,
-"published": "2026-12-02T16:30+00:00",
-"sport": "football",
-"snippet": "Ο Ιανουάριος πλησιάζει και το μεταγραφικό παρασκήνιο παίρνει φωτιά!",
-"also": [],
-"id": "84b6d70f3a72"
-},
-{
-"title": "Ολυμπιακός: Με Ρέτσο και Γιάρεμτσουκ κόντρα στον Παναθηναϊκό",
-"url": "https://www.novasports.gr/sport/podosfairo/event/greece-kipello-elladas/article/15264695/olympiakos-me-retso-kai-giaremtsouk-kontra-ston-panathinaiko/",
-"source": "novasports",
-"source_name": "Novasports",
-"official": false,
-"published": "2026-12-02T16:27+00:00",
-"sport": "football",
-"snippet": "Ο Ολυμπιακός υποδέχεται στο Φάληρο τον Παναθηναϊκό (02/12, 19:00, MC Novasports.gr) για την πέμπτη και τελευταία αγωνιστική της League Phase του Κυπέλλου…",
-"also": [],
-"id": "2dafec2178c1"
 }
 ]
 }
