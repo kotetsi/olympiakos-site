@@ -1,7 +1,19 @@
 {
-"generated_at": "2026-12-05T13:00:34+00:00",
+"generated_at": "2026-12-05T13:15:42+00:00",
 "count": 400,
 "items": [
+{
+"title": "Απολογία - έπος του Ολυμπιακού: «Το πανό δεν ήταν για τον Μάνο, το Παπαδόπουλος είναι πολύ κοινό όνομα στην Ελλάδα - Δεν είμαστε πλούσιο κλαμπ, δεν θα αντέξουμε το πρόστιμο»!",
+"url": "https://www.sdna.gr/mpasket/1493581_apologia-epos-toy-olympiakoy-pano-den-itan-gia-ton-mano-papadopoylos-einai-poly",
+"source": "sdna",
+"source_name": "SDNA",
+"official": false,
+"published": "2026-12-05T13:02+00:00",
+"sport": "basket",
+"snippet": "Σε μία από τις κορυφαίες στιγμές ενώπιον των δικαστηρίων η ΚΑΕ Ολυμπιακός κατέθεσε έγγραφο υπόμνημα υποστηρίζοντας πως «η έκφραση τράκης δεν αφορά...",
+"also": [],
+"id": "87e20d053480"
+},
 {
 "title": "Παναγιώτης Φασούλας: Ο πρώτος αγώνας του στο Αλεξάνδρειο με τη φανέλα του Ολυμπιακού",
 "url": "https://sportday.gr/basket/367542_panagiotis-fasoulas-o-protos-agonas-tou-sto-aleksandreio-me-ti-fanela-tou-olympiakou.html",
@@ -13,6 +25,18 @@
 "snippet": "Ο ΠΑΟΚ νίκησε τον Ολυμπιακό με 84-71 στις 5 Δεκεμβρίου 1993, όμως στο επίκεντρο βρέθηκε ο Παναγιώτης Φασούλας, ο οποίος στην πρώτη του εμφάνιση ως αντίπαλος…",
 "also": [],
 "id": "dad090aef644"
+},
+{
+"title": "Ολυμπιακός: Δεν άρεσαν όσα είπε ο Μπόγρης με αφορμή τις δηλώσεις του Νετζήπογλου…",
+"url": "https://sportime.gr/basket/olimpiakos-den-aresan-osa-ipe-o-bogris-me-aformi-tis-dilosis-tou-netzipoglou?utm_source=rss&utm_medium=feed&utm_campaign=feed_all",
+"source": "sportime",
+"source_name": "Sportime",
+"official": false,
+"published": "2026-12-05T12:59+00:00",
+"sport": "basket",
+"snippet": "Ο Γιώργος Μπόγρης έκανε ένα αιχμηρό σχόλιο για τον Ολυμπιακό, με αφορμή τις δηλώσεις του Όμηρου Νετζήπογλου μετά το παιχνίδι με τη Βιλερμπάν.",
+"also": [],
+"id": "df438324867f"
 },
 {
 "title": "Χωρίς τον Μαρτζόν Μπότσαμπ απέναντι σε Παναθηναϊκό και Ολυμπιακό η Μπάγερν",
@@ -5040,30 +5064,6 @@
 "snippet": "Ο Ολυμπιακός συνεχίζει την αναζήτηση παικτών για την ενίσχυση του ρόστερ του, έχοντας στραμμένο το βλέμμα του τόσο στην ευρωπαϊκή όσο και στην αμερικανική…",
 "also": [],
 "id": "376357acdefb"
-},
-{
-"title": "Φαβορί ο Ολυμπιακός με Παναθηναϊκό – Οι πιθανότητες νίκης",
-"url": "https://www.novasports.gr/sport/podosfairo/event/greece-kipello-elladas/article/15264357/favori-o-olympiakos-me-panathinaiko-oi-pithanotites-nikis/",
-"source": "novasports",
-"source_name": "Novasports",
-"official": false,
-"published": "2026-12-02T11:28+00:00",
-"sport": "football",
-"snippet": "Στο μεγάλο παιχνίδι της αγωνιστικής στρέφεται το ενδιαφέρον στην τελευταία «στροφή» της League Phase του Κυπέλλου Ελλάδας, με τον Ολυμπιακό να υποδέχεται τον…",
-"also": [],
-"id": "2285297e7583"
-},
-{
-"title": "Ο Ολυμπιακός εξετάζει (για τα καλά) και τον Λέστερ Κινιόνες!",
-"url": "https://www.sdna.gr/mpasket/1492544_o-olympiakos-exetazei-gia-ta-kala-kai-ton-lester-kiniones",
-"source": "sdna",
-"source_name": "SDNA",
-"official": false,
-"published": "2026-12-02T10:49+00:00",
-"sport": "basket",
-"snippet": "Σύμφωνα με πληροφορίες του SDNA ο Ολυμπιακός έχει τοποθετήσει και τον Λέστερ Κινιόνες ψηλά στην λίστα του, με τους «ερυθρόλευκους» να κλείνουν τις...",
-"also": [],
-"id": "4dcd2dacb474"
 }
 ]
 }
