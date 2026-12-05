@@ -1,7 +1,43 @@
 {
-"generated_at": "2026-12-05T15:31:49+00:00",
+"generated_at": "2026-12-05T15:46:59+00:00",
 "count": 400,
 "items": [
+{
+"title": "Ολυμπιακός - Φοίνικας Σύρου 3-0:Ακόμα μια νίκη και δεύτερη θέση για «ερυθρόλευκους»",
+"url": "https://www.gazzetta.gr/volleyball/volley-league/2592567/olympiakos-foinikas-syroy-3-0akoma-mia-niki-kai-deyteri-thesi-gia",
+"source": "gazzetta",
+"source_name": "Gazzetta",
+"official": false,
+"published": "2026-12-05T15:45+00:00",
+"sport": "volley",
+"snippet": "Την αγωνιστική του άνοδο επιβεβαίωσε και κόντρα στον Φοίνικα Σύρου ο Ολυμπιακός. Οι Πειραιώτες επικράτησαν με 3-0 των Συριανών και ανέβηκαν στην 2η θέση της…",
+"also": [],
+"id": "dbbad8eee841"
+},
+{
+"title": "Ολυμπιακός: Κλεισμένος ο Κινιόνιες…",
+"url": "https://sportime.gr/basket/olimpiakos-klismenos-o-kinionies?utm_source=rss&utm_medium=feed&utm_campaign=feed_all",
+"source": "sportime",
+"source_name": "Sportime",
+"official": false,
+"published": "2026-12-05T15:36+00:00",
+"sport": "basket",
+"snippet": "Ο Λέστερ Κινιόνιες φέρεται να έχει κλείσει σε ευρωπαϊκή ομάδα, σύμφωνα με τον Τόλη Κοτζιά, και τα δεδομένα της υπόθεσης για τον Ολυμπιακό.",
+"also": [],
+"id": "47fd057292c5"
+},
+{
+"title": "Άνετο απόγευμα για τον Ολυμπιακό 3-0 τον Φοίνικα στου Ρέντη",
+"url": "https://www.sdna.gr/bolei/1493635_aneto-apogeyma-gia-ton-olympiako-3-0-ton-foinika-stoy-renti",
+"source": "sdna",
+"source_name": "SDNA",
+"official": false,
+"published": "2026-12-05T15:33+00:00",
+"sport": "football",
+"snippet": "Οι ερυθρόλευκοι δεν δυσκολεύτηκαν από τους φιλοξενούμενους, παρά μόνο στο δεύτερο σετ και πήραν μια εύκολη νίκη",
+"also": [],
+"id": "72d630f19f5b"
+},
 {
 "title": "Χωρίς Φουρνιέ και Τζόουνς στη Λευκάδα ο Ολυμπιακός - Παραμένει εκτός ο Ντόρσεϊ",
 "url": "http://www.sport-fm.gr/article/5165601",
@@ -11,7 +47,15 @@
 "published": "2026-12-05T15:25+00:00",
 "sport": "general",
 "snippet": "Ο Ολυμπιακός θα ταξιδέψει στη Λευκάδα για την αναμέτρησή του με τη Δόξα χωρίς τους Εβάν Φουρνιέ και Ταϊρίκ Τζόουνς, ενώ εκτός δράσης παραμένει ο Τάιλερ Ντόρσεϊ.",
-"also": [],
+"also": [
+{
+"source": "ertsports",
+"source_name": "ERT Sports",
+"url": "https://www.ertsports.gr/mpasket/gbl/xoris-fournie-kai-tzoouns-sti-leykada-o-olympiakos-ektos-ksana-o-ntorsei/",
+"title": "Χωρίς Φουρνιέ και Τζόουνς στη Λευκάδα ο Ολυμπιακός, εκτός ξανά ο Ντόρσεϊ",
+"published": "2026-12-05T15:37+00:00"
+}
+],
 "id": "a656c8dba97f"
 },
 {
@@ -5036,42 +5080,6 @@
 "snippet": "Ο Λέστερ Κινιόνες που έχει προταθεί στον Ολυμπιακό και εξετάζεται έχει προτεραιότητα το ΝΒΑ. The post Λέστερ Κινιόνες: Τον κοιτάζει ο Ολυμπιακός – Επιβεβαίωσε…",
 "also": [],
 "id": "13d8467a5942"
-},
-{
-"title": "Κινιόνες: Από undrafted, συμπαίκτης του Κάρι – Οι Ρεάλ, Μπαρτσελόνα και ο… Ολυμπιακός!",
-"url": "https://www.novasports.gr/sport/mpasket/event/nba/article/15264440/kiniones-apo-undrafted-sympaiktis-tou-kari-oi-real-mpartselona-kai-o-olympiakos/",
-"source": "novasports",
-"source_name": "Novasports",
-"official": false,
-"published": "2026-12-02T13:01+00:00",
-"sport": "basket",
-"snippet": "Ο Λέστερ Κινιόνες ακούγεται έντονα για τον Ολυμπιακό, σύμφωνα με τις τελευταίες πληροφορίες, όμως η διαδρομή του μέχρι το υψηλότερο επίπεδο μόνο συνηθισμένη…",
-"also": [],
-"id": "296d1f2182d7"
-},
-{
-"title": "Η επόμενη μεταγραφή του Ολυμπιακού αφορά περισσότερο τον Βεζένκοφ παρά τον Ντόρσεϊ",
-"url": "https://sportime.gr/olimpiakos/i-epomeni-metagrafi-tou-olimpiakou-afora-perissotero-ton-vezenkof-para-ton-ntorsei?utm_source=rss&utm_medium=feed&utm_campaign=feed_all",
-"source": "sportime",
-"source_name": "Sportime",
-"official": false,
-"published": "2026-12-02T12:27+00:00",
-"sport": "football",
-"snippet": "Η επόμενη μεταγραφή του Ολυμπιακού αφορά άμεσα τον Σάσα Βεζένκοφ και τις συνεργασίες που θέλει να αναπτύξει ο Γιώργος Μπαρτζώκας στην περιφέρεια.",
-"also": [],
-"id": "17039a44bcae"
-},
-{
-"title": "«Στην pole position ο Κινιόνες – Στη λίστα και ο Αγκμπάτζι»",
-"url": "https://www.novasports.gr/sport/mpasket/event/nba/article/15264416/stin-pole-position-o-kiniones-sti-lista-kai-o-agkmpatzi/",
-"source": "novasports",
-"source_name": "Novasports",
-"official": false,
-"published": "2026-12-02T12:20+00:00",
-"sport": "basket",
-"snippet": "Για σημαντική εξέλιξη στην υπόθεση του Λέστερ Κινιόνες και τον Ολυμπιακό κάνει λόγο ο Ματέο Αντρεάνι, μιας και όπως τονίζει οι δύο πλευρές βρίσκονται σε…",
-"also": [],
-"id": "1da5db7fe822"
 }
 ]
 }
