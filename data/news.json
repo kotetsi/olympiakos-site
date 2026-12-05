@@ -1,7 +1,19 @@
 {
-"generated_at": "2026-12-05T15:16:41+00:00",
+"generated_at": "2026-12-05T15:31:49+00:00",
 "count": 400,
 "items": [
+{
+"title": "Χωρίς Φουρνιέ και Τζόουνς στη Λευκάδα ο Ολυμπιακός - Παραμένει εκτός ο Ντόρσεϊ",
+"url": "http://www.sport-fm.gr/article/5165601",
+"source": "sport-fm",
+"source_name": "Sport FM",
+"official": false,
+"published": "2026-12-05T15:25+00:00",
+"sport": "general",
+"snippet": "Ο Ολυμπιακός θα ταξιδέψει στη Λευκάδα για την αναμέτρησή του με τη Δόξα χωρίς τους Εβάν Φουρνιέ και Ταϊρίκ Τζόουνς, ενώ εκτός δράσης παραμένει ο Τάιλερ Ντόρσεϊ.",
+"also": [],
+"id": "a656c8dba97f"
+},
 {
 "title": "Ολυμπιακός: Με 13 παίκτες στη Λευκάδα, εκτός Ντόρσεϊ και Φουρνιέ",
 "url": "https://www.gazzetta.gr/basketball/basket-league/2592557/olympiakos-me-13-paiktes-sti-leykada-ektos-ntorsei-kai-foyrnie",
@@ -23,7 +35,15 @@
 "published": "2026-12-05T15:10+00:00",
 "sport": "basket",
 "snippet": "Με 13 παίκτες και χωρίς τον Εβάν Φουρνιέ θα ταξιδέψει ο Ολυμπιακός στην Λευκάδα για την αναμέτρηση με την Δόξα (17:30).",
-"also": [],
+"also": [
+{
+"source": "eurohoops",
+"source_name": "Eurohoops",
+"url": "https://www.eurohoops.net/el/heba-el/2045224/olimpiakos-choris-fournie-tzoouns-ke-ntorsei-sti-lefkada/",
+"title": "Ολυμπιακός: Χωρίς Φουρνιέ, Τζόουνς και Ντόρσεϊ στη Λευκάδα",
+"published": "2026-12-05T15:13+00:00"
+}
+],
 "id": "33f6be52c990"
 },
 {
@@ -5052,18 +5072,6 @@
 "snippet": "Για σημαντική εξέλιξη στην υπόθεση του Λέστερ Κινιόνες και τον Ολυμπιακό κάνει λόγο ο Ματέο Αντρεάνι, μιας και όπως τονίζει οι δύο πλευρές βρίσκονται σε…",
 "also": [],
 "id": "1da5db7fe822"
-},
-{
-"title": "Ολυμπιακός Μεταγραφές: Αρέσει στον Μπαρτζώκα ο Λέστερ Κινιόνες!",
-"url": "https://sportday.gr/basket/367249_olympiakos-metagrafes-aresei-ston-mpartzoka-o-lester-kiniones.html",
-"source": "sportday",
-"source_name": "Sportday",
-"official": false,
-"published": "2026-12-02T12:19+00:00",
-"sport": "basket",
-"snippet": "Ο Ολυμπιακός έχει βάλει ψηλά στην λίστα του για την ενίσχυση στα γκαρντ ο Λέστερ Κινιόνες, τον οποίο ξεχώρισε ο Γιώργος Μπαρτζώκας.",
-"also": [],
-"id": "dfa3a84112f4"
 }
 ]
 }
