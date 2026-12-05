@@ -1,7 +1,19 @@
 {
-"generated_at": "2026-12-05T09:43:57+00:00",
+"generated_at": "2026-12-05T09:59:03+00:00",
 "count": 400,
 "items": [
+{
+"title": "Ολυμπιακός: Στον δρόμο της επιστροφής ο Έσε",
+"url": "https://www.novasports.gr/sport/podosfairo/event/super-league-1/article/15270510/olympiakos-ston-dromo-tis-epistrofis-o-ese/",
+"source": "novasports",
+"source_name": "Novasports",
+"official": false,
+"published": "2026-12-05T09:42+00:00",
+"sport": "football",
+"snippet": "Ο Αργεντινός μέσος αναμένεται να τεθεί στη διάθεση του Ιμανόλ Αλγουαθίλ, για την επικείμενη αναμέτρηση των Πειραιωτών με την Τσέλιε, για τη LeaguePhase του…",
+"also": [],
+"id": "b5a337040307"
+},
 {
 "title": "Ολυμπιακός: Ο Σάσα Βεζένκοφ χάρισε υπογεγραμμένη φανέλα στην πιο χαμογελαστή γιαγιά (Video)",
 "url": "https://www.eurohoops.net/el/euroleague-el-2/2045131/olimpiakos-o-sasa-vezenkof-charise-ipogegrammeni-fanela-stin-pio-chamogelasti-giagia-video/",
@@ -23,7 +35,15 @@
 "published": "2026-12-05T09:29+00:00",
 "sport": "general",
 "snippet": "Δείτε τι ανέφερε ο Σιλβέν Φρανσίσκο για το επερχόμενο ντέρμπι του Παναθηναϊκού AKTOR απέναντι στον Ολυμπιακό.",
-"also": [],
+"also": [
+{
+"source": "sdna",
+"source_name": "SDNA",
+"url": "https://www.sdna.gr/mpasket/1493529_fransisko-anypomono-gia-ntermpi-me-ton-olympiako-vid",
+"title": "Φρανσίσκο: «Ανυπομονώ για το ντέρμπι με τον Ολυμπιακό» (vid)",
+"published": "2026-12-05T09:44+00:00"
+}
+],
 "id": "127c10b93052"
 },
 {
@@ -5037,18 +5057,6 @@
 "snippet": "Τον Ζερεμί Πετρίς του Άρη φέρεται να εξετάζουν ΑΕΚ και Ολυμπιακός, σύμφωνα με δημοσίευμα από τη Βουλγαρία.",
 "also": [],
 "id": "b16a887ff8e9"
-},
-{
-"title": "Ολυμπιακός – Αγία Άννα: Νέα δεδομένα για την υπόθεση Κωστούλα",
-"url": "https://www.novasports.gr/sport/podosfairo/event/super-league-1/article/15264197/olympiakos-agia-anna-nea-dedomena-gia-tin-ypothesi-kostoula/",
-"source": "novasports",
-"source_name": "Novasports",
-"official": false,
-"published": "2026-12-02T08:24+00:00",
-"sport": "football",
-"snippet": "Νέα δεδομένα προκύπτουν στην υπόθεση της οικονομικής διαφοράς του Ολυμπιακού με την Αγία Άννα για τον Μπάμπη Κωστούλα, μετά τις πληροφορίες που κυκλοφόρησαν…",
-"also": [],
-"id": "6a2fb3120d25"
 }
 ]
 }
