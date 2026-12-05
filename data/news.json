@@ -1,7 +1,31 @@
 {
-"generated_at": "2026-12-05T12:45:27+00:00",
+"generated_at": "2026-12-05T13:00:34+00:00",
 "count": 400,
 "items": [
+{
+"title": "Παναγιώτης Φασούλας: Ο πρώτος αγώνας του στο Αλεξάνδρειο με τη φανέλα του Ολυμπιακού",
+"url": "https://sportday.gr/basket/367542_panagiotis-fasoulas-o-protos-agonas-tou-sto-aleksandreio-me-ti-fanela-tou-olympiakou.html",
+"source": "sportday",
+"source_name": "Sportday",
+"official": false,
+"published": "2026-12-05T12:59+00:00",
+"sport": "basket",
+"snippet": "Ο ΠΑΟΚ νίκησε τον Ολυμπιακό με 84-71 στις 5 Δεκεμβρίου 1993, όμως στο επίκεντρο βρέθηκε ο Παναγιώτης Φασούλας, ο οποίος στην πρώτη του εμφάνιση ως αντίπαλος…",
+"also": [],
+"id": "dad090aef644"
+},
+{
+"title": "Χωρίς τον Μαρτζόν Μπότσαμπ απέναντι σε Παναθηναϊκό και Ολυμπιακό η Μπάγερν",
+"url": "https://www.sdna.gr/mpasket/1493577_horis-ton-martzon-mpotsamp-apenanti-se-panathinaiko-kai-olympiako-i-mpagern",
+"source": "sdna",
+"source_name": "SDNA",
+"official": false,
+"published": "2026-12-05T12:55+00:00",
+"sport": "basket",
+"snippet": "Ο Παναθηναϊκός και ο Ολυμπιακός θα αντιμετωπίσουν μία πιο... αποδυναμωμένη Μπάγερν, καθώς αυτή δεν θα έχει στην διάθεσή της τον Μαρτζόν Μπότσαμπ.",
+"also": [],
+"id": "c22751b1c325"
+},
 {
 "title": "Σημαντικές αλλαγές από Νίστρουπ ενόψει Άρη",
 "url": "https://www.novasports.gr/sport/podosfairo/event/super-league-1/article/15270634/simantikes-allages-apo-nistroup-enopsei-ari/",
@@ -5040,30 +5064,6 @@
 "snippet": "Σύμφωνα με πληροφορίες του SDNA ο Ολυμπιακός έχει τοποθετήσει και τον Λέστερ Κινιόνες ψηλά στην λίστα του, με τους «ερυθρόλευκους» να κλείνουν τις...",
 "also": [],
 "id": "4dcd2dacb474"
-},
-{
-"title": "Pamestoixima.gr: Σούπερ προσφορά* και ενισχυμένες αποδόσεις για το ντέρμπι του Κυπέλλου Ολυμπιακός-Παναθηναϊκός",
-"url": "https://sportime.gr/sportime-bet/pamestoiximagr-souper-prosfora-ke-enischimenes-apodosis-gia-to-ntermpi-tou-kipellou-olimpiakos-panathinaikos?utm_source=rss&utm_medium=feed&utm_campaign=feed_all",
-"source": "sportime",
-"source_name": "Sportime",
-"official": false,
-"published": "2026-12-02T10:49+00:00",
-"sport": "general",
-"snippet": "Ολυμπιακός και Παναθηναϊκός αναμετρώνται στο Κύπελλο Ελλάδας. Το πρόγραμμα της τελευταίας αγωνιστικής και οι αποδόσεις του Pamestoixima.gr.",
-"also": [],
-"id": "25ec2e11055c"
-},
-{
-"title": "ΑΠΟΕΛ: Νέο μεταγραφικό εμπάργκο από την UEFA λόγω πρώην παίκτη του Ολυμπιακού",
-"url": "https://www.novasports.gr/sport/podosfairo/event/diethneis-pagkosmio-podosfairo/article/15264332/apoel-neo-metagrafiko-empargko-apo-tin-uefa-logo-proin-paikti-tou-olympiakou/",
-"source": "novasports",
-"source_name": "Novasports",
-"official": false,
-"published": "2026-12-02T10:44+00:00",
-"sport": "football",
-"snippet": "Νέο μεταγραφικό εμπάργκο επιβλήθηκε στο ΑΠΟΕΛ από την UEFA, λόγω εκκρεμούς οφειλής αυτή τη φορά προς τον Μοχάμεντ Μπεν, τον επιθετικό από τις Κομόρες, που είχε…",
-"also": [],
-"id": "41894de8d26e"
 }
 ]
 }
