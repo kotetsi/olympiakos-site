@@ -1,7 +1,31 @@
 {
-"generated_at": "2026-12-05T12:00:06+00:00",
+"generated_at": "2026-12-05T12:15:13+00:00",
 "count": 400,
 "items": [
+{
+"title": "Ολυμπιακός: Χωρίς νέα αποκτήματα στην Ευρώπη τον Ιανουάριο",
+"url": "https://sportime.gr/olimpiakos/olympiakos-fc-marinakis-metagrafes-evropi?utm_source=rss&utm_medium=feed&utm_campaign=feed_all",
+"source": "sportime",
+"source_name": "Sportime",
+"official": false,
+"published": "2026-12-05T12:09+00:00",
+"sport": "football",
+"snippet": "Ο κανονισμός της UEFA για τις νέες εγγραφές περιορίζει τις επιλογές του Ολυμπιακού στα δύο τελευταία παιχνίδια της League Phase του Europa League.",
+"also": [],
+"id": "7c6ff527d262"
+},
+{
+"title": "Μαρτζόν Μπότσαμπ: Κάταγμα στον αντίχειρα, δεν παίζει με Παναθηναϊκό & Ολυμπιακό",
+"url": "https://www.eurohoops.net/el/euroleague-el-2/2045164/martzon-botsamp-katagma-ston-antichira-den-pezi-me-panathinaiko-olimpiako/",
+"source": "eurohoops",
+"source_name": "Eurohoops",
+"official": false,
+"published": "2026-12-05T11:59+00:00",
+"sport": "basket",
+"snippet": "Ο Μαρτζόν Μπότσαμπ της Μπάγερν υπέστη κάταγμα στον αντίχειρα και δεν θα αγωνιστεί ούτε κατά του Παναθηναϊκού, αλλά ούτε στο παιχνίδι με τον Ολυμπιακό. The post…",
+"also": [],
+"id": "7b8dbcab5ee2"
+},
 {
 "title": "Ολυμπιακός, Παναθηναϊκός: Νίκησαν τα «δύσκολα» και πλέον πάνε για το «εύκολο»!",
 "url": "https://www.gazzetta.gr/basketball/euroleague/2592505/olympiakos-panathinaikos-nikisan-ta-dyskola-kai-pleon-pane-gia-eykolo",
@@ -5040,30 +5064,6 @@
 "snippet": "Σήμερα έχει ντερμπάρα στο Φάληρο και έχει την υπογραφή του Superbet Κυπέλλου Ελλάδας! Ολυμπιακός και Παναθηναϊκός συναντιούνται σήμερα, Τετάρτη 2 Δεκεμβρίου…",
 "also": [],
 "id": "bbb8c3cdd85d"
-},
-{
-"title": "Ολυμπιακός: Τι κερδίζει ο Αλγουαθίλ αν κρατήσει τον Ζέλσον στον πάγκο στο ντέρμπι",
-"url": "https://sportime.gr/olimpiakos/olimpiakos-ti-kerdizi-o-algouathil-an-kratisi-ton-zelson-ston-pagko-sto-ntermpi?utm_source=rss&utm_medium=feed&utm_campaign=feed_all",
-"source": "sportime",
-"source_name": "Sportime",
-"official": false,
-"published": "2026-12-02T10:06+00:00",
-"sport": "general",
-"snippet": "Η αλλαγή του Ζέλσον Μαρτίνς απέναντι στον Άρη και το μάθημα της Μίλαν δίνουν στον Αλγουαθίλ μια διαφορετική επιλογή για το ντέρμπι με τον Παναθηναϊκό.",
-"also": [],
-"id": "fabee17a57c2"
-},
-{
-"title": "Το Matchday Programme του αγώνα Ολυμπιακός – Παναθηναϊκός",
-"url": "https://www.olympiacos.org/2026/12/02/to-matchday-programme-tou-agona-olympiakos-panathinaikos-4/",
-"source": "olympiacos-org",
-"source_name": "Olympiacos.org",
-"official": true,
-"published": "2026-12-02T10:00+00:00",
-"sport": "general",
-"snippet": "Διαβάστε το Matchday Programme της αναμέτρησης Ολυμπιακός – Παναθηναϊκός, της 5ης αγωνιστικής της League Phase του Κυπέλλου Ελλάδας.",
-"also": [],
-"id": "476eb8b011db"
 }
 ]
 }
