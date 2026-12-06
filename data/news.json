@@ -1,7 +1,19 @@
 {
-"generated_at": "2026-12-06T10:26:22+00:00",
+"generated_at": "2026-12-06T10:41:33+00:00",
 "count": 400,
 "items": [
+{
+"title": "Με την τσεχική Ντούκλα Πράγας ο Ολυμπιακός στη φάση των «16» στο European Cup",
+"url": "https://www.ertsports.gr/alla-spor/xantmpol/me-tin-tsexiki-ntoukla-pragas-o-olympiakos-sti-fasi-ton-16-sto-european-cup/",
+"source": "ertsports",
+"source_name": "ERT Sports",
+"official": false,
+"published": "2026-12-06T10:40+00:00",
+"sport": "handball",
+"snippet": "Τον αντίπαλό του στη φάση των «16» του EHF European Cup ανδρών έμαθε ο Ολυμπιακός το μεσημέρι της Κυριακής (6/12), καθώς η κλήρωση που πραγματοποιήθηκε στο…",
+"also": [],
+"id": "e7df8ab2fa97"
+},
 {
 "title": "Ολυμπιακός: Ξεκίνησε η προεργασία για τον Ιανουάριο",
 "url": "https://www.novasports.gr/sport/podosfairo/event/super-league-1/article/15272518/olympiakos-ksekinise-i-proergasia-gia-ton-ianouario/",
@@ -5051,26 +5063,6 @@
 "snippet": "Ο Βασίλης Φωτιάς καταλόγισε πέναλτι υπέρ του Ολυμπιακού σε μαρκάρισμα του Πένια στον Φίλη, αλλά η απόφαση ανατράπηκε μέσω VAR λόγω οφσάιντ.",
 "also": [],
 "id": "a6c01cfd5794"
-},
-{
-"title": "Παναθηναϊκός - Ολυμπιακός: Sold out το ντέρμπι των «αιωνίων»!",
-"url": "https://www.gazzetta.gr/basketball/euroleague/2591724/panathinaikos-olympiakos-sold-out-ntermpi-ton-aionion",
-"source": "gazzetta",
-"source_name": "Gazzetta",
-"official": false,
-"published": "2026-12-02T17:31+00:00",
-"sport": "basket",
-"snippet": "Εξαντλήθηκαν τα εισιτήρια του μεγάλου ντέρμπι μεταξύ Παναθηναϊκού - Ολυμπιακού στο «Telekom Center Athens» για την 16η αγωνιστική της Euroleague.",
-"also": [
-{
-"source": "ertsports",
-"source_name": "ERT Sports",
-"url": "https://www.ertsports.gr/mpasket/euroleague/sold-out-to-panathinaikos-olympiakos-2/",
-"title": "Sold out το Παναθηναϊκός – Ολυμπιακός",
-"published": "2026-12-02T17:43+00:00"
-}
-],
-"id": "52177db3c571"
 }
 ]
 }
