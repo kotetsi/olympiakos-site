@@ -1,5 +1,5 @@
 {
- "checked_at": "2026-12-06T00:51:33+00:00",
+ "checked_at": "2026-12-06T01:06:41+00:00",
  "sources": {
   "olympiacos-org": {
    "name": "Olympiacos.org",
@@ -21,13 +21,13 @@
    "feeds": [
     "https://www.sdna.gr/latest.xml"
    ],
-   "items": 1,
+   "items": 0,
    "errors": [],
    "diag": [
     {
      "feed": "https://www.sdna.gr/latest.xml",
      "raw": 20,
-     "newest": "2026-12-06T00:43"
+     "newest": "2026-12-06T00:59"
     }
    ]
   },
@@ -136,7 +136,7 @@
     {
      "feed": "https://www.metrosport.gr/feed",
      "raw": 50,
-     "newest": "2026-12-06T00:05"
+     "newest": "2026-12-05T22:32"
     },
     {
      "feed": "https://www.metrosport.gr/feed/atom",
