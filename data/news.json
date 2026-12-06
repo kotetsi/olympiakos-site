@@ -1,5 +1,5 @@
 {
-"generated_at": "2026-12-06T12:27:18+00:00",
+"generated_at": "2026-12-06T12:42:25+00:00",
 "count": 400,
 "items": [
 {
@@ -63,18 +63,6 @@
 "id": "654b498947ec"
 },
 {
-"title": "Ολυμπιακός: «Καμία διαπραγμάτευση με καμία ομάδα»",
-"url": "https://www.metrosport.gr/olympiakos-den-yparchei-kamia-diapragmateysi-me-kamia-omada-1336090",
-"source": "metrosport",
-"source_name": "Metrosport",
-"official": false,
-"published": "2026-12-06T11:42+00:00",
-"sport": "general",
-"snippet": "Ιταλικά δημοσιεύματα που κυκλοφόρησαν κατά τη διάρκεια των τελευταίων ωρών έκαναν λόγο για τελική πρόταση, ύψους 1.5 εκατομμυρίου, του ΠΑΟΚ στον ...",
-"also": [],
-"id": "e4012e5fa411"
-},
-{
 "title": "Ολυμπιακός: Ντόμινο με Ρόμαν Γιάρεμτσουκ και Φώτη Ιωαννίδη",
 "url": "https://sportime.gr/podosfairo/olimpiakos-ntomino-me-roman-giaremtsouk-ke-foti-ioannidi?utm_source=rss&utm_medium=feed&utm_campaign=feed_all",
 "source": "sportime",
@@ -131,7 +119,15 @@
 "published": "2026-12-06T11:08+00:00",
 "sport": "basket",
 "snippet": "Την ίδια στιγμή που ο Τάιλερ Ντόρσεϊ είναι ουσιαστικά εκτός ομάδας στον Ολυμπιακό, οι «ερυθρόλευκοι» διαψεύδουν τα δημοσιεύματα περί συζητήσεων για...",
-"also": [],
+"also": [
+{
+"source": "metrosport",
+"source_name": "Metrosport",
+"url": "https://www.metrosport.gr/olympiakos-den-yparchei-kamia-diapragmateysi-me-kamia-omada-1336090",
+"title": "Ολυμπιακός για Ντόρσεϊ: «Δεν υπάρχει καμία διαπραγμάτευση με καμία ομάδα»",
+"published": "2026-12-06T11:42+00:00"
+}
+],
 "id": "39b43f13ede6"
 },
 {
@@ -5071,6 +5067,18 @@
 "snippet": "Ο Ολυμπιακός δίνει διαστάσεις θριάμβου στο ντέρμπι με τον Παναθηναϊκό, καθώς έκανε το 3-0 με άψογη αντεπίθεση, την οποία τελείωσε ο Ζότα Σίλβα.",
 "also": [],
 "id": "7decb96706c3"
+},
+{
+"title": "Το Matchday Programme του αγώνα Ολυμπιακός – Παναθηναϊκός",
+"url": "https://www.olympiacos.org/2026/12/02/to-matchday-programme-tou-agona-olympiakos-panathinaikos-4/",
+"source": "olympiacos-org",
+"source_name": "Olympiacos.org",
+"official": true,
+"published": "2026-12-02T10:00+00:00",
+"sport": "general",
+"snippet": "Διαβάστε το Matchday Programme της αναμέτρησης Ολυμπιακός – Παναθηναϊκός, της 5ης αγωνιστικής της League Phase του Κυπέλλου Ελλάδας.",
+"also": [],
+"id": "476eb8b011db"
 }
 ]
 }
