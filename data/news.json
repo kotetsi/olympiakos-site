@@ -1,7 +1,19 @@
 {
-"generated_at": "2026-12-06T11:57:07+00:00",
+"generated_at": "2026-12-06T12:12:13+00:00",
 "count": 400,
 "items": [
+{
+"title": "«Ο Παυλίδης γίνεται θρύλος της Μπενφίκα»",
+"url": "https://www.ertsports.gr/oi-xenitemenoi/o-paylidis-ginetai-thrylos-tis-mpenfika/",
+"source": "ertsports",
+"source_name": "ERT Sports",
+"official": false,
+"published": "2026-12-06T12:12+00:00",
+"sport": "general",
+"snippet": "Ο Βαγγέλης Παυλίδης πρόσθεσε ακόμη μία εντυπωσιακή επίδοση στο ενεργητικό του, με το χατ τρικ που σημείωσε το βράδυ του Σαββάτου (5/12) στην αναμέτρηση της…",
+"also": [],
+"id": "858a6857d87d"
+},
 {
 "title": "Ζάκυνθος - Ολυμπιακός Β",
 "url": "https://www.sdna.gr/podosfairo/1493692_zakynthos-olympiakos-b",
@@ -10,9 +22,33 @@
 "official": false,
 "published": "2026-12-06T11:55+00:00",
 "sport": "football",
-"snippet": "",
+"snippet": "Η Φενέρμπαχτσε δεν συνάντησε ιδιαίτερες δυσκολίες απέναντι στην Τράμπζονσπορ, επικρατώντας με 105-74 και ανεβάζοντας το ρεκόρ της στο 7-3 στο...",
 "also": [],
 "id": "859f9fa670ea"
+},
+{
+"title": "Ολυμπιακός: Σφήνα Άρη για τον Τάιλερ Ντόρσεϊ και η σωστή... στρατηγική των διαψεύσεων των «ερυθρόλευκων»",
+"url": "https://sportime.gr/basket/olimpiakos-sfina-ari-gia-ton-tailer-ntorsei-ke-i-sosti-stratigiki-ton-diapsefseon-ton-erithrolefkon?utm_source=rss&utm_medium=feed&utm_campaign=feed_all",
+"source": "sportime",
+"source_name": "Sportime",
+"official": false,
+"published": "2026-12-06T11:54+00:00",
+"sport": "basket",
+"snippet": "Οι Σέρβοι βάζουν τον Άρη στο παιχνίδι για τον Τάιλερ Ντόρσεϊ μαζί με τον ΠΑΟΚ και τη Χάποελ Τελ Αβίβ. Η διάψευση του Ολυμπιακού και οι κινήσεις του παίκτη.",
+"also": [],
+"id": "654b498947ec"
+},
+{
+"title": "Ολυμπιακός: «Καμία διαπραγμάτευση με καμία ομάδα»",
+"url": "https://www.metrosport.gr/olympiakos-den-yparchei-kamia-diapragmateysi-me-kamia-omada-1336090",
+"source": "metrosport",
+"source_name": "Metrosport",
+"official": false,
+"published": "2026-12-06T11:42+00:00",
+"sport": "general",
+"snippet": "Ιταλικά δημοσιεύματα που κυκλοφόρησαν κατά τη διάρκεια των τελευταίων ωρών έκαναν λόγο για τελική πρόταση, ύψους 1.5 εκατομμυρίου, του ΠΑΟΚ στον ...",
+"also": [],
+"id": "e4012e5fa411"
 },
 {
 "title": "Ολυμπιακός: Ντόμινο με Ρόμαν Γιάρεμτσουκ και Φώτη Ιωαννίδη",
@@ -51,14 +87,14 @@
 "id": "fd9ba5754a03"
 },
 {
-"title": "Ολυμπιακός για μεταγραφικά σενάρια: “Καμία διαπραγμάτευση με καμία ομάδα για κάποιον παίκτη”",
+"title": "Ολυμπιακός: Διαψεύδει για Ντόρσεϊ",
 "url": "https://www.eurohoops.net/el/euroleague-el-2/2045493/olimpiakos-gia-metagrafika-senaria-kamia-diapragmatefsi-me-kamia-omada-gia-kapion-pekti/",
 "source": "eurohoops",
 "source_name": "Eurohoops",
 "official": false,
 "published": "2026-12-06T11:17+00:00",
 "sport": "basket",
-"snippet": "Ο Ολυμπιακός πήρε επίσημη θέση για τα μεταγραφικά σενάρια των τελευταίων ημερών. The post Ολυμπιακός για μεταγραφικά σενάρια: “Καμία διαπραγμάτευση με καμία…",
+"snippet": "Ο Ολυμπιακός πήρε επίσημη θέση για τα μεταγραφικά σενάρια για τον Τάιλερ Ντόρσεϊ. The post Ολυμπιακός: Διαψεύδει για Ντόρσεϊ appeared first on Eurohoops .",
 "also": [],
 "id": "a94ad989559d"
 },
@@ -71,15 +107,7 @@
 "published": "2026-12-06T11:08+00:00",
 "sport": "basket",
 "snippet": "Την ίδια στιγμή που ο Τάιλερ Ντόρσεϊ είναι ουσιαστικά εκτός ομάδας στον Ολυμπιακό, οι «ερυθρόλευκοι» διαψεύδουν τα δημοσιεύματα περί συζητήσεων για...",
-"also": [
-{
-"source": "metrosport",
-"source_name": "Metrosport",
-"url": "https://www.metrosport.gr/olympiakos-den-yparchei-kamia-diapragmateysi-me-kamia-omada-1336090",
-"title": "Ολυμπιακός για Ντόρσεϊ: «Δεν υπάρχει καμία διαπραγμάτευση με καμία ομάδα»",
-"published": "2026-12-06T11:42+00:00"
-}
-],
+"also": [],
 "id": "39b43f13ede6"
 },
 {
@@ -5043,42 +5071,6 @@
 "snippet": "Τι άλλο θα σκεφτούν για να αδικήσουν τον Ολυμπιακό;",
 "also": [],
 "id": "b3444bbd9ce3"
-},
-{
-"title": "Ολυμπιακός - Παναθηναϊκός: Ο Γιάρεμτσουκ σημείωσε το 2-0!",
-"url": "https://www.gazzetta.gr/football/kypello-elladas/2591741/olympiakos-panathinaikos-o-giaremtsoyk-simeiose-2-0",
-"source": "gazzetta",
-"source_name": "Gazzetta",
-"official": false,
-"published": "2026-12-02T18:22+00:00",
-"sport": "football",
-"snippet": "Ο Γιάρεμτσουκ στο 51' σημείωσε το 2-0 για τον Ολυμπιακό.",
-"also": [],
-"id": "fbb23d1178a0"
-},
-{
-"title": "ΠΑΟΚ: Ισόπαλος με Ολυμπιακό και πολλά παράπονα για τη διαιτησία",
-"url": "https://www.metrosport.gr/paok-isopalos-me-olympiako-kai-polla-parapona-gia-ti-diaitisia-1335666",
-"source": "metrosport",
-"source_name": "Metrosport",
-"official": false,
-"published": "2026-12-02T18:21+00:00",
-"sport": "handball",
-"snippet": "Ισόπαλος με 32-32 αναδείχθηκε ο ΠΑΟΚ απέναντι στον Ολυμπιακό, στο πλαίσιο της 10ης αγωνιστικής της Handball Premier. Ο Δικέφαλος βρέθηκε από νωρίς ...",
-"also": [],
-"id": "abf0a924d11f"
-},
-{
-"title": "Ξανά σκοράρει ο Γιάρεμτσουκ, 2-0 ο Ολυμπιακός! (vid)",
-"url": "https://www.sdna.gr/podosfairo/1492665_xana-skorarei-o-giaremtsoyk-2-0-o-olympiakos-vid",
-"source": "sdna",
-"source_name": "SDNA",
-"official": false,
-"published": "2026-12-02T18:20+00:00",
-"sport": "football",
-"snippet": "Ο Ουκρανός φορ, πρωταγωνιστής της μεγάλης αναμέτρησης ως τώρα, έπιασε ξανά... απροετοίμαστη την πράσινη άμυνα και πραγματοποίησε, με το δεύτερο...",
-"also": [],
-"id": "f0b9aa561976"
 }
 ]
 }
