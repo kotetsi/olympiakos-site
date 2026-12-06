@@ -1,7 +1,19 @@
 {
-"generated_at": "2026-12-06T20:46:32+00:00",
+"generated_at": "2026-12-06T21:01:39+00:00",
 "count": 400,
 "items": [
+{
+"title": "Ολυμπιακός: Ήδη κοιτάζει την Τσέλιε – Ευχάριστα νέα για τον Ιμανόλ!",
+"url": "https://www.novasports.gr/sport/podosfairo/event/super-league-1/article/15274000/olympiakos-idi-koitazei-tin-tselie-eyxarista-nea-gia-ton-imanol/",
+"source": "novasports",
+"source_name": "Novasports",
+"official": false,
+"published": "2026-12-06T20:45+00:00",
+"sport": "football",
+"snippet": "Ο Ολυμπιακός αφού πήρε ανάσες, αφήνοντας στην άκρη το ντέρμπι της 13ης αγωνιστικής με αντίπαλο την ΑΕΚ (23/12, 20:00), κοιτάζει την αναμέτρηση με την Τσέλιε…",
+"also": [],
+"id": "ff0decd3b546"
+},
 {
 "title": "Το πρωτάθλημα του Παναθηναϊκού δεν κρίνεται… από τον Ολυμπιακό",
 "url": "https://www.sdna.gr/podosfairo/1494035_protathlima-toy-panathinaikoy-den-krinetai-apo-ton-olympiako",
@@ -5075,18 +5087,6 @@
 "snippet": "Ο μεγάλος πρωταγωνιστής του χθεσινού ντέρμπι, Ρόμαν Γιάρεμτσουκ, «πυροβολεί» τον Παναθηναϊκό ξανά και ξανά!",
 "also": [],
 "id": "037edc289a5d"
-},
-{
-"title": "Ολυμπιακός : Ο Μπαρτζώκας ψάχνει γκαρντ, αλλά ο παίκτης που κινδυνεύει να χάσει τη θέση του στην Ελλάδα δεν είναι γκαρντ.",
-"url": "https://sportime.gr/olimpiakos/olimpiakos-o-bartzokas-psachni-gkarnt-alla-o-pektis-pou-kindinevi-na-chasi-ti-thesi-tou-stin-ellada-den-ine-gkarnt?utm_source=rss&utm_medium=feed&utm_campaign=feed_all",
-"source": "sportime",
-"source_name": "Sportime",
-"official": false,
-"published": "2026-12-03T09:13+00:00",
-"sport": "general",
-"snippet": "Ο Ταϊρίκ Τζόουνς πρωταγωνιστεί στην Ευρώπη, αλλά η αναζήτηση νέου ξένου γκαρντ στον Ολυμπιακό απειλεί τη θέση του στο ελληνικό πρωτάθλημα.",
-"also": [],
-"id": "e2e7c575852d"
 }
 ]
 }
