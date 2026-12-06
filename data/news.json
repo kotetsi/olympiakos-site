@@ -1,7 +1,31 @@
 {
-"generated_at": "2026-12-06T12:12:13+00:00",
+"generated_at": "2026-12-06T12:27:18+00:00",
 "count": 400,
 "items": [
+{
+"title": "Προοδευτική: Η ιστορική τριάρα στον Ολυμπιακό στο Καραϊσκάκη",
+"url": "https://sportday.gr/podosfairo/367621_proodeftiki-i-istoriki-triara-ston-olympiako-sto-karaiskaki.html",
+"source": "sportday",
+"source_name": "Sportday",
+"official": false,
+"published": "2026-12-06T12:26+00:00",
+"sport": "football",
+"snippet": "Μία από τις μεγαλύτερες νίκες της ιστορίας της σημείωσε στις 6 Δεκεμβρίου 1964 η Προοδευτική. Συνέτριψε με 3-0 τον Ολυμπιακό στο παλιό στάδιο Καραϊσκάκη και…",
+"also": [],
+"id": "6169406d96a0"
+},
+{
+"title": "Ολυμπιακός: Η καλύτερη μεταγραφή του καλοκαιριού",
+"url": "https://www.gazzetta.gr/football/superleague/2592742/olympiakos-i-kalyteri-metagrafi-toy-kalokairioy",
+"source": "gazzetta",
+"source_name": "Gazzetta",
+"official": false,
+"published": "2026-12-06T12:20+00:00",
+"sport": "football",
+"snippet": "Ο Κώστας Νικολακόπουλος «βλέπει» μέσα από το blog του στο Gazzetta την καλύτερη προσθήκη του Ολυμπιακού στις μεταγραφές του καλοκαιριού σε σχέση με τα λεφτά…",
+"also": [],
+"id": "f532320642d1"
+},
 {
 "title": "«Ο Παυλίδης γίνεται θρύλος της Μπενφίκα»",
 "url": "https://www.ertsports.gr/oi-xenitemenoi/o-paylidis-ginetai-thrylos-tis-mpenfika/",
@@ -22,7 +46,7 @@
 "official": false,
 "published": "2026-12-06T11:55+00:00",
 "sport": "football",
-"snippet": "Η Φενέρμπαχτσε δεν συνάντησε ιδιαίτερες δυσκολίες απέναντι στην Τράμπζονσπορ, επικρατώντας με 105-74 και ανεβάζοντας το ρεκόρ της στο 7-3 στο...",
+"snippet": "Ισραηλινά τετρακόπτερα ρίχνουν τσιγάρα, καφέ και αναπτήρες, τυλιγμένα σε φυλλάδια σε περιοχές της Λωρίδας της Γάζας.",
 "also": [],
 "id": "859f9fa670ea"
 },
@@ -5047,30 +5071,6 @@
 "snippet": "Ο Ολυμπιακός δίνει διαστάσεις θριάμβου στο ντέρμπι με τον Παναθηναϊκό, καθώς έκανε το 3-0 με άψογη αντεπίθεση, την οποία τελείωσε ο Ζότα Σίλβα.",
 "also": [],
 "id": "7decb96706c3"
-},
-{
-"title": "Ολυμπιακός – Παναθηναϊκός: 2-0, κάθετη-«ξυράφι» του Φρόιλερ στον Γιάρεμτσουκ που εκτελεί τον Πένια!",
-"url": "https://sportday.gr/video/367313_olympiakos-panathinaikos-2-0-katheti-ksyrafi-tou-froiler-ston-giaremtsouk-pou-ektelei-ton-penia.html",
-"source": "sportday",
-"source_name": "Sportday",
-"official": false,
-"published": "2026-12-02T18:32+00:00",
-"sport": "football",
-"snippet": "",
-"also": [],
-"id": "961c819d0c81"
-},
-{
-"title": "Ολυμπιακός-Παναθηναϊκός: Απίθανα πράγματα από τον Φωτιά για να δικαιολογήσει τον λόγο που δεν αποβλήθηκε ο Λιβάι Γκαρσία!",
-"url": "https://sportday.gr/podosfairo/367307_olympiakos-panathinaikos-apithana-pragmata-apo-ton-fotia-gia-na-dikaiologisei-ton-logo-pou-den-apovlithike-o-livai-gkarsia.html",
-"source": "sportday",
-"source_name": "Sportday",
-"official": false,
-"published": "2026-12-02T18:26+00:00",
-"sport": "football",
-"snippet": "Τι άλλο θα σκεφτούν για να αδικήσουν τον Ολυμπιακό;",
-"also": [],
-"id": "b3444bbd9ce3"
 }
 ]
 }
