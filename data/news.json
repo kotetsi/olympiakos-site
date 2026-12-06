@@ -1,7 +1,39 @@
 {
-"generated_at": "2026-12-06T16:14:21+00:00",
+"generated_at": "2026-12-06T16:29:29+00:00",
 "count": 400,
 "items": [
+{
+"title": "Δόξα Λευκάδας – Ολυμπιακός: Έντονος εκνευρισμός Μπαρτζώκα με Γουόρντ και άμεση αλλαγή",
+"url": "https://sportday.gr/video/367690_doksa-lefkadas-olympiakos-entonos-eknevrismos-mpartzoka-me-gouornt-kai-amesi-allagi.html",
+"source": "sportday",
+"source_name": "Sportday",
+"official": false,
+"published": "2026-12-06T16:18+00:00",
+"sport": "basket",
+"snippet": "",
+"also": [
+{
+"source": "gazzetta",
+"source_name": "Gazzetta",
+"url": "https://www.gazzetta.gr/basketball/basket-league/2592817/doxa-leykadas-elabet-olympiakos-o-ekneyrismos-toy-mpartzoka-me-ton",
+"title": "Δόξα Λευκάδας Elabet - Ολυμπιακός: Ο εκνευρισμός του Μπαρτζώκα με τον Γουόρντ",
+"published": "2026-12-06T16:24+00:00"
+}
+],
+"id": "bface3aae091"
+},
+{
+"title": "Ολυμπιακός: Γιατί ο Λέστερ Κινιόνες είναι περισσότερο αντι-Ντόρσεϊ παρά αντι-Μοντέρο",
+"url": "https://sportime.gr/basket/olimpiakos-giati-o-lester-kiniones-ine-perissotero-anti-ntorsei-para-anti-montero?utm_source=rss&utm_medium=feed&utm_campaign=feed_all",
+"source": "sportime",
+"source_name": "Sportime",
+"official": false,
+"published": "2026-12-06T16:11+00:00",
+"sport": "basket",
+"snippet": "Πώς μπορούν να συνυπάρξουν ο Ζαν Μοντέρο και ο Λέστερ Κινιόνες στον Ολυμπιακό και γιατί ο δεύτερος μπορεί να αποτελέσει τον αντικαταστάτη του Τάιλερ Ντόρσεϊ.",
+"also": [],
+"id": "bba5d44d4dbc"
+},
 {
 "title": "«A Bola» για Παυλίδη: «Γίνεται θρύλος της ομάδας»",
 "url": "https://sportday.gr/podosfairo/367680_a-bola-gia-pavlidi-ginetai-thrylos-tis-omadas.html",
@@ -5047,30 +5079,6 @@
 "snippet": "Ο Ρόμαν Γιάρεμτσουκ σκόραρε δύο φορές απέναντι στον Παναθηναϊκό και έστειλε ξεκάθαρο μήνυμα στον Ιμανόλ Αλγουαθίλ για τον ρόλο του στον Ολυμπιακό.",
 "also": [],
 "id": "ee05093f0e0c"
-},
-{
-"title": "Ολυμπιακός - Παναθηναϊκός 3-0: Ο Ντε Φράι δεν έκρυψε τον εκνευρισμό του",
-"url": "https://www.gazzetta.gr/football/kypello-elladas/2591774/olympiakos-panathinaikos-3-0-o-nte-frai-den-ekrypse-ton-ekneyrismo",
-"source": "gazzetta",
-"source_name": "Gazzetta",
-"official": false,
-"published": "2026-12-02T19:47+00:00",
-"sport": "football",
-"snippet": "Ο Στέφαν Ντε Φράι τόνισε ότι ο Παναθηναϊκός δεν πήρε το μάθημά του από το πρώτο ντέρμπι με τον Ολυμπιακό.",
-"also": [],
-"id": "09b435282d02"
-},
-{
-"title": "Πρώτη ήττα για τον Ολυμπιακό, όλα θα κριθούν με Σαμπαντέλ",
-"url": "https://www.novasports.gr/sport/polo/event/len-champions-league/article/15265276/proti-itta-gia-ton-olympiako-ola-tha-krithoun-me-sampantel/",
-"source": "novasports",
-"source_name": "Novasports",
-"official": false,
-"published": "2026-12-02T19:46+00:00",
-"sport": "polo",
-"snippet": "Την πρώτη φετινή ήττα του σε όλες τις διοργανώσεις γνώρισε ο Ολυμπιακός, καθώς δεν κατάφερε να ανταποκριθεί στις απαιτήσεις της αναμέτρησης με τη Γιάντραν στο…",
-"also": [],
-"id": "754c105dda3d"
 }
 ]
 }
