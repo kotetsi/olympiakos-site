@@ -1,7 +1,31 @@
 {
-"generated_at": "2026-12-06T09:41:01+00:00",
+"generated_at": "2026-12-06T09:56:07+00:00",
 "count": 400,
 "items": [
+{
+"title": "Ολυμπιακός: Ξεκίνησε η προεργασία για τον Ιανουάριο",
+"url": "https://www.novasports.gr/sport/podosfairo/event/super-league-1/article/15272518/olympiakos-ksekinise-i-proergasia-gia-ton-ianouario/",
+"source": "novasports",
+"source_name": "Novasports",
+"official": false,
+"published": "2026-12-06T09:50+00:00",
+"sport": "football",
+"snippet": "Οι Πειραιώτες φέρονται να εξετάζουν το ενδεχόμενο επιστροφής του Κώστα Τσιμίκα στο ρόσερ τους. Ο Έλληνας αριστερός μπακ δεν υπολογίζεται στη Λίβερπουλ και…",
+"also": [],
+"id": "b519413ce0d0"
+},
+{
+"title": "Νικολακόπουλος: «Όλα τα λεφτά το ματς με την Τσέλιε – Τα προβλήματα των Σλοβένων και η επιστροφή στο Ρέντη»",
+"url": "http://www.sport-fm.gr/article/5165774",
+"source": "sport-fm",
+"source_name": "Sport FM",
+"official": false,
+"published": "2026-12-06T09:33+00:00",
+"sport": "football",
+"snippet": "Ο Κώστας Νικολακόπουλος ανέλυσε στον bwinΣΠΟΡ FM 94,6 τη σημασία του αγώνα του Ολυμπιακού με την Τσέλιε, τα προβλήματα των Σλοβένων και τις μεταγραφικές…",
+"also": [],
+"id": "18a73dcf711d"
+},
 {
 "title": "Ολυμπιακός: Αναζητώντας τους νέους Έσε και Ορτέγκα!",
 "url": "https://www.gazzetta.gr/football/superleague/2592713/olympiakos-anazitontas-toys-neoys-ese-kai-ortegka",
@@ -10,7 +34,7 @@
 "official": false,
 "published": "2026-12-06T09:30+00:00",
 "sport": "football",
-"snippet": "Ο Αλέξης Βιρβίλης εξηγεί στο blog του στο gazzetta.gr τις αναζητήσεις και τις ματιές των Αντόνιο Κορδόν και Ζοφρέ Μονκάδα στην Λατινική Αμερική.",
+"snippet": "Ο Αλέξης Βιρβίλης εξηγεί στο blog του στο Gazzetta τις αναζητήσεις και τις ματιές των Αντόνιο Κορδόν και Ζοφρέ Μονκάδα στην Λατινική Αμερική.",
 "also": [],
 "id": "58c6be5149dd"
 },
@@ -5047,38 +5071,6 @@
 }
 ],
 "id": "52177db3c571"
-},
-{
-"title": "Καταπράσινο το «T-Center»: Sold out το Παναθηναϊκός-Ολυμπιακός (pic)",
-"url": "https://www.sdna.gr/mpasket/1492651_kataprasino-t-center-sold-out-panathinaikos-olympiakos-pic",
-"source": "sdna",
-"source_name": "SDNA",
-"official": false,
-"published": "2026-12-02T17:31+00:00",
-"sport": "basket",
-"snippet": "Ο «πράσινος» κόσμος θα βρεθεί ξανά στο πλευρό της ομάδας του Ζέλικο Ομπράντοβιτς, με την ΚΑΕ Παναθηναϊκός AKTOR να ανακοινώνει sold out για το...",
-"also": [
-{
-"source": "novasports",
-"source_name": "Novasports",
-"url": "https://www.novasports.gr/sport/mpasket/event/euroleague/article/15264895/panathinaikos-olympiakos-to-proto-prasino-sold-out-sto-telekom-center-pic/",
-"title": "Παναθηναϊκός-Ολυμπιακός: Το πρώτο «πράσινο» sold-out στο Telekom Center (pic)",
-"published": "2026-12-02T17:51+00:00"
-}
-],
-"id": "b0b7b8339a2b"
-},
-{
-"title": "Ακυρώθηκε μέσω VAR πέναλτι του Ολυμπιακού για οριακό οφσάιντ του Φίλη",
-"url": "http://www.sport-fm.gr/article/5164979",
-"source": "sport-fm",
-"source_name": "Sport FM",
-"official": false,
-"published": "2026-12-02T17:22+00:00",
-"sport": "general",
-"snippet": "Ο Φίλης ανατράπηκε από τον Πένια στο 11ο λεπτό, με τον Φωτιά να δείχνει αρχικά πέναλτι, όμως η εξέταση της φάσης μέσω VAR έφερε την ακύρωσή του λόγω οριακού…",
-"also": [],
-"id": "ec573ff9df42"
 }
 ]
 }
