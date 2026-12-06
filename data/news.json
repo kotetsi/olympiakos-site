@@ -1,7 +1,31 @@
 {
-"generated_at": "2026-12-06T16:44:35+00:00",
+"generated_at": "2026-12-06T16:59:43+00:00",
 "count": 400,
 "items": [
+{
+"title": "Ήττα για την Κ17",
+"url": "https://www.olympiacos.org/2026/12/06/itta-gia-tin-k17-2/",
+"source": "olympiacos-org",
+"source_name": "Olympiacos.org",
+"official": true,
+"published": "2026-12-06T16:55+00:00",
+"sport": "general",
+"snippet": "Οι Έφηβοι του Ολυμπιακού ηττήθηκαν με 2-0 από την ΑΕΚ εκτός έδρας.",
+"also": [],
+"id": "f26dfaf46792"
+},
+{
+"title": "Πήρε το ντέρμπι η Κ17 της ΑΕΚ, 2-0 τον Ολυμπιακό!",
+"url": "https://www.sdna.gr/podosfairo/1493963_pire-ntermpi-i-k17-tis-aek-2-0-ton-olympiako",
+"source": "sdna",
+"source_name": "SDNA",
+"official": false,
+"published": "2026-12-06T16:52+00:00",
+"sport": "football",
+"snippet": "Η ΑΕΚ νίκησε 2-0 τον Ολυμπιακό για την 13η αγωνιστική του Πρωταθλήματος Κ17 της Super League 2026-27.",
+"also": [],
+"id": "0b16546b05a4"
+},
 {
 "title": "Δόξα Λευκάδας – Ολυμπιακός: Έντονος εκνευρισμός Μπαρτζώκα με Γουόρντ και άμεση αλλαγή",
 "url": "https://sportday.gr/video/367690_doksa-lefkadas-olympiakos-entonos-eknevrismos-mpartzoka-me-gouornt-kai-amesi-allagi.html",
@@ -5055,30 +5079,6 @@
 "snippet": "Ο Νίκος Αβραμούλης κερδίζει την εμπιστοσύνη του Ιμανόλ Αλγουαθίλ και διεκδικεί νέες ευκαιρίες στην πρώτη ομάδα του Ολυμπιακού μετά το ντέρμπι.",
 "also": [],
 "id": "074d39de71e3"
-},
-{
-"title": "Νικολογιάννης: «Πνευματικά ανέτοιμος ο Παναθηναϊκός απέναντι σε έναν Ολυμπιακό που είχε λύσσα - Αν δεν ματώσεις...»",
-"url": "http://www.sport-fm.gr/article/5165017",
-"source": "sport-fm",
-"source_name": "Sport FM",
-"official": false,
-"published": "2026-12-02T19:56+00:00",
-"sport": "general",
-"snippet": "Το σχόλιο του Τάσου Νικολογιάννη στον bwinΣΠΟΡ FM 94,6 μετά την ήττα των «πράσινων» από τον Ολυμπιακό.",
-"also": [],
-"id": "8bb61842a41d"
-},
-{
-"title": "Ολυμπιακός: Χίλια δίκια έχεις, Ρόμαν Γιάρεμτσουκ",
-"url": "https://sportime.gr/podosfairo/olimpiakos-chilia-dikia-echis-roman-giaremtsouk?utm_source=rss&utm_medium=feed&utm_campaign=feed_all",
-"source": "sportime",
-"source_name": "Sportime",
-"official": false,
-"published": "2026-12-02T19:51+00:00",
-"sport": "football",
-"snippet": "Ο Ρόμαν Γιάρεμτσουκ σκόραρε δύο φορές απέναντι στον Παναθηναϊκό και έστειλε ξεκάθαρο μήνυμα στον Ιμανόλ Αλγουαθίλ για τον ρόλο του στον Ολυμπιακό.",
-"also": [],
-"id": "ee05093f0e0c"
 }
 ]
 }
