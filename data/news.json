@@ -1,7 +1,19 @@
 {
-"generated_at": "2026-12-06T08:10:21+00:00",
+"generated_at": "2026-12-06T08:25:23+00:00",
 "count": 400,
 "items": [
+{
+"title": "Stoiximan GBL: Παναθηναϊκός και Ολυμπιακός «κλείνουν» την 9η αγωνιστική με εκτός έδρας δοκιμασίες",
+"url": "https://www.metrosport.gr/stoiximan-gbl-panathinaikos-kai-olympiakos-kleinoyn-tin-9i-agonistiki-me-ektos-edras-dokimasies-1336075",
+"source": "metrosport",
+"source_name": "Metrosport",
+"official": false,
+"published": "2026-12-06T08:10+00:00",
+"sport": "basket",
+"snippet": "Με δύο αναμετρήσεις ολοκληρώνεται η 9η αγωνιστική της Stoiximan GBL, με Παναθηναϊκό και Ολυμπιακό να δοκιμάζονται εκτός έδρας απέναντι σε Μύκονο και ...",
+"also": [],
+"id": "2480cd1a063f"
+},
 {
 "title": "Allwyn WBL1: Εκτός έδρας δοκιμασίες για Ολυμπιακό και Παναθηναϊκό",
 "url": "http://www.sport-fm.gr/article/5165749",
@@ -5075,18 +5087,6 @@
 }
 ],
 "id": "ec6e9466044b"
-},
-{
-"title": "Ολυμπιακός – Παναθηναϊκός | 1-0, δεσπόζει στον αέρα ο Γιάρεμτσουκ και ανοίγει το σκορ με κεφαλιά!",
-"url": "https://sportday.gr/video/367294_olympiakos-panathinaikos-1-0-despozei-ston-aera-o-giaremtsouk-kai-anoigei-to-skor-me-kefalia.html",
-"source": "sportday",
-"source_name": "Sportday",
-"official": false,
-"published": "2026-12-02T17:19+00:00",
-"sport": "football",
-"snippet": "",
-"also": [],
-"id": "aecfca8dd48b"
 }
 ]
 }
