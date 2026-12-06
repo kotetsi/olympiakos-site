@@ -1,7 +1,31 @@
 {
-"generated_at": "2026-12-06T13:27:49+00:00",
+"generated_at": "2026-12-06T13:42:58+00:00",
 "count": 400,
 "items": [
+{
+"title": "Ολυμπιακός: Το μεταγραφικό πλάνο και οι σκέψεις του Ιμανόλ",
+"url": "https://sportday.gr/podosfairo/367630_olympiakos-to-metagrafiko-plano-kai-oi-skepseis-tou-imanol.html",
+"source": "sportday",
+"source_name": "Sportday",
+"official": false,
+"published": "2026-12-06T13:30+00:00",
+"sport": "football",
+"snippet": "Ο Γιάρεμτσουκ, ο Σιπιόνι, ο Νους και... ο Ποντένσε. Αυτό είναι το πλάνο της ενίσχυσης του Ολυμπιακού τον προσεχή Ιανουάριο.",
+"also": [],
+"id": "7800b565df17"
+},
+{
+"title": "Ματσάρα στα Σπάτα και ισόπαλο το ντέρμπι ΑΕΚ-Ολυμπιακού!",
+"url": "https://www.sdna.gr/podosfairo/1493903_matsara-sta-spata-kai-isopalo-ntermpi-aek-olympiakoy",
+"source": "sdna",
+"source_name": "SDNA",
+"official": false,
+"published": "2026-12-06T13:24+00:00",
+"sport": "football",
+"snippet": "Δεν ανέδειξε νικητή το ντέρμπι των «μικρών», με ΑΕΚ και Ολυμπιακό να μένουν στην ισοπαλία (2-2) σε αναμέτρηση που διεξήχθη στο πλαίσιο της 13ης...",
+"also": [],
+"id": "411ac95f5420"
+},
 {
 "title": "Προοδευτική: Η ιστορική τριάρα στον Ολυμπιακό στο Καραϊσκάκη",
 "url": "https://sportday.gr/podosfairo/367621_proodeftiki-i-istoriki-triara-ston-olympiako-sto-karaiskaki.html",
@@ -5047,30 +5071,6 @@
 }
 ],
 "id": "c2b84dea6dbb"
-},
-{
-"title": "Γιανάι: Απάντησε για ποιους παίκτες του Ολυμπιακού θα έδινε τον Μπράιαντ",
-"url": "https://www.gazzetta.gr/basketball/euroleague/2591744/gianai-apantise-gia-poioys-paiktes-toy-olympiakoy-tha-edine-ton",
-"source": "gazzetta",
-"source_name": "Gazzetta",
-"official": false,
-"published": "2026-12-02T18:37+00:00",
-"sport": "basket",
-"snippet": "Ο Όφερ Γιανάι απάντησε στους φίλους του Ολυμπιακού σχετικά με το ενδεχόμενο ανταλλαγής των Ελάιζα Μπράιαντ και Τάιλερ Ντόρσεϊ, προτείνοντας το δικό του…",
-"also": [],
-"id": "8d08fa37867e"
-},
-{
-"title": "Άψογη αντεπίθεση του Ολυμπιακού και 3-0 στο ντέρμπι με Ζότα Σίλβα!",
-"url": "http://www.sport-fm.gr/article/5164995",
-"source": "sport-fm",
-"source_name": "Sport FM",
-"official": false,
-"published": "2026-12-02T18:37+00:00",
-"sport": "general",
-"snippet": "Ο Ολυμπιακός δίνει διαστάσεις θριάμβου στο ντέρμπι με τον Παναθηναϊκό, καθώς έκανε το 3-0 με άψογη αντεπίθεση, την οποία τελείωσε ο Ζότα Σίλβα.",
-"also": [],
-"id": "7decb96706c3"
 }
 ]
 }
