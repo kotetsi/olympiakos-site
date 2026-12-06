@@ -1,7 +1,31 @@
 {
-"generated_at": "2026-12-06T06:24:19+00:00",
+"generated_at": "2026-12-06T06:39:33+00:00",
 "count": 400,
 "items": [
+{
+"title": "Stoiximan GBL: Στην Μύκονο ο Παναθηναϊκός και στην Λευκάδα ο Ολυμπιακός",
+"url": "https://www.sdna.gr/mpasket/1493663_stoiximan-gbl-stin-mykono-o-panathinaikos-kai-stin-leykada-o-olympiakos",
+"source": "sdna",
+"source_name": "SDNA",
+"official": false,
+"published": "2026-12-06T06:30+00:00",
+"sport": "basket",
+"snippet": "Ολοκληρώνεται σήμερα η 9η αγωνιστική της Stoiximan GBL με δύο αναμετρήσεις, στις οποίες παίζουν οι «αιώνιοι».",
+"also": [],
+"id": "ea0e868add0d"
+},
+{
+"title": "Δόξα Λευκάδας-Ολυμπιακός: Απαιτητική έξοδος κόντρα σε επικίνδυνο αντίπαλο για τους Πειραιώτες",
+"url": "http://www.sport-fm.gr/article/5165659",
+"source": "sport-fm",
+"source_name": "Sport FM",
+"official": false,
+"published": "2026-12-06T06:07+00:00",
+"sport": "basket",
+"snippet": "Δόξα Λευκάδα και Ολυμπιακός κοντράρονται απόψε (17:30) στην αναμέτρηση με την οποία ολοκληρώνετι η 9η αγωνιστική της Stoiximan GBL!",
+"also": [],
+"id": "d9a0c4e9aaea"
+},
 {
 "title": "Ολυμπιακός: Το πιο μεγάλο κέρδος του Ιμανόλ",
 "url": "https://sportday.gr/blogs/stavros-georgakopoulos/367622_olympiakos-to-pio-megalo-kerdos-tou-imanol.html",
@@ -5063,30 +5087,6 @@
 "snippet": "Αναλυτικά η δήλωση του προπονητή της Χάποελ Τελ Αβίβ, Δημήτρη Ιτούδη: «Έχουμε μπροστά μας ένα πολύ δύσκολο παιχνίδι απέναντι σε μια ομάδα που μετρά τρεις…",
 "also": [],
 "id": "85249814deb4"
-},
-{
-"title": "Ολυμπιακός – Παναθηναϊκός: Μόνο εκεί μπορούν να συναντηθούν ξανά στο Κύπελλο",
-"url": "https://sportday.gr/podosfairo/367276_olympiakos-panathinaikos-mono-ekei-mporoun-na-synantithoun-ksana-sto-kypello.html",
-"source": "sportday",
-"source_name": "Sportday",
-"official": false,
-"published": "2026-12-02T16:55+00:00",
-"sport": "football",
-"snippet": "Οι δύο «αιώνιοι» αναμετρώνται για την τελευταία αγωνιστική της League Phase. Πώς μπορούν να βρεθούν ξανά στη διοργάνωση;",
-"also": [],
-"id": "51753d91f46c"
-},
-{
-"title": "Στο Καραϊσκάκη για το ντέρμπι με πατερίτσες ο Τσικίνιο",
-"url": "http://www.sport-fm.gr/article/5164973",
-"source": "sport-fm",
-"source_name": "Sport FM",
-"official": false,
-"published": "2026-12-02T16:48+00:00",
-"sport": "football",
-"snippet": "Ο Τσικίνιο βρίσκεται στο «Γ. Καραϊσκάκης» για να παρακολουθήσει το ντέρμπι μεταξύ Ολυμπιακού και Παναθηναϊκού.",
-"also": [],
-"id": "3f897ce63a2c"
 }
 ]
 }
