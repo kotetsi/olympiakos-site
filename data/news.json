@@ -1,7 +1,19 @@
 {
-"generated_at": "2026-12-06T18:00:11+00:00",
+"generated_at": "2026-12-06T18:15:29+00:00",
 "count": 400,
 "items": [
+{
+"title": "Μπαρτζώκας: «Είμαι Ολυμπιακός και γνωρίζω τι σημαίνει για την αθλητική κοινότητα στην Ελλάδα», τι είπε για τον Τζόουνς",
+"url": "https://www.gazzetta.gr/2592857/mpartzokas-eimai-olympiakos-kai-gnorizo-ti-simainei-gia-tin-athlitiki-koinotita-stin-ellada",
+"source": "gazzetta",
+"source_name": "Gazzetta",
+"official": false,
+"published": "2026-12-06T18:13+00:00",
+"sport": "basket",
+"snippet": "Διαβάστε όλα όσα είπε στη συνέντευξη Τύπου ο Γιώργος Μπαρτζώκας μετά τη νίκη του Ολυμπιακού επί της Δόξας Λευκάδας Elabet.",
+"also": [],
+"id": "ce247488a0ab"
+},
 {
 "title": "Το πανόραμα της GBL: Συνέχισαν με νίκες Παναθηναϊκός και Ολυμπιακός",
 "url": "https://www.sdna.gr/mpasket/1493981_panorama-tis-gbl-synehisan-me-nikes-panathinaikos-kai-olympiakos",
@@ -5075,18 +5087,6 @@
 "snippet": "Ο Ολυμπιακός έστειλε νέα μηνύματα με την δεύτερη νίκη του κόντρα στον Παναθηναϊκό και με εύκολο τρόπο, ενώ τα δικά του έστειλε και ο Ρόμαν Γιάρεμτσουκ. Γράφει…",
 "also": [],
 "id": "527aa12f1194"
-},
-{
-"title": "EuroCup Γυναικών: Για το 6/6 ο Παναθηναϊκός, δοκιμασία στη Μερσίν για τον Ολυμπιακό",
-"url": "http://www.sport-fm.gr/article/5165047",
-"source": "sport-fm",
-"source_name": "Sport FM",
-"official": false,
-"published": "2026-12-03T06:18+00:00",
-"sport": "general",
-"snippet": "Ο Παναθηναϊκός υποδέχεται σήμερα (3/12) την Κάστορς Μπρέιν, ο Ολυμπιακός δοκιμάζεται στην Τουρκία και ο Παναθλητικός αγωνίζεται στην Κροατία, στην τελευταία…",
-"also": [],
-"id": "0258fb8971fd"
 }
 ]
 }
