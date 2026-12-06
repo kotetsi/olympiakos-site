@@ -1,18 +1,18 @@
 {
-"generated_at": "2026-12-06T11:26:51+00:00",
+"generated_at": "2026-12-06T11:41:59+00:00",
 "count": 400,
 "items": [
 {
-"title": "Ολυμπιακός: Η αντίδραση της ΚΑΕ στα σενάρια για Ντόρσεϊ",
-"url": "https://sportday.gr/basket/367650_kae-olympiakos-i-antidrasi-tis-kae-sta-senaria-gia-ntorsei.html",
-"source": "sportday",
-"source_name": "Sportday",
+"title": "Ολυμπιακός: Ντόμινο με Ρόμαν Γιάρεμτσουκ και Φώτη Ιωαννίδη",
+"url": "https://sportime.gr/podosfairo/olimpiakos-ntomino-me-roman-giaremtsouk-ke-foti-ioannidi?utm_source=rss&utm_medium=feed&utm_campaign=feed_all",
+"source": "sportime",
+"source_name": "Sportime",
 "official": false,
-"published": "2026-12-06T11:21+00:00",
-"sport": "basket",
-"snippet": "Σε επίσημη τοποθέτηση σχετικά με τα δημοσιεύματα που αφορούν το ρόστερ του προχώρησε η ΚΑΕ Ολυμπιακός, θέλοντας να ξεκαθαρίσει το τοπίο γύρω από τα σενάρια που…",
+"published": "2026-12-06T11:25+00:00",
+"sport": "football",
+"snippet": "Η Σπόρτινγκ συνδέεται με τον Ρόμαν Γιάρεμτσουκ, ο Φώτης Ιωαννίδης κοιτάζει προς την Ιταλία και ο Κρις Γουντ μπαίνει στο μεταγραφικό κάδρο του Ολυμπιακού.",
 "also": [],
-"id": "0d5760323d0d"
+"id": "467b00ce31f8"
 },
 {
 "title": "Ολυμπιακός: «Καμία διαπραγμάτευση» (pic)",
@@ -71,7 +71,15 @@
 "published": "2026-12-06T11:07+00:00",
 "sport": "basket",
 "snippet": "Ο Ολυμπιακός τοποθετήθηκε για τα μετραγραφικά σενάρια των τελευταίων ημερών.",
-"also": [],
+"also": [
+{
+"source": "sport-fm",
+"source_name": "Sport FM",
+"url": "http://www.sport-fm.gr/article/5165797",
+"title": "Ολυμπιακός: «Δεν υπάρχει καμία διαπραγμάτευση για παίκτη»",
+"published": "2026-12-06T11:17+00:00"
+}
+],
 "id": "bd0d5235e1d0"
 },
 {
@@ -109,6 +117,18 @@
 "snippet": "Ο ΠΑΟΚ προσφέρει έως 1,5 εκατ. ευρώ στον Ολυμπιακό και πάνω από 3 εκατ. ευρώ ετησίως στον Τάιλερ Ντόρσεϊ, αλλάζοντας τα δεδομένα των διαπραγματεύσεων.",
 "also": [],
 "id": "1349655482a0"
+},
+{
+"title": "Ολυμπιακός: Η αντίδραση της ΚΑΕ στα σενάρια για Ντόρσεϊ",
+"url": "https://sportday.gr/basket/367650_kae-olympiakos-i-antidrasi-tis-kae-sta-senaria-gia-ntorsei.html",
+"source": "sportday",
+"source_name": "Sportday",
+"official": false,
+"published": "2026-12-06T11:02+00:00",
+"sport": "basket",
+"snippet": "Σε επίσημη τοποθέτηση σχετικά με τα δημοσιεύματα που αφορούν το ρόστερ του προχώρησε η ΚΑΕ Ολυμπιακός, θέλοντας να ξεκαθαρίσει το τοπίο γύρω από τα σενάρια που…",
+"also": [],
+"id": "0d5760323d0d"
 },
 {
 "title": "Με την τσεχική Ντούκλα Πράγας ο Ολυμπιακός στη φάση των «16» στο European Cup",
@@ -5051,18 +5071,6 @@
 "snippet": "Sold out ανακοίνωσε ο Παναθηναϊκός για το μεγάλο ντέρμπι με τον Ολυμπιακό (11/12, 21:15), με το Telekom Center Athens να αναμένεται κατάμεστο.",
 "also": [],
 "id": "7b1c63b7f89a"
-},
-{
-"title": "Ολυμπιακός: «Αφήστε ήσυχη την Τσίβας, πήρατε ήδη τον Αρμάντο»",
-"url": "https://sportime.gr/podosfairo/olimpiakos-afiste-isichi-tin-tsivas-pirate-idi-ton-armanto?utm_source=rss&utm_medium=feed&utm_campaign=feed_all",
-"source": "sportime",
-"source_name": "Sportime",
-"official": false,
-"published": "2026-12-02T18:12+00:00",
-"sport": "football",
-"snippet": "Ο Ολυμπιακός συνδέεται με τον Μεξικανό τερματοφύλακα Ραούλ Ρανχέλ και οι οπαδοί της Τσίβας αντιδρούν μετά την αποχώρηση του επιθετικού Αρμάντο Γκονσάλες.",
-"also": [],
-"id": "4bc3d388262d"
 }
 ]
 }
