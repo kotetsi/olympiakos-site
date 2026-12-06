@@ -1,7 +1,31 @@
 {
-"generated_at": "2026-12-06T20:31:31+00:00",
+"generated_at": "2026-12-06T20:46:32+00:00",
 "count": 400,
 "items": [
+{
+"title": "Το πρωτάθλημα του Παναθηναϊκού δεν κρίνεται… από τον Ολυμπιακό",
+"url": "https://www.sdna.gr/podosfairo/1494035_protathlima-toy-panathinaikoy-den-krinetai-apo-ton-olympiako",
+"source": "sdna",
+"source_name": "SDNA",
+"official": false,
+"published": "2026-12-06T20:43+00:00",
+"sport": "football",
+"snippet": "Ο Παναθηναϊκός που έδιωξε τα… φαντάσματα του Φαλήρου, το δίδυμο Τεττέη, Ντέσερς που αποδεικνύεται καταλυτικό και η Τούμπα.",
+"also": [],
+"id": "7fc8519d5d21"
+},
+{
+"title": "Ολυμπιακός: Ο Ζότα έχει βάλει γκολ σε όλες τις διοργανώσεις και οδεύει για την κορυφαία σεζόν του",
+"url": "https://www.gazzetta.gr/football/superleague/2592827/olympiakos-o-zota-ehei-balei-gkol-se-oles-tis-diorganoseis-kai-odeyei",
+"source": "gazzetta",
+"source_name": "Gazzetta",
+"official": false,
+"published": "2026-12-06T20:37+00:00",
+"sport": "football",
+"snippet": "Ο έμπειρος Πορτογάλος μεσοεπιθετικός της ομάδας του Ολυμπιακού έχει βάλει γκολ σε Ευρώπη, Πρωτάθλημα και Κύπελλο. Στην πατρίδα του αναδεικνύουν την προοπτική…",
+"also": [],
+"id": "4994e98615c0"
+},
 {
 "title": "Ολυμπιακός: Καλά νέα για τον Ταϊρίκ Τζόουνς πριν από τον Παναθηναϊκό",
 "url": "https://sportime.gr/basket/olimpiakos-kala-nea-gia-ton-tairik-tzoouns-prin-apo-ton-panathinaiko?utm_source=rss&utm_medium=feed&utm_campaign=feed_all",
@@ -5063,30 +5087,6 @@
 "snippet": "Ο Ταϊρίκ Τζόουνς πρωταγωνιστεί στην Ευρώπη, αλλά η αναζήτηση νέου ξένου γκαρντ στον Ολυμπιακό απειλεί τη θέση του στο ελληνικό πρωτάθλημα.",
 "also": [],
 "id": "e2e7c575852d"
-},
-{
-"title": "Σταματέλος: «Εμφάνιση-δήλωση του Ολυμπιακού, ο Αλγουαθίλ ξεπερνά και τα προβλήματα»",
-"url": "http://www.sport-fm.gr/article/5165135",
-"source": "sport-fm",
-"source_name": "Sport FM",
-"official": false,
-"published": "2026-12-03T08:57+00:00",
-"sport": "general",
-"snippet": "Το ρεπορτάζ του Ολυμπιακού από τον Νίκο Σταματέλο.",
-"also": [],
-"id": "25fe1f977448"
-},
-{
-"title": "Ολυμπιακός: Αρκετοί σκάουτερ στο «Γ. Καραϊσκάκης»",
-"url": "https://www.novasports.gr/sport/podosfairo/event/greece-kipello-elladas/article/15266280/olympiakos-arketoi-skaouter-sto-g-karaiskakis/",
-"source": "novasports",
-"source_name": "Novasports",
-"official": false,
-"published": "2026-12-03T08:31+00:00",
-"sport": "football",
-"snippet": "Στις εξέδρες του γηπέδου βρέθηκε άνθρωπος της Χόνφενχαϊμ, προκειμένου να παρακολουθήσει από κοντά τους «ερυθρόλευκους». Οι Πειραιώτες θα αντιμετωπίσουν τη…",
-"also": [],
-"id": "b3062c403e59"
 }
 ]
 }
