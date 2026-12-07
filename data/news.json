@@ -1,7 +1,19 @@
 {
-"generated_at": "2026-12-07T16:27:30+00:00",
+"generated_at": "2026-12-07T16:42:39+00:00",
 "count": 400,
 "items": [
+{
+"title": "Ο Ολυμπιακός στο Bazaar του Κολλεγίου Αθηνών",
+"url": "https://www.olympiacos.org/2026/12/07/o-olympiakos-sto-bazaar-tou-kollegiou-athinon/",
+"source": "olympiacos-org",
+"source_name": "Olympiacos.org",
+"official": true,
+"published": "2026-12-07T16:39+00:00",
+"sport": "general",
+"snippet": "Ζότα Σίλβα, Μανώλης Σάλιακας και Μάριους Μουαντιλμαντζί βρέθηκαν στο Bazaar του Κολλεγίου Αθηνών.",
+"also": [],
+"id": "e9be82e33580"
+},
 {
 "title": "UEFA Ranking Ελλάδα: Τα καλά νέα, η σύγκριση με πέρυσι και ο καθοριστικός ρόλος του Ολυμπιακού",
 "url": "https://sportime.gr/podosfairo/uefa-ranking-ellada-ta-kala-nea-i-sigkrisi-me-perisi-ke-o-kathoristikos-rolos-tou-olimpiakou?utm_source=rss&utm_medium=feed&utm_campaign=feed_all",
@@ -5038,18 +5050,6 @@
 "snippet": "",
 "also": [],
 "id": "4df99de09e54"
-},
-{
-"title": "«Το ΣΕΦ ξαναγεννιέται»: Το εντυπωσιακό teaser του Ολυμπιακού για το νέο γήπεδο!",
-"url": "http://www.sport-fm.gr/article/5165192",
-"source": "sport-fm",
-"source_name": "Sport FM",
-"official": false,
-"published": "2026-12-03T16:48+00:00",
-"sport": "basket",
-"snippet": "Η ΚΑΕ Ολυμπιακός δημοσίευσε ένα εντυπωσιακό teaser για το νέο ΣΕΦ, στέλνοντας το μήνυμα πως το «σπίτι» των Πειραιωτών ετοιμάζεται να ξαναγεννηθεί!",
-"also": [],
-"id": "6d64d5c301e5"
 }
 ]
 }
