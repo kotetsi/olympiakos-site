@@ -1,7 +1,31 @@
 {
-"generated_at": "2026-12-07T10:39:13+00:00",
+"generated_at": "2026-12-07T10:54:22+00:00",
 "count": 400,
 "items": [
+{
+"title": "Παναθηναϊκός: Meet & Greet με Διαμαντίδη, Αλβέρτη και Μπατίστ μετά το ντέρμπι με τον Ολυμπιακό",
+"url": "https://www.sdna.gr/mpasket/1494192_panathinaikos-meet-greet-me-diamantidi-alberti-kai-mpatist-meta-ntermpi-me-ton",
+"source": "sdna",
+"source_name": "SDNA",
+"official": false,
+"published": "2026-12-07T10:51+00:00",
+"sport": "basket",
+"snippet": "Μια ξεχωριστή εμπειρία περιμένει τους φιλάθλους του Παναθηναϊκού μετά την αναμέτρηση με τον Ολυμπιακό (11/12, 21:15), καθώς θα έχουν την ευκαιρία να...",
+"also": [],
+"id": "344cc3d3da41"
+},
+{
+"title": "Nova TV: Όλα τα βλέμματα στο «αιώνιο» ντέρμπι Παναθηναϊκός AKTOR – Ολυμπιακός για την EuroLeague στο παρκέ του Novasports!",
+"url": "https://www.novasports.gr/sport/mpasket/event/euroleague/article/15274737/nova-tv-ola-ta-vlemmata-sto-aionio-ntermpi-panathinaikos-aktor-olympiakos-gia-tin-euroleague-sto-parke-tou-novasports/",
+"source": "novasports",
+"source_name": "Novasports",
+"official": false,
+"published": "2026-12-07T10:49+00:00",
+"sport": "basket",
+"snippet": "Οι φίλοι του μπάσκετ την Παρασκευή 11 Δεκεμβρίου (21:15) θα έχουν την ευκαιρία να απολαύσουν στο Novasports Prime το μεγάλο ντέρμπι της 15ης αγωνιστικής της…",
+"also": [],
+"id": "74f884617776"
+},
 {
 "title": "Must win παιχνίδι με την Τσέλιε και το μεγάλο ντέρμπι με τον ΠΑΟ | Ολυμπιακός Q&A by Interwetten",
 "url": "https://www.gazzetta.gr/basketball/europa-league/2593046/must-win-paihnidi-me-tin-tselie-kai-megalo-ntermpi-me-ton-pao",
@@ -5063,30 +5087,6 @@
 "snippet": "Τόσο ο Στέφανος Κοτσόλης όσο και ο Τζέικομπ Νίστρουπ τα... έψαλλαν στους ποδοσφαιριστές του Παναθηναϊκού στα αποδυτήρια, μετά την ήττα από τον Ολυμπιακό με 3-0.",
 "also": [],
 "id": "d5321a408528"
-},
-{
-"title": "Νικολακόπουλος: «Η αναβολή του Ολυμπιακός-ΑΕΚ είχε στόχο και τον Παναθηναϊκό…»",
-"url": "http://www.sport-fm.gr/article/5165160",
-"source": "sport-fm",
-"source_name": "Sport FM",
-"official": false,
-"published": "2026-12-03T11:41+00:00",
-"sport": "general",
-"snippet": "Ο Κώστας Νικολακόπουλος εξηγεί γιατί η αναβολή του Ολυμπιακός-ΑΕΚ είχε στόχο και τον Παναθηναϊκό, αναλύει τα κέρδη του ντέρμπι και αποκαλύπτει εξελίξεις στον…",
-"also": [],
-"id": "5ac25d6a8578"
-},
-{
-"title": "Ολυμπιακός: Παραμένει ξένο σώμα ο Ντόρσεϊ-Εκτός και με Βιλερμπάν",
-"url": "https://www.metrosport.gr/olympiakos-paramenei-xeno-swma-o-ntorsey-ektos-kai-me-vilermpan-1335746",
-"source": "metrosport",
-"source_name": "Metrosport",
-"official": false,
-"published": "2026-12-03T11:35+00:00",
-"sport": "general",
-"snippet": "Ο Γιώργος Μπαρτζώκας ξεκαθάρισε πως ο Τάιλερ Ντόρσεϊ δεν θα βρίσκεται στη διάθεση του Ολυμπιακού για την αναμέτρηση με τη Βιλερμπάν, ενώ πήρε θέση και...",
-"also": [],
-"id": "3f37b6096b12"
 }
 ]
 }
