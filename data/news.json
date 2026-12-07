@@ -1,7 +1,31 @@
 {
-"generated_at": "2026-12-07T13:56:02+00:00",
+"generated_at": "2026-12-07T14:11:18+00:00",
 "count": 400,
 "items": [
+{
+"title": "Ολυμπιακός: Η άφιξη των Πειραιωτών για το ντοκιμαντέρ «13 Years Later» (vid)",
+"url": "https://www.gazzetta.gr/basketball/euroleague/2593116/olympiakos-i-afixi-ton-peiraioton-gia-ntokimanter-13-years-later",
+"source": "gazzetta",
+"source_name": "Gazzetta",
+"official": false,
+"published": "2026-12-07T14:06+00:00",
+"sport": "basket",
+"snippet": "Δείτε την άφιξη του Ολυμπιακού στο Δημοτικό Θέατρο Πειραιά για την πρεμιέρα του ντοκιμαντέρ «13 Years Later».",
+"also": [],
+"id": "f51cb199ad50"
+},
+{
+"title": "Ο Ολυμπιακός πουλάει τον Ντόρσεϊ στον ΠΑΟΚ για να μην τον δει στον Παναθηναϊκό",
+"url": "https://sportime.gr/basket/o-olimpiakos-poulai-ton-ntorsei-ston-paok-gia-na-min-ton-di-ston-panathinaiko?utm_source=rss&utm_medium=feed&utm_campaign=feed_all",
+"source": "sportime",
+"source_name": "Sportime",
+"official": false,
+"published": "2026-12-07T14:03+00:00",
+"sport": "basket",
+"snippet": "Ο Ολυμπιακός ζυγίζει τα δεδομένα για την πώληση του Τάιλερ Ντόρσεϊ στον ΠΑΟΚ, με την προοπτική μετακίνησής του στον Παναθηναϊκό να παίζει καθοριστικό ρόλο.",
+"also": [],
+"id": "484db2fbe6d3"
+},
 {
 "title": "Ολυμπιακός: Πρεμιέρα για το ντοκιμαντέρ «13 Years Later»",
 "url": "https://www.gazzetta.gr/basketball/euroleague/2593112/olympiakos-premiera-gia-ntokimanter-13-hronia-meta",
@@ -5071,38 +5095,6 @@
 "snippet": "",
 "also": [],
 "id": "05461878d714"
-},
-{
-"title": "Ολυμπιακός & Μπαρτζώκας: Απαλλαγή από ΕΣΑΚΕ για τις καταγγελίες Παναθηναϊκού",
-"url": "https://www.eurohoops.net/el/heba-el/2044190/olimpiakos-bartzokas-apallagi-apo-esake-gia-tis-katangelies-panathinaikou/",
-"source": "eurohoops",
-"source_name": "Eurohoops",
-"official": false,
-"published": "2026-12-03T14:09+00:00",
-"sport": "basket",
-"snippet": "Η Αθλητικός Δικαστής του ΕΣΑΚΕ απάλλαξε τον Ολυμπιακό και τον προπονητή της ομάδας, Γιώργο Μπαρτζώκα, για τις καταγγελίες του Παναθηναϊκού. The post Ολυμπιακός…",
-"also": [
-{
-"source": "novasports",
-"source_name": "Novasports",
-"url": "https://www.novasports.gr/sport/mpasket/event/basket-league/article/15266661/athoothikan-olympiakos-kai-mpartzokas-gia-tis-kataggelies-tou-panathinaikou/",
-"title": "Αθωώθηκαν Ολυμπιακός και Μπαρτζώκας για τις καταγγελίες του Παναθηναϊκού!",
-"published": "2026-12-03T14:30+00:00"
-}
-],
-"id": "f286cf077ef2"
-},
-{
-"title": "Η δικαστής του ΕΣΑΚΕ που τιμώρησε με 10 μήνες τον Γιαννακόπουλο για ένα story απάλλαξε Ολυμπιακό και Μπαρτζώκα",
-"url": "https://www.sdna.gr/mpasket/1492933_i-dikastis-toy-esake-poy-timorise-me-10-mines-ton-giannakopoylo-gia-ena-story",
-"source": "sdna",
-"source_name": "SDNA",
-"official": false,
-"published": "2026-12-03T14:06+00:00",
-"sport": "basket",
-"snippet": "Την απαλλαγή της ΚΑΕ ΟΣΦΠ και του Γιώργου Μπαρτζώκα αποφάσισε η δικαστής του ΕΣΑΚΕ θεωρώντας πως ο προπονητής του Ολυμπιακού εξέφρασε απλά την κρίση...",
-"also": [],
-"id": "2ff5db011b2b"
 }
 ]
 }
