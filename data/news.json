@@ -1,7 +1,19 @@
 {
-"generated_at": "2026-12-07T22:45:03+00:00",
+"generated_at": "2026-12-07T23:00:11+00:00",
 "count": 400,
 "items": [
+{
+"title": "Ολυμπιακός Β’: Η αποτυχία ενός πρότζεκτ που ξεπέρασε η Κ19",
+"url": "https://sportime.gr/podosfairo/olimpiakos-v-i-apotichia-enos-protzekt-pou-xeperase-i-k19?utm_source=rss&utm_medium=feed&utm_campaign=feed_all",
+"source": "sportime",
+"source_name": "Sportime",
+"official": false,
+"published": "2026-12-07T22:42+00:00",
+"sport": "football",
+"snippet": "Ο Ολυμπιακός Β’ δεν κατάφερε να τροφοδοτήσει συστηματικά την πρώτη ομάδα με ποδοσφαιριστές, την ώρα που η Κ19 αποδεικνύεται αποτελεσματικότερο φυτώριο.",
+"also": [],
+"id": "e3ce56712958"
+},
 {
 "title": "Ολυμπιακός: Η ξεκούραση του «βιονικού» Φρόιλερ",
 "url": "https://sportday.gr/podosfairo/367672_olympiacos-freuler.html",
@@ -4985,33 +4997,6 @@
 "snippet": "Ο Νίκος Ζέρβας μίλησε στον bwinΣΠΟΡ FM για τις μακέτες του νέου ΣΕΦ, για τα μεταγραφικά και τη διαφαινόμενη επιστροφή ΜακΚίσικ, για τον Ντόρσεϊ, αλλά και για…",
 "also": [],
 "id": "2ea041101ce9"
-},
-{
-"title": "Μερσίν – Ολυμπιακός 73-62: Ανώδυνη ήττα για τις «ερυθρόλευκες»",
-"url": "https://sportday.gr/basket/367468_mersin-olympiakos-73-62-anodyni-itta-gia-tis-erythrolefkes.html",
-"source": "sportday",
-"source_name": "Sportday",
-"official": false,
-"published": "2026-12-03T19:02+00:00",
-"sport": "basket",
-"snippet": "Την ήττα με 73-62 από την κάτοχο του τίτλου Μερσίν γνώρισε ο Ολυμπιακός στην Τουρκία, στο πλαίσιο της τελευταίας αγωνιστικής των ομίλων του EuroCup Γυναικών.",
-"also": [
-{
-"source": "novasports",
-"source_name": "Novasports",
-"url": "https://www.novasports.gr/sport/mpasket/event/diethneis-eurocup-mpasket/article/15267215/mersin-olympiakos-73-62-prokrisi-para-tin-itta-gia-tis-erythroleykes/",
-"title": "Μερσίν – Ολυμπιακός 73-62: Πρόκριση παρά την ήττα για τις «ερυθρόλευκες»!",
-"published": "2026-12-03T19:07+00:00"
-},
-{
-"source": "ertsports",
-"source_name": "ERT Sports",
-"url": "https://www.ertsports.gr/omades/olympiakos/anodyni-itta-gia-ton-olympiako-apo-ti-mersin/",
-"title": "Ανώδυνη ήττα για τον Ολυμπιακό από τη Μερσίν",
-"published": "2026-12-03T19:20+00:00"
-}
-],
-"id": "7521fe47e692"
 }
 ]
 }
