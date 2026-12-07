@@ -1,7 +1,19 @@
 {
-"generated_at": "2026-12-07T06:51:59+00:00",
+"generated_at": "2026-12-07T07:07:08+00:00",
 "count": 400,
 "items": [
+{
+"title": "Παυλίδης: Αποθέωση στην Πορτογαλία - «Γίνεται ένας ακόμη θρύλος»",
+"url": "https://www.gazzetta.gr/football/primeira-liga/2593009/paylidis-apotheosi-stin-portogalia-ginetai-enas-akomi-thrylos",
+"source": "gazzetta",
+"source_name": "Gazzetta",
+"official": false,
+"published": "2026-12-07T07:04+00:00",
+"sport": "football",
+"snippet": "Ο απόλυτος πρωταγωνιστής της Μπενφίκα είναι ο Βαγγέλης Παυλίδης, ο οποίος βρίσκει την αντίπαλη εστία με τρομερή συνέπεια. Η τελευταία του παράσταση ήταν με χατ…",
+"also": [],
+"id": "a158e4aa7d96"
+},
 {
 "title": "Ολυμπιακός: Μια αξιολόγηση των μεταγραφών",
 "url": "https://sportday.gr/podosfairo/367633_olympiakos-mia-aksiologisi-ton-metagrafon.html",
@@ -5075,18 +5087,6 @@
 "snippet": "Ο Τάιλερ Ντόρσεϊ δεν υπολογίζεται από τον Γιώργο Μπαρτζώκα ούτε για το αυριανό ματς του Ολυμπιακού με τη Βιλερμπάν.",
 "also": [],
 "id": "1e44891c62ec"
-},
-{
-"title": "Πως έφτασε ο Ολυμπιακός στον θρίαμβο, με καλεσμένο Κ. Κωνσταντινίδη | Gazzetta Magazino by Elabet",
-"url": "https://www.gazzetta.gr/football/2591902/pos-eftase-o-olympiakos-ston-thriambo-me-kalesmeno-k-konstantinidi-gazzetta",
-"source": "gazzetta",
-"source_name": "Gazzetta",
-"official": false,
-"published": "2026-12-03T10:28+00:00",
-"sport": "football",
-"snippet": "Ο Πέτρος Μαυρογιαννίδης, ο Αντώνης Πετρόπουλος, ο Μιχάλης Μπακάκης και ο Γιώργος Γκαλίτσιος συναντιούνται στο YouTube του Gazzetta για μια εκπομπή με χαβαλέ…",
-"also": [],
-"id": "a08c3ae138e8"
 }
 ]
 }
