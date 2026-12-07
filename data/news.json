@@ -1,7 +1,19 @@
 {
-"generated_at": "2026-12-07T06:21:45+00:00",
+"generated_at": "2026-12-07T06:36:53+00:00",
 "count": 400,
 "items": [
+{
+"title": "Ολυμπιακός: Μια αξιολόγηση των μεταγραφών",
+"url": "https://sportday.gr/podosfairo/367633_olympiakos-mia-aksiologisi-ton-metagrafon.html",
+"source": "sportday",
+"source_name": "Sportday",
+"official": false,
+"published": "2026-12-07T06:30+00:00",
+"sport": "football",
+"snippet": "Ένα... tier list των καλοκαιρινών μεταγραφών του Ολυμπιακού, τρεις βδομάδες πριν ανοίξει ξανά το παζάρι.",
+"also": [],
+"id": "7ec694fb2540"
+},
 {
 "title": "Ολυμπιακός: Η Ρόμα πολιορκεί τον Πιρόλα",
 "url": "https://www.sdna.gr/podosfairo/1494136_olympiakos-i-roma-poliorkei-ton-pirola",
@@ -5075,18 +5087,6 @@
 "snippet": "Ο Πέτρος Μαυρογιαννίδης, ο Αντώνης Πετρόπουλος, ο Μιχάλης Μπακάκης και ο Γιώργος Γκαλίτσιος συναντιούνται στο YouTube του Gazzetta για μια εκπομπή με χαβαλέ…",
 "also": [],
 "id": "a08c3ae138e8"
-},
-{
-"title": "Ισοπέδωση και μεταγραφές ενόψει Ιανουαρίου - Τι ισχύει με Μακκισικ | Ολυμπιακός Q&A by Interwetten",
-"url": "https://www.gazzetta.gr/football/2591901/isopedosi-kai-metagrafes-enopsei-ianoyarioy-ti-ishyei-me-makkisik-olympiakos-qa",
-"source": "gazzetta",
-"source_name": "Gazzetta",
-"official": false,
-"published": "2026-12-03T10:27+00:00",
-"sport": "football",
-"snippet": "Ο Αλέξης Βιρβίλης και ο Παναγιώτης Ραμαντάνης μεταφέρουν το ρεπορτάζ, σχολιάζουν τις εξελίξεις στον Ολυμπιακό και συζητούν όσα απασχολούν τους φιλάθλους της…",
-"also": [],
-"id": "7e40294bbd2b"
 }
 ]
 }
