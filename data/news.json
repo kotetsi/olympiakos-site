@@ -1,7 +1,19 @@
 {
-"generated_at": "2026-12-07T08:38:00+00:00",
+"generated_at": "2026-12-07T08:53:15+00:00",
 "count": 400,
 "items": [
+{
+"title": "Ολυμπιακός: Επιμένει για τον Πιρόλα η Ρόμα",
+"url": "https://www.novasports.gr/sport/podosfairo/event/super-league-1/article/15274634/olympiakos-epimenei-gia-ton-pirola-i-roma/",
+"source": "novasports",
+"source_name": "Novasports",
+"official": false,
+"published": "2026-12-07T08:42+00:00",
+"sport": "football",
+"snippet": "Ο Ιταλός αμυντικός έχει κεντρίσει το ενδιαφέρον της ιταλικής ομάδας, η οποία θα στείλει σκάουτερ να τον παρακολουθήσει στην επικείμενη αναμέτρηση με την…",
+"also": [],
+"id": "541c23f2cb65"
+},
 {
 "title": "Δόξα Λευκάδας – Ολυμπιακός: Ο Μιλουτίνοφ έκανε μάγκα και τον Τζόσεφ",
 "url": "https://sportime.gr/olimpiakos/doxa-lefkadas-olimpiakos-o-miloutinof-ekane-magka-ke-ton-tzosef?utm_source=rss&utm_medium=feed&utm_campaign=feed_all",
@@ -5075,18 +5087,6 @@
 "snippet": "Οι Μαϊάμι Χιτ αποδέσμευσαν τον Λέστερ Κινιόνες, που αναδείχθηκε MVP Νοεμβρίου στην G League και βρίσκεται στο μεταγραφικό στόχαστρο του Ολυμπιακού.",
 "also": [],
 "id": "f00ef75f6007"
-},
-{
-"title": "Ολυμπιακός: Χωρίς Ντόρσεϊ κόντρα στη Βιλερμπάν",
-"url": "https://www.gazzetta.gr/basketball/euroleague/2591912/olympiakos-horis-ntorsei-kontra-sti-bilermpan",
-"source": "gazzetta",
-"source_name": "Gazzetta",
-"official": false,
-"published": "2026-12-03T11:06+00:00",
-"sport": "basket",
-"snippet": "Ο Γιώργος Μπαρτζώκας αποκάλυψε ότι ο Τάιλερ Ντόρσεϊ δεν θα παίξει κόντρα στη Βιλερμπάν.",
-"also": [],
-"id": "f3a900ae402c"
 }
 ]
 }
