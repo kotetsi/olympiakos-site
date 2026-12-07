@@ -1,7 +1,19 @@
 {
-"generated_at": "2026-12-07T05:36:24+00:00",
+"generated_at": "2026-12-07T05:51:32+00:00",
 "count": 400,
 "items": [
+{
+"title": "Ολυμπιακός: Η Ρόμα επιμένει για Πιρόλα – Η επιστροφή Έσε και τα πλάνα Αλγκουαθίλ για την Τσέλιε",
+"url": "http://www.sport-fm.gr/article/5165964",
+"source": "sport-fm",
+"source_name": "Sport FM",
+"official": false,
+"published": "2026-12-07T05:40+00:00",
+"sport": "general",
+"snippet": "Η Ρόμα παρακολουθεί στενά τον Λορέντσο Πιρόλα, ενώ ο Ολυμπιακός προετοιμάζεται για την Τσέλιε. Η επιστροφή του Έσε, οι απουσίες και οι σκέψεις του Αλγκουαθίλ…",
+"also": [],
+"id": "e3d6adced034"
+},
 {
 "title": "Αποθέωση για Παυλίδη στην Πορτογαλία: «Γίνεται θρύλος της Μπενφίκα»",
 "url": "https://www.sdna.gr/podosfairo/1494097_apotheosi-gia-paylidi-stin-portogalia-ginetai-thrylos-tis-mpenfika",
@@ -5075,18 +5087,6 @@
 "snippet": "Όλα τα νέα και οι αναλύσεις για το ντέρμπι στο Φάληρο και τα υπόλοιπα ματς του Κυπέλλου Ελλάδος.",
 "also": [],
 "id": "10f14719d847"
-},
-{
-"title": "Ολυμπιακός: Στην τελική ευθεία του ΜακΚίσικ",
-"url": "https://www.novasports.gr/sport/mpasket/event/euroleague/article/15266367/olympiakos-stin-teliki-eytheia-tou-makkisik/",
-"source": "novasports",
-"source_name": "Novasports",
-"official": false,
-"published": "2026-12-03T10:24+00:00",
-"sport": "basket",
-"snippet": "Ο Αμερικανός παίκτης είναι θετικός στο ενδεχόμενο να επιστρέψει στον Ολυμπιακό, προκειμένου να τον ενισχύσει, στη συνέχεια της φετινής αγωνιστικής περιόδου. Ο…",
-"also": [],
-"id": "a882129b1a18"
 }
 ]
 }
