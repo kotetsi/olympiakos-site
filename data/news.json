@@ -1,7 +1,19 @@
 {
-"generated_at": "2026-12-07T11:09:30+00:00",
+"generated_at": "2026-12-07T11:24:38+00:00",
 "count": 400,
 "items": [
+{
+"title": "Ολυμπιακός: Αν φύγει νωρίς ο Πιρόλα, ο νέος στόπερ δεν παίζει στην Ευρώπη τον Γενάρη",
+"url": "https://sportime.gr/olimpiakos/olimpiakos-an-figi-noris-o-pirola-o-neos-stoper-den-pezi-stin-evropi-ton-genari?utm_source=rss&utm_medium=feed&utm_campaign=feed_all",
+"source": "sportime",
+"source_name": "Sportime",
+"official": false,
+"published": "2026-12-07T11:08+00:00",
+"sport": "football",
+"snippet": "Ο κανονισμός της UEFA περιπλέκει μια πιθανή πώληση του Λορέντσο Πιρόλα τον Ιανουάριο και επηρεάζει άμεσα τον μεταγραφικό σχεδιασμό του Ολυμπιακού.",
+"also": [],
+"id": "07b01f93b62c"
+},
 {
 "title": "Παναθηναϊκός: Meet & Greet με Διαμαντίδη, Αλβέρτη και Μπατίστ μετά το ντέρμπι με τον Ολυμπιακό",
 "url": "https://www.sdna.gr/mpasket/1494192_panathinaikos-meet-greet-me-diamantidi-alberti-kai-mpatist-meta-ntermpi-me-ton",
@@ -5075,18 +5087,6 @@
 "snippet": "Η διαφορά προσέλευσης της ΑΕΚ και του Ολυμπιακού στα Λιόσια και η ευκαιρία του Μάκη Αγγελόπουλου να ξαναφέρει τους οπαδούς της Βασίλισσας στο γήπεδο.",
 "also": [],
 "id": "e40ea0e5e5fa"
-},
-{
-"title": "Παναθηναϊκός: Κοτσόλης και Νίστρουπ κατσάδιασαν τους παίκτες στα αποδυτήρια του «Γ. Καραϊσκάκης»",
-"url": "https://www.gazzetta.gr/football/kypello-elladas/2591927/panathinaikos-kotsolis-kai-nistroyp-katsadiasan-toys-paiktes-sta",
-"source": "gazzetta",
-"source_name": "Gazzetta",
-"official": false,
-"published": "2026-12-03T12:11+00:00",
-"sport": "football",
-"snippet": "Τόσο ο Στέφανος Κοτσόλης όσο και ο Τζέικομπ Νίστρουπ τα... έψαλλαν στους ποδοσφαιριστές του Παναθηναϊκού στα αποδυτήρια, μετά την ήττα από τον Ολυμπιακό με 3-0.",
-"also": [],
-"id": "d5321a408528"
 }
 ]
 }
