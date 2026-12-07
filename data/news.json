@@ -1,5 +1,5 @@
 {
-"generated_at": "2026-12-07T14:26:18+00:00",
+"generated_at": "2026-12-07T14:41:27+00:00",
 "count": 400,
 "items": [
 {
@@ -51,6 +51,18 @@
 "id": "484db2fbe6d3"
 },
 {
+"title": "Ολυμπιακός: Πρεμιέρα του ντοκιμαντέρ “13 Years Later” για την κατάκτηση της Euroleague στο ΟΑΚΑ (photos)",
+"url": "https://www.eurohoops.net/el/euroleague-el-2/2045984/olimpiakos-premiera-tou-ntokimanter-13-years-later-gia-tin-kataktisi-tis-euroleague/",
+"source": "eurohoops",
+"source_name": "Eurohoops",
+"official": false,
+"published": "2026-12-07T13:44+00:00",
+"sport": "basket",
+"snippet": "Στο Δημοτικό Θέατρο Πειραιά θα προβληθεί την Δευτέρα (7/12) η πρεμιέρα του ντοκιμαντέρ του Ολυμπιακού για την κατάκτηση του τροπαίου της Ευρωλίγκας το 2026 στο…",
+"also": [],
+"id": "5da63be0917f"
+},
+{
 "title": "Ολυμπιακός: Πρεμιέρα για το ντοκιμαντέρ «13 Years Later»",
 "url": "https://www.gazzetta.gr/basketball/euroleague/2593112/olympiakos-premiera-gia-ntokimanter-13-hronia-meta",
 "source": "gazzetta",
@@ -61,11 +73,11 @@
 "snippet": "Η ΚΑΕ Ολυμπιακός ανακοίνωσε την πρεμιέρα του ντοκιμαντέρ «13 Years Later», όπου οι Πειραιώτες θα ανασύρουν στη μνήμη τους την επιστροφή στην κορυφή της Ευρώπης.",
 "also": [
 {
-"source": "eurohoops",
-"source_name": "Eurohoops",
-"url": "https://www.eurohoops.net/el/euroleague-el-2/2045984/olimpiakos-premiera-tou-ntokimanter-13-years-later-gia-tin-kataktisi-tis-euroleague/",
-"title": "Ολυμπιακός: Πρεμιέρα του ντοκιμαντέρ “13 Years Later” για την κατάκτηση της Euroleague (photos)",
-"published": "2026-12-07T13:47+00:00"
+"source": "sdna",
+"source_name": "SDNA",
+"url": "https://www.sdna.gr/mpasket/1494246_premiera-gia-ntokimanter-toy-olympiakoy-13-years-later-mia-axehasti-peripeteia",
+"title": "Πρεμιέρα για το ντοκιμαντέρ του Ολυμπιακού “13 Years Later”: «Μία αξέχαστη περιπέτεια»",
+"published": "2026-12-07T14:40+00:00"
 }
 ],
 "id": "1dd5038a363e"
@@ -5075,26 +5087,6 @@
 "snippet": "Ο αντιπρόεδρος της ΠΑΕ Ολυμπιακός, Κώστας Καραπαπάς, τοποθετήθηκε σχετικά με την καταγγελία που κατέθεσε σε βάρος του ο Παναθηναϊκός, μιλώντας στο ραδιόφωνο…",
 "also": [],
 "id": "3f4056158c72"
-},
-{
-"title": "Ολυμπιακός: Αθώωση ΚΑΕ και Μπαρτζώκα στις καταγγελίες του Παναθηναϊκού",
-"url": "https://www.gazzetta.gr/basketball/basket-league/2591959/olympiakos-athoosi-kae-kai-mpartzoka-stis-kataggelies-toy",
-"source": "gazzetta",
-"source_name": "Gazzetta",
-"official": false,
-"published": "2026-12-03T14:19+00:00",
-"sport": "basket",
-"snippet": "Η ΚΑΕ Ολυμπιακός και ο Γιώργος Μπαρτζώκας αθωώθηκαν από τον Αθλητικό Δικαστή του ΕΣΑΚΕ, για τις δηλώσεις του Έλληνα προπονητή μετά τον αγώνα με τη Χάποελ Τελ…",
-"also": [
-{
-"source": "sport-fm",
-"source_name": "Sport FM",
-"url": "http://www.sport-fm.gr/article/5165175",
-"title": "Αθώωση από ΕΣΑΚΕ σε Μπαρτζώκα και Ολυμπιακό για καταγγελίες του Παναθηναϊκού",
-"published": "2026-12-03T14:25+00:00"
-}
-],
-"id": "291a2a73a824"
 }
 ]
 }
