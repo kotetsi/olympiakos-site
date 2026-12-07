@@ -1,7 +1,31 @@
 {
-"generated_at": "2026-12-07T17:28:07+00:00",
+"generated_at": "2026-12-07T17:43:14+00:00",
 "count": 400,
 "items": [
+{
+"title": "Αντρέ Λουίζ: Ο Ολυμπιακός έκανε πρόταση που απορρίφθηκε, σύμφωνα με τους Βραζιλιάνους",
+"url": "https://www.gazzetta.gr/football/superleague/2593177/antre-loyiz-o-olympiakos-ekane-protasi-poy-aporrifthike-symfona-me",
+"source": "gazzetta",
+"source_name": "Gazzetta",
+"official": false,
+"published": "2026-12-07T17:42+00:00",
+"sport": "football",
+"snippet": "Η Κορίνθιανς απέρριψε, σύμφωνα με το ESPN της Βραζιλίας πρόταση 11 εκατ. ευρώ για τον διεθνή Βραζιλιάνο αμυντικό μέσο Αντρέ Λουίζ.",
+"also": [],
+"id": "0ba61176f6c4"
+},
+{
+"title": "«Στον ΠΑΟΚ ο Ντόρσεϊ μετά το παιχνίδι με τον Ολυμπιακό»",
+"url": "https://www.sdna.gr/mpasket/1494299_ston-paok-o-ntorsei-meta-paihnidi-me-ton-olympiako",
+"source": "sdna",
+"source_name": "SDNA",
+"official": false,
+"published": "2026-12-07T17:28+00:00",
+"sport": "basket",
+"snippet": "Ένα βήμα πριν από την ολοκλήρωση της μεταγραφής του Τάιλερ Ντόρσεϊ στον ΠΑΟΚ παρουσιάζει τις δύο πλευρές το ισραηλινό Hadisco, τοποθετώντας χρονικά...",
+"also": [],
+"id": "590be43abe2c"
+},
 {
 "title": "Αγγελόπουλοι: «Ο στόχος είναι να είμαστε και πάλι στο Άμπου Ντάμπι, με καλύτερη τύχη»",
 "url": "https://www.gazzetta.gr/basketball/euroleague/2593161/aggelopoyloi-o-stohos-einai-na-eimaste-kai-pali-sto-ampoy-ntampi-me",
@@ -5012,52 +5036,6 @@
 "snippet": "Με ένα video στους λογαριασμούς της στα social media, η ΚΑΕ Ολυμπιακός έδωσε το σύνθημα για την επιστροφή της ομάδας στο φαληρικό γήπεδο, στέλνοντας ένα…",
 "also": [],
 "id": "797525499408"
-},
-{
-"title": "Ολυμπιακός: «Το ΣΕΦ ξαναγεννιέται»!",
-"url": "https://www.novasports.gr/sport/mpasket/event/euroleague/article/15267006/olympiakos-to-sef-ksanagennietai/",
-"source": "novasports",
-"source_name": "Novasports",
-"official": false,
-"published": "2026-12-03T17:08+00:00",
-"sport": "basket",
-"snippet": "Με ένα video στους λογαριασμούς της στα social media, η ΚΑΕ Ολυμπιακός έδωσε το σύνθημα για την επιστροφή της ομάδας στο φαληρικό γήπεδο, στέλνοντας ένα…",
-"also": [],
-"id": "836df24c8fa7"
-},
-{
-"title": "Ολυμπιακός Β': Τέλος ο Ρούμπιο",
-"url": "https://www.gazzetta.gr/football/superleague-2/2592011/olympiakos-b-telos-o-roympio",
-"source": "gazzetta",
-"source_name": "Gazzetta",
-"official": false,
-"published": "2026-12-03T17:00+00:00",
-"sport": "football",
-"snippet": "Λύθηκε η συνεργασία του Ολυμπιακού Β' με τον κόουτς Ρούμπιο και ήδη βρίσκεται στην Αθήνα Ισπανός τεχνικός για να τον διαδεχθεί στον πάγκο του συλλόγου.",
-"also": [
-{
-"source": "novasports",
-"source_name": "Novasports",
-"url": "https://www.novasports.gr/sport/podosfairo/event/super-league-2/article/15267061/olympiakos-v-telos-o-roumpio/",
-"title": "Ολυμπιακός Β’: Τέλος ο Ρούμπιο",
-"published": "2026-12-03T17:24+00:00"
-},
-{
-"source": "ertsports",
-"source_name": "ERT Sports",
-"url": "https://www.ertsports.gr/podosfairo/super-league-2/telos-o-roumpio-apo-ton-pagko-tou-olympiakou-v/",
-"title": "Τέλος ο Ρούμπιο από τον πάγκο του Ολυμπιακού Β’",
-"published": "2026-12-03T17:27+00:00"
-},
-{
-"source": "sportday",
-"source_name": "Sportday",
-"url": "https://sportday.gr/podosfairo/367450_olympiakos-v-telos-o-alvaro-roumpio.html",
-"title": "Ολυμπιακός Β’: Τέλος ο Άλβαρο Ρούμπιο",
-"published": "2026-12-03T17:30+00:00"
-}
-],
-"id": "a1e8cb3d9d5b"
 }
 ]
 }
