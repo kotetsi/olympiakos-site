@@ -1,7 +1,19 @@
 {
-"generated_at": "2026-12-07T07:07:08+00:00",
+"generated_at": "2026-12-07T07:22:16+00:00",
 "count": 400,
 "items": [
+{
+"title": "Ολυμπιακός: Η πρώτη εκτίμηση για τους 11 βασικούς με τη Τσέλιε εκτός έδρας",
+"url": "https://www.gazzetta.gr/football/europa-league/2592842/olympiakos-i-proti-ektimisi-gia-toys-11-basikoys-me-ti-tselie-ektos",
+"source": "gazzetta",
+"source_name": "Gazzetta",
+"official": false,
+"published": "2026-12-07T07:21+00:00",
+"sport": "football",
+"snippet": "Ο Ιμανόλ Αλγκουαθίλ έχει ήδη κάνει την προεργασία του για την 11άδα του σημαντικότατου εκτός έδρας αγώνα του Ολυμπιακού με τη Τσέλιε.",
+"also": [],
+"id": "b10c53155d5e"
+},
 {
 "title": "Παυλίδης: Αποθέωση στην Πορτογαλία - «Γίνεται ένας ακόμη θρύλος»",
 "url": "https://www.gazzetta.gr/football/primeira-liga/2593009/paylidis-apotheosi-stin-portogalia-ginetai-enas-akomi-thrylos",
@@ -5075,18 +5087,6 @@
 "snippet": "Ο Αντώνης Νικοπολίδης εξέφραασε στο Gazzetta Magazino τον προβληματισμό του για την εικόνα του Παναθηναϊκού στα δύο φετινά ντέρμπι με τον Ολυμπιακό στο…",
 "also": [],
 "id": "e016e4ddaae8"
-},
-{
-"title": "Ολυμπιακός: Ούτε με Βιλερμπάν ο Ντόρσεϊ",
-"url": "https://www.sdna.gr/mpasket/1492889_olympiakos-oyte-me-bilermpan-o-ntorsei",
-"source": "sdna",
-"source_name": "SDNA",
-"official": false,
-"published": "2026-12-03T10:34+00:00",
-"sport": "basket",
-"snippet": "Ο Τάιλερ Ντόρσεϊ δεν υπολογίζεται από τον Γιώργο Μπαρτζώκα ούτε για το αυριανό ματς του Ολυμπιακού με τη Βιλερμπάν.",
-"also": [],
-"id": "1e44891c62ec"
 }
 ]
 }
