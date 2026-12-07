@@ -1,7 +1,19 @@
 {
-"generated_at": "2026-12-07T11:39:46+00:00",
+"generated_at": "2026-12-07T11:54:55+00:00",
 "count": 400,
 "items": [
+{
+"title": "Ολυμπιακός: Ο Μπακούλας έχει πλέον δύο αφεντικά",
+"url": "https://sportime.gr/olimpiakos/olimpiakos-o-bakoulas-echi-pleon-dio-afentika?utm_source=rss&utm_medium=feed&utm_campaign=feed_all",
+"source": "sportime",
+"source_name": "Sportime",
+"official": false,
+"published": "2026-12-07T11:40+00:00",
+"sport": "general",
+"snippet": "Ο Θεοφάνης Μπακούλας βρίσκεται ανάμεσα στις απαιτήσεις του Ιμανόλ Αλγουαθίλ και στη μάχη παραμονής του Ολυμπιακού Β΄ με τον νέο προπονητή Άλεξ Παγιαρές",
+"also": [],
+"id": "ddf32b24f092"
+},
 {
 "title": "Ολυμπιακός: Η αίσθηση που μας βγάζει ο Σα σε ένα νέο ρόλο",
 "url": "https://www.gazzetta.gr/football/superleague/2593061/olympiakos-i-aisthisi-poy-mas-bgazei-o-sa-se-ena-neo-rolo",
@@ -47,7 +59,15 @@
 "published": "2026-12-07T10:51+00:00",
 "sport": "basket",
 "snippet": "Μια ξεχωριστή εμπειρία περιμένει τους φιλάθλους του Παναθηναϊκού μετά την αναμέτρηση με τον Ολυμπιακό (11/12, 21:15), καθώς θα έχουν την ευκαιρία να...",
-"also": [],
+"also": [
+{
+"source": "gazzetta",
+"source_name": "Gazzetta",
+"url": "https://www.gazzetta.gr/basketball/euroleague/2593080/panathinaikos-meet-greet-meta-ntermpi-me-ton-olympiako",
+"title": "Παναθηναϊκός: Meet & Greet μετά το ντέρμπι με τον Ολυμπιακό",
+"published": "2026-12-07T11:39+00:00"
+}
+],
 "id": "344cc3d3da41"
 },
 {
@@ -5075,18 +5095,6 @@
 "snippet": "Ο Ολυμπιακός φιλοξενεί τη Βιλερμπάν (04/12, 21:15, LIVE στο Gazzetta) για την 15η αγωνιστική της EuroLeague και ο Εβάν Φουρνιέ έδωσε το... έναυσμα στους…",
 "also": [],
 "id": "da730081f3c7"
-},
-{
-"title": "Ολυμπιακός: Κάποιος τα έχει εξηγήσει καλά",
-"url": "https://sportday.gr/podosfairo/367366_olympiakos-kapoios-ta-echei-eksigisei-kala.html",
-"source": "sportday",
-"source_name": "Sportday",
-"official": false,
-"published": "2026-12-03T12:59+00:00",
-"sport": "football",
-"snippet": "Κόντρα στον Παναθηναϊκό, φέτος, οι παίκτες του Ολυμπιακού ξέρουν ακριβώς μα ακριβώς τις ανάγκες της περίστασης.",
-"also": [],
-"id": "012a05d98bbd"
 }
 ]
 }
