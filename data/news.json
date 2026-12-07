@@ -1,7 +1,31 @@
 {
-"generated_at": "2026-12-07T15:42:09+00:00",
+"generated_at": "2026-12-07T15:57:12+00:00",
 "count": 400,
 "items": [
+{
+"title": "Μπαρτζώκας: «Κάποιοι δουλεύουν στα… κόκκινα για το back to back- Σπάνιο να το ξανακερδίσεις»!",
+"url": "https://www.novasports.gr/sport/mpasket/event/euroleague/article/15275073/mpartzokas-kapoioi-douleyoun-sta-kokkina-gia-to-back-to-back-spanio-na-to-ksanakerdiseis/",
+"source": "novasports",
+"source_name": "Novasports",
+"official": false,
+"published": "2026-12-07T15:50+00:00",
+"sport": "basket",
+"snippet": "Το ντοκιμαντέρ «13 years later», μια παραγωγή της Euroleague αφιερωμένη στην ευρωπαϊκή κορυφή που κατέκτησαν οι «ερυθρόλευκοι», βρέθηκε στο επίκεντρο των όσων…",
+"also": [],
+"id": "b3d75e2be9e3"
+},
+{
+"title": "Stoiximan GBL: MVP της 9ης αγωνιστικής ο Μιλουτίνοφ!",
+"url": "https://www.novasports.gr/sport/mpasket/event/basket-league/article/15275056/stoiximan-gbl-mvp-tis-9is-agonistikis-o-miloutinof/",
+"source": "novasports",
+"source_name": "Novasports",
+"official": false,
+"published": "2026-12-07T15:42+00:00",
+"sport": "basket",
+"snippet": "Οι «ερυθρόλευκοι» πέρασαν νικηφόρα από την έδρα της Δόξας Λευκάδας με 88-69, σε μια ανταγωνιστική αναμέτρηση για την 9η στροφή του πρωταθλήματος. Ο Νίκολα…",
+"also": [],
+"id": "d66abe77255b"
+},
 {
 "title": "Ολυμπιακός: Τα κλικς από την πρεμιέρα του ντοκιμαντέρ για την 4η EuroLeague",
 "url": "https://www.ertsports.gr/mpasket/euroleague/olympiakos-ta-kliks-apo-tin-premiera-tou-ntokimanter-gia-tin-4i-euroleague/",
@@ -5026,45 +5050,6 @@
 "snippet": "Ο Ρόμαν Γιάρεμτσουκ είναι πικραμένος και αισθάνεται ξανά αδικημένος. Ωστόσο τα δεδομένα πλέον έχουν αλλάξει και όσα έκανε ήταν αχαρακτήριστα μετά το...",
 "also": [],
 "id": "a40f8767d6b3"
-},
-{
-"title": "ΚΑΕ Ολυμπιακός: «Σπίτι είναι ο Ολυμπιακός, το ΣΕΦ ξαναγεννιέται!»",
-"url": "https://www.gazzetta.gr/basketball/euroleague/2592008/kae-olympiakos-spiti-einai-o-olympiakos-sef-xanagennietai",
-"source": "gazzetta",
-"source_name": "Gazzetta",
-"official": false,
-"published": "2026-12-03T16:38+00:00",
-"sport": "basket",
-"snippet": "Η ΚΑΕ Ολυμπιακός ανάρτησε βίντεο αφιερωμένο στο ΣΕΦ που ξαναγεννιέται.",
-"also": [
-{
-"source": "eurohoops",
-"source_name": "Eurohoops",
-"url": "https://www.eurohoops.net/el/euroleague-el-2/2044277/olimpiakos-spiti-ine-o-pireas-to-sef-xanagenniete-video/",
-"title": "Ολυμπιακός: “Σπίτι είναι… Το ΣΕΦ ξαναγεννιέται!” (video)",
-"published": "2026-12-03T16:54+00:00"
-},
-{
-"source": "ertsports",
-"source_name": "ERT Sports",
-"url": "https://www.ertsports.gr/omades/olympiakos/kae-olympiakos-spiti-einai-o-olympiakos-to-sef-ksanagennietai-video/",
-"title": "ΚΑΕ Ολυμπιακός: «Σπίτι είναι ο Ολυμπιακός, το ΣΕΦ ξαναγεννιέται» (video)",
-"published": "2026-12-03T17:02+00:00"
-}
-],
-"id": "00d4ef26b8af"
-},
-{
-"title": "Ολυμπιακός για Μ. Παπαδόπουλο: «Χαιρετίζουμε την υποψηφιότητα εκείνου που απέκτησε την ΚΑΕ Παναθηναϊκός με 22.418.70 ευρώ»",
-"url": "https://www.ertsports.gr/mpasket/olympiakos-gia-m-papadopoulo-xairetizoume-tin-ypopsifiotita-ekeinou-pou-apektise-tin-kae-panathinaikos-me-22-418-70-eyro/",
-"source": "ertsports",
-"source_name": "ERT Sports",
-"official": false,
-"published": "2026-12-03T15:49+00:00",
-"sport": "basket",
-"snippet": "Η ΚΑΕ Ολυμπιακός εξέδωσε ανακοίνωση σχετικά με την υποψηφιότητα του Μάνο Παπαδόπουλου για την Προεδρία της ΕΟΚ. The post Ολυμπιακός για Μ. Παπαδόπουλο…",
-"also": [],
-"id": "bbf375dd039a"
 }
 ]
 }
