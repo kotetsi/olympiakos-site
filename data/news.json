@@ -1,7 +1,31 @@
 {
-"generated_at": "2026-12-07T11:24:38+00:00",
+"generated_at": "2026-12-07T11:39:46+00:00",
 "count": 400,
 "items": [
+{
+"title": "Ολυμπιακός: Η αίσθηση που μας βγάζει ο Σα σε ένα νέο ρόλο",
+"url": "https://www.gazzetta.gr/football/superleague/2593061/olympiakos-i-aisthisi-poy-mas-bgazei-o-sa-se-ena-neo-rolo",
+"source": "gazzetta",
+"source_name": "Gazzetta",
+"official": false,
+"published": "2026-12-07T11:32+00:00",
+"sport": "football",
+"snippet": "Ο Κώστας Νικολακόπουλος σχολιάζει στο blog του στο Gazzetta την εικόνα που προκύπτει από το νέο πρόσωπο ενός παίκτη του Ολυμπιακού.",
+"also": [],
+"id": "93187aa3ad39"
+},
+{
+"title": "Τι κρύβεται πίσω από τον θόρυβο για Ολυμπιακό και Τσιμίκα",
+"url": "https://www.sdna.gr/monimes-stiles/paraskinia/1494198_ti-krybetai-piso-apo-ton-thorybo-gia-olympiako-kai-tsimika",
+"source": "sdna",
+"source_name": "SDNA",
+"official": false,
+"published": "2026-12-07T11:20+00:00",
+"sport": "general",
+"snippet": "Καπνός χωρίς φωτιά ή... κάτι ψήνεται;",
+"also": [],
+"id": "0f74fccc88cf"
+},
 {
 "title": "Ολυμπιακός: Αν φύγει νωρίς ο Πιρόλα, ο νέος στόπερ δεν παίζει στην Ευρώπη τον Γενάρη",
 "url": "https://sportime.gr/olimpiakos/olimpiakos-an-figi-noris-o-pirola-o-neos-stoper-den-pezi-stin-evropi-ton-genari?utm_source=rss&utm_medium=feed&utm_campaign=feed_all",
@@ -5063,30 +5087,6 @@
 "snippet": "Κόντρα στον Παναθηναϊκό, φέτος, οι παίκτες του Ολυμπιακού ξέρουν ακριβώς μα ακριβώς τις ανάγκες της περίστασης.",
 "also": [],
 "id": "012a05d98bbd"
-},
-{
-"title": "Μετά από Καλαμάτα, Μπέο: Κι ο… Καραπαπάς για το πέναλτι του ΠΑΟΚ!",
-"url": "https://www.sdna.gr/podosfairo/1492916_meta-apo-kalamata-mpeo-ki-o-karapapas-gia-penalti-toy-paok",
-"source": "sdna",
-"source_name": "SDNA",
-"official": false,
-"published": "2026-12-03T12:32+00:00",
-"sport": "football",
-"snippet": "Στον ίδιο παρονομαστή οι ομάδες του ερυθρόλευκου μπλοκ. Το πέναλτι που κέρδισε ο ΠΑΟΚ στη Νίκαια απασχόλησε και τον αντιπρόεδρο του Ολυμπιακού, μετά...",
-"also": [],
-"id": "c95f38838de6"
-},
-{
-"title": "ΑΕΚ Το sold out του Ολυμπιακού στα Λιόσια εκθέτει τον Αγγελόπουλο",
-"url": "https://sportime.gr/aek/aek-to-sold-out-tou-olimpiakou-sta-liosia-ektheti-ton-angelopoulo?utm_source=rss&utm_medium=feed&utm_campaign=feed_all",
-"source": "sportime",
-"source_name": "Sportime",
-"official": false,
-"published": "2026-12-03T12:14+00:00",
-"sport": "general",
-"snippet": "Η διαφορά προσέλευσης της ΑΕΚ και του Ολυμπιακού στα Λιόσια και η ευκαιρία του Μάκη Αγγελόπουλου να ξαναφέρει τους οπαδούς της Βασίλισσας στο γήπεδο.",
-"also": [],
-"id": "e40ea0e5e5fa"
 }
 ]
 }
