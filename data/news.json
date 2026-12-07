@@ -1,7 +1,19 @@
 {
-"generated_at": "2026-12-07T06:06:38+00:00",
+"generated_at": "2026-12-07T06:21:45+00:00",
 "count": 400,
 "items": [
+{
+"title": "Ολυμπιακός: Η Ρόμα πολιορκεί τον Πιρόλα",
+"url": "https://www.sdna.gr/podosfairo/1494136_olympiakos-i-roma-poliorkei-ton-pirola",
+"source": "sdna",
+"source_name": "SDNA",
+"official": false,
+"published": "2026-12-07T06:19+00:00",
+"sport": "football",
+"snippet": "Στο Τσέλιε θα στείλει άνθρωπο η Ρόμα για να δει από κοντά τον Λορέντσο Πιρόλα, στο παιχνίδι του Ολυμπιακού.",
+"also": [],
+"id": "d9af6fbb13ff"
+},
 {
 "title": "Ολυμπιακός: Η Ρόμα επιμένει για Πιρόλα – Η επιστροφή Έσε και τα πλάνα Αλγκουαθίλ για την Τσέλιε",
 "url": "http://www.sport-fm.gr/article/5165964",
@@ -5075,18 +5087,6 @@
 "snippet": "Ο Αλέξης Βιρβίλης και ο Παναγιώτης Ραμαντάνης μεταφέρουν το ρεπορτάζ, σχολιάζουν τις εξελίξεις στον Ολυμπιακό και συζητούν όσα απασχολούν τους φιλάθλους της…",
 "also": [],
 "id": "7e40294bbd2b"
-},
-{
-"title": "Ισοπεδωτικός Ολυμπιακός, απογοητευτικός Παναθηναϊκός και τωρα... πρωτάθλημα | Galacticos by Elabet",
-"url": "https://www.gazzetta.gr/football/kypello-elladas/2591900/isopedotikos-olympiakos-apogoiteytikos-panathinaikos-kai-tora",
-"source": "gazzetta",
-"source_name": "Gazzetta",
-"official": false,
-"published": "2026-12-03T10:25+00:00",
-"sport": "football",
-"snippet": "Όλα τα νέα και οι αναλύσεις για το ντέρμπι στο Φάληρο και τα υπόλοιπα ματς του Κυπέλλου Ελλάδος.",
-"also": [],
-"id": "10f14719d847"
 }
 ]
 }
