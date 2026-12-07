@@ -1,7 +1,19 @@
 {
-"generated_at": "2026-12-07T16:42:39+00:00",
+"generated_at": "2026-12-07T16:57:48+00:00",
 "count": 400,
 "items": [
+{
+"title": "Αγγελόπουλοι: «Ο στόχος είναι να είμαστε και πάλι στο Άμπου Ντάμπι, με καλύτερη τύχη»",
+"url": "https://www.gazzetta.gr/basketball/euroleague/2593161/aggelopoyloi-o-stohos-einai-na-eimaste-kai-pali-sto-ampoy-ntampi-me",
+"source": "gazzetta",
+"source_name": "Gazzetta",
+"official": false,
+"published": "2026-12-07T16:48+00:00",
+"sport": "basket",
+"snippet": "Οι Γιώργος και Παναγιώτης Αγγελόπουλος παραβρέθηκαν στην πρεμιέρα του ντοκιμαντέρ της EuroLeague «13 Years Later» για τον Ολυμπιακό και μίλησαν για τη διαδρομή…",
+"also": [],
+"id": "9dbf64cf6159"
+},
 {
 "title": "Ο Ολυμπιακός στο Bazaar του Κολλεγίου Αθηνών",
 "url": "https://www.olympiacos.org/2026/12/07/o-olympiakos-sto-bazaar-tou-kollegiou-athinon/",
@@ -71,7 +83,15 @@
 "published": "2026-12-07T15:21+00:00",
 "sport": "general",
 "snippet": "Ο Ολυμπιακός δίπλα στη «Φλόγα», μοιράζοντας αγάπη και χαμόγελα.",
-"also": [],
+"also": [
+{
+"source": "sportday",
+"source_name": "Sportday",
+"url": "https://sportday.gr/podosfairo/367816_olympiakos-sti-floga-me-odigo-tin-agapi-kai-tin-allilengyi.html",
+"title": "Ολυμπιακός: Στη «Φλόγα» με οδηγό την αγάπη και την αλληλεγγύη",
+"published": "2026-12-07T16:55+00:00"
+}
+],
 "id": "fa53a4e2d5a6"
 },
 {
@@ -5038,18 +5058,6 @@
 }
 ],
 "id": "a1e8cb3d9d5b"
-},
-{
-"title": "Live streaming: Μερσίν - Ολυμπιακός (Eurocup Γυναικών 2026-27)",
-"url": "https://www.sdna.gr/mpasket/1492953_live-streaming-mersin-olympiakos-eurocup-gynaikon-2026-27",
-"source": "sdna",
-"source_name": "SDNA",
-"official": false,
-"published": "2026-12-03T16:55+00:00",
-"sport": "basket",
-"snippet": "",
-"also": [],
-"id": "4df99de09e54"
 }
 ]
 }
