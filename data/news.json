@@ -1,7 +1,19 @@
 {
-"generated_at": "2026-12-07T21:59:38+00:00",
+"generated_at": "2026-12-07T22:14:46+00:00",
 "count": 400,
 "items": [
+{
+"title": "Ολυμπιακός: Η ξεκούραση του «βιονικού» Φρόιλερ",
+"url": "https://sportday.gr/podosfairo/367672_olympiacos-freuler.html",
+"source": "sportday",
+"source_name": "Sportday",
+"official": false,
+"published": "2026-12-07T22:02+00:00",
+"sport": "football",
+"snippet": "Ο Ολυμπιακός έχει παίκτες στη μεσαία γραμμή από το πάνω ράφι. Η κουβέντα, όμως, για τον Ρέμο Φρόιλερ και την προσφορά του, δεν έχει αναλυθεί όπως θα έπρεπε.",
+"also": [],
+"id": "069b5ab69384"
+},
 {
 "title": "Ολυμπιακός: Γιατί επιμένουν στην Αγγλία για τον Νίκολας Ντομίνγκες και τι μπορεί να δώσει",
 "url": "https://www.gazzetta.gr/football/superleague/2593189/olympiakos-giati-epimenoyn-stin-agglia-gia-ton-nikolas-ntomingkes-kai",
@@ -5000,18 +5012,6 @@
 }
 ],
 "id": "7521fe47e692"
-},
-{
-"title": "Ανώδυνη ήττα από την Μερσίν και πρόκριση στους «32» του EuroCup για τον Ολυμπιακό",
-"url": "http://www.sport-fm.gr/article/5165209",
-"source": "sport-fm",
-"source_name": "Sport FM",
-"official": false,
-"published": "2026-12-03T18:59+00:00",
-"sport": "general",
-"snippet": "Ο Ολυμπιακός ηττήθηκε 73-62 από την Μερσίν στην Τουρκία για την τελευταία αγωνιστική των ομίλων του EuroCup, ωστόσο κατέλαβε τη δεύτερη θέση και προκρίθηκε στη…",
-"also": [],
-"id": "432c050b0726"
 }
 ]
 }
