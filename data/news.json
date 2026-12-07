@@ -1,7 +1,31 @@
 {
-"generated_at": "2026-12-07T07:37:31+00:00",
+"generated_at": "2026-12-07T07:52:38+00:00",
 "count": 400,
 "items": [
+{
+"title": "Ολυμπιακός: Με το βλέμμα στην Τσέλιε – Τα πλάνα του Αλγουαθίλ και οι επιστροφές",
+"url": "https://www.ertsports.gr/podosfairo/europa-league/olympiakos-me-to-vlemma-stin-tselie-ta-plana-tou-algouathil-kai-oi-epistrofes/",
+"source": "ertsports",
+"source_name": "ERT Sports",
+"official": false,
+"published": "2026-12-07T07:46+00:00",
+"sport": "football",
+"snippet": "Στην τελική ευθεία της προετοιμασίας του για την εκτός έδρας αναμέτρηση με την Τσέλιε βρίσκεται ο Ολυμπιακός, με τον Ιμανόλ Αλγουαθίλ να καταστρώνει τα πλάνα…",
+"also": [],
+"id": "3cacb703d401"
+},
+{
+"title": "Ολυμπιακός: Οι Αγγελόπουλοι έχουν λόγο να ανανεώσουν τώρα τον Γουόρντ",
+"url": "https://sportime.gr/olimpiakos/olimpiakos-i-angelopouli-echoun-logo-na-ananeosoun-tora-ton-gouornt?utm_source=rss&utm_medium=feed&utm_campaign=feed_all",
+"source": "sportime",
+"source_name": "Sportime",
+"official": false,
+"published": "2026-12-07T07:35+00:00",
+"sport": "general",
+"snippet": "Ο Τάισον Γουόρντ έχει εξελιχθεί σε σταθερό βασικό του Μπαρτζώκα στον Ολυμπιακό και δίνει στους Αγγελόπουλους λόγους να κινηθούν έγκαιρα για την ανανέωσή του.",
+"also": [],
+"id": "1aa027b7f66c"
+},
 {
 "title": "Ολυμπιακός: Η πρώτη εκτίμηση για τους 11 βασικούς με τη Τσέλιε εκτός έδρας",
 "url": "https://www.gazzetta.gr/football/europa-league/2592842/olympiakos-i-proti-ektimisi-gia-toys-11-basikoys-me-ti-tselie-ektos",
@@ -5063,30 +5087,6 @@
 "snippet": "Ο Γιώργος Μπαρτζώκας έκανε δηλώσεις ενόψει του αυριανού αγώνα του Ολυμπιακού με τη Βιλερμπάν στη Sunel Arena (4/12, 21:15, Novasports Prime), αλλά και σχετικά…",
 "also": [],
 "id": "34e1269ec113"
-},
-{
-"title": "Ολυμπιακός: Δεν παίζει με τη Βιλερμπάν ο Ντόρσεϊ",
-"url": "https://www.novasports.gr/sport/mpasket/event/euroleague/article/15266392/olympiakos-den-paizei-me-ti-vilermpan-o-ntorsei/",
-"source": "novasports",
-"source_name": "Novasports",
-"official": false,
-"published": "2026-12-03T10:45+00:00",
-"sport": "basket",
-"snippet": "Ο διεθνής γκαρντ παραμείνει εκτός πλάνων του Γιώργου Μπαρτζώκα, καθώς δεν είναι ακόμα ικανοποιημένος με την εικόνα που έχει στις προπονήσεις των πρωταθλητών…",
-"also": [],
-"id": "ceaba1dd760f"
-},
-{
-"title": "Νικοπολίδης στο Gazzetta Magazino: «Ο Παναθηναϊκός δεν εμφανίστηκε σε κανένα από τα δύο ντέρμπι στο Καραϊσκάκης»",
-"url": "https://www.gazzetta.gr/football/kypello-elladas/2591904/nikopolidis-sto-gazzetta-magazino-o-panathinaikos-den-emfanistike",
-"source": "gazzetta",
-"source_name": "Gazzetta",
-"official": false,
-"published": "2026-12-03T10:41+00:00",
-"sport": "football",
-"snippet": "Ο Αντώνης Νικοπολίδης εξέφραασε στο Gazzetta Magazino τον προβληματισμό του για την εικόνα του Παναθηναϊκού στα δύο φετινά ντέρμπι με τον Ολυμπιακό στο…",
-"also": [],
-"id": "e016e4ddaae8"
 }
 ]
 }
