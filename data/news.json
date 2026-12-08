@@ -1,7 +1,31 @@
 {
-"generated_at": "2026-12-08T17:55:42+00:00",
+"generated_at": "2026-12-08T18:10:51+00:00",
 "count": 400,
 "items": [
+{
+"title": "Ολυμπιακός: Τι λέει ο Κούτρης για το παιχνίδι με την Τσέλιε!",
+"url": "https://www.gazzetta.gr/football/europa-league/2593473/olympiakos-ti-leei-o-koytris-gia-paihnidi-me-tin-tselie",
+"source": "gazzetta",
+"source_name": "Gazzetta",
+"official": false,
+"published": "2026-12-08T18:02+00:00",
+"sport": "football",
+"snippet": "Ο Κ. Νικολακόπουλος καταγράφει στο blog του στο gazzetta το ρεπορτάζ από την Σλοβενία για τον αγώνα του Ολυμπιακού.",
+"also": [],
+"id": "afd1ce2a0473"
+},
+{
+"title": "Ολυμπιακός: Σύσσωμη η ΚΑΕ στη γιορτή του ΠΣΑΤ",
+"url": "https://www.novasports.gr/sport/mpasket/event/euroleague/article/15277010/olympiakos-syssomi-i-kae-sti-giorti-tou-psat/",
+"source": "novasports",
+"source_name": "Novasports",
+"official": false,
+"published": "2026-12-08T17:56+00:00",
+"sport": "basket",
+"snippet": "Ισχυρή εκπροσώπηση είχε η ΚΑΕ Ολυμπιακός στην ετήσια γιορτή του ΠΣΑΤ που φιλοξενήθηκε στο Ωδείο Αθηνών, καθώς σύσσωμη η «ερυθρόλευκη» αποστολή ανταποκρίθηκε…",
+"also": [],
+"id": "817386f52a9a"
+},
 {
 "title": "Ολυμπιακός: Τα φωτογραφικά «κλικς» από την άφιξη στα βραβεία ΠΣΑΤ",
 "url": "https://www.gazzetta.gr/basketball/euroleague/2593466/olympiakos-ta-fotografika-kliks-apo-tin-afixi-sta-brabeia-psat",
@@ -150,6 +174,13 @@
 "url": "https://www.ertsports.gr/alla-spor/kouvelos-sti-geniki-syneleysi-tis-anoc-kathe-melos-tou-olympiakou-kinimatos-prepei-na-episkefthei-tin-arxaia-olympia/",
 "title": "Κούβελος στη Γενική Συνέλευση της ANOC: «Κάθε μέλος του Ολυμπιακού Κινήματος πρέπει να επισκεφθεί την Αρχαία Ολυμπία»",
 "published": "2026-12-08T16:35+00:00"
+},
+{
+"source": "sportday",
+"source_name": "Sportday",
+"url": "https://sportday.gr/sports/367928_isidoros-kouvelos-kathe-melos-tou-olympiakou-kinimatos-prepei-na-episkefthei-tin-archaia-olympia.html",
+"title": "Ισίδωρος Κούβελος: «Κάθε μέλος του Ολυμπιακού Κινήματος πρέπει να επισκεφθεί την Αρχαία Ολυμπία»",
+"published": "2026-12-08T18:00+00:00"
 }
 ],
 "id": "16a92edf2972"
@@ -4981,30 +5012,6 @@
 }
 ],
 "id": "c19e6a07db84"
-},
-{
-"title": "Ολυμπιακός: Ο Ορτέγα, ο Πόποβιτς, η επιστροφή στο μηδέν και οι δύο κλασικές ευκαιρίες...",
-"url": "https://www.gazzetta.gr/football/kypello-elladas/2592149/olympiakos-o-ortega-o-popobits-i-epistrofi-sto-miden-kai-oi-dyo",
-"source": "gazzetta",
-"source_name": "Gazzetta",
-"official": false,
-"published": "2026-12-04T10:15+00:00",
-"sport": "football",
-"snippet": "Ο Κώστας Νικολακόπουλος ασχολείται μέσα από το blog του στο Gazzetta με το άλλο κομμάτι του παιχνιδιού του Ολυμπιακού.",
-"also": [],
-"id": "b78874bd1609"
-},
-{
-"title": "Ολυμπιακός: Ο Πετρίς απειλεί τη θέση του Πέντερσεν",
-"url": "https://sportime.gr/olimpiakos/olimpiakos-an-erthi-o-petris-o-pentersen-kindinevi-na-mini-ektos-evropis?utm_source=rss&utm_medium=feed&utm_campaign=feed_all",
-"source": "sportime",
-"source_name": "Sportime",
-"official": false,
-"published": "2026-12-04T10:04+00:00",
-"sport": "football",
-"snippet": "Η πιθανή μεταγραφή του Ζερεμί Πετρίς στον Ολυμπιακό δημιουργεί δίλημμα για την ευρωπαϊκή λίστα, λόγω του πλεονεκτήματος του Μανώλη Σάλιακα.",
-"also": [],
-"id": "f148f5c65e49"
 }
 ]
 }
