@@ -1,7 +1,43 @@
 {
-"generated_at": "2026-12-08T14:53:46+00:00",
+"generated_at": "2026-12-08T15:08:56+00:00",
 "count": 400,
 "items": [
+{
+"title": "Ο Πραξιτέλης Βούρος για την εποχή του στον Ολυμπιακό και την ξεχωριστή φουρνιά παικτών",
+"url": "https://sportday.gr/video/367897_o-praksitelis-vouros-gia-tin-epochi-tou-ston-olympiako-kai-tin-ksechoristi-fournia-paikton.html",
+"source": "sportday",
+"source_name": "Sportday",
+"official": false,
+"published": "2026-12-08T15:01+00:00",
+"sport": "football",
+"snippet": "",
+"also": [],
+"id": "58b52928a217"
+},
+{
+"title": "Ολυμπιακός: Η παρακάμερα του «13 Years Later»",
+"url": "https://sportday.gr/video/367895_olympiakos-i-parakamera-tou-13-years-later.html",
+"source": "sportday",
+"source_name": "Sportday",
+"official": false,
+"published": "2026-12-08T14:59+00:00",
+"sport": "basket",
+"snippet": "",
+"also": [],
+"id": "9c07359ce519"
+},
+{
+"title": "Λίβερπουλ: Θυμήθηκε την ιστορική πρόκριση επί του Ολυμπιακού! (video)",
+"url": "https://www.novasports.gr/sport/podosfairo/event/premier-league/article/15276792/liverpoul-thymithike-tin-istoriki-prokrisi-epi-tou-olympiakou-video/",
+"source": "novasports",
+"source_name": "Novasports",
+"official": false,
+"published": "2026-12-08T14:55+00:00",
+"sport": "football",
+"snippet": "Στη στιγμή-ορόσημο της σεζόν 2004/2005 στάθηκε ξανά η Λίβερπουλ, θυμίζοντας το καθοριστικό γκολ του Στίβεν Τζέραρντ απέναντι στον Ολυμπιακό, το οποίο κράτησε…",
+"also": [],
+"id": "6acebec3c687"
+},
 {
 "title": "Τα εισιτήρια του αγώνα Ατρόμητος – Ολυμπιακός",
 "url": "https://www.olympiacos.org/2026/12/08/ta-eisitiria-tou-agona-atromitos-olympiakos-2/",
@@ -4961,42 +4997,6 @@
 "snippet": "Οι «ερυθρόλευκοι» βρίσκονται στην πρώτη θέση της βαθμολογίας με 11-3 νίκες, ενώ η γαλλική ομάδα βρίσκεται στη 17η θέση με 4-10 νίκες. Οι πρωταθλητές Ευρώπης θα…",
 "also": [],
 "id": "af18c9e8770a"
-},
-{
-"title": "Άρης: Το Κύπελλο δυσκολεύει την ΑΕΚ περισσότερο από τον Ολυμπιακό για τον Πετρίς",
-"url": "https://sportime.gr/aris-fc/aris-to-kipello-diskolevi-tin-aek-perissotero-apo-ton-olimpiako-gia-ton-petris?utm_source=rss&utm_medium=feed&utm_campaign=feed_all",
-"source": "sportime",
-"source_name": "Sportime",
-"official": false,
-"published": "2026-12-04T07:17+00:00",
-"sport": "general",
-"snippet": "Η πιθανή συνάντηση του Άρη με την ΑΕΚ στο Κύπελλο Ελλάδας δημιουργεί διαφορετικά δεδομένα για την Ένωση και τον Ολυμπιακό στην υπόθεση του Ζερεμί Πετρίς.",
-"also": [],
-"id": "b3df9045762d"
-},
-{
-"title": "Ολυμπιακός: Με Βιλερμπάν για σερί 5-0 και παραμονή στην κορυφή χωρίς συγκάτοικο",
-"url": "https://www.eurohoops.net/el/euroleague-el-2/2044541/olimpiakos-me-vilermpan-gia-seri-5-0-ke-paramoni-stin-korifi-choris-sigkatiko/",
-"source": "eurohoops",
-"source_name": "Eurohoops",
-"official": false,
-"published": "2026-12-04T07:12+00:00",
-"sport": "basket",
-"snippet": "Ο Ολυμπιακός υποδέχεται τη Βιλερμπάν απόψε στη Sunel Arena (21:15, Novasports Prime). The post Ολυμπιακός: Με Βιλερμπάν για σερί 5-0 και παραμονή στην κορυφή…",
-"also": [],
-"id": "37fd51e0f54d"
-},
-{
-"title": "Ολυμπιακός: Με τη Βιλερμπάν για την παραμονή στην κορυφή",
-"url": "https://www.gazzetta.gr/basketball/euroleague/2592111/olympiakos-me-ti-bilermpan-gia-tin-paramoni-stin-koryfi",
-"source": "gazzetta",
-"source_name": "Gazzetta",
-"official": false,
-"published": "2026-12-04T07:05+00:00",
-"sport": "basket",
-"snippet": "Ο Ολυμπιακός ετοιμάζεται να αντιμετωπίσει τη Βιλερμπάν για τη 15η αγωνιστική της Euroleague.",
-"also": [],
-"id": "8e557d0716b8"
 }
 ]
 }
