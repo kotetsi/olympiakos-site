@@ -1,7 +1,31 @@
 {
-"generated_at": "2026-12-08T16:24:41+00:00",
+"generated_at": "2026-12-08T16:40:02+00:00",
 "count": 400,
 "items": [
+{
+"title": "Ολυμπιακός: «Τρομαχτική η ιδέα της απόκτησης του Ελάιζα Μπράιαντ»",
+"url": "https://sportday.gr/basket/367888_olympiakos-tromachtiki-i-idea-tis-apoktisis-tou-elaiza-mpraiant.html",
+"source": "sportday",
+"source_name": "Sportday",
+"official": false,
+"published": "2026-12-08T16:35+00:00",
+"sport": "basket",
+"snippet": "Οι Σέρβοι... δε θέλουν να φαντάζονται τι θα δημιουργούσε ο Γιώργος Μπαρτζώκας με τον Ελάιζα Μπράιαντ στη μηχανή του Ολυμπιακού.",
+"also": [],
+"id": "9effdac54786"
+},
+{
+"title": "ΑΕΚ: Μόνο μία ομάδα τα έχει καταφέρει – Το παράδειγμα της Μπενφίκα και η υπέρβαση του Ολυμπιακού",
+"url": "https://sportime.gr/podosfairo/aek-mono-mia-omada-ta-echi-kataferi-to-paradigma-tis-benfika-ke-i-ipervasi-tou-olimpiakou?utm_source=rss&utm_medium=feed&utm_campaign=feed_all",
+"source": "sportime",
+"source_name": "Sportime",
+"official": false,
+"published": "2026-12-08T16:30+00:00",
+"sport": "football",
+"snippet": "Ο Ανδρέας Δημάτος παρουσιάζει τα δεδομένα για την πρόκριση της ΑΕΚ στο Champions League και το μέγεθος της υπέρβασης που καλείται να κάνει η Ένωση.",
+"also": [],
+"id": "5ffad84ce799"
+},
 {
 "title": "Έγινε ο Παναθηναϊκός… Ολυμπιακός;",
 "url": "https://www.sdna.gr/podosfairo/1494513_egine-o-panathinaikos-olympiakos",
@@ -35,7 +59,15 @@
 "published": "2026-12-08T15:58+00:00",
 "sport": "general",
 "snippet": "Με μια βαρυσήμαντη τοποθέτηση, ο κ. Κούβελος κάλεσε το σύνολο του Ολυμπιακού Κινήματος να επανασυνδεθεί με τις θεμελιώδεις αξίες και τις ιστορικές του ρίζες…",
-"also": [],
+"also": [
+{
+"source": "ertsports",
+"source_name": "ERT Sports",
+"url": "https://www.ertsports.gr/alla-spor/kouvelos-sti-geniki-syneleysi-tis-anoc-kathe-melos-tou-olympiakou-kinimatos-prepei-na-episkefthei-tin-arxaia-olympia/",
+"title": "Κούβελος στη Γενική Συνέλευση της ANOC: «Κάθε μέλος του Ολυμπιακού Κινήματος πρέπει να επισκεφθεί την Αρχαία Ολυμπία»",
+"published": "2026-12-08T16:35+00:00"
+}
+],
 "id": "16a92edf2972"
 },
 {
@@ -4973,30 +5005,6 @@
 "snippet": "Ο Ολυμπιακός αντιμετωπίζει τη Βιλερμπάν στη SUNEL Arena για την 15η στροφή της EuroLeague , με τους «ερυθρόλευκους» να βρίσκονται στο 11-3, ενώ οι ...",
 "also": [],
 "id": "d19d28831e30"
-},
-{
-"title": "Ζέρβας: «Αλλάζει επίπεδο με το νέο ΣΕΦ ο Ολυμπιακός-Ανεβαίνει στη λίστα ο Κινιόνες»",
-"url": "http://www.sport-fm.gr/article/5165322",
-"source": "sport-fm",
-"source_name": "Sport FM",
-"official": false,
-"published": "2026-12-04T08:51+00:00",
-"sport": "basket",
-"snippet": "Ο Νίκος Ζέρβας μίλησε για τις μακέτες του νέου ΣΕΦ, τα μεταγραφικά και την αναμέτρηση του Ολυμπιακού με την Βιλερμπάν.",
-"also": [],
-"id": "16ee605b53f3"
-},
-{
-"title": "Ολυμπιακός: Επιστροφές εν όψει της Τσέλιε",
-"url": "https://www.novasports.gr/sport/podosfairo/event/super-league-1/article/15268143/olympiakos-epistrofes-en-opsei-tis-tselie/",
-"source": "novasports",
-"source_name": "Novasports",
-"official": false,
-"published": "2026-12-04T08:31+00:00",
-"sport": "football",
-"snippet": "Οι «ερυθρόλευκοι» θα αντιμετωπίσουν τη σλοβένικη ομάδα εκτός έδρας την ερχόμενη Πέμπτη στις 19:45, με στόχο την επιστροφή στις νίκες, μετά την εντός έδρας ήττα…",
-"also": [],
-"id": "35633dcd95d3"
 }
 ]
 }
