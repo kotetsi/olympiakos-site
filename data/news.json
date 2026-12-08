@@ -1,7 +1,19 @@
 {
-"generated_at": "2026-12-08T11:52:08+00:00",
+"generated_at": "2026-12-08T12:07:16+00:00",
 "count": 400,
 "items": [
+{
+"title": "Νικολακόπουλος: «Αν θέλει να μπει στην 8άδα, ο Ολυμπιακός πρέπει να ματώσει σε τρία 90λεπτα»",
+"url": "http://www.sport-fm.gr/article/5166209",
+"source": "sport-fm",
+"source_name": "Sport FM",
+"official": false,
+"published": "2026-12-08T11:47+00:00",
+"sport": "general",
+"snippet": "Το ρεπορτάζ του Ολυμπιακού από τον Κώστα Νικολακόπουλο στον bwinΣΠΟΡ FM 94,6.",
+"also": [],
+"id": "b23963f83109"
+},
 {
 "title": "Πέντε επώνυμα άρθρα για το πέναλτι που άλλαξε την ιστορία του ελληνικού ποδοσφαίρου",
 "url": "https://www.sdna.gr/podosfairo/1494565_pente-eponyma-arthra-gia-penalti-poy-allaxe-tin-istoria-toy-ellinikoy",
@@ -4993,18 +5005,6 @@
 "snippet": "Δείτε αναλυτικά το σημερινό πρόγραμμα των αθλητικών μεταδόσεων.",
 "also": [],
 "id": "e9cab6a99bc9"
-},
-{
-"title": "Σαν σήμερα, 4 Δεκεμβρίου 1963: Ο συγκλονιστικός Ολυμπιακός και η χαμένη ανατροπή με τη Λιόν! (video)",
-"url": "https://www.novasports.gr/category/san-simera/article/15263591/san-simera-4-dekemvriou-1963-o-sygklonistikos-olympiakos-kai-i-xameni-anatropi-me-ti-lion-video/",
-"source": "novasports",
-"source_name": "Novasports",
-"official": false,
-"published": "2026-12-04T05:12+00:00",
-"sport": "football",
-"snippet": "Παρά την ήττα με 4-1 στη Γαλλία –όπου είχε σκοράρει ο Αριστείδης Παπάζογλου και ο Νέστορ Κομπίν είχε πετύχει χατ τρικ– οι «ερυθρόλευκοι» άγγιξαν την ανατροπή…",
-"also": [],
-"id": "f332ef037fa6"
 }
 ]
 }
