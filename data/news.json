@@ -1,7 +1,31 @@
 {
-"generated_at": "2026-12-08T21:12:45+00:00",
+"generated_at": "2026-12-08T21:27:54+00:00",
 "count": 400,
 "items": [
+{
+"title": "Παναγιώτης και Γιώργος Αγγελόπουλος στα βραβεία ΠΣΑΤ: «Ίσως οι μεγαλύτερες στιγμές στην ιστορία του Ολυμπιακού»",
+"url": "https://www.novasports.gr/sport/mpasket/event/euroleague/article/15277469/panagiotis-kai-giorgos-aggelopoulos-sta-vraveia-psat-isos-oi-megalyteres-stigmes-stin-istoria-tou-olympiakou/",
+"source": "novasports",
+"source_name": "Novasports",
+"official": false,
+"published": "2026-12-08T21:21+00:00",
+"sport": "basket",
+"snippet": "Παρουσία σύσσωμης της ομάδας του Ολυμπιακού, ο Παναγιώτης και ο Γιώργος Αγγελόπουλος έδωσαν το «παρών» στην τελετή των βραβείων του ΠΣΑΤ, υπογραμμίζοντας τη…",
+"also": [],
+"id": "0386edd567fe"
+},
+{
+"title": "Ολυμπιακός: Κάνει… νερά ο Λορέντσο Σιπιόνι και θέλει να φύγει",
+"url": "https://sportime.gr/podosfairo/olimpiakos-kani-nera-o-lorentso-sipioni-ke-theli-na-figi?utm_source=rss&utm_medium=feed&utm_campaign=feed_all",
+"source": "sportime",
+"source_name": "Sportime",
+"official": false,
+"published": "2026-12-08T21:17+00:00",
+"sport": "football",
+"snippet": "Ο Λορέντσο Σιπιόνι θέλει να επιστρέψει στην Αργεντινή για να αγωνίζεται περισσότερο και ο Ολυμπιακός κινδυνεύει να χάσει μια σημαντική επένδυση για το μέλλον.",
+"also": [],
+"id": "42a44e61106e"
+},
 {
 "title": "Μουρ: «Κλειδί τα ριμπάουντ, ενθουσιασμένοι για τον Ολυμπιακό και τον Άντερσον»",
 "url": "https://www.novasports.gr/sport/mpasket/event/diethneis-eurocup-mpasket/article/15277343/mour-kleidi-ta-rimpaount-enthousiasmenoi-gia-ton-olympiako-kai-ton-anterson/",
@@ -4942,30 +4966,6 @@
 "snippet": "Η αρχική ημερομηνία του αγώνα Ολυμπιακός-ΑΕΚ ήταν το Σάββατο 5 Δεκεμβρίου, στις 20:00, στο «Γ. Καραϊσκάκης». Ωστόσο, ο Ολυμπιακός ζήτησε τη μετάθεσή του…",
 "also": [],
 "id": "b5d958424e04"
-},
-{
-"title": "Ισόπαλοι οι Νέοι με ΑΕΚ",
-"url": "https://www.olympiacos.org/2026/12/04/isopaloi-oi-neoi-me-aek/",
-"source": "olympiacos-org",
-"source_name": "Olympiacos.org",
-"official": true,
-"published": "2026-12-04T14:58+00:00",
-"sport": "football",
-"snippet": "Η Κ19 του Ολυμπιακού έμεινε στο 1-1 με την ΑΕΚ στο Ρέντη.",
-"also": [],
-"id": "c63d1ce2b5cd"
-},
-{
-"title": "Ολυμπιακός: Επιστρέφει με Τσέλιε ο Έσε – Αγώνας δρόμου για Μπέιλι ενόψει ΑΕΚ",
-"url": "https://www.novasports.gr/sport/podosfairo/event/uefa-europa-league/article/15268621/olympiakos-epistrefei-me-tselie-o-ese-agonas-dromou-gia-mpeili-enopsei-aek/",
-"source": "novasports",
-"source_name": "Novasports",
-"official": false,
-"published": "2026-12-04T14:54+00:00",
-"sport": "football",
-"snippet": "Ο Αργεντινός μέσος έχει ανεβάσει στροφές στις εγκαταστάσεις του Ρέντη και αναμένεται να βρεθεί στην αποστολή για το ταξίδι στη Σλοβενία. Ο Σαντιάγκο Έσε είχε…",
-"also": [],
-"id": "b4dd441946cf"
 }
 ]
 }
