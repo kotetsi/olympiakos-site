@@ -1,7 +1,31 @@
 {
-"generated_at": "2026-12-08T15:54:22+00:00",
+"generated_at": "2026-12-08T16:09:31+00:00",
 "count": 400,
 "items": [
+{
+"title": "Κούβελος στη Γενική Συνέλευση της ANOC: «Κάθε μέλος του Ολυμπιακού Κινήματος πρέπει να επισκεφθεί την Αρχαία Ολυμπία»",
+"url": "https://www.novasports.gr/sport/alla-spor/event/europi-alla-spor/article/15276892/kouvelos-sti-geniki-syneleysi-tis-anoc-kathe-melos-tou-olympiakou-kinimatos-prepei-na-episkefthei-tin-arxaia-olympia/",
+"source": "novasports",
+"source_name": "Novasports",
+"official": false,
+"published": "2026-12-08T15:58+00:00",
+"sport": "general",
+"snippet": "Με μια βαρυσήμαντη τοποθέτηση, ο κ. Κούβελος κάλεσε το σύνολο του Ολυμπιακού Κινήματος να επανασυνδεθεί με τις θεμελιώδεις αξίες και τις ιστορικές του ρίζες…",
+"also": [],
+"id": "16a92edf2972"
+},
+{
+"title": "Τα εισιτήρια του αγώνα Ολυμπιακός – Παναιτωλικός",
+"url": "https://www.olympiacos.org/2026/12/08/ta-eisitiria-tou-agona-olympiakos-panaitolikos-3/",
+"source": "olympiacos-org",
+"source_name": "Olympiacos.org",
+"official": true,
+"published": "2026-12-08T15:55+00:00",
+"sport": "general",
+"snippet": "Ενημέρωση της ΠΑΕ Ολυμπιακός για τα εισιτήρια του εντός έδρας αγώνα με τον Παναιτωλικό.",
+"also": [],
+"id": "234d9a8bec82"
+},
 {
 "title": "Ολυμπιακός: Γιατί απουσίασε από το Δημοτικό Θέατρο ο Μοντέρο;",
 "url": "https://sportday.gr/stiles/roof-garden/367889_olympiakos-giati-apousiase-apo-to-dimotiko-theatro-o-montero.html",
@@ -4973,30 +4997,6 @@
 "snippet": "Ο Ολυμπιακός σπανίως χάνει από τη Βιλερμπάν εντός έδρας, όπου \"σπανίως\" βάλτε μία και μόνο φορά σε δέκα παιχνίδια στην Ευρωλίγκα. The post Ολυμπιακός: Με…",
 "also": [],
 "id": "cbe7d2c6d820"
-},
-{
-"title": "Ολυμπιακός: Πιο απαραίτητος ο Ντόρσεϊ με τον ΠΑΟΚ παρά με τον Παναθηναϊκό",
-"url": "https://sportime.gr/olimpiakos/olimpiakos-pio-aparetitos-o-ntorsei-me-ton-paok-para-me-ton-panathinaiko?utm_source=rss&utm_medium=feed&utm_campaign=feed_all",
-"source": "sportime",
-"source_name": "Sportime",
-"official": false,
-"published": "2026-12-04T08:04+00:00",
-"sport": "general",
-"snippet": "Τα διαδοχικά παιχνίδια με Παναθηναϊκό, ΠΑΟΚ και Παρί αναδεικνύουν την αγωνιστική ανάγκη του Ολυμπιακού για την επιστροφή του Τάιλερ Ντόρσεϊ.",
-"also": [],
-"id": "8d66a78b668e"
-},
-{
-"title": "Στο σημερινό Center Fox το \"πρέπει\" στα σημερινά παιχνίδια των \"αιωνίων\" στην Ευρωλίγκα και ο Ολυμπιακός για Μάνο Παπαδόπουλο",
-"url": "https://www.sdna.gr/genikes-eidiseis/1493173_sto-simerino-center-fox-prepei-sta-simerina-paihnidia-ton-aionion-stin",
-"source": "sdna",
-"source_name": "SDNA",
-"official": false,
-"published": "2026-12-04T07:55+00:00",
-"sport": "basket",
-"snippet": "Δείτε στη σημερινή εκπομπή με τους Βασίλη Βέργη και Γιάννη Σερέτη, το pregame των αγώνων Παναθηναϊκού και Ολυμπιακού με Μπεσίκτας και Βιλερμπάν και η...",
-"also": [],
-"id": "0d94d3500a70"
 }
 ]
 }
