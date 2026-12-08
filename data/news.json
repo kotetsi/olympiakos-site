@@ -1,7 +1,31 @@
 {
-"generated_at": "2026-12-08T16:55:04+00:00",
+"generated_at": "2026-12-08T17:10:23+00:00",
 "count": 400,
 "items": [
+{
+"title": "Νικολακόπουλος στους Galacticos by Elabet: «Αυτή είναι η πρόταση του Ολυμπιακού για Αντρέ - Ποια ομάδα είναι το μεγάλο εμπόδιο για τη μεταγραφή»",
+"url": "https://www.gazzetta.gr/football/superleague/2593460/nikolakopoylos-stoys-galacticos-elabet-ayti-einai-i-protasi-toy",
+"source": "gazzetta",
+"source_name": "Gazzetta",
+"official": false,
+"published": "2026-12-08T16:59+00:00",
+"sport": "football",
+"snippet": "Ο ρεπόρτερ Ολυμπιακού, Κώστας Νικολακόπουλος, αποκάλυψε στους Galacticos by Elabet τις πραγματικές παραμέτρους της περίπτωσης του Αντρέ Λουίζ.",
+"also": [],
+"id": "f990b9ca4f0e"
+},
+{
+"title": "Ολυμπιακός: Η τριάδα και ο Φρόιλερ",
+"url": "https://sportday.gr/podosfairo/367924_olympiakos-i-triada-kai-o-froiler.html",
+"source": "sportday",
+"source_name": "Sportday",
+"official": false,
+"published": "2026-12-08T16:55+00:00",
+"sport": "football",
+"snippet": "Ο Ολυμπιακός είναι μέσα σε όλους τους στόχους του σε Ελλάδα και Ευρώπη και υπάρχουν συγκεκριμένοι παίκτες που έχουν ξεχωρίσει.",
+"also": [],
+"id": "19e7284eb38e"
+},
 {
 "title": "Ολυμπιακός: «Τρομαχτική η ιδέα της απόκτησης του Ελάιζα Μπράιαντ»",
 "url": "https://sportday.gr/basket/367888_olympiakos-tromachtiki-i-idea-tis-apoktisis-tou-elaiza-mpraiant.html",
@@ -4981,30 +5005,6 @@
 "snippet": "Η Παρασκευή αποκτά ελληνικό χρώμα στη EuroLeague! Ο Παναθηναϊκός αντιμετωπίζει εκτός έδρας την Μπεσίκτας στις 19:00 και ο Ολυμπιακός υποδέχεται τη...",
 "also": [],
 "id": "32b6b255959c"
-},
-{
-"title": "Πρωινός Τύπος (4/12): «Δεν έβαλε μυαλό ο Νίστρουπ - Έβγαλε χαρακτήρα ο Ολυμπιακός»",
-"url": "https://www.sdna.gr/podosfairo/1493175_proinos-typos-4/12-den-ebale-myalo-o-nistroyp-ebgale-haraktira-o-olympiakos",
-"source": "sdna",
-"source_name": "SDNA",
-"official": false,
-"published": "2026-12-04T09:10+00:00",
-"sport": "football",
-"snippet": "Τα όσα συνέβησαν στο Ολυμπιακός-Παναθηναϊκός συνεχίζουν να αναλύονται από τον Τύπο, μαζί με τα αποψινά ματς των «αιωνίων» στη Euroleague.",
-"also": [],
-"id": "bdd1d35459bb"
-},
-{
-"title": "Ολυμπιακός: Για την 5η σερί νίκη του στη Euroleague απέναντι στη Βιλερμπάν",
-"url": "https://www.metrosport.gr/olympiakos-gia-tin-5i-seri-niki-toy-sti-euroleague-apenanti-sti-vilermpan-1335845",
-"source": "metrosport",
-"source_name": "Metrosport",
-"official": false,
-"published": "2026-12-04T09:04+00:00",
-"sport": "basket",
-"snippet": "Ο Ολυμπιακός αντιμετωπίζει τη Βιλερμπάν στη SUNEL Arena για την 15η στροφή της EuroLeague , με τους «ερυθρόλευκους» να βρίσκονται στο 11-3, ενώ οι ...",
-"also": [],
-"id": "d19d28831e30"
 }
 ]
 }
