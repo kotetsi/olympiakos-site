@@ -1484,19 +1484,60 @@ Promise.all([fetch("/data/tv.json?t=" + Date.now(), {cache: "no-store"}).then(r 
     html += `<div class="tvrow"><span class="t">${tm(it.start)}</span><div><b>${lk(it) ? `<a href="${lk(it)}">${esc(it.title)}</a>` : esc(it.title)}</b>${lk(it) ? ' <a class="tag" href="' + lk(it) + '">ιστορικό & φόρμα →</a>' : ""}${SP[it.sport] ? ` <span class="tag">${SP[it.sport]}</span>` : ""}${live(it) ? ' <span class="tag liv">ΖΩΝΤΑΝΑ</span>' : ""}
       <div class="chs">${it.channels.map(c => `<span class="ch">${esc(c)}</span>`).join("")}</div></div></div>`; });
   $("list").innerHTML = html;
-}).catch(() => { $("next").innerHTML = '<p class="note">Το πρόγραμμα δεν φορτώθηκε. Δοκίμασε ξανά σε λίγο.</p>'; });
+}).catch(() => { if (!$("list").querySelector(".tvrow")) $("next").innerHTML = '<p class="note">Το πρόγραμμα δεν φορτώθηκε. Δοκίμασε ξανά σε λίγο.</p>'; });
 </script>"""
 
+TV_SP = {"football": "Ποδόσφαιρο", "basket": "Μπάσκετ", "volley": "Βόλεϊ", "polo": "Πόλο", "handball": "Χάντμπολ", "general": ""}
+MONTHS_SHORT = ["Ιαν", "Φεβ", "Μαρ", "Απρ", "Μαΐ", "Ιουν", "Ιουλ", "Αυγ", "Σεπ", "Οκτ", "Νοε", "Δεκ"]
+
+def tv_static():
+    """Το πρόγραμμα γραμμένο μέσα στο HTML, για να το βλέπει η Google χωρίς JavaScript.
+    Το JavaScript της σελίδας το ξαναφορτώνει φρέσκο για τον επισκέπτη."""
+    from datetime import datetime, timedelta, timezone
+    def jl(name, d):
+        try: return json.load(open(os.path.join(ROOT, "data", name), encoding="utf-8"))
+        except Exception: return d
+    data, links = jl("tv.json", {}), jl("tv_links.json", {})
+    if not data.get("generated_at"):
+        return "", '<p class="note">Φόρτωση προγράμματος…</p>', ""
+    now = datetime.now(timezone.utc)
+    ts = lambda x: datetime.fromisoformat(x.replace("Z", "+00:00"))
+    end_of = lambda it: ts(it["end"]) if it.get("end") else ts(it["start"]) + timedelta(hours=2)
+    items = sorted((it for it in data.get("items", []) if end_of(it) > now), key=lambda it: ts(it["start"]))
+    g = ts(data["generated_at"]).astimezone(ATHENS)
+    upd = f"Ενημέρωση: {g.day} {MONTHS_SHORT[g.month - 1]}, {g:%H:%M}"
+    if not items:
+        return upd, '<p class="note">Δεν βρέθηκε τηλεοπτική μετάδοση αγώνα του Ολυμπιακού τις επόμενες 7 μέρες.</p>', ""
+    def dl(it):
+        a = ts(it["start"]).astimezone(ATHENS); return f"{DAYS_GR[a.weekday()]} {a.day} {MONTHS[a.month - 1]}"
+    hm = lambda it: f'{ts(it["start"]).astimezone(ATHENS):%H:%M}'
+    chs = lambda it: "".join(f'<span class="ch">{esc(c)}</span>' for c in it.get("channels", []))
+    lk = lambda it: links.get(it["title"] + "|" + it["start"])
+    ttl = lambda it: f'<a href="{esc(lk(it))}">{esc(it["title"])}</a>' if lk(it) else esc(it["title"])
+    n = items[0]
+    nxt = (f'<div class="next"><span class="shop-k">Επόμενη μετάδοση</span>\n    <b>{ttl(n)}</b>'
+           f'<span class="when">{esc(dl(n))} · {hm(n)}</span>\n    <span class="chs">{chs(n)}</span></div>')
+    rows, cur = [], ""
+    for it in items:
+        if dl(it) != cur:
+            cur = dl(it); rows.append(f'<h2 class="day">{esc(cur)}</h2>')
+        more = f' <a class="tag" href="{esc(lk(it))}">ιστορικό & φόρμα →</a>' if lk(it) else ""
+        sp = f' <span class="tag">{TV_SP[it.get("sport")]}</span>' if TV_SP.get(it.get("sport")) else ""
+        rows.append(f'<div class="tvrow"><span class="t">{hm(it)}</span><div><b>{ttl(it)}</b>{more}{sp}\n'
+                    f'      <div class="chs">{chs(it)}</div></div></div>')
+    return upd, nxt, "\n".join(rows)
+
 def tv():
-    body = f"""<h1>Πού θα δείτε τον Ολυμπιακό <span class="sub" id="upd"></span></h1>
+    upd, nxt, lst = tv_static()
+    body = f"""<h1>Τι ώρα και σε ποιο κανάλι παίζει ο Ολυμπιακός <span class="sub" id="upd">{esc(upd)}</span></h1>
 <p class="lead">Όλες οι τηλεοπτικές μεταδόσεις αγώνων του Ολυμπιακού τις επόμενες 7 μέρες, σε ποδόσφαιρο, μπάσκετ, βόλεϊ, πόλο και τα υπόλοιπα τμήματα, με ώρα και κανάλι.</p>
 <p><a href="/simera/"><b>Παίζει σήμερα ο Ολυμπιακός; →</b></a></p>
-<div id="next"><p class="note">Φόρτωση προγράμματος…</p></div>
-<div id="list"></div>
+<div id="next">{nxt}</div>
+<div id="list">{lst}</div>
 <p class="note">Το πρόγραμμα συγκεντρώνεται αυτόματα από τα κανάλια COSMOTE SPORT, Novasports και τα ελεύθερα κανάλια, και ανανεώνεται κάθε 6 ώρες. Αλλαγές της τελευταίας στιγμής μπορεί να μην φαίνονται.</p>
 {shop_box(TEAM["olympiakos"], "tv", "Φόρα τη φανέλα στο ματς", "Οι εμφανίσεις του Ολυμπιακού 2026/27 με όνομα παίκτη, στο Sport Arena.")}{TV_JS}"""
-    html_text = page("Πού θα δείτε τον Ολυμπιακό – τηλεοπτικό πρόγραμμα αγώνων | Red Madness",
-                     "Τι ώρα και σε ποιο κανάλι παίζει ο Ολυμπιακός: όλες οι τηλεοπτικές μεταδόσεις αγώνων ποδοσφαίρου, μπάσκετ, βόλεϊ και πόλο τις επόμενες 7 μέρες.",
+    html_text = page("Τι ώρα & σε ποιο κανάλι παίζει ο Ολυμπιακός σήμερα | Red Madness",
+                     "Πού θα δείτε τον Ολυμπιακό σήμερα: ώρα και κανάλι για ποδόσφαιρο, μπάσκετ, βόλεϊ και πόλο. Το τηλεοπτικό πρόγραμμα του ΣΦΠ για τις επόμενες 7 μέρες.",
                      body, "tv", [], "/tv/")
     os.makedirs(os.path.join(ROOT, "tv"), exist_ok=True)
     open(os.path.join(ROOT, "tv", "index.html"), "w", encoding="utf-8").write(html_text)
@@ -1578,7 +1619,7 @@ def main():
     write("index.html", page("Αρχείο Ολυμπιακού – ποδόσφαιρο και μπάσκετ σε αριθμούς | Red Madness",
           "Το ιστορικό αρχείο του Ολυμπιακού: όλα τα αποτελέσματα στη Super League και στην Euroleague, ρεκόρ, ντέρμπι, παίκτες και box scores.",
           body, "", [("", "Αρχείο")], "/arxeio/"))
-    eshop(); videos(); tv(); days = san_simera(); stg = stigmes(); apl = all_players(); prev = previews(); simera(); home(); calendar_ics()
+    eshop(); videos(); days = san_simera(); stg = stigmes(); apl = all_players(); prev = previews(); tv(); simera(); home(); calendar_ics()
     ist = istoria()
     urls = ["/", "/simera/", "/tv/", "/videos/", "/eshop/", "/san-simera/"] + ist + prev + stg + apl + [f"/san-simera/{d}.html" for d in days] + PAGES
     today = date.today().isoformat()
