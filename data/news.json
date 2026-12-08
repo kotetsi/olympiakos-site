@@ -1,7 +1,31 @@
 {
-"generated_at": "2026-12-08T18:26:00+00:00",
+"generated_at": "2026-12-08T18:41:22+00:00",
 "count": 400,
 "items": [
+{
+"title": "Ατρόμητος – Ολυμπιακός: Τα εισιτήρια για τον κόσμο των Πειραιωτών",
+"url": "https://www.gazzetta.gr/football/superleague/2593488/atromitos-olympiakos-ta-eisitiria-gia-ton-kosmo-ton-peiraioton",
+"source": "gazzetta",
+"source_name": "Gazzetta",
+"official": false,
+"published": "2026-12-08T18:37+00:00",
+"sport": "football",
+"snippet": "Ενημέρωση από την πλευρά της ΠΑΕ Ολυμπιακός υπήρξε για το παιχνίδι της Κυριακής (13/12, 17:00) με τον Ατρόμητο.",
+"also": [],
+"id": "5661c6a89d85"
+},
+{
+"title": "Βραβεία ΠΣΑΤ: Κορυφαία ομάδα της χρονιάς ο μπασκετικός Ολυμπιακός!",
+"url": "https://www.novasports.gr/sport/mpasket/event/euroleague/article/15277062/vraveia-psat-koryfaia-omada-tis-xronias-o-mpasketikos-olympiakos/",
+"source": "novasports",
+"source_name": "Novasports",
+"official": false,
+"published": "2026-12-08T18:26+00:00",
+"sport": "basket",
+"snippet": "Μια ακόμα κορυφαία διάκριση πρόσθεσε στο ενεργητικό της η ΚΑΕ Ολυμπιακός, καθώς αναδείχθηκε κορυφαία ομάδα της χρονιάς στα βραβεία του ΠΣΑΤ για το 2026, στη…",
+"also": [],
+"id": "8d714d5ac658"
+},
 {
 "title": "Ολυμπιακός: Τι λέει ο Κούτρης για το παιχνίδι με την Τσέλιε!",
 "url": "https://www.gazzetta.gr/football/europa-league/2593473/olympiakos-ti-leei-o-koytris-gia-paihnidi-me-tin-tselie",
@@ -4973,45 +4997,6 @@
 "snippet": "Από τότε μετρά μόνο τίτλους, χωρίς να γνωρίζει τι συμβαίνει γύρω του, τι προνόμια απολαμβάνει και γιατί οδηγήθηκαν κάποιοι άνθρωποι στη φυλακή ή σε...",
 "also": [],
 "id": "36af085a66e2"
-},
-{
-"title": "Παναθηναϊκός: Τα επτά λάθη του Νίστρουπ κόντρα στον Ολυμπιακό",
-"url": "https://sportday.gr/podosfairo/367491_panathinaikos-ta-epta-lathi-tou-nistroup-kontra-ston-olympiako.html",
-"source": "sportday",
-"source_name": "Sportday",
-"official": false,
-"published": "2026-12-04T10:27+00:00",
-"sport": "football",
-"snippet": "Ο Παναθηναϊκός δέχθηκε ένα δυνατό... χτύπημα στο Καραϊσκάκη και γι αυτό ευθύνεται και ο Τζέικομπ Νίστρουπ",
-"also": [],
-"id": "5ff363770184"
-},
-{
-"title": "Αλλαγή ώρας στο Ζάκυνθος-Ολυμπιακός Β",
-"url": "https://www.sdna.gr/podosfairo/1493210_allagi-oras-sto-zakynthos-olympiakos-b",
-"source": "sdna",
-"source_name": "SDNA",
-"official": false,
-"published": "2026-12-04T10:23+00:00",
-"sport": "football",
-"snippet": "Νωρίτερα θα ξεκινήσει ο αγώνας Ζάκυνθος-Ολυμπιακός Β, στο πλαίσιο της 14ης αγωνιστικής της Superbet League 2.",
-"also": [
-{
-"source": "sport-fm",
-"source_name": "Sport FM",
-"url": "http://www.sport-fm.gr/article/5165346",
-"title": "Αλλαγή ώρας στο Ζάκυνθος-Ολυμπιακός Β",
-"published": "2026-12-04T10:39+00:00"
-},
-{
-"source": "novasports",
-"source_name": "Novasports",
-"url": "https://www.novasports.gr/sport/podosfairo/event/super-league-2/article/15268254/superbet-league-2-allagi-oras-sto-zakynthos-olympiakos-v/",
-"title": "Superbet League 2: Αλλαγή ώρας στο Ζάκυνθος-Ολυμπιακός Β’",
-"published": "2026-12-04T11:10+00:00"
-}
-],
-"id": "c19e6a07db84"
 }
 ]
 }
