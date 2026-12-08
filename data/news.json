@@ -1,7 +1,31 @@
 {
-"generated_at": "2026-12-08T16:09:31+00:00",
+"generated_at": "2026-12-08T16:24:41+00:00",
 "count": 400,
 "items": [
+{
+"title": "Έγινε ο Παναθηναϊκός… Ολυμπιακός;",
+"url": "https://www.sdna.gr/podosfairo/1494513_egine-o-panathinaikos-olympiakos",
+"source": "sdna",
+"source_name": "SDNA",
+"official": false,
+"published": "2026-12-08T16:18+00:00",
+"sport": "football",
+"snippet": "Η καλύτερη ομάδα του πρώτου γύρου, τα διαιτητικά πυρά και το τοξικό πρωτάθλημα. Γράφει ο Χρήστος Σταθόπουλος.",
+"also": [],
+"id": "7128d4ba44e0"
+},
+{
+"title": "Ολυμπιακός: Ενημέρωση για τα εισιτήρια με τον Παναιτωλικό",
+"url": "https://www.novasports.gr/sport/podosfairo/event/super-league-1/article/15276907/olympiakos-enimerosi-gia-ta-eisitiria-me-ton-panaitoliko/",
+"source": "novasports",
+"source_name": "Novasports",
+"official": false,
+"published": "2026-12-08T16:13+00:00",
+"sport": "football",
+"snippet": "Για τον αγώνα της 15ης αγωνιστικής της Stoiximan Super League απέναντι στον Παναιτωλικό, που θα διεξαχθεί στο Στάδιο «Γ. Καραϊσκάκης» την Κυριακή 20/12 και ώρα…",
+"also": [],
+"id": "3563665785f6"
+},
 {
 "title": "Κούβελος στη Γενική Συνέλευση της ANOC: «Κάθε μέλος του Ολυμπιακού Κινήματος πρέπει να επισκεφθεί την Αρχαία Ολυμπία»",
 "url": "https://www.novasports.gr/sport/alla-spor/event/europi-alla-spor/article/15276892/kouvelos-sti-geniki-syneleysi-tis-anoc-kathe-melos-tou-olympiakou-kinimatos-prepei-na-episkefthei-tin-arxaia-olympia/",
@@ -4973,30 +4997,6 @@
 "snippet": "Οι «ερυθρόλευκοι» θα αντιμετωπίσουν τη σλοβένικη ομάδα εκτός έδρας την ερχόμενη Πέμπτη στις 19:45, με στόχο την επιστροφή στις νίκες, μετά την εντός έδρας ήττα…",
 "also": [],
 "id": "35633dcd95d3"
-},
-{
-"title": "Βιρβίλης στο Gazzetta Magazino για το Ολυμπιακός - ΑΕΚ: Οριστικά το ματς της αναβολής πριν τα Χριστούγεννα",
-"url": "https://www.gazzetta.gr/football/superleague/2592121/birbilis-sto-gazzetta-magazino-oristiko-mats-tis-anabolis-prin-ta",
-"source": "gazzetta",
-"source_name": "Gazzetta",
-"official": false,
-"published": "2026-12-04T08:07+00:00",
-"sport": "football",
-"snippet": "Ο Αλέξης Βιρβίλης ενημέρωσε στο χθεσινό (3/12) Gazzetta Magazino πως το εξ αναβολής ντέρμπι ανάμεσα στον Ολυμπιακό και την ΑΕΚ ορίστηκε για τις 23/12.",
-"also": [],
-"id": "1fa06b26e691"
-},
-{
-"title": "Ολυμπιακός: Με σούπερ Γιαμπουσέλε & Φαλ το μοναδικό “διπλό” της Βιλερμπάν",
-"url": "https://www.eurohoops.net/el/euroleague-el-2/2044226/olimpiakos-me-souper-giampousele-fal-to-monadiko-diplo-tis-vilermpan/",
-"source": "eurohoops",
-"source_name": "Eurohoops",
-"official": false,
-"published": "2026-12-04T08:05+00:00",
-"sport": "basket",
-"snippet": "Ο Ολυμπιακός σπανίως χάνει από τη Βιλερμπάν εντός έδρας, όπου \"σπανίως\" βάλτε μία και μόνο φορά σε δέκα παιχνίδια στην Ευρωλίγκα. The post Ολυμπιακός: Με…",
-"also": [],
-"id": "cbe7d2c6d820"
 }
 ]
 }
