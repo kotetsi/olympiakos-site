@@ -1,7 +1,31 @@
 {
-"generated_at": "2026-12-08T20:27:17+00:00",
+"generated_at": "2026-12-08T20:42:26+00:00",
 "count": 400,
 "items": [
+{
+"title": "Περίπατος του Ολυμπιακού με Βουλιαγμένη πριν τον “τελικό” με Σαμπαντέλ",
+"url": "https://www.ertsports.gr/alla-spor/polo/peripatos-tou-olympiakou-me-vouliagmeni-prin-ton-teliko-me-sampantel/",
+"source": "ertsports",
+"source_name": "ERT Sports",
+"official": false,
+"published": "2026-12-08T20:38+00:00",
+"sport": "polo",
+"snippet": "Σε παράσταση για έναν ρόλο μετέτρεψε ο Ολυμπιακός την αναμέτρηση με τον ΝΟ Βουλιαγμένης στο κολυμβητήριο \"Π. Καπαγέρωφ\" του Πειραιά, αφού επιβλήθηκε με 17-5…",
+"also": [],
+"id": "95146941d608"
+},
+{
+"title": "Βραβεία ΠΣΑΤ: Ερυθρόλευκη κυριαρχία με πόλο και μπάσκετ να… σαρώνουν!",
+"url": "https://sportday.gr/basket/367948_vraveia-psat-erythrolefki-kyriarchia-me-polo-kai-mpasket-na-saronoun.html",
+"source": "sportday",
+"source_name": "Sportday",
+"official": false,
+"published": "2026-12-08T20:34+00:00",
+"sport": "basket",
+"snippet": "Οι ομάδες του Ολυμπιακού ξεχώρισαν στα βραβεία του ΠΣΑΤ...",
+"also": [],
+"id": "6602c591fff4"
+},
 {
 "title": "ΠΑΟΚ-Μπόσνα: Αποθέωση από τον κόσμο και συνθήματα για νίκη επί του Ολυμπιακού!",
 "url": "https://www.metrosport.gr/paok-mposna-apotheosi-apo-ton-kosmo-kai-synthimata-gia-niki-epi-toy-olympiakoy-1336387",
@@ -4958,30 +4982,6 @@
 "snippet": "Χωρίς κομβικούς παίκτες θα παραταχθεί η Βιλερμπάν στη Sunel Arena για την αναμέτρηση της 15ης αγωνιστικής της EuroLeague με αντίπαλο τον Ολυμπιακό. Η γαλλική…",
 "also": [],
 "id": "9701155f6b8d"
-},
-{
-"title": "Ολυμπιακός: Επιστροφή Έσε ενόψει Τσέλιε, αντίστροφη μέτρηση για Μπέιλι",
-"url": "https://www.sdna.gr/podosfairo/1493275_olympiakos-epistrofi-ese-enopsei-tselie-antistrofi-metrisi-gia-mpeili",
-"source": "sdna",
-"source_name": "SDNA",
-"official": false,
-"published": "2026-12-04T14:26+00:00",
-"sport": "football",
-"snippet": "Ο Σαντιάγκο Έσε βρίσκεται κοντά στην επιστροφή του ενόψει Τσέλιε, ενώ ο Λίον Μπέιλι έχει βάλει στο στόχαστρο το ντέρμπι με την ΑΕΚ.",
-"also": [],
-"id": "e9bd07828372"
-},
-{
-"title": "Παναθηναϊκός: Σοβαρή ζημιά ο Ιωάννου – Έπαιξε με αυτοθυσία κόντρα στον Ολυμπιακό",
-"url": "https://www.novasports.gr/sport/podosfairo/event/super-league-1/article/15268610/panathinaikos-sovari-zimia-o-ioannou-epaikse-me-aytothysia-kontra-ston-olympiako/",
-"source": "novasports",
-"source_name": "Novasports",
-"official": false,
-"published": "2026-12-04T14:22+00:00",
-"sport": "football",
-"snippet": "Ο νεαρός ποδοσφαιριστής τραυματίστηκε στην κνήμη και την περόνη και τα πρώτα αποτελέσματα επιβεβαίωσαν το μέγεθος της ζημιάς. Το Σάββατο (5/12), ο παίκτης των…",
-"also": [],
-"id": "ed1fe35d57fa"
 }
 ]
 }
