@@ -1,7 +1,43 @@
 {
-"generated_at": "2026-12-08T10:36:31+00:00",
+"generated_at": "2026-12-08T10:51:39+00:00",
 "count": 400,
 "items": [
+{
+"title": "Ο Ισπανός, Ντε Μπούργος, στο ματς του Ολυμπιακού με την Τσέλιε",
+"url": "http://www.sport-fm.gr/article/5166201",
+"source": "sport-fm",
+"source_name": "Sport FM",
+"official": false,
+"published": "2026-12-08T10:44+00:00",
+"sport": "football",
+"snippet": "Ο Ρικάρντο Ντε Μπούργος θα είναι εκείνος που θα διευθύνει την αναμέτρηση του Ολυμπιακού με την Τσέλιε στη Σλοβενία για την 6η αγωνιστική της League Phase του…",
+"also": [],
+"id": "bb3e22f6f89e"
+},
+{
+"title": "Το πρόγραμμα του αγώνα NK Celje – Ολυμπιακός",
+"url": "https://www.olympiacos.org/2026/12/08/to-programma-tou-agona-nk-celje-olympiakos/",
+"source": "olympiacos-org",
+"source_name": "Olympiacos.org",
+"official": true,
+"published": "2026-12-08T10:38+00:00",
+"sport": "general",
+"snippet": "Οι ώρες των συνεντεύξεων Τύπου και των προπονήσεων NK Celje - Ολυμπιακού.",
+"also": [],
+"id": "5ea7acb84beb"
+},
+{
+"title": "Ολυμπιακός: Η μεγάλη ευκαιρία των Αγγελόπουλων να φέρουν τον Παναθηναϊκό στο νέο ΣΕΦ",
+"url": "https://sportime.gr/olimpiakos/olimpiakos-i-megali-efkeria-ton-angelopoulon-na-feroun-ton-panathinaiko-sto-neo-sef?utm_source=rss&utm_medium=feed&utm_campaign=feed_all",
+"source": "sportime",
+"source_name": "Sportime",
+"official": false,
+"published": "2026-12-08T10:37+00:00",
+"sport": "basket",
+"snippet": "Το ντέρμπι του Ολυμπιακού με τον Παναθηναϊκό τον Μάρτιο αποκτά ξεχωριστή σημασία για τους Αγγελόπουλους και την επιστροφή στο ανακαινισμένο ΣΕΦ.",
+"also": [],
+"id": "f053be56a81f"
+},
 {
 "title": "Ολυμπιακός: Ισπανική σφυρίχτρα στον αγώνα με την Τσέλιε",
 "url": "https://www.gazzetta.gr/football/europa-league/2593358/olympiakos-ispaniki-sfyrihtra-ston-agona-me-tin-tselie",
@@ -11,7 +47,15 @@
 "published": "2026-12-08T10:35+00:00",
 "sport": "football",
 "snippet": "Η UEFA έκανε γνωστούς τους διαιτητές για την 6η αγωνιστική της League Phase του Europa League και ο Ολυμπιακός θα έχει Ισπανό ρέφερι.",
-"also": [],
+"also": [
+{
+"source": "ertsports",
+"source_name": "ERT Sports",
+"url": "https://www.ertsports.gr/podosfairo/europa-league/olympiakos-ispaniki-sfyrixtra-stin-anametrisi-me-tin-tselie/",
+"title": "Ολυμπιακός: Ισπανική σφυρίχτρα στην αναμέτρηση με την Τσέλιε",
+"published": "2026-12-08T10:40+00:00"
+}
+],
 "id": "1c1cf8dd1b0c"
 },
 {
@@ -4953,42 +4997,6 @@
 "snippet": "Ιδιαίτερα υψηλές επιδόσεις στους πίνακες τηλεθέασης σημείωσε η χθεσινή αναμέτρηση του Ολυμπιακού με τον Παναθηναϊκό για το Superbet Κύπελλο Ελλάδος, ...",
 "also": [],
 "id": "fd9cdbd36ffb"
-},
-{
-"title": "Βαθμολογία EuroLeague: Έτσι διαμορφώθηκε πριν τα παιχνίδια Παναθηναϊκού και Ολυμπιακού",
-"url": "https://www.gazzetta.gr/basketball/euroleague/2592071/bathmologia-euroleague-etsi-diamorfothike-prin-ta-paihnidia",
-"source": "gazzetta",
-"source_name": "Gazzetta",
-"official": false,
-"published": "2026-12-03T22:14+00:00",
-"sport": "basket",
-"snippet": "Δείτε πώς διαμορφώθηκε η βαθμολογία της EuroLeague πριν τις αναμετρήσεις Παναθηναϊκού και Ολυμπιακού στο φινάλε της 15ης αγωνιστικής.",
-"also": [],
-"id": "41a78407a462"
-},
-{
-"title": "EuroLeague: Η βαθμολογία και οι θέσεις των Ολυμπιακού-Παναθηναϊκού",
-"url": "https://www.novasports.gr/sport/mpasket/event/euroleague/article/15267455/euroleague-i-vathmologia-kai-oi-theseis-ton-olympiakou-panathinaikou/",
-"source": "novasports",
-"source_name": "Novasports",
-"official": false,
-"published": "2026-12-03T21:55+00:00",
-"sport": "basket",
-"snippet": "Τα αποτελέσματα: Η βαθμολογία: Η επόμενη αγωνιστική:",
-"also": [],
-"id": "34dc134fdd58"
-},
-{
-"title": "Ολυμπιακός: Ο Γιάρεμτσουκ ανέβασε πανηγυρικό post με Βασίλη Καρρά",
-"url": "https://www.gazzetta.gr/football/kypello-elladas/2592066/olympiakos-o-giaremtsoyk-anebase-panigyriko-post-me-basili-karra",
-"source": "gazzetta",
-"source_name": "Gazzetta",
-"official": false,
-"published": "2026-12-03T21:52+00:00",
-"sport": "football",
-"snippet": "Το τραγούδι «Γύρισε» του Βασίλη Καρρά διάλεξε ο Ουκρανός διεθνής στράικερ σε έναν εκ των Insta Stories του μετά το Ολυμπιακός - Παναθηναϊκός.",
-"also": [],
-"id": "b9de92d7ea5e"
 }
 ]
 }
