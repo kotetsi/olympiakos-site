@@ -1,7 +1,19 @@
 {
-"generated_at": "2026-12-08T09:20:53+00:00",
+"generated_at": "2026-12-08T09:35:56+00:00",
 "count": 400,
 "items": [
+{
+"title": "Dirty Thirty: 30 χρόνια από το πέναλτι του Παπουτσέλη - «Ήμουν, είμαι και θα είμαι Ολυμπιακός»! (vid)",
+"url": "https://www.sdna.gr/podosfairo/1494509_dirty-thirty-30-hronia-apo-penalti-toy-papoytseli-imoyn-eimai-kai-tha-eimai",
+"source": "sdna",
+"source_name": "SDNA",
+"official": false,
+"published": "2026-12-08T09:27+00:00",
+"sport": "football",
+"snippet": "Μία από τις πιο πολυσυζητημένες διαιτητικές αποφάσεις στα χρονικά του ελληνικού ποδοσφαίρου. Σαν σήμερα, πριν από 30 χρόνια, ο Ολυμπιακός κέρδισε τον...",
+"also": [],
+"id": "9e4276fb94e3"
+},
 {
 "title": "Nova TV: Stoiximan Super League με ΠΑΟΚ – Παναθηναϊκός, Ατρόμητος – Ολυμπιακός, Μάντσεστερ Σίτι – Τσέλσι στα Novasports!",
 "url": "https://www.novasports.gr/sport/podosfairo/event/super-league-1/article/15276351/nova-tv-stoiximan-super-league-me-paok-panathinaikos-atromitos-olympiakos-mantsester-siti-tselsi-sta-novasports/",
@@ -13,6 +25,18 @@
 "snippet": "Η Stoiximan Super League, συνεχίζεται με έναρξη του β’ γύρου και την 14η αγωνιστική και οι φίλοι του ποδοσφαίρου θα απολαύσουν στα κανάλια Novasportsτους…",
 "also": [],
 "id": "59eb032d31a0"
+},
+{
+"title": "Ολυμπιακός: «Έχει πιθανότητες ο Έσε να είναι στους πρώτους έντεκα στη Σλοβενία, υπάρχει ενδιαφέρον για τον Αντρέ Λουίζ» (audio)",
+"url": "https://www.ertsports.gr/era-spor/olympiakos-exei-pithanotites-o-ese-na-einai-stous-protous-enteka-sti-slovenia-yparxei-endiaferon-gia-ton-antre-louiz-audio/",
+"source": "ertsports",
+"source_name": "ERT Sports",
+"official": false,
+"published": "2026-12-08T09:10+00:00",
+"sport": "football",
+"snippet": "Οι \"ερυθρόλευκοι\" έχουν στο μυαλό τους το παιχνίδι με την Τσέλιε (10/12, 19:45, ΕΡΑ ΣΠΟΡ) για την 6η αγωνιστική της League Phase του Europa League, όμως έχουν…",
+"also": [],
+"id": "78e00c5bcbee"
 },
 {
 "title": "Ολυμπιακός: Ανέλαβε την εθνική Ιράν ο Τζουλιάνι (pic)",
@@ -4965,38 +4989,6 @@
 "snippet": "Δεν σταματιέται και… τρομάζει! Η Παρί (9-6 ρεκόρ) δεν είχε πρόβλημα να διευρύνει το νικηφόρο σερί της στις οκτώ επιτυχίες, περνόντας άνετα από την έδρα της…",
 "also": [],
 "id": "ad58041ff3e6"
-},
-{
-"title": "Ολυμπιακός: Αρέσει ο Ζερεμί Πετρίς αλλά τον θέλει και η ΑΕΚ",
-"url": "https://sportime.gr/podosfairo/olimpiakos-aresi-o-zeremi-petris-alla-ton-theli-ke-i-aek?utm_source=rss&utm_medium=feed&utm_campaign=feed_all",
-"source": "sportime",
-"source_name": "Sportime",
-"official": false,
-"published": "2026-12-03T21:15+00:00",
-"sport": "football",
-"snippet": "Ο Ολυμπιακός εξετάζει τον Ζερεμί Πετρίς του Άρη για τον Ιανουάριο, με την ΑΕΚ να ενδιαφέρεται επίσης. Η αξία του Γάλλου μπακ και το συμβόλαιό του.",
-"also": [],
-"id": "12e9ee767322"
-},
-{
-"title": "«Πεντάρα» της Τσέλιε πριν από τον Ολυμπιακό",
-"url": "https://www.novasports.gr/sport/podosfairo/event/uefa-europa-league/article/15267367/pentara-tis-tselie-prin-apo-ton-olympiako/",
-"source": "novasports",
-"source_name": "Novasports",
-"official": false,
-"published": "2026-12-03T20:34+00:00",
-"sport": "football",
-"snippet": "Σε εξαιρετική κατάσταση βρίσκεται η Τσέλιε, μία εβδομάδα πριν από την αναμέτρηση με τον Ολυμπιακό για την 6η αγωνιστική της League Phase του Europa League…",
-"also": [
-{
-"source": "sdna",
-"source_name": "SDNA",
-"url": "https://www.sdna.gr/podosfairo/1493048_pentara-tis-tselie-mia-ebdomada-prin-ton-olympiako",
-"title": "«Πεντάρα» της Τσέλιε μία εβδομάδα πριν τον Ολυμπιακό",
-"published": "2026-12-03T22:35+00:00"
-}
-],
-"id": "836a9b051b02"
 }
 ]
 }
