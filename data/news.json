@@ -1,7 +1,19 @@
 {
-"generated_at": "2026-12-08T18:56:32+00:00",
+"generated_at": "2026-12-08T19:11:34+00:00",
 "count": 400,
 "items": [
+{
+"title": "Διατήρησε το απόλυτο ο Ολυμπιακός απέναντι στη Βουλιαγμένη",
+"url": "https://www.sdna.gr/polo/1494674_diatirise-apolyto-o-olympiakos-apenanti-sti-boyliagmeni",
+"source": "sdna",
+"source_name": "SDNA",
+"official": false,
+"published": "2026-12-08T19:05+00:00",
+"sport": "polo",
+"snippet": "Χωρίς βαθμολογικές απώλειες συνεχίζει τις υποχρεώσεις του στη Waterpolo League ο Ολυμπιακός, ο οποίος επικράτησε με 17-5 του ΝΟ Βουλιαγμένης στον...",
+"also": [],
+"id": "6b9b0c67956e"
+},
 {
 "title": "Με κόσμο στο Περιστέρι κόντρα στον Ατρόμητο ο Ολυμπιακός",
 "url": "http://www.sport-fm.gr/article/5166281",
@@ -266,7 +278,15 @@
 "published": "2026-12-08T15:55+00:00",
 "sport": "general",
 "snippet": "Ενημέρωση της ΠΑΕ Ολυμπιακός για τα εισιτήρια του εντός έδρας αγώνα με τον Παναιτωλικό.",
-"also": [],
+"also": [
+{
+"source": "gazzetta",
+"source_name": "Gazzetta",
+"url": "https://www.gazzetta.gr/football/superleague/2593510/olympiakos-panaitolikos-ta-eisitiria-toy-agona",
+"title": "Ολυμπιακός - Παναιτωλικός: Τα εισιτήρια του αγώνα",
+"published": "2026-12-08T19:10+00:00"
+}
+],
 "id": "234d9a8bec82"
 },
 {
@@ -4962,18 +4982,6 @@
 "snippet": "Ο Ιμράν Λούζα αποκάλυψε πως έπεσε θύμα διάρρηξης τη βραδιά του αγώνα του Παναθηναϊκού με τον Ολυμπιακό, κάτι που σόκαρε όλη του την οικογένεια.",
 "also": [],
 "id": "b212c10b0fd2"
-},
-{
-"title": "Ερυθρόλευκη υπεροχή και Παναθηναϊκός ακουμπώντας στον Λεσόρ",
-"url": "https://www.sdna.gr/stoihima/1493242_erythroleyki-yperohi-kai-panathinaikos-akoympontas-ston-lesor",
-"source": "sdna",
-"source_name": "SDNA",
-"official": false,
-"published": "2026-12-04T12:23+00:00",
-"sport": "general",
-"snippet": "Ανάλυση και προγνωστικά για την αναμέτρηση του Ολυμπιακού απέναντι στη Βιλερμπάν και του Παναθηναϊκού απέναντι στη Μπεσίκτας.",
-"also": [],
-"id": "a225a89df185"
 }
 ]
 }
