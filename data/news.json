@@ -1,7 +1,19 @@
 {
-"generated_at": "2026-12-08T06:34:12+00:00",
+"generated_at": "2026-12-08T06:49:20+00:00",
 "count": 400,
 "items": [
+{
+"title": "Ολυμπιακός: Ψάχνει αριστερό μπακ και έχει δικό του τον δεύτερο σε ασίστ στο Europa League",
+"url": "https://sportime.gr/olimpiakos/olimpiakos-psachni-aristero-bak-ke-echi-diko-tou-ton-deftero-se-asist-sto-europa-league?utm_source=rss&utm_medium=feed&utm_campaign=feed_all",
+"source": "sportime",
+"source_name": "Sportime",
+"official": false,
+"published": "2026-12-08T06:33+00:00",
+"sport": "football",
+"snippet": "Ο Ολυμπιακός αναζητά αριστερό μπακ, ενώ ο δανεικός στον ΟΦΗ Νίκος Αθανασίου βρίσκεται πάνω από όλους τους παίκτες του σε ασίστ στο Europa League.",
+"also": [],
+"id": "7757a1734997"
+},
 {
 "title": "Ολυμπιακός: Μια δύσκολη μελλοντική απόφαση κι ο παράγοντας Γιάρεμτσουκ",
 "url": "https://sportday.gr/podosfairo/367847_olympiakos-mia-dyskoli-mellontiki-apofasi-ki-o-paragontas-giaremtsouk.html",
@@ -4985,18 +4997,6 @@
 "snippet": "Ο Ολυμπιακός «πάλεψε» αλλά ηττήθηκε στην Τουρκία από τη Μέρσιν με 73-62.",
 "also": [],
 "id": "788a590b3bab"
-},
-{
-"title": "Εντυπωσιάζει το νέο ΣΕΦ-Πώς είναι οι μακέτες (vid)",
-"url": "https://www.metrosport.gr/entyposiazei-to-neo-sef-pos-einai-oi-maketes-vid-1335807",
-"source": "metrosport",
-"source_name": "Metrosport",
-"official": false,
-"published": "2026-12-03T19:12+00:00",
-"sport": "basket",
-"snippet": "Στην αποκάλυψη των μακετών του νέου ΣΕΦ που ετοιμάζεται προχώρησε η ΚΑΕ Ολυμπιακός το βράδυ της Πέμπτης (3/12) μέσω δημοσίευσης στα social media της ...",
-"also": [],
-"id": "2e013efff624"
 }
 ]
 }
