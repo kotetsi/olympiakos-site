@@ -1,7 +1,55 @@
 {
-"generated_at": "2026-12-08T19:11:34+00:00",
+"generated_at": "2026-12-08T19:26:46+00:00",
 "count": 400,
 "items": [
+{
+"title": "Ολυμπιακός-Βουλιαγμένη 17-5: Εκρηκτικός και 12 στα 12 στη Waterpolo League",
+"url": "https://www.gazzetta.gr/polo/a1-andron/2593512/olympiakos-boyliagmeni-17-5-ekriktikos-kai-12-sta-12-sti-waterpolo-league",
+"source": "gazzetta",
+"source_name": "Gazzetta",
+"official": false,
+"published": "2026-12-08T19:22+00:00",
+"sport": "polo",
+"snippet": "O Ολυμπιακός δεν βρήκε αντίσταση από τη Βουλιαγμένη, επικρατώντας με 17-5 στον Πειραιά, για τη 12η νίκη του στη Waterpolo League ανδρών.",
+"also": [],
+"id": "4e2b92f404b0"
+},
+{
+"title": "Ολυμπιακός: Χωρίς εκπλήξεις η αποστολή για Τσέλιε",
+"url": "http://www.sport-fm.gr/article/5166286",
+"source": "sport-fm",
+"source_name": "Sport FM",
+"official": false,
+"published": "2026-12-08T19:17+00:00",
+"sport": "football",
+"snippet": "Ο Κώστας Νικολακόπουλος μεταφέρει στο sport-fm.gr τα τελευταία νέα από το Ρέντη",
+"also": [],
+"id": "111bc594a5fd"
+},
+{
+"title": "Η μεγάλη αλλαγή του Νους μετά το deal με τον Ολυμπιακό",
+"url": "https://www.sdna.gr/monimes-stiles/paraskinia/1494676_i-megali-allagi-toy-noys-meta-deal-me-ton-olympiako",
+"source": "sdna",
+"source_name": "SDNA",
+"official": false,
+"published": "2026-12-08T19:15+00:00",
+"sport": "football",
+"snippet": "Μετά τη συμφωνία για τη μεταγραφή του από τον ΟΦΗ στον Ολυμπιακό, ο Τιάγκο Νους αποφάσισε να αλλάξει. Και αυτό μόνο σε καλό μπορεί να βγει στους...",
+"also": [],
+"id": "54dfefb741ce"
+},
+{
+"title": "ΠΑΟΚ: Πότε παίζει με Ολυμπιακό, Παναθηναϊκό και Μπαχτσεσεχίρ – Όλο το πρόγραμμα",
+"url": "https://sportime.gr/basket/paok-pote-pezi-me-olimpiako-panathinaiko-ke-bachtsesechir-olo-to-programma?utm_source=rss&utm_medium=feed&utm_campaign=feed_all",
+"source": "sportime",
+"source_name": "Sportime",
+"official": false,
+"published": "2026-12-08T19:09+00:00",
+"sport": "basket",
+"snippet": "Εξαιρετικά απαιτητικό το πρόγραμμα του ΠΑΟΚ μέχρι το τέλος του 2026, με τις αναμετρήσεις απέναντι σε Ολυμπιακό, Παναθηναϊκό και Μπαχτσεσεχίρ να ξεχωρίζουν.",
+"also": [],
+"id": "9b24876c74a0"
+},
 {
 "title": "Διατήρησε το απόλυτο ο Ολυμπιακός απέναντι στη Βουλιαγμένη",
 "url": "https://www.sdna.gr/polo/1494674_diatirise-apolyto-o-olympiakos-apenanti-sti-boyliagmeni",
@@ -27,7 +75,7 @@
 "id": "3560d799371e"
 },
 {
-"title": "Ολυμπιακός: Κορυφαία ελληνική ομάδα 2026 στα βραβεία του ΠΣΑΤ",
+"title": "Ολυμπιακός: Κορυφαία ελληνική ομάδα 2026 στα βραβεία του ΠΣΑΤ (video)",
 "url": "https://www.eurohoops.net/el/euroleague-el-2/2046531/olimpiakos-korifea-elliniki-omada-2026-sta-vravia-tou-psat/",
 "source": "eurohoops",
 "source_name": "Eurohoops",
@@ -239,7 +287,15 @@
 "published": "2026-12-08T16:13+00:00",
 "sport": "football",
 "snippet": "Για τον αγώνα της 15ης αγωνιστικής της Stoiximan Super League απέναντι στον Παναιτωλικό, που θα διεξαχθεί στο Στάδιο «Γ. Καραϊσκάκης» την Κυριακή 20/12 και ώρα…",
-"also": [],
+"also": [
+{
+"source": "sportday",
+"source_name": "Sportday",
+"url": "https://sportday.gr/podosfairo/367937_olympiakos-i-enimerosi-gia-ta-eisitiria-kontra-ston-panaitoliko.html",
+"title": "Ολυμπιακός: Η ενημέρωση για τα εισιτήρια κόντρα στον Παναιτωλικό",
+"published": "2026-12-08T19:14+00:00"
+}
+],
 "id": "3563665785f6"
 },
 {
@@ -4926,62 +4982,6 @@
 "snippet": "Για τον Ολυμπιακό, τη ζωή στην Τουρκία και την Τουρκ Τέλεκομ μίλησε ο Σακίλ ΜακΚίσικ σε συνέντευξη που παραχώρησε.",
 "also": [],
 "id": "8bff8b0498f3"
-},
-{
-"title": "ΜακΚίσικ: «Ο Ολυμπιακός με ωρίμασε»",
-"url": "https://www.gazzetta.gr/basketball/euroleague/2592191/makkisik-o-olympiakos-me-orimase",
-"source": "gazzetta",
-"source_name": "Gazzetta",
-"official": false,
-"published": "2026-12-04T12:59+00:00",
-"sport": "basket",
-"snippet": "Ο Σακίλ ΜακΚίσικ, μιλώντας σε μέσο της Τουρκίας ανέφερε ότι πριν τον Ολυμπιακό δεν πίστευε πως μπορεί να κατακτήσει τη Euroleague.",
-"also": [],
-"id": "c5e0495e2668"
-},
-{
-"title": "Σοκ για τον Ιμράν Λούζα – Έπεσε θύμα διάρρηξης το βράδυ του ντέρμπι με τον Ολυμπιακό",
-"url": "https://sportday.gr/podosfairo/367497_sok-gia-ton-imran-louza-epese-thyma-diarriksis-to-vrady-tou-ntermpi-me-ton-olympiako.html",
-"source": "sportday",
-"source_name": "Sportday",
-"official": false,
-"published": "2026-12-04T12:45+00:00",
-"sport": "football",
-"snippet": "Ο Ιμράν Λούζα αναφέρθηκε στο σοκαριστικό περιστατικό της διάρρηξης του σπιτιού του, το βράδυ του Ολυμπιακός - Παναθηναϊκός και τόνισε πως είναι καλά ο ίδιος…",
-"also": [
-{
-"source": "ertsports",
-"source_name": "ERT Sports",
-"url": "https://www.ertsports.gr/omades/panathinaikos/o-louza-epese-thyma-diarriksis-to-vrady-tou-ntermpi-kypellou-me-ton-olympiako/",
-"title": "Ο Λούζα έπεσε θύμα διάρρηξης το βράδυ του ντέρμπι Κυπέλλου με τον Ολυμπιακό",
-"published": "2026-12-04T15:08+00:00"
-}
-],
-"id": "c583ef535890"
-},
-{
-"title": "Ολυμπιακός: Ο Κινιόνες και η κενή θέση στους Χιτ",
-"url": "https://sportime.gr/olimpiakos/olympiacos-bc-kiniones-miami-heat?utm_source=rss&utm_medium=feed&utm_campaign=feed_all",
-"source": "sportime",
-"source_name": "Sportime",
-"official": false,
-"published": "2026-12-04T12:26+00:00",
-"sport": "general",
-"snippet": "Ο τραυματισμός του Πέλε Λάρσον και η διαθέσιμη θέση στους Μαϊάμι Χιτ αποκτούν ιδιαίτερη σημασία για τον Ολυμπιακό και την υπόθεση του Λέστερ Κινιόνες.",
-"also": [],
-"id": "2a6a2433d30f"
-},
-{
-"title": "Σοκάρει ο Λούζα: «Έπεσα θύμα διάρρηξης τη νύχτα του αγώνα με Ολυμπιακό-Είμαστε ταραγμένοι»",
-"url": "http://www.sport-fm.gr/article/5165364",
-"source": "sport-fm",
-"source_name": "Sport FM",
-"official": false,
-"published": "2026-12-04T12:24+00:00",
-"sport": "general",
-"snippet": "Ο Ιμράν Λούζα αποκάλυψε πως έπεσε θύμα διάρρηξης τη βραδιά του αγώνα του Παναθηναϊκού με τον Ολυμπιακό, κάτι που σόκαρε όλη του την οικογένεια.",
-"also": [],
-"id": "b212c10b0fd2"
 }
 ]
 }
