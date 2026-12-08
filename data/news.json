@@ -1,7 +1,19 @@
 {
-"generated_at": "2026-12-08T14:08:24+00:00",
+"generated_at": "2026-12-08T14:23:29+00:00",
 "count": 400,
 "items": [
+{
+"title": "Ολυμπιακός: Οι αποφάσεις του Ιμανόλ και το σχέδιο για τη Σλοβενία",
+"url": "https://www.sdna.gr/podosfairo/1494607_olympiakos-oi-apofaseis-toy-imanol-kai-shedio-gia-ti-slobenia",
+"source": "sdna",
+"source_name": "SDNA",
+"official": false,
+"published": "2026-12-08T14:18+00:00",
+"sport": "football",
+"snippet": "Η επιστροφή στο 4-3-3, η διαχείριση του Έσε και οι επιλογές του Ιμανόλ Αλγκουαθίλ ενόψει της κρίσιμης αναμέτρησης με την Τσέλιε.",
+"also": [],
+"id": "ffa7e9914615"
+},
 {
 "title": "Νικολακόπουλος: «Αν θέλει να μπει στην 8άδα, ο Ολυμπιακός πρέπει να ματώσει σε τρία 90λεπτα»",
 "url": "http://www.sport-fm.gr/article/5166209",
@@ -4993,18 +5005,6 @@
 }
 ],
 "id": "2a9fcae1f77e"
-},
-{
-"title": "Οι αθλητικές μεταδόσεις της ημέρας (4/12): Πού θα δούμε το Ελλάδα-Σενεγάλη, το Μπεσίκτας-Παναθηναϊκός και το Ολυμπιακός-Βιλερμπάν",
-"url": "https://www.sdna.gr/monimes-stiles/metadoseis-tv/1493144_oi-athlitikes-metadoseis-tis-imeras-4/12-poy-tha-doyme-ellada",
-"source": "sdna",
-"source_name": "SDNA",
-"official": false,
-"published": "2026-12-04T05:14+00:00",
-"sport": "general",
-"snippet": "Δείτε αναλυτικά το σημερινό πρόγραμμα των αθλητικών μεταδόσεων.",
-"also": [],
-"id": "e9cab6a99bc9"
 }
 ]
 }
