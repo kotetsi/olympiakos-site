@@ -1,7 +1,31 @@
 {
-"generated_at": "2026-12-08T19:57:00+00:00",
+"generated_at": "2026-12-08T20:12:09+00:00",
 "count": 400,
 "items": [
+{
+"title": "Ολυμπιακός: Η κρίσιμη απόφαση για τον Έσε",
+"url": "https://sportday.gr/podosfairo/367946_olympiakos-i-krisimi-apofasi-gia-ton-ese.html",
+"source": "sportday",
+"source_name": "Sportday",
+"official": false,
+"published": "2026-12-08T19:59+00:00",
+"sport": "football",
+"snippet": "To τετ α τετ που είχαν Ιμανόλ και Αργεντινός ενόψει του κρίσιμου εκτός έδρας αγώνα της Πέμπτης απέναντι στην Τσέλιε.",
+"also": [],
+"id": "18100eb9e0f4"
+},
+{
+"title": "Ολυμπιακός: Κάνει τον χειμώνα… καλοκαίρι ο Αντόνιο Κορδόν",
+"url": "https://sportime.gr/podosfairo/olimpiakos-kani-ton-chimona-kalokeri-o-antonio-kordon?utm_source=rss&utm_medium=feed&utm_campaign=feed_all",
+"source": "sportime",
+"source_name": "Sportime",
+"official": false,
+"published": "2026-12-08T19:56+00:00",
+"sport": "football",
+"snippet": "Ο Αντόνιο Κορδόν σχεδιάζει εκτεταμένη μεταγραφική ενίσχυση του Ολυμπιακού τον Ιανουάριο, αναζητώντας μπακ, στόπερ, αμυντικό χαφ και έως δύο εξτρέμ.",
+"also": [],
+"id": "1fccf134ced3"
+},
 {
 "title": "Υπεράνω Όλων: Εφησυχασμός και Ολυμπιακός δεν πάνε μαζί",
 "url": "https://sportday.gr/podosfairo/367940_yperano-olon-efisychasmos-kai-olympiakos-den-pane-mazi.html",
@@ -4958,30 +4982,6 @@
 "snippet": "Ένα ιδιαίτερα δυσάρεστο περιστατικό βίωσε ο Ιμράν Λούζα το βράδυ της Τετάρτης (2/12), όταν άγνωστοι εισέβαλαν στην κατοικία του, την ώρα που ο ...",
 "also": [],
 "id": "090fc12be0e8"
-},
-{
-"title": "Άρης: Πετρίς και πιθανά ανταλλάγματα από τον Ολυμπιακό",
-"url": "https://sportime.gr/aris-fc/aris-fc-petris-olympiacos-antallagmata?utm_source=rss&utm_medium=feed&utm_campaign=feed_all",
-"source": "sportime",
-"source_name": "Sportime",
-"official": false,
-"published": "2026-12-04T14:19+00:00",
-"sport": "football",
-"snippet": "Το ενδιαφέρον του Ολυμπιακού για τον Ζερεμί Πετρίς δίνει στον Θόδωρο Καρυπίδη τη δυνατότητα να εξετάσει μια συμφωνία με χρήματα και ποδοσφαιριστή.",
-"also": [],
-"id": "2a6f6f8abb8e"
-},
-{
-"title": "ΜακΚίσικ: «Έζησα κορυφαίες στιγμές στον Ολυμπιακό»",
-"url": "https://www.novasports.gr/sport/mpasket/event/basket-league/article/15268400/makkisik-ezisa-koryfaies-stigmes-ston-olympiako/",
-"source": "novasports",
-"source_name": "Novasports",
-"official": false,
-"published": "2026-12-04T13:30+00:00",
-"sport": "basket",
-"snippet": "Ο Αμερικανός παίκτης αναφέρθηκε για τη νέα σελίδα στην καριέρα του, μετά τη μεταγραφή του στην Τουρκ Τέλεκομ, αλλά και τη ζωή στην Τουρκία. Αναλυτικά, ο…",
-"also": [],
-"id": "4ec310e532ca"
 }
 ]
 }
