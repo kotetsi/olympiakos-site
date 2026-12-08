@@ -1312,7 +1312,7 @@ def previews():
 {'' if past else '<div id="rm-live" class="live" hidden aria-live="polite"></div><script src="/assets/live.js" defer></script>'}
 <p class="lead">{lead}</p>
 {about}{hist}{form}{vh}{boxes}
-<p><a href="/tv/">Όλες οι μεταδόσεις του Ολυμπιακού →</a> · <a href="/simera/">Ολυμπιακός σήμερα →</a></p>"""
+<p><a href="/tv/">Όλες οι μεταδόσεις του Ολυμπιακού →</a></p>"""
         write_root(f"agones/{key}.html", page(title + (" | Red Madness" if len(title) <= 55 else ""), desc,
                    body, "tv", [("/tv/", "Πού θα το δω"), ("", vs)], f"/agones/{key}.html",
                    og_image=f"/assets/og/{key}.png", ld=[event_ld(m, key, result)]))
@@ -1353,7 +1353,7 @@ def home():
                 f'<b>{esc(m["home"])} – {esc(m["away"])}</b><span class="when">{DAYS_GR[st.weekday()]} {st.day}/{st.month}, {tm}</span><span class="chs">{chs}</span>'
                 f'<span class="shop-go">Ιστορικό, φόρμα και κανάλι →</span></a>')
         rest = "".join(f'<li><a href="/agones/{k2}.html">{esc(m2["home"])} – {esc(m2["away"])}</a> <span class="mut">{DAYS_GR[datetime.fromisoformat(m2["start"]).astimezone(ath).weekday()][:3]} {datetime.fromisoformat(m2["start"]).astimezone(ath):%d/%m %H:%M}{" · " + esc(", ".join(m2["channels"])) if m2["channels"] else ""}</span></li>' for k2, m2 in up[1:5])
-        if rest: hero += f'<ul class="list">{rest}</ul><p><a href="/simera/">Ολυμπιακός σήμερα</a> · <a href="/tv/">Όλες οι μεταδόσεις →</a></p>'
+        if rest: hero += f'<ul class="list">{rest}</ul><p><a href="/tv/">Τι ώρα και σε ποιο κανάλι παίζει ο Ολυμπιακός σήμερα →</a></p>'
     # ειδήσεις
     nl = "".join(f'<li><a href="{esc(n["url"])}" target="_blank" rel="noopener">{esc(n["title"])}</a> <span class="mut">{esc(n["source_name"])}</span></li>' for n in news[:8])
     # βαθμολογία
@@ -1432,7 +1432,7 @@ def simera():
     og = f"/assets/og/{td[0][0]}.png" if td else "/assets/og/default.png"
     write_root("simera/index.html", page("Ολυμπιακός σήμερα: τι ώρα παίζει και σε ποιο κανάλι | Red Madness",
                f"Παίζει σήμερα ο Ολυμπιακός; {dstr}: ώρα και κανάλι για όλους τους αγώνες του Ολυμπιακού σε ποδόσφαιρο, μπάσκετ, βόλεϊ και πόλο.",
-               body, "tv", [("", "Ολυμπιακός σήμερα")], "/simera/", og_image=og, ld=lds))
+               body, "tv", [("", "Ολυμπιακός σήμερα")], "/tv/", og_image=og, ld=lds))  # canonical: το /tv/ είναι η κύρια σελίδα για το «σήμερα»
 
 def write_root(path, html_text):
     full = os.path.join(ROOT, path); os.makedirs(os.path.dirname(full), exist_ok=True)
@@ -1527,18 +1527,40 @@ def tv_static():
                     f'      <div class="chs">{chs(it)}</div></div></div>')
     return upd, nxt, "\n".join(rows)
 
+def tv_today():
+    """Ενότητα «Σήμερα» στην κορυφή του /tv/: όλοι οι σημερινοί αγώνες, και όσοι δεν έχουν ακόμα κανάλι."""
+    from datetime import datetime, timezone
+    ath = ATHENS; today = datetime.now(timezone.utc).astimezone(ath).date()
+    sp = os.path.join(ROOT, "data", "previews.json")
+    store = json.load(open(sp, encoding="utf-8")) if os.path.exists(sp) else {}
+    SPN = {"football": "Ποδόσφαιρο", "basket": "Μπάσκετ", "volley": "Βόλεϊ", "polo": "Πόλο", "handball": "Χάντμπολ"}
+    td = sorted(((k, m, datetime.fromisoformat(m["start"]).astimezone(ath)) for k, m in store.items()), key=lambda t: t[2])
+    td = [t for t in td if t[2].date() == today]
+    dstr = f"{DAYS_GR[today.weekday()]} {today.day} {MONTHS[today.month - 1]}"
+    if not td:
+        return f'<h2>Σήμερα, {dstr}</h2><p>Σήμερα δεν υπάρχει αγώνας του Ολυμπιακού στο πρόγραμμα. Οι επόμενες μεταδόσεις είναι παρακάτω.</p>', []
+    rows = "".join(
+        f'<li><a href="/agones/{k}.html"><b>{esc(m["home"])} – {esc(m["away"])}</b></a> <span class="mut">'
+        f'{"ώρα προς ανακοίνωση" if m.get("no_time") else f"{st:%H:%M}"} · '
+        f'{esc(", ".join(m["channels"])) if m["channels"] else "το κανάλι θα ανακοινωθεί"} · {SPN.get(m["sport"], "")}</span></li>'
+        for k, m, st in td)
+    n = len(td)
+    return (f'<h2>Σήμερα, {dstr}</h2><p>Σήμερα ο Ολυμπιακός έχει {n} {"αγώνα" if n == 1 else "αγώνες"}:</p>'
+            f'<ul class="list">{rows}</ul>'), [event_ld(m, k) for k, m, _ in td]
+
 def tv():
     upd, nxt, lst = tv_static()
+    today, lds = tv_today()
     body = f"""<h1>Τι ώρα και σε ποιο κανάλι παίζει ο Ολυμπιακός <span class="sub" id="upd">{esc(upd)}</span></h1>
 <p class="lead">Όλες οι τηλεοπτικές μεταδόσεις αγώνων του Ολυμπιακού τις επόμενες 7 μέρες, σε ποδόσφαιρο, μπάσκετ, βόλεϊ, πόλο και τα υπόλοιπα τμήματα, με ώρα και κανάλι.</p>
-<p><a href="/simera/"><b>Παίζει σήμερα ο Ολυμπιακός; →</b></a></p>
+{today}
 <div id="next">{nxt}</div>
 <div id="list">{lst}</div>
 <p class="note">Το πρόγραμμα συγκεντρώνεται αυτόματα από τα κανάλια COSMOTE SPORT, Novasports και τα ελεύθερα κανάλια, και ανανεώνεται κάθε 6 ώρες. Αλλαγές της τελευταίας στιγμής μπορεί να μην φαίνονται.</p>
 {shop_box(TEAM["olympiakos"], "tv", "Φόρα τη φανέλα στο ματς", "Οι εμφανίσεις του Ολυμπιακού 2026/27 με όνομα παίκτη, στο Sport Arena.")}{TV_JS}"""
     html_text = page("Τι ώρα & σε ποιο κανάλι παίζει ο Ολυμπιακός σήμερα | Red Madness",
                      "Πού θα δείτε τον Ολυμπιακό σήμερα: ώρα και κανάλι για ποδόσφαιρο, μπάσκετ, βόλεϊ και πόλο. Το τηλεοπτικό πρόγραμμα του ΣΦΠ για τις επόμενες 7 μέρες.",
-                     body, "tv", [], "/tv/")
+                     body, "tv", [], "/tv/", ld=lds)
     os.makedirs(os.path.join(ROOT, "tv"), exist_ok=True)
     open(os.path.join(ROOT, "tv", "index.html"), "w", encoding="utf-8").write(html_text)
 
@@ -1621,7 +1643,7 @@ def main():
           body, "", [("", "Αρχείο")], "/arxeio/"))
     eshop(); videos(); days = san_simera(); stg = stigmes(); apl = all_players(); prev = previews(); tv(); simera(); home(); calendar_ics()
     ist = istoria()
-    urls = ["/", "/simera/", "/tv/", "/videos/", "/eshop/", "/san-simera/"] + ist + prev + stg + apl + [f"/san-simera/{d}.html" for d in days] + PAGES
+    urls = ["/", "/tv/", "/videos/", "/eshop/", "/san-simera/"] + ist + prev + stg + apl + [f"/san-simera/{d}.html" for d in days] + PAGES
     today = date.today().isoformat()
     # lastmod = η μέρα που άλλαξε πραγματικά το περιεχόμενο της σελίδας (όχι σήμερα για όλες),
     # ώστε το Google να ξαναδιαβάζει πρώτα όσες άλλαξαν (π.χ. βγήκε κανάλι ή αποτέλεσμα)
