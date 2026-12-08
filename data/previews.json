@@ -401,5 +401,19 @@
   "sport": "volley",
   "b_team": false,
   "comp": "Α1 Γυναικών Volley League 2026-27"
+ },
+ "2026-12-14-aek-olympiakos": {
+  "title": "ΑΕΚ - Ολυμπιακός",
+  "home": "ΑΕΚ",
+  "away": "Ολυμπιακός",
+  "opp": "ΑΕΚ",
+  "oly_home": false,
+  "start": "2026-12-14T15:00+00:00",
+  "channels": [
+   "ΕΡΤ2"
+  ],
+  "sport": "handball",
+  "b_team": false,
+  "comp": ""
  }
 }
