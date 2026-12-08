@@ -63,7 +63,11 @@ def label(e, langs=("el", "en")):
         if v: return v
     return ""
 
-def fetch_team(qid, extra=()):
+# φύλο (P21): το Wikidata δεν ξεχωρίζει πάντα ανδρικό από γυναικείο τμήμα, οπότε κόβουμε όσους έχουν το αντίθετο φύλο
+SEX = {"Q6581097": "m", "Q6581072": "f", "Q2449503": "m", "Q1052281": "f"}
+TEAM_SEX = {"podosfairo": "m", "mpasket": "m", "volei": "m", "polo": "m", "polo-gynaikwn": "f", "volei-gynaikwn": "f"}
+
+def fetch_team(qid, extra=(), sex=""):
     """Ελαφρύ SPARQL για τη λίστα και τα χρόνια, και μετά το API του Wikidata σε πακέτα των 50 για τα στοιχεία."""
     d = get("https://query.wikidata.org/sparql?format=json&query=" + urllib.parse.quote(Q % qid))
     spells = {}
@@ -83,6 +87,8 @@ def fetch_team(qid, extra=()):
         el, en = label(e, ("el",)), label(e, ("en",))
         name = el or en
         if not name: continue
+        ps = next((SEX[c] for c in claim_ids(e, "P21") if c in SEX), "")
+        if sex and ps and ps != sex: continue          # π.χ. παίκτρια του γυναικείου καταχωρημένη στο ανδρικό τμήμα
         sl = e.get("sitelinks", {})
         elw = (sl.get("elwiki") or {}).get("title", ""); enw = (sl.get("enwiki") or {}).get("title", "")
         wiki = ("https://el.wikipedia.org/wiki/" + urllib.parse.quote(elw.replace(" ", "_"))) if elw else (("https://en.wikipedia.org/wiki/" + urllib.parse.quote(enw.replace(" ", "_"))) if enw else "")
@@ -92,7 +98,7 @@ def fetch_team(qid, extra=()):
             if t: born = t.lstrip("+")[:10]; break
         country = [L[c] for c in (claim_ids(e, "P1532") or claim_ids(e, "P27")) if L.get(c)][:2]
         out.append(dict(qid=pid, name=name, latin=en if en != name else "", wiki=wiki, wiki_lang="el" if elw else ("en" if enw else ""),
-                        born=born, pos=[L[c] for c in claim_ids(e, "P413") if L.get(c)][:2], country=country,
+                        born=born, sex=ps, pos=[L[c] for c in claim_ids(e, "P413") if L.get(c)][:2], country=country,
                         spells=[list(s) for s in sorted(spells[pid], key=lambda s: (s[0] or 0, s[1] or 0))]))
     return out
 
@@ -109,7 +115,9 @@ def archive_qids():
 def main():
     if os.path.exists(OUT) and "--force" not in sys.argv:
         try:
-            if NOW - datetime.fromisoformat(json.load(open(OUT, encoding="utf-8"))["updated"]) < timedelta(days=7):
+            cur = json.load(open(OUT, encoding="utf-8"))
+            has_sex = all("sex" in p for t in cur["teams"].values() for p in t["players"])   # παλιά δεδομένα χωρίς φύλο → νέα λήψη
+            if has_sex and NOW - datetime.fromisoformat(cur["updated"]) < timedelta(days=7):
                 print("παίκτες όλων των εποχών: ενημερώθηκαν την τελευταία εβδομάδα, παράλειψη"); return
         except Exception: pass
     old = json.load(open(OUT, encoding="utf-8")) if os.path.exists(OUT) else {"teams": {}}
@@ -118,7 +126,7 @@ def main():
         try:
             qid = qid or qid_for(titles)
             if not qid: errs.append(f"{key}: δεν βρέθηκε QID"); continue
-            ps = fetch_team(qid, archive_qids() if key == "mpasket" else ())
+            ps = fetch_team(qid, archive_qids() if key == "mpasket" else (), TEAM_SEX.get(key, ""))
             if not ps and old["teams"].get(key): ps = old["teams"][key]["players"]
             teams[key] = dict(label=label, qid=qid, players=ps)
             print(f"  {label} ({qid}): {len(ps)} παίκτες, με βιογραφικό {sum(1 for p in ps if p['wiki'])}")
