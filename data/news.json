@@ -1,18 +1,42 @@
 {
-"generated_at": "2026-12-09T13:06:45+00:00",
+"generated_at": "2026-12-09T13:21:53+00:00",
 "count": 400,
 "items": [
+{
+"title": "Ολυμπιακός και Χάποελ Τελ Αβίβ στη διεκδίκηση του Κρις Τζόουνς σύμφωνα με τους Ισραηλινούς",
+"url": "https://www.ertsports.gr/mpasket/euroleague/olympiakos-kai-xapoel-tel-aviv-sti-diekdikisi-tou-kris-tzoouns-symfona-me-tous-israilinous/",
+"source": "ertsports",
+"source_name": "ERT Sports",
+"official": false,
+"published": "2026-12-09T13:07+00:00",
+"sport": "basket",
+"snippet": "Ανοιχτή παραμένει η υπόθεση του Κρις Τζόουνς, με τον 33χρονο Αμερικανό γκαρντ του Ερυθρού Αστέρα να εξετάζει τις επιλογές που έχει στα χέρια του για τη…",
+"also": [],
+"id": "f9880541d752"
+},
 {
 "title": "Ολυμπιακός: Πως ο Ιμανόλ θέλει να “σβήσει” τον Σέσλαρ",
 "url": "https://www.novasports.gr/sport/podosfairo/event/uefa-europa-league/article/15278335/olympiakos-pos-o-imanol-thelei-na-svisei-ton-seslar/",
 "source": "novasports",
 "source_name": "Novasports",
 "official": false,
-"published": "2026-12-09T12:58+00:00",
+"published": "2026-12-09T13:00+00:00",
 "sport": "football",
 "snippet": "Οι Πειραιώτες δοκιμάζονται στη Σλοβενία απέναντι στην Τσέλιε (10/12, 19:45), στο πλαίσιο της 6ης αγωνιστικής της League Phase του UEFA Europa League, με την…",
 "also": [],
 "id": "f71bf791f6db"
+},
+{
+"title": "«Σε δίλημμα ανάμεσα σε Χάποελ και Ολυμπιακό ο Τζόουνς»",
+"url": "http://www.sport-fm.gr/article/5166444",
+"source": "sport-fm",
+"source_name": "Sport FM",
+"official": false,
+"published": "2026-12-09T13:00+00:00",
+"sport": "general",
+"snippet": "Ο Κρις Τζόουνς φέρεται να βρίσκεται σε σκέψεις αναφορικά με μια πιθανή επιστροφή στη Χάποελ ή ένα νέο κεφάλαιο με τη φανέλα του Ολυμπιακού. Τι γράφουν οι…",
+"also": [],
+"id": "b0e67b887318"
 },
 {
 "title": "Στο μεταγραφικό κάδρο του Ολυμπιακού ο Κρις Τζόουνς, σύμφωνα με ισραηλινό δημοσίευμα",
@@ -4965,30 +4989,6 @@
 "snippet": "Η ιστορία ξεκίνησε στον αγώνα απέναντι στη Χάποελ Τελ Αβίβ, όπου ο μικρός φίλος του Ολυμπιακού βρέθηκε στις εξέδρες κρατώντας ένα πανό αφιερωμένο στον Γάλλο…",
 "also": [],
 "id": "9030dc98e4c7"
-},
-{
-"title": "Βαθμολογία Ευρωλίγκας: Έπιασε Ολυμπιακό και Βαλένθια στην κορυφή ο Παναθηναϊκός - Με ματς λιγότερο οι «ερυθρόλευκοι»",
-"url": "http://www.sport-fm.gr/article/5165419",
-"source": "sport-fm",
-"source_name": "Sport FM",
-"official": false,
-"published": "2026-12-04T19:16+00:00",
-"sport": "basket",
-"snippet": "Δείτε πως διαμορφώθηκε η βαθμολογία της Ευρωλίγκας μετά τη νίκη του Παναθηναϊκού επί της Μπεσίκτας με σκορ 84-72 για τη 15η αγωνιστική της Ευρωλίγκας.",
-"also": [],
-"id": "bb3c07c23018"
-},
-{
-"title": "Βαθμολογία EuroLeague: Οι θέσεις των Παναθηναϊκού και Ολυμπιακού",
-"url": "https://www.novasports.gr/sport/mpasket/event/euroleague/article/15268916/vathmologia-euroleague-oi-theseis-ton-panathinaikou-kai-olympiakou/",
-"source": "novasports",
-"source_name": "Novasports",
-"official": false,
-"published": "2026-12-04T19:15+00:00",
-"sport": "basket",
-"snippet": "Τα αποτελέσματα: Η βαθμολογία: Η επόμενη αγωνιστική:",
-"also": [],
-"id": "5a2c9b08fa0f"
 }
 ]
 }
