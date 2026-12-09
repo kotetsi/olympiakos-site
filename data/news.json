@@ -1,7 +1,31 @@
 {
-"generated_at": "2026-12-09T17:54:49+00:00",
+"generated_at": "2026-12-09T18:09:57+00:00",
 "count": 400,
 "items": [
+{
+"title": "Ολυμπιακός: Τι άλλαξε στην Τσέλιε από τις τρεις «μάχες» με την ΑΕΚ",
+"url": "https://www.sdna.gr/podosfairo/1494993_olympiakos-ti-allaxe-stin-tselie-apo-tis-treis-mahes-me-tin-aek",
+"source": "sdna",
+"source_name": "SDNA",
+"official": false,
+"published": "2026-12-09T17:57+00:00",
+"sport": "football",
+"snippet": "Από τις περυσινές αναμετρήσεις με την Ένωση στο Conference League, στη φετινή ευρωπαϊκή πρόκληση απέναντι στους «ερυθρόλευκους» στο Europa League. Οι...",
+"also": [],
+"id": "064f525fa9f2"
+},
+{
+"title": "Αλγουαθίλ: «Ο Ολυμπιακός πρέπει να σκέφτεται και να παίζει σαν πρωταθλητής»",
+"url": "https://www.ertsports.gr/podosfairo/europa-league/algouathil-o-olympiakos-prepei-na-skeftetai-kai-na-paizei-san-protathlitis/",
+"source": "ertsports",
+"source_name": "ERT Sports",
+"official": false,
+"published": "2026-12-09T17:52+00:00",
+"sport": "football",
+"snippet": "Τη νοοτροπία με την οποία πρέπει να αντιμετωπίζει κάθε παιχνίδι ο Ολυμπιακός ανέδειξε ο Ιμανόλ Αλγουαθίλ, στη συνέντευξη Τύπου πριν από την εκτός έδρας…",
+"also": [],
+"id": "d0654ec3c45b"
+},
 {
 "title": "Σμαϊλοβιτς: «Είναι υπέροχο να είσαι μέλος ενός συλλόγου σαν τον Ολυμπιακό»",
 "url": "https://sportday.gr/podosfairo/368058_smailovits-einai-yperocho-na-eisai-melos-enos-syllogou-san-ton-olympiako.html",
@@ -4997,30 +5021,6 @@
 "snippet": "Ο Νίκος Ζέρβας σχολίασε για τον bwinΣΠΟΡ FM 94,6 από τη SUNEL Arena τη νίκη του Ολυμπιακού επί της Βιλερμπάν, τους πρωταγωνιστές, τον τραυματία Τζόουνς και τις…",
 "also": [],
 "id": "3466c61c35c0"
-},
-{
-"title": "Ολυμπιακός: Τα highlights της νίκης επί της Βιλερμπάν",
-"url": "https://sportday.gr/video/367551_olympiakos-ta-highlights-tis-nikis-epi-tis-vilermpan.html",
-"source": "sportday",
-"source_name": "Sportday",
-"official": false,
-"published": "2026-12-04T21:45+00:00",
-"sport": "basket",
-"snippet": "",
-"also": [],
-"id": "24ed0fd0f9e4"
-},
-{
-"title": "Ολυμπιακός: Βάζει βαθιά το χέρι στην τσέπη για τον Κώστα Τσιμίκα",
-"url": "https://sportime.gr/podosfairo/olimpiakos-vazi-vathia-to-cheri-stin-tsepi-gia-ton-kosta-tsimika?utm_source=rss&utm_medium=feed&utm_campaign=feed_all",
-"source": "sportime",
-"source_name": "Sportime",
-"official": false,
-"published": "2026-12-04T21:39+00:00",
-"sport": "football",
-"snippet": "Ο Ολυμπιακός ετοιμάζει μεγάλη οικονομική κίνηση για τον Κώστα Τσιμίκα, θέλοντας να εξασφαλίσει τη συμφωνία της Λίβερπουλ και να προλάβει τους Ισπανούς.",
-"also": [],
-"id": "403773b93a2a"
 }
 ]
 }
