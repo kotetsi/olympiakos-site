@@ -1,7 +1,31 @@
 {
-"generated_at": "2026-12-09T19:56:02+00:00",
+"generated_at": "2026-12-09T20:11:05+00:00",
 "count": 400,
 "items": [
+{
+"title": "Ολυμπιακός: Εντυπωσιακές φωτογραφίες από την τελευταία προπόνηση στην παγωμένη Σλοβενία",
+"url": "https://sportday.gr/podosfairo/368070_olympiakos-entyposiakes-fotografies-apo-tin-teleftaia-proponisi-stin-pagomeni-slovenia.html",
+"source": "sportday",
+"source_name": "Sportday",
+"official": false,
+"published": "2026-12-09T20:06+00:00",
+"sport": "football",
+"snippet": "Δείτε φωτογραφικά στιγμιότυπα από την τελευταία προπόνηση των Πειραιωτών πριν από το σημαντικό παιχνίδι κόντρα στην Τσέλιε.",
+"also": [],
+"id": "982ea6744ac4"
+},
+{
+"title": "Παναθηναϊκός - Ολυμπιακός: Τα προεόρτια του ντέρμπι της Euroleague με τις καλύτερες στιγμές των ντέρμπι",
+"url": "https://www.gazzetta.gr/basketball/euroleague/2593833/panathinaikos-olympiakos-ta-proeortia-toy-ntermpi-tis-euroleague-me",
+"source": "gazzetta",
+"source_name": "Gazzetta",
+"official": false,
+"published": "2026-12-09T19:59+00:00",
+"sport": "basket",
+"snippet": "Αντίστροφα μετρούν οι «αιώνιοι» για πρώτο μεγάλο ντέρμπι της σεζόν και η Euroleague έδωσε μια πρώτη «γεύση» γυρίζοντας τον χρόνο πίσω.",
+"also": [],
+"id": "f42d7d8afb9a"
+},
 {
 "title": "Ολυμπιακός: Ο Σαντιάγκο Έσε επιστρέφει στο προσκήνιο με την Τσέλιε",
 "url": "https://sportime.gr/podosfairo/olimpiakos-o-santiagko-ese-epistrefi-sto-proskinio-me-tin-tselie?utm_source=rss&utm_medium=feed&utm_campaign=feed_all",
@@ -4997,30 +5021,6 @@
 "snippet": "Ο Αχμέντ Χασάν θυμήθηκε το πέρασμά του στον Ολυμπιακό και όλα όσα έζησε με τους «ερυθρόλευκους», καθώς και την αγάπη που έλαβε από τους οπαδούς των...",
 "also": [],
 "id": "d18c86896507"
-},
-{
-"title": "Παναθηναϊκός - Ολυμπιακός: Πού θα κριθεί το ντέρμπι της κορυφής",
-"url": "https://sportime.gr/basket/panathinaikos-olimpiakos-pou-tha-krithi-to-ntermpi-tis-korifis?utm_source=rss&utm_medium=feed&utm_campaign=feed_all",
-"source": "sportime",
-"source_name": "Sportime",
-"official": false,
-"published": "2026-12-05T08:18+00:00",
-"sport": "basket",
-"snippet": "Παναθηναϊκός και Ολυμπιακός συγκρούονται στο ΟΑΚΑ για τη EuroLeague. Η τακτική των δύο προπονητών, οι κρίσιμες μονομαχίες και η εκτίμηση για τον νικητή.",
-"also": [],
-"id": "ad88a48a7acc"
-},
-{
-"title": "«Εξετάζει τον Ιμπάρα για τη μεσαία γραμμή ο Ολυμπιακός»",
-"url": "https://www.sdna.gr/podosfairo/1493510_exetazei-ton-impara-gia-ti-mesaia-grammi-o-olympiakos",
-"source": "sdna",
-"source_name": "SDNA",
-"official": false,
-"published": "2026-12-05T07:46+00:00",
-"sport": "football",
-"snippet": "Στο στόχαστρο του Ολυμπιακού βρίσκεται ο Φρανκ Ιμπάρα, σύμφωνα με τον Εκρέμ Κονούρ.",
-"also": [],
-"id": "7fa79a2d1c94"
 }
 ]
 }
