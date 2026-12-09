@@ -1,18 +1,62 @@
 {
-"generated_at": "2026-12-09T17:09:20+00:00",
+"generated_at": "2026-12-09T17:24:29+00:00",
 "count": 400,
 "items": [
 {
-"title": "LIVE! Η συνέντευξη τύπου του Ολυμπιακού πριν την Τσέλιε",
-"url": "https://www.novasports.gr/sport/podosfairo/event/uefa-europa-league/article/15278712/live-i-synenteyksi-typou-tou-olympiakou-prin-tin-tselie/",
+"title": "Αλγκουαθίλ: «Ο Ολυμπιακός πρέπει να παίζει σαν πρωταθλητής – Κανένα ρίσκο με Έσε»",
+"url": "https://www.novasports.gr/sport/podosfairo/event/uefa-europa-league/article/15278756/algkouathil-o-olympiakos-prepei-na-paizei-san-protathlitis-kanena-risko-me-ese/",
 "source": "novasports",
 "source_name": "Novasports",
 "official": false,
-"published": "2026-12-09T17:04+00:00",
+"published": "2026-12-09T17:22+00:00",
 "sport": "football",
-"snippet": "Παρακολουθήστε τη συνέντευξη τύπου του Ολυμπιακού εν όψει της αναμέτρησης με την Τσέλιε (10/12, 19:45). Ιμανόλ Αλγκουαθίλ και Ζινεντίν Σμαϊλοβιτς εκπροσωπούν…",
+"snippet": "Ο Ιμανόλ Αλγουαθίλ έθεσε ξεκάθαρα ως στόχο την είσοδο του Ολυμπιακού στην πρώτη οκτάδα του Europa League, αναφέρθηκε στις ομοιότητες των Πειραιωτών με την…",
 "also": [],
-"id": "69881b098d3f"
+"id": "748823e956bf"
+},
+{
+"title": "Σμαϊλοβιτς: «Φανταστικό να είσαι μέλος του Ολυμπιακού»",
+"url": "https://www.gazzetta.gr/football/europa-league/2593789/smailobits-fantastiko-na-eisai-melos-toy-olympiakoy",
+"source": "gazzetta",
+"source_name": "Gazzetta",
+"official": false,
+"published": "2026-12-09T17:18+00:00",
+"sport": "football",
+"snippet": "Οι δηλώσεις για του Ζινεντίν Σμαϊλοβιτς για το ματς του Ολυμπιακού με την Τσέλιε.",
+"also": [],
+"id": "f34a274f7ce7"
+},
+{
+"title": "Σμαΐλοβιτς: «Ο Ολυμπιακός είναι ο μεγαλύτερος σύλλογος στην Ελλάδα»",
+"url": "https://www.novasports.gr/sport/podosfairo/event/uefa-europa-league/article/15278734/smailovits-o-olympiakos-einai-o-megalyteros-syllogos-stin-ellada/",
+"source": "novasports",
+"source_name": "Novasports",
+"official": false,
+"published": "2026-12-09T17:11+00:00",
+"sport": "football",
+"snippet": "Ο Ζινεντίν Σμαΐλοβιτς εξέφρασε την πίστη του στις δυνατότητες του Ολυμπιακού εν όψει της αναμέτρησης με την Τσέλιε, ενώ αναφέρθηκε στις απαιτήσεις του Ιμανόλ…",
+"also": [],
+"id": "c02429e02f4a"
+},
+{
+"title": "Live streaming: Η συνέντευξη Τύπου του Ολυμπιακού στο Τσέλιε",
+"url": "http://www.sport-fm.gr/article/5166466",
+"source": "sport-fm",
+"source_name": "Sport FM",
+"official": false,
+"published": "2026-12-09T17:00+00:00",
+"sport": "general",
+"snippet": "Παρακολουθήστε τις δηλώσεις των Ιμανόλ Αλγουαθίλ και Ζινεντίν Σμαΐλοβιτς ενόψει του Τσέλιε-Ολυμπιακός.",
+"also": [
+{
+"source": "novasports",
+"source_name": "Novasports",
+"url": "https://www.novasports.gr/sport/podosfairo/event/uefa-europa-league/article/15278712/live-i-synenteyksi-typou-tou-olympiakou-prin-tin-tselie/",
+"title": "LIVE! Η συνέντευξη τύπου του Ολυμπιακού πριν την Τσέλιε",
+"published": "2026-12-09T17:04+00:00"
+}
+],
+"id": "7c9c91ceb794"
 },
 {
 "title": "LIVE TV οι Αλγκουαθίλ και Σμαΐλοβιτς για το Τσέλιε - Ολυμπιακός",
@@ -39,7 +83,7 @@
 "id": "4dabbbc9b4f6"
 },
 {
-"title": "Βέρμπιτς: «Μεγαλύτερος σύλλογος ο ΠΑΟ από Ολυμπιακό» - Η σύγκριση με Λεβρεκούζεν από τον προπονητή της Τσέλιε!",
+"title": "Βέρμπιτς: «Μεγαλύτερος σύλλογος ο ΠΑΟ από Ολυμπιακό» - Η σύγκριση με Λεβερκούζεν από τον προπονητή της Τσέλιε!",
 "url": "http://www.sport-fm.gr/article/5166473",
 "source": "sport-fm",
 "source_name": "Sport FM",
@@ -4969,42 +5013,6 @@
 "snippet": "Τα όσα δήλωσε ο μεγάλος πρωταγωνιστής του Ολυμπιακού, Εβάν Φουρνιέ, μετά τη νίκη των ερυθρόλευκων με σκορ 97-81 επί της Βιλερμπάν.",
 "also": [],
 "id": "c5f615de843a"
-},
-{
-"title": "Μπαρτζώκας: «Αυτά τα παιχνίδια είναι που δίνουν τίτλους»",
-"url": "https://www.sdna.gr/mpasket/1493399_mpartzokas-ayta-ta-paihnidia-einai-poy-dinoyn-titloys",
-"source": "sdna",
-"source_name": "SDNA",
-"official": false,
-"published": "2026-12-04T21:17+00:00",
-"sport": "basket",
-"snippet": "Ο Γιώργος Μπαρτζώκας μετά τη νίκη του Ολυμπιακού επί της Βιλερμπάν στάθηκε στην ομαδικότητα και τη συνέπεια των «ερυθρόλευκων», ενώ έκανε ειδική...",
-"also": [],
-"id": "5689b9ff0fe6"
-},
-{
-"title": "Βαθμολογία Ευρωλίγκα: Loading Παναθηναϊκός – Ολυμπιακός στο απόλυτο ντέρμπι κορυφής",
-"url": "https://www.eurohoops.net/el/euroleague-el-2/2044864/vathmologia-evroligka-loading-panathinaikos-olimpiakos-sto-apolito-ntermpi-korifis/",
-"source": "eurohoops",
-"source_name": "Eurohoops",
-"official": false,
-"published": "2026-12-04T21:16+00:00",
-"sport": "basket",
-"snippet": "Αντίστροφη μέτρηση για το πρώτο ντέρμπι \"αιωνίων\" στη χρονιά με έπαθλο την κορυφή της Ευρωλίγκας. The post Βαθμολογία Ευρωλίγκα: Loading Παναθηναϊκός …",
-"also": [],
-"id": "6b8c29d4983b"
-},
-{
-"title": "Επαφές για μεταγραφή του Ολυμπιακού από Αργεντινή, Βραζιλία - Έτοιμη λίστα με 3 ονόματα",
-"url": "https://www.sdna.gr/podosfairo/1493398_epafes-gia-metagrafi-toy-olympiakoy-apo-argentini-brazilia-etoimi-lista-me-3",
-"source": "sdna",
-"source_name": "SDNA",
-"official": false,
-"published": "2026-12-04T21:15+00:00",
-"sport": "football",
-"snippet": "Η αγορά της Λατινικής Αμερικής σε πρώτο πλάνο για τον Ολυμπιακό αναφορικά με το χειμερινό μεταγραφικό παζάρι. Ποιες οι θέσεις παικτών που έχει βάλει...",
-"also": [],
-"id": "effaddd64d5a"
 }
 ]
 }
