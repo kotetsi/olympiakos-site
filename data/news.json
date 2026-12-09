@@ -1,7 +1,91 @@
 {
-"generated_at": "2026-12-09T17:24:29+00:00",
+"generated_at": "2026-12-09T17:39:38+00:00",
 "count": 400,
 "items": [
+{
+"title": "Σμαϊλοβιτς: «Είναι υπέροχο να είσαι μέλος ενός συλλόγου σαν τον Ολυμπιακό»",
+"url": "https://sportday.gr/podosfairo/368058_smailovits-einai-yperocho-na-eisai-melos-enos-syllogou-san-ton-olympiako.html",
+"source": "sportday",
+"source_name": "Sportday",
+"official": false,
+"published": "2026-12-09T17:38+00:00",
+"sport": "football",
+"snippet": "Τι ανέφερε ο στόπερ του Ολυμπιακού στη συνέντευξη Τύπου",
+"also": [],
+"id": "afe68d10f992"
+},
+{
+"title": "Τσέλιε - Ολυμπιακός: Η κατάσταση του γηπέδου, τα λιγοστά χιόνια και που θα κάτσουν οι φίλοι των Πειραιωτών",
+"url": "https://www.gazzetta.gr/football/europa-league/2593793/tselie-olympiakos-i-katastasi-toy-gipedoy-ta-ligosta-hionia-kai-poy",
+"source": "gazzetta",
+"source_name": "Gazzetta",
+"official": false,
+"published": "2026-12-09T17:35+00:00",
+"sport": "football",
+"snippet": "Δείτε τα πλάνα του Gazzetta από το γήπεδο της Τσέλιε αλλά και το πού θα καθήσουν οι φιλοι του Ολυμπιακού. ΤΣΕΛΙΕ - ΑΠΟΣΤΟΛΗ: Δημήτρης Τομαράς.",
+"also": [],
+"id": "3483f36b329d"
+},
+{
+"title": "Η συνέντευξη Τύπου πριν τον αγώνα Ολυμπιακός – NK Celje",
+"url": "https://www.olympiacos.org/2026/12/09/i-synenteyksi-typou-prin-ton-agona-olympiakos-nk-celje/",
+"source": "olympiacos-org",
+"source_name": "Olympiacos.org",
+"official": true,
+"published": "2026-12-09T17:34+00:00",
+"sport": "football",
+"snippet": "Ο προπονητής του Ολυμπιακού, Ιμανόλ Αλγουαθίλ, και ο ποδοσφαιριστής της ομάδας, Ζινεντίν Σμαΐλοβιτς, μίλησαν στη συνέντευξη Τύπου ενόψει του αγώνα με την NK…",
+"also": [],
+"id": "0f43ab9d7541"
+},
+{
+"title": "Τσέλιε - Ολυμπιακός: Τα μέτρα της αστυνομίας και το κλείσιμο δρόμων",
+"url": "https://www.gazzetta.gr/football/europa-league/2593560/tselie-olympiakos-ta-metra-tis-astynomias-kai-kleisimo-dromon",
+"source": "gazzetta",
+"source_name": "Gazzetta",
+"official": false,
+"published": "2026-12-09T17:34+00:00",
+"sport": "football",
+"snippet": "Έφιππη αστυνομία, σκύλοι και ενισχυμένα μέτρα έχουν προβλεφθεί από τη μεριά των σλοβενικών Αρχών για το Τσέλιε - Ολυμπιακός. ΤΣΕΛΙΕ - ΑΠΟΣΤΟΛΗ: Δημήτρης…",
+"also": [],
+"id": "80bdd3986cf1"
+},
+{
+"title": "Σμαΐλοβιτς: «Δυνατή ομάδα στην Ευρώπη ο Ολυμπιακός, είναι υπέροχο να είσαι μέλος ενός τέτοιου συλλόγου»",
+"url": "http://www.sport-fm.gr/article/5166477",
+"source": "sport-fm",
+"source_name": "Sport FM",
+"official": false,
+"published": "2026-12-09T17:32+00:00",
+"sport": "general",
+"snippet": "Οι δηλώσεις του Ζινεντίν Σμαΐλοβιτς στη συνέντευξη Τύπου ενόψει του αγώνα του Ολυμπιακού με την Τσέλιε στη Σλοβενία (10/12, 19:45).",
+"also": [],
+"id": "995dc6cf3121"
+},
+{
+"title": "Ολυμπιακός: Οι ατάκες του Ιμανόλ για Τσέλιε, Έσε και τριάδα στην άμυνα",
+"url": "https://sportday.gr/podosfairo/368056_olympiakos-oi-atakes-tou-imanol-gia-tselie-ese-kai-triada-stin-amyna.html",
+"source": "sportday",
+"source_name": "Sportday",
+"official": false,
+"published": "2026-12-09T17:32+00:00",
+"sport": "football",
+"snippet": "Τι ανέφερε ο Βάσκος τεχνικός του Ολυμπιακού στη συνέντευξη Τύπου για το σημαντικό εκτός έδρας ματς της Πέμπτης.",
+"also": [],
+"id": "3f880d367863"
+},
+{
+"title": "Αλγκουαθίλ: «Ο Ολυμπιακός πρέπει να παίζει και να νικάει ως πρωταθλητής»",
+"url": "https://www.gazzetta.gr/football/europa-league/2593792/algkoyathil-o-olympiakos-prepei-na-paizei-kai-na-nikaei-os",
+"source": "gazzetta",
+"source_name": "Gazzetta",
+"official": false,
+"published": "2026-12-09T17:26+00:00",
+"sport": "football",
+"snippet": "Ο Ιμανόλ Αλγκουαθίλ έστειλε το μήνυμα για τη νίκη επί της Τσέλιε κι αναφέρθηκε στην ετοιμότητα του Έσε. Αποστολή στη Σλοβενία Δημήτρης Τομαράς.",
+"also": [],
+"id": "f755731a5a0d"
+},
 {
 "title": "Αλγκουαθίλ: «Ο Ολυμπιακός πρέπει να παίζει σαν πρωταθλητής – Κανένα ρίσκο με Έσε»",
 "url": "https://www.novasports.gr/sport/podosfairo/event/uefa-europa-league/article/15278756/algkouathil-o-olympiakos-prepei-na-paizei-san-protathlitis-kanena-risko-me-ese/",
@@ -4921,98 +5005,6 @@
 "snippet": "Ο Ολυμπιακός ετοιμάζει μεγάλη οικονομική κίνηση για τον Κώστα Τσιμίκα, θέλοντας να εξασφαλίσει τη συμφωνία της Λίβερπουλ και να προλάβει τους Ισπανούς.",
 "also": [],
 "id": "403773b93a2a"
-},
-{
-"title": "EuroLeague: Ελληνική κυριαρχία με Ολυμπιακό και Παναθηναϊκό",
-"url": "https://sportime.gr/basket/euroleague-elliniki-kiriarchia-me-olimpiako-ke-panathinaiko?utm_source=rss&utm_medium=feed&utm_campaign=feed_all",
-"source": "sportime",
-"source_name": "Sportime",
-"official": false,
-"published": "2026-12-04T21:33+00:00",
-"sport": "basket",
-"snippet": "Ολυμπιακός και Παναθηναϊκός κυριαρχούν στη EuroLeague, καταλαμβάνοντας τις δύο πρώτες θέσεις της βαθμολογίας μετά την ολοκλήρωση της 15ης αγωνιστικής.",
-"also": [],
-"id": "94a02ea61d50"
-},
-{
-"title": "Χολ για πρωτοπόρο Ολυμπιακό: “Παίζουμε ο ένας για τον άλλο”",
-"url": "https://www.eurohoops.net/el/euroleague-el-2/2044952/chol-gia-olimpiako-pezoume-o-enas-gia-ton-allo/",
-"source": "eurohoops",
-"source_name": "Eurohoops",
-"official": false,
-"published": "2026-12-04T21:29+00:00",
-"sport": "basket",
-"snippet": "Ο Ντόντα Χολ έκανε εξαιρετικό ματς και βοήθησε πολύ στο να κερδίσει εύκολα ο Ολυμπιακός τη Βιλερμπάν στη \"SUNEL Arena\", ενώ στάθηκε στο ομαδικό πνεύμα των…",
-"also": [],
-"id": "474dfd01a134"
-},
-{
-"title": "Το πανόραμα της Euroleague μετά τις νίκες Παναθηναϊκού και Ολυμπιακού",
-"url": "https://www.sdna.gr/mpasket/1493401_panorama-tis-euroleague-meta-tis-nikes-panathinaikoy-kai-olympiakoy",
-"source": "sdna",
-"source_name": "SDNA",
-"official": false,
-"published": "2026-12-04T21:28+00:00",
-"sport": "basket",
-"snippet": "Ολοκληρώθηκε η 15η αγωνιστική της Euroleague με τον Παναθηναϊκό και τον Ολυμπιακό να παίρνουν νικηφόρα αποτελέσματα.",
-"also": [
-{
-"source": "sport-fm",
-"source_name": "Sport FM",
-"url": "http://www.sport-fm.gr/article/5165470",
-"title": "Τα σχόλια στον bwinΣΠΟΡ FM 94,6 για τις νίκες Ολυμπιακού και Παναθηναϊκού στη Euroleague",
-"published": "2026-12-04T22:15+00:00"
-}
-],
-"id": "8036ecb16de1"
-},
-{
-"title": "Κριτική Ολυμπιακού: Πλουραλισμός, ομαδικότητα και MVP Φουρνιέ",
-"url": "https://www.sdna.gr/mpasket/1493403_kritiki-olympiakoy-ployralismos-omadikotita-kai-mvp-foyrnie",
-"source": "sdna",
-"source_name": "SDNA",
-"official": false,
-"published": "2026-12-04T21:24+00:00",
-"sport": "basket",
-"snippet": "Ο Ολυμπιακός κέρδισε εύκολα τη Βιλερμπάν με 97-81, μοιράζοντας 27 ασίστ και έχοντας πλουραλισμό στο παιχνίδι του. Κορυφαίος όλων ο Εβάν Φουρνιέ.",
-"also": [],
-"id": "f89e4ce59d45"
-},
-{
-"title": "Φουρνιέ: «Συνεχίζουμε να βελτιωνόμαστε, δεν υποτιμάμε κανέναν αντίπαλο»",
-"url": "https://www.novasports.gr/sport/mpasket/event/euroleague/article/15269824/fournie-synexizoume-na-veltionomaste-den-ypotimame-kanenan-antipalo/",
-"source": "novasports",
-"source_name": "Novasports",
-"official": false,
-"published": "2026-12-04T21:24+00:00",
-"sport": "basket",
-"snippet": "Ο Έβαν Φουρνιέ ήταν ο κορυφαίος παίκτης του Ολυμπιακού στην εύκολη νίκη των “ερυθρολεύκων” κόντρα στην Βιλερμπάν για την 15η αγωνιστική της Euroleague και ήταν…",
-"also": [],
-"id": "7dc3c7e38c65"
-},
-{
-"title": "Χολ: «Σε κάθε ματς παίζουμε ο ένας για τον άλλον»",
-"url": "https://www.sdna.gr/mpasket/1493400_hol-se-kathe-mats-paizoyme-o-enas-gia-ton-allon",
-"source": "sdna",
-"source_name": "SDNA",
-"official": false,
-"published": "2026-12-04T21:21+00:00",
-"sport": "basket",
-"snippet": "Ο Ντόντα Χολ, μετά τη νίκη του Ολυμπιακού ενάντια στην Βιλερμπάν, στάθηκε στην… αυτοθυσία και τον αλτρουισμό των «ερυθρολεύκων».",
-"also": [],
-"id": "825d03b3459e"
-},
-{
-"title": "Φουρνιέ: «Βελτιωνόμαστε σε κάθε παιχνίδι - Είμαι ο ήρωας των παιδιών μου»",
-"url": "http://www.sport-fm.gr/article/5165454",
-"source": "sport-fm",
-"source_name": "Sport FM",
-"official": false,
-"published": "2026-12-04T21:19+00:00",
-"sport": "general",
-"snippet": "Τα όσα δήλωσε ο μεγάλος πρωταγωνιστής του Ολυμπιακού, Εβάν Φουρνιέ, μετά τη νίκη των ερυθρόλευκων με σκορ 97-81 επί της Βιλερμπάν.",
-"also": [],
-"id": "c5f615de843a"
 }
 ]
 }
