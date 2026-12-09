@@ -1,7 +1,19 @@
 {
-"generated_at": "2026-12-09T15:08:09+00:00",
+"generated_at": "2026-12-09T15:23:14+00:00",
 "count": 400,
 "items": [
+{
+"title": "Ολυμπιακός Μεταγραφές: Τι ισχύει με τον Κρις Τζόουνς – Ποια είναι η καθοριστική ημερομηνία",
+"url": "https://sportday.gr/basket/368050_olympiakos-metagrafes-ti-ischyei-me-ton-kris-tzoouns-poia-einai-i-kathoristiki-imerominia.html",
+"source": "sportday",
+"source_name": "Sportday",
+"official": false,
+"published": "2026-12-09T15:15+00:00",
+"sport": "basket",
+"snippet": "Ο Κρις Τζόουνς του Ερυθρού Αστέρα βρίσκεται στο «κάδρο» του Ολυμπιακού για την ενίσχυσή του.",
+"also": [],
+"id": "d1677c0b602c"
+},
 {
 "title": "ΠΑΟΚ: Η κατάσταση του Φόστερ ενόψει Ολυμπιακού",
 "url": "https://www.gazzetta.gr/basketball/basket-league/2593751/paok-i-katastasi-toy-foster-enopsei-olympiakoy",
@@ -4985,18 +4997,6 @@
 "snippet": "Δείτε πώς διαμορφώθηκε η βαθμολογία της Euroleague μετά την ολοκλήρωση της 15ης αγωνιστικής με νίκες Παναθηναϊκού και Ολυμπιακού.",
 "also": [],
 "id": "6bddc0ad2365"
-},
-{
-"title": "Ολυμπιακός - Βιλερμπάν 97-81: Παράσταση νίκης με ανησυχία για τον Ταϊρίκ Τζόουνς",
-"url": "https://sportime.gr/basket/olimpiakos-vilermpan-97-81-parastasi-nikis-me-anisichia-gia-ton-tairik-tzoouns?utm_source=rss&utm_medium=feed&utm_campaign=feed_all",
-"source": "sportime",
-"source_name": "Sportime",
-"official": false,
-"published": "2026-12-04T21:05+00:00",
-"sport": "basket",
-"snippet": "Ο Ολυμπιακός κυριάρχησε απέναντι στη Βιλερμπάν με 35 πόντους στην τρίτη περίοδο, όμως ο τραυματισμός του Ταϊρίκ Τζόουνς προκάλεσε ανησυχία.",
-"also": [],
-"id": "ac68eff72d88"
 }
 ]
 }
