@@ -1,7 +1,31 @@
 {
-"generated_at": "2026-12-09T07:18:19+00:00",
+"generated_at": "2026-12-09T07:33:29+00:00",
 "count": 400,
 "items": [
+{
+"title": "Ολυμπιακός: Νίκη στο Τσέλιε για να αγκαλιάσει την οκτάδα – Τα πλάνα του Αλγουαθίλ (audio)",
+"url": "https://www.ertsports.gr/xwris-katigoria/olympiakos-niki-sto-tselie-gia-na-agkaliasei-tin-oktada-ta-plana-tou-algouathil-audio/",
+"source": "ertsports",
+"source_name": "ERT Sports",
+"official": false,
+"published": "2026-12-09T07:32+00:00",
+"sport": "football",
+"snippet": "Ο Μπάμπης Παπαζόγλου, μέσα από το ρεπορτάζ του στην ΕΡΑ ΣΠΟΡ, αναλύει τη σημασία της αναμέτρησης του Ολυμπιακού με την Τσέλιε, τις πιθανότητες απευθείας…",
+"also": [],
+"id": "8f30477ccc4f"
+},
+{
+"title": "Ολυμπιακός: Αναχωρεί για Σλοβενία ενόψει Τσέλιε – Τα πλάνα του Αλγκουαθίλ για την ενδεκάδα",
+"url": "https://www.novasports.gr/sport/podosfairo/event/uefa-europa-league/article/15278108/olympiakos-anaxorei-gia-slovenia-enopsei-tselie-ta-plana-tou-algkouathil-gia-tin-endekada/",
+"source": "novasports",
+"source_name": "Novasports",
+"official": false,
+"published": "2026-12-09T07:25+00:00",
+"sport": "football",
+"snippet": "Όπως συνηθίζει πριν από τα εκτός έδρας ευρωπαϊκά παιχνίδια, ο Ιμανόλ Αλγκουαθίλ θα ανακοινώσει την αποστολή ανήμερα της αναχώρησης, αφήνοντας εκτός τους…",
+"also": [],
+"id": "ee77e927247f"
+},
 {
 "title": "Ολυμπιακός: Η πρώτη και μοναδική φορά που έπαιξε στη Σλοβενία ήταν πριν από 31 χρόνια",
 "url": "https://www.gazzetta.gr/football/europa-league/2593315/olympiakos-i-proti-kai-monadiki-fora-poy-epaixe-sti-slobenia-itan",
@@ -4942,30 +4966,6 @@
 "snippet": "Η ΑΕΚ θα κληθεί να δώσει πέντε σημαντικά παιχνίδια μέχρι το τέλος του 2026 για τις υποχρεώσεις της σε Super League και Champions League.",
 "also": [],
 "id": "0f76cd215057"
-},
-{
-"title": "Ισόπαλο το ντέρμπι Ολυμπιακού - ΑΕΚ",
-"url": "https://www.sdna.gr/podosfairo/1493310_isopalo-ntermpi-olympiakoy-aek",
-"source": "sdna",
-"source_name": "SDNA",
-"official": false,
-"published": "2026-12-04T15:34+00:00",
-"sport": "football",
-"snippet": "Δεν ανέδειξε νικητή το ντέρμπι των «μικρών», με Ολυμπιακό και ΑΕΚ να μένουν στο 1-1 σε αναμέτρηση που διεξήχθη στο πλαίσιο της 13ης αγωνιστικής του...",
-"also": [],
-"id": "bc230c776360"
-},
-{
-"title": "Ολυμπιακός: Το καμπανάκι του Γιώργου Μπαρτζώκα",
-"url": "https://sportime.gr/basket/olimpiakos-to-kampanaki-tou-giorgou-bartzoka?utm_source=rss&utm_medium=feed&utm_campaign=feed_all",
-"source": "sportime",
-"source_name": "Sportime",
-"official": false,
-"published": "2026-12-04T15:13+00:00",
-"sport": "basket",
-"snippet": "Ο Γιώργος Μπαρτζώκας προειδοποιεί τον Ολυμπιακό για τους κινδύνους απέναντι στη Βιλερμπάν και ο Σάσα Βεζένκοφ στέλνει το δικό του μήνυμα πριν από τον αγώνα.",
-"also": [],
-"id": "72eb7575abad"
 }
 ]
 }
