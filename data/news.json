@@ -1,7 +1,43 @@
 {
-"generated_at": "2026-12-09T07:33:29+00:00",
+"generated_at": "2026-12-09T07:48:45+00:00",
 "count": 400,
 "items": [
+{
+"title": "Ολυμπιακός: Με Έσε η αποστολή για Σλοβενία",
+"url": "https://www.novasports.gr/sport/podosfairo/event/uefa-europa-league/article/15278119/olympiakos-me-ese-i-apostoli-gia-slovenia/",
+"source": "novasports",
+"source_name": "Novasports",
+"official": false,
+"published": "2026-12-09T07:47+00:00",
+"sport": "football",
+"snippet": "Οι «ερυθρόλευκοι» αναχωρούν για τη Σλοβενία, όπου την Πέμπτη θα αντιμετωπίσουν την Τσέλιε για την 6η αγωνιστική της League Phase του Europa League και στην…",
+"also": [],
+"id": "de9a01f39eeb"
+},
+{
+"title": "Με Έσε ο Ολυμπιακός στο Τσέλιε",
+"url": "https://www.ertsports.gr/omades/olympiakos/me-ese-o-olympiakos-sto-tselie/",
+"source": "ertsports",
+"source_name": "ERT Sports",
+"official": false,
+"published": "2026-12-09T07:44+00:00",
+"sport": "football",
+"snippet": "Ο Ιμανόλ Αλγουαθίλ ανακοίνωσε την αποστολή με τους ποδοσφαιριστές που θα ταξιδέψουν στη Σλοβενία για το ματς με την Τσέλιε με τον Ισπανό τεχνικό να…",
+"also": [],
+"id": "6ccbfaeb194e"
+},
+{
+"title": "Ολυμπιακός: Με Έσε η αποστολή κόντρα στην Τσέλιε",
+"url": "https://www.gazzetta.gr/football/europa-league/2593634/olympiakos-me-ese-i-apostoli-kontra-stin-tselie",
+"source": "gazzetta",
+"source_name": "Gazzetta",
+"official": false,
+"published": "2026-12-09T07:36+00:00",
+"sport": "football",
+"snippet": "Ο Ολυμπιακός έκανε γνωστή την αποστολή για το παιχνίδι με την Τσέλιε λίγη ώρα πριν την αναχώρηση της ομάδας για τη Σλοβενία.",
+"also": [],
+"id": "7c9ea26a5511"
+},
 {
 "title": "Ολυμπιακός: Νίκη στο Τσέλιε για να αγκαλιάσει την οκτάδα – Τα πλάνα του Αλγουαθίλ (audio)",
 "url": "https://www.ertsports.gr/xwris-katigoria/olympiakos-niki-sto-tselie-gia-na-agkaliasei-tin-oktada-ta-plana-tou-algouathil-audio/",
@@ -4930,42 +4966,6 @@
 "snippet": "Ο Ολυμπιακός μετράει αντίστροφα για να μπει στο νέο ΣΕΦ και τα σχέδια του γηπέδου, εντυπωσιάζουν και με το παραπάνω.",
 "also": [],
 "id": "bce931587068"
-},
-{
-"title": "Ολυμπιακός: «Θα φύγει ένας εκ των Μπρούνο, Τικνιζιάν» – Τα σενάρια!",
-"url": "https://www.novasports.gr/sport/podosfairo/event/super-league-1/article/15268769/olympiakos-tha-fygei-enas-ek-ton-mprouno-tiknizian-ta-senaria/",
-"source": "novasports",
-"source_name": "Novasports",
-"official": false,
-"published": "2026-12-04T15:49+00:00",
-"sport": "football",
-"snippet": "Ανοιχτό είναι το ενδεχόμενο αποχώρησης του Μπρούνο Ονιεμαέτσι από τον Ολυμπιακό τον Ιανουάριο, σύμφωνα με όσα αναφέρει το «Transferfeed». Όπως τονίζεται, ο…",
-"also": [],
-"id": "b145b252bb1f"
-},
-{
-"title": "Ολυμπιακός: Νέος ρόλος για τον Φουστέρ στη δεύτερη ομάδα",
-"url": "https://www.sdna.gr/podosfairo/1493311_olympiakos-neos-rolos-gia-ton-foyster-sti-deyteri-omada",
-"source": "sdna",
-"source_name": "SDNA",
-"official": false,
-"published": "2026-12-04T15:42+00:00",
-"sport": "football",
-"snippet": "Ο Νταβίντ Φουστέρ αναλαμβάνει αυξημένες αρμοδιότητες στον Ολυμπιακό Β’, με τον Άλεξ Παγιάρες να πραγματοποιεί την πρώτη του προπόνηση στον Ρέντη.",
-"also": [],
-"id": "78a44f38310a"
-},
-{
-"title": "ΑΕΚ: Πώς διαμορφώνεται το πρόγραμμα της μετά τον ορισμό του ματς με τον Ολυμπιακό",
-"url": "https://www.gazzetta.gr/football/superleague/2592236/aek-kleinei-2026-me-5-mats-mesa-se-15-meres",
-"source": "gazzetta",
-"source_name": "Gazzetta",
-"official": false,
-"published": "2026-12-04T15:40+00:00",
-"sport": "football",
-"snippet": "Η ΑΕΚ θα κληθεί να δώσει πέντε σημαντικά παιχνίδια μέχρι το τέλος του 2026 για τις υποχρεώσεις της σε Super League και Champions League.",
-"also": [],
-"id": "0f76cd215057"
 }
 ]
 }
