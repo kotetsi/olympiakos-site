@@ -1,0 +1,48 @@
+{
+ "_readme": "Σημειώσεις ανά αγώνα για τις σελίδες /agones/<κλειδί>.html. Κλειδί = όνομα αρχείου χωρίς .html (όπως στο data/previews.json). Πεδία: stakes (τι παίζεται, 1-3 προτάσεις με δικά μας λόγια), absences (λίστα), status ('postponed' για αναβολή), result {home, away (σκορ γηπεδούχου/φιλοξενούμενου), scorers, summary}, updated (ΕΕΕΕ-ΜΜ-ΗΗ), sources [{name, url}]. Ποτέ αντιγραφή κειμένου από τις πηγές.",
+ "matches": {
+  "2026-12-10-tselie-olympiakos": {
+   "stakes": "Ο Ολυμπιακός πάει στη Σλοβενία 9ος στη βαθμολογία του Europa League με 10 βαθμούς σε 5 αγώνες. Οι 8 πρώτοι περνούν απευθείας στους «16», οπότε μια νίκη τον φέρνει πολύ κοντά στην οκτάδα. Η Τσέλιε, πρωταθλήτρια Σλοβενίας, κάνει φέτος πρεμιέρα στη League Phase και έρχεται με 13 σερί αγώνες χωρίς ήττα σε όλες τις διοργανώσεις.",
+   "absences": [
+    "Ο Σαντιάγο Έσε επέστρεψε στην αποστολή μετά τον τραυματισμό του στο ντέρμπι με τον ΠΑΟΚ και είναι διαθέσιμος.",
+    "Ο Ιμανόλ Αλγουαθίλ πήρε 21 ποδοσφαιριστές στη Σλοβενία· εκτός έμειναν όσοι ήταν ήδη τραυματίες."
+   ],
+   "updated": "2026-12-09",
+   "sources": [
+    {"name": "Mpaladofatses", "url": "https://mpaladofatses.gr/%CE%BF%CE%BB%CF%85%CE%BC%CF%80%CE%B9%CE%B1%CE%BA%CF%8C%CF%82-%CE%B1%CE%BD%CE%B1%CE%BA%CE%BF%CE%B9%CE%BD%CF%8E%CE%B8%CE%B7%CE%BA%CE%B5-%CE%B7-%CE%B1%CF%80%CE%BF%CF%83%CF%84%CE%BF%CE%BB%CE%AE-%CE%BC/"},
+    {"name": "Documento", "url": "https://www.documentonews.gr/article/algkouathil-gia-to-tselie-olybiakos-me-nootropia-protathliti-gia-to-triponto/"},
+    {"name": "MAG24", "url": "https://www.mag24.gr/i-apostoli-tou-olympiakou-gia-to-paichnidi-me-tin-tselie/"}
+   ]
+  },
+  "2026-12-11-panathinaikos-olympiakos": {
+   "stakes": "Το πρώτο ντέρμπι των «αιωνίων» στη φετινή EuroLeague. Ο Ολυμπιακός, κάτοχος του τίτλου, μετράει 12 νίκες και 3 ήττες σε 15 αγωνιστικές και έρχεται από 5 σερί νίκες. Με νίκη στο ΟΑΚΑ θα φτάσει τις 6 διαδοχικές.",
+   "absences": [
+    "Ολυμπιακός: αμφίβολος ο Τάιρικ Τζόουνς, που βγήκε στο τρίτο δεκάλεπτο του αγώνα με τη Βιλερμπάν με ενόχληση στον τένοντα του αριστερού γονάτου."
+   ],
+   "updated": "2026-12-09",
+   "sources": [
+    {"name": "Eurohoops", "url": "https://www.eurohoops.net/en/euroleague/2044750/euroleague-roundup-panathinaikos-records-third-straight-win/"},
+    {"name": "basketballstats.eu", "url": "https://basketballstats.eu"}
+   ]
+  },
+  "2026-12-05-olympiakos-aek": {
+   "status": "postponed",
+   "updated": "2026-12-09",
+   "sources": [
+    {"name": "ERT Sports", "url": "https://www.ertsports.gr/podosfairo/europa-league/olympiakos-me-to-vlemma-stin-tselie-ta-plana-tou-algouathil-kai-oi-epistrofes-audio/amp/"}
+   ]
+  },
+  "2026-11-26-olympiakos-milan": {
+   "result": {
+    "home": 2, "away": 4,
+    "scorers": "Ολυμπιακός: Μενιάν (αυτογκόλ) 31', Ζότα Σίλβα 49' · Μίλαν: Χάτσινσον 56', Σισέ 63', Πούλισιτς 71', Μορέιρα 90+5'",
+    "summary": "Ο Ολυμπιακός προηγήθηκε 2-0 λίγο μετά την ανάπαυλα, όμως η Μίλαν γύρισε το ματς στο δεύτερο ημίχρονο με τέσσερα γκολ. Ήταν η πρώτη ήττα του Ολυμπιακού στο φετινό Europa League."
+   },
+   "updated": "2026-12-09",
+   "sources": [
+    {"name": "Sky Sports", "url": "https://www.skysports.com/football/olympiakos-fc-vs-ac-milan/577824"},
+    {"name": "Flashscore", "url": "https://www.flashscore.com/news/soccer-europa-league-olympiacos-piraeus-ac-milan-report-26-11-2026/nDxBjyL5/"}
+   ]
+  }
+ }
+}

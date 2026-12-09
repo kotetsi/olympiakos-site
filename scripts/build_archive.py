@@ -81,7 +81,7 @@ LOGO = ('<a class="brand" href="/" aria-label="Red Madness, αρχική"><svg c
         '<span class="wm">Red Madness</span></a>')
 
 # ------------------------------------------------------------------ πρότυπο
-NAV = [("/news.html", "Ειδήσεις", "news"), ("/arxeio/podosfairo/", "Αρχείο Ποδοσφαίρου", "fb"), ("/arxeio/euroleague/", "Αρχείο Μπάσκετ", "bk"), ("/tv/", "Πού θα το δω", "tv"), ("/videos/", "Βίντεο", "vid"), ("/eshop/", "E-shop", "shop")]
+NAV = [("/news.html", "Ειδήσεις", "news"), ("/arxeio/podosfairo/", "Αρχείο Ποδοσφαίρου", "fb"), ("/arxeio/euroleague/", "Αρχείο Μπάσκετ", "bk"), ("/tv/", "Πού θα το δω", "tv"), ("/programma/", "Πρόγραμμα", "prog"), ("/videos/", "Βίντεο", "vid"), ("/eshop/", "E-shop", "shop")]
 
 def jsonld(obj):
     return '<script type="application/ld+json">' + json.dumps(obj, ensure_ascii=False).replace("</", "<\\/") + "</script>"
@@ -1113,6 +1113,45 @@ def comp_of(info):
     m = re.match(r"\s*([^.]{3,60}?\d{4}(?:[-/]\d{2,4})?)\.", info or "")
     return m.group(1).strip() if m else ""
 
+def round_of(info):
+    """Η αγωνιστική από την περιγραφή του προγράμματος TV, π.χ. «League Phase, 6η Αγωνιστική»."""
+    parts = [x.strip() for x in re.split(r"\.\s+", info or "")]
+    for x in parts[1:3]:
+        if re.search(r"αγωνιστική|ημιτελικ|τελικ|προημιτελικ|play.?off|φάση|round", x, re.I) and len(x) <= 60:
+            return x.rstrip(".")
+    return ""
+
+def load_notes():
+    """data/match_notes.json: σημειώσεις ανά αγώνα (τι παίζεται, απουσίες, αποτέλεσμα, πηγές).
+    Τις γράφει η καθημερινή εργασία· ο κλειδί είναι ο ίδιος με το όνομα της σελίδας /agones/<κλειδί>.html."""
+    p = os.path.join(ROOT, "data", "match_notes.json")
+    try: return json.load(open(p, encoding="utf-8")).get("matches", {})
+    except Exception: return {}
+
+_SC = {}
+def match_score(key, m):
+    """(γκολ/πόντοι Ολυμπιακού, αντιπάλου, Ν/Ι/Η) για έναν αγώνα του προγράμματος, ή None.
+    Πηγές με σειρά: σημειώσεις (data/match_notes.json), αρχείο Super League, αγώνες EuroLeague του basketballstats."""
+    if not _SC:
+        _SC["notes"] = load_notes()
+        _SC["fb"] = list(csv.DictReader(open(os.path.join(H, "olympiakos_superleague_matches.csv"), encoding="utf-8-sig")))
+        try: _SC["el"] = [g for g in json.load(open(os.path.join(ROOT, "data", "bstats_oly.json"), encoding="utf-8"))["games"] if g.get("pf") is not None]
+        except Exception: _SC["el"] = []
+    r = (_SC["notes"].get(key) or {}).get("result") or {}
+    if str(r.get("home", "")).isdigit() and str(r.get("away", "")).isdigit():
+        h, a = int(r["home"]), int(r["away"]); f, g = (h, a) if m["oly_home"] else (a, h)
+        return f, g, ("Ν" if f > g else "Η" if f < g else "Ι")
+    d0 = date.fromisoformat(m["start"][:10]); o = nrm(m["opp"])[:4]
+    if m["sport"] == "football" and not m.get("b_team") and "κύπελλο" not in nrm(m.get("comp", "")) and "uefa" not in nrm(m.get("comp", "")):
+        for x in _SC["fb"]:
+            if nrm(x["opponent"])[:4] == o and abs((date.fromisoformat(x["date"]) - d0).days) <= 1:
+                return int(x["gf"]), int(x["ga"]), x["result"]
+    if m["sport"] == "basket" and "euroleague" in nrm(m.get("comp", "")):
+        for g in _SC["el"]:
+            if abs((date.fromisoformat(g["date"]) - d0).days) <= 1 and (g["venue"] == "Εντός") == bool(m["oly_home"]):
+                f, a = int(g["pf"]), int(g["pa"]); return f, a, ("Ν" if f > a else "Η")
+    return None
+
 def plur(n, one, many):
     return f"{n} {one if n == 1 else many}"
 
@@ -1195,7 +1234,8 @@ def previews():
             for k0 in [k for k, v in store.items() if v["start"][:10] == key[:10] and not v["channels"] and nrm(opp)[:4] in nrm(v["opp"])]: store.pop(k0)
             store[key] = dict(title=t, home=parts[0], away=parts[1], opp=opp, oly_home=home_oly, start=it["start"],
                               channels=it["channels"], sport=it["sport"], b_team="β'" in nrm(t) or " β " in nrm(t) + " ",
-                              comp=comp_of(it.get("info", "")) or store.get(key, {}).get("comp", ""))
+                              comp=comp_of(it.get("info", "")) or store.get(key, {}).get("comp", ""),
+                              round=round_of(it.get("info", "")) or store.get(key, {}).get("round", ""))
     # αγώνες πρωταθλήματος από το πρόγραμμα της διοργάνωσης, ακόμα κι αν δεν έχει βγει κανάλι
     cp = os.path.join(H, "superleague_current.json")
     if os.path.exists(cp):
@@ -1226,7 +1266,9 @@ def previews():
             if o.startswith(k + " ") or k.startswith(o + " ") or (len(o) > 4 and (o in k or k in o)): return v
         return None
     links = {}; idx = []
+    NOTES = load_notes()
     os.makedirs(os.path.join(ROOT, "agones"), exist_ok=True)
+    score_of = match_score
     for key, m in sorted(store.items(), key=lambda kv: kv[1]["start"]):
         st = datetime.fromisoformat(m["start"]).astimezone(ath)
         when = f'{DAYS_GR[st.weekday()]} {st.day}/{st.month}/{st.year}'; hhmm = f"{st:%H:%M}"
@@ -1265,6 +1307,36 @@ def previews():
                         + f'<p><a href="{opp_link}">Όλα τα {rr["P"]} ματς με {esc(m["opp"])} →</a></p>')
                 shop_opp = EL_TEAM.get(code)
                 facts += h2h_facts([g for g in gs if g["date"] < mday], m["opp"], f"στην Euroleague ({gs[0]['date'][:4]}–{gs[-1]['date'][:4]})", draws=False)
+        note = NOTES.get(key) or {}
+        if past and not result:
+            sc0 = score_of(key, m)
+            if sc0: result = dict(gf=sc0[0], ga=sc0[1], result=sc0[2])
+        # όλες οι διοργανώσεις: οι τελευταίοι αγώνες του ίδιου τμήματος με γνωστό σκορ
+        allf = []
+        for k2, m2 in sorted(store.items(), key=lambda kv: kv[1]["start"], reverse=True):
+            if k2 == key or m2["sport"] != m["sport"] or m2.get("b_team") != m.get("b_team") or m2["start"] >= m["start"]: continue
+            sc2 = score_of(k2, m2)
+            if sc2: allf.append((k2, m2, sc2))
+            if len(allf) == 5: break
+        allform = ""
+        if len(allf) >= 2:
+            allform = ('<h2>Τελευταία αποτελέσματα <span class="sub">όλες οι διοργανώσεις</span></h2>' + table(["Ημ/νία", "Αγώνας", "Διοργάνωση", "Σκορ", ""],
+                       [[d_gr(datetime.fromisoformat(m2["start"]).astimezone(ath).date().isoformat()), f'<a href="/agones/{k2}.html">{esc(m2["home"])} – {esc(m2["away"])}</a>',
+                         esc(m2.get("comp", "") or "–"), f'<b>{(f"{s2[0]}-{s2[1]}" if m2["oly_home"] else f"{s2[1]}-{s2[0]}")}</b>', res_badge(s2[2])] for k2, m2, s2 in allf]))
+        nb = ""
+        if note.get("stakes") and not past:
+            nb += f'<h2>Τι παίζεται</h2><p>{esc(note["stakes"])}</p>'
+        if note.get("absences") and not past:
+            nb += '<h2>Απουσίες</h2><ul class="facts">' + "".join(f"<li>{esc(x)}</li>" for x in note["absences"]) + "</ul>"
+        if past and note.get("result", {}).get("summary"):
+            nb += f'<h2>Πώς ήρθε το αποτέλεσμα</h2><p>{esc(note["result"]["summary"])}</p>'
+        if past and note.get("result", {}).get("scorers"):
+            nb += f'<p><b>Σκόρερ:</b> {esc(note["result"]["scorers"])}</p>'
+        if nb and note.get("updated"):
+            nb += f'<p class="note">Ενημέρωση: {d_gr(note["updated"])}'
+            if note.get("sources"):
+                nb += " · Πηγές: " + ", ".join(f'<a href="{esc(x["url"])}" target="_blank" rel="noopener">{esc(x["name"])}</a>' for x in note["sources"][:4])
+            nb += "</p>"
         if not hist and not m["b_team"]:
             hist = '<p class="note">Δεν υπάρχει προηγούμενη αναμέτρηση στο αρχείο μας (Super League από το 1994, Euroleague από το 2000).</p>'
         hv = [v for v in vids if v.get("highlights") and v["sport"] == m["sport"]][:2]
@@ -1278,13 +1350,19 @@ def previews():
         if shop_opp: boxes = f'<div class="shops">{boxes}{shop_box(shop_opp, "proepiskopisi")}</div>'
         sp = {"football": "Ποδόσφαιρο", "basket": "Μπάσκετ", "volley": "Βόλεϊ", "polo": "Πόλο", "handball": "Χάντμπολ"}.get(m["sport"], "")
         vs = f"{m['home']} – {m['away']}"
-        comp = m.get("comp", "")
+        comp = m.get("comp", "") + (f", {m['round']}" if m.get("round") else "")
         ch_txt = ", ".join(m["channels"])
         art = "το" if st.weekday() == 5 else "την"
         at = "" if m.get("no_time") else f" στις {hhmm}"
         extra = " Ιστορικό αναμετρήσεων και φόρμα του Ολυμπιακού." if (facts or form) else ""
-        # ---- κείμενα της σελίδας: πριν (ώρα/κανάλι), μετά (αποτέλεσμα)
-        if result:
+        # ---- κείμενα της σελίδας: πριν (ώρα/κανάλι), μετά (αποτέλεσμα), αναβολή
+        if note.get("status") == "postponed" and not result:
+            h1 = f"{esc(m['home'])} – {esc(m['away'])}: αναβλήθηκε"
+            title = f"{vs}: ο αγώνας της {st.day}/{st.month} αναβλήθηκε"
+            desc = f"Ο αγώνας {vs}{(' (' + comp + ')') if comp else ''} που ήταν προγραμματισμένος {art} {when} αναβλήθηκε. Η νέα ημερομηνία θα ανακοινωθεί.{extra}"
+            lead = f"Ο αγώνας {esc(vs)}{(' (' + esc(comp) + ')') if comp else ''}, που ήταν προγραμματισμένος {art} {when}, <b>αναβλήθηκε</b>. Η νέα ημερομηνία θα ανακοινωθεί από τη διοργάνωση."
+            box_k, box_b = "Αναβολή", f"Αρχική ημερομηνία: {when}"
+        elif result:
             sc = f"{result['gf']}-{result['ga']}" if m["oly_home"] else f"{result['ga']}-{result['gf']}"  # με τη σειρά γηπεδούχος-φιλοξενούμενος
             verdict = {"Ν": "νίκη του Ολυμπιακού", "Ι": "ισοπαλία", "Η": "ήττα του Ολυμπιακού"}[result["result"]]
             h1 = f"{esc(m['home'])} – {esc(m['away'])} {sc}"
@@ -1311,7 +1389,7 @@ def previews():
 <div class="next"><span class="shop-k">{box_k}</span><b>{box_b}</b><span class="chs">{chs}</span></div>
 {'' if past else '<div id="rm-live" class="live" hidden aria-live="polite"></div><script src="/assets/live.js" defer></script>'}
 <p class="lead">{lead}</p>
-{about}{hist}{form}{vh}{boxes}
+{nb}{about}{allform}{hist}{form}{vh}{boxes}
 <p><a href="/tv/">Όλες οι μεταδόσεις του Ολυμπιακού →</a></p>"""
         write_root(f"agones/{key}.html", page(title + (" | Red Madness" if len(title) <= 55 else ""), desc,
                    body, "tv", [("/tv/", "Πού θα το δω"), ("", vs)], f"/agones/{key}.html",
@@ -1352,7 +1430,7 @@ def home():
         hero = (f'<a class="hero" href="/agones/{k}.html"><span class="shop-k">{"Τώρα ζωντανά" if live else "Επόμενο ματς"} · {SPN.get(m["sport"], "")}</span>'
                 f'<b>{esc(m["home"])} – {esc(m["away"])}</b><span class="when">{DAYS_GR[st.weekday()]} {st.day}/{st.month}, {tm}</span><span class="chs">{chs}</span>'
                 f'<span class="shop-go">Ιστορικό, φόρμα και κανάλι →</span></a>')
-        rest = "".join(f'<li><a href="/agones/{k2}.html">{esc(m2["home"])} – {esc(m2["away"])}</a> <span class="mut">{DAYS_GR[datetime.fromisoformat(m2["start"]).astimezone(ath).weekday()][:3]} {datetime.fromisoformat(m2["start"]).astimezone(ath):%d/%m %H:%M}{" · " + esc(", ".join(m2["channels"])) if m2["channels"] else ""}</span></li>' for k2, m2 in up[1:5])
+        rest = "".join(f'<li><a href="/agones/{k2}.html">{esc(m2["home"])} – {esc(m2["away"])}</a> <span class="mut">{DAYS_GR[datetime.fromisoformat(m2["start"]).astimezone(ath).weekday()][:3]} {datetime.fromisoformat(m2["start"]).astimezone(ath):%d/%m %H:%M}{" · " + esc(", ".join(m2["channels"])) if m2["channels"] else ""} · {SPN.get(m2["sport"], "")}</span></li>' for k2, m2 in up[1:5])
         if rest: hero += f'<ul class="list">{rest}</ul><p><a href="/tv/">Τι ώρα και σε ποιο κανάλι παίζει ο Ολυμπιακός σήμερα →</a></p>'
     # ειδήσεις
     nl = "".join(f'<li><a href="{esc(n["url"])}" target="_blank" rel="noopener">{esc(n["title"])}</a> <span class="mut">{esc(n["source_name"])}</span></li>' for n in news[:8])
@@ -1433,6 +1511,52 @@ def simera():
     write_root("simera/index.html", page("Ολυμπιακός σήμερα: τι ώρα παίζει και σε ποιο κανάλι | Red Madness",
                f"Παίζει σήμερα ο Ολυμπιακός; {dstr}: ώρα και κανάλι για όλους τους αγώνες του Ολυμπιακού σε ποδόσφαιρο, μπάσκετ, βόλεϊ και πόλο.",
                body, "tv", [("", "Ολυμπιακός σήμερα")], "/tv/", og_image=og, ld=lds))  # canonical: το /tv/ είναι η κύρια σελίδα για το «σήμερα»
+
+MONTHS_NOM = ["Ιανουάριος", "Φεβρουάριος", "Μάρτιος", "Απρίλιος", "Μάιος", "Ιούνιος", "Ιούλιος", "Αύγουστος", "Σεπτέμβριος", "Οκτώβριος", "Νοέμβριος", "Δεκέμβριος"]
+
+def programma():
+    """/programma/: όλοι οι αγώνες του Ολυμπιακού (όλα τα τμήματα) — οι επόμενοι και τα πρόσφατα αποτελέσματα."""
+    from datetime import datetime, timedelta, timezone
+    ath = ATHENS; now = datetime.now(timezone.utc); today = now.astimezone(ath)
+    sp = os.path.join(ROOT, "data", "previews.json")
+    store = json.load(open(sp, encoding="utf-8")) if os.path.exists(sp) else {}
+    NOTES = load_notes()
+    fb = list(csv.DictReader(open(os.path.join(H, "olympiakos_superleague_matches.csv"), encoding="utf-8-sig")))
+    SPN = {"football": "Ποδόσφαιρο", "basket": "Μπάσκετ", "volley": "Βόλεϊ", "polo": "Πόλο", "handball": "Χάντμπολ"}
+    def score(k, m):
+        x = match_score(k, m)
+        if not x: return ""
+        return f"{x[0]}-{x[1]}" if m["oly_home"] else f"{x[1]}-{x[0]}"
+    ms = sorted(((k, m, datetime.fromisoformat(m["start"]).astimezone(ath)) for k, m in store.items()), key=lambda t: t[2])
+    up = [t for t in ms if t[2] > now - timedelta(hours=2)][:40]
+    done = [t for t in ms if now - timedelta(days=60) < t[2] <= now - timedelta(hours=2)][::-1]
+    def rows(lst, past):
+        out, cur = [], ""
+        for k, m, st in lst:
+            mo = f"{MONTHS_NOM[st.month - 1]} {st.year}"
+            if mo != cur: cur = mo; out.append(f'<h2 class="day">{esc(cur)}</h2>')
+            tm = "ώρα προς ανακοίνωση" if m.get("no_time") else f"{st:%H:%M}"
+            sc = score(k, m) if past else ""
+            if past and not sc and (NOTES.get(k) or {}).get("status") == "postponed": sc = "αναβολή"
+            right = f'<b>{sc}</b>' if sc else ("" if past else ("".join(f'<span class="ch">{esc(c)}</span>' for c in m["channels"]) or '<span class="ch">Το κανάλι θα ανακοινωθεί</span>'))
+            comp = esc(m.get("comp", "")) + (f" · {esc(m['round'])}" if m.get("round") else "")
+            out.append(f'<div class="tvrow"><span class="t">{DAYS_GR[st.weekday()][:3]} {st.day}/{st.month}<br>{tm}</span><div><b><a href="/agones/{k}.html">{esc(m["home"])} – {esc(m["away"])}</a></b>'
+                       f' <span class="tag">{SPN.get(m["sport"], "")}</span>{f" <span class=mut>{comp}</span>" if comp else ""}<div class="chs">{right}</div></div></div>')
+        return "\n".join(out)
+    mo = f"{MONTHS_NOM[today.month - 1]} {today.year}"
+    body = f"""<h1>Πρόγραμμα Ολυμπιακού <span class="sub">{esc(mo)}</span></h1>
+<p class="lead">Όλοι οι αγώνες του Ολυμπιακού σε ποδόσφαιρο, μπάσκετ, βόλεϊ, πόλο και τα υπόλοιπα τμήματα: ημέρα, ώρα και κανάλι για τους επόμενους, σκορ για τους πρόσφατους.</p>
+<h2>Οι επόμενοι αγώνες</h2>
+{rows(up, False) or '<p class="note">Δεν υπάρχει αγώνας στο πρόγραμμα αυτή τη στιγμή.</p>'}
+<h2>Πρόσφατα αποτελέσματα</h2>
+{rows(done, True) or '<p class="note">Δεν υπάρχουν πρόσφατοι αγώνες.</p>'}
+<p><a href="/tv/">Τι ώρα και σε ποιο κανάλι παίζει σήμερα →</a> · <a href="/olympiakos.ics">📅 Τα ματς στο ημερολόγιό σου</a></p>
+{shop_box(TEAM["olympiakos"], "programma", "Φόρα τη φανέλα στο ματς", "Οι εμφανίσεις του Ολυμπιακού 2026/27 με όνομα παίκτη, στο Sport Arena.")}
+<p class="note">Το πρόγραμμα ενημερώνεται αυτόματα από το τηλεοπτικό πρόγραμμα και το πρόγραμμα των διοργανώσεων. Αλλαγές της τελευταίας στιγμής μπορεί να αργήσουν να φανούν.</p>"""
+    lds = [event_ld(m, k) for k, m, _ in up[:10]]
+    write_root("programma/index.html", page(f"Πρόγραμμα Ολυμπιακού {MONTHS[today.month - 1]} {today.year}: αγώνες, ώρες, κανάλια | Red Madness",
+               f"Το πρόγραμμα του Ολυμπιακού του {MONTHS[today.month - 1]} {today.year}: όλοι οι αγώνες σε ποδόσφαιρο, μπάσκετ, βόλεϊ και πόλο, με ώρα, κανάλι και αποτελέσματα.",
+               body, "prog", [("", "Πρόγραμμα Ολυμπιακού")], "/programma/", ld=lds))
 
 def write_root(path, html_text):
     full = os.path.join(ROOT, path); os.makedirs(os.path.dirname(full), exist_ok=True)
@@ -1641,9 +1765,9 @@ def main():
     write("index.html", page("Αρχείο Ολυμπιακού – ποδόσφαιρο και μπάσκετ σε αριθμούς | Red Madness",
           "Το ιστορικό αρχείο του Ολυμπιακού: όλα τα αποτελέσματα στη Super League και στην Euroleague, ρεκόρ, ντέρμπι, παίκτες και box scores.",
           body, "", [("", "Αρχείο")], "/arxeio/"))
-    eshop(); videos(); days = san_simera(); stg = stigmes(); apl = all_players(); prev = previews(); tv(); simera(); home(); calendar_ics()
+    eshop(); videos(); days = san_simera(); stg = stigmes(); apl = all_players(); prev = previews(); tv(); simera(); programma(); home(); calendar_ics()
     ist = istoria()
-    urls = ["/", "/tv/", "/videos/", "/eshop/", "/san-simera/"] + ist + prev + stg + apl + [f"/san-simera/{d}.html" for d in days] + PAGES
+    urls = ["/", "/tv/", "/programma/", "/videos/", "/eshop/", "/san-simera/"] + ist + prev + stg + apl + [f"/san-simera/{d}.html" for d in days] + PAGES
     today = date.today().isoformat()
     # lastmod = η μέρα που άλλαξε πραγματικά το περιεχόμενο της σελίδας (όχι σήμερα για όλες),
     # ώστε το Google να ξαναδιαβάζει πρώτα όσες άλλαξαν (π.χ. βγήκε κανάλι ή αποτέλεσμα)
