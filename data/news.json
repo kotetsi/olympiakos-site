@@ -1,7 +1,31 @@
 {
-"generated_at": "2026-12-09T16:23:52+00:00",
+"generated_at": "2026-12-09T16:39:01+00:00",
 "count": 400,
 "items": [
+{
+"title": "Φουρνιέ: Η… απορία για τα ντέρμπι του Ολυμπιακού με Παναθηναϊκό!",
+"url": "https://www.novasports.gr/sport/mpasket/event/euroleague/article/15278689/fournie-i-aporia-gia-ta-ntermpi-tou-olympiakou-me-panathinaiko/",
+"source": "novasports",
+"source_name": "Novasports",
+"official": false,
+"published": "2026-12-09T16:26+00:00",
+"sport": "basket",
+"snippet": "Η αντίστροφη μέτρηση για το μεγάλο ντέρμπι ανάμεσα στον Ολυμπιακό και τον Παναθηναϊκό στο «T-Center» (21:15, Novasports) για τη 16η αγωνιστική της EuroLeague…",
+"also": [],
+"id": "42d306d2d164"
+},
+{
+"title": "Τσέλιε - Ολυμπιακός: Ο Βέρμπιτς μίλησε για τους Πειραιώτες και τον Παναθηναϊκό",
+"url": "https://www.gazzetta.gr/football/europa-league/2593779/tselie-olympiakos-o-bermpits-milise-gia-toys-peiraiotes-kai-ton",
+"source": "gazzetta",
+"source_name": "Gazzetta",
+"official": false,
+"published": "2026-12-09T16:25+00:00",
+"sport": "football",
+"snippet": "Οι ατάκες του Μπέντζαμιν Βέρμπιτς για το ματς της Τσέλιε με τον Ολυμπιακό.",
+"also": [],
+"id": "898c9e029622"
+},
 {
 "title": "Παναθηναϊκός – Ολυμπιακός: Η μεγάλη διαφορά, ο Μπαρτζώκας και η επιρροή του Ομπράντοβιτς!",
 "url": "https://www.novasports.gr/sport/mpasket/event/euroleague/article/15278674/panathinaikos-olympiakos-i-megali-diafora-o-mpartzokas-kai-i-epirroi-tou-omprantovits/",
@@ -4973,30 +4997,6 @@
 "snippet": "Δείτε τη μέρα και την ώρα του πρώτου ντέρμπι ανάμεσα στον Παναθηναϊκό και τον Ολυμπιακό για τη EuroLeague.",
 "also": [],
 "id": "1691a9459df4"
-},
-{
-"title": "Ολυμπιακός-Βιλερμπάν 97-81: Με πλουραλισμό και άμυνα από ατσάλι…",
-"url": "https://www.novasports.gr/sport/mpasket/event/euroleague/article/15269789/olympiakos-vilermpan-97-81-me-plouralismo-kai-amyna-apo-atsali/",
-"source": "novasports",
-"source_name": "Novasports",
-"official": false,
-"published": "2026-12-04T21:07+00:00",
-"sport": "basket",
-"snippet": "Με ατσάλινη άμυνα και πλουραλισμό στην επίθεση, ο Ολυμπιακός έκανε απλά ότι ήθελε, όποτε ήθελε. Ειδικά στο τρίτο δεκάλεπτο έκανε ένα επιμέρους 33-16 και…",
-"also": [],
-"id": "4157a92fc1b5"
-},
-{
-"title": "Παναθηναϊκός-Ολυμπιακός: Και τώρα οι δύο τους – Η μέρα και η ώρα του ντέρμπι της EuroLeague – Ποιο είναι το σκορ στις μεταξύ τους μάχες",
-"url": "https://sportday.gr/basket/367540_panathinaikos-olympiakos-kai-tora-oi-dyo-tous-i-mera-kai-i-ora-tou-ntermpi-tis-euroleague-poio-einai-to-skor-stis-metaksy-tous-maches.html",
-"source": "sportday",
-"source_name": "Sportday",
-"official": false,
-"published": "2026-12-04T21:07+00:00",
-"sport": "basket",
-"snippet": "Έφτασε η ώρα για το πρώτο «αιώνιο» ντέρμπι της φετινής σεζόν. Παναθηναϊκός και Ολυμπιακός θα συγκρουστούν στην Ευρωλίγκα.",
-"also": [],
-"id": "4347795f9f79"
 }
 ]
 }
