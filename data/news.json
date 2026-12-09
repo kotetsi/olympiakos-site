@@ -1,7 +1,19 @@
 {
-"generated_at": "2026-12-09T06:32:56+00:00",
+"generated_at": "2026-12-09T06:48:03+00:00",
 "count": 400,
 "items": [
+{
+"title": "Ολυμπιακός: Οι δοκιμές του Αλγκουαθίλ και η αίσθηση για Σα",
+"url": "https://www.gazzetta.gr/football/europa-league/2593555/olympiakos-oi-dokimes-toy-algkoyathil-kai-i-aisthisi-gia-sa",
+"source": "gazzetta",
+"source_name": "Gazzetta",
+"official": false,
+"published": "2026-12-09T06:37+00:00",
+"sport": "football",
+"snippet": "Ο Ολυμπιακός αναχωρεί το πρωί της Τετάρτης για τη Σλοβενία, εκεί όπου θα δοκιμαστεί αγωνιστικά απέναντι στη Τσέλιε με μονόδρομό του τη νίκη.",
+"also": [],
+"id": "bfcdbc643435"
+},
 {
 "title": "Μενιδιάτης στο Gazzetta Magazino by Elabet: «Ήρθα από την Αγγλία για να αποδοκιμάσω τον Μπάγεβιτς στο ΑΕΚ - Ολυμπιακός»",
 "url": "https://www.gazzetta.gr/football/superleague/2593587/menidiatis-sto-gazzetta-magazino-elabet-irtha-apo-tin-agglia-gia-na",
@@ -4954,18 +4966,6 @@
 "snippet": "Τέσσερις αναμετρήσεις απομένουν για τον Ολυμπιακό πριν από τη διακοπή των Χριστουγέννων, με το ντέρμπι απέναντι στην ΑΕΚ να κλείνει τις υποχρεώσεις...",
 "also": [],
 "id": "3e8506ff8ed2"
-},
-{
-"title": "Ολυμπιακός- Βιλερμπάν: Μια αναμέτρηση με έντονο άρωμα NBA",
-"url": "https://www.gazzetta.gr/basketball/euroleague/2592225/olympiakos-bilermpan-mia-anametrisi-me-entono-aroma-nba",
-"source": "gazzetta",
-"source_name": "Gazzetta",
-"official": false,
-"published": "2026-12-04T15:06+00:00",
-"sport": "basket",
-"snippet": "Μια... NBA μονομαχία ανάμεσα σε Ολυμπιακό και Βιλερμπάν θα διεξαχθεί στη SUNEL Arena για τη 15η αγωνιστική της EuroLeague.",
-"also": [],
-"id": "f1be91eeca4d"
 }
 ]
 }
