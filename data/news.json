@@ -1,7 +1,27 @@
 {
-"generated_at": "2026-12-09T16:39:01+00:00",
+"generated_at": "2026-12-09T16:54:09+00:00",
 "count": 400,
 "items": [
+{
+"title": "Φουρνιέ: «Ποια είναι τα τρία κορυφαία σας ντέρμπι μεταξύ Ολυμπιακού και Παναθηναϊκού στη EuroLeague;»",
+"url": "http://www.sport-fm.gr/article/5166468",
+"source": "sport-fm",
+"source_name": "Sport FM",
+"official": false,
+"published": "2026-12-09T16:31+00:00",
+"sport": "basket",
+"snippet": "Σε ρυθμούς ντέρμπι κινείται ο Εβάν Φουρνιέ, ο οποίος άνοιξε συζήτηση με τους φιλάθλους για τις κορυφαίες αναμετρήσεις Ολυμπιακού και Παναθηναϊκού στην ιστορία…",
+"also": [
+{
+"source": "gazzetta",
+"source_name": "Gazzetta",
+"url": "https://www.gazzetta.gr/basketball/euroleague/2593784/foyrnie-poia-einai-ta-tria-koryfaia-ntermpi-metaxy-olympiakoy",
+"title": "Φουρνιέ: «Ποια είναι τα τρία κορυφαία ντέρμπι μεταξύ Ολυμπιακού - Παναθηναϊκού στη EuroLeague;»",
+"published": "2026-12-09T16:48+00:00"
+}
+],
+"id": "f70f4f8e5581"
+},
 {
 "title": "Φουρνιέ: Η… απορία για τα ντέρμπι του Ολυμπιακού με Παναθηναϊκό!",
 "url": "https://www.novasports.gr/sport/mpasket/event/euroleague/article/15278689/fournie-i-aporia-gia-ta-ntermpi-tou-olympiakou-me-panathinaiko/",
@@ -4985,18 +5005,6 @@
 "snippet": "Ο Ολυμπιακός θα αντιμετωπίσει τον Παναθηναϊκό για τη 16η αγωνιστική της EuroLeague.",
 "also": [],
 "id": "f7d7880c7483"
-},
-{
-"title": "Παναθηναϊκός - Ολυμπιακός: Πότε είναι το πρώτο μεγάλο ντέρμπι των «αιωνίων» για τη EuroLeague",
-"url": "https://www.gazzetta.gr/basketball/euroleague/2592323/panathinaikos-olympiakos-pote-einai-proto-megalo-ntermpi-ton-aionion",
-"source": "gazzetta",
-"source_name": "Gazzetta",
-"official": false,
-"published": "2026-12-04T21:08+00:00",
-"sport": "basket",
-"snippet": "Δείτε τη μέρα και την ώρα του πρώτου ντέρμπι ανάμεσα στον Παναθηναϊκό και τον Ολυμπιακό για τη EuroLeague.",
-"also": [],
-"id": "1691a9459df4"
 }
 ]
 }
