@@ -1,7 +1,19 @@
 {
-"generated_at": "2026-12-09T08:34:08+00:00",
+"generated_at": "2026-12-09T08:49:13+00:00",
 "count": 400,
 "items": [
+{
+"title": "Ολυμπιακός: Ο Ρόκα έχει την ευκαιρία να δικαιώσει τον Μεντιλίμπαρ",
+"url": "https://sportime.gr/olimpiakos/olimpiakos-o-roka-echi-tin-efkeria-na-dikeosi-ton-mentilimpar?utm_source=rss&utm_medium=feed&utm_campaign=feed_all",
+"source": "sportime",
+"source_name": "Sportime",
+"official": false,
+"published": "2026-12-09T08:43+00:00",
+"sport": "general",
+"snippet": "Η πιθανή πώληση του Ζέλσον Μαρτίνς ανοίγει μια νέα ευκαιρία για τον Τζόελ Ρόκα και επαναφέρει την παλιά διαφωνία του Μεντιλίμπαρ με τη διοίκηση.",
+"also": [],
+"id": "8ab6ab5c124b"
+},
 {
 "title": "Ολυμπιακός: Το μέλλον του Πιρόλα κρίνεται και από τον Σμαΐλοβιτς",
 "url": "https://sportime.gr/olimpiakos/olimpiakos-to-mellon-tou-pirola-krinete-ke-apo-ton-smailovits?utm_source=rss&utm_medium=feed&utm_campaign=feed_all",
@@ -4969,26 +4981,6 @@
 "snippet": "Πιο περίπλοκη απ’ ό,τι έδειχνε αρχικά γίνεται τις τελευταίες ώρες η υπόθεση της πιθανής επανένωσης του Σακίλ ΜακΚίσικ με τον Ολυμπιακό, σύμφωνα με το ρεπορτάζ…",
 "also": [],
 "id": "578df10147c8"
-},
-{
-"title": "Ολυμπιακός: Πώς διαμορφώνεται το πρόγραμμα του μετά τον ορισμό του ντέρμπι με την ΑΕΚ",
-"url": "https://www.gazzetta.gr/football/superleague/2592244/olympiakos-pos-diamorfonetai-programma-toy-meta-ton-orismo-toy-ntermpi",
-"source": "gazzetta",
-"source_name": "Gazzetta",
-"official": false,
-"published": "2026-12-04T15:54+00:00",
-"sport": "football",
-"snippet": "Ο Ολυμπιακός μέσα σε διάστημα 13 ημέρων θα δώσει τα 4 τελευταία του παιχνίδια για το 2026, εκ των οποίων τα τρία εντός Αττικής.",
-"also": [
-{
-"source": "sportday",
-"source_name": "Sportday",
-"url": "https://sportday.gr/podosfairo/367515_olympiakos-etsi-diamorfonetai-to-programma-eos-to-telos-tis-chronias-meta-ton-orismo-tou-ntermpi-me-tin-aek.html",
-"title": "Ολυμπιακός: Έτσι διαμορφώνεται το πρόγραμμα έως το τέλος της χρονιάς μετά τον ορισμό του ντέρμπι με την ΑΕΚ",
-"published": "2026-12-04T17:26+00:00"
-}
-],
-"id": "4e0f9eaf4ec7"
 }
 ]
 }
