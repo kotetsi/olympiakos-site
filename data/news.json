@@ -1,7 +1,19 @@
 {
-"generated_at": "2026-12-09T14:37:47+00:00",
+"generated_at": "2026-12-09T14:52:54+00:00",
 "count": 400,
 "items": [
+{
+"title": "Ολυμπιακός: Επιστροφή στη Σλοβενία μετά από 31 χρόνια (vid)",
+"url": "https://www.sdna.gr/podosfairo/1494946_olympiakos-epistrofi-sti-slobenia-meta-apo-31-hronia-vid",
+"source": "sdna",
+"source_name": "SDNA",
+"official": false,
+"published": "2026-12-09T14:49+00:00",
+"sport": "football",
+"snippet": "Το απόλυτο των νικών απέναντι σε σλοβενικές ομάδες θέλει να διατηρήσει ο Ολυμπιακός, ο οποίος επιστρέφει στη χώρα έπειτα από 31 χρόνια.",
+"also": [],
+"id": "9842485ac2eb"
+},
 {
 "title": "Ολυμπιακός: Ο γρίφος της ενδεκάδας στη Σλοβενία",
 "url": "https://www.sdna.gr/podosfairo/1494928_olympiakos-o-grifos-tis-endekadas-sti-slobenia",
@@ -4985,18 +4997,6 @@
 "snippet": "Ο Ταϊρίκ Τζόουνς δεν θα συνεχίσει στην αναμέτρηση του Ολυμπιακού με τη Βιλερμπάν, καθώς αισθάνθηκε ενόχληση στον αριστερό επιγονατιδικό τένοντα.",
 "also": [],
 "id": "c62920fe0240"
-},
-{
-"title": "Ολυμπιακός: Ενοχλήσεις για τον Τζόουνς",
-"url": "https://www.gazzetta.gr/basketball/euroleague/2592401/olympiakos-enohliseis-gia-ton-tzooyns",
-"source": "gazzetta",
-"source_name": "Gazzetta",
-"official": false,
-"published": "2026-12-04T20:57+00:00",
-"sport": "basket",
-"snippet": "Ο Ταϊρίκ Τζόουνς αισθάνθηκε ενόχληση στον αριστερό επιγονατιδικό και δε θα αγωνιστεί ξανά στο υπόλοιπο του αγώνα με τη Βιλερμπάν.",
-"also": [],
-"id": "dd3dfa6094b1"
 }
 ]
 }
