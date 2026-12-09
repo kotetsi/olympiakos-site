@@ -330,7 +330,8 @@
   ],
   "sport": "volley",
   "b_team": false,
-  "comp": "Α1 Γυναικών Volley League 2026-27"
+  "comp": "Α1 Γυναικών Volley League 2026-27",
+  "round": "8η αγωνιστική (εξ αναβολής)"
  },
  "2026-12-13-atromitos-olympiakos": {
   "title": "Ατρόμητος - Ολυμπιακός",
@@ -358,7 +359,8 @@
   ],
   "sport": "football",
   "b_team": false,
-  "comp": "UEFA Europa League 2026-27"
+  "comp": "UEFA Europa League 2026-27",
+  "round": "League Phase, 6η Αγωνιστική"
  },
  "2026-12-11-panathinaikos-olympiakos": {
   "title": "Παναθηναϊκός - Ολυμπιακός",
@@ -372,7 +374,8 @@
   ],
   "sport": "basket",
   "b_team": false,
-  "comp": "EuroLeague 2026/27"
+  "comp": "EuroLeague 2026/27",
+  "round": ""
  },
  "2026-12-13-olympiakos-paok": {
   "title": "Ολυμπιακός - ΠΑΟΚ",
@@ -386,7 +389,8 @@
   ],
   "sport": "basket",
   "b_team": false,
-  "comp": "Stoiximan GBL 2026-27"
+  "comp": "Stoiximan GBL 2026-27",
+  "round": "10η αγωνιστική"
  },
  "2026-12-13-paok-olympiakos": {
   "title": "ΠΑΟΚ - Ολυμπιακός",
@@ -400,7 +404,8 @@
   ],
   "sport": "volley",
   "b_team": false,
-  "comp": "Α1 Γυναικών Volley League 2026-27"
+  "comp": "Α1 Γυναικών Volley League 2026-27",
+  "round": "10η αγωνιστική"
  },
  "2026-12-14-aek-olympiakos": {
   "title": "ΑΕΚ - Ολυμπιακός",
@@ -414,7 +419,8 @@
   ],
   "sport": "handball",
   "b_team": false,
-  "comp": ""
+  "comp": "",
+  "round": "Φάση των 16"
  },
  "2026-12-15-pari-olympiakos": {
   "title": "Παρί - Ολυμπιακός",
@@ -428,6 +434,7 @@
   ],
   "sport": "basket",
   "b_team": false,
-  "comp": "EuroLeague 2026/27"
+  "comp": "EuroLeague 2026/27",
+  "round": ""
  }
 }
