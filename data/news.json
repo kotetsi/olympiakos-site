@@ -1,5 +1,5 @@
 {
-"generated_at": "2026-12-09T17:39:38+00:00",
+"generated_at": "2026-12-09T17:54:49+00:00",
 "count": 400,
 "items": [
 {
@@ -11,7 +11,15 @@
 "published": "2026-12-09T17:38+00:00",
 "sport": "football",
 "snippet": "Τι ανέφερε ο στόπερ του Ολυμπιακού στη συνέντευξη Τύπου",
-"also": [],
+"also": [
+{
+"source": "sdna",
+"source_name": "SDNA",
+"url": "https://www.sdna.gr/podosfairo/1494992_smailobits-einai-yperoho-na-eisai-melos-enos-syllogoy-san-ton-olympiako",
+"title": "Σμαΐλοβιτς: «Είναι υπέροχο να είσαι μέλος ενός συλλόγου σαν τον Ολυμπιακό»",
+"published": "2026-12-09T17:47+00:00"
+}
+],
 "id": "afe68d10f992"
 },
 {
@@ -95,7 +103,15 @@
 "published": "2026-12-09T17:22+00:00",
 "sport": "football",
 "snippet": "Ο Ιμανόλ Αλγουαθίλ έθεσε ξεκάθαρα ως στόχο την είσοδο του Ολυμπιακού στην πρώτη οκτάδα του Europa League, αναφέρθηκε στις ομοιότητες των Πειραιωτών με την…",
-"also": [],
+"also": [
+{
+"source": "sdna",
+"source_name": "SDNA",
+"url": "https://www.sdna.gr/podosfairo/1494989_algkoyathil-o-olympiakos-prepei-na-paizei-san-protathlitis",
+"title": "Αλγκουαθίλ: «Ο Ολυμπιακός πρέπει να παίζει σαν πρωταθλητής»",
+"published": "2026-12-09T17:36+00:00"
+}
+],
 "id": "748823e956bf"
 },
 {
