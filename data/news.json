@@ -1,7 +1,31 @@
 {
-"generated_at": "2026-12-09T06:17:47+00:00",
+"generated_at": "2026-12-09T06:32:56+00:00",
 "count": 400,
 "items": [
+{
+"title": "Μενιδιάτης στο Gazzetta Magazino by Elabet: «Ήρθα από την Αγγλία για να αποδοκιμάσω τον Μπάγεβιτς στο ΑΕΚ - Ολυμπιακός»",
+"url": "https://www.gazzetta.gr/football/superleague/2593587/menidiatis-sto-gazzetta-magazino-elabet-irtha-apo-tin-agglia-gia-na",
+"source": "gazzetta",
+"source_name": "Gazzetta",
+"official": false,
+"published": "2026-12-09T06:30+00:00",
+"sport": "football",
+"snippet": "Ο Χρήστος Μενιδιάτης φιλοξενήθηκε στο Gazzetta Magazino και αποκάλυψε μία ιδιαίτερη ιστορία, απ’ όταν ταξίδεψε από την Αγγλία στην Αθήνα αποκλειστικά για να……",
+"also": [],
+"id": "9c3ff9eaad91"
+},
+{
+"title": "Ολυμπιακός: Το πλάνο Αλγκουαθίλ για την Τσέλιε – Οι δύο θέσεις που παραμένουν ανοιχτές",
+"url": "http://www.sport-fm.gr/article/5166363",
+"source": "sport-fm",
+"source_name": "Sport FM",
+"official": false,
+"published": "2026-12-09T05:52+00:00",
+"sport": "general",
+"snippet": "Ο Ιμανόλ Αλγκουαθίλ καταστρώνει τα πλάνα του Ολυμπιακού για το κρίσιμο ματς με την Τσέλιε. Οι σκέψεις για Έσε, Φίλη, η πιθανή ενδεκάδα και οι δύο θέσεις που…",
+"also": [],
+"id": "dd82af5164a7"
+},
 {
 "title": "Challenge Cup Ανδρών: Από την Αυστρία το ευρωπαϊκό ξεκίνημα του Ολυμπιακού",
 "url": "https://www.ertsports.gr/bolei/challenge-cup-andron-apo-tin-aystria-to-eyropaiko-ksekinima-tou-olympiakou/",
@@ -4942,30 +4966,6 @@
 "snippet": "Μια... NBA μονομαχία ανάμεσα σε Ολυμπιακό και Βιλερμπάν θα διεξαχθεί στη SUNEL Arena για τη 15η αγωνιστική της EuroLeague.",
 "also": [],
 "id": "f1be91eeca4d"
-},
-{
-"title": "Ολυμπιακός - ΑΕΚ: Ώρα και κανάλι",
-"url": "https://sportime.gr/podosfairo/olimpiakos-aek-ora-ke-kanali?utm_source=rss&utm_medium=feed&utm_campaign=feed_all",
-"source": "sportime",
-"source_name": "Sportime",
-"official": false,
-"published": "2026-12-04T15:05+00:00",
-"sport": "football",
-"snippet": "Ολυμπιακός - ΑΕΚ: Η Super League ανακοίνωσε την ημερομηνία διεξαγωγής του εξ αναβολής ντέρμπι της 13ης αγωνιστικής. Δείτε την ώρα και την μετάδοση.",
-"also": [],
-"id": "288a8be853fb"
-},
-{
-"title": "Ολυμπιακός: Τα διαρκείας στις θύρες 5 και 6 του ΣΕΦ",
-"url": "https://sportime.gr/olimpiakos/olympiacos-bc-sef-diarkeias-thires-5-6?utm_source=rss&utm_medium=feed&utm_campaign=feed_all",
-"source": "sportime",
-"source_name": "Sportime",
-"official": false,
-"published": "2026-12-04T15:04+00:00",
-"sport": "basket",
-"snippet": "Οι θύρες 5 και 6 εξαιρέθηκαν από την αρχική προκράτηση διαρκείας του νέου ΣΕΦ, με την ΚΑΕ Ολυμπιακός να έχει προαναγγείλει ξεχωριστή ενημέρωση.",
-"also": [],
-"id": "4fefe03dda47"
 }
 ]
 }
