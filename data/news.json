@@ -1,7 +1,19 @@
 {
-"generated_at": "2026-12-09T14:22:35+00:00",
+"generated_at": "2026-12-09T14:37:47+00:00",
 "count": 400,
 "items": [
+{
+"title": "Ολυμπιακός: Ο γρίφος της ενδεκάδας στη Σλοβενία",
+"url": "https://www.sdna.gr/podosfairo/1494928_olympiakos-o-grifos-tis-endekadas-sti-slobenia",
+"source": "sdna",
+"source_name": "SDNA",
+"official": false,
+"published": "2026-12-09T14:26+00:00",
+"sport": "football",
+"snippet": "Τρείς διαφορετικούς σχήματισμούς έχει δοκιμάσει ο Ιμανόλ Αλγκουαθίλ ενόψει της αναμέτρησης με την Τσέλιε, με τις περιορισμένες επιλογές του να...",
+"also": [],
+"id": "08bba3934416"
+},
 {
 "title": "Τα εισιτήρια του ΑΕΚ – Ολυμπιακός",
 "url": "https://www.novasports.gr/sport/mpasket/event/basket-league/article/15278571/ta-eisitiria-tou-aek-olympiakos-2/",
@@ -4985,18 +4997,6 @@
 "snippet": "Ο Ταϊρίκ Τζόουνς αισθάνθηκε ενόχληση στον αριστερό επιγονατιδικό και δε θα αγωνιστεί ξανά στο υπόλοιπο του αγώνα με τη Βιλερμπάν.",
 "also": [],
 "id": "dd3dfa6094b1"
-},
-{
-"title": "Τζόουνς: Ενοχλήσεις στο γόνατο κι ανησυχία στον Ολυμπιακό",
-"url": "https://www.eurohoops.net/el/euroleague-el-2/2044888/tzoouns-apochorise-me-enochlisis-apo-to-olimpiakos-vilermpan/",
-"source": "eurohoops",
-"source_name": "Eurohoops",
-"official": false,
-"published": "2026-12-04T20:55+00:00",
-"sport": "basket",
-"snippet": "Ο Ταϊρίκ Τζόουνς αποχώρησε με πρόβλημα τραυματισμού στον επιγονατιδικό τένοντα, από τον αγώνα του Ολυμπιακού απέναντι στη Βιλερμπάν. The post Τζόουνς…",
-"also": [],
-"id": "a5fa87c7793f"
 }
 ]
 }
