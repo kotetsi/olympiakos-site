@@ -123,7 +123,8 @@ def page(title, desc, body, active, crumbs=(), canonical="", og_image="/assets/o
 </div></header>
 <main class="wrap">{bc}{body}</main>
 <footer><div class="wrap">Ανεπίσημο site φιλάθλων, χωρίς σχέση με την ΠΑΕ ή την ΚΑΕ Ολυμπιακός.
-Τα στοιχεία συγκεντρώνονται αυτόματα από δημόσιες πηγές (football-data.co.uk, openfootball, Euroleague) και μπορεί να έχουν κενά.</div></footer>
+Τα στοιχεία συγκεντρώνονται αυτόματα από δημόσιες πηγές (football-data.co.uk, openfootball, Euroleague) και μπορεί να έχουν κενά.
+<br><a href="https://www.facebook.com/profile.php?id=61597569263557" target="_blank" rel="noopener">Ακολούθησε το Red Madness στο Facebook →</a></div></footer>
 <script>if ("serviceWorker" in navigator) navigator.serviceWorker.register("/sw.js").catch(() => {{}});</script>
 <script src="/assets/consent.js" defer></script>
 </body></html>"""
@@ -1104,7 +1105,8 @@ def nrm(x):
 DAYS_GR = ["Δευτέρα", "Τρίτη", "Τετάρτη", "Πέμπτη", "Παρασκευή", "Σάββατο", "Κυριακή"]
 SPORT_EN = {"football": "Soccer", "basket": "Basketball", "volley": "Volleyball", "polo": "Water polo", "handball": "Handball"}
 HOME_GROUND = {"football": "Γήπεδο Γεώργιος Καραϊσκάκης", "basket": "Στάδιο Ειρήνης και Φιλίας (ΣΕΦ)"}
-OLY_ORG = {"@type": "Organization", "name": "Red Madness", "url": SITE + "/", "logo": SITE + "/assets/icon-512.png"}
+FACEBOOK = "https://www.facebook.com/profile.php?id=61597569263557"
+OLY_ORG = {"@type": "Organization", "name": "Red Madness", "url": SITE + "/", "logo": SITE + "/assets/icon-512.png", "sameAs": [FACEBOOK]}
 
 KEEP_DAYS = 400  # πόσο καιρό κρατάμε τις σελίδες αγώνων (μετά το ματς γίνονται σελίδες αποτελέσματος)
 
@@ -1467,6 +1469,7 @@ def home():
 {tb}{ss}
 <h2>Αρχείο</h2><ul class="list"><li><a href="/stigmes/"><b>Οι μεγαλύτερες ευρωπαϊκές στιγμές</b></a></li><li><a href="/paiktes/">Παίκτες όλων των εποχών</a></li><li><a href="/arxeio/podosfairo/">Super League από το 1994</a></li><li><a href="/arxeio/euroleague/">Euroleague από το 2000</a></li><li><a href="/arxeio/euroleague/paiktes/">Παίκτες μπάσκετ</a></li><li><a href="/eshop/">E-shop ομάδων</a></li></ul>
 <p class="cal"><a href="/olympiakos.ics">📅 Βάλε τα ματς στο ημερολόγιό σου</a></p>
+<p class="cal"><a href="{FACEBOOK}" target="_blank" rel="noopener">👍 Ακολούθησε το Red Madness στο Facebook</a></p>
 </aside></div>"""
     write_root("index.html", page("Red Madness – Ολυμπιακός: ειδήσεις, πού θα δείτε τον αγώνα, βαθμολογία, αρχείο",
                "Όλα για τον Ολυμπιακό σε ένα site: ειδήσεις από όλα τα αθλητικά sites, τι ώρα και σε ποιο κανάλι παίζει, βαθμολογία, βίντεο, ιστορικό αρχείο και σαν σήμερα.",
