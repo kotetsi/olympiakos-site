@@ -66,7 +66,8 @@ Promise.all([fetch("/data/tv.json?t=" + Date.now(), {cache: "no-store"}).then(r 
 }).catch(() => { if (!$("list").querySelector(".tvrow")) $("next").innerHTML = '<p class="note">Το πρόγραμμα δεν φορτώθηκε. Δοκίμασε ξανά σε λίγο.</p>'; });
 </script></main>
 <footer><div class="wrap">Ανεπίσημο site φιλάθλων, χωρίς σχέση με την ΠΑΕ ή την ΚΑΕ Ολυμπιακός.
-Τα στοιχεία συγκεντρώνονται αυτόματα από δημόσιες πηγές (football-data.co.uk, openfootball, Euroleague) και μπορεί να έχουν κενά.</div></footer>
+Τα στοιχεία συγκεντρώνονται αυτόματα από δημόσιες πηγές (football-data.co.uk, openfootball, Euroleague) και μπορεί να έχουν κενά.
+<br><a href="https://www.facebook.com/profile.php?id=61597569263557" target="_blank" rel="noopener">Ακολούθησε το Red Madness στο Facebook →</a></div></footer>
 <script>if ("serviceWorker" in navigator) navigator.serviceWorker.register("/sw.js").catch(() => {});</script>
 <script src="/assets/consent.js" defer></script>
 </body></html>
