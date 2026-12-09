@@ -1,5 +1,5 @@
 {
-"generated_at": "2026-12-09T12:21:23+00:00",
+"generated_at": "2026-12-09T12:36:29+00:00",
 "count": 400,
 "items": [
 {
@@ -11,7 +11,15 @@
 "published": "2026-12-09T11:55+00:00",
 "sport": "basket",
 "snippet": "Οι παίκτες του Ολυμπιακού μοίρασαν χαμόγελα και δώρα σε μικρά παιδιά μέσω του One Tem της EuroLeague, με σύνθημα «A day as a champion, a life as a hero».",
-"also": [],
+"also": [
+{
+"source": "ertsports",
+"source_name": "ERT Sports",
+"url": "https://www.ertsports.gr/mpasket/oi-paiktes-tou-olympiakou-moirasan-xamogela-meso-tou-one-team-tis-euroleague-video/",
+"title": "Οι παίκτες του Ολυμπιακού μοίρασαν χαμόγελα μέσω του One Team της EuroLeague (video)",
+"published": "2026-12-09T12:31+00:00"
+}
+],
 "id": "5300b311ffce"
 },
 {
