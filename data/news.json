@@ -1,7 +1,19 @@
 {
-"generated_at": "2026-12-09T07:48:45+00:00",
+"generated_at": "2026-12-09T08:03:48+00:00",
 "count": 400,
 "items": [
+{
+"title": "Στην Αυστρία για την ευρωπαϊκή του πρεμιέρα ο Ολυμπιακός – Αντίπαλος η Ζαντρούγκα",
+"url": "https://www.sdna.gr/bolei/1494833_stin-aystria-gia-tin-eyropaiki-toy-premiera-o-olympiakos-antipalos-i-zantroygka",
+"source": "sdna",
+"source_name": "SDNA",
+"official": false,
+"published": "2026-12-09T07:56+00:00",
+"sport": "general",
+"snippet": "Την πρώτη του εμφάνιση στη φετινή ευρωπαϊκή σεζόν πραγματοποιεί απόψε ο Ολυμπιακός, ο οποίος βρίσκεται στην Αυστρία με στόχο να θέσει τις βάσεις για...",
+"also": [],
+"id": "73025bcd089f"
+},
 {
 "title": "Ολυμπιακός: Με Έσε η αποστολή για Σλοβενία",
 "url": "https://www.novasports.gr/sport/podosfairo/event/uefa-europa-league/article/15278119/olympiakos-me-ese-i-apostoli-gia-slovenia/",
@@ -11,7 +23,15 @@
 "published": "2026-12-09T07:47+00:00",
 "sport": "football",
 "snippet": "Οι «ερυθρόλευκοι» αναχωρούν για τη Σλοβενία, όπου την Πέμπτη θα αντιμετωπίσουν την Τσέλιε για την 6η αγωνιστική της League Phase του Europa League και στην…",
-"also": [],
+"also": [
+{
+"source": "sport-fm",
+"source_name": "Sport FM",
+"url": "http://www.sport-fm.gr/article/5166395",
+"title": "Με Έσε στη Σλοβενία ο Ολυμπιακός",
+"published": "2026-12-09T07:52+00:00"
+}
+],
 "id": "de9a01f39eeb"
 },
 {
@@ -35,7 +55,15 @@
 "published": "2026-12-09T07:36+00:00",
 "sport": "football",
 "snippet": "Ο Ολυμπιακός έκανε γνωστή την αποστολή για το παιχνίδι με την Τσέλιε λίγη ώρα πριν την αναχώρηση της ομάδας για τη Σλοβενία.",
-"also": [],
+"also": [
+{
+"source": "sportday",
+"source_name": "Sportday",
+"url": "https://sportday.gr/podosfairo/367992_olympiakos-me-ese-i-apostoli-gia-tselie.html",
+"title": "Ολυμπιακός: Με Έσε η αποστολή για Τσέλιε",
+"published": "2026-12-09T07:53+00:00"
+}
+],
 "id": "7c9ea26a5511"
 },
 {
@@ -4954,18 +4982,6 @@
 "snippet": "Ο Ζότα Σίλβα εντυπωσιάζει με τη φανέλα του Ολυμπιακού, έχει σκοράρει σε τέσσερα διαδοχικά παιχνίδια και διεκδικεί την επιστροφή του στην εθνική Πορτογαλίας.",
 "also": [],
 "id": "8b350bb7949f"
-},
-{
-"title": "ΣΕΦ: Ποιες είναι οι μεγάλες αλλαγές που εντοπίστηκαν και πότε θα μπορεί να μπει ο Ολυμπιακός στην έδρα του",
-"url": "https://www.gazzetta.gr/basketball/euroleague/2592241/sef-poies-einai-oi-megales-allages-poy-entopistikan-kai-pote-tha",
-"source": "gazzetta",
-"source_name": "Gazzetta",
-"official": false,
-"published": "2026-12-04T15:49+00:00",
-"sport": "basket",
-"snippet": "Ο Ολυμπιακός μετράει αντίστροφα για να μπει στο νέο ΣΕΦ και τα σχέδια του γηπέδου, εντυπωσιάζουν και με το παραπάνω.",
-"also": [],
-"id": "bce931587068"
 }
 ]
 }
