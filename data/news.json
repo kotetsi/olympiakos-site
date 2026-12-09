@@ -1,7 +1,19 @@
 {
-"generated_at": "2026-12-09T11:20:50+00:00",
+"generated_at": "2026-12-09T11:35:58+00:00",
 "count": 400,
 "items": [
+{
+"title": "ΑΕΚ - Ολυμπιακός: Στον «αέρα» τα εισιτήρια ενόψει του αγώνα στη SUNEL Arena",
+"url": "https://www.gazzetta.gr/basketball/basket-league/2593692/aek-olympiakos-ston-aera-ta-eisitiria-enopsei-toy-agona-sti-sunel",
+"source": "gazzetta",
+"source_name": "Gazzetta",
+"official": false,
+"published": "2026-12-09T11:28+00:00",
+"sport": "basket",
+"snippet": "Η ΚΑΕ ΑΕΚ έκανε γνωστό πως ξεκίνησε η διάθεση των εισιτηρίων για την αναμέτρηση κόντρα στον Ολυμπιακό (20//12, 13:00).",
+"also": [],
+"id": "89271305a798"
+},
 {
 "title": "Κρις Τζόουνς: Εξετάζει την πρόταση της Χάποελ Τελ Αβίβ και του Ολυμπιακού, γράφουν οι Ισραηλινοί",
 "url": "https://www.gazzetta.gr/basketball/euroleague/2593691/kris-tzooyns-exetazei-tin-protasi-tis-hapoel-tel-abib-kai-toy",
@@ -4969,18 +4981,6 @@
 "snippet": "Ο Ισπανός τεχνικός παρά το ρεπό της ομάδας του Ολυμπιακού ήταν στον Ρέντη μαζί με τους συνεργάτες του ενόψει Τσέλιε. Και παίκτες των Πειραιωτών στο…",
 "also": [],
 "id": "a0ebd26925e3"
-},
-{
-"title": "Mε ΜακΙντάιρ ο Ολυμπιακός κόντρα στην Βιλερμπάν",
-"url": "https://www.sdna.gr/mpasket/1493364_me-makintair-o-olympiakos-kontra-stin-bilermpan",
-"source": "sdna",
-"source_name": "SDNA",
-"official": false,
-"published": "2026-12-04T18:43+00:00",
-"sport": "basket",
-"snippet": "Ο Κόντι Μίλερ ΜακΙντάιρ επέστρεψε στην 12άδα του Ολυμπιακού για την αναμέτρηση κόντρα στην Βιλερμπάν (21:15).",
-"also": [],
-"id": "aa18568a1877"
 }
 ]
 }
