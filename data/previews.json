@@ -415,5 +415,19 @@
   "sport": "handball",
   "b_team": false,
   "comp": ""
+ },
+ "2026-12-15-pari-olympiakos": {
+  "title": "Παρί - Ολυμπιακός",
+  "home": "Παρί",
+  "away": "Ολυμπιακός",
+  "opp": "Παρί",
+  "oly_home": false,
+  "start": "2026-12-15T19:45+00:00",
+  "channels": [
+   "Novasports Prime"
+  ],
+  "sport": "basket",
+  "b_team": false,
+  "comp": "EuroLeague 2026/27"
  }
 }
