@@ -1,7 +1,31 @@
 {
-"generated_at": "2026-12-10T13:05:40+00:00",
+"generated_at": "2026-12-10T13:20:47+00:00",
 "count": 400,
 "items": [
+{
+"title": "Ολυμπιακός: Τι σημαίνει για τον Μαρινάκη η ήττα της Μπόντο Γκλιμτ",
+"url": "https://sportime.gr/olimpiakos/olimpiakos-ti-simeni-gia-ton-marinaki-i-itta-tis-bonto-gklimt?utm_source=rss&utm_medium=feed&utm_campaign=feed_all",
+"source": "sportime",
+"source_name": "Sportime",
+"official": false,
+"published": "2026-12-10T13:05+00:00",
+"sport": "football",
+"snippet": "Η ήττα της Μπόντο Γκλιμτ από τη Λανς και ο αγώνας με την Τσέλιε επηρεάζουν τη μάχη του Ολυμπιακού για την απευθείας συμμετοχή του στο Champions League.",
+"also": [],
+"id": "f26f52ae2ef1"
+},
+{
+"title": "Σε ομάδα της Νότιας Κορέας ο άλλοτε τεχνικός του Ολυμπιακού, Πάουλο Μπέντο",
+"url": "http://www.sport-fm.gr/article/5166650",
+"source": "sport-fm",
+"source_name": "Sport FM",
+"official": false,
+"published": "2026-12-10T13:04+00:00",
+"sport": "general",
+"snippet": "Στη Νότια Κορέα θα συνεχίσει την προπονητική του καριέρα ο άλλοτε τεχνικός του Ολυμπιακού, Πάουλο Μπέντο.",
+"also": [],
+"id": "2ebd0397d129"
+},
 {
 "title": "Οικονόμου: Όσα είπε στο Gazz Floor by Novibet για Παναθηναϊκό, Ολυμπιακό, Μάνο Παπαδόπουλο και ΕΟΚ",
 "url": "https://www.gazzetta.gr/basketball/basket-league/2593959/oikonomoy-osa-eipe-sto-gazz-floor-novibet-gia-panathinaiko",
@@ -75,14 +99,14 @@
 "id": "25a9fbc00118"
 },
 {
-"title": "Χουάντσο για το “Παναθηναϊκός – Ολυμπιακός”: “Θα είναι “πόλεμος”, ήρθε η ώρα να γυρίσουμε το… νόμισμα”",
+"title": "Χουάντσο για το “Παναθηναϊκός-Ολυμπιακός”: «Το πιο μεγάλο παιχνίδι στο μπάσκετ, ώρα να γυρίσουμε το νόμισμα»",
 "url": "https://www.eurohoops.net/el/euroleague-el-2/2047328/chouantso-gia-to-panathinaikos-olimpiakos-tha-ine-polemos-irthe-i-ora-na-girisoume-to-nomisma/",
 "source": "eurohoops",
 "source_name": "Eurohoops",
 "official": false,
 "published": "2026-12-10T12:11+00:00",
 "sport": "basket",
-"snippet": "Ο Παναθηναϊκός υποδέχεται αύριο τον Ολυμπιακό (11/12, 21:15) για την 16η αγωνιστική της κανονικής περιόδου της Ευρωλίγκας. The post Χουάντσο για το…",
+"snippet": "Ο Παναθηναϊκός υποδέχεται αύριο (11/12, 21.15) τον Ολυμπιακό για την 16η αγωνιστική της κανονικής περιόδου της Ευρωλίγκας. The post Χουάντσο για το…",
 "also": [],
 "id": "5a46222419fe"
 },
@@ -5037,30 +5061,6 @@
 "snippet": "Ολοκληρώνεται σήμερα η 9η αγωνιστική της Stoiximan GBL με δύο αναμετρήσεις, στις οποίες παίζουν οι «αιώνιοι».",
 "also": [],
 "id": "ea0e868add0d"
-},
-{
-"title": "Δόξα Λευκάδας-Ολυμπιακός: Απαιτητική έξοδος κόντρα σε επικίνδυνο αντίπαλο για τους Πειραιώτες",
-"url": "http://www.sport-fm.gr/article/5165659",
-"source": "sport-fm",
-"source_name": "Sport FM",
-"official": false,
-"published": "2026-12-06T06:07+00:00",
-"sport": "basket",
-"snippet": "Δόξα Λευκάδα και Ολυμπιακός κοντράρονται απόψε (17:30) στην αναμέτρηση με την οποία ολοκληρώνετι η 9η αγωνιστική της Stoiximan GBL!",
-"also": [],
-"id": "d9a0c4e9aaea"
-},
-{
-"title": "Ολυμπιακός: Το πιο μεγάλο κέρδος του Ιμανόλ",
-"url": "https://sportday.gr/blogs/stavros-georgakopoulos/367622_olympiakos-to-pio-megalo-kerdos-tou-imanol.html",
-"source": "sportday",
-"source_name": "Sportday",
-"official": false,
-"published": "2026-12-05T21:59+00:00",
-"sport": "football",
-"snippet": "Εχει βρει λύσεις εκεί που δεν υπήρχαν και, κυρίως, έχει περάσει στους ποδοσφαιριστές του το μήνυμα ότι άπαντες είναι χρήσιμοι...",
-"also": [],
-"id": "bfb0ceeb88d0"
 }
 ]
 }
