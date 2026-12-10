@@ -1,7 +1,19 @@
 {
-"generated_at": "2026-12-10T20:39:55+00:00",
+"generated_at": "2026-12-10T20:55:12+00:00",
 "count": 400,
 "items": [
+{
+"title": "Εργκίν Αταμάν: Η αποκάλυψη για τον Σάσα Βεζένκοφ και η ερώτηση για τον Ολυμπιακό",
+"url": "https://sportime.gr/basket/ergkin-ataman-i-apokalipsi-gia-ton-sasa-vezenkof-ke-i-erotisi-gia-ton-olimpiako?utm_source=rss&utm_medium=feed&utm_campaign=feed_all",
+"source": "sportime",
+"source_name": "Sportime",
+"official": false,
+"published": "2026-12-10T20:46+00:00",
+"sport": "basket",
+"snippet": "Ο Εργκίν Αταμάν αποκαλύπτει πόσο κοντά έφτασε ο Σάσα Βεζένκοφ στον Παναθηναϊκό και απαντά στην ερώτηση για το ενδεχόμενο να αναλάβει τον πάγκο του Ολυμπιακού.",
+"also": [],
+"id": "b8e9516ff674"
+},
 {
 "title": "Φρόιλερ: «Δημιουργήσαμε πολλές ευκαιρίες, Οι πιθανότητες για την οκτάδα εξακολουθούν να υπάρχουν»",
 "url": "https://www.ertsports.gr/omades/olympiakos/froiler-dimiourgisame-polles-eykairies-oi-pithanotites-gia-tin-oktada-eksakolouthoun-na-yparxoun/",
@@ -13,6 +25,18 @@
 "snippet": "Ο Ρέμο Φρόλιερ μίλησε για τις ευκαιρίες που απώλεσε ο Ολυμπιακός στο παιχνίδι με την Τσέλιε και τόνισε ότι οι \"ερυθρόλευκοι\" πρέπει να κερδίσουν και τα δύο…",
 "also": [],
 "id": "39b69c66e06a"
+},
+{
+"title": "Ολυμπιακός: «Όχι» στη Νότιγχαμ Φόρεστ για τον Γκουστάβο Πουέρτα - Τον ζήτησε για τον Γενάρη",
+"url": "https://sportime.gr/podosfairo/olimpiakos-ochi-sti-notigcham-forest-gia-ton-gkoustavo-pouerta-ton-zitise-gia-ton-genari?utm_source=rss&utm_medium=feed&utm_campaign=feed_all",
+"source": "sportime",
+"source_name": "Sportime",
+"official": false,
+"published": "2026-12-10T20:35+00:00",
+"sport": "football",
+"snippet": "Ο Ολυμπιακός απέρριψε το αίτημα της Νότιγχαμ Φόρεστ για τον Γκουστάβο Πουέρτα τον Ιανουάριο, με τη μετακίνησή του στην Αγγλία να δρομολογείται για το καλοκαίρι.",
+"also": [],
+"id": "d272881f4d5f"
 },
 {
 "title": "Ολυμπιακός: Ο Ιμανόλ Αλγουαθίλ είδε… εμφάνιση πρωταθλητή στη Σλοβενία",
@@ -5074,30 +5098,6 @@
 "snippet": "Η Ρόμα παρακολουθεί στενά τον Λορέντσο Πιρόλα, ενώ ο Ολυμπιακός προετοιμάζεται για την Τσέλιε. Η επιστροφή του Έσε, οι απουσίες και οι σκέψεις του Αλγκουαθίλ…",
 "also": [],
 "id": "e3d6adced034"
-},
-{
-"title": "Αποθέωση για Παυλίδη στην Πορτογαλία: «Γίνεται θρύλος της Μπενφίκα»",
-"url": "https://www.sdna.gr/podosfairo/1494097_apotheosi-gia-paylidi-stin-portogalia-ginetai-thrylos-tis-mpenfika",
-"source": "sdna",
-"source_name": "SDNA",
-"official": false,
-"published": "2026-12-07T03:29+00:00",
-"sport": "football",
-"snippet": "Ο Βαγγέλης Παυλίδης πρόσθεσε ακόμη μία εντυπωσιακή επίδοση στο ενεργητικό του, με το χατ τρικ που σημείωσε το βράδυ του Σαββάτου (5/12) στην...",
-"also": [],
-"id": "cc90a77d1539"
-},
-{
-"title": "Παναθηναϊκός και ΟΦΗ οι μεγάλοι κερδισμένοι του πρώτου γύρου με +14 σε βαθμούς - Η πτώση Ολυμπιακού, ΑΕΚ και ΠΑΟΚ",
-"url": "https://www.sdna.gr/podosfairo/1494077_panathinaikos-kai-ofi-oi-megaloi-kerdismenoi-toy-protoy-gyroy-me-14-se-bathmoys",
-"source": "sdna",
-"source_name": "SDNA",
-"official": false,
-"published": "2026-12-07T00:14+00:00",
-"sport": "football",
-"snippet": "Ολοκληρώθηκε ο πρώτος γύρος του πρωταθλήματος της Super League, με τον Παναθηναϊκό να παίρνει τον άτυπο τίτλο του πρωταθλητή χειμώνα, παρουσιάζοντας...",
-"also": [],
-"id": "85e88a62b0dc"
 }
 ]
 }
