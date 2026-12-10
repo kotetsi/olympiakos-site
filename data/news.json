@@ -1,7 +1,19 @@
 {
-"generated_at": "2026-12-10T08:17:57+00:00",
+"generated_at": "2026-12-10T08:33:12+00:00",
 "count": 400,
 "items": [
+{
+"title": "Παναθηναϊκός - Ολυμπιακός: Αυτοί είναι οι διαιτητές του ντέρμπι",
+"url": "https://www.gazzetta.gr/basketball/euroleague/2593906/panathinaikos-olympiakos-aytoi-einai-oi-diaitites-toy-ntermpi",
+"source": "gazzetta",
+"source_name": "Gazzetta",
+"official": false,
+"published": "2026-12-10T08:32+00:00",
+"sport": "basket",
+"snippet": "Με δύο Ισπανούς και έναν Σλοβένο η διαιτητική τριάδα για το Παναθηναϊκός - Ολυμπιακός της Euroleague.",
+"also": [],
+"id": "8d1a150c2f6e"
+},
 {
 "title": "Ναβάρο στο Eurohoops: “Ολυμπιακός και Παναθηναϊκός έχουν τα καλύτερα ρόστερ, όμως η Βαλένθια έδειξε κι άλλον δρόμο”",
 "url": "https://www.eurohoops.net/el/trademarks-el/2047116/navaro-sto-eurohoops-olimpiakos-ke-panathinaikos-echoun-ta-kalitera-roster-omos-i-valenthia-edixe-ki-allon-dromo/",
@@ -4994,18 +5006,6 @@
 "snippet": "Σε μία από τις κορυφαίες στιγμές ενώπιον των δικαστηρίων η ΚΑΕ Ολυμπιακός κατέθεσε έγγραφο υπόμνημα υποστηρίζοντας πως «η έκφραση τράκης δεν αφορά...",
 "also": [],
 "id": "87e20d053480"
-},
-{
-"title": "Παναγιώτης Φασούλας: Ο πρώτος αγώνας του στο Αλεξάνδρειο με τη φανέλα του Ολυμπιακού",
-"url": "https://sportday.gr/basket/367542_panagiotis-fasoulas-o-protos-agonas-tou-sto-aleksandreio-me-ti-fanela-tou-olympiakou.html",
-"source": "sportday",
-"source_name": "Sportday",
-"official": false,
-"published": "2026-12-05T12:59+00:00",
-"sport": "basket",
-"snippet": "Ο ΠΑΟΚ νίκησε τον Ολυμπιακό με 84-71 στις 5 Δεκεμβρίου 1993, όμως στο επίκεντρο βρέθηκε ο Παναγιώτης Φασούλας, ο οποίος στην πρώτη του εμφάνιση ως αντίπαλος…",
-"also": [],
-"id": "dad090aef644"
 }
 ]
 }
