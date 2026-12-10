@@ -1,7 +1,51 @@
 {
-"generated_at": "2026-12-10T16:22:30+00:00",
+"generated_at": "2026-12-10T16:37:45+00:00",
 "count": 400,
 "items": [
+{
+"title": "Η ενδεκάδα του Ολυμπιακού απέναντι στη Τσέλιε",
+"url": "https://www.ertsports.gr/podosfairo/europa-league/i-endekada-tou-olympiakou-apenanti-sti-tselie/",
+"source": "ertsports",
+"source_name": "ERT Sports",
+"official": false,
+"published": "2026-12-10T16:33+00:00",
+"sport": "football",
+"snippet": "Ο Ιμανόλ Αλγουαθίλ έκανε γνωστές τις επιλογές του για την αναμέτρηση του Ολυμπιακού απέναντι στην Τσέλιε στη Σλοβενία στο πλαίσιο της 6ης αγωνιστικής της…",
+"also": [],
+"id": "ecbe12faf68d"
+},
+{
+"title": "Τσέλιε - Ολυμπιακός: Η ενδεκάδα που επέλεξε ο Αλγκουαθίλ",
+"url": "https://www.gazzetta.gr/football/europa-league/2593860/olympiakos-oi-11-toy-algkoyathil-gia-mats-me-ti-tselie",
+"source": "gazzetta",
+"source_name": "Gazzetta",
+"official": false,
+"published": "2026-12-10T16:32+00:00",
+"sport": "football",
+"snippet": "Οι εκλεκτοί του Βάσκου τεχνικού του Ολυμπιακού για την αναμέτρηση με την Τσέλιε στη Σλοβενία. Αποστολή Δημήτρης Τομαράς.",
+"also": [],
+"id": "3ff7549e129f"
+},
+{
+"title": "Ολυμπιακός: Αυτή είναι η ενδεκάδα κόντρα στην Τσέλιε",
+"url": "https://sportday.gr/podosfairo/368150_olympiakos-afti-einai-i-endekada-kontra-stin-tselie.html",
+"source": "sportday",
+"source_name": "Sportday",
+"official": false,
+"published": "2026-12-10T16:32+00:00",
+"sport": "football",
+"snippet": "Η ενδεκάδα του Ολυμπιακού για την αποψινή εκτός έδρας αναμέτρηση απέναντι στην Τσέλιε (19:45).",
+"also": [
+{
+"source": "novasports",
+"source_name": "Novasports",
+"url": "https://www.novasports.gr/sport/podosfairo/event/uefa-europa-league/article/15280766/olympiakos-i-endekada-kontra-stin-tselie-video/",
+"title": "Ολυμπιακός: Η ενδεκάδα κόντρα στην Τσέλιε (video)",
+"published": "2026-12-10T16:34+00:00"
+}
+],
+"id": "71230aa149ce"
+},
 {
 "title": "Ποδόσφαιρο: Ήρθε η ώρα του ΠΑΟΚ να επιστρέψει στην Τούμπα – Μπάσκετ: Αυτός ο ΠΑΟΚ μπορεί να κερδίσει τον Ολυμπιακό στην Αθήνα!",
 "url": "https://www.metrosport.gr/podosfairo-irthe-i-ora-toy-paok-na-epistrepsei-stin-toympa-mpasket-aytos-o-paok-mporei-na-kerdisei-ton-olympiako-stin-athina-1336569",
@@ -5041,42 +5085,6 @@
 "snippet": "Οι Σέρβοι βάζουν τον Άρη στο παιχνίδι για τον Τάιλερ Ντόρσεϊ μαζί με τον ΠΑΟΚ και τη Χάποελ Τελ Αβίβ. Η διάψευση του Ολυμπιακού και οι κινήσεις του παίκτη.",
 "also": [],
 "id": "654b498947ec"
-},
-{
-"title": "Ολυμπιακός: «Καμία διαπραγμάτευση με καμία ομάδα»",
-"url": "https://www.metrosport.gr/olympiakos-den-yparchei-kamia-diapragmateysi-me-kamia-omada-1336090",
-"source": "metrosport",
-"source_name": "Metrosport",
-"official": false,
-"published": "2026-12-06T11:42+00:00",
-"sport": "general",
-"snippet": "Ιταλικά δημοσιεύματα που κυκλοφόρησαν κατά τη διάρκεια των τελευταίων ωρών έκαναν λόγο για τελική πρόταση, ύψους 1.5 εκατομμυρίου, του ΠΑΟΚ στον ...",
-"also": [],
-"id": "e4012e5fa411"
-},
-{
-"title": "Ολυμπιακός: Ντόμινο με Ρόμαν Γιάρεμτσουκ και Φώτη Ιωαννίδη",
-"url": "https://sportime.gr/podosfairo/olimpiakos-ntomino-me-roman-giaremtsouk-ke-foti-ioannidi?utm_source=rss&utm_medium=feed&utm_campaign=feed_all",
-"source": "sportime",
-"source_name": "Sportime",
-"official": false,
-"published": "2026-12-06T11:25+00:00",
-"sport": "football",
-"snippet": "Η Σπόρτινγκ συνδέεται με τον Ρόμαν Γιάρεμτσουκ, ο Φώτης Ιωαννίδης κοιτάζει προς την Ιταλία και ο Κρις Γουντ μπαίνει στο μεταγραφικό κάδρο του Ολυμπιακού.",
-"also": [],
-"id": "467b00ce31f8"
-},
-{
-"title": "Ολυμπιακός: «Καμία διαπραγμάτευση» (pic)",
-"url": "https://www.novasports.gr/sport/mpasket/event/basket-league/article/15272591/olympiakos-kamia-diapragmateysi-pic/",
-"source": "novasports",
-"source_name": "Novasports",
-"official": false,
-"published": "2026-12-06T11:19+00:00",
-"sport": "basket",
-"snippet": "Η «ερυθρόλευκη» ΚΑΕ θέλησε να βάλει τέλος στα δημοσιεύματα, που αναφέρουν πως υπάρχουν επαφές για την παραχώρηση παίκτη του ρόστερ, με τη συγκεκριμένη…",
-"also": [],
-"id": "c98e078c4e1e"
 }
 ]
 }
