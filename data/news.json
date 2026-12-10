@@ -1,7 +1,51 @@
 {
-"generated_at": "2026-12-10T17:07:55+00:00",
+"generated_at": "2026-12-10T17:23:07+00:00",
 "count": 400,
 "items": [
+{
+"title": "Live: Τσέλιε - Ολυμπιακός",
+"url": "https://www.sdna.gr/podosfairo/1495294_live-tselie-olympiakos",
+"source": "sdna",
+"source_name": "SDNA",
+"official": false,
+"published": "2026-12-10T17:15+00:00",
+"sport": "football",
+"snippet": "Μια πρωτοφανής αντίφαση καταγράφεται στη φετινή διοργάνωση, με έναν σύλλογο να κρατά ταυτόχρονα τα σκήπτρα στις νίκες και τις ήττες.",
+"also": [],
+"id": "b1f3bf313681"
+},
+{
+"title": "Ρογκαβόπουλος ενόψει Ολυμπιακού: «Πιστεύουμε ότι θα πάρουμε τη νίκη και θα το αποδείξουμε» (video)",
+"url": "https://www.novasports.gr/sport/mpasket/event/euroleague/article/15280826/rogkavopoulos-enopsei-olympiakou-pisteyoume-oti-tha-paroume-ti-niki-kai-tha-to-apodeiksoume-video/",
+"source": "novasports",
+"source_name": "Novasports",
+"official": false,
+"published": "2026-12-10T17:15+00:00",
+"sport": "basket",
+"snippet": "Ο διεθνής φόργουορντ του «τριφυλλιού» τόνισε πως η συγκέντρωση, η ένταση και η αποφυγή των «νεκρών» διαστημάτων θα κρίνουν την έκβαση του «αιωνίου» ντέρμπι…",
+"also": [
+{
+"source": "gazzetta",
+"source_name": "Gazzetta",
+"url": "https://www.gazzetta.gr/basketball/euroleague/2594061/rogkabopoylos-enopsei-olympiakoy-pisteyoyme-oti-tha-paroyme-ti-niki",
+"title": "Ρογκαβόπουλος ενόψει Ολυμπιακού: «Πιστεύουμε ότι θα πάρουμε τη νίκη και θα το αποδείξουμε αύριο»",
+"published": "2026-12-10T17:19+00:00"
+}
+],
+"id": "60e364b5eb74"
+},
+{
+"title": "Τσέλιε - Ολυμπιακός: Δυναμικό παρών από τους οπαδούς των Πειραιωτών",
+"url": "https://www.gazzetta.gr/football/europa-league/2594057/tselie-olympiakos-dynamiko-paron-apo-toys-opadoys-ton-peiraioton",
+"source": "gazzetta",
+"source_name": "Gazzetta",
+"official": false,
+"published": "2026-12-10T17:12+00:00",
+"sport": "football",
+"snippet": "Οι οπαδοί του Ολυμπιακού στέκονται σ' ένα ακόμα ματς δίπλα στην αγαπημένη τους ομάδα. Αποστολή στη Σλοβενία Δημήτρης Τομαράς.",
+"also": [],
+"id": "936e6e30f3f1"
+},
 {
 "title": "Σενάριο από το Ισραήλ για Ολυμπιακό και Μπάτλερ - Δεν επιβεβαιώνεται από τους Πειραιώτες",
 "url": "http://www.sport-fm.gr/article/5166683",
@@ -23,7 +67,15 @@
 "published": "2026-12-10T16:52+00:00",
 "sport": "general",
 "snippet": "Φωτογραφίες από την κερκίδα με τους φίλους του Ολυμπιακού που βρίσκονται στη Σλοβενία και στο Τσέλιε!",
-"also": [],
+"also": [
+{
+"source": "novasports",
+"source_name": "Novasports",
+"url": "https://www.novasports.gr/sport/podosfairo/event/uefa-europa-league/article/15280831/olympiakos-i-erythroleyki-kerkida-sto-tselie-pics/",
+"title": "Ολυμπιακός: Η ερυθρόλευκη κερκίδα στο Τσέλιε (pics)",
+"published": "2026-12-10T17:17+00:00"
+}
+],
 "id": "c9f4188d605d"
 },
 {
@@ -5055,42 +5107,6 @@
 "snippet": "Η αναμέτρηση ανάμεσα στην Ζάκυνθο και τον Ολυμπιακό Β', ολοκληρώθηκε με νίκη των φιλοξενούμενων (0-1) για την 14η αγωνιστική της Super League 2.",
 "also": [],
 "id": "9fe0fd641623"
-},
-{
-"title": "Ζάκυνθος - Ολυμπιακός Β 0-1",
-"url": "https://www.sdna.gr/podosfairo/1493911_zakynthos-olympiakos-b-0-1",
-"source": "sdna",
-"source_name": "SDNA",
-"official": false,
-"published": "2026-12-06T13:49+00:00",
-"sport": "football",
-"snippet": "Ο Ολυμπιακός Β πέτυχε την πρώτη του νίκη μετά από τρεις μήνες, επικρατώντας εκτός έδρας της Ζακύνθου (0-1).",
-"also": [],
-"id": "609f8128ca38"
-},
-{
-"title": "Έμειναν στο 2-2 οι Παίδες με ΑΕΚ",
-"url": "https://www.olympiacos.org/2026/12/06/emeinan-sto-2-2-oi-paides-me-aek/",
-"source": "olympiacos-org",
-"source_name": "Olympiacos.org",
-"official": true,
-"published": "2026-12-06T13:44+00:00",
-"sport": "football",
-"snippet": "Η Κ15 του Ολυμπιακού παρότι προηγήθηκε με δύο γκολ δεν κατάφερε να πάρει τη νίκη μετά το ισόπαλο 2-2 με την ΑΕΚ εκτός έδρας.",
-"also": [],
-"id": "f13b2a2f1d7b"
-},
-{
-"title": "Super League K15: ΑΕΚ - Ολυμπιακός 2-2",
-"url": "http://www.sport-fm.gr/article/5165829",
-"source": "sport-fm",
-"source_name": "Sport FM",
-"official": false,
-"published": "2026-12-06T13:43+00:00",
-"sport": "football",
-"snippet": "ΑΕΚ και Ολυμπιακός ήρθαν ισόπαλοι 2-2 για τη 13η αγωνιστική του Πρωταθλήματος Κ15 της Super League.",
-"also": [],
-"id": "8680aba30909"
 }
 ]
 }
