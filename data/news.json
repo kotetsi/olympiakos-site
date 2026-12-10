@@ -1,7 +1,31 @@
 {
-"generated_at": "2026-12-10T09:48:49+00:00",
+"generated_at": "2026-12-10T10:03:57+00:00",
 "count": 400,
 "items": [
+{
+"title": "Για το διπλό Παναθηναϊκός και Ολυμπιακός, για το θαύμα ο ΟΦΗ κόντρα στον Παυλίδη με Super Ενισχυμένες Αποδόσεις έως το 4.00!*",
+"url": "https://www.novasports.gr/category/every-day-bet/article/15279988/gia-to-diplo-panathinaikos-kai-olympiakos-gia-to-thayma-o-ofi-kontra-ston-paylidi-me-super-enisxymenes-apodoseis-eos-to-4-00/",
+"source": "novasports",
+"source_name": "Novasports",
+"official": false,
+"published": "2026-12-10T09:50+00:00",
+"sport": "football",
+"snippet": "Η Φράιμπουργκ υποδέχεται τον Παναθηναϊκό, ο Ολυμπιακός δοκιμάζεται στην έδρα της Τσέλιε και ο ΟΦΗ αντιμετωπίζει την Μπενφίκα του Βαγγέλη Παυλίδη. Τρεις…",
+"also": [],
+"id": "8f8fe412b123"
+},
+{
+"title": "Ολυμπιακός: Το παράξενο σενάριο του Αλγουαθίλ με την Τορένσε",
+"url": "https://sportime.gr/olimpiakos/olimpiakos-to-paraxeno-senario-tou-algouathil-me-tin-torense?utm_source=rss&utm_medium=feed&utm_campaign=feed_all",
+"source": "sportime",
+"source_name": "Sportime",
+"official": false,
+"published": "2026-12-10T09:43+00:00",
+"sport": "football",
+"snippet": "Η Τορένσε βρίσκεται στους πιθανούς αντιπάλους του Ολυμπιακού στα πλέι οφ του Europa League και ο Αλγουαθίλ θα έχει τη δυνατότητα να αλλάξει την ευρωπαϊκή λίστα.",
+"also": [],
+"id": "71ef80268acd"
+},
 {
 "title": "«Να κλείσουν τα σύνορα»: Όταν ο Ολυμπιακός έχασε 7-0 από την Γιουβέντους (vid+pics)",
 "url": "https://www.sdna.gr/podosfairo/1495192_na-kleisoyn-ta-synora-otan-o-olympiakos-ehase-7-0-apo-tin-gioybentoys-vidpics",
@@ -79,7 +103,15 @@
 "published": "2026-12-10T08:33+00:00",
 "sport": "basket",
 "snippet": "Όλα είναι έτοιμα για το μεγάλο ευρωπαϊκό ντέρμπι ανάμεσα στον Παναθηναϊκό και τον Ολυμπιακό, το οποίο θα διεξαχθεί την Παρασκευή 11 Δεκεμβρίου (21:15…",
-"also": [],
+"also": [
+{
+"source": "metrosport",
+"source_name": "Metrosport",
+"url": "https://www.metrosport.gr/oi-diaitites-toy-megaloy-ntermpi-panathinaikos-aktor-olympiakos-1336543",
+"title": "Παναθηναϊκός AKTOR-Ολυμπιακός: Οι διαιτητές του μεγάλου ντέρμπι",
+"published": "2026-12-10T09:45+00:00"
+}
+],
 "id": "741e27bdfa26"
 },
 {
@@ -4982,30 +5014,6 @@
 "snippet": "Η επόμενη μέρα του Πελίστρι, οι πρώτες κουβέντες της ΑΕΚ με τον Μπότη, τα δεδομένα για Τσιμίκα και οι εκκρεμότητες του ΠΑΟΚ στο μεταγραφικό παζάρι.",
 "also": [],
 "id": "57614906ef16"
-},
-{
-"title": "Συνέχισαν με νίκες Ολυμπιακός και ΑΕΚ στη Handball Premier",
-"url": "https://www.sdna.gr/hantmpol/1493641_synehisan-me-nikes-olympiakos-kai-aek-sti-handball-premier",
-"source": "sdna",
-"source_name": "SDNA",
-"official": false,
-"published": "2026-12-05T15:57+00:00",
-"sport": "handball",
-"snippet": "Χωρίς να συναντήσουν ιδιαίτερες δυσκολίες, Ολυμπιακός και ΑΕΚ συνέχισαν νικηφόρα τις υποχρεώσεις τους στο πλαίσιο της 11ης αγωνιστικής της Handball...",
-"also": [],
-"id": "0dd3b5b55969"
-},
-{
-"title": "Ολυμπιακός - Φοίνικας Σύρου 3-0:Ακόμα μια νίκη και δεύτερη θέση για «ερυθρόλευκους»",
-"url": "https://www.gazzetta.gr/volleyball/volley-league/2592567/olympiakos-foinikas-syroy-3-0akoma-mia-niki-kai-deyteri-thesi-gia",
-"source": "gazzetta",
-"source_name": "Gazzetta",
-"official": false,
-"published": "2026-12-05T15:45+00:00",
-"sport": "volley",
-"snippet": "Την αγωνιστική του άνοδο επιβεβαίωσε και κόντρα στον Φοίνικα Σύρου ο Ολυμπιακός. Οι Πειραιώτες επικράτησαν με 3-0 των Συριανών και ανέβηκαν στην 2η θέση της…",
-"also": [],
-"id": "dbbad8eee841"
 }
 ]
 }
