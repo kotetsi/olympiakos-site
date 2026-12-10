@@ -1,7 +1,19 @@
 {
-"generated_at": "2026-12-10T15:52:07+00:00",
+"generated_at": "2026-12-10T16:07:22+00:00",
 "count": 400,
 "items": [
+{
+"title": "«Ολυμπιακός και Παναθηναϊκός κρατάνε την τύχη στα χέρια τους για το Champions League»",
+"url": "https://www.gazzetta.gr/football/champions-league/2594036/olympiakos-kai-panathinaikos-kratane-tin-tyhi-sta-heria-toys-gia",
+"source": "gazzetta",
+"source_name": "Gazzetta",
+"official": false,
+"published": "2026-12-10T16:00+00:00",
+"sport": "football",
+"snippet": "Η ανάρτηση του Ανδρέα Δημάτου για τον Ολυμπιακό και τον Παναθηναϊκό και τις πιθανότητες για τη συμμετοχή στο επόμενο Champions League.",
+"also": [],
+"id": "a54c24a57977"
+},
 {
 "title": "Ολυμπιακός και Παναθηναϊκός παίζουν από τώρα και για το Champions League της επόμενης σεζόν!",
 "url": "https://sportime.gr/podosfairo/olimpiakos-ke-panathinaikos-pezoun-apo-tora-ke-gia-to-champions-league-tis-epomenis-sezon?utm_source=rss&utm_medium=feed&utm_campaign=feed_all",
@@ -37,6 +49,18 @@
 "snippet": "Ο Χρήστος Μπαφές μίλησε στο EOK WEB Radio και αναφέρθηκε στο ζήτημα της ανακατασκευής του νέου ΣΕΦ με τον Διευθυντή αγωνιστικού τμήματος να αναφέρει πως το νέο…",
 "also": [],
 "id": "87d4aa43431b"
+},
+{
+"title": "Μάχη κορυφής χωρίς φαβορί: Όσα λένε οι αριθμοί για το Παναθηναϊκός-Ολυμπιακός!",
+"url": "http://www.sport-fm.gr/article/5166668",
+"source": "sport-fm",
+"source_name": "Sport FM",
+"official": false,
+"published": "2026-12-10T15:27+00:00",
+"sport": "basket",
+"snippet": "Παναθηναϊκός και Ολυμπιακός, οι δύο κορυφαίες ομάδες της EuroLeague, κοντράρονται σε ένα ντέρμπι με ξεχωριστό ενδιαφέρον και βάσει αριθμών.",
+"also": [],
+"id": "980451476638"
 },
 {
 "title": "Μπαφές: «Η κατασκευή του νέου ΣΕΦ είναι πιο σημαντική απ’ όλους τους τίτλους»",
@@ -5061,30 +5085,6 @@
 }
 ],
 "id": "bd0d5235e1d0"
-},
-{
-"title": "Δόξα Λευκάδας – Ολυμπιακός: Η ώρα, το κανάλι, δείτε ΕΔΩ LIVE το ματς",
-"url": "https://sportime.gr/basket/doxa-lefkadas-olimpiakos-i-ora-to-kanali-dite-edo-live-to-mats?utm_source=rss&utm_medium=feed&utm_campaign=feed_all",
-"source": "sportime",
-"source_name": "Sportime",
-"official": false,
-"published": "2026-12-06T11:04+00:00",
-"sport": "basket",
-"snippet": "Ο Ολυμπιακός αντιμετωπίζει εκτός έδρας τη Δόξα Λευκάδας για την 9η αγωνιστική της GBL. Η ώρα, το κανάλι και η LIVE μετάδοση του αγώνα.",
-"also": [],
-"id": "871538b19b46"
-},
-{
-"title": "Τελειώνει την υπόθεση Ντόρσεϊ ο ΠΑΟΚ και ο Ολυμπιακός ακολουθεί",
-"url": "https://sportime.gr/basket/telioni-tin-ipothesi-ntorsei-o-paok-ke-o-olimpiakos-akolouthi?utm_source=rss&utm_medium=feed&utm_campaign=feed_all",
-"source": "sportime",
-"source_name": "Sportime",
-"official": false,
-"published": "2026-12-06T11:04+00:00",
-"sport": "basket",
-"snippet": "Ο ΠΑΟΚ προσφέρει έως 1,5 εκατ. ευρώ στον Ολυμπιακό και πάνω από 3 εκατ. ευρώ ετησίως στον Τάιλερ Ντόρσεϊ, αλλάζοντας τα δεδομένα των διαπραγματεύσεων.",
-"also": [],
-"id": "ad57f6580bb8"
 }
 ]
 }
