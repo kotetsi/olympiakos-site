@@ -1,7 +1,31 @@
 {
-"generated_at": "2026-12-10T15:37:00+00:00",
+"generated_at": "2026-12-10T15:52:07+00:00",
 "count": 400,
 "items": [
+{
+"title": "Ολυμπιακός και Παναθηναϊκός παίζουν από τώρα και για το Champions League της επόμενης σεζόν!",
+"url": "https://sportime.gr/podosfairo/olimpiakos-ke-panathinaikos-pezoun-apo-tora-ke-gia-to-champions-league-tis-epomenis-sezon?utm_source=rss&utm_medium=feed&utm_campaign=feed_all",
+"source": "sportime",
+"source_name": "Sportime",
+"official": false,
+"published": "2026-12-10T15:43+00:00",
+"sport": "football",
+"snippet": "Ο Ανδρέας Δημάτος εξηγεί πώς Ολυμπιακός και Παναθηναϊκός μπορούν από τώρα να δημιουργήσουν ευνοϊκές προϋποθέσεις για το Champions League της νέας σεζόν.",
+"also": [],
+"id": "0f0be219191e"
+},
+{
+"title": "Με… προϋποθέσεις τα εισιτήρια του Ατρόμητου για το ματς με τον Ολυμπιακό",
+"url": "https://www.novasports.gr/sport/podosfairo/event/super-league-1/article/15280622/me-proypotheseis-ta-eisitiria-tou-atromitou-gia-to-mats-me-ton-olympiako/",
+"source": "novasports",
+"source_name": "Novasports",
+"official": false,
+"published": "2026-12-10T15:36+00:00",
+"sport": "football",
+"snippet": "Ειδικούς όρους στη διάθεση των εισιτηρίων για την εντός έδρας αναμέτρηση της Κυριακής (13/12) με τον Ολυμπιακό έθεσε η ΠΑΕ Ατρόμητος. Δικαίωμα αγοράς…",
+"also": [],
+"id": "29d4ae1f1a08"
+},
 {
 "title": "Μπαφές: «Το νέο ΣΕΦ θα είναι πιο σημαντικό απ΄ όλους τους τίτλους»",
 "url": "https://www.ertsports.gr/mpasket/mpafes-to-neo-sef-tha-einai-pio-simantiko-ap-olous-tous-titlous/",
@@ -23,7 +47,15 @@
 "published": "2026-12-10T15:24+00:00",
 "sport": "basket",
 "snippet": "Ο Χρήστος Μπαφές μίλησε για το νέο ΣΕΦ, την καθημερινότητα στον Ολυμπιακό, αλλά και την κατάκτηση της EuroLeague.",
-"also": [],
+"also": [
+{
+"source": "novasports",
+"source_name": "Novasports",
+"url": "https://www.novasports.gr/sport/mpasket/event/euroleague/article/15280625/mpafes-i-kataskeyi-tou-neou-sef-einai-pio-simantiki-apo-olous-tous-titlous/",
+"title": "Μπαφές: «Η κατασκευή του νέου ΣΕΦ είναι πιο σημαντική από όλους τους τίτλους»",
+"published": "2026-12-10T15:40+00:00"
+}
+],
 "id": "1dcfabb40076"
 },
 {
@@ -83,7 +115,15 @@
 "published": "2026-12-10T15:04+00:00",
 "sport": "basket",
 "snippet": "Ο Sports Director του Ολυμπιακού, Χρήστος Μπαφές, μίλησε για το βάρος της ευθύνης που υπάρχει στην ομάδα του Πειραιά και για την σιγουριά που προσφέρουν οι…",
-"also": [],
+"also": [
+{
+"source": "sport-fm",
+"source_name": "Sport FM",
+"url": "http://www.sport-fm.gr/article/5166670",
+"title": "Μπαφές: «Ο Ολυμπιακός είναι το μεγαλύτερο καράβι του κόσμου με τους καλύτερους καπετάνιους»",
+"published": "2026-12-10T15:40+00:00"
+}
+],
 "id": "6b16cabfa240"
 },
 {
@@ -837,7 +877,15 @@
 "published": "2026-12-10T06:07+00:00",
 "sport": "football",
 "snippet": "Η ώρα και το κανάλι μετάδοσης της σημερινής (10/12) εκτός έδρας μάχης του Ολυμπιακού με την Τσέλιε για το Europa League.",
-"also": [],
+"also": [
+{
+"source": "sportime",
+"source_name": "Sportime",
+"url": "https://sportime.gr/podosfairo/tselie-olimpiakos-i-ora-ke-to-kanali-tou-agona-gia-to-europa-league?utm_source=rss&utm_medium=feed&utm_campaign=feed_all",
+"title": "Τσέλιε – Ολυμπιακός: Η ώρα και το κανάλι του αγώνα για το Europa League",
+"published": "2026-12-10T15:34+00:00"
+}
+],
 "id": "4295b00fac08"
 },
 {
@@ -5037,30 +5085,6 @@
 "snippet": "Ο ΠΑΟΚ προσφέρει έως 1,5 εκατ. ευρώ στον Ολυμπιακό και πάνω από 3 εκατ. ευρώ ετησίως στον Τάιλερ Ντόρσεϊ, αλλάζοντας τα δεδομένα των διαπραγματεύσεων.",
 "also": [],
 "id": "ad57f6580bb8"
-},
-{
-"title": "Τελειώνει την υπόθεση Ντόρσεϊ ο ΠΑΟΚ; - Τι λέει ο Ολυμπιακός",
-"url": "https://sportime.gr/basket/telioni-tin-ipothesi-ntorsei-o-paok-ti-lei-o-olimpiakos?utm_source=rss&utm_medium=feed&utm_campaign=feed_all",
-"source": "sportime",
-"source_name": "Sportime",
-"official": false,
-"published": "2026-12-06T11:04+00:00",
-"sport": "basket",
-"snippet": "Ο ΠΑΟΚ προσφέρει έως 1,5 εκατ. ευρώ στον Ολυμπιακό και πάνω από 3 εκατ. ευρώ ετησίως στον Τάιλερ Ντόρσεϊ, αλλάζοντας τα δεδομένα των διαπραγματεύσεων.",
-"also": [],
-"id": "1349655482a0"
-},
-{
-"title": "Ολυμπιακός: Η αντίδραση της ΚΑΕ στα σενάρια για Ντόρσεϊ",
-"url": "https://sportday.gr/basket/367650_kae-olympiakos-i-antidrasi-tis-kae-sta-senaria-gia-ntorsei.html",
-"source": "sportday",
-"source_name": "Sportday",
-"official": false,
-"published": "2026-12-06T11:02+00:00",
-"sport": "basket",
-"snippet": "Σε επίσημη τοποθέτηση σχετικά με τα δημοσιεύματα που αφορούν το ρόστερ του προχώρησε η ΚΑΕ Ολυμπιακός, θέλοντας να ξεκαθαρίσει το τοπίο γύρω από τα σενάρια που…",
-"also": [],
-"id": "0d5760323d0d"
 }
 ]
 }
