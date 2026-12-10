@@ -9,39 +9,201 @@
    ],
    "updated": "2026-12-09",
    "sources": [
-    {"name": "Mpaladofatses", "url": "https://mpaladofatses.gr/%CE%BF%CE%BB%CF%85%CE%BC%CF%80%CE%B9%CE%B1%CE%BA%CF%8C%CF%82-%CE%B1%CE%BD%CE%B1%CE%BA%CE%BF%CE%B9%CE%BD%CF%8E%CE%B8%CE%B7%CE%BA%CE%B5-%CE%B7-%CE%B1%CF%80%CE%BF%CF%83%CF%84%CE%BF%CE%BB%CE%AE-%CE%BC/"},
-    {"name": "Documento", "url": "https://www.documentonews.gr/article/algkouathil-gia-to-tselie-olybiakos-me-nootropia-protathliti-gia-to-triponto/"},
-    {"name": "MAG24", "url": "https://www.mag24.gr/i-apostoli-tou-olympiakou-gia-to-paichnidi-me-tin-tselie/"}
+    {
+     "name": "Mpaladofatses",
+     "url": "https://mpaladofatses.gr/%CE%BF%CE%BB%CF%85%CE%BC%CF%80%CE%B9%CE%B1%CE%BA%CF%8C%CF%82-%CE%B1%CE%BD%CE%B1%CE%BA%CE%BF%CE%B9%CE%BD%CF%8E%CE%B8%CE%B7%CE%BA%CE%B5-%CE%B7-%CE%B1%CF%80%CE%BF%CF%83%CF%84%CE%BF%CE%BB%CE%AE-%CE%BC/"
+    },
+    {
+     "name": "Documento",
+     "url": "https://www.documentonews.gr/article/algkouathil-gia-to-tselie-olybiakos-me-nootropia-protathliti-gia-to-triponto/"
+    },
+    {
+     "name": "MAG24",
+     "url": "https://www.mag24.gr/i-apostoli-tou-olympiakou-gia-to-paichnidi-me-tin-tselie/"
+    }
    ]
   },
   "2026-12-11-panathinaikos-olympiakos": {
    "stakes": "Το πρώτο ντέρμπι των «αιωνίων» στη φετινή EuroLeague. Ο Ολυμπιακός, κάτοχος του τίτλου, μετράει 12 νίκες και 3 ήττες σε 15 αγωνιστικές και έρχεται από 5 σερί νίκες. Με νίκη στο ΟΑΚΑ θα φτάσει τις 6 διαδοχικές.",
    "absences": [
-    "Ολυμπιακός: αμφίβολος ο Τάιρικ Τζόουνς, που βγήκε στο τρίτο δεκάλεπτο του αγώνα με τη Βιλερμπάν με ενόχληση στον τένοντα του αριστερού γονάτου."
+    "Ολυμπιακός: αμφίβολος ο Τάιρικ Τζόουνς (ενόχληση στον τένοντα του αριστερού γονάτου)· σύμφωνα με τον Μπαρτζώκα η μαγνητική δεν έδειξε σοβαρό πρόβλημα.",
+    "Ολυμπιακός: εκτός οι Μοντέρο και Ντόρσεϊ.",
+    "Παναθηναϊκός: εκτός ο Φαλ."
    ],
-   "updated": "2026-12-09",
+   "updated": "2026-12-10",
    "sources": [
-    {"name": "Eurohoops", "url": "https://www.eurohoops.net/en/euroleague/2044750/euroleague-roundup-panathinaikos-records-third-straight-win/"},
-    {"name": "basketballstats.eu", "url": "https://basketballstats.eu"}
+    {
+     "name": "Eurohoops",
+     "url": "https://www.eurohoops.net/en/euroleague/2044750/euroleague-roundup-panathinaikos-records-third-straight-win/"
+    },
+    {
+     "name": "basketballstats.eu",
+     "url": "https://basketballstats.eu"
+    },
+    {
+     "name": "Eurohoops",
+     "url": "https://www.eurohoops.net/el/trademarks-el/2046391/panathinaikos-olimpiakos-to-ntermpi-korifis-stin-evroligka-mesa-apo-tous-arithmous-pinakes/"
+    },
+    {
+     "name": "Pick and Roll",
+     "url": "https://www.pickandroll.gr/2026/12/06/ta-apotelesmata-tis-magnitikis-toy-tairik-tzooyns/"
+    },
+    {
+     "name": "Sportime",
+     "url": "https://sportime.gr/basket/olimpiakos-tris-ektos-prin-apo-to-ntermpi-me-ton-panathinaiko"
+    }
    ]
   },
   "2026-12-05-olympiakos-aek": {
    "status": "postponed",
    "updated": "2026-12-09",
    "sources": [
-    {"name": "ERT Sports", "url": "https://www.ertsports.gr/podosfairo/europa-league/olympiakos-me-to-vlemma-stin-tselie-ta-plana-tou-algouathil-kai-oi-epistrofes-audio/amp/"}
+    {
+     "name": "ERT Sports",
+     "url": "https://www.ertsports.gr/podosfairo/europa-league/olympiakos-me-to-vlemma-stin-tselie-ta-plana-tou-algouathil-kai-oi-epistrofes-audio/amp/"
+    }
    ]
   },
   "2026-11-26-olympiakos-milan": {
    "result": {
-    "home": 2, "away": 4,
+    "home": 2,
+    "away": 4,
     "scorers": "Ολυμπιακός: Μενιάν (αυτογκόλ) 31', Ζότα Σίλβα 49' · Μίλαν: Χάτσινσον 56', Σισέ 63', Πούλισιτς 71', Μορέιρα 90+5'",
     "summary": "Ο Ολυμπιακός προηγήθηκε 2-0 λίγο μετά την ανάπαυλα, όμως η Μίλαν γύρισε το ματς στο δεύτερο ημίχρονο με τέσσερα γκολ. Ήταν η πρώτη ήττα του Ολυμπιακού στο φετινό Europa League."
    },
    "updated": "2026-12-09",
    "sources": [
-    {"name": "Sky Sports", "url": "https://www.skysports.com/football/olympiakos-fc-vs-ac-milan/577824"},
-    {"name": "Flashscore", "url": "https://www.flashscore.com/news/soccer-europa-league-olympiacos-piraeus-ac-milan-report-26-11-2026/nDxBjyL5/"}
+    {
+     "name": "Sky Sports",
+     "url": "https://www.skysports.com/football/olympiakos-fc-vs-ac-milan/577824"
+    },
+    {
+     "name": "Flashscore",
+     "url": "https://www.flashscore.com/news/soccer-europa-league-olympiacos-piraeus-ac-milan-report-26-11-2026/nDxBjyL5/"
+    }
+   ]
+  },
+  "2026-12-13-atromitos-olympiakos": {
+   "stakes": "Ο Ολυμπιακός είναι 2ος στη Super League με 29 βαθμούς σε 12 αγώνες, 7 πίσω από τον πρωτοπόρο Παναθηναϊκό, ο οποίος την ίδια μέρα παίζει στην Τούμπα με τον ΠΑΟΚ. Οι «ερυθρόλευκοι» έχουν και ένα παιχνίδι λιγότερο (με την ΑΕΚ, μετατέθηκε για τις 23/12). Ο Ατρόμητος είναι 12ος με 7 βαθμούς και έρχεται από ήττα στο Αγρίνιο.",
+   "updated": "2026-12-10",
+   "sources": [
+    {
+     "name": "Gazzetta",
+     "url": "https://www.gazzetta.gr/football/superleague/2593206/bathmologia-super-league-o-panaitolikos-pire-anasa-programma-tis-14is"
+    },
+    {
+     "name": "Newsit",
+     "url": "https://www.newsit.gr/athlitika/i-vathmologia-tis-super-league-meta-ti-niki-tou-panaitolikou-epi-tou-atromitou-deite-faseis-kai-gkol-tis-13is-agonistikis/4841580/"
+    }
+   ]
+  },
+  "2026-12-13-olympiakos-paok": {
+   "stakes": "Ντέρμπι για τη 10η αγωνιστική της GBL στη Sunel Arena. Ο ΠΑΟΚ είναι πρώτος και αήττητος (9-0), ενώ ο Ολυμπιακός έχει ρεκόρ 8-1 αλλά είναι 4ος λόγω αφαίρεσης δύο βαθμών. Με νίκη οι Πειραιώτες θα δώσουν στον ΠΑΟΚ την πρώτη του ήττα και θα τον πλησιάσουν στη βαθμολογία.",
+   "updated": "2026-12-10",
+   "sources": [
+    {
+     "name": "Sportime",
+     "url": "https://sportime.gr/basket/gbl-vathmologia-monos-protos-o-paok-pou-vriskonte-olimpiakos-ke-panathinaikos"
+    },
+    {
+     "name": "Athlos News",
+     "url": "https://athlosnews.gr/1099812/kykloforoun-ta-eisitiria-gia-to-olybiakos-paok-gia-ti-10i-agonistiki-tis-gbl/"
+    }
+   ]
+  },
+  "2026-11-29-aris-olympiakos": {
+   "result": {
+    "home": 0,
+    "away": 2,
+    "scorers": "Ολυμπιακός: Ζότα Σίλβα 2 (65', 78')",
+    "summary": "Το πρώτο ημίχρονο έμεινε χωρίς γκολ, με τον Βέλιο να κρατά τον Άρη όρθιο. Στο δεύτερο ο Ζότα Σίλβα σκόραρε δύο φορές μέσα σε 13 λεπτά και χάρισε στον Ολυμπιακό το διπλό στη Θεσσαλονίκη."
+   },
+   "updated": "2026-12-10",
+   "sources": [
+    {
+     "name": "ieidiseis.gr",
+     "url": "https://www.ieidiseis.gr/athlitismos/924209/aris-olympiakos-0-2-super-league-2026/"
+    },
+    {
+     "name": "Newsit",
+     "url": "https://www.newsit.gr/athlitika/aris-olympiakos-live-gia-tin-12i-agonistiki-tis-super-league/4834522/"
+    }
+   ]
+  },
+  "2026-12-02-olympiakos-panathinaikos": {
+   "result": {
+    "home": 3,
+    "away": 0,
+    "scorers": "Ολυμπιακός: Γιάρεμτσουκ 8', 51', Ζότα Σίλβα 69'",
+    "summary": "Ο Γιάρεμτσουκ άνοιξε το σκορ νωρίς με κεφαλιά και έκανε το 2-0 στην αρχή του δεύτερου μέρους· ο Ζότα Σίλβα έκλεισε τον λογαριασμό σε αντεπίθεση. Με τη νίκη ο Ολυμπιακός τερμάτισε πρώτος στη League Phase του Κυπέλλου."
+   },
+   "updated": "2026-12-10",
+   "sources": [
+    {
+     "name": "Τα Νέα",
+     "url": "https://www.tanea.gr/2026/12/02/sports/football/olympiakos-panathinaikos-3-0-erythroleykos-thriamvos-me-protagonisti-ton-giaremtsouk/"
+    },
+    {
+     "name": "Το Βήμα",
+     "url": "https://www.tovima.gr/2026/12/02/sports/olympiakos-panathinaikos-3-0-o-giaremptsouk-evale-ti-sfragida-stin-erythroleyki-triara"
+    }
+   ]
+  },
+  "2026-12-02-paok-olympiakos": {
+   "result": {
+    "home": 32,
+    "away": 32,
+    "scorers": "Ολυμπιακός: Σμιτ 8, Παπαβασίλης 8",
+    "summary": "Ο ΠΑΟΚ είχε προβάδισμα λίγα λεπτά πριν το τέλος, όμως ο Ολυμπιακός έκλεισε με σερί και ο Σμιτ ισοφάρισε στο τελευταίο λεπτό. Οι Πειραιώτες έμειναν αήττητοι και πρώτοι στη Handball Premier."
+   },
+   "updated": "2026-12-10",
+   "sources": [
+    {
+     "name": "Τα Νέα",
+     "url": "https://www.tanea.gr/2026/12/02/sports/o-olympiakos-ekane-tin-anatropi-stin-anatropi-kontra-ston-paok-32-32-kai-diatirise-to-aittito-tou-sti-handball-premier-vid/"
+    },
+    {
+     "name": "PaixeBala",
+     "url": "https://www.paixebala.gr/alla-athlimata/chantmpol/isopalo-to-nterbi/"
+    }
+   ]
+  },
+  "2026-12-09-zirineios-aon-olympiakos": {
+   "result": {
+    "home": 2,
+    "away": 3,
+    "scorers": "Ολυμπιακός: Μπάνιστερ 33, Μλεϊνκόβα 16, Κριβοσίσκα 13",
+    "summary": "Η ΖΑΟΝ πήρε το πρώτο σετ και είχε σετ μπολ στο δεύτερο, όμως ο Ολυμπιακός το γύρισε με τρεις διαδοχικούς άσσους της Μπάνιστερ. Μετά το 2-2 οι «ερυθρόλευκες» ανατράπηκαν από το 5-8 στο τάι μπρέικ και νίκησαν 16-14 (σετ: 18-25, 26-24, 25-15, 23-25, 16-14)."
+   },
+   "updated": "2026-12-10",
+   "sources": [
+    {
+     "name": "Τα Νέα",
+     "url": "https://www.tanea.gr/2026/12/09/sports/othersports/zaon-olympiakos-2-3-epiki-anatropi-sto-zirineio-me-protagonistria-tin-mpanister/"
+    },
+    {
+     "name": "Sport FM",
+     "url": "https://www.sport-fm.gr/article/5166493"
+    }
+   ]
+  },
+  "2026-11-29-anagennisi-karditsas-olympiakos-v": {
+   "result": {
+    "home": 0,
+    "away": 0,
+    "scorers": "",
+    "summary": "Σε βαρύ, βρεγμένο γήπεδο η Καρδίτσα είχε τις καλύτερες ευκαιρίες, αλλά ο Τσομπανίδης κράτησε το μηδέν για τον Ολυμπιακό Β'. Το παιχνίδι έληξε με ένταση ανάμεσα στους παίκτες."
+   },
+   "updated": "2026-12-10",
+   "sources": [
+    {
+     "name": "Gazzetta",
+     "url": "https://www.gazzetta.gr/football/superleague-2/2590784/anagennisi-karditsas-olympiakos-b-0-0-kollisan-sto-brohi"
+    },
+    {
+     "name": "to10.gr",
+     "url": "https://www.to10.gr/podosfero/super-league-2/4479097/anagennisi-karditsas-olybiakos-v-0-0-isopalia-sti-laspomachia/"
+    }
    ]
   }
  }
