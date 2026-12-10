@@ -1,7 +1,67 @@
 {
-"generated_at": "2026-12-10T16:37:45+00:00",
+"generated_at": "2026-12-10T16:52:47+00:00",
 "count": 400,
 "items": [
+{
+"title": "Ολυμπιακός: Σε προχωρημένες επαφές με τον Μπάτλερ σύμφωνα με τους Ισραηλινούς",
+"url": "https://www.gazzetta.gr/basketball/euroleague/2594050/olympiakos-se-prohorimenes-epafes-me-ton-mpatler-symfona-me-toys",
+"source": "gazzetta",
+"source_name": "Gazzetta",
+"official": false,
+"published": "2026-12-10T16:45+00:00",
+"sport": "basket",
+"snippet": "Ο Ολυμπιακός φαίνεται πως είναι σε προχωρημένες επαφές με τον Ερυθρό Αστέρα, για την απόκτηση του Τζάρεντ Μπάτλερ.",
+"also": [],
+"id": "76e9dd3dc01b"
+},
+{
+"title": "Τσέλιε – Ολυμπιακός: Με Γιάρεμτσουκ στην κορυφή η ενδεκάδα του Αλγουαθίλ",
+"url": "https://sportime.gr/podosfairo/tselie-olimpiakos-me-giaremtsouk-stin-korifi-i-endekada-tou-algouathil?utm_source=rss&utm_medium=feed&utm_campaign=feed_all",
+"source": "sportime",
+"source_name": "Sportime",
+"official": false,
+"published": "2026-12-10T16:44+00:00",
+"sport": "football",
+"snippet": "Με τον Ρόμαν Γιάρεμτσουκ στην κορυφή της επίθεσης παρατάσσει τον Ολυμπιακό ο Ιμανόλ Αλγουαθίλ απέναντι στην Τσέλιε για το Europa League.",
+"also": [],
+"id": "8362925afa91"
+},
+{
+"title": "Ολυμπιακός: Με Γιάρεμτσουκ στην κορυφή και Σα στον άξονα κόντρα στην Τσέλιε",
+"url": "https://www.sdna.gr/podosfairo/1495332_olympiakos-me-giaremtsoyk-stin-koryfi-kai-sa-ston-axona-kontra-stin-tselie",
+"source": "sdna",
+"source_name": "SDNA",
+"official": false,
+"published": "2026-12-10T16:38+00:00",
+"sport": "football",
+"snippet": "Γνωστή έγινε η ενδεκάδα του Ολυμπιακού για την αναμέτρηση με την Τσέλιε στη Σλοβενία, με τον Έσε να μένει στον πάγκο.",
+"also": [],
+"id": "c95668cd5f3c"
+},
+{
+"title": "«Ο Ολυμπιακός κινείται για τον Τζάρεντ Μπάτλερ — Σε προχωρημένες συζητήσεις με τον Ερυθρό Αστέρα»",
+"url": "https://www.sdna.gr/mpasket/1495331_o-olympiakos-kineitai-gia-ton-tzarent-mpatler-se-prohorimenes-syzitiseis-me-ton",
+"source": "sdna",
+"source_name": "SDNA",
+"official": false,
+"published": "2026-12-10T16:35+00:00",
+"sport": "basket",
+"snippet": "Σε προχωρημένες συζητήσεις με τον Ερυθρό Αστέρα βρίσκεται ο Ολυμπιακός για την απόκτηση του Τζάρεντ Μπάτλερ, σύμφωνα με τον δημοσιογράφο Αράλ...",
+"also": [],
+"id": "fa624ef1d100"
+},
+{
+"title": "Ολυμπιακός: Η ενδεκάδα κόντρα στην Τσέλιε (video-pic)",
+"url": "https://www.novasports.gr/sport/podosfairo/event/uefa-europa-league/article/15280766/olympiakos-i-endekada-kontra-stin-tselie-video-pic/",
+"source": "novasports",
+"source_name": "Novasports",
+"official": false,
+"published": "2026-12-10T16:34+00:00",
+"sport": "football",
+"snippet": "Ο Ρομάν Γιάρεμτσουκ θα ξεκινήσει στην κορυφή της επίθεσης, ενώ ο Σαντιάγκο Έσε, τελικά θα είναι στον πάγκο. Δείτε και ένα πολύ όμορφο βίντεο πριν την έναρξη…",
+"also": [],
+"id": "e59d9c4d5a15"
+},
 {
 "title": "Η ενδεκάδα του Ολυμπιακού απέναντι στη Τσέλιε",
 "url": "https://www.ertsports.gr/podosfairo/europa-league/i-endekada-tou-olympiakou-apenanti-sti-tselie/",
@@ -41,6 +101,13 @@
 "source_name": "Novasports",
 "url": "https://www.novasports.gr/sport/podosfairo/event/uefa-europa-league/article/15280766/olympiakos-i-endekada-kontra-stin-tselie-video/",
 "title": "Ολυμπιακός: Η ενδεκάδα κόντρα στην Τσέλιε (video)",
+"published": "2026-12-10T16:34+00:00"
+},
+{
+"source": "sport-fm",
+"source_name": "Sport FM",
+"url": "http://www.sport-fm.gr/article/5166679",
+"title": "Με Φορτούνη η ενδεκάδα του Ολυμπιακού κόντρα την Τσέλιε",
 "published": "2026-12-10T16:34+00:00"
 }
 ],
@@ -170,6 +237,13 @@
 "url": "https://www.novasports.gr/sport/mpasket/event/euroleague/article/15280625/mpafes-i-kataskeyi-tou-neou-sef-einai-pio-simantiki-apo-olous-tous-titlous/",
 "title": "Μπαφές: «Η κατασκευή του νέου ΣΕΦ είναι πιο σημαντική από όλους τους τίτλους»",
 "published": "2026-12-10T15:40+00:00"
+},
+{
+"source": "sport-fm",
+"source_name": "Sport FM",
+"url": "http://www.sport-fm.gr/article/5166670",
+"title": "Μπαφές: «Η κατασκευή του νέου ΣΕΦ είναι πιο σημαντική απ’ όλους τους τίτλους - Νιώθουμε ευλογημένοι που θα το ζήσουμε»",
+"published": "2026-12-10T15:40+00:00"
 }
 ],
 "id": "1dcfabb40076"
@@ -231,15 +305,7 @@
 "published": "2026-12-10T15:04+00:00",
 "sport": "basket",
 "snippet": "Ο Sports Director του Ολυμπιακού, Χρήστος Μπαφές, μίλησε για το βάρος της ευθύνης που υπάρχει στην ομάδα του Πειραιά και για την σιγουριά που προσφέρουν οι…",
-"also": [
-{
-"source": "sport-fm",
-"source_name": "Sport FM",
-"url": "http://www.sport-fm.gr/article/5166670",
-"title": "Μπαφές: «Ο Ολυμπιακός είναι το μεγαλύτερο καράβι του κόσμου με τους καλύτερους καπετάνιους»",
-"published": "2026-12-10T15:40+00:00"
-}
-],
+"also": [],
 "id": "6b16cabfa240"
 },
 {
@@ -5025,66 +5091,6 @@
 "snippet": "Δεν ανέδειξε νικητή το ντέρμπι των «μικρών», με ΑΕΚ και Ολυμπιακό να μένουν στην ισοπαλία (2-2) σε αναμέτρηση που διεξήχθη στο πλαίσιο της 13ης...",
 "also": [],
 "id": "411ac95f5420"
-},
-{
-"title": "Προοδευτική: Η ιστορική τριάρα στον Ολυμπιακό στο Καραϊσκάκη",
-"url": "https://sportday.gr/podosfairo/367621_proodeftiki-i-istoriki-triara-ston-olympiako-sto-karaiskaki.html",
-"source": "sportday",
-"source_name": "Sportday",
-"official": false,
-"published": "2026-12-06T12:26+00:00",
-"sport": "football",
-"snippet": "Μία από τις μεγαλύτερες νίκες της ιστορίας της σημείωσε στις 6 Δεκεμβρίου 1964 η Προοδευτική. Συνέτριψε με 3-0 τον Ολυμπιακό στο παλιό στάδιο Καραϊσκάκη και…",
-"also": [],
-"id": "6169406d96a0"
-},
-{
-"title": "Ολυμπιακός: Η καλύτερη μεταγραφή του καλοκαιριού",
-"url": "https://www.gazzetta.gr/football/superleague/2592742/olympiakos-i-kalyteri-metagrafi-toy-kalokairioy",
-"source": "gazzetta",
-"source_name": "Gazzetta",
-"official": false,
-"published": "2026-12-06T12:20+00:00",
-"sport": "football",
-"snippet": "Ο Κώστας Νικολακόπουλος «βλέπει» μέσα από το blog του στο Gazzetta την καλύτερη προσθήκη του Ολυμπιακού στις μεταγραφές του καλοκαιριού σε σχέση με τα λεφτά…",
-"also": [],
-"id": "f532320642d1"
-},
-{
-"title": "«Ο Παυλίδης γίνεται θρύλος της Μπενφίκα»",
-"url": "https://www.ertsports.gr/oi-xenitemenoi/o-paylidis-ginetai-thrylos-tis-mpenfika/",
-"source": "ertsports",
-"source_name": "ERT Sports",
-"official": false,
-"published": "2026-12-06T12:12+00:00",
-"sport": "general",
-"snippet": "Ο Βαγγέλης Παυλίδης πρόσθεσε ακόμη μία εντυπωσιακή επίδοση στο ενεργητικό του, με το χατ τρικ που σημείωσε το βράδυ του Σαββάτου (5/12) στην αναμέτρηση της…",
-"also": [],
-"id": "858a6857d87d"
-},
-{
-"title": "Ζάκυνθος - Ολυμπιακός Β",
-"url": "https://www.sdna.gr/podosfairo/1493692_zakynthos-olympiakos-b",
-"source": "sdna",
-"source_name": "SDNA",
-"official": false,
-"published": "2026-12-06T11:55+00:00",
-"sport": "football",
-"snippet": "Ισραηλινά τετρακόπτερα ρίχνουν τσιγάρα, καφέ και αναπτήρες, τυλιγμένα σε φυλλάδια σε περιοχές της Λωρίδας της Γάζας.",
-"also": [],
-"id": "859f9fa670ea"
-},
-{
-"title": "Ολυμπιακός: Σφήνα Άρη για τον Τάιλερ Ντόρσεϊ και η σωστή... στρατηγική των διαψεύσεων των «ερυθρόλευκων»",
-"url": "https://sportime.gr/basket/olimpiakos-sfina-ari-gia-ton-tailer-ntorsei-ke-i-sosti-stratigiki-ton-diapsefseon-ton-erithrolefkon?utm_source=rss&utm_medium=feed&utm_campaign=feed_all",
-"source": "sportime",
-"source_name": "Sportime",
-"official": false,
-"published": "2026-12-06T11:54+00:00",
-"sport": "basket",
-"snippet": "Οι Σέρβοι βάζουν τον Άρη στο παιχνίδι για τον Τάιλερ Ντόρσεϊ μαζί με τον ΠΑΟΚ και τη Χάποελ Τελ Αβίβ. Η διάψευση του Ολυμπιακού και οι κινήσεις του παίκτη.",
-"also": [],
-"id": "654b498947ec"
 }
 ]
 }
