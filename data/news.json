@@ -1,7 +1,19 @@
 {
-"generated_at": "2026-12-10T05:01:10+00:00",
+"generated_at": "2026-12-10T05:16:20+00:00",
 "count": 400,
 "items": [
+{
+"title": "Οι αθλητικές μεταδόσεις της ημέρας (10/12): Πού θα δούμε τις ευρωπαϊκές μάχες των Παναθηναϊκού, Ολυμπιακού, ΟΦΗ",
+"url": "https://www.sdna.gr/monimes-stiles/metadoseis-tv/1495149_oi-athlitikes-metadoseis-tis-imeras-10/12-poy-tha-doyme-tis",
+"source": "sdna",
+"source_name": "SDNA",
+"official": false,
+"published": "2026-12-10T05:14+00:00",
+"sport": "general",
+"snippet": "Δείτε αναλυτικά το σημερινό πρόγραμμα των αθλητικών μεταδόσεων.",
+"also": [],
+"id": "873d38927282"
+},
 {
 "title": "Ολυμπιακός: Τι έχουν δει από το «μυστήριο τρένο» που λέγεται Τσέλιε!",
 "url": "https://www.gazzetta.gr/football/europa-league/2593827/olympiakos-ti-ehoyn-dei-apo-mystirio-treno-poy-legetai-tselie",
@@ -5009,18 +5021,6 @@
 }
 ],
 "id": "127c10b93052"
-},
-{
-"title": "Ολυμπιακός: Το ερωτηματικό του Τζόουνς εν όψει του ντέρμπι με τον Παναθηναϊκό",
-"url": "https://www.gazzetta.gr/basketball/euroleague/2592478/olympiakos-erotimatiko-toy-tzooyns-en-opsei-toy-ntermpi-me-ton",
-"source": "gazzetta",
-"source_name": "Gazzetta",
-"official": false,
-"published": "2026-12-05T09:13+00:00",
-"sport": "basket",
-"snippet": "Ο Ταϊρίκ Τζόουνς δεν ολοκλήρωσε την αναμέτρηση με τη Βιλερμπάν λόγω ενοχλήσεων στον αριστερό επιγονατιδικό τένοντα, με το βλέμμα πλέον να στρέφεται στο ντέρμπι…",
-"also": [],
-"id": "e8fd9991ac9e"
 }
 ]
 }
