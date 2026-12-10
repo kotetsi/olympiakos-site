@@ -1,30 +1,30 @@
 {
-"generated_at": "2026-12-10T09:03:23+00:00",
+"generated_at": "2026-12-10T09:18:30+00:00",
 "count": 400,
 "items": [
+{
+"title": "«Να κλείσουν τα σύνορα»: Όταν ο Ολυμπιακός έχασε 7-0 από την Γιουβέντους (vid+pics)",
+"url": "https://www.sdna.gr/podosfairo/1495192_na-kleisoyn-ta-synora-otan-o-olympiakos-ehase-7-0-apo-tin-gioybentoys-vidpics",
+"source": "sdna",
+"source_name": "SDNA",
+"official": false,
+"published": "2026-12-10T09:03+00:00",
+"sport": "football",
+"snippet": "Πέρασαν 23 χρόνια από την μεγαλύτερη ήττα ελληνικής ομάδας στην Ευρώπη, όταν ο Ολυμπιακός συνετρίβη με 7-0 από την Γιουβέντους.",
+"also": [],
+"id": "1f3345242404"
+},
 {
 "title": "Ολυμπιακός: Τα εμφατικά “ερυθρόλευκα” διπλά στο T-Center! (videos)",
 "url": "https://www.novasports.gr/sport/mpasket/event/euroleague/article/15279227/olympiakos-ta-emfatika-erythroleyka-dipla-sto-t-center-videos/",
 "source": "novasports",
 "source_name": "Novasports",
 "official": false,
-"published": "2026-12-10T09:00+00:00",
+"published": "2026-12-10T08:58+00:00",
 "sport": "basket",
 "snippet": "Το ρολόι μετρά αντίστροφα για το πρώτο ευρωπαϊκό «αιώνιο» ραντεβού της σεζόν 2026-27. Την Παρασκευή 11 Δεκεμβρίου (21:15, Novasports Prime), το Telekom Center…",
 "also": [],
 "id": "8e4da343287b"
-},
-{
-"title": "Παναθηναϊκός – Ολυμπιακός: Οι διαιτητές στο ΟΑΚΑ",
-"url": "https://www.eurohoops.net/el/euroleague-el-2/2047236/panathinaikos-olimpiakos-i-dietites-sto-oaka-2/",
-"source": "eurohoops",
-"source_name": "Eurohoops",
-"official": false,
-"published": "2026-12-10T08:42+00:00",
-"sport": "basket",
-"snippet": "Δύο Ισπανοί κι ένας Σλοβένος θα διαιτητεύσουν το ντέρμπι \"αιωνίων\" στο ΟΑΚΑ (11/12, 21:15/Novasports Prime) για τη 16η αγωνιστική της Ευρωλίγκας. The post…",
-"also": [],
-"id": "a281bda4d527"
 },
 {
 "title": "Ολυμπιακός: Τι γίνεται αν ο Άρης πάρει άδεια για τη EuroLeague και φτάσει στον τελικό του EuroCup",
@@ -47,7 +47,15 @@
 "published": "2026-12-10T08:41+00:00",
 "sport": "basket",
 "snippet": "Γνωστοί έγιναν οι διαιτητές που θα διευθύνουν το αυριανό (11/12) ντέρμπι «αιωνίων» στο Telekom Center Athens ανάμεσα στον Παναθηναϊκό και τον Ολυμπιακό για τη…",
-"also": [],
+"also": [
+{
+"source": "eurohoops",
+"source_name": "Eurohoops",
+"url": "https://www.eurohoops.net/el/euroleague-el-2/2047136/panathinaikos-vs-olimpiakos-ta-5-korifea-ntermpi-eonion-stin-evroligka/",
+"title": "Παναθηναϊκός vs. Ολυμπιακός: Top-5 ντέρμπι “Αιωνίων” στην Ευρωλίγκα!",
+"published": "2026-12-10T09:10+00:00"
+}
+],
 "id": "4be835cfe4ef"
 },
 {
@@ -73,6 +81,18 @@
 "snippet": "Όλα είναι έτοιμα για το μεγάλο ευρωπαϊκό ντέρμπι ανάμεσα στον Παναθηναϊκό και τον Ολυμπιακό, το οποίο θα διεξαχθεί την Παρασκευή 11 Δεκεμβρίου (21:15…",
 "also": [],
 "id": "741e27bdfa26"
+},
+{
+"title": "Παναθηναϊκός – Ολυμπιακός: Οι διαιτητές στο ΟΑΚΑ",
+"url": "https://www.eurohoops.net/el/euroleague-el-2/2047236/panathinaikos-olimpiakos-i-dietites-sto-oaka-2/",
+"source": "eurohoops",
+"source_name": "Eurohoops",
+"official": false,
+"published": "2026-12-10T08:32+00:00",
+"sport": "basket",
+"snippet": "Δύο Ισπανοί κι ένας Σλοβένος θα διαιτητεύσουν το ντέρμπι \"αιωνίων\" στο ΟΑΚΑ (11/12, 21:15/Novasports Prime) για τη 16η αγωνιστική της Ευρωλίγκας. The post…",
+"also": [],
+"id": "a281bda4d527"
 },
 {
 "title": "Παναθηναϊκός - Ολυμπιακός: Αυτοί είναι οι διαιτητές του ντέρμπι",
@@ -691,7 +711,7 @@
 "id": "3483f36b329d"
 },
 {
-"title": "Η συνέντευξη Τύπου πριν τον αγώνα Ολυμπιακός – NK Celje",
+"title": "Η συνέντευξη Τύπου πριν τον αγώνα NK Celje – Ολυμπιακός",
 "url": "https://www.olympiacos.org/2026/12/09/i-synenteyksi-typou-prin-ton-agona-olympiakos-nk-celje/",
 "source": "olympiacos-org",
 "source_name": "Olympiacos.org",
@@ -4979,18 +4999,6 @@
 "snippet": "Την αγωνιστική του άνοδο επιβεβαίωσε και κόντρα στον Φοίνικα Σύρου ο Ολυμπιακός. Οι Πειραιώτες επικράτησαν με 3-0 των Συριανών και ανέβηκαν στην 2η θέση της…",
 "also": [],
 "id": "dbbad8eee841"
-},
-{
-"title": "Ολυμπιακός: Κλεισμένος ο Κινιόνιες…",
-"url": "https://sportime.gr/basket/olimpiakos-klismenos-o-kinionies?utm_source=rss&utm_medium=feed&utm_campaign=feed_all",
-"source": "sportime",
-"source_name": "Sportime",
-"official": false,
-"published": "2026-12-05T15:36+00:00",
-"sport": "basket",
-"snippet": "Ο Λέστερ Κινιόνιες φέρεται να έχει κλείσει σε ευρωπαϊκή ομάδα, σύμφωνα με τον Τόλη Κοτζιά, και τα δεδομένα της υπόθεσης για τον Ολυμπιακό.",
-"also": [],
-"id": "47fd057292c5"
 }
 ]
 }
