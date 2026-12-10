@@ -1,5 +1,5 @@
 {
-"generated_at": "2026-12-10T10:03:57+00:00",
+"generated_at": "2026-12-10T10:19:06+00:00",
 "count": 400,
 "items": [
 {
@@ -462,7 +462,15 @@
 "published": "2026-12-09T20:12+00:00",
 "sport": "general",
 "snippet": "Την Παρασκευή 11 Δεκεμβρίου, η Superbet φέρνει το 10UP* και για τον...",
-"also": [],
+"also": [
+{
+"source": "novasports",
+"source_name": "Novasports",
+"url": "https://www.novasports.gr/category/every-day-bet/article/15280005/opos-kai-na-xei-esy-pas-tameio-plironesai-an-proigithei-panathinaikos-i-olympiakos-me-10-pontous-sto-ntermpi/",
+"title": "Όπως και να ΄χει εσύ πας ταμείο: Πληρώνεσαι αν προηγηθεί Παναθηναϊκός ή Ολυμπιακός με +10 πόντους στο ντέρμπι!",
+"published": "2026-12-10T10:05+00:00"
+}
+],
 "id": "6fb8ce451fee"
 },
 {
