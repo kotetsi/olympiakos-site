@@ -1,7 +1,19 @@
 {
-"generated_at": "2026-12-10T22:26:01+00:00",
+"generated_at": "2026-12-10T22:41:10+00:00",
 "count": 400,
 "items": [
+{
+"title": "Ολυμπιακός: Ο στόχος της απευθείας πρόκρισης στη League Phase του Champions League",
+"url": "https://sportday.gr/podosfairo/368198_olympiakos-o-stochos-tis-apeftheias-prokrisis-sti-league-phase-tou-champions-league.html",
+"source": "sportday",
+"source_name": "Sportday",
+"official": false,
+"published": "2026-12-10T22:33+00:00",
+"sport": "football",
+"snippet": "Δείτε πόσους πόντους έχει ο Ολυμπιακός στην UEFA μετά την ισοπαλία με τη Φράιμπουργκ (1-1) και το σενάριο απευθείας πρόκριση στη League Phase του Champions…",
+"also": [],
+"id": "08b3728aa4ea"
+},
 {
 "title": "Ευρωλίγκα: Η βαθμολογία πριν το ντέρμπι κορυφής Παναθηναϊκός – Ολυμπιακός",
 "url": "https://www.eurohoops.net/el/euroleague-el-2/2047661/evroligka-i-vathmologia-prin-to-ntermpi-korifis-panathinaikos-olimpiakos/",
@@ -5093,26 +5105,6 @@
 "snippet": "Ο κανονισμός της UEFA περιπλέκει μια πιθανή πώληση του Λορέντσο Πιρόλα τον Ιανουάριο και επηρεάζει άμεσα τον μεταγραφικό σχεδιασμό του Ολυμπιακού.",
 "also": [],
 "id": "07b01f93b62c"
-},
-{
-"title": "Παναθηναϊκός: Meet & Greet με Διαμαντίδη, Αλβέρτη και Μπατίστ μετά το ντέρμπι με τον Ολυμπιακό",
-"url": "https://www.sdna.gr/mpasket/1494192_panathinaikos-meet-greet-me-diamantidi-alberti-kai-mpatist-meta-ntermpi-me-ton",
-"source": "sdna",
-"source_name": "SDNA",
-"official": false,
-"published": "2026-12-07T10:51+00:00",
-"sport": "basket",
-"snippet": "Μια ξεχωριστή εμπειρία περιμένει τους φιλάθλους του Παναθηναϊκού μετά την αναμέτρηση με τον Ολυμπιακό (11/12, 21:15), καθώς θα έχουν την ευκαιρία να...",
-"also": [
-{
-"source": "gazzetta",
-"source_name": "Gazzetta",
-"url": "https://www.gazzetta.gr/basketball/euroleague/2593080/panathinaikos-meet-greet-meta-ntermpi-me-ton-olympiako",
-"title": "Παναθηναϊκός: Meet & Greet μετά το ντέρμπι με τον Ολυμπιακό",
-"published": "2026-12-07T11:39+00:00"
-}
-],
-"id": "344cc3d3da41"
 }
 ]
 }
