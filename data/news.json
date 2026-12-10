@@ -1,7 +1,43 @@
 {
-"generated_at": "2026-12-10T06:01:45+00:00",
+"generated_at": "2026-12-10T06:16:54+00:00",
 "count": 400,
 "items": [
+{
+"title": "Τσέλιε - Ολυμπιακός: Η ώρα και το κανάλι μετάδοσης του αγώνα",
+"url": "https://www.gazzetta.gr/football/europa-league/2593669/tselie-olympiakos-i-ora-kai-kanali-metadosis-toy-agona",
+"source": "gazzetta",
+"source_name": "Gazzetta",
+"official": false,
+"published": "2026-12-10T06:07+00:00",
+"sport": "football",
+"snippet": "Η ώρα και το κανάλι μετάδοσης της σημερινής (10/12) εκτός έδρας μάχης του Ολυμπιακού με την Τσέλιε για το Europa League.",
+"also": [],
+"id": "4295b00fac08"
+},
+{
+"title": "Τσέλιε-Ολυμπιακός: Λειψός και στη Σλοβενία, αλλά για αποτέλεσμα 8άδας!",
+"url": "http://www.sport-fm.gr/article/5166496",
+"source": "sport-fm",
+"source_name": "Sport FM",
+"official": false,
+"published": "2026-12-10T06:07+00:00",
+"sport": "football",
+"snippet": "Ο Ολυμπιακός παρατάσσεται και στη Σλοβενία με πολλές απουσίες, αλλά στοχεύει στο τρίποντο που θα τον φέρει πιο κοντά στην πρώτη 8άδα του Europa League.",
+"also": [],
+"id": "52b8a591c7c1"
+},
+{
+"title": "Αθλητικές μεταδόσεις: Που θα δείτε το Τσέλιε-Ολυμπιακός, το Φράιμπουργκ-ΠΑΟ και το Μπενφίκα-ΟΦΗ",
+"url": "https://sportday.gr/epikairotita/368104_athlitikes-metadoseis-pou-tha-deite-to-tselie-olympiakos-to-fraimpourgk-pao-kai-to-mpenfika-ofi.html",
+"source": "sportday",
+"source_name": "Sportday",
+"official": false,
+"published": "2026-12-10T06:02+00:00",
+"sport": "football",
+"snippet": "Ξεχωρίζουν σήμερα Πέμπτη (10/12) οι ευρωπαϊκοί αγώνες των ελληνικών ομάδων, Τσέλιε-Ολυμπιακός, Φράιμπουργκ-ΠΑΟ και Μπενφίκα-ΟΦΗ",
+"also": [],
+"id": "66fd8122598b"
+},
 {
 "title": "Για την οκτάδα, μέσω... Τσέλιε ο Ολυμπιακός",
 "url": "https://www.sdna.gr/podosfairo/1495152_gia-tin-oktada-meso-tselie-o-olympiakos",
@@ -4970,42 +5006,6 @@
 "snippet": "Ο Ολυμπιακός διατηρεί σε πρώτο πλάνο την περίπτωση του Ναντίρ Ιφί, ακόμη και για το καλοκαίρι, ενώ αποσύρεται από τη διεκδίκηση του Μάρκο Γκούντουριτς.",
 "also": [],
 "id": "ec701e73c9b3"
-},
-{
-"title": "Ολυμπιακός: Γιατί θυμηθήκαμε λίγο Κωστούλα-Μουζακίτη, με Φίλη-Τουφάκη!",
-"url": "https://www.gazzetta.gr/football/superleague/2592490/olympiakos-giati-thymithikame-ligo-kostoyla-moyzakiti-me-fili-toyfaki",
-"source": "gazzetta",
-"source_name": "Gazzetta",
-"official": false,
-"published": "2026-12-05T10:18+00:00",
-"sport": "football",
-"snippet": "Ο Κ. Νικολακόπουλος γράφει στο blog του στο gazzetta για την παρουσία των δύο μικρών του Ολυμπιακού στο ντέρμπι του Κυπέλλου με τον Παναθηναϊκό.",
-"also": [],
-"id": "accd09f4f2ed"
-},
-{
-"title": "Παναθηναϊκός AKTOR-Ολυμπιακός: Διπλά εισιτήρια* για το μεγάλο ντέρμπι! (διαγωνισμός)",
-"url": "https://sportime.gr/sportime-bet/panathinaikos-aktor-olimpiakos-dipla-isitiria-gia-to-megalo-ntermpi-diagonismos?utm_source=rss&utm_medium=feed&utm_campaign=feed_all",
-"source": "sportime",
-"source_name": "Sportime",
-"official": false,
-"published": "2026-12-05T10:11+00:00",
-"sport": "basket",
-"snippet": "Το PS Blog κληρώνει δύο διπλά εισιτήρια για το ντέρμπι Παναθηναϊκού – Ολυμπιακού στη Euroleague, με τον διαγωνισμό να ολοκληρώνεται στις 6 Δεκεμβρίου.",
-"also": [],
-"id": "514f4717feba"
-},
-{
-"title": "Ολυμπιακός: Στον δρόμο της επιστροφής ο Έσε",
-"url": "https://www.novasports.gr/sport/podosfairo/event/super-league-1/article/15270510/olympiakos-ston-dromo-tis-epistrofis-o-ese/",
-"source": "novasports",
-"source_name": "Novasports",
-"official": false,
-"published": "2026-12-05T09:42+00:00",
-"sport": "football",
-"snippet": "Ο Αργεντινός μέσος αναμένεται να τεθεί στη διάθεση του Ιμανόλ Αλγουαθίλ, για την επικείμενη αναμέτρηση των Πειραιωτών με την Τσέλιε, για τη LeaguePhase του…",
-"also": [],
-"id": "b5a337040307"
 }
 ]
 }
