@@ -1,7 +1,19 @@
 {
-"generated_at": "2026-12-10T21:10:16+00:00",
+"generated_at": "2026-12-10T21:25:24+00:00",
 "count": 400,
 "items": [
+{
+"title": "Ολυμπιακός: Ο Τζάρεντ Μπάτλερ αλλάζει τον μεταγραφικό σχεδιασμό",
+"url": "https://sportime.gr/podosfairo/olimpiakos-o-tzarent-batler-allazi-ton-metagrafiko-schediasmo?utm_source=rss&utm_medium=feed&utm_campaign=feed_all",
+"source": "sportime",
+"source_name": "Sportime",
+"official": false,
+"published": "2026-12-10T21:06+00:00",
+"sport": "football",
+"snippet": "Η πιθανή απόκτηση του Τζάρεντ Μπάτλερ αλλάζει τις μεταγραφικές προτεραιότητες του Ολυμπιακού. Η αναμονή για τον Μοντέρο και ο Άλστον Τζούνιορ.",
+"also": [],
+"id": "83d55dd8250a"
+},
 {
 "title": "Αλγουαθίλ: «Είναι κρίμα που δεν κερδίσαμε και βάλαμε μόνο ένα γκολ»",
 "url": "https://www.olympiacos.org/2026/12/10/algouathil-einai-krima-pou-den-kerdisame-kai-valame-mono-ena-gkol/",
@@ -59,7 +71,15 @@
 "published": "2026-12-10T20:36+00:00",
 "sport": "football",
 "snippet": "Ο Ρέμο Φρόλιερ μίλησε για τις ευκαιρίες που απώλεσε ο Ολυμπιακός στο παιχνίδι με την Τσέλιε και τόνισε ότι οι \"ερυθρόλευκοι\" πρέπει να κερδίσουν και τα δύο…",
-"also": [],
+"also": [
+{
+"source": "novasports",
+"source_name": "Novasports",
+"url": "https://www.novasports.gr/sport/podosfairo/event/uefa-europa-league/article/15281132/froiler-oi-pithanotites-eksakolouthoun-na-yparxoun-gia-tin-oktada/",
+"title": "Φρόιλερ: «Οι πιθανότητες εξακολουθούν να υπάρχουν για την οκτάδα»",
+"published": "2026-12-10T21:16+00:00"
+}
+],
 "id": "39b69c66e06a"
 },
 {
@@ -5086,18 +5106,6 @@
 "snippet": "Ο Ιμανόλ Αλγκουαθίλ έχει ήδη κάνει την προεργασία του για την 11άδα του σημαντικότατου εκτός έδρας αγώνα του Ολυμπιακού με τη Τσέλιε.",
 "also": [],
 "id": "b10c53155d5e"
-},
-{
-"title": "Παυλίδης: Αποθέωση στην Πορτογαλία - «Γίνεται ένας ακόμη θρύλος»",
-"url": "https://www.gazzetta.gr/football/primeira-liga/2593009/paylidis-apotheosi-stin-portogalia-ginetai-enas-akomi-thrylos",
-"source": "gazzetta",
-"source_name": "Gazzetta",
-"official": false,
-"published": "2026-12-07T07:04+00:00",
-"sport": "football",
-"snippet": "Ο απόλυτος πρωταγωνιστής της Μπενφίκα είναι ο Βαγγέλης Παυλίδης, ο οποίος βρίσκει την αντίπαλη εστία με τρομερή συνέπεια. Η τελευταία του παράσταση ήταν με χατ…",
-"also": [],
-"id": "a158e4aa7d96"
 }
 ]
 }
