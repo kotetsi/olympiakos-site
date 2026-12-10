@@ -1,7 +1,135 @@
 {
-"generated_at": "2026-12-10T19:24:12+00:00",
+"generated_at": "2026-12-10T19:39:20+00:00",
 "count": 400,
 "items": [
+{
+"title": "Ολυμπιακός: Η μέρα και η ώρα του επόμενου αγώνα στη League Phase του Europa League",
+"url": "https://www.gazzetta.gr/football/europa-league/2594109/olympiakos-i-mera-kai-i-ora-toy-epomenoy-agona-sti-league-phase-toy",
+"source": "gazzetta",
+"source_name": "Gazzetta",
+"official": false,
+"published": "2026-12-10T19:36+00:00",
+"sport": "football",
+"snippet": "Για την 7η αγωνιστική της League Phase του Europa League ο Χόφενχαϊμ θα αντιμετωπίσει τη Ρεν στο Φάληρο.",
+"also": [
+{
+"source": "sportday",
+"source_name": "Sportday",
+"url": "https://sportday.gr/podosfairo/368156_olympiakos-o-antipalos-i-mera-kai-i-ora-tou-epomenou-agona-tou-europa-league.html",
+"title": "Ολυμπιακός: Ο αντίπαλος, η μέρα και η ώρα του επόμενου αγώνα του Europa League",
+"published": "2026-12-10T19:36+00:00"
+}
+],
+"id": "36da1cccc9c6"
+},
+{
+"title": "Τσέλιε - Ολυμπιακός 1-1",
+"url": "https://www.sdna.gr/podosfairo/1495381_tselie-olympiakos-1-1",
+"source": "sdna",
+"source_name": "SDNA",
+"official": false,
+"published": "2026-12-10T19:35+00:00",
+"sport": "football",
+"snippet": "Ο Ολυμπιακός πήγε στην Σλοβενία με μοναδικό στόχο το τρίποντο, όμως ένα καταπληκτικό γκολ του Βέρμπιτς έβαλε μπροστά την Τσέλιε με τους Ερυθρόλευκους...",
+"also": [],
+"id": "e876b18009e3"
+},
+{
+"title": "Τσέλιε – Ολυμπιακός 1-1: Εχασε τις ευκαιρίες, έχασε και την ευκαιρία!",
+"url": "https://www.gazzetta.gr/football/europa-league/2594107/tselie-olympiakos-1-1-ehase-tis-eykairies-ehase-kai-tin-eykairia",
+"source": "gazzetta",
+"source_name": "Gazzetta",
+"official": false,
+"published": "2026-12-10T19:35+00:00",
+"sport": "football",
+"snippet": "Ο Ολυμπιακός αιφνιδιάστηκε από την γκολάρα του Βέρμπιτς, ισοφάρισε με τον Ζότα και στην συνέχεια... σφυροκόπησε την Τσέλιε χάνοντας την μία ευκαιρία πίσω από…",
+"also": [],
+"id": "267d779f47ed"
+},
+{
+"title": "Βαθμολογία Europa League: Η θέση του Ολυμπιακού μετά την ισοπαλία με την Τσέλιε!",
+"url": "https://www.novasports.gr/sport/podosfairo/event/uefa-europa-league/article/15280628/vathmologia-europa-league-i-thesi-tou-olympiakou-meta-tin-isopalia-me-tin-tselie/",
+"source": "novasports",
+"source_name": "Novasports",
+"official": false,
+"published": "2026-12-10T19:35+00:00",
+"sport": "football",
+"snippet": "ΤΑ ΑΠΟΤΕΛΕΣΜΑΤΑ: Η ΒΑΘΜΟΛΟΓΙΑ:",
+"also": [],
+"id": "b51777c3d0ef"
+},
+{
+"title": "Τσέλιε-Ολυμπιακός 1-1: Άξιζε τη νίκη, ο Ζότα έσωσε τον βαθμό!",
+"url": "https://sportday.gr/podosfairo/368166_tselie-olympiakos-1-1-aksize-ti-niki-o-zota-esose-ton-vathmo.html",
+"source": "sportday",
+"source_name": "Sportday",
+"official": false,
+"published": "2026-12-10T19:35+00:00",
+"sport": "football",
+"snippet": "Ο Ολυμπιακός ήταν απόλυτος κυρίαρχος στην έδρα της Τσέλιε, έμεινε πίσω από γκολάρα του Βέρμπιτς και κατάφερε μονάχα να ισοφαρίσει με τον Ζότα Σίλβα...",
+"also": [],
+"id": "6becdcddf028"
+},
+{
+"title": "Τσέλιε – Ολυμπιακός 1-1: “Κόλλησε” στη Σλοβενία και έχασε ευκαιρία να πατήσει γερά στην οκτάδα",
+"url": "https://www.ertsports.gr/podosfairo/europa-league/tselie-olympiakos-1-1-kollise-sti-slovenia-kai-exase-eykairia-na-patisei-gera-stin-oktada/",
+"source": "ertsports",
+"source_name": "ERT Sports",
+"official": false,
+"published": "2026-12-10T19:34+00:00",
+"sport": "football",
+"snippet": "Ο Ολυμπιακός βρέθηκε να κυνηγά στο σκορ εξαιτίας ενός απίθανου γκολ του Βέρμπιτς και δεν κατάφερε να ανατρέψει ολοκληρωτικά την κατάσταση, αφήνοντας δύο…",
+"also": [],
+"id": "aa1d3aca0294"
+},
+{
+"title": "Ολυμπιακός: Πότε παίζει με Χόφενχαϊμ και Τορένσε – Το πρόγραμμα στο Europa League",
+"url": "https://sportime.gr/podosfairo/olimpiakos-pote-pezi-me-chofenchaim-ke-torense-to-programma-sto-europa-league?utm_source=rss&utm_medium=feed&utm_campaign=feed_all",
+"source": "sportime",
+"source_name": "Sportime",
+"official": false,
+"published": "2026-12-10T19:33+00:00",
+"sport": "football",
+"snippet": "Χόφενχαϊμ και Τορένσε είναι οι δύο τελευταίοι αντίπαλοι του Ολυμπιακού στη League Phase του Europa League, στη μάχη για την πρώτη οκτάδα.",
+"also": [],
+"id": "f35e165091a5"
+},
+{
+"title": "Ολυμπιακός: Προχωρημένες διαπραγματεύσεις για τον Τζάρεντ Μπάτλερ",
+"url": "https://sportime.gr/basket/olimpiakos-prochorimenes-diapragmatefsis-gia-ton-tzarent-batler?utm_source=rss&utm_medium=feed&utm_campaign=feed_all",
+"source": "sportime",
+"source_name": "Sportime",
+"official": false,
+"published": "2026-12-10T19:30+00:00",
+"sport": "basket",
+"snippet": "Ο Ολυμπιακός βρίσκεται σε προχωρημένες διαπραγματεύσεις με τον Ερυθρό Αστέρα για την απόκτηση του Αμερικανού γκαρντ Τζάρεντ Μπάτλερ.",
+"also": [],
+"id": "3b05fc0a598b"
+},
+{
+"title": "Τσέλιε – Ολυμπιακός: Μια ανάσα από το 2-1 με τον Σάλιακα (vid)",
+"url": "https://www.sdna.gr/podosfairo/1495376_tselie-olympiakos-mia-anasa-apo-2-1-me-ton-saliaka-vid",
+"source": "sdna",
+"source_name": "SDNA",
+"official": false,
+"published": "2026-12-10T19:29+00:00",
+"sport": "football",
+"snippet": "Ο Μανώλης Σάλιακας έχασε μεγάλη ευκαιρία να δώσει το προβάδισμα στον Ολυμπιακό.",
+"also": [],
+"id": "2664f4e28ea0"
+},
+{
+"title": "Αταμάν: «Πολύ δύσκολο να δουλεύεις με 12 σταρ στο ρόστερ - Παναθηναϊκός και Ολυμπιακός τα φαβορί για την EuroLeague»",
+"url": "https://www.sdna.gr/mpasket/1495374_ataman-poly-dyskolo-na-doyleyeis-me-12-star-sto-roster-panathinaikos-kai-olympiakos",
+"source": "sdna",
+"source_name": "SDNA",
+"official": false,
+"published": "2026-12-10T19:22+00:00",
+"sport": "basket",
+"snippet": "Ο Εργκίν Αταμάν έχρισε τις δύο ελληνικές ομάδες φαβορί για την κατάκτηση της φετινής EuroLeague, ανέλυσε τα πλεονεκτήματα και τα μειονεκτήματα του...",
+"also": [],
+"id": "585a79f71a6d"
+},
 {
 "title": "Τσέλιε – Ολυμπιακός: Τρομερή βολίδα του Σα, ελάχιστα άουτ (vid)",
 "url": "https://www.sdna.gr/podosfairo/1495373_tselie-olympiakos-tromeri-bolida-toy-sa-elahista-aoyt-vid",
@@ -4962,142 +5090,6 @@
 "snippet": "Δείτε τη βαθμολογία της GBL μετά τις νίκες Ολυμπιακού και Παναθηναϊκού, με τον ΠΑΟΚ να παραμένει αήττητος πριν από το μεγάλο ντέρμπι στη Sunel Arena.",
 "also": [],
 "id": "d49efe9983eb"
-},
-{
-"title": "Λευκάδα – Ολυμπιακός 69-88: Έκανε την δουλειά του με ορεξάτο Σάσα (highlights)",
-"url": "https://www.novasports.gr/sport/mpasket/event/basket-league/article/15273517/leykada-olympiakos-69-88-ekane-tin-douleia-tou-me-oreksato-sasa-highlights/",
-"source": "novasports",
-"source_name": "Novasports",
-"official": false,
-"published": "2026-12-06T17:31+00:00",
-"sport": "basket",
-"snippet": "Οι ερυθρόλευκοι του Γιώργου Μπαρτζώκα (με απουσίες Φουρνιέ, Τζόουνς, Ντόρσεϊ κτλ) ζορίστηκαν για τρεις περιόδους, αλλά στο τέταρτο δεκάλεπτο πάτησαν γκάζι και…",
-"also": [],
-"id": "197cdeca78ff"
-},
-{
-"title": "Δόξα Λευκάδας – Ολυμπιακός 69-88: Τα highlights της νίκης των «ερυθρολεύκων»",
-"url": "https://sportday.gr/video/367707_doksa-lefkadas-olympiakos-69-88-ta-highlights-tis-nikis-ton-erythrolefkon.html",
-"source": "sportday",
-"source_name": "Sportday",
-"official": false,
-"published": "2026-12-06T17:30+00:00",
-"sport": "basket",
-"snippet": "",
-"also": [],
-"id": "abcb4067e89e"
-},
-{
-"title": "Μπαρτζώκας: «Κάτι παραπάνω από ένας σύλλογος ο Ολυμπιακός» - Τι είπε για τις μεταγραφές",
-"url": "https://www.gazzetta.gr/basketball/basket-league/2592840/mpartzokas-kati-parapano-apo-enas-syllogos-o-olympiakos-ti-eipe",
-"source": "gazzetta",
-"source_name": "Gazzetta",
-"official": false,
-"published": "2026-12-06T17:29+00:00",
-"sport": "basket",
-"snippet": "Όλα όσα δήλωσε ο Γιώργος Μπαρτζώκας μετά τη νίκη του Ολυμπιακού επί της Δόξας Λευκάδας Elabet.",
-"also": [],
-"id": "942364d4b8d0"
-},
-{
-"title": "Superleague, η βαθμολογία: Ο Παναθηναϊκός στο +7 από Ολυμπιακό και +10 από την ΑΕΚ!",
-"url": "https://www.gazzetta.gr/football/superleague/2592839/superleague-i-bathmologia-o-panathinaikos-sto-7-apo-olympiako-kai-10",
-"source": "gazzetta",
-"source_name": "Gazzetta",
-"official": false,
-"published": "2026-12-06T17:27+00:00",
-"sport": "football",
-"snippet": "Ο Παναθηναϊκός με τη νίκη επί του Αρη, εκμεταλλεύτηκε και την αναβολή στο ντέρμπι του Ολυμπιακού με την ΑΕΚ... εκτοξεύοντας τη βαθμολογική διαφορά από τους…",
-"also": [],
-"id": "3aba405fad02"
-},
-{
-"title": "Δόξα Λευκάδας Elabet - Ολυμπιακός 69-88: Τα highlights του αγώνα",
-"url": "https://www.gazzetta.gr/basketball/basket-league/2592838/doxa-leykadas-elabet-olympiakos-69-88-ta-highlights-toy-agona",
-"source": "gazzetta",
-"source_name": "Gazzetta",
-"official": false,
-"published": "2026-12-06T17:25+00:00",
-"sport": "basket",
-"snippet": "Δείτε τις καλύτερες φάσεις από τη νίκη του Ολυμπιακού στη Λευκάδα.",
-"also": [],
-"id": "67152ea16a97"
-},
-{
-"title": "Δόξα Λευκάδας – Ολυμπιακός 69-88: Ξέσπασε στο τέλος!",
-"url": "https://sportday.gr/basket/367696_doksa-lefkadas-olympiakos-69-88-ksespase-sto-telos.html",
-"source": "sportday",
-"source_name": "Sportday",
-"official": false,
-"published": "2026-12-06T17:18+00:00",
-"sport": "basket",
-"snippet": "Ο Ολυμπιακός είχε σε τρομερή μέρα τον Βεζένκοφ, έπαιξε πραγματικά καλά στην τελευταία περίοδο και πέρασε το εμπόδιο της Δόξας Λευκάδας.",
-"also": [],
-"id": "b1ca85f30235"
-},
-{
-"title": "Δόξα – Ολυμπιακός 69-88: Πέρασε από τη Λευκάδα με εντυπωσιακούς Βεζένκοφ και Μιλουτίνοφ",
-"url": "https://www.ertsports.gr/mpasket/gbl/doksa-olympiakos-69-88-perase-apo-ti-leykada-me-entyposiakous-vezenkof-kai-miloutinof/",
-"source": "ertsports",
-"source_name": "ERT Sports",
-"official": false,
-"published": "2026-12-06T17:17+00:00",
-"sport": "basket",
-"snippet": "Ο Ολυμπιακός χρειάστηκε να πατήσει... γκάζι στην τελευταία περίοδο και να κάνει επιμέρους 23-8, προκειμένου να κάμψει την αντίσταση της Δόξας και να περάσει…",
-"also": [
-{
-"source": "metrosport",
-"source_name": "Metrosport",
-"url": "https://www.metrosport.gr/olympiakos-perase-me-88-69-apo-ti-leykada-me-protagonistes-vezenkof-kai-miloytinof-1336126",
-"title": "Ολυμπιακός: Πέρασε με 88-69 από τη Λευκάδα, με πρωταγωνιστές Βεζένκοφ και Μιλουτίνοφ",
-"published": "2026-12-06T17:26+00:00"
-}
-],
-"id": "e4f2e8d0598f"
-},
-{
-"title": "Δόξα – Ολυμπιακός 69-88: Ξέσπασε στην τέταρτη περίοδο και το ‘κανε εύκολο στην Λευκάδα",
-"url": "https://www.eurohoops.net/el/heba-el/2045701/doxa-olimpiakos-69-88-xespase-stin-tetarti-periodo-ke-perase-apo-tin-lefkada/",
-"source": "eurohoops",
-"source_name": "Eurohoops",
-"official": false,
-"published": "2026-12-06T17:17+00:00",
-"sport": "basket",
-"snippet": "Ο Ολυμπιακός πάτησε γκάζι και δεν... σκόνταψε (69-88) στην Λευκάδα, με 27 πόντους από τον Σάσα Βεζένκοφ! The post Δόξα – Ολυμπιακός 69-88: Ξέσπασε στην τέταρτη…",
-"also": [],
-"id": "c1248328e969"
-},
-{
-"title": "Δόξα Λευκάδας - Ολυμπιακός: 69-88",
-"url": "https://www.sdna.gr/mpasket/1493966_doxa-leykadas-olympiakos-69-88",
-"source": "sdna",
-"source_name": "SDNA",
-"official": false,
-"published": "2026-12-06T17:16+00:00",
-"sport": "basket",
-"snippet": "Η Δόξα Λευκάδας έβαλε δύσκολα στον Ολυμπιακό, οι «ερυθρόλευκοι» σοβαρεύτηκαν στο 4ο δεκάλεπτο (8-23) και έφυγαν με το διπλό από το νησί (88-69)....",
-"also": [],
-"id": "2569ff19d6a5"
-},
-{
-"title": "GBL: Η βαθμολογία μετά τις νίκες του Ολυμπιακού και του Παναθηναϊκού",
-"url": "https://www.gazzetta.gr/basketball/basket-league/2592833/gbl-i-bathmologia-meta-tis-nikes-toy-olympiakoy-kai-toy",
-"source": "gazzetta",
-"source_name": "Gazzetta",
-"official": false,
-"published": "2026-12-06T17:16+00:00",
-"sport": "basket",
-"snippet": "Δείτε πώς διαμορφώθηκε η βαθμολογία της GBL μετά την ολοκλήρωση της 9ης αγωνιστικής.",
-"also": [
-{
-"source": "eurohoops",
-"source_name": "Eurohoops",
-"url": "https://www.eurohoops.net/el/heba-el/2045729/stoiximan-gbl-i-vathmologia-meta-apo-tis-nikes-panathinaikou-ke-olimpiakou/",
-"title": "Stoiximan GBL: Η Βαθμολογία μετά τις νίκες Παναθηναϊκού και Ολυμπιακού",
-"published": "2026-12-06T17:31+00:00"
-}
-],
-"id": "080914c76ede"
 }
 ]
 }
