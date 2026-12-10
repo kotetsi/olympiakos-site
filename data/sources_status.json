@@ -1,5 +1,5 @@
 {
- "checked_at": "2026-12-10T04:00:35+00:00",
+ "checked_at": "2026-12-10T04:15:47+00:00",
  "sources": {
   "olympiacos-org": {
    "name": "Olympiacos.org",
@@ -27,7 +27,7 @@
     {
      "feed": "https://www.sdna.gr/latest.xml",
      "raw": 20,
-     "newest": "2026-12-10T04:00"
+     "newest": "2026-12-10T04:12"
     }
    ]
   },
@@ -150,13 +150,13 @@
    "feeds": [
     "https://www.ertsports.gr/feed/"
    ],
-   "items": 6,
+   "items": 5,
    "errors": [],
    "diag": [
     {
      "feed": "https://www.ertsports.gr/feed/",
      "raw": 35,
-     "newest": "2026-12-10T02:11"
+     "newest": "2026-12-10T04:03"
     }
    ]
   },
