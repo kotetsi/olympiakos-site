@@ -1,7 +1,31 @@
 {
-"generated_at": "2026-12-10T13:20:47+00:00",
+"generated_at": "2026-12-10T13:35:54+00:00",
 "count": 400,
 "items": [
+{
+"title": "Ολυμπιακός: Πρώην λατομείο πηλού το... γήπεδο της Τσέλιε - Ποια η εικόνα των παικτών του Ιμανόλ",
+"url": "https://www.gazzetta.gr/football/europa-league/2593923/olympiakos-proin-latomeio-piloy-gipedo-tis-tselie-poia-i-eikona-ton",
+"source": "gazzetta",
+"source_name": "Gazzetta",
+"official": false,
+"published": "2026-12-10T13:30+00:00",
+"sport": "football",
+"snippet": "Ο Αλέξης Βιρβίλης παρουσιάζει στο blog του στο gazzetta.gr άγνωστες ιστορίες από το «Stadion Z’ Dezele» που θα ανοίξει απόψε τις πύλες του για να υποδεχθεί…",
+"also": [],
+"id": "35336a533eb9"
+},
+{
+"title": "Με τα ερυθρόλευκα κόντρα στην Τσέλιε για το σημαντικό διπλό ο Ολυμπιακός",
+"url": "http://www.sport-fm.gr/article/5166652",
+"source": "sport-fm",
+"source_name": "Sport FM",
+"official": false,
+"published": "2026-12-10T13:11+00:00",
+"sport": "football",
+"snippet": "Με την παραδοσιακή ερυθρόλευκη ριγωτή του εμφάνιση θα αγωνιστεί απόψε ο Ολυμπιακός κόντρα στην Τσέλιε στη Σλοβενία για το Europa League.",
+"also": [],
+"id": "f9da5668a20e"
+},
 {
 "title": "Ολυμπιακός: Τι σημαίνει για τον Μαρινάκη η ήττα της Μπόντο Γκλιμτ",
 "url": "https://sportime.gr/olimpiakos/olimpiakos-ti-simeni-gia-ton-marinaki-i-itta-tis-bonto-gklimt?utm_source=rss&utm_medium=feed&utm_campaign=feed_all",
@@ -5037,30 +5061,6 @@
 "snippet": "Πέντε αγώνες έχει η σημερινή δράση στην Allwyn WBL1, με τους δύο «αιώνιους» να επιστρέφουν στις εγχώριες υποχρεώσεις τους.",
 "also": [],
 "id": "d8ebca9f2348"
-},
-{
-"title": "GBL: Νησιωτικές δοκιμασίες για Παναθηναϊκό και Ολυμπιακό",
-"url": "https://www.gazzetta.gr/basketball/basket-league/2592647/gbl-nisiotikes-dokimasies-gia-panathinaiko-kai-olympiako",
-"source": "gazzetta",
-"source_name": "Gazzetta",
-"official": false,
-"published": "2026-12-06T07:00+00:00",
-"sport": "basket",
-"snippet": "Συνέχεια στη δράση της GBL. Ο Παναθηναϊκός αντιμετωπίζει τη Μύκονο ενώ ο Ολυμπιακός παίζει με τη Δόξα Λευκάδας elabet.",
-"also": [],
-"id": "80ab0826fea6"
-},
-{
-"title": "Stoiximan GBL: Στην Μύκονο ο Παναθηναϊκός και στην Λευκάδα ο Ολυμπιακός",
-"url": "https://www.sdna.gr/mpasket/1493663_stoiximan-gbl-stin-mykono-o-panathinaikos-kai-stin-leykada-o-olympiakos",
-"source": "sdna",
-"source_name": "SDNA",
-"official": false,
-"published": "2026-12-06T06:30+00:00",
-"sport": "basket",
-"snippet": "Ολοκληρώνεται σήμερα η 9η αγωνιστική της Stoiximan GBL με δύο αναμετρήσεις, στις οποίες παίζουν οι «αιώνιοι».",
-"also": [],
-"id": "ea0e868add0d"
 }
 ]
 }
