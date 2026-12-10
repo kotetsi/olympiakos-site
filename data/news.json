@@ -1,7 +1,55 @@
 {
-"generated_at": "2026-12-10T17:23:07+00:00",
+"generated_at": "2026-12-10T17:38:13+00:00",
 "count": 400,
 "items": [
+{
+"title": "Live: Τσέλιε – Ολυμπιακός | Φράιμπουργκ – Παναθηναϊκός (audio)",
+"url": "https://www.ertsports.gr/podosfairo/live-tselie-olympiakos-fraimpourgk-panathinaikos-audio/",
+"source": "ertsports",
+"source_name": "ERT Sports",
+"official": false,
+"published": "2026-12-10T17:30+00:00",
+"sport": "football",
+"snippet": "Με δυο αναμετρήσεις ανοίγει το μενού των ελληνικών ομάδων στα κύπελλα Ευρώπης, με τον Ολυμπιακό να αντιμετωπίζει στην Σλοβενία την Τσέλιε και τον Παναθηναϊκό…",
+"also": [],
+"id": "58276d6787be"
+},
+{
+"title": "Τσέλιε - Ολυμπιακός: Η αγκαλιά των Κούτρη και Καραπαπά πριν τον αγώνα",
+"url": "https://www.gazzetta.gr/football/europa-league/2594064/tselie-olympiakos-i-agkalia-ton-koytri-kai-karapapa-prin-ton-agona",
+"source": "gazzetta",
+"source_name": "Gazzetta",
+"official": false,
+"published": "2026-12-10T17:26+00:00",
+"sport": "football",
+"snippet": "Ο άλλοτε παίκτης του Ολυμπιακού τα ειπε σε εξαιρετικό κλίμα με το επί σειρά ετών στέλεχος της πειραϊκής ΠΑΕ.",
+"also": [],
+"id": "6b464384a755"
+},
+{
+"title": "«Σε προχωρημένες επαφές Ολυμπιακός και Ερυθρός Αστέρας για τον Μπάτλερ»",
+"url": "https://www.novasports.gr/sport/mpasket/event/euroleague/article/15280837/se-proxorimenes-epafes-olympiakos-kai-erythros-asteras-gia-ton-mpatler/",
+"source": "novasports",
+"source_name": "Novasports",
+"official": false,
+"published": "2026-12-10T17:21+00:00",
+"sport": "basket",
+"snippet": "Ειδικότερα, όπως αναφέρει ο Ισραηλινός δημοσιογράφος Αράλ Βάισμπεργκ, η ομάδα του Γιώργου Μπαρτζώκα βρίσκεται σε προχωρημένες επαφές με τον σερβικό σύλλογο…",
+"also": [],
+"id": "93efb6093a1f"
+},
+{
+"title": "Ολυμπιακός: Η ερυθρόλευκη κερκίδα στο Τσέλιε (pics)",
+"url": "https://www.novasports.gr/sport/podosfairo/event/uefa-europa-league/article/15280831/olympiakos-i-erythroleyki-kerkida-sto-tselie-pics/",
+"source": "novasports",
+"source_name": "Novasports",
+"official": false,
+"published": "2026-12-10T17:17+00:00",
+"sport": "football",
+"snippet": "Οι «ερυθρόλευκοι» αντιμετωπίζουν την Τσέλιε για την 6η αγωνιστική thw League Phase του Europa League. Περίπου 1.500 φίλοι των Πειραιωτών δίνουν από νωρίς…",
+"also": [],
+"id": "c4202cdd8cdb"
+},
 {
 "title": "Live: Τσέλιε - Ολυμπιακός",
 "url": "https://www.sdna.gr/podosfairo/1495294_live-tselie-olympiakos",
@@ -59,23 +107,15 @@
 "id": "aea4a156e212"
 },
 {
-"title": "Ολυμπιακός: Η ερυθρόλευκη κερκίδα στο Τσέλιε",
+"title": "Έβαψαν ερυθρόλευκο το γήπεδο της Τσέλιε οι φίλοι του Ολυμπιακού!",
 "url": "http://www.sport-fm.gr/article/5166682",
 "source": "sport-fm",
 "source_name": "Sport FM",
 "official": false,
 "published": "2026-12-10T16:52+00:00",
 "sport": "general",
-"snippet": "Φωτογραφίες από την κερκίδα με τους φίλους του Ολυμπιακού που βρίσκονται στη Σλοβενία και στο Τσέλιε!",
-"also": [
-{
-"source": "novasports",
-"source_name": "Novasports",
-"url": "https://www.novasports.gr/sport/podosfairo/event/uefa-europa-league/article/15280831/olympiakos-i-erythroleyki-kerkida-sto-tselie-pics/",
-"title": "Ολυμπιακός: Η ερυθρόλευκη κερκίδα στο Τσέλιε (pics)",
-"published": "2026-12-10T17:17+00:00"
-}
-],
+"snippet": "Περίπου 1.500 φίλοι του Ολυμπιακού βρίσκονται στο πλευρό της ομάδας στη Σλοβενία, βάφοντας ερυθρόλευκο το πέταλο των φιλοξενούμενων στο γήπεδο της Τσέλιε.",
+"also": [],
 "id": "c9f4188d605d"
 },
 {
@@ -318,7 +358,7 @@
 "source": "sport-fm",
 "source_name": "Sport FM",
 "url": "http://www.sport-fm.gr/article/5166670",
-"title": "Μπαφές: «Η κατασκευή του νέου ΣΕΦ είναι πιο σημαντική απ’ όλους τους τίτλους - Νιώθουμε ευλογημένοι που θα το ζήσουμε»",
+"title": "Μπαφές: «Η κατασκευή του νέου ΣΕΦ είναι πιο σημαντική απ' όλους τους τίτλους - Νιώθουμε ευλογημένοι που θα το ζήσουμε»",
 "published": "2026-12-10T15:40+00:00"
 }
 ],
@@ -5059,54 +5099,6 @@
 "snippet": "Ο Ολυμπιακός Β' έψαχνε απεγνωσμένα μία νίκη και τη βρήκε απέναντι στην ουραγό Ζάκυνθο, της οποίας επικράτησε ως φιλοξενούμενους με 1-0 στο γήπεδο του…",
 "also": [],
 "id": "64198e9aa8a6"
-},
-{
-"title": "Ούτε… λέξη ο Ομπράντοβιτς για το ντέρμπι με τον Ολυμπιακό: «Είναι σε πέντε μέρες, σωστά;»",
-"url": "http://www.sport-fm.gr/article/5165833",
-"source": "sport-fm",
-"source_name": "Sport FM",
-"official": false,
-"published": "2026-12-06T13:57+00:00",
-"sport": "general",
-"snippet": "Οι δηλώσεις του Ζέλικο Ομπράντοβιτς στον ΣΠΟΡ FM TV μετά τη νίκη του Παναθηναϊκού στη Μύκονο (72-89).",
-"also": [],
-"id": "4966c89b45fa"
-},
-{
-"title": "Live streaming: Πρωτέας Βούλας - Ολυμπιακός (Allwyn WBL 1 2026-27)",
-"url": "https://www.sdna.gr/mpasket/1493827_live-streaming-proteas-boylas-olympiakos-allwyn-wbl-1-2026-27",
-"source": "sdna",
-"source_name": "SDNA",
-"official": false,
-"published": "2026-12-06T13:55+00:00",
-"sport": "basket",
-"snippet": "Έφυγε από τη ζωή ο γνωστός σχεδιαστής μόδας Μάκης Τσέλιος, ο οποίος νοσηλευόταν στο \"Ερρικός Ντυνάν\" σε κρίσιμη κατάσταση, έπειτα από σοβαρά...",
-"also": [],
-"id": "0c6f08f4d36d"
-},
-{
-"title": "Νίκησε τη Ζάκυνθο και… έσπασε το ρόδι ο Ολυμπιακός Β",
-"url": "http://www.sport-fm.gr/article/5165832",
-"source": "sport-fm",
-"source_name": "Sport FM",
-"official": false,
-"published": "2026-12-06T13:53+00:00",
-"sport": "general",
-"snippet": "Πρώτη νίκη μετά από σχεδόν τρεις μήνες για τον Ολυμπιακό Β, που κέρδισε με 1-0 τη Ζάκυνθο, στο ντέρμπι ουραγών για την 14η αγωνιστική της Superbet League 2.",
-"also": [],
-"id": "d16caa751bfe"
-},
-{
-"title": "Ζάκυνθος- Ολυμπιακός Β' 0-1: Με επικράτηση των ερυθρόλευκων το ντέρμπι παραμονής",
-"url": "https://www.gazzetta.gr/football/superleague-2/2592773/zakynthos-olympiakos-b-0-1-me-epikratisi-ton-erythroleykon-ntermpi",
-"source": "gazzetta",
-"source_name": "Gazzetta",
-"official": false,
-"published": "2026-12-06T13:52+00:00",
-"sport": "football",
-"snippet": "Η αναμέτρηση ανάμεσα στην Ζάκυνθο και τον Ολυμπιακό Β', ολοκληρώθηκε με νίκη των φιλοξενούμενων (0-1) για την 14η αγωνιστική της Super League 2.",
-"also": [],
-"id": "9fe0fd641623"
 }
 ]
 }
