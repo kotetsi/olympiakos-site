@@ -1,7 +1,31 @@
 {
-"generated_at": "2026-12-10T20:09:38+00:00",
+"generated_at": "2026-12-10T20:24:46+00:00",
 "count": 400,
 "items": [
+{
+"title": "Ολυμπιακός: 28 τελικές, ένα γκολ - Οι αριθμοί της αναποτελεσματικότητας είναι ακόμα χειρότεροι από αυτό που φαίνεται",
+"url": "https://sportime.gr/podosfairo/olimpiakos-28-telikes-ena-gkol-i-arithmi-tis-anapotelesmatikotitas-ine-akoma-chiroteri-apo-afto-pou-fenete?utm_source=rss&utm_medium=feed&utm_campaign=feed_all",
+"source": "sportime",
+"source_name": "Sportime",
+"official": false,
+"published": "2026-12-10T20:15+00:00",
+"sport": "football",
+"snippet": "Ο Ολυμπιακός είχε 28 τελικές απέναντι στην Τσέλιε αλλά πέτυχε μόλις ένα γκολ. Οι αριθμοί αναδεικνύουν το πρόβλημα στην ποιότητα των ευκαιριών.",
+"also": [],
+"id": "59c1f6eb01e4"
+},
+{
+"title": "Ισόπαλος με NK Celje στη Σλοβενία",
+"url": "https://www.olympiacos.org/2026/12/10/isopalos-me-nk-celje-sti-slovenia/",
+"source": "olympiacos-org",
+"source_name": "Olympiacos.org",
+"official": true,
+"published": "2026-12-10T20:13+00:00",
+"sport": "football",
+"snippet": "Τον βαθμό της ισοπαλίας πήρε ο Ολυμπιακός εκτός έδρας κόντρα στην NK Celje, με το τελικό 1-1, για τη League Phase του UEFA Europa League.",
+"also": [],
+"id": "a8b806ddd4fb"
+},
 {
 "title": "Αντύπας: «Έπρεπε να το πάρει το παιχνίδι ο Ολυμπιακός - Να γίνει πιο αποτελεσματικός»",
 "url": "http://www.sport-fm.gr/article/5166716",
@@ -5074,30 +5098,6 @@
 "snippet": "Ο Ολυμπιακός αφού πήρε ανάσες, αφήνοντας στην άκρη το ντέρμπι της 13ης αγωνιστικής με αντίπαλο την ΑΕΚ (23/12, 20:00), κοιτάζει την αναμέτρηση με την Τσέλιε…",
 "also": [],
 "id": "ff0decd3b546"
-},
-{
-"title": "Το πρωτάθλημα του Παναθηναϊκού δεν κρίνεται… από τον Ολυμπιακό",
-"url": "https://www.sdna.gr/podosfairo/1494035_protathlima-toy-panathinaikoy-den-krinetai-apo-ton-olympiako",
-"source": "sdna",
-"source_name": "SDNA",
-"official": false,
-"published": "2026-12-06T20:43+00:00",
-"sport": "football",
-"snippet": "Ο Παναθηναϊκός που έδιωξε τα… φαντάσματα του Φαλήρου, το δίδυμο Τεττέη, Ντέσερς που αποδεικνύεται καταλυτικό και η Τούμπα.",
-"also": [],
-"id": "7fc8519d5d21"
-},
-{
-"title": "Ολυμπιακός: Ο Ζότα έχει βάλει γκολ σε όλες τις διοργανώσεις και οδεύει για την κορυφαία σεζόν του",
-"url": "https://www.gazzetta.gr/football/superleague/2592827/olympiakos-o-zota-ehei-balei-gkol-se-oles-tis-diorganoseis-kai-odeyei",
-"source": "gazzetta",
-"source_name": "Gazzetta",
-"official": false,
-"published": "2026-12-06T20:37+00:00",
-"sport": "football",
-"snippet": "Ο έμπειρος Πορτογάλος μεσοεπιθετικός της ομάδας του Ολυμπιακού έχει βάλει γκολ σε Ευρώπη, Πρωτάθλημα και Κύπελλο. Στην πατρίδα του αναδεικνύουν την προοπτική…",
-"also": [],
-"id": "4994e98615c0"
 }
 ]
 }
