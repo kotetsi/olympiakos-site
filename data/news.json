@@ -1,7 +1,19 @@
 {
-"generated_at": "2026-12-10T22:10:55+00:00",
+"generated_at": "2026-12-10T22:26:01+00:00",
 "count": 400,
 "items": [
+{
+"title": "Ευρωλίγκα: Η βαθμολογία πριν το ντέρμπι κορυφής Παναθηναϊκός – Ολυμπιακός",
+"url": "https://www.eurohoops.net/el/euroleague-el-2/2047661/evroligka-i-vathmologia-prin-to-ntermpi-korifis-panathinaikos-olimpiakos/",
+"source": "eurohoops",
+"source_name": "Eurohoops",
+"official": false,
+"published": "2026-12-10T22:18+00:00",
+"sport": "basket",
+"snippet": "Η Βαθμολογία στην Ευρωλίγκα, λίγο πριν από το ντέρμπι του Παναθηναϊκού με τον Ολυμπιακό στο ΟΑΚΑ (11/12, 21:15). The post Ευρωλίγκα: Η βαθμολογία πριν το…",
+"also": [],
+"id": "4cd06f388e62"
+},
 {
 "title": "Η βαθμολογία του Europa League: Εκτός 8αδας ο Ολυμπιακός - Στην 28η θέση ο ΟΦΗ",
 "url": "https://www.sdna.gr/podosfairo/1495428_i-bathmologia-toy-europa-league-ektos-8adas-o-olympiakos-stin-28i-thesi-o-ofi",
@@ -13,6 +25,18 @@
 "snippet": "Ολοκληρώθηκε η 6η αγωνιστική της League Phase του Europa League, με τον Ολυμπιακό μετά την ισοπαλία στο Τσέλιε, να μένει εκτός οκτάδας στην...",
 "also": [],
 "id": "51dd0bb317fd"
+},
+{
+"title": "Η Σοσιεδάδ λύγισε με μεγάλη ανατροπή την αξιόμαχη Τορέενσε - Εκτός 8άδας ο Ολυμπιακός, στο -1 από την 24άδα ο ΟΦΗ",
+"url": "http://www.sport-fm.gr/article/5166745",
+"source": "sport-fm",
+"source_name": "Sport FM",
+"official": false,
+"published": "2026-12-10T22:01+00:00",
+"sport": "football",
+"snippet": "Η Σοσιεδάδ επιβλήθηκε 3-2 με μεγάλη ανατροπή της Τορέενσε, ενώ η Μίλαν θριάμβευσε με 3άρα κόντρα στη Σάντερλαντ! Η βαθμολογία του Europa League μετά από την…",
+"also": [],
+"id": "0d4c3f9ca681"
 },
 {
 "title": "Ολυμπιακός: Δεν αρκεί μόνο ο βιονικός Ζότα Σίλβα",
@@ -5089,30 +5113,6 @@
 }
 ],
 "id": "344cc3d3da41"
-},
-{
-"title": "Nova TV: Όλα τα βλέμματα στο «αιώνιο» ντέρμπι Παναθηναϊκός AKTOR – Ολυμπιακός για την EuroLeague στο παρκέ του Novasports!",
-"url": "https://www.novasports.gr/sport/mpasket/event/euroleague/article/15274737/nova-tv-ola-ta-vlemmata-sto-aionio-ntermpi-panathinaikos-aktor-olympiakos-gia-tin-euroleague-sto-parke-tou-novasports/",
-"source": "novasports",
-"source_name": "Novasports",
-"official": false,
-"published": "2026-12-07T10:49+00:00",
-"sport": "basket",
-"snippet": "Οι φίλοι του μπάσκετ την Παρασκευή 11 Δεκεμβρίου (21:15) θα έχουν την ευκαιρία να απολαύσουν στο Novasports Prime το μεγάλο ντέρμπι της 15ης αγωνιστικής της…",
-"also": [],
-"id": "74f884617776"
-},
-{
-"title": "Must win παιχνίδι με την Τσέλιε και το μεγάλο ντέρμπι με τον ΠΑΟ | Ολυμπιακός Q&A by Interwetten",
-"url": "https://www.gazzetta.gr/basketball/europa-league/2593046/must-win-paihnidi-me-tin-tselie-kai-megalo-ntermpi-me-ton-pao",
-"source": "gazzetta",
-"source_name": "Gazzetta",
-"official": false,
-"published": "2026-12-07T09:42+00:00",
-"sport": "basket",
-"snippet": "Συντονιστείτε στις 15:45 στο QnA του Ολυμπιακού, με τον Αλέξη Βιρβίλη και τον Παναγιώτη Ραμαντάνη να απαντάνε σε όλες τις ερωτήσεις των φιλάθλων των…",
-"also": [],
-"id": "fd7540daf389"
 }
 ]
 }
