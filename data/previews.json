@@ -451,5 +451,18 @@
   "b_team": false,
   "comp": "",
   "round": "Α' Τελικός"
+ },
+ "2026-12-20-olympiakos-panaitolikos": {
+  "title": "Ολυμπιακός - Παναιτωλικός",
+  "home": "Ολυμπιακός",
+  "away": "Παναιτωλικός",
+  "opp": "Παναιτωλικός",
+  "oly_home": true,
+  "start": "2026-12-20T15:00+00:00",
+  "channels": [],
+  "sport": "football",
+  "b_team": false,
+  "no_time": false,
+  "comp": "Super League"
  }
 }
