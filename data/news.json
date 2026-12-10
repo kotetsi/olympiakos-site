@@ -1,7 +1,31 @@
 {
-"generated_at": "2026-12-10T21:55:45+00:00",
+"generated_at": "2026-12-10T22:10:55+00:00",
 "count": 400,
 "items": [
+{
+"title": "Η βαθμολογία του Europa League: Εκτός 8αδας ο Ολυμπιακός - Στην 28η θέση ο ΟΦΗ",
+"url": "https://www.sdna.gr/podosfairo/1495428_i-bathmologia-toy-europa-league-ektos-8adas-o-olympiakos-stin-28i-thesi-o-ofi",
+"source": "sdna",
+"source_name": "SDNA",
+"official": false,
+"published": "2026-12-10T22:07+00:00",
+"sport": "football",
+"snippet": "Ολοκληρώθηκε η 6η αγωνιστική της League Phase του Europa League, με τον Ολυμπιακό μετά την ισοπαλία στο Τσέλιε, να μένει εκτός οκτάδας στην...",
+"also": [],
+"id": "51dd0bb317fd"
+},
+{
+"title": "Ολυμπιακός: Δεν αρκεί μόνο ο βιονικός Ζότα Σίλβα",
+"url": "https://sportday.gr/blogs/christakos/368206_olympiakos-den-arkei-mono-o-vionikos-zota-silva.html",
+"source": "sportday",
+"source_name": "Sportday",
+"official": false,
+"published": "2026-12-10T21:57+00:00",
+"sport": "football",
+"snippet": "Ο Ολυμπιακός είχε 27 τελικές κόντρα στην Τσέλιε, αλλά μόνο ο Ζότα Σίλβα κατάφερε να στείλει την μπάλα στα δίχτυα και αυτό μόνο δεν φτάνει. Γράφει ο Αλέξανδρος…",
+"also": [],
+"id": "3e9cbc8f49c7"
+},
 {
 "title": "Βαθμολογία Europa League: Οι θέσεις Ολυμπιακού και ΟΦΗ!",
 "url": "https://www.novasports.gr/sport/podosfairo/event/uefa-europa-league/article/15280628/vathmologia-europa-league-oi-theseis-olympiakou-kai-ofi/",
@@ -11,7 +35,22 @@
 "published": "2026-12-10T21:52+00:00",
 "sport": "football",
 "snippet": "ΤΑ ΑΠΟΤΕΛΕΣΜΑΤΑ: Η ΒΑΘΜΟΛΟΓΙΑ:",
-"also": [],
+"also": [
+{
+"source": "gazzetta",
+"source_name": "Gazzetta",
+"url": "https://www.gazzetta.gr/football/europa-league/2594165/bathmologia-europa-league-ametakinitos-o-olympiakos-ypohorisi-gia",
+"title": "Βαθμολογία Europa League: Αμετακίνητος ο Ολυμπιακός, υποχώρηση για ΟΦΗ",
+"published": "2026-12-10T21:57+00:00"
+},
+{
+"source": "sportday",
+"source_name": "Sportday",
+"url": "https://sportday.gr/podosfairo/368183_olympiakos-i-vathmologia-sto-europa-league-meta-tin-isopalia-me-tin-tselie.html",
+"title": "Europa League: Η βαθμολογία της League Phase – πού βρίσκονται Ολυμπιακός και ΟΦΗ",
+"published": "2026-12-10T22:04+00:00"
+}
+],
 "id": "088b13f1ac8d"
 },
 {
@@ -483,15 +522,7 @@
 "published": "2026-12-10T19:35+00:00",
 "sport": "football",
 "snippet": "ΤΑ ΑΠΟΤΕΛΕΣΜΑΤΑ: Η ΒΑΘΜΟΛΟΓΙΑ:",
-"also": [
-{
-"source": "sportday",
-"source_name": "Sportday",
-"url": "https://sportday.gr/podosfairo/368183_olympiakos-i-vathmologia-sto-europa-league-meta-tin-isopalia-me-tin-tselie.html",
-"title": "Ολυμπιακός: Η βαθμολογία στο Europa League μετά την ισοπαλία με την Τσέλιε",
-"published": "2026-12-10T19:52+00:00"
-}
-],
+"also": [],
 "id": "b51777c3d0ef"
 },
 {
@@ -5082,30 +5113,6 @@
 "snippet": "Συντονιστείτε στις 15:45 στο QnA του Ολυμπιακού, με τον Αλέξη Βιρβίλη και τον Παναγιώτη Ραμαντάνη να απαντάνε σε όλες τις ερωτήσεις των φιλάθλων των…",
 "also": [],
 "id": "fd7540daf389"
-},
-{
-"title": "Μιλουτίνοφ reloaded στον Ολυμπιακό: Δεύτερος “ερυθρόλευκος” MVP στη Stoiximan GBL",
-"url": "https://www.eurohoops.net/el/heba-el/2045910/miloutinof-reloaded-ston-olimpiako-defteros-erithrolefkos-mvp-sti-stoiximan-gbl/",
-"source": "eurohoops",
-"source_name": "Eurohoops",
-"official": false,
-"published": "2026-12-07T09:06+00:00",
-"sport": "basket",
-"snippet": "Ο Νίκολα Μιλουτίνοφ έγινε ο δεύτερος παίκτης του Ολυμπιακού που αναδείχθηκε MVP της Αγωνιστικής στη Stoiximan GBL σε εννιά όλες κι όλες. The post Μιλουτίνοφ…",
-"also": [],
-"id": "48b7111b32d3"
-},
-{
-"title": "Ολυμπιακός – Δόξα Λευκάδας: Ο Βεζένκοφ έδειξε τον δρόμο με μια τάπα",
-"url": "https://sportime.gr/olimpiakos/olimpiakos-doxa-lefkadas-o-vezenkof-edixe-ton-dromo-me-mia-tapa?utm_source=rss&utm_medium=feed&utm_campaign=feed_all",
-"source": "sportime",
-"source_name": "Sportime",
-"official": false,
-"published": "2026-12-07T08:55+00:00",
-"sport": "general",
-"snippet": "Ο Βεζένκοφ, ο ΜακΙντάιρ και ο Χολ άλλαξαν το παιχνίδι με την άμυνά τους και οδήγησαν τον Ολυμπιακό στη νίκη απέναντι στη Δόξα Λευκάδας.",
-"also": [],
-"id": "95884487ed37"
 }
 ]
 }
