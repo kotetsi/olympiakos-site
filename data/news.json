@@ -1,7 +1,51 @@
 {
-"generated_at": "2026-12-10T10:49:21+00:00",
+"generated_at": "2026-12-10T11:04:30+00:00",
 "count": 400,
 "items": [
+{
+"title": "Μπαρτζώκας για Παναθηναϊκό: “Μεγαλύτερο κίνητρο να μου επιτίθεται, συσπειρώνει τον Ολυμπιακό γύρω μου”",
+"url": "https://www.eurohoops.net/el/euroleague-el-2/2047299/bartzokas-gia-panathinaiko-megalitero-kinitro-na-mou-epitithete-sispironi-ton-olimpiako-giro-mou/",
+"source": "eurohoops",
+"source_name": "Eurohoops",
+"official": false,
+"published": "2026-12-10T10:54+00:00",
+"sport": "basket",
+"snippet": "Ο προπονητής του Ολυμπιακού, Γιώργος Μπαρτζώκας, για το παιχνίδι με τον Παναθηναϊκό στο ΟΑΚΑ (11/12, 21:15/Novasports Prime) για τη 16η αγωνιστική της…",
+"also": [],
+"id": "00eaba2c35c4"
+},
+{
+"title": "Μπαρτζώκας: «Ο Παναθηναϊκός είναι από τις καλύτερες ομάδες στην άμυνα – Οι καταγγελίες μου δίνουν μεγαλύτερο κίνητρο»!",
+"url": "https://www.novasports.gr/sport/mpasket/event/euroleague/article/15280035/mpartzokas-o-panathinaikos-einai-apo-tis-kalyteres-omades-stin-amyna-oi-kataggelies-mou-dinoun-megalytero-kinitro/",
+"source": "novasports",
+"source_name": "Novasports",
+"official": false,
+"published": "2026-12-10T10:53+00:00",
+"sport": "basket",
+"snippet": "Στην τελική ευθεία βρίσκεται η προετοιμασία του Ολυμπιακού για το πρώτο μεγάλο ντέρμπι «αιωνίων» της σεζόν απέναντι στον Παναθηναϊκό, στο πλαίσιο της 16ης…",
+"also": [],
+"id": "30ddcc60fe3d"
+},
+{
+"title": "Mε Ταϊρίκ Τζόουνς ο Ολυμπιακός κόντρα στον Παναθηναϊκό",
+"url": "https://www.sdna.gr/mpasket/1495222_me-tairik-tzooyns-o-olympiakos-kontra-ston-panathinaiko",
+"source": "sdna",
+"source_name": "SDNA",
+"official": false,
+"published": "2026-12-10T10:51+00:00",
+"sport": "basket",
+"snippet": "Με τον Ταϊρίκ Τζόουνς κανονικά στην σύνθεση του θα παραταχθεί ο Ολυμπιακός στο πρώτο ντέρμπι αιωνίων στην σεζόν (21:15).",
+"also": [
+{
+"source": "gazzetta",
+"source_name": "Gazzetta",
+"url": "https://www.gazzetta.gr/basketball/euroleague/2593935/olympiakos-me-tairik-tzooyns-sto-ntermpi-kontra-ston-panathinaiko",
+"title": "Ολυμπιακός: Με Ταϊρίκ Τζόουνς στο ντέρμπι κόντρα στον Παναθηναϊκό",
+"published": "2026-12-10T11:02+00:00"
+}
+],
+"id": "e820880332d9"
+},
 {
 "title": "Ολυμπιακός: Η Τσέλιε τρώει εύκολα γρήγορα γκολ, αλλά όταν τα βάζει η ίδια…",
 "url": "https://www.gazzetta.gr/football/europa-league/2593921/olympiakos-i-tselie-troei-eykola-grigora-gkol-alla-otan-ta-bazei-i",
@@ -4994,42 +5038,6 @@
 "snippet": "Ο πρώην μεσοεπιθετικός του Ολυμπιακού Ζοάο Καρβάλιο βρίσκεται κοντά στη Σανγκάη Σενχούα, έπειτα από μια ιδιαίτερα παραγωγική σεζόν με τη φανέλα της Εστορίλ.",
 "also": [],
 "id": "aa3b3b2e0acf"
-},
-{
-"title": "Ολυμπιακός: Τρεις εκτός πριν από το ντέρμπι με τον Παναθηναϊκό",
-"url": "https://sportime.gr/basket/olimpiakos-tris-ektos-prin-apo-to-ntermpi-me-ton-panathinaiko?utm_source=rss&utm_medium=feed&utm_campaign=feed_all",
-"source": "sportime",
-"source_name": "Sportime",
-"official": false,
-"published": "2026-12-05T17:40+00:00",
-"sport": "basket",
-"snippet": "Ο Ολυμπιακός θα αντιμετωπίσει τη Δόξα Λευκάδας χωρίς τους Εβάν Φουρνιέ, Ταϊρίκ Τζόουνς και Τάιλερ Ντόρσεϊ πριν από το μεγάλο ευρωπαϊκό ντέρμπι στο ΟΑΚΑ.",
-"also": [],
-"id": "6a63e39cfe1c"
-},
-{
-"title": "Ολυμπιακός: Το βλέμμα του Μπράιαντ Ντάνστον στον Τάιλερ Ντόρσεϊ που σχολιάζουν οι «ερυθρόλευκοι» (vid)",
-"url": "https://sportime.gr/basket/olimpiakos-to-vlemma-tou-braiant-ntanston-ston-tailer-ntorsei-pou-scholiazoun-i-erithrolefki-vid?utm_source=rss&utm_medium=feed&utm_campaign=feed_all",
-"source": "sportime",
-"source_name": "Sportime",
-"official": false,
-"published": "2026-12-05T17:23+00:00",
-"sport": "basket",
-"snippet": "Το βλέμμα του Μπράιαντ Ντάνστον προκάλεσε σχόλια μεταξύ των οπαδών του Ολυμπιακού, που εξακολουθούν να εκφράζουν την αγάπη τους για τον σέντερ.",
-"also": [],
-"id": "771ab9d10c42"
-},
-{
-"title": "Ολυμπιακός: Η παρακάμερα του αγώνα με τη Βιλερμπάν",
-"url": "https://sportday.gr/video/367596_olympiakos-i-parakamera-tou-agona-me-ti-vilermpan-2.html",
-"source": "sportday",
-"source_name": "Sportday",
-"official": false,
-"published": "2026-12-05T16:52+00:00",
-"sport": "basket",
-"snippet": "",
-"also": [],
-"id": "1b965e46daf4"
 }
 ]
 }
