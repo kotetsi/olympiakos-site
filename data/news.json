@@ -1,7 +1,43 @@
 {
-"generated_at": "2026-12-10T12:20:15+00:00",
+"generated_at": "2026-12-10T12:35:27+00:00",
 "count": 400,
 "items": [
+{
+"title": "Ολυμπιακός: Το βίντεο του Gazzetta από την προπόνηση με τον Ντόρσεϊ",
+"url": "https://www.gazzetta.gr/basketball/euroleague/2593956/olympiakos-binteo-toy-gazzetta-apo-tin-proponisi-me-ton-ntorsei",
+"source": "gazzetta",
+"source_name": "Gazzetta",
+"official": false,
+"published": "2026-12-10T12:21+00:00",
+"sport": "basket",
+"snippet": "Ο Τάιλερ Ντόρσεϊ ήταν στην προπόνηση του Ολυμπιακού πριν το ντέρμπι με τον Παναθηναϊκό.",
+"also": [],
+"id": "c0e31c3274c5"
+},
+{
+"title": "Χουάντσο για το Παναθηναϊκός – Ολυμπιακός: «Μεγαλύτερο ντέρμπι και από το Ρεάλ – Μπαρτσελόνα, θα είναι… πόλεμος»",
+"url": "https://www.novasports.gr/sport/mpasket/event/euroleague/article/15280111/xouantso-gia-to-panathinaikos-olympiakos-megalytero-ntermpi-kai-apo-to-real-mpartselona-tha-einai-polemos/",
+"source": "novasports",
+"source_name": "Novasports",
+"official": false,
+"published": "2026-12-10T12:19+00:00",
+"sport": "basket",
+"snippet": "Έτοιμος για τις απαιτήσεις του ντέρμπι «αιωνίων» εμφανίστηκε ο Χουάντσο Ερνανγκόμεθ, στις δηλώσεις του την παραμονή της αναμέτρησης του Παναθηναϊκού απέναντι…",
+"also": [],
+"id": "5b52d39761fa"
+},
+{
+"title": "Εκτός Μήτογλου και Μαντζούκας απέναντι στον Ολυμπιακό",
+"url": "https://www.sdna.gr/mpasket/1495243_ektos-mitogloy-kai-mantzoykas-apenanti-ston-olympiako",
+"source": "sdna",
+"source_name": "SDNA",
+"official": false,
+"published": "2026-12-10T12:18+00:00",
+"sport": "basket",
+"snippet": "Με τις γνωστές απουσίες θα παραταχθεί ο Παναθηναϊκός στο ντέρμπι κόντρα στον Ολυμπιακό.",
+"also": [],
+"id": "90fcac1b2699"
+},
 {
 "title": "Ομπράντοβιτς: «Έχω εμπειρία από τα ντέρμπι με τον Ολυμπιακό»",
 "url": "https://www.gazzetta.gr/basketball/euroleague/2593954/omprantobits-eho-empeiria-apo-ta-ntermpi-me-ton-olympiako",
@@ -71,7 +107,15 @@
 "published": "2026-12-10T12:05+00:00",
 "sport": "basket",
 "snippet": "Ο Παναθηναϊκός θα αντιμετωπίσει τον Ολυμπιακό, με τον Ζέλικο Ομπράντοβιτς να μην έχει στη διάθεσή του δύο παίκτες. Τον Μήτογλου και τον Μαντζούκα.",
-"also": [],
+"also": [
+{
+"source": "sport-fm",
+"source_name": "Sport FM",
+"url": "http://www.sport-fm.gr/article/5166638",
+"title": "Χωρίς Μήτογλου και Μαντζούκα κόντρα στον Ολυμπιακό ο Παναθηναϊκός",
+"published": "2026-12-10T12:21+00:00"
+}
+],
 "id": "f44d86e754c2"
 },
 {
@@ -5010,42 +5054,6 @@
 "snippet": "Ο Παναθηναϊκός πανηγύρισε μεγάλη εκτός έδρας νίκη με 3-1 σετ απέναντι στον Ολυμπιακό στο ντέρμπι των αιωνίων αντιπάλων στο ελληνικό βόλεϊ γυναικών.",
 "also": [],
 "id": "432924655c1e"
-},
-{
-"title": "Παίκτης με 92 γκολ στην Premier για Ολυμπιακό",
-"url": "https://www.sdna.gr/podosfairo/1493721_paiktis-me-92-gkol-stin-premier-gia-olympiako",
-"source": "sdna",
-"source_name": "SDNA",
-"official": false,
-"published": "2026-12-05T21:12+00:00",
-"sport": "football",
-"snippet": "Πώς ο Ρόμαν Γιάρεμτσουκ που σκοράρει... μόνο με τον Παναθηναϊκό μπορεί να πάρει μία μεγάλη μεταγραφή τον Ιανουάριο και ο πιθανός αντικαταστάτης του...",
-"also": [],
-"id": "189e877c1c67"
-},
-{
-"title": "Γκουστάβο Σα: Ο μήνας που άλλαξε τη θέση του στον Ολυμπιακό",
-"url": "https://www.novasports.gr/sport/podosfairo/event/super-league-1/article/15271865/gkoustavo-sa-o-minas-pou-allakse-ti-thesi-tou-ston-olympiako/",
-"source": "novasports",
-"source_name": "Novasports",
-"official": false,
-"published": "2026-12-05T20:48+00:00",
-"sport": "football",
-"snippet": "Στις 31 Οκτωβρίου ο Γκουστάβο Σα είχε παίξει μόλις 15 λεπτά στη League Phase του Europa League. Οκτώ στη Μασσαλία και επτά με τη Σπάρτα Πράγας. Μέσα στον…",
-"also": [],
-"id": "97542ad2f68d"
-},
-{
-"title": "Τσανάκας: «Με τον Έσε στη Σλοβενία ο Ολυμπιακός - Κοιτάει για αριστερό μπακ και χαφ»",
-"url": "http://www.sport-fm.gr/article/5165660",
-"source": "sport-fm",
-"source_name": "Sport FM",
-"official": false,
-"published": "2026-12-05T20:42+00:00",
-"sport": "football",
-"snippet": "Στην κατάσταση του Σαντιάγκο Έσε, αλλά και στα μεταγραφικά «θέλω» του Ολυμπιακού, στάθηκε ο Γιώργος Τσανάκας στον αέρα του bwinΣΠΟΡ FM 94,6.",
-"also": [],
-"id": "41eab9f2c876"
 }
 ]
 }
