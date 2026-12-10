@@ -1,7 +1,31 @@
 {
-"generated_at": "2026-12-10T15:21:58+00:00",
+"generated_at": "2026-12-10T15:37:00+00:00",
 "count": 400,
 "items": [
+{
+"title": "Μπαφές: «Το νέο ΣΕΦ θα είναι πιο σημαντικό απ΄ όλους τους τίτλους»",
+"url": "https://www.ertsports.gr/mpasket/mpafes-to-neo-sef-tha-einai-pio-simantiko-ap-olous-tous-titlous/",
+"source": "ertsports",
+"source_name": "ERT Sports",
+"official": false,
+"published": "2026-12-10T15:30+00:00",
+"sport": "basket",
+"snippet": "Ο Χρήστος Μπαφές μίλησε στο EOK WEB Radio και αναφέρθηκε στο ζήτημα της ανακατασκευής του νέου ΣΕΦ με τον Διευθυντή αγωνιστικού τμήματος να αναφέρει πως το νέο…",
+"also": [],
+"id": "87d4aa43431b"
+},
+{
+"title": "Μπαφές: «Η κατασκευή του νέου ΣΕΦ είναι πιο σημαντική απ’ όλους τους τίτλους»",
+"url": "https://www.gazzetta.gr/basketball/basket-league/2594027/mpafes-i-kataskeyi-toy-neoy-sef-einai-pio-simantiki-ap-oloys-toys",
+"source": "gazzetta",
+"source_name": "Gazzetta",
+"official": false,
+"published": "2026-12-10T15:24+00:00",
+"sport": "basket",
+"snippet": "Ο Χρήστος Μπαφές μίλησε για το νέο ΣΕΦ, την καθημερινότητα στον Ολυμπιακό, αλλά και την κατάκτηση της EuroLeague.",
+"also": [],
+"id": "1dcfabb40076"
+},
 {
 "title": "ΠΑΟΚ: Με Άντερσον απέναντι στον Ολυμπιακό-Δηλώθηκε στην GBL",
 "url": "https://www.metrosport.gr/paok-me-anterson-apenanti-ston-olympiako-dilothike-stin-gbl-1336593",
@@ -5037,30 +5061,6 @@
 "snippet": "Σε επίσημη τοποθέτηση σχετικά με τα δημοσιεύματα που αφορούν το ρόστερ του προχώρησε η ΚΑΕ Ολυμπιακός, θέλοντας να ξεκαθαρίσει το τοπίο γύρω από τα σενάρια που…",
 "also": [],
 "id": "0d5760323d0d"
-},
-{
-"title": "Με την τσεχική Ντούκλα Πράγας ο Ολυμπιακός στη φάση των «16» στο European Cup",
-"url": "https://www.ertsports.gr/alla-spor/xantmpol/me-tin-tsexiki-ntoukla-pragas-o-olympiakos-sti-fasi-ton-16-sto-european-cup/",
-"source": "ertsports",
-"source_name": "ERT Sports",
-"official": false,
-"published": "2026-12-06T10:40+00:00",
-"sport": "handball",
-"snippet": "Τον αντίπαλό του στη φάση των «16» του EHF European Cup ανδρών έμαθε ο Ολυμπιακός το μεσημέρι της Κυριακής (6/12), καθώς η κλήρωση που πραγματοποιήθηκε στο…",
-"also": [],
-"id": "e7df8ab2fa97"
-},
-{
-"title": "Ζέρβας: «Ο Ολυμπιακός δεν έχει δείξει διάθεση πώλησης του Ντόρσεϊ, αλλά... - Τι σημαίνει η κωλυσιεργία για γκαρντ»",
-"url": "http://www.sport-fm.gr/article/5165788",
-"source": "sport-fm",
-"source_name": "Sport FM",
-"official": false,
-"published": "2026-12-06T10:40+00:00",
-"sport": "general",
-"snippet": "Το ρεπορτάζ του Ολυμπιακού, όπως το μετέφερε στον αέρα του bwinΣΠΟΡ FM 94,6 ο Νίκος Ζέρβας.",
-"also": [],
-"id": "9e1c53fa4eb7"
 }
 ]
 }
