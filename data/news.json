@@ -1,7 +1,19 @@
 {
-"generated_at": "2026-12-10T08:48:14+00:00",
+"generated_at": "2026-12-10T09:03:23+00:00",
 "count": 400,
 "items": [
+{
+"title": "Ολυμπιακός: Τα εμφατικά “ερυθρόλευκα” διπλά στο T-Center! (videos)",
+"url": "https://www.novasports.gr/sport/mpasket/event/euroleague/article/15279227/olympiakos-ta-emfatika-erythroleyka-dipla-sto-t-center-videos/",
+"source": "novasports",
+"source_name": "Novasports",
+"official": false,
+"published": "2026-12-10T09:00+00:00",
+"sport": "basket",
+"snippet": "Το ρολόι μετρά αντίστροφα για το πρώτο ευρωπαϊκό «αιώνιο» ραντεβού της σεζόν 2026-27. Την Παρασκευή 11 Δεκεμβρίου (21:15, Novasports Prime), το Telekom Center…",
+"also": [],
+"id": "8e4da343287b"
+},
 {
 "title": "Παναθηναϊκός – Ολυμπιακός: Οι διαιτητές στο ΟΑΚΑ",
 "url": "https://www.eurohoops.net/el/euroleague-el-2/2047236/panathinaikos-olimpiakos-i-dietites-sto-oaka-2/",
@@ -25,6 +37,18 @@
 "snippet": "Η πορεία του Άρη στο EuroCup αναδεικνύει μια σημαντική εκκρεμότητα στον σχεδιασμό της νέας EuroLeague που αφορά τους Αγγελόπουλους και τους μετόχους.",
 "also": [],
 "id": "9707de36c4a9"
+},
+{
+"title": "Παναθηναϊκός-Ολυμπιακός: Οι διαιτητές του ντέρμπι «αιωνίων» στην Ευρωλίγκα",
+"url": "http://www.sport-fm.gr/article/5166598",
+"source": "sport-fm",
+"source_name": "Sport FM",
+"official": false,
+"published": "2026-12-10T08:41+00:00",
+"sport": "basket",
+"snippet": "Γνωστοί έγιναν οι διαιτητές που θα διευθύνουν το αυριανό (11/12) ντέρμπι «αιωνίων» στο Telekom Center Athens ανάμεσα στον Παναθηναϊκό και τον Ολυμπιακό για τη…",
+"also": [],
+"id": "4be835cfe4ef"
 },
 {
 "title": "Παναθηναϊκός: Η ιστορική ευκαιρία του Σλούκα στο ντέρμπι με τον Ολυμπιακό",
@@ -59,7 +83,15 @@
 "published": "2026-12-10T08:32+00:00",
 "sport": "basket",
 "snippet": "Με δύο Ισπανούς και έναν Σλοβένο η διαιτητική τριάδα για το Παναθηναϊκός - Ολυμπιακός της Euroleague.",
-"also": [],
+"also": [
+{
+"source": "sportday",
+"source_name": "Sportday",
+"url": "https://sportday.gr/basket/368121_panathinaikos-olympiakos-aftoi-einai-oi-diaitites-tou-ntermpi-tis-euroleague.html",
+"title": "Παναθηναϊκός – Ολυμπιακός: Αυτοί είναι οι διαιτητές του ντέρμπι της EuroLeague",
+"published": "2026-12-10T08:59+00:00"
+}
+],
 "id": "8d1a150c2f6e"
 },
 {
@@ -4959,45 +4991,6 @@
 "snippet": "Ο Λέστερ Κινιόνιες φέρεται να έχει κλείσει σε ευρωπαϊκή ομάδα, σύμφωνα με τον Τόλη Κοτζιά, και τα δεδομένα της υπόθεσης για τον Ολυμπιακό.",
 "also": [],
 "id": "47fd057292c5"
-},
-{
-"title": "Άνετο απόγευμα για τον Ολυμπιακό 3-0 τον Φοίνικα στου Ρέντη",
-"url": "https://www.sdna.gr/bolei/1493635_aneto-apogeyma-gia-ton-olympiako-3-0-ton-foinika-stoy-renti",
-"source": "sdna",
-"source_name": "SDNA",
-"official": false,
-"published": "2026-12-05T15:33+00:00",
-"sport": "football",
-"snippet": "Οι ερυθρόλευκοι δεν δυσκολεύτηκαν από τους φιλοξενούμενους, παρά μόνο στο δεύτερο σετ και πήραν μια εύκολη νίκη",
-"also": [],
-"id": "72d630f19f5b"
-},
-{
-"title": "Χωρίς Φουρνιέ και Τζόουνς στη Λευκάδα ο Ολυμπιακός - Παραμένει εκτός ο Ντόρσεϊ",
-"url": "http://www.sport-fm.gr/article/5165601",
-"source": "sport-fm",
-"source_name": "Sport FM",
-"official": false,
-"published": "2026-12-05T15:25+00:00",
-"sport": "general",
-"snippet": "Ο Ολυμπιακός θα ταξιδέψει στη Λευκάδα για την αναμέτρησή του με τη Δόξα χωρίς τους Εβάν Φουρνιέ και Ταϊρίκ Τζόουνς, ενώ εκτός δράσης παραμένει ο Τάιλερ Ντόρσεϊ.",
-"also": [
-{
-"source": "ertsports",
-"source_name": "ERT Sports",
-"url": "https://www.ertsports.gr/mpasket/gbl/xoris-fournie-kai-tzoouns-sti-leykada-o-olympiakos-ektos-ksana-o-ntorsei/",
-"title": "Χωρίς Φουρνιέ και Τζόουνς στη Λευκάδα ο Ολυμπιακός, εκτός ξανά ο Ντόρσεϊ",
-"published": "2026-12-05T15:37+00:00"
-},
-{
-"source": "sportday",
-"source_name": "Sportday",
-"url": "https://sportday.gr/basket/367591_olympiakos-choris-fournie-kai-tzoouns-sti-lefkada-ektos-ksana-o-ntorsei.html",
-"title": "Ολυμπιακός: Χωρίς Φουρνιέ και Τζόουνς στη Λευκάδα, εκτός ξανά ο Ντόρσεϊ",
-"published": "2026-12-05T15:54+00:00"
-}
-],
-"id": "a656c8dba97f"
 }
 ]
 }
