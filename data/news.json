@@ -1,7 +1,31 @@
 {
-"generated_at": "2026-12-10T20:55:12+00:00",
+"generated_at": "2026-12-10T21:10:16+00:00",
 "count": 400,
 "items": [
+{
+"title": "Αλγουαθίλ: «Είναι κρίμα που δεν κερδίσαμε και βάλαμε μόνο ένα γκολ»",
+"url": "https://www.olympiacos.org/2026/12/10/algouathil-einai-krima-pou-den-kerdisame-kai-valame-mono-ena-gkol/",
+"source": "olympiacos-org",
+"source_name": "Olympiacos.org",
+"official": true,
+"published": "2026-12-10T21:04+00:00",
+"sport": "football",
+"snippet": "Η συνέντευξη Τύπου του Ιμανόλ Αλγουαθίλ μετά το εκτός έδρας 1-1, κόντρα στην NK Celje.",
+"also": [],
+"id": "fb93135ae4e1"
+},
+{
+"title": "«Η Νότιγχαμ ζήτησε τον Πουέρτα από τον Ολυμπιακό ενόψει Γενάρη, απάντησαν αρνητικά οι Πειραιώτες»",
+"url": "http://www.sport-fm.gr/article/5166736",
+"source": "sport-fm",
+"source_name": "Sport FM",
+"official": false,
+"published": "2026-12-10T21:03+00:00",
+"sport": "football",
+"snippet": "Σύμφωνα με τον Κολομβιανό δημοσιογράφο, Πίπε Σιέρα, η Νότιγχαμ Φόρεστ ζήτησε τον Πουέρτα από τον Ολυμπιακό ενόψει της χειμερινής μεταγραφικής περιόδου, με τους…",
+"also": [],
+"id": "b68dabdd1051"
+},
 {
 "title": "Εργκίν Αταμάν: Η αποκάλυψη για τον Σάσα Βεζένκοφ και η ερώτηση για τον Ολυμπιακό",
 "url": "https://sportime.gr/basket/ergkin-ataman-i-apokalipsi-gia-ton-sasa-vezenkof-ke-i-erotisi-gia-ton-olimpiako?utm_source=rss&utm_medium=feed&utm_campaign=feed_all",
@@ -13,6 +37,18 @@
 "snippet": "Ο Εργκίν Αταμάν αποκαλύπτει πόσο κοντά έφτασε ο Σάσα Βεζένκοφ στον Παναθηναϊκό και απαντά στην ερώτηση για το ενδεχόμενο να αναλάβει τον πάγκο του Ολυμπιακού.",
 "also": [],
 "id": "b8e9516ff674"
+},
+{
+"title": "Ολυμπιακός: Ο Ζότα το έβαλε ξανά αλλά αυτό δεν αρκούσε για τη νίκη",
+"url": "https://www.gazzetta.gr/football/europa-league/2594123/olympiakos-o-zota-ebale-xana-alla-ayto-den-arkoyse-gia-ti-niki",
+"source": "gazzetta",
+"source_name": "Gazzetta",
+"official": false,
+"published": "2026-12-10T20:40+00:00",
+"sport": "football",
+"snippet": "Ο Δημήτρης Τομαράς γράφει στο blog του στο Gazzetta για τον Ζότα Σίλβα των 11 γκολ στον Ολυμπιακό και έναν πειραϊκό σύλλογο που αρνήθηκε να τα παρατήσει στο…",
+"also": [],
+"id": "903de9e82465"
 },
 {
 "title": "Φρόιλερ: «Δημιουργήσαμε πολλές ευκαιρίες, Οι πιθανότητες για την οκτάδα εξακολουθούν να υπάρχουν»",
@@ -5062,42 +5098,6 @@
 "snippet": "Ο απόλυτος πρωταγωνιστής της Μπενφίκα είναι ο Βαγγέλης Παυλίδης, ο οποίος βρίσκει την αντίπαλη εστία με τρομερή συνέπεια. Η τελευταία του παράσταση ήταν με χατ…",
 "also": [],
 "id": "a158e4aa7d96"
-},
-{
-"title": "Ολυμπιακός: Μια αξιολόγηση των μεταγραφών",
-"url": "https://sportday.gr/podosfairo/367633_olympiakos-mia-aksiologisi-ton-metagrafon.html",
-"source": "sportday",
-"source_name": "Sportday",
-"official": false,
-"published": "2026-12-07T06:30+00:00",
-"sport": "football",
-"snippet": "Ένα... tier list των καλοκαιρινών μεταγραφών του Ολυμπιακού, τρεις βδομάδες πριν ανοίξει ξανά το παζάρι.",
-"also": [],
-"id": "7ec694fb2540"
-},
-{
-"title": "Ολυμπιακός: Η Ρόμα πολιορκεί τον Πιρόλα",
-"url": "https://www.sdna.gr/podosfairo/1494136_olympiakos-i-roma-poliorkei-ton-pirola",
-"source": "sdna",
-"source_name": "SDNA",
-"official": false,
-"published": "2026-12-07T06:19+00:00",
-"sport": "football",
-"snippet": "Στο Τσέλιε θα στείλει άνθρωπο η Ρόμα για να δει από κοντά τον Λορέντσο Πιρόλα, στο παιχνίδι του Ολυμπιακού.",
-"also": [],
-"id": "d9af6fbb13ff"
-},
-{
-"title": "Ολυμπιακός: Η Ρόμα επιμένει για Πιρόλα – Η επιστροφή Έσε και τα πλάνα Αλγκουαθίλ για την Τσέλιε",
-"url": "http://www.sport-fm.gr/article/5165964",
-"source": "sport-fm",
-"source_name": "Sport FM",
-"official": false,
-"published": "2026-12-07T05:40+00:00",
-"sport": "general",
-"snippet": "Η Ρόμα παρακολουθεί στενά τον Λορέντσο Πιρόλα, ενώ ο Ολυμπιακός προετοιμάζεται για την Τσέλιε. Η επιστροφή του Έσε, οι απουσίες και οι σκέψεις του Αλγκουαθίλ…",
-"also": [],
-"id": "e3d6adced034"
 }
 ]
 }

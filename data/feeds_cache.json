@@ -29,5 +29,8 @@
  ],
  "sportday": [
   "https://www.sportday.gr/feed"
+ ],
+ "gazzetta": [
+  "https://www.gazzetta.gr/rss"
  ]
 }
