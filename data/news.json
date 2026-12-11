@@ -1,7 +1,31 @@
 {
-"generated_at": "2026-12-11T17:06:05+00:00",
+"generated_at": "2026-12-11T17:21:14+00:00",
 "count": 400,
 "items": [
+{
+"title": "Ολυμπιακός: Οπαδός των «ερυθρολεύκων» δέχθηκε επίθεση στο Τσέλιε",
+"url": "https://sportday.gr/podosfairo/368277_olympiakos-opados-ton-erythrolefkon-dechthike-epithesi-sto-tselie.html",
+"source": "sportday",
+"source_name": "Sportday",
+"official": false,
+"published": "2026-12-11T17:13+00:00",
+"sport": "football",
+"snippet": "Ο Ολυμπιακός είδε έναν οπαδό του να καταλήγει στο νοσοκομείο, μετά από επίθεση από αγνώστους, κατόπιν της αναμέτρησης με την Τσέλιε.",
+"also": [],
+"id": "06b0f81b94d7"
+},
+{
+"title": "Κυκλοφορούν τη Δευτέρα τα εισιτήρια για το ντέρμπι του Ολυμπιακού με την ΑΕΚ",
+"url": "http://www.sport-fm.gr/article/5166899",
+"source": "sport-fm",
+"source_name": "Sport FM",
+"official": false,
+"published": "2026-12-11T17:06+00:00",
+"sport": "general",
+"snippet": "Η ΠΑΕ Ολυμπιακός ανακοίνωσε ότι η ηλεκτρονική διάθεση των εισιτηρίων για το ντέρμπι με την ΑΕΚ ξεκινά τη Δευτέρα 14 Δεκεμβρίου, με τις τιμές να κυμαίνονται από…",
+"also": [],
+"id": "fac23dfcffe3"
+},
 {
 "title": "Νέα δεδομένα στον Ολυμπιακό - Τον έκανε αλλαγή ο Αλγουαθίλ και φέρνει παίκτη στη θέση του!",
 "url": "https://www.sdna.gr/podosfairo/1495684_nea-dedomena-ston-olympiako-ton-ekane-allagi-o-algoyathil-kai-fernei-paikti-sti",
@@ -5079,30 +5103,6 @@
 "snippet": "Ισχυρή εκπροσώπηση είχε η ΚΑΕ Ολυμπιακός στην ετήσια γιορτή του ΠΣΑΤ που φιλοξενήθηκε στο Ωδείο Αθηνών, καθώς σύσσωμη η «ερυθρόλευκη» αποστολή ανταποκρίθηκε…",
 "also": [],
 "id": "817386f52a9a"
-},
-{
-"title": "Ολυμπιακός: Τα φωτογραφικά «κλικς» από την άφιξη στα βραβεία ΠΣΑΤ",
-"url": "https://www.gazzetta.gr/basketball/euroleague/2593466/olympiakos-ta-fotografika-kliks-apo-tin-afixi-sta-brabeia-psat",
-"source": "gazzetta",
-"source_name": "Gazzetta",
-"official": false,
-"published": "2026-12-08T17:34+00:00",
-"sport": "basket",
-"snippet": "Δείτε τα φωτογραφικά «κλικς» από την άφιξη του Ολυμπιακού στο Ωδείο Αθηνών για τα βραβεία ΠΣΑΤ.",
-"also": [],
-"id": "609963cfdea6"
-},
-{
-"title": "Με Μπαρτζώκα και όλους τους παίκτες στη γιορτή του ΠΣΑΤ ο Ολυμπιακός - Βίντεο του bwinΣΠΟΡ FM 94,6",
-"url": "http://www.sport-fm.gr/article/5166262",
-"source": "sport-fm",
-"source_name": "Sport FM",
-"official": false,
-"published": "2026-12-08T17:33+00:00",
-"sport": "general",
-"snippet": "Ο Ολυμπιακός έδωσε το «παρών» στη γιορτή του ΠΣΑΤ, με τον Μίλερ-ΜακΙντάιρ να ξεχωρίζει φορώντας μπουφάν με το σήμα της ομάδας.",
-"also": [],
-"id": "c172cffa72ce"
 }
 ]
 }
