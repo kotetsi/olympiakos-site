@@ -1,7 +1,19 @@
 {
-"generated_at": "2026-12-11T12:48:38+00:00",
+"generated_at": "2026-12-11T13:03:48+00:00",
 "count": 400,
 "items": [
+{
+"title": "Ολυμπιακός: Αναμονή για τους Ρέτσο και Ζότα",
+"url": "https://www.novasports.gr/sport/podosfairo/event/super-league-1/article/15282162/olympiakos-anamoni-gia-tous-retso-kai-zota/",
+"source": "novasports",
+"source_name": "Novasports",
+"official": false,
+"published": "2026-12-11T12:49+00:00",
+"sport": "football",
+"snippet": "Οι δυο ποδοσφαιριστές αποχώρησαν με προβλήματα από την αναμέτρηση με την Τσέλιε στη Σλοβενία και η συμμετοχή του στο κυριακάτικο ματς με τους Περιστεριώτες. Ο…",
+"also": [],
+"id": "fe5430ac2d13"
+},
 {
 "title": "Ολυμπιακός: Αγωνία για Ρέτσο και Ζότα Σίλβα ενόψει Ατρομήτου",
 "url": "https://www.sdna.gr/podosfairo/1495600_olympiakos-agonia-gia-retso-kai-zota-silba-enopsei-atromitoy",
@@ -5114,18 +5126,6 @@
 "snippet": "Ο Ρικάρντο Ντε Μπούργος θα είναι εκείνος που θα διευθύνει την αναμέτρηση του Ολυμπιακού με την Τσέλιε στη Σλοβενία για την 6η αγωνιστική της League Phase του…",
 "also": [],
 "id": "bb3e22f6f89e"
-},
-{
-"title": "Το πρόγραμμα του αγώνα NK Celje – Ολυμπιακός",
-"url": "https://www.olympiacos.org/2026/12/08/to-programma-tou-agona-nk-celje-olympiakos/",
-"source": "olympiacos-org",
-"source_name": "Olympiacos.org",
-"official": true,
-"published": "2026-12-08T10:38+00:00",
-"sport": "general",
-"snippet": "Οι ώρες των συνεντεύξεων Τύπου και των προπονήσεων NK Celje - Ολυμπιακού.",
-"also": [],
-"id": "5ea7acb84beb"
 }
 ]
 }
