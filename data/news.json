@@ -1,7 +1,31 @@
 {
-"generated_at": "2026-12-11T07:15:46+00:00",
+"generated_at": "2026-12-11T07:30:54+00:00",
 "count": 400,
 "items": [
+{
+"title": "Europa League: Πόσες πιθανότητες πρόκρισης έχει ο Ολυμπιακός και ο ΟΦΗ",
+"url": "https://www.metrosport.gr/europa-league-poses-pithanotites-prokrisis-echei-o-olympiakos-kai-o-ofi-1336645",
+"source": "metrosport",
+"source_name": "Metrosport",
+"official": false,
+"published": "2026-12-11T07:21+00:00",
+"sport": "football",
+"snippet": "Κάθε αγωνιστική που περνά διαμορφώνει δεδομένα, ωστόσο η 6η αγωνιστική της League Phase του Europa League οδηγεί ολοένα και περισσότερο στην ...",
+"also": [],
+"id": "8f764c70a06d"
+},
+{
+"title": "Παναθηναϊκός – Ολυμπιακός: Πρώτο φετινό ντέρμπι «αιωνίων»",
+"url": "https://www.ertsports.gr/mpasket/euroleague/panathinaikos-olympiakos-proto-fetino-ntermpi-aionion/",
+"source": "ertsports",
+"source_name": "ERT Sports",
+"official": false,
+"published": "2026-12-11T07:15+00:00",
+"sport": "basket",
+"snippet": "Η καρδιά του ευρωπαϊκού μπάσκετ χτυπά στην Αθήνα, καθώς Παναθηναϊκός και Ολυμπιακός διασταυρώνουν τα ξίφη τους στο μεγάλο ντέρμπι της 16ης αγωνιστικής της…",
+"also": [],
+"id": "a84838be5551"
+},
 {
 "title": "Παναθηναϊκός - Ολυμπιακός: Πού θα δείτε την... τιτανομαχία της Euroleague",
 "url": "https://www.gazzetta.gr/basketball/euroleague/2594212/panathinaikos-olympiakos-poy-tha-deite-tin-titanomahia-tis-euroleague",
@@ -5065,38 +5089,6 @@
 "snippet": "Οι «ερυθρόλευκοι» πέρασαν νικηφόρα από την έδρα της Δόξας Λευκάδας με 88-69, σε μια ανταγωνιστική αναμέτρηση για την 9η στροφή του πρωταθλήματος. Ο Νίκολα…",
 "also": [],
 "id": "d66abe77255b"
-},
-{
-"title": "Ολυμπιακός: Τα κλικς από την πρεμιέρα του ντοκιμαντέρ για την 4η EuroLeague",
-"url": "https://www.ertsports.gr/mpasket/euroleague/olympiakos-ta-kliks-apo-tin-premiera-tou-ntokimanter-gia-tin-4i-euroleague/",
-"source": "ertsports",
-"source_name": "ERT Sports",
-"official": false,
-"published": "2026-12-07T15:28+00:00",
-"sport": "basket",
-"snippet": "Ξεχωριστή ήταν η βραδιά για την οικογένεια του Ολυμπιακού, καθώς σύσσωμη η ομάδα των «ερυθρόλευκων» βρέθηκε στο Δημοτικό Θέατρο Πειραιά για την πρώτη προβολή…",
-"also": [],
-"id": "d05ad0a081f3"
-},
-{
-"title": "Ο Ολυμπιακός στη «Φλόγα» με οδηγό την αγάπη και την αλληλεγγύη",
-"url": "https://www.olympiacos.org/2026/12/07/o-olympiakos-sti-floga-me-odigo-tin-agapi-kai-tin-allileggyi/",
-"source": "olympiacos-org",
-"source_name": "Olympiacos.org",
-"official": true,
-"published": "2026-12-07T15:21+00:00",
-"sport": "general",
-"snippet": "Ο Ολυμπιακός δίπλα στη «Φλόγα», μοιράζοντας αγάπη και χαμόγελα.",
-"also": [
-{
-"source": "sportday",
-"source_name": "Sportday",
-"url": "https://sportday.gr/podosfairo/367816_olympiakos-sti-floga-me-odigo-tin-agapi-kai-tin-allilengyi.html",
-"title": "Ολυμπιακός: Στη «Φλόγα» με οδηγό την αγάπη και την αλληλεγγύη",
-"published": "2026-12-07T16:55+00:00"
-}
-],
-"id": "fa53a4e2d5a6"
 }
 ]
 }
