@@ -1,7 +1,67 @@
 {
-"generated_at": "2026-12-11T19:22:17+00:00",
+"generated_at": "2026-12-11T19:37:24+00:00",
 "count": 400,
 "items": [
+{
+"title": "Ιφί: Παρακολουθεί το ντέρμπι Παναθηναϊκός - Ολυμπιακός",
+"url": "https://www.gazzetta.gr/basketball/euroleague/2594400/ifi-parakoloythei-ntermpi-panathinaikos-olympiakos",
+"source": "gazzetta",
+"source_name": "Gazzetta",
+"official": false,
+"published": "2026-12-11T19:34+00:00",
+"sport": "basket",
+"snippet": "Ο Ναντίρ Ιφί παρακολουθεί το ντέρμπι «αιωνίων» μεταξύ του Παναθηναϊκού κόντρα στον Ολυμπιακό.",
+"also": [],
+"id": "e5042d35a21e"
+},
+{
+"title": "Παναθηναϊκός - Ολυμπιακός: Η τρομερή... απογείωση του Γουόρντ",
+"url": "https://www.gazzetta.gr/basketball/euroleague/2594399/panathinaikos-olympiakos-i-tromeri-apogeiosi-toy-goyornt",
+"source": "gazzetta",
+"source_name": "Gazzetta",
+"official": false,
+"published": "2026-12-11T19:34+00:00",
+"sport": "basket",
+"snippet": "Ο Τάισον Γουόρντ κάρφωσε εντυπωσιακά, προσφέροντας θέαμα στα πρώτα λεπτά του ντέρμπι, μεταξύ του Παναθηναϊκού κόντρα στον Ολυμπιακό.",
+"also": [],
+"id": "e35ae19a5010"
+},
+{
+"title": "«Extra Time» LIVE μετά το Παναθηναϊκός – Ολυμπιακός",
+"url": "https://www.eurohoops.net/el/trademarks-el/2048121/extra-time-live-meta-to-panathinaikos-olimpiakos/",
+"source": "eurohoops",
+"source_name": "Eurohoops",
+"official": false,
+"published": "2026-12-11T19:25+00:00",
+"sport": "basket",
+"snippet": "Όλη η δράση, το παρασκήνιο και η ανάλυση του ντέρμπι κορυφής! The post «Extra Time» LIVE μετά το Παναθηναϊκός – Ολυμπιακός appeared first on Eurohoops .",
+"also": [],
+"id": "1dcd350c2670"
+},
+{
+"title": "Καραϊσκάκη: Επιστολή προς τους αρμόδιους για αλεπούδες που βρέθηκαν στο γήπεδο από τη διοίκησή του",
+"url": "https://www.gazzetta.gr/football/superleague/2594397/karaiskaki-epistoli-pros-toys-armodioys-gia-alepoydes-poy-brethikan",
+"source": "gazzetta",
+"source_name": "Gazzetta",
+"official": false,
+"published": "2026-12-11T19:21+00:00",
+"sport": "football",
+"snippet": "Αλεπούδες εθεάθησαν σε χώρους του Καραϊσκάκη και η διοίκηση του γηπέδου έσπευσε να στείλει επιστολή προς στους αρμόδιους φορείς για να επιληφθούν της…",
+"also": [],
+"id": "0e3105dd6c9a"
+},
+{
+"title": "Ολυμπιακός: «Παρακαλούμε απομακρύνετε τις αλεπούδες!!!» (pics)",
+"url": "https://www.novasports.gr/sport/podosfairo/event/super-league-1/article/15283411/olympiakos-parakaloume-apomakrynete-tis-alepoudes-pics/",
+"source": "novasports",
+"source_name": "Novasports",
+"official": false,
+"published": "2026-12-11T19:20+00:00",
+"sport": "football",
+"snippet": "Αντιμέτωποι με ένα ιδιαίτερα ασυνήθιστο περιστατικό έχουν έρθει τα τελευταία 24ωρα οι υπεύθυνοι του «Γ. Καραϊσκάκης», αφού, δύο αλεπούδες έχουν κάνει την…",
+"also": [],
+"id": "555e32416abe"
+},
 {
 "title": "Παναθηναϊκός - Ολυμπιακός: Η αγκαλιά του Ομπράντοβιτς με τον Μπαρτζώκα",
 "url": "https://www.gazzetta.gr/basketball/euroleague/2594396/panathinaikos-olympiakos-i-agkalia-toy-omprantobits-me-ton-mpartzoka",
@@ -21,6 +81,18 @@
 }
 ],
 "id": "e4c7de58d7be"
+},
+{
+"title": "Τσους Μπουένο: «Τεράστιο περιουσιακό στοιχείο για την Euroleague το Παναθηναϊκός-Ολυμπιακός» - Οι αλλαγές που έρχονται",
+"url": "http://www.sport-fm.gr/article/5166925",
+"source": "sport-fm",
+"source_name": "Sport FM",
+"official": false,
+"published": "2026-12-11T19:17+00:00",
+"sport": "basket",
+"snippet": "Ο CEO της Euroleague, Τσους Μπουένο, χαρακτήρισε το ντέρμπι «αιωνίων» κορυφαίο ευρωπαϊκό παιχνίδι και μίλησε για την επέκταση στις 24 ομάδες, το μοντέλο…",
+"also": [],
+"id": "c491b5fdd8a2"
 },
 {
 "title": "Επίθεση σε 22χρονο οπαδό του Ολυμπιακού στη Σλοβενία μετά το ματς με την Τσέλιε",
@@ -5039,78 +5111,6 @@
 "snippet": "Ο Ολυμπιακός έχει δημιουργήσει κάτι το εξαιρετικό ενόψει και της εκτός έδρας αναμέτρησης με την Τσέλιε",
 "also": [],
 "id": "0c29074c8493"
-},
-{
-"title": "Ολυμπιακός: Γιατί ο Μαρινάκης δεν μπορεί να στείλει όσους θέλει στη Ρίο Άβε",
-"url": "https://sportime.gr/olimpiakos/olimpiakos-giati-o-marinakis-den-bori-na-stili-osous-theli-sti-rio-ave?utm_source=rss&utm_medium=feed&utm_campaign=feed_all",
-"source": "sportime",
-"source_name": "Sportime",
-"official": false,
-"published": "2026-12-09T10:13+00:00",
-"sport": "general",
-"snippet": "Ο κανονισμός της FIFA περιορίζει τις επιλογές του Βαγγέλη Μαρινάκη για τους δανεισμούς παικτών του Ολυμπιακού στη Ρίο Άβε ενόψει Ιανουαρίου.",
-"also": [],
-"id": "a1d151d469ae"
-},
-{
-"title": "Παναθηναϊκός – Ολυμπιακός: Οι δύο πιο εύστοχοι ever στα δίποντα, ξανά αντίπαλοι στο ίδιο παρκέ",
-"url": "https://www.eurohoops.net/el/euroleague-el-2/2046664/panathinaikos-olimpiakos-i-dio-pio-efstochi-ever-sta-diponta-xana-antipali-sto-idio-parke/",
-"source": "eurohoops",
-"source_name": "Eurohoops",
-"official": false,
-"published": "2026-12-09T09:10+00:00",
-"sport": "basket",
-"snippet": "Ο Παναθηναϊκός κι ο Ολυμπιακός ετοιμάζονται για το πρώτο (παράδοξο δεν είναι;) μεταξύ τους ντέρμπι της φετινής σεζόν, στις 11/12 The post Παναθηναϊκός …",
-"also": [],
-"id": "671ab670eb78"
-},
-{
-"title": "Ολυμπιακός: Ο δρόμος για τον Αντρέ χωρίς τα εκατομμύρια της Κορίνθιανς",
-"url": "https://sportime.gr/olimpiakos/olimpiakos-o-dromos-gia-ton-antre-choris-ta-ekatommiria-tis-korinthians?utm_source=rss&utm_medium=feed&utm_campaign=feed_all",
-"source": "sportime",
-"source_name": "Sportime",
-"official": false,
-"published": "2026-12-09T09:05+00:00",
-"sport": "general",
-"snippet": "Η οικονομική κατάσταση της Κορίνθιανς και η βραζιλιάνικη νομοθεσία δημιουργούν μια διαφορετική προοπτική για τη διεκδίκηση του Αντρέ από τον Ολυμπιακό.",
-"also": [],
-"id": "7e4bfb112656"
-},
-{
-"title": "Ολυμπιακός: «Πέταξε» η αποστολή για τη Σλοβενία",
-"url": "https://www.gazzetta.gr/football/europa-league/2593654/olympiakos-petaxe-i-apostoli-gia-ti-slobenia",
-"source": "gazzetta",
-"source_name": "Gazzetta",
-"official": false,
-"published": "2026-12-09T08:48+00:00",
-"sport": "football",
-"snippet": "Η αποστολή του Ολυμπιακού επιβιβάστηκε στο αεροπλάνο με τελικό προορισμό τη Σλοβενία για τον αγώνα κόντρα στη Τσέλιε. Αποστολή στο Τσέλιε: Δημήτρης Τομαράς.",
-"also": [],
-"id": "aa5cf715082b"
-},
-{
-"title": "Ολυμπιακός: Ο Ρόκα έχει την ευκαιρία να δικαιώσει τον Μεντιλίμπαρ",
-"url": "https://sportime.gr/olimpiakos/olimpiakos-o-roka-echi-tin-efkeria-na-dikeosi-ton-mentilimpar?utm_source=rss&utm_medium=feed&utm_campaign=feed_all",
-"source": "sportime",
-"source_name": "Sportime",
-"official": false,
-"published": "2026-12-09T08:43+00:00",
-"sport": "general",
-"snippet": "Η πιθανή πώληση του Ζέλσον Μαρτίνς ανοίγει μια νέα ευκαιρία για τον Τζόελ Ρόκα και επαναφέρει την παλιά διαφωνία του Μεντιλίμπαρ με τη διοίκηση.",
-"also": [],
-"id": "8ab6ab5c124b"
-},
-{
-"title": "Ολυμπιακός: Το μέλλον του Πιρόλα κρίνεται και από τον Σμαΐλοβιτς",
-"url": "https://sportime.gr/olimpiakos/olimpiakos-to-mellon-tou-pirola-krinete-ke-apo-ton-smailovits?utm_source=rss&utm_medium=feed&utm_campaign=feed_all",
-"source": "sportime",
-"source_name": "Sportime",
-"official": false,
-"published": "2026-12-09T08:08+00:00",
-"sport": "general",
-"snippet": "Ο Ολυμπιακός έχει λόγο να δοκιμάσει τον Σμαΐλοβιτς χωρίς τον Πιρόλα πριν από τον Ιανουάριο και τις αποφάσεις για την ενίσχυση της άμυνάς του.",
-"also": [],
-"id": "9a548afb0079"
 }
 ]
 }
