@@ -1,7 +1,31 @@
 {
-"generated_at": "2026-12-11T11:48:09+00:00",
+"generated_at": "2026-12-11T12:03:16+00:00",
 "count": 400,
 "items": [
+{
+"title": "Παναθηναϊκός - Ολυμπιακός: Το ντέρμπι των μπάτζετ!",
+"url": "https://www.gazzetta.gr/basketball/euroleague/2593990/panathinaikos-olympiakos-ntermpi-ton-mpatzet",
+"source": "gazzetta",
+"source_name": "Gazzetta",
+"official": false,
+"published": "2026-12-11T12:00+00:00",
+"sport": "basket",
+"snippet": "Ντέρμπι «αιωνίων» και ντέρμπι στα μπάτζετ. Αυτά είναι τα payroll του Παναθηναϊκού και του Ολυμπιακού που... ζαλίζουν.",
+"also": [],
+"id": "4b8b5b62e660"
+},
+{
+"title": "Ολυμπιακός: Ο Βεζένκοφ αγγίζει τους 4.000 πόντους στο ΟΑΚΑ",
+"url": "https://sportime.gr/olimpiakos/olimpiakos-o-vezenkof-angizi-tous-4000-pontous-sto-gipedo-pou-sikose-tin-koupa?utm_source=rss&utm_medium=feed&utm_campaign=feed_all",
+"source": "sportime",
+"source_name": "Sportime",
+"official": false,
+"published": "2026-12-11T11:49+00:00",
+"sport": "basket",
+"snippet": "Ο Σάσα Βεζένκοφ χρειάζεται 12 πόντους απέναντι στον Παναθηναϊκό για να φτάσει τους 4.000 στη EuroLeague, στο γήπεδο όπου στέφθηκε πρωταθλητής Ευρώπης.",
+"also": [],
+"id": "b2ddf6c0d6e7"
+},
 {
 "title": "Νικολακόπουλος: «Δεν μετράει μόνο η 8άδα για τον Ολυμπιακό»",
 "url": "http://www.sport-fm.gr/article/5166842",
@@ -5110,30 +5134,6 @@
 "snippet": "Ο Βάσκος τεχνικός έχει στη διάθεσή του τον Σαντιέγκο Έσε, ο οποίος επέστρεψε σε κανονικό ρυθμό προπονήσεων. Ο έμπειρος προπονητής φέρεται να σκέφτεται σοβαρά…",
 "also": [],
 "id": "8257dac999af"
-},
-{
-"title": "Ο Ντε Μπούργκος στο Τσέλιε-Ολυμπιακός",
-"url": "https://www.sdna.gr/podosfairo/1494531_o-nte-mpoyrgkos-sto-tselie-olympiakos",
-"source": "sdna",
-"source_name": "SDNA",
-"official": false,
-"published": "2026-12-08T10:27+00:00",
-"sport": "football",
-"snippet": "Διαιτητή από την Ισπανία όρισε η UEFA για το παιχνίδι του Ολυμπιακού με την Τσέλιε στη Σλοβενία, για την 6η αγωνιστική της League Phase του Europa...",
-"also": [],
-"id": "b700605f5f4d"
-},
-{
-"title": "Ολυμπιακός: Το συμβόλαιο του Μοντέρο ανοίγει χώρο για ακριβή μεταγραφή",
-"url": "https://sportime.gr/olimpiakos/olimpiakos-to-simvoleo-tou-montero-anigi-choro-gia-akrivi-metagrafi?utm_source=rss&utm_medium=feed&utm_campaign=feed_all",
-"source": "sportime",
-"source_name": "Sportime",
-"official": false,
-"published": "2026-12-08T10:23+00:00",
-"sport": "basket",
-"snippet": "Ο τραυματισμός του Γιαν Μοντέρο δίνει στους Αγγελόπουλους τη δυνατότητα να ενισχύσουν τον Ολυμπιακό αξιοποιώντας ειδική εξαίρεση της EuroLeague.",
-"also": [],
-"id": "97b70172d8df"
 }
 ]
 }
