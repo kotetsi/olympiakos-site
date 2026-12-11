@@ -1,7 +1,31 @@
 {
-"generated_at": "2026-12-11T18:52:04+00:00",
+"generated_at": "2026-12-11T19:07:16+00:00",
 "count": 400,
 "items": [
+{
+"title": "Live: Παναθηναϊκός – Ολυμπιακός",
+"url": "https://www.ertsports.gr/era-spor/live-panathinaikos-olympiakos/",
+"source": "ertsports",
+"source_name": "ERT Sports",
+"official": false,
+"published": "2026-12-11T19:00+00:00",
+"sport": "basket",
+"snippet": "Το μεγάλο ντέρμπι της 16ης αγωνιστικής στη EuroLeague, θα διεξαχθεί απόψε (21:15) στο \"Telekom Center Athens\" με τον Παναθηναϊκό να φιλοξενεί τον Ολυμπιακό…",
+"also": [],
+"id": "8bea2f61a0ee"
+},
+{
+"title": "Παναθηναϊκός - Ολυμπιακός: Στο στόχαστρο της εξέδρας ο Ταϊρίκ Τζόουνς",
+"url": "https://sportime.gr/basket/panathinaikos-olimpiakos-sto-stochastro-tis-exedras-o-tairik-tzoouns?utm_source=rss&utm_medium=feed&utm_campaign=feed_all",
+"source": "sportime",
+"source_name": "Sportime",
+"official": false,
+"published": "2026-12-11T18:45+00:00",
+"sport": "basket",
+"snippet": "Ο Ταϊρίκ Τζόουνς δέχθηκε έντονες αποδοκιμασίες από τους οπαδούς του Παναθηναϊκού κατά την προθέρμανση για το μεγάλο ντέρμπι με τον Ολυμπιακό στη EuroLeague.",
+"also": [],
+"id": "6fbfdd506154"
+},
 {
 "title": "Ολυμπιακός: Ανατροπή με τον Τάιλερ Ντόρσεϊ, πήγε μόνος του στο ΟΑΚΑ",
 "url": "https://sportime.gr/basket/olimpiakos-anatropi-me-ton-tailer-ntorsei-pige-monos-tou-sto-oaka?utm_source=rss&utm_medium=feed&utm_campaign=feed_all",
@@ -766,6 +790,13 @@
 "url": "https://sportday.gr/podosfairo/368246_olympiakos-ti-ischyei-me-retso-zota-silva-enopsei-atromitou.html",
 "title": "Ολυμπιακός: Τι ισχύει με Ρέτσο, Ζότα Σίλβα ενόψει Ατρόμητου",
 "published": "2026-12-11T13:33+00:00"
+},
+{
+"source": "gazzetta",
+"source_name": "Gazzetta",
+"url": "https://www.gazzetta.gr/football/superleague/2594393/olympiakos-krinetai-gia-retso-kai-zota-enopsei-atromitoy",
+"title": "Ολυμπιακός: Κρίνεται για Ρέτσο και Ζότα ενόψει Ατρόμητου",
+"published": "2026-12-11T19:04+00:00"
 }
 ],
 "id": "6c54822c33fe"
@@ -5095,30 +5126,6 @@
 "snippet": "Η ΑΕΚ έβαλε τέλος στο νικηφόρο σερί της Γαλατάσαραϊ απέναντι στις ελληνικές ομάδες που κρατούσε μετά τη μεγάλη νίκη του Ολυμπιακού το 2003.",
 "also": [],
 "id": "78fdf47b7b15"
-},
-{
-"title": "Ολυμπιακός: Οι δοκιμές του Αλγκουαθίλ και η αίσθηση για Σα",
-"url": "https://www.gazzetta.gr/football/europa-league/2593555/olympiakos-oi-dokimes-toy-algkoyathil-kai-i-aisthisi-gia-sa",
-"source": "gazzetta",
-"source_name": "Gazzetta",
-"official": false,
-"published": "2026-12-09T06:37+00:00",
-"sport": "football",
-"snippet": "Ο Ολυμπιακός αναχωρεί το πρωί της Τετάρτης για τη Σλοβενία, εκεί όπου θα δοκιμαστεί αγωνιστικά απέναντι στη Τσέλιε με μονόδρομό του τη νίκη.",
-"also": [],
-"id": "bfcdbc643435"
-},
-{
-"title": "Μενιδιάτης στο Gazzetta Magazino by Elabet: «Ήρθα από την Αγγλία για να αποδοκιμάσω τον Μπάγεβιτς στο ΑΕΚ - Ολυμπιακός»",
-"url": "https://www.gazzetta.gr/football/superleague/2593587/menidiatis-sto-gazzetta-magazino-elabet-irtha-apo-tin-agglia-gia-na",
-"source": "gazzetta",
-"source_name": "Gazzetta",
-"official": false,
-"published": "2026-12-09T06:30+00:00",
-"sport": "football",
-"snippet": "Ο Χρήστος Μενιδιάτης φιλοξενήθηκε στο Gazzetta Magazino και αποκάλυψε μία ιδιαίτερη ιστορία, απ’ όταν ταξίδεψε από την Αγγλία στην Αθήνα αποκλειστικά για να……",
-"also": [],
-"id": "9c3ff9eaad91"
 }
 ]
 }
