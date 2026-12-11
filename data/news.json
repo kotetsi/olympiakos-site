@@ -1,7 +1,19 @@
 {
-"generated_at": "2026-12-11T21:38:34+00:00",
+"generated_at": "2026-12-11T21:53:42+00:00",
 "count": 400,
 "items": [
+{
+"title": "«Ο Ολυμπιακός πλήρωσε την έλλειψη δυνάμεων στο φινάλε και την απουσία ενός 2ου πόλου»: Το σχόλιο Ζέρβα για το ντέρμπι",
+"url": "http://www.sport-fm.gr/article/5166951",
+"source": "sport-fm",
+"source_name": "Sport FM",
+"official": false,
+"published": "2026-12-11T21:38+00:00",
+"sport": "basket",
+"snippet": "Το σχόλιο του Νίκου Ζέρβα μετά την ήττα του Ολυμπιακού από τον Παναθηναϊκό στο Telekom Center Athens για την Ευρωλίγκα.",
+"also": [],
+"id": "84d57a4475dc"
+},
 {
 "title": "Παναθηναϊκός - Ολυμπιακός 83-76: Τα highlights του αγώνα",
 "url": "https://www.gazzetta.gr/basketball/euroleague/2594429/panathinaikos-olympiakos-83-76-ta-highlights-toy-agona",
@@ -13,6 +25,18 @@
 "snippet": "Δείτε τις καλύτερες φάσεις από το μεγάλο ντέρμπι Παναθηναϊκός - Ολυμπιακός και τη νίκη των «πρασίνων».",
 "also": [],
 "id": "13bf40e567ee"
+},
+{
+"title": "Παναθηναϊκός - Ολυμπιακός: Η αγκαλιά του Κέντρικ Ναν με τον Ταϊρίκ Τζόουνς",
+"url": "https://sportime.gr/basket/panathinaikos-olimpiakos-i-agkalia-tou-kentrik-nan-me-ton-tairik-tzoouns?utm_source=rss&utm_medium=feed&utm_campaign=feed_all",
+"source": "sportime",
+"source_name": "Sportime",
+"official": false,
+"published": "2026-12-11T21:33+00:00",
+"sport": "basket",
+"snippet": "Κέντρικ Ναν και Ταϊρίκ Τζόουνς αντάλλαξαν χειραψία και αγκαλιά μετά το ντέρμπι της EuroLeague, αφήνοντας πίσω τους την ένταση των περσινών τελικών της GBL.",
+"also": [],
+"id": "db22f816d1ab"
 },
 {
 "title": "Ομπράντοβιτς: «Παίξαμε καλύτερα αμυντικά - Ποτέ δεν είναι απλά ένα παιχνίδι το ντέρμπι με τον Ολυμπιακό»",
@@ -325,6 +349,18 @@
 "snippet": "Ο Παναθηναϊκός (12-4) ήταν ο νικητής για το πρώτο ντέρμπι \"αιωνίων\", επικράτησε του Ολυμπιακού (12-4) με 83-76. The post Παναθηναϊκός από ΑΤΣΑΛΙ λύγισε τον…",
 "also": [],
 "id": "b884b1e0e6b5"
+},
+{
+"title": "Παναθηναϊκός-Ολυμπιακός 83-76: To ντέρμπι βάφτηκε “πράσινο” χάρη σε άμυνα, Φρανσίσκο και Μπόνγκα! (highlights)",
+"url": "https://www.novasports.gr/sport/mpasket/event/euroleague/article/15283615/panathinaikos-olympiakos-83-76-to-ntermpi-vaftike-prasino-xari-se-amyna-fransisko-kai-mpongka-highlights/",
+"source": "novasports",
+"source_name": "Novasports",
+"official": false,
+"published": "2026-12-11T21:10+00:00",
+"sport": "basket",
+"snippet": "Σε ένα ντέρμπι που δικαίωσε τα προγνωστικά ο Παναθηναϊκός κατέβαλε την αντίσταση του πληγωμένου από τραυματισμούς Ολυμπιακού (απουσίασε κι ο Βεζένκοφ), με τις…",
+"also": [],
+"id": "efd59768c54a"
 },
 {
 "title": "Ολυμπιακός: Η Τσέλιε καταδίκασε την επίθεση στον οπαδό των «ερυθρολεύκων»",
@@ -5067,50 +5103,6 @@
 "snippet": "Τι ανέφερε ο Βάσκος τεχνικός του Ολυμπιακού στη συνέντευξη Τύπου για το σημαντικό εκτός έδρας ματς της Πέμπτης.",
 "also": [],
 "id": "3f880d367863"
-},
-{
-"title": "Αλγκουαθίλ: «Ο Ολυμπιακός πρέπει να παίζει και να νικάει ως πρωταθλητής»",
-"url": "https://www.gazzetta.gr/football/europa-league/2593792/algkoyathil-o-olympiakos-prepei-na-paizei-kai-na-nikaei-os",
-"source": "gazzetta",
-"source_name": "Gazzetta",
-"official": false,
-"published": "2026-12-09T17:26+00:00",
-"sport": "football",
-"snippet": "Ο Ιμανόλ Αλγκουαθίλ έστειλε το μήνυμα για τη νίκη επί της Τσέλιε κι αναφέρθηκε στην ετοιμότητα του Έσε. Αποστολή στη Σλοβενία Δημήτρης Τομαράς.",
-"also": [],
-"id": "f755731a5a0d"
-},
-{
-"title": "Αλγκουαθίλ: «Ο Ολυμπιακός πρέπει να παίζει σαν πρωταθλητής – Κανένα ρίσκο με Έσε»",
-"url": "https://www.novasports.gr/sport/podosfairo/event/uefa-europa-league/article/15278756/algkouathil-o-olympiakos-prepei-na-paizei-san-protathlitis-kanena-risko-me-ese/",
-"source": "novasports",
-"source_name": "Novasports",
-"official": false,
-"published": "2026-12-09T17:22+00:00",
-"sport": "football",
-"snippet": "Ο Ιμανόλ Αλγουαθίλ έθεσε ξεκάθαρα ως στόχο την είσοδο του Ολυμπιακού στην πρώτη οκτάδα του Europa League, αναφέρθηκε στις ομοιότητες των Πειραιωτών με την…",
-"also": [
-{
-"source": "sdna",
-"source_name": "SDNA",
-"url": "https://www.sdna.gr/podosfairo/1494989_algkoyathil-o-olympiakos-prepei-na-paizei-san-protathlitis",
-"title": "Αλγκουαθίλ: «Ο Ολυμπιακός πρέπει να παίζει σαν πρωταθλητής»",
-"published": "2026-12-09T17:36+00:00"
-}
-],
-"id": "748823e956bf"
-},
-{
-"title": "Σμαϊλοβιτς: «Φανταστικό να είσαι μέλος του Ολυμπιακού»",
-"url": "https://www.gazzetta.gr/football/europa-league/2593789/smailobits-fantastiko-na-eisai-melos-toy-olympiakoy",
-"source": "gazzetta",
-"source_name": "Gazzetta",
-"official": false,
-"published": "2026-12-09T17:18+00:00",
-"sport": "football",
-"snippet": "Οι δηλώσεις για του Ζινεντίν Σμαϊλοβιτς για το ματς του Ολυμπιακού με την Τσέλιε.",
-"also": [],
-"id": "f34a274f7ce7"
 }
 ]
 }
