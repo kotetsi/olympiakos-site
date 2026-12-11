@@ -1,5 +1,5 @@
 {
-"generated_at": "2026-12-11T08:31:31+00:00",
+"generated_at": "2026-12-11T08:46:34+00:00",
 "count": 400,
 "items": [
 {
@@ -59,7 +59,29 @@
 "published": "2026-12-11T08:00+00:00",
 "sport": "basket",
 "snippet": "Η ώρα του ελληνικού ντέρμπι έφτασε στη Euroleague. Στις 21:15 αρχίζει στο ΟΑΚΑ το μεγάλο παιχνίδι ανάμεσα στον Παναθηναϊκό και τον Ολυμπιακό. Για την πρώτη…",
-"also": [],
+"also": [
+{
+"source": "sdna",
+"source_name": "SDNA",
+"url": "https://www.sdna.gr/stoihima/1495541_ntermpi-tis-euroleague-panathinaikos-olympiakos-me-enishymenes-apodoseis-kai-20",
+"title": "Το ντέρμπι της Euroleague Παναθηναϊκός-Ολυμπιακός με ενισχυμένες αποδόσεις και «20 & Κάρφωσες»* από το ΠΑΜΕ ΣΤΟΙΧΗΜΑ",
+"published": "2026-12-11T08:31+00:00"
+},
+{
+"source": "sportime",
+"source_name": "Sportime",
+"url": "https://sportime.gr/sportime-bet/to-ntermpi-tis-euroleague-panathinaikos-olimpiakos-me-enischimenes-apodosis-ke-20-karfoses-apo-to-pame-stichima?utm_source=rss&utm_medium=feed&utm_campaign=feed_all",
+"title": "Το ντέρμπι της Euroleague Παναθηναϊκός-Ολυμπιακός με ενισχυμένες αποδόσεις και «20 & Κάρφωσες»* από το ΠΑΜΕ ΣΤΟΙΧΗΜΑ",
+"published": "2026-12-11T08:32+00:00"
+},
+{
+"source": "eurohoops",
+"source_name": "Eurohoops",
+"url": "https://www.eurohoops.net/el/euroleague-el-2/2047810/to-ntermpi-tis-euroleague-panathinaikos-olimpiakos-me-enischimenes-apodosis-ke-20-karfoses-apo-to-pame-stichima/",
+"title": "Το ντέρμπι της Euroleague Παναθηναϊκός-Ολυμπιακός με ενισχυμένες αποδόσεις και «20 & Κάρφωσες»* από το ΠΑΜΕ ΣΤΟΙΧΗΜΑ",
+"published": "2026-12-11T08:33+00:00"
+}
+],
 "id": "174207781144"
 },
 {
