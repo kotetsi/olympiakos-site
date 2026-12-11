@@ -1,7 +1,43 @@
 {
-"generated_at": "2026-12-11T10:02:18+00:00",
+"generated_at": "2026-12-11T10:17:28+00:00",
 "count": 400,
 "items": [
+{
+"title": "Αθλητικές μεταδόσεις σήμερα: Το Παναθηναϊκός-Ολυμπιακός, οι Galacticos, το Gazzetta Magazino και το Gazz Floor",
+"url": "https://www.gazzetta.gr/football/euroleague/2594247/athlitikes-metadoseis-simera-panathinaikos-olympiakos-oi-galacticos",
+"source": "gazzetta",
+"source_name": "Gazzetta",
+"official": false,
+"published": "2026-12-11T10:12+00:00",
+"sport": "basket",
+"snippet": "Δείτε την ώρα και το κανάλι των σημαντικότερων αναμετρήσεων της ημέρας αλλά και των εκπομπών του Gazzetta στο YouTube.",
+"also": [],
+"id": "764b100f025a"
+},
+{
+"title": "Ολυμπιακός – Παναθηναϊκός: Το όπλο του Μιλουτίνοφ",
+"url": "https://sportime.gr/olympiacos/olimpiakos-panathinaikos-to-oplo-tou-miloutinof?utm_source=rss&utm_medium=feed&utm_campaign=feed_all",
+"source": "sportime",
+"source_name": "Sportime",
+"official": false,
+"published": "2026-12-11T10:07+00:00",
+"sport": "general",
+"snippet": "Ο Νίκολα Μιλουτίνοφ έχει τη δυνατότητα να περιορίσει το γρήγορο παιχνίδι του Παναθηναϊκού μέσα από την απειλή του στο επιθετικό ριμπάουντ στο ντέρμπι.",
+"also": [],
+"id": "b240642387ed"
+},
+{
+"title": "Παναθηναϊκός-Ολυμπιακός: Data… centers και η ώρα των αποδείξεων",
+"url": "https://sportday.gr/basket/368122_panathinaikos-olympiakos-data-centers-kai-i-ora-ton-apodeikseon.html",
+"source": "sportday",
+"source_name": "Sportday",
+"official": false,
+"published": "2026-12-11T10:05+00:00",
+"sport": "basket",
+"snippet": "Τα αριθμητικά δεδομένα των Λεσόρ και Μιλουτίνοφ σε μία προβληματική χρονιά για αμφότερους. Η πτώση εσχάτως του Γάλλου, η συνεχιζόμενη «ανυπαρξία» (πλην…",
+"also": [],
+"id": "096c6675c5dc"
+},
 {
 "title": "Ολυμπιακός: Τελικά έφτασε πάλι εκεί που ήταν πέρυσι και πρόπερσι…",
 "url": "https://www.gazzetta.gr/football/superleague/2594242/olympiakos-telika-eftase-pali-ekei-poy-itan-perysi-kai-propersi",
@@ -13,6 +49,18 @@
 "snippet": "Ο Κ. Νικολακόπουλος αναλύει στο blog του στο gazzetta τα πραγματικά δεδομένα για τον Ολυμπιακό και τη συνέχεια του στο Γιουρόπα Λιγκ.",
 "also": [],
 "id": "37cb733dfb38"
+},
+{
+"title": "Stoiximan GBL: Το πρόγραμμα & οι διαιτητές της 10ης αγωνιστικής, με ντέρμπι “Ολυμπιακός – ΠΑΟΚ”",
+"url": "https://www.eurohoops.net/el/heba-el/2047834/stoiximan-gbl-to-programma-i-dietites-tis-10is-agonistikis-me-ntermpi-olimpiakos-paok/",
+"source": "eurohoops",
+"source_name": "Eurohoops",
+"official": false,
+"published": "2026-12-11T09:59+00:00",
+"sport": "basket",
+"snippet": "Η ΕΟΚ ανακοίνωσε το πρόγραμμα και τους διαιτητές της 10ης αγωνιστικής της Stoiximan GBL. The post Stoiximan GBL: Το πρόγραμμα & οι διαιτητές της 10ης…",
+"also": [],
+"id": "226989408ae8"
 },
 {
 "title": "Ολυμπιακός – Παναθηναϊκός: Ο Φουρνιέ έχει τρόπο να πληγώσει τους πράσινους χωρίς να σουτάρει",
@@ -95,7 +143,15 @@
 "published": "2026-12-11T09:17+00:00",
 "sport": "basket",
 "snippet": "Δείτε τους διαιτητές που ορίστηκαν στην 10η αγωνιστική, όπου δεσπόζει το Ολυμπιακός-ΠΑΟΚ.",
-"also": [],
+"also": [
+{
+"source": "metrosport",
+"source_name": "Metrosport",
+"url": "https://www.metrosport.gr/stoiximan-gbl-poioi-sfyrizoyn-olympiakos-paok-oi-diaitites-tis-10is-agonistikis-1336676",
+"title": "Stoiximan GBL: Ποιοι σφυρίζουν Ολυμπιακός-ΠΑΟΚ-Οι διαιτητές της 10ης αγωνιστικής",
+"published": "2026-12-11T09:56+00:00"
+}
+],
 "id": "d7f9f872537b"
 },
 {
@@ -5078,54 +5134,6 @@
 "snippet": "Ο Λούκα Ντόντσιτς συνεχίζει να μεγαλώνει τον μύθο του στους Λος Άντζελες Λέικερς και αφού «έπιασε» τον Σακίλ Ο’Νιλ… κυνηγάει τον Τζέρι Ουέστ.",
 "also": [],
 "id": "de87900ff5d6"
-},
-{
-"title": "Ολυμπιακός: Ο Μπαρτζώκας δίνει περισσότερο χρόνο στον Νετζήπογλου από ό,τι στον Παπανικολάου",
-"url": "https://sportime.gr/olimpiakos/olimpiakos-o-bartzokas-dini-perissotero-chrono-ston-netzipoglou-apo-oti-ston-papanikolaou?utm_source=rss&utm_medium=feed&utm_campaign=feed_all",
-"source": "sportime",
-"source_name": "Sportime",
-"official": false,
-"published": "2026-12-08T07:13+00:00",
-"sport": "general",
-"snippet": "Ο Όμηρος Νετζήπογλου παίζει περισσότερο από τον Κώστα Παπανικολάου στα τελευταία παιχνίδια του Ολυμπιακού πριν από το μεγάλο ντέρμπι στο ΟΑΚΑ.",
-"also": [],
-"id": "24e6a300bfc8"
-},
-{
-"title": "Ολυμπιακός: Ψάχνει αριστερό μπακ και έχει δικό του τον δεύτερο σε ασίστ στο Europa League",
-"url": "https://sportime.gr/olimpiakos/olimpiakos-psachni-aristero-bak-ke-echi-diko-tou-ton-deftero-se-asist-sto-europa-league?utm_source=rss&utm_medium=feed&utm_campaign=feed_all",
-"source": "sportime",
-"source_name": "Sportime",
-"official": false,
-"published": "2026-12-08T06:33+00:00",
-"sport": "football",
-"snippet": "Ο Ολυμπιακός αναζητά αριστερό μπακ, ενώ ο δανεικός στον ΟΦΗ Νίκος Αθανασίου βρίσκεται πάνω από όλους τους παίκτες του σε ασίστ στο Europa League.",
-"also": [],
-"id": "7757a1734997"
-},
-{
-"title": "Ολυμπιακός: Μια δύσκολη μελλοντική απόφαση κι ο παράγοντας Γιάρεμτσουκ",
-"url": "https://sportday.gr/podosfairo/367847_olympiakos-mia-dyskoli-mellontiki-apofasi-ki-o-paragontas-giaremtsouk.html",
-"source": "sportday",
-"source_name": "Sportday",
-"official": false,
-"published": "2026-12-08T06:27+00:00",
-"sport": "football",
-"snippet": "Είναι στο χέρι του Ρόμαν Γιάρεμτσουκ να νικήσει τη σκληρή αλλά παγκόσμια λογική των επενδύσεων...",
-"also": [],
-"id": "7ce1e5dfc6ce"
-},
-{
-"title": "Αθλητικές μεταδόσεις: Που θα δείτε το ΑΕΚ – Γαλατασαράι, τα υπόλοιπα ματς του Championes Leaguie, το ΠΑΟΚ – Μπόσνα και το Ολυμπιακός – Βουλιαγμένη",
-"url": "https://sportday.gr/epikairotita/367850_athlitikes-metadoseis-pou-tha-deite-to-aek-galatasarai-ta-ypoloipa-mats-tou-championes-leaguie-to-paok-mposna-kai-to-olympiakos-vouliagmeni.html",
-"source": "sportday",
-"source_name": "Sportday",
-"official": false,
-"published": "2026-12-08T06:00+00:00",
-"sport": "polo",
-"snippet": "Ξεχωρίζει σήμερα Τρίτη (08/12) στις αθληικές μεταδόσεις το ΑΕΚ - Γαλατασαράι για το Championes Leaguie, το ΠΑΟΚ - Μπόσνα για το EuroCup και το Ολυμπιακός …",
-"also": [],
-"id": "2743402f2bd1"
 }
 ]
 }
