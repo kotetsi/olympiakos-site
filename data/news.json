@@ -1,7 +1,43 @@
 {
-"generated_at": "2026-12-11T21:23:26+00:00",
+"generated_at": "2026-12-11T21:38:34+00:00",
 "count": 400,
 "items": [
+{
+"title": "Παναθηναϊκός - Ολυμπιακός 83-76: Τα highlights του αγώνα",
+"url": "https://www.gazzetta.gr/basketball/euroleague/2594429/panathinaikos-olympiakos-83-76-ta-highlights-toy-agona",
+"source": "gazzetta",
+"source_name": "Gazzetta",
+"official": false,
+"published": "2026-12-11T21:33+00:00",
+"sport": "basket",
+"snippet": "Δείτε τις καλύτερες φάσεις από το μεγάλο ντέρμπι Παναθηναϊκός - Ολυμπιακός και τη νίκη των «πρασίνων».",
+"also": [],
+"id": "13bf40e567ee"
+},
+{
+"title": "Ομπράντοβιτς: «Παίξαμε καλύτερα αμυντικά - Ποτέ δεν είναι απλά ένα παιχνίδι το ντέρμπι με τον Ολυμπιακό»",
+"url": "http://www.sport-fm.gr/article/5166950",
+"source": "sport-fm",
+"source_name": "Sport FM",
+"official": false,
+"published": "2026-12-11T21:25+00:00",
+"sport": "general",
+"snippet": "Ο Ζέλικο Ομπράντοβιτς στάθηκε στην αμυντική βελτίωση της ομάδας του μετά τη νίκη επί του Ολυμπιακού, στην προσπάθεια των παικτών του και στη σημασία της…",
+"also": [],
+"id": "6616b20bc240"
+},
+{
+"title": "Παναθηναϊκός - Ολυμπιακός: Η αγκαλιά Ναν - Τζόουνς για πρώτη φορά μετά τις μπουνιές στη φυσούνα του ΣΕΦ",
+"url": "https://www.gazzetta.gr/basketball/euroleague/2594423/panathinaikos-olympiakos-i-agkalia-nan-tzooyns-gia-proti-fora-meta",
+"source": "gazzetta",
+"source_name": "Gazzetta",
+"official": false,
+"published": "2026-12-11T21:23+00:00",
+"sport": "basket",
+"snippet": "Κέντρικ Ναν και Ταϊρίκ Τζόουνς αγκαλιάστηκαν μετά το ντέρμπι του Παναθηναϊκού κόντρα στον Ολυμπιακό, αφήνοντας πίσω τον τσακωμό του από το Game 5 των τελικών…",
+"also": [],
+"id": "95d7cf5583bb"
+},
 {
 "title": "Ομπράντοβιτς: «Είμαι χαρούμενος για τους παίκτες, πάντα είναι ξεχωριστά τα παιχνίδια με Ολυμπιακό»",
 "url": "https://sportday.gr/basket/368316_omprantovits-eimai-charoumenos-gia-tous-paiktes-panta-einai-ksechorista-ta-paichnidia-me-olympiako.html",
@@ -23,7 +59,15 @@
 "published": "2026-12-11T21:19+00:00",
 "sport": "basket",
 "snippet": "Ο Ζέλικο Ομπράντοβιτς στάθηκε στη βελτίωση της αμυντικής εικόνας του Παναθηναϊκού στο δεύτερο ημίχρονο, ενώ αναφέρθηκε στην ιδιαίτερη σημασία που...",
-"also": [],
+"also": [
+{
+"source": "gazzetta",
+"source_name": "Gazzetta",
+"url": "https://www.gazzetta.gr/basketball/euroleague/2594428/omprantobits-pote-den-einai-aplos-ena-akomi-paihnidi-oloi",
+"title": "Ομπράντοβιτς: «Ποτέ δεν είναι απλώς ένα ακόμη παιχνίδι, όλοι καταλαβαίνουν τι σημαίνει το Παναθηναϊκός – Ολυμπιακός»",
+"published": "2026-12-11T21:29+00:00"
+}
+],
 "id": "e4fe5cde54e2"
 },
 {
@@ -123,7 +167,7 @@
 "id": "12d3644eca45"
 },
 {
-"title": "Παναθηναϊκός: Νίκησε τον Ολυμπιακό μετά από 2.135 μέρες στην Ευρωλίγκα και έσπασε το 0-11",
+"title": "Παναθηναϊκός: Νίκησε τον Ολυμπιακό μετά από 2.135 μέρες στην Ευρωλίγκα κι έσπασε το 0-11",
 "url": "https://www.eurohoops.net/el/euroleague-el-2/2048186/panathinaikos-nikise-ton-olimpiako-meta-apo-2-135-meres-stin-evroligka-ke-espase-to-11-0-seri/",
 "source": "eurohoops",
 "source_name": "Eurohoops",
@@ -5067,50 +5111,6 @@
 "snippet": "Οι δηλώσεις για του Ζινεντίν Σμαϊλοβιτς για το ματς του Ολυμπιακού με την Τσέλιε.",
 "also": [],
 "id": "f34a274f7ce7"
-},
-{
-"title": "Σμαΐλοβιτς: «Ο Ολυμπιακός είναι ο μεγαλύτερος σύλλογος στην Ελλάδα»",
-"url": "https://www.novasports.gr/sport/podosfairo/event/uefa-europa-league/article/15278734/smailovits-o-olympiakos-einai-o-megalyteros-syllogos-stin-ellada/",
-"source": "novasports",
-"source_name": "Novasports",
-"official": false,
-"published": "2026-12-09T17:11+00:00",
-"sport": "football",
-"snippet": "Ο Ζινεντίν Σμαΐλοβιτς εξέφρασε την πίστη του στις δυνατότητες του Ολυμπιακού εν όψει της αναμέτρησης με την Τσέλιε, ενώ αναφέρθηκε στις απαιτήσεις του Ιμανόλ…",
-"also": [],
-"id": "c02429e02f4a"
-},
-{
-"title": "Live streaming: Η συνέντευξη Τύπου του Ολυμπιακού στο Τσέλιε",
-"url": "http://www.sport-fm.gr/article/5166466",
-"source": "sport-fm",
-"source_name": "Sport FM",
-"official": false,
-"published": "2026-12-09T17:00+00:00",
-"sport": "general",
-"snippet": "Παρακολουθήστε τις δηλώσεις των Ιμανόλ Αλγουαθίλ και Ζινεντίν Σμαΐλοβιτς ενόψει του Τσέλιε-Ολυμπιακός.",
-"also": [
-{
-"source": "novasports",
-"source_name": "Novasports",
-"url": "https://www.novasports.gr/sport/podosfairo/event/uefa-europa-league/article/15278712/live-i-synenteyksi-typou-tou-olympiakou-prin-tin-tselie/",
-"title": "LIVE! Η συνέντευξη τύπου του Ολυμπιακού πριν την Τσέλιε",
-"published": "2026-12-09T17:04+00:00"
-}
-],
-"id": "7c9c91ceb794"
-},
-{
-"title": "LIVE TV οι Αλγκουαθίλ και Σμαΐλοβιτς για το Τσέλιε - Ολυμπιακός",
-"url": "https://www.gazzetta.gr/football/europa-league/2593481/live-tv-oi-algkoyathil-kai-smailobits-gia-tselie-olympiakos",
-"source": "gazzetta",
-"source_name": "Gazzetta",
-"official": false,
-"published": "2026-12-09T16:57+00:00",
-"sport": "football",
-"snippet": "Πριν το Τσέλιε-Ολυμπιακός οι Αλγκουαθίλ και Σμαΐλοβιτς μιλούν στην «ερυθρόλευκη» συνέντευξη Τύπου. LIVE εικόνα από τις δηλώσεις τους. ΤΣΕΛΙΕ - ΑΠΟΣΤΟΛΗ…",
-"also": [],
-"id": "f78b5f37b57b"
 }
 ]
 }
