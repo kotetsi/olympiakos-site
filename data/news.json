@@ -1,7 +1,19 @@
 {
-"generated_at": "2026-12-11T10:47:39+00:00",
+"generated_at": "2026-12-11T11:02:45+00:00",
 "count": 400,
 "items": [
+{
+"title": "Παναθηναϊκός – Ολυμπιακός: Απόψε είναι η βραδιά που χρειάζεται ο Γιαμπουσέλε",
+"url": "https://sportime.gr/panathinaikos/panathinaikos-olimpiakos-apopse-ine-i-vradia-pou-chriazete-o-giampousele?utm_source=rss&utm_medium=feed&utm_campaign=feed_all",
+"source": "sportime",
+"source_name": "Sportime",
+"official": false,
+"published": "2026-12-11T10:53+00:00",
+"sport": "general",
+"snippet": "Ο Γκέρσον Γιαμπουσέλε δίνει στον Ζέλικο Ομπράντοβιτς τη δυνατότητα να επιβάλει το παιχνίδι του Παναθηναϊκού στο αποψινό μεγάλο ντέρμπι με τον Ολυμπιακό.",
+"also": [],
+"id": "cf5ddb394ebc"
+},
 {
 "title": "Παναθηναϊκός - Ολυμπιακός : Ο Ναν χωρίς την μπάλα",
 "url": "https://sportime.gr/panathinaikos/panathinaikos-olimpiakos-o-nan-choris-tin-bala?utm_source=rss&utm_medium=feed&utm_campaign=feed_all",
@@ -5114,26 +5126,6 @@
 "snippet": "Συντονιστείτε στις 13:30 στους Galacticos για όλο το ρεπορτάζ της ΑΕΚ πριν τη μεγάλη «μάχη» κόντρα στη Γαλατάσαραϊ στην Αγιά Σοφιά για το Champions League.",
 "also": [],
 "id": "9d27e429655e"
-},
-{
-"title": "Ολυμπιακός: Η Λίβερπουλ θυμήθηκε την... γκολάρα του Τζέραρντ",
-"url": "https://www.gazzetta.gr/football/champions-league/2593320/olympiakos-i-liberpoyl-thymithike-tin-gkolara-toy-tzerarnt",
-"source": "gazzetta",
-"source_name": "Gazzetta",
-"official": false,
-"published": "2026-12-08T08:53+00:00",
-"sport": "football",
-"snippet": "Πέρασαν 22 χρόνια από τη βραδιά όπου ο Στίβεν Τζέραρντ υπέγραψε τον... εφιάλτη του Ολυμπιακού με ένα απίθανο γκολ στο Champions League.",
-"also": [
-{
-"source": "sdna",
-"source_name": "SDNA",
-"url": "https://www.sdna.gr/podosfairo/1494552_h-liberpoyl-thymithike-ti-gkolara-toy-tzerarnt-apenanti-ston-olympiako-22-hronia",
-"title": "H Λίβερπουλ θυμήθηκε τη γκολάρα του Τζέραρντ απέναντι στον Ολυμπιακό, 22 χρόνια μετά",
-"published": "2026-12-08T11:19+00:00"
-}
-],
-"id": "dd28e46c06b1"
 }
 ]
 }
