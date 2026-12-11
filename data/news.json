@@ -1,7 +1,31 @@
 {
-"generated_at": "2026-12-11T16:35:50+00:00",
+"generated_at": "2026-12-11T16:50:58+00:00",
 "count": 400,
 "items": [
+{
+"title": "Νέα δεδομένα στον Ολυμπιακό - Τον έκανε αλλαγή ο Αλγουαθίλ και φέρνει παίκτη στη θέση του!",
+"url": "https://www.sdna.gr/podosfairo/1495684_nea-dedomena-ston-olympiako-ton-ekane-allagi-o-algoyathil-kai-fernei-paikti-sti",
+"source": "sdna",
+"source_name": "SDNA",
+"official": false,
+"published": "2026-12-11T16:40+00:00",
+"sport": "football",
+"snippet": "Σε πόσα παιχνίδια πλέον… αγνοείται, τι συνέβη με τον Ιμανόλ Αλγουαθίλ και γιατί φαίνεται να αλλάζει ο μεταγραφικός σχεδιασμός του Ιανουαρίου",
+"also": [],
+"id": "0667d33756e5"
+},
+{
+"title": "Ολυμπιακός: Μικρή μαθήτρια από την Ελβετία έκανε «κοπάνα» από το σχολείο για τους Πειραιώτες και τον Ρέτσο!",
+"url": "https://www.gazzetta.gr/football/europa-league/2594357/olympiakos-mikri-mathitria-apo-tin-elbetia-ekane-kopana-apo-sholeio",
+"source": "gazzetta",
+"source_name": "Gazzetta",
+"official": false,
+"published": "2026-12-11T16:38+00:00",
+"sport": "football",
+"snippet": "Φοβερό story από το Τσέλιε όπου μία μικρή μαθήτρια συνοδευόμενη από τη μαμά της βρέθηκε εκεί από το Λουγκάνο της Ελβετίας.",
+"also": [],
+"id": "aa877ac5a750"
+},
 {
 "title": "Ολυμπιακός: Τον Ιανουάριο χρειάζεται μεταγραφές στις θέσεις που πραγματικά πονάει",
 "url": "https://sportime.gr/podosfairo/olimpiakos-ton-ianouario-chriazete-metagrafes-stis-thesis-pou-pragmatika-ponai?utm_source=rss&utm_medium=feed&utm_campaign=feed_all",
@@ -5079,30 +5103,6 @@
 "snippet": "Ο Ολυμπιακός έδωσε το «παρών» στη γιορτή του ΠΣΑΤ, με τον Μίλερ-ΜακΙντάιρ να ξεχωρίζει φορώντας μπουφάν με το σήμα της ομάδας.",
 "also": [],
 "id": "c172cffa72ce"
-},
-{
-"title": "Η κίνηση από το ντοκιμαντέρ του Ολυμπιακού που δείχνει ότι ο Ντόρσεϊ έχει ήδη «τελειώσει»",
-"url": "https://sportime.gr/basket/i-kinisi-apo-to-ntokimanter-tou-olimpiakou-pou-dichni-oti-o-ntorsei-echi-idi-teliosi?utm_source=rss&utm_medium=feed&utm_campaign=feed_all",
-"source": "sportime",
-"source_name": "Sportime",
-"official": false,
-"published": "2026-12-08T17:27+00:00",
-"sport": "basket",
-"snippet": "Μία λεπτομέρεια από τη βραδιά της προβολής του ντοκιμαντέρ του Ολυμπιακού είναι ενδεικτική της κατάστασης που έχει διαμορφωθεί με τον Τάιλερ Ντόρσεϊ.",
-"also": [],
-"id": "7e0a0c05c3f6"
-},
-{
-"title": "Ολυμπιακός: Η μεγάλη ευκαιρία του Μαρινάκη με τον Μουζακίτη",
-"url": "https://sportime.gr/olimpiakos/olimpiakos-i-megali-efkeria-tou-marinaki-me-ton-mouzakiti?utm_source=rss&utm_medium=feed&utm_campaign=feed_all",
-"source": "sportime",
-"source_name": "Sportime",
-"official": false,
-"published": "2026-12-08T17:16+00:00",
-"sport": "football",
-"snippet": "Η κατάσταση του Χρήστου Μουζακίτη στη Χαλ και ο κανονισμός της FIFA δίνουν στον Βαγγέλη Μαρινάκη μια ενδιαφέρουσα μεταγραφική δυνατότητα τον Ιανουάριο.",
-"also": [],
-"id": "1c65c29ac13e"
 }
 ]
 }
