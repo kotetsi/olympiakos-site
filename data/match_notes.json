@@ -7,7 +7,7 @@
     "Ο Σαντιάγο Έσε επέστρεψε στην αποστολή μετά τον τραυματισμό του στο ντέρμπι με τον ΠΑΟΚ και είναι διαθέσιμος.",
     "Ο Ιμανόλ Αλγουαθίλ πήρε 21 ποδοσφαιριστές στη Σλοβενία· εκτός έμειναν όσοι ήταν ήδη τραυματίες."
    ],
-   "updated": "2026-12-09",
+   "updated": "2026-12-11",
    "sources": [
     {
      "name": "Mpaladofatses",
@@ -20,17 +20,31 @@
     {
      "name": "MAG24",
      "url": "https://www.mag24.gr/i-apostoli-tou-olympiakou-gia-to-paichnidi-me-tin-tselie/"
+    },
+    {
+     "name": "Sky Sports",
+     "url": "https://www.skysports.com/football/nk-celje-vs-olympiakos-fc/577837"
+    },
+    {
+     "name": "t-online",
+     "url": "https://www.t-online.de/sport/live-ticker/fussball/europa-league/sdc_fm-62515/celje-piraeus-europa-league-im-liveticker.html"
     }
-   ]
+   ],
+   "result": {
+    "home": 1,
+    "away": 1,
+    "scorers": "Τσέλιε: Βέρμπιτς 25' · Ολυμπιακός: Ζότα Σίλβα 48'",
+    "summary": "Η Τσέλιε προηγήθηκε με σουτ από απόσταση του Βέρμπιτς και πήγε μπροστά στην ανάπαυλα. Ο Ζότα Σίλβα ισοφάρισε νωρίς στο δεύτερο μέρος μετά από πάσα του Γιάρεμτσουκ· ο Ολυμπιακός είχε στη συνέχεια τις περισσότερες ευκαιρίες αλλά δεν βρήκε δεύτερο γκολ."
+   }
   },
   "2026-12-11-panathinaikos-olympiakos": {
-   "stakes": "Το πρώτο ντέρμπι των «αιωνίων» στη φετινή EuroLeague. Ο Ολυμπιακός, κάτοχος του τίτλου, μετράει 12 νίκες και 3 ήττες σε 15 αγωνιστικές και έρχεται από 5 σερί νίκες. Με νίκη στο ΟΑΚΑ θα φτάσει τις 6 διαδοχικές.",
+   "stakes": "Το πρώτο ντέρμπι των «αιωνίων» στη φετινή EuroLeague είναι και μάχη κορυφής: ο Ολυμπιακός, κάτοχος του τίτλου, είναι πρώτος με 12-3 και ο Παναθηναϊκός δεύτερος με 11-4. Οι Πειραιώτες έρχονται από 5 σερί νίκες και με νίκη στο ΟΑΚΑ θα ανοίξουν τη διαφορά στις δύο νίκες.",
    "absences": [
-    "Ολυμπιακός: αμφίβολος ο Τάιρικ Τζόουνς (ενόχληση στον τένοντα του αριστερού γονάτου)· σύμφωνα με τον Μπαρτζώκα η μαγνητική δεν έδειξε σοβαρό πρόβλημα.",
-    "Ολυμπιακός: εκτός οι Μοντέρο και Ντόρσεϊ.",
-    "Παναθηναϊκός: εκτός ο Φαλ."
+    "Ολυμπιακός: διαθέσιμος ο Τάιρικ Τζόουνς, που επέστρεψε στις προπονήσεις μετά την ενόχληση στο γόνατο.",
+    "Ολυμπιακός: εκτός οι Μοντέρο (τραυματίας) και Ντόρσεϊ.",
+    "Παναθηναϊκός: εκτός οι Φαλ και Μήτογλου."
    ],
-   "updated": "2026-12-10",
+   "updated": "2026-12-11",
    "sources": [
     {
      "name": "Eurohoops",
@@ -45,8 +59,16 @@
      "url": "https://www.eurohoops.net/el/trademarks-el/2046391/panathinaikos-olimpiakos-to-ntermpi-korifis-stin-evroligka-mesa-apo-tous-arithmous-pinakes/"
     },
     {
-     "name": "Pick and Roll",
-     "url": "https://www.pickandroll.gr/2026/12/06/ta-apotelesmata-tis-magnitikis-toy-tairik-tzooyns/"
+     "name": "Gazzetta",
+     "url": "https://www.gazzetta.gr/basketball/euroleague/2593935/olympiakos-me-tairik-tzooyns-sto-ntermpi-kontra-ston-panathinaiko"
+    },
+    {
+     "name": "Eurohoops",
+     "url": "https://www.eurohoops.net/el/euroleague-el-2/2047285/tairik-tzoouns-kanonika-sto-ntermpi-me-panathinaiko/"
+    },
+    {
+     "name": "in.gr",
+     "url": "https://www.in.gr/2026/12/11/sports/basketball/euroleague/panathinaikos-olympiakos-proti-aionio-ntermpi-tis-sezon-me-fonto-tin-koryfi-tis-euroleague/"
     },
     {
      "name": "Sportime",
@@ -85,7 +107,7 @@
   },
   "2026-12-13-atromitos-olympiakos": {
    "stakes": "Ο Ολυμπιακός είναι 2ος στη Super League με 29 βαθμούς σε 12 αγώνες, 7 πίσω από τον πρωτοπόρο Παναθηναϊκό, ο οποίος την ίδια μέρα παίζει στην Τούμπα με τον ΠΑΟΚ. Οι «ερυθρόλευκοι» έχουν και ένα παιχνίδι λιγότερο (με την ΑΕΚ, μετατέθηκε για τις 23/12). Ο Ατρόμητος είναι 12ος με 7 βαθμούς και έρχεται από ήττα στο Αγρίνιο.",
-   "updated": "2026-12-10",
+   "updated": "2026-12-11",
    "sources": [
     {
      "name": "Gazzetta",
@@ -94,7 +116,14 @@
     {
      "name": "Newsit",
      "url": "https://www.newsit.gr/athlitika/i-vathmologia-tis-super-league-meta-ti-niki-tou-panaitolikou-epi-tou-atromitou-deite-faseis-kai-gkol-tis-13is-agonistikis/4841580/"
+    },
+    {
+     "name": "PaixeBala",
+     "url": "https://www.paixebala.gr/podosfairo/ellada/super-league/olympiakos/ponokefalos-algkouathil-me-tous-travmaties/"
     }
+   ],
+   "absences": [
+    "Ολυμπιακός: εκτός με τραυματισμούς διαρκείας οι Πουέρτα (γόνατο), Τσικίνιο (κάταγμα μεταταρσίου) και Ελ Κααμπί."
    ]
   },
   "2026-12-13-olympiakos-paok": {
