@@ -1,7 +1,43 @@
 {
-"generated_at": "2026-12-11T20:07:43+00:00",
+"generated_at": "2026-12-11T20:22:50+00:00",
 "count": 400,
 "items": [
+{
+"title": "Φουρνιέ: «Καυτός» στο πρώτο ημίχρονο κόντρα στον Παναθηναϊκό",
+"url": "https://www.novasports.gr/sport/mpasket/event/euroleague/article/15283554/fournie-kaytos-sto-proto-imixrono-kontra-ston-panathinaiko/",
+"source": "novasports",
+"source_name": "Novasports",
+"official": false,
+"published": "2026-12-11T20:16+00:00",
+"sport": "basket",
+"snippet": "Ο Εβάν Φουρνιέ ήταν σε εξαιρετική κατάσταση στο πρώτο ημίχρονο του ντέρμπι του Ολυμπιακού με τον Παναθηναϊκό στο T-Center, για τη 16η αγωνιστική της…",
+"also": [],
+"id": "747456f8dcc8"
+},
+{
+"title": "Παναθηναϊκός - Ολυμπιακός: Η παράδοξη πεντάδα με τον Ντάνστον στο «4»",
+"url": "https://www.gazzetta.gr/basketball/euroleague/2594409/panathinaikos-olympiakos-i-paradoxi-pentada-me-ton-ntanston-sto-4",
+"source": "gazzetta",
+"source_name": "Gazzetta",
+"official": false,
+"published": "2026-12-11T20:15+00:00",
+"sport": "basket",
+"snippet": "Ο Γιώργος Μπαρτζώκας χρησιμοποίησε τον Μπράιαντ Ντάνστον ως «4αρι» κόντρα στον Παναθηναϊκό.",
+"also": [],
+"id": "06fe3a25defc"
+},
+{
+"title": "Παναθηναϊκός - Ολυμπιακός 43-44 (ημίχρονο): Αντέχει χωρίς Βεζένκοφ με μαγικό Εβάν Φουρνιέ",
+"url": "https://sportime.gr/basket/panathinaikos-olimpiakos-43-44-imichrono-antechi-choris-vezenkof-me-magiko-evan-fournie?utm_source=rss&utm_medium=feed&utm_campaign=feed_all",
+"source": "sportime",
+"source_name": "Sportime",
+"official": false,
+"published": "2026-12-11T20:04+00:00",
+"sport": "basket",
+"snippet": "Ο Ολυμπιακός προηγείται με 44-43 του Παναθηναϊκού στο ημίχρονο του ντέρμπι της EuroLeague, με τον Εβάν Φουρνιέ να καλύπτει επιθετικά την απουσία του Βεζένκοφ.",
+"also": [],
+"id": "b723e58beb0f"
+},
 {
 "title": "Παναθηναϊκός - Ολυμπιακός: Το «καυτό» ημίχρονο του Φουρνιέ",
 "url": "https://www.gazzetta.gr/basketball/euroleague/2594407/panathinaikos-olympiakos-kayto-imihrono-toy-foyrnie",
@@ -5083,42 +5119,6 @@
 }
 ],
 "id": "5300b311ffce"
-},
-{
-"title": "Ολυμπιακός: Άφιξη στη Λιουμπλιάνα με χαμόγελα και... χιονοπόλεμο Φορτούνη με Ζότα",
-"url": "https://www.gazzetta.gr/football/europa-league/2593698/olympiakos-afixi-sti-lioympliana-me-hamogela-kai-hionopolemo",
-"source": "gazzetta",
-"source_name": "Gazzetta",
-"official": false,
-"published": "2026-12-09T11:48+00:00",
-"sport": "football",
-"snippet": "Η αποστολή του Ολυμπιακού έφτασε στη χιονισμένη Λιουμπλιάνα της Σλοβενίας και από εκεί θα μεταβεί οδικώς προς το Τσέλιε. ΑΠΟΣΤΟΛΗ ΣΤΟ ΤΣΕΛΙΕ: ΔΗΜΗΤΡΗΣ ΤΟΜΑΡΑΣ.",
-"also": [],
-"id": "cd356a6d4f63"
-},
-{
-"title": "Ολυμπιακός: Ούτε δύο νίκες επί του ΠΑΟΚ αρκούν στον Μπαρτζώκα",
-"url": "https://sportime.gr/olimpiakos/olimpiakos-oute-dio-nikes-epi-tou-paok-arkoun-ston-bartzoka?utm_source=rss&utm_medium=feed&utm_campaign=feed_all",
-"source": "sportime",
-"source_name": "Sportime",
-"official": false,
-"published": "2026-12-09T11:43+00:00",
-"sport": "general",
-"snippet": "Η τιμωρία για το επεισόδιο του Ταϊρίκ Τζόουνς έχει δώσει στον ΠΑΟΚ ένα σημαντικό πλεονέκτημα απέναντι στον Ολυμπιακό στη μάχη για την πρωτιά.",
-"also": [],
-"id": "55f731c39d34"
-},
-{
-"title": "Νικολακόπουλος: «Γιατί ο Ιμανόλ έχει ετοιμάσει και δυο εναλλακτικά πλάνα για το Τσέλιε – Ολυμπιακός»",
-"url": "http://www.sport-fm.gr/article/5166433",
-"source": "sport-fm",
-"source_name": "Sport FM",
-"official": false,
-"published": "2026-12-09T11:38+00:00",
-"sport": "general",
-"snippet": "Το ρεπορτάζ του Ολυμπιακού στον bwinΣΠΟΡ FM 94,6 από τον Κώστα Νικολακόπουλο.",
-"also": [],
-"id": "b10c041afa16"
 }
 ]
 }
