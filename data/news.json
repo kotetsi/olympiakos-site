@@ -1,7 +1,31 @@
 {
-"generated_at": "2026-12-11T09:47:14+00:00",
+"generated_at": "2026-12-11T10:02:18+00:00",
 "count": 400,
 "items": [
+{
+"title": "Ολυμπιακός: Τελικά έφτασε πάλι εκεί που ήταν πέρυσι και πρόπερσι…",
+"url": "https://www.gazzetta.gr/football/superleague/2594242/olympiakos-telika-eftase-pali-ekei-poy-itan-perysi-kai-propersi",
+"source": "gazzetta",
+"source_name": "Gazzetta",
+"official": false,
+"published": "2026-12-11T10:00+00:00",
+"sport": "football",
+"snippet": "Ο Κ. Νικολακόπουλος αναλύει στο blog του στο gazzetta τα πραγματικά δεδομένα για τον Ολυμπιακό και τη συνέχεια του στο Γιουρόπα Λιγκ.",
+"also": [],
+"id": "37cb733dfb38"
+},
+{
+"title": "Ολυμπιακός – Παναθηναϊκός: Ο Φουρνιέ έχει τρόπο να πληγώσει τους πράσινους χωρίς να σουτάρει",
+"url": "https://sportime.gr/olympiacos/olimpiakos-panathinaikos-o-fournie-echi-tropo-na-pligosi-tous-prasinous-choris-na-soutari?utm_source=rss&utm_medium=feed&utm_campaign=feed_all",
+"source": "sportime",
+"source_name": "Sportime",
+"official": false,
+"published": "2026-12-11T09:44+00:00",
+"sport": "general",
+"snippet": "Ο Εβάν Φουρνιέ απειλεί τον Παναθηναϊκό και με τη δημιουργία του, δίνοντας στον Γιώργο Μπαρτζώκα περισσότερες επιθετικές επιλογές στο αποψινό ντέρμπι.",
+"also": [],
+"id": "46c5f439ea81"
+},
 {
 "title": "Μέσι: Παίκτης του Ολυμπιακού του είχε στείλει φανέλα για τον βοηθήσει!",
 "url": "https://www.gazzetta.gr/football/2594237/mesi-paiktis-toy-olympiakoy-toy-eihe-steilei-fanela-gia-ton-boithisei",
@@ -5102,30 +5126,6 @@
 "snippet": "Ξεχωρίζει σήμερα Τρίτη (08/12) στις αθληικές μεταδόσεις το ΑΕΚ - Γαλατασαράι για το Championes Leaguie, το ΠΑΟΚ - Μπόσνα για το EuroCup και το Ολυμπιακός …",
 "also": [],
 "id": "2743402f2bd1"
-},
-{
-"title": "Ολυμπιακός Β’: Η αποτυχία ενός πρότζεκτ που ξεπέρασε η Κ19",
-"url": "https://sportime.gr/podosfairo/olimpiakos-v-i-apotichia-enos-protzekt-pou-xeperase-i-k19?utm_source=rss&utm_medium=feed&utm_campaign=feed_all",
-"source": "sportime",
-"source_name": "Sportime",
-"official": false,
-"published": "2026-12-07T22:42+00:00",
-"sport": "football",
-"snippet": "Ο Ολυμπιακός Β’ δεν κατάφερε να τροφοδοτήσει συστηματικά την πρώτη ομάδα με ποδοσφαιριστές, την ώρα που η Κ19 αποδεικνύεται αποτελεσματικότερο φυτώριο.",
-"also": [],
-"id": "e3ce56712958"
-},
-{
-"title": "Ολυμπιακός: Η ξεκούραση του «βιονικού» Φρόιλερ",
-"url": "https://sportday.gr/podosfairo/367672_olympiacos-freuler.html",
-"source": "sportday",
-"source_name": "Sportday",
-"official": false,
-"published": "2026-12-07T22:02+00:00",
-"sport": "football",
-"snippet": "Ο Ολυμπιακός έχει παίκτες στη μεσαία γραμμή από το πάνω ράφι. Η κουβέντα, όμως, για τον Ρέμο Φρόιλερ και την προσφορά του, δεν έχει αναλυθεί όπως θα έπρεπε.",
-"also": [],
-"id": "069b5ab69384"
 }
 ]
 }
