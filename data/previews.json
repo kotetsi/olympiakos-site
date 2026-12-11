@@ -464,5 +464,20 @@
   "b_team": false,
   "no_time": false,
   "comp": "Super League"
+ },
+ "2026-12-17-olympiakos-le-kane": {
+  "title": "Ολυμπιακός - Λε Κανέ",
+  "home": "Ολυμπιακός",
+  "away": "Λε Κανέ",
+  "opp": "Λε Κανέ",
+  "oly_home": true,
+  "start": "2026-12-17T17:00+00:00",
+  "channels": [
+   "COSMOTE SPORT 6"
+  ],
+  "sport": "volley",
+  "b_team": false,
+  "comp": "CEV Challenge Cup 2027",
+  "round": "Φάση των 16, 1η Αγωνιστική Γυναικών"
  }
 }
