@@ -1,7 +1,31 @@
 {
-"generated_at": "2026-12-11T17:36:22+00:00",
+"generated_at": "2026-12-11T17:51:29+00:00",
 "count": 400,
 "items": [
+{
+"title": "Αντρέ Λουίζ: Κινείται δικαστικά για να μείνει ελεύθερος από τη Κορίνθιανς, επιβεβαίωσε ο ατζέντης του για Ολυμπιακό και Φόρεστ",
+"url": "https://www.gazzetta.gr/football/superleague/2594375/antre-loyiz-kineitai-dikastika-gia-na-meinei-eleytheros-apo-ti",
+"source": "gazzetta",
+"source_name": "Gazzetta",
+"official": false,
+"published": "2026-12-11T17:42+00:00",
+"sport": "football",
+"snippet": "Στα άκρα οδεύουν οι σχέσεις του Βραζιλιάνου χαφ και στόχου - και - του συλλόγου του Ολυμπιακού με την ομάδα της Κορίνθιανς.",
+"also": [],
+"id": "b60d9ea3ca33"
+},
+{
+"title": "Χωρίς Ντόρσεϊ η αποστολή του Ολυμπιακού στο Τ-Center",
+"url": "https://www.sdna.gr/mpasket/1495702_horis-ntorsei-i-apostoli-toy-olympiakoy-sto-t-center",
+"source": "sdna",
+"source_name": "SDNA",
+"official": false,
+"published": "2026-12-11T17:41+00:00",
+"sport": "basket",
+"snippet": "Χωρίς τον Τάιλερ Ντόρσεϊ έφτασε η αποστολή του Ολυμπιακού στο T-Center ενόψει της αναμέτρησης με τον Παναθηναϊκό (21:15).",
+"also": [],
+"id": "a4df8008fc77"
+},
 {
 "title": "Ολυμπιακός: Χωρίς τον Ντόρσεϊ στο T-Center για το ντέρμπι με τον Παναθηναϊκό",
 "url": "https://www.novasports.gr/sport/mpasket/event/euroleague/article/15283136/olympiakos-xoris-ton-ntorsei-sto-t-center-gia-to-ntermpi-me-ton-panathinaiko/",
@@ -5095,30 +5119,6 @@
 "snippet": "Η ομάδα μπάσκετ του Ολυμπιακού ψηφίστηκε ως η κορυφαία του 2026 από τα μέλη του ΠΣΑΤ και έτσι βραβεύτηκε. Η ομάδα πόλο του Ολυμπιακού ψηφίστηκε κορυφαία στις…",
 "also": [],
 "id": "19cadfccda53"
-},
-{
-"title": "Φόστερ: Ένιωσε ενοχλήσεις στο ΠΑΟΚ – Μπόσνα, επέστρεψε στον πάγκο – Αγωνία ενόψει Ολυμπιακού!",
-"url": "https://www.novasports.gr/sport/mpasket/event/diethneis-eurocup-mpasket/article/15277108/foster-eniose-enoxliseis-sto-paok-mposna-epestrepse-ston-pagko-agonia-enopsei-olympiakou/",
-"source": "novasports",
-"source_name": "Novasports",
-"official": false,
-"published": "2026-12-08T18:43+00:00",
-"sport": "basket",
-"snippet": "Στη δεύτερη περίοδο του εντός έδρας αγώνα του ΠΑΟΚ απέναντι στην Μπόσνα Σαράγεβο στο Παλατάκι, για την 9η αγωνιστική του EuroCup, ο Μάρκους Φόστερ αισθάνθηκε…",
-"also": [],
-"id": "634afbbaf8fd"
-},
-{
-"title": "Ατρόμητος – Ολυμπιακός: Τα εισιτήρια για τον κόσμο των Πειραιωτών",
-"url": "https://www.gazzetta.gr/football/superleague/2593488/atromitos-olympiakos-ta-eisitiria-gia-ton-kosmo-ton-peiraioton",
-"source": "gazzetta",
-"source_name": "Gazzetta",
-"official": false,
-"published": "2026-12-08T18:37+00:00",
-"sport": "football",
-"snippet": "Ενημέρωση από την πλευρά της ΠΑΕ Ολυμπιακός υπήρξε για το παιχνίδι της Κυριακής (13/12, 17:00) με τον Ατρόμητο.",
-"also": [],
-"id": "5661c6a89d85"
 }
 ]
 }
