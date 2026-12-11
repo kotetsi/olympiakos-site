@@ -1,7 +1,19 @@
 {
-"generated_at": "2026-12-11T08:01:08+00:00",
+"generated_at": "2026-12-11T08:16:17+00:00",
 "count": 400,
 "items": [
+{
+"title": "UEFA: Οι θέσεις που μπορούν να τερματίσουν οι Ολυμπιακός, ΟΦΗ, Παναθηναϊκός σε Europa, Conference League",
+"url": "https://sportday.gr/podosfairo/368229_uefa-oi-theseis-pou-mporoun-na-termatisoun-oi-olympiakos-ofi-panathinaikos-se-europa-conference-league.html",
+"source": "sportday",
+"source_name": "Sportday",
+"official": false,
+"published": "2026-12-11T08:10+00:00",
+"sport": "football",
+"snippet": "Οι Ολυμπιακός, Παναθηναϊκός έχουν ουσιαστικά εξασφαλίσει την πρόκριση στα νοκ άουτ σε Europa, Conference League, ενώ ελπίδες έχει και ο ΟΦΗ",
+"also": [],
+"id": "95d89ec8397e"
+},
 {
 "title": "Το ντέρμπι της Euroleague Παναθηναϊκός-Ολυμπιακός με ενισχυμένες αποδόσεις και «20 & Κάρφωσες»* από το ΠΑΜΕ ΣΤΟΙΧΗΜΑ",
 "url": "https://www.novasports.gr/category/every-day-bet/article/15280542/to-ntermpi-tis-euroleague-panathinaikos-olympiakos-me-enisxymenes-apodoseis-kai-20-amp-karfoses-apo-to-pame-stoixima/",
@@ -71,7 +83,15 @@
 "published": "2026-12-11T07:39+00:00",
 "sport": "football",
 "snippet": "Ο Μπέντζαμιν Βέρμπιτς σκόραρε χθες κόντρα στον Ολυμπιακό με τη φανέλα της Τσέλιε και... αφιέρωσε το γκολ στον Παναθηναϊκό.",
-"also": [],
+"also": [
+{
+"source": "gazzetta",
+"source_name": "Gazzetta",
+"url": "https://www.gazzetta.gr/football/europa-league/2594216/o-bermpits-panigyrise-gkol-toy-kontra-ston-olympiako-me-ena-trifylli",
+"title": "Ο Βέρμπιτς πανηγύρισε το γκολ του κόντρα στον Ολυμπιακό με ένα... τριφύλλι",
+"published": "2026-12-11T08:11+00:00"
+}
+],
 "id": "78c93c178e96"
 },
 {
@@ -5077,18 +5097,6 @@
 "snippet": "Το όνομα του Αντρέ Λουίζ επανέρχεται στο μεταγραφικό προσκήνιο για τον Ολυμπιακό, με τα βραζιλιάνικα δημοσιεύματα να συντηρούν το ενδιαφέρον των «ερυθρόλευκων»…",
 "also": [],
 "id": "8b1a8c4ee6f8"
-},
-{
-"title": "Γ. Αγγελόπουλος για Ολυμπιακό: “Τώρα ζούμε ίσως τις μεγαλύτερες στιγμές στην ιστορία”",
-"url": "https://www.eurohoops.net/el/euroleague-el-2/2046124/giorgos-angelopoulos-gia-olimpiako-tora-zoume-oli-mazi-isos-tis-metaliteres-stigmes-stin-istoria/",
-"source": "eurohoops",
-"source_name": "Eurohoops",
-"official": false,
-"published": "2026-12-07T17:43+00:00",
-"sport": "basket",
-"snippet": "Οι δηλώσεις του Γιώργου Αγγελόπουλου μετά από την προβολή του ντοκιμαντέρ \"13 Years Later\" για τον Ολυμπιακό. The post Γ. Αγγελόπουλος για Ολυμπιακό: “Τώρα…",
-"also": [],
-"id": "dc34378711ce"
 }
 ]
 }
