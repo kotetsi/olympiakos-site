@@ -1,7 +1,19 @@
 {
-"generated_at": "2026-12-11T09:16:49+00:00",
+"generated_at": "2026-12-11T09:31:58+00:00",
 "count": 400,
 "items": [
+{
+"title": "Stoiximan GBL: Ποιοι σφυρίζουν το Ολυμπιακός-ΠΑΟΚ",
+"url": "http://www.sport-fm.gr/article/5166817",
+"source": "sport-fm",
+"source_name": "Sport FM",
+"official": false,
+"published": "2026-12-11T09:17+00:00",
+"sport": "basket",
+"snippet": "Δείτε τους διαιτητές που ορίστηκαν στην 10η αγωνιστική, όπου δεσπόζει το Ολυμπιακός-ΠΑΟΚ.",
+"also": [],
+"id": "d7f9f872537b"
+},
 {
 "title": "Παναθηναϊκός – Ολυμπιακός: Το “ερυθρόλευκο” σερί των 11 νικών για το 23-7 στην Ευρωλίγκα",
 "url": "https://www.eurohoops.net/el/euroleague-el-2/2047693/panathinaikos-olimpiakos-to-erithrolefko-seri-ton-11-nikon-ke-to-sinoliko-23-7-stin-evroligka/",
@@ -5107,18 +5119,6 @@
 "snippet": "Η Νάπολι προσφέρει 15 εκατ. ευρώ συν μπόνους για τον Αντρέ της Κορίνθιανς, η οποία ζητά 18 εκατ. ευρώ και θεωρεί χαμηλή την προσφορά του Ολυμπιακού.",
 "also": [],
 "id": "70d13b2f0cec"
-},
-{
-"title": "Ολυμπιακός: Στέλνουν τον Τάιλερ Ντόρσεϊ στον ΠΑΟΚ μετά το μεταξύ τους παιχνίδι",
-"url": "https://sportime.gr/basket/olimpiakos-stelnoun-ton-tailer-ntorsei-ston-paok-meta-to-metaxi-tous-pechnidi?utm_source=rss&utm_medium=feed&utm_campaign=feed_all",
-"source": "sportime",
-"source_name": "Sportime",
-"official": false,
-"published": "2026-12-07T19:24+00:00",
-"sport": "basket",
-"snippet": "Νέες πληροφορίες από το Ισραήλ τοποθετούν τη μετακίνηση του Τάιλερ Ντόρσεϊ στον ΠΑΟΚ μετά την αναμέτρηση των Θεσσαλονικέων με τον Ολυμπιακό για την GBL.",
-"also": [],
-"id": "d22b95592ff8"
 }
 ]
 }
