@@ -1,7 +1,43 @@
 {
-"generated_at": "2026-12-11T17:21:14+00:00",
+"generated_at": "2026-12-11T17:36:22+00:00",
 "count": 400,
 "items": [
+{
+"title": "Ολυμπιακός: Χωρίς τον Ντόρσεϊ στο T-Center για το ντέρμπι με τον Παναθηναϊκό",
+"url": "https://www.novasports.gr/sport/mpasket/event/euroleague/article/15283136/olympiakos-xoris-ton-ntorsei-sto-t-center-gia-to-ntermpi-me-ton-panathinaiko/",
+"source": "novasports",
+"source_name": "Novasports",
+"official": false,
+"published": "2026-12-11T17:35+00:00",
+"sport": "basket",
+"snippet": "Ο Ολυμπιακός έφτασε στο T-Center περίπου δύο ώρες πριν από το τζάμπολ του πρώτου μεγάλου ντέρμπι της σεζόν με τον Παναθηναϊκό (21:15 NovasportsPrime)…",
+"also": [],
+"id": "6e8ecac25ec1"
+},
+{
+"title": "Παναθηναϊκός - Ολυμπιακός: Η άφιξη των «ερυθρόλευκων» στο ΟΑΚΑ χωρίς Βεζένκοβ και Ντόρσεϊ",
+"url": "https://www.gazzetta.gr/basketball/euroleague/2594371/panathinaikos-olympiakos-i-afixi-ton-erythroleykon-sto-oaka-horis",
+"source": "gazzetta",
+"source_name": "Gazzetta",
+"official": false,
+"published": "2026-12-11T17:30+00:00",
+"sport": "basket",
+"snippet": "Δείτε το βίντεο από την άφιξη της αποστολής του Ολυμπιακού στο ΟΑΚΑ για το ντέρμπι με τον Παναθηναϊκό.",
+"also": [],
+"id": "393465106358"
+},
+{
+"title": "Ολυμπιακός: Δεύτερη συνεχόμενη απουσία του Βεζένκοφ από ευρωπαϊκό ντέρμπι",
+"url": "https://sportday.gr/basket/368269_olympiakos-defteri-synechomeni-apousia-tou-vezenkof-apo-evropaiko-ntermpi.html",
+"source": "sportday",
+"source_name": "Sportday",
+"official": false,
+"published": "2026-12-11T17:30+00:00",
+"sport": "basket",
+"snippet": "Ο Σάσα Βεζέκοφ θα λείψει από δεύτερο σερί ντέρμπι Ολυμπιακός - Παναθηναϊκός AKTOR στη Euroleague.",
+"also": [],
+"id": "7f8b1404eb83"
+},
 {
 "title": "Ολυμπιακός: Οπαδός των «ερυθρολεύκων» δέχθηκε επίθεση στο Τσέλιε",
 "url": "https://sportday.gr/podosfairo/368277_olympiakos-opados-ton-erythrolefkon-dechthike-epithesi-sto-tselie.html",
@@ -23,7 +59,15 @@
 "published": "2026-12-11T17:06+00:00",
 "sport": "general",
 "snippet": "Η ΠΑΕ Ολυμπιακός ανακοίνωσε ότι η ηλεκτρονική διάθεση των εισιτηρίων για το ντέρμπι με την ΑΕΚ ξεκινά τη Δευτέρα 14 Δεκεμβρίου, με τις τιμές να κυμαίνονται από…",
-"also": [],
+"also": [
+{
+"source": "novasports",
+"source_name": "Novasports",
+"url": "https://www.novasports.gr/sport/podosfairo/event/super-league-1/article/15282997/olympiakos-tin-deytera-14-12-kykloforoun-ta-eisitiria-gia-aek-pic/",
+"title": "Ολυμπιακός: Την Δευτέρα (14/12) κυκλοφορούν τα εισιτήρια για ΑΕΚ (pic)",
+"published": "2026-12-11T17:24+00:00"
+}
+],
 "id": "fac23dfcffe3"
 },
 {
@@ -83,7 +127,15 @@
 "published": "2026-12-11T16:07+00:00",
 "sport": "general",
 "snippet": "Ενημέρωση της ΠΑΕ Ολυμπιακός για τα εισιτήρια του εντός έδρας αγώνα με την ΑΕΚ.",
-"also": [],
+"also": [
+{
+"source": "gazzetta",
+"source_name": "Gazzetta",
+"url": "https://www.gazzetta.gr/football/superleague/2594370/ta-eisitiria-toy-agona-olympiakos-aek-pote-bgainoyn-ta-eisitiria",
+"title": "Τα εισιτήρια του αγώνα Ολυμπιακός – ΑΕΚ: Πότε βγαίνουν τα εισιτήρια",
+"published": "2026-12-11T17:21+00:00"
+}
+],
 "id": "c35dd0b3e931"
 },
 {
@@ -5067,42 +5119,6 @@
 "snippet": "Ενημέρωση από την πλευρά της ΠΑΕ Ολυμπιακός υπήρξε για το παιχνίδι της Κυριακής (13/12, 17:00) με τον Ατρόμητο.",
 "also": [],
 "id": "5661c6a89d85"
-},
-{
-"title": "Βραβεία ΠΣΑΤ: Κορυφαία ομάδα της χρονιάς ο μπασκετικός Ολυμπιακός!",
-"url": "https://www.novasports.gr/sport/mpasket/event/euroleague/article/15277062/vraveia-psat-koryfaia-omada-tis-xronias-o-mpasketikos-olympiakos/",
-"source": "novasports",
-"source_name": "Novasports",
-"official": false,
-"published": "2026-12-08T18:26+00:00",
-"sport": "basket",
-"snippet": "Μια ακόμα κορυφαία διάκριση πρόσθεσε στο ενεργητικό της η ΚΑΕ Ολυμπιακός, καθώς αναδείχθηκε κορυφαία ομάδα της χρονιάς στα βραβεία του ΠΣΑΤ για το 2026, στη…",
-"also": [],
-"id": "8d714d5ac658"
-},
-{
-"title": "Ολυμπιακός: Τι λέει ο Κούτρης για το παιχνίδι με την Τσέλιε!",
-"url": "https://www.gazzetta.gr/football/europa-league/2593473/olympiakos-ti-leei-o-koytris-gia-paihnidi-me-tin-tselie",
-"source": "gazzetta",
-"source_name": "Gazzetta",
-"official": false,
-"published": "2026-12-08T18:02+00:00",
-"sport": "football",
-"snippet": "Ο Κ. Νικολακόπουλος καταγράφει στο blog του στο gazzetta το ρεπορτάζ από την Σλοβενία για τον αγώνα του Ολυμπιακού.",
-"also": [],
-"id": "afd1ce2a0473"
-},
-{
-"title": "Ολυμπιακός: Σύσσωμη η ΚΑΕ στη γιορτή του ΠΣΑΤ",
-"url": "https://www.novasports.gr/sport/mpasket/event/euroleague/article/15277010/olympiakos-syssomi-i-kae-sti-giorti-tou-psat/",
-"source": "novasports",
-"source_name": "Novasports",
-"official": false,
-"published": "2026-12-08T17:56+00:00",
-"sport": "basket",
-"snippet": "Ισχυρή εκπροσώπηση είχε η ΚΑΕ Ολυμπιακός στην ετήσια γιορτή του ΠΣΑΤ που φιλοξενήθηκε στο Ωδείο Αθηνών, καθώς σύσσωμη η «ερυθρόλευκη» αποστολή ανταποκρίθηκε…",
-"also": [],
-"id": "817386f52a9a"
 }
 ]
 }
