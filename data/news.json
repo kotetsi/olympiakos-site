@@ -1,7 +1,31 @@
 {
-"generated_at": "2026-12-11T11:02:45+00:00",
+"generated_at": "2026-12-11T11:17:55+00:00",
 "count": 400,
 "items": [
+{
+"title": "Δημήτρης Κοντολάζος: Ο θρύλος του λαϊκού τραγουδιού επιστρέφει με νέο τραγούδι-έκπληξη",
+"url": "https://www.metrosport.gr/33-1796930015-5vcxsu8pnk-1336622",
+"source": "metrosport",
+"source_name": "Metrosport",
+"official": false,
+"published": "2026-12-11T11:14+00:00",
+"sport": "general",
+"snippet": "Ο Δημήτρης Κοντολάζος, ένας από τους σημαντικότερους εκπροσώπους του ελληνικού λαϊκού τραγουδιού, ετοιμάζει το επόμενο δισκογραφικό του βήμα, με ένα ...",
+"also": [],
+"id": "157fdc556497"
+},
+{
+"title": "Παναθηναϊκός – Ολυμπιακός: Ούτε καφέ από το σπίτι δεν επιτρέπεται να πάρουν οι φίλαθλοι στο ΟΑΚΑ",
+"url": "https://sportime.gr/panathinaikos/panathinaikos-olimpiakos-oute-kafe-apo-to-spiti-den-epitrepete-na-paroun-i-filathli-sto-oaka?utm_source=rss&utm_medium=feed&utm_campaign=feed_all",
+"source": "sportime",
+"source_name": "Sportime",
+"official": false,
+"published": "2026-12-11T11:10+00:00",
+"sport": "general",
+"snippet": "Η ΚΑΕ Παναθηναϊκός ανακοίνωσε τις οδηγίες για το ντέρμπι με τον Ολυμπιακό στο ΟΑΚΑ, απαγορεύοντας την είσοδο με φαγητό, ποτό ή καφέ από έξω.",
+"also": [],
+"id": "fecdc67a2274"
+},
 {
 "title": "Παναθηναϊκός – Ολυμπιακός: Απόψε είναι η βραδιά που χρειάζεται ο Γιαμπουσέλε",
 "url": "https://sportime.gr/panathinaikos/panathinaikos-olimpiakos-apopse-ine-i-vradia-pou-chriazete-o-giampousele?utm_source=rss&utm_medium=feed&utm_campaign=feed_all",
@@ -5102,30 +5126,6 @@
 "snippet": "Ο Ιταλός τεχνικός του Ολυμπιακού υπέγραψε συμβόλαιο έως το 2028 με την ιρανική ομοσπονδία. Ο έμπειρος προπονητής θα εξακολουθήσει να είναι προπονητής των…",
 "also": [],
 "id": "a63b4ec9865c"
-},
-{
-"title": "Ολυμπιακός: Η δύσκολη απόφαση του Μαρινάκη για τον Γιαζίτζι",
-"url": "https://sportime.gr/olimpiakos/olimpiakos-i-diskoli-apofasi-tou-marinaki-gia-ton-giazitzi?utm_source=rss&utm_medium=feed&utm_campaign=feed_all",
-"source": "sportime",
-"source_name": "Sportime",
-"official": false,
-"published": "2026-12-08T09:06+00:00",
-"sport": "general",
-"snippet": "Ο Γιουσούφ Γιαζίτζι πλησιάζει στο τελευταίο εξάμηνο του συμβολαίου του με τον Ολυμπιακό και η διοίκηση βρίσκεται μπροστά σε μια ιδιαίτερα δύσκολη απόφαση.",
-"also": [],
-"id": "cd3e73085035"
-},
-{
-"title": "Τελικός για ΑΕΚ, ο «βράχος» που φέρνει ο Παναθηναϊκός και τα θέλω σε Ολυμπιακό-ΠΑΟΚ | Galacticos by Elabet",
-"url": "https://www.gazzetta.gr/football/superleague/2593322/i-aek-etoimi-gia-ta-asteria-o-brahos-poy-fernei-o-panathinaikos",
-"source": "gazzetta",
-"source_name": "Gazzetta",
-"official": false,
-"published": "2026-12-08T08:56+00:00",
-"sport": "football",
-"snippet": "Συντονιστείτε στις 13:30 στους Galacticos για όλο το ρεπορτάζ της ΑΕΚ πριν τη μεγάλη «μάχη» κόντρα στη Γαλατάσαραϊ στην Αγιά Σοφιά για το Champions League.",
-"also": [],
-"id": "9d27e429655e"
 }
 ]
 }
