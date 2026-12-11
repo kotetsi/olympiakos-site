@@ -1,7 +1,31 @@
 {
-"generated_at": "2026-12-11T20:38:07+00:00",
+"generated_at": "2026-12-11T20:53:08+00:00",
 "count": 400,
 "items": [
+{
+"title": "Κυριάρχησε στην 3η περίοδο o Παναθηναϊκός - Κράτησε ζωντανό τον Ολυμπιακό με τρίποντο και φάουλ ο Φουρνιέ",
+"url": "http://www.sport-fm.gr/article/5166944",
+"source": "sport-fm",
+"source_name": "Sport FM",
+"official": false,
+"published": "2026-12-11T20:46+00:00",
+"sport": "general",
+"snippet": "Οι «πράσινοι» πραγματοποίησαν εντυπωσιακό τρίτο δεκάλεπτο με επιμέρους σκορ 21-13, με τους Μπόνγκα και Γιαμπουσέλε να πρωταγωνιστούν και τον Φουρνιέ να απαντά…",
+"also": [],
+"id": "e21f910bce7a"
+},
+{
+"title": "Ολυμπιακός: Αμφίβολος ο Σάσα Βεζένκοφ και για ΠΑΟΚ και Παρί",
+"url": "https://sportime.gr/basket/olimpiakos-amfivolos-o-sasa-vezenkof-ke-gia-paok-ke-pari?utm_source=rss&utm_medium=feed&utm_campaign=feed_all",
+"source": "sportime",
+"source_name": "Sportime",
+"official": false,
+"published": "2026-12-11T20:38+00:00",
+"sport": "basket",
+"snippet": "Ο Σάσα Βεζένκοφ αντιμετωπίζει μυϊκό σπασμό στον δικέφαλο και η συμμετοχή του στις επόμενες αναμετρήσεις του Ολυμπιακού με ΠΑΟΚ και Παρί παραμένει αμφίβολη.",
+"also": [],
+"id": "bc5a33d89b35"
+},
 {
 "title": "Παναθηναϊκός - Ολυμπιακός: Ο Γουόρντ ύψωσε από μακριά και ο Τζόουνς... πέταξε",
 "url": "https://www.gazzetta.gr/basketball/euroleague/2594411/panathinaikos-olympiakos-o-goyornt-ypsose-apo-makria-kai-o-tzooyns",
@@ -5087,30 +5111,6 @@
 "snippet": "Ανοιχτή παραμένει η υπόθεση του Κρις Τζόουνς, με τον 33χρονο Αμερικανό γκαρντ του Ερυθρού Αστέρα να εξετάζει τις επιλογές που έχει στα χέρια του για τη…",
 "also": [],
 "id": "f9880541d752"
-},
-{
-"title": "Ολυμπιακός: Πως ο Ιμανόλ θέλει να “σβήσει” τον Σέσλαρ",
-"url": "https://www.novasports.gr/sport/podosfairo/event/uefa-europa-league/article/15278335/olympiakos-pos-o-imanol-thelei-na-svisei-ton-seslar/",
-"source": "novasports",
-"source_name": "Novasports",
-"official": false,
-"published": "2026-12-09T13:00+00:00",
-"sport": "football",
-"snippet": "Οι Πειραιώτες δοκιμάζονται στη Σλοβενία απέναντι στην Τσέλιε (10/12, 19:45), στο πλαίσιο της 6ης αγωνιστικής της League Phase του UEFA Europa League, με την…",
-"also": [],
-"id": "f71bf791f6db"
-},
-{
-"title": "«Σε δίλημμα ανάμεσα σε Χάποελ και Ολυμπιακό ο Τζόουνς»",
-"url": "http://www.sport-fm.gr/article/5166444",
-"source": "sport-fm",
-"source_name": "Sport FM",
-"official": false,
-"published": "2026-12-09T13:00+00:00",
-"sport": "general",
-"snippet": "Ο Κρις Τζόουνς φέρεται να βρίσκεται σε σκέψεις αναφορικά με μια πιθανή επιστροφή στη Χάποελ ή ένα νέο κεφάλαιο με τη φανέλα του Ολυμπιακού. Τι γράφουν οι…",
-"also": [],
-"id": "b0e67b887318"
 }
 ]
 }
