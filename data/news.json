@@ -1,7 +1,79 @@
 {
-"generated_at": "2026-12-11T21:53:42+00:00",
+"generated_at": "2026-12-11T22:08:56+00:00",
 "count": 400,
 "items": [
+{
+"title": "Παναθηναϊκός - Ολυμπιακός 83-76: Το μήνυμα του Μοντέρο μετά το ντέρμπι",
+"url": "https://www.gazzetta.gr/basketball/euroleague/2594440/panathinaikos-olympiakos-83-76-minyma-toy-montero-meta-ntermpi",
+"source": "gazzetta",
+"source_name": "Gazzetta",
+"official": false,
+"published": "2026-12-11T22:03+00:00",
+"sport": "basket",
+"snippet": "Ο Γιαν Μοντέρο έκανε ένα σχόλιο στα social media μετά την ήττα του Ολυμπιακού στο ντέρμπι με τον Παναθηναϊκό.",
+"also": [],
+"id": "a6b7f73e7bdc"
+},
+{
+"title": "Το πανόραμα της Euroleague: Ο Παναθηναϊκός έβαψε πράσινο το ντέρμπι και έπιασε τον Ολυμπιακό στην κορυφή",
+"url": "https://www.sdna.gr/mpasket/1495748_panorama-tis-euroleague-o-panathinaikos-ebapse-prasino-ntermpi-kai-epiase-ton",
+"source": "sdna",
+"source_name": "SDNA",
+"official": false,
+"published": "2026-12-11T21:58+00:00",
+"sport": "basket",
+"snippet": "Ο Παναθηναϊκός ήταν ο μεγάλος νικητής του ντέρμπι «αιωνίων», πιάνοντας τον Ολυμπιακό στην κορυφή του βαθμολογικού πίνακα της Euroleague μετά την...",
+"also": [],
+"id": "a27b073fca90"
+},
+{
+"title": "Παναθηναϊκός – Ολυμπιακός 83-76: Τα highlights του μεγάλου ντέρμπι",
+"url": "https://sportday.gr/video/368323_panathinaikos-olympiakos-83-76-ta-highlights-tou-megalou-ntermpi.html",
+"source": "sportday",
+"source_name": "Sportday",
+"official": false,
+"published": "2026-12-11T21:58+00:00",
+"sport": "basket",
+"snippet": "",
+"also": [],
+"id": "7998bfbc6cc3"
+},
+{
+"title": "Μοντέρο: Το μήνυμα ενότητας μετά την ήττα του Ολυμπιακού από τον Παναθηναϊκό!",
+"url": "https://www.novasports.gr/sport/mpasket/event/euroleague/article/15283875/montero-to-minyma-enotitas-meta-tin-itta-tou-olympiakou-apo-ton-panathinaiko/",
+"source": "novasports",
+"source_name": "Novasports",
+"official": false,
+"published": "2026-12-11T21:56+00:00",
+"sport": "basket",
+"snippet": "Μήνυμα στήριξης και ενότητας προς τους συμπαίκτες του στον Ολυμπιακό έστειλε ο Γιαν Μοντέρο, λίγα λεπτά μετά την ήττα από τον Παναθηναϊκό με 83-76, στο Telekom…",
+"also": [],
+"id": "e1d9001efd5e"
+},
+{
+"title": "Ολυμπιακός: Η μαγνητική του Σάσα Βεζένκοφ θα κρίνει το διάστημα της απουσίας του",
+"url": "https://sportime.gr/basket/olimpiakos-i-magnitiki-tou-sasa-vezenkof-tha-krini-to-diastima-tis-apousias-tou?utm_source=rss&utm_medium=feed&utm_campaign=feed_all",
+"source": "sportime",
+"source_name": "Sportime",
+"official": false,
+"published": "2026-12-11T21:55+00:00",
+"sport": "basket",
+"snippet": "Ο Γιώργος Μπαρτζώκας αποκάλυψε ότι ο Σάσα Βεζένκοφ υποβλήθηκε σε μαγνητική τομογραφία. Το Σάββατο θα ξεκαθαρίσει πόσο καιρό θα μείνει εκτός δράσης.",
+"also": [],
+"id": "26ce309fe011"
+},
+{
+"title": "Η… τριπλή μαγκιά του Ομπράντοβιτς και πώς έβγαλε νοκ-άουτ τον Ολυμπιακό",
+"url": "https://www.sdna.gr/mpasket/1495747_i-tripli-magkia-toy-omprantobits-kai-pos-ebgale-nok-aoyt-ton-olympiako",
+"source": "sdna",
+"source_name": "SDNA",
+"official": false,
+"published": "2026-12-11T21:52+00:00",
+"sport": "basket",
+"snippet": "Ο Ζέλικο Ομπράντοβιτς που έσπασε την κατάρα με το δικό του στυλ, οι κορυφαίοι της πράσινης βραδιάς και ο αλάνθαστος.",
+"also": [],
+"id": "8604bc2afc27"
+},
 {
 "title": "«Ο Ολυμπιακός πλήρωσε την έλλειψη δυνάμεων στο φινάλε και την απουσία ενός 2ου πόλου»: Το σχόλιο Ζέρβα για το ντέρμπι",
 "url": "http://www.sport-fm.gr/article/5166951",
@@ -141,6 +213,18 @@
 "snippet": "Περασμένα, ξεχασμένα τα όσα έγιναν μεταξύ τους στην περσινή σεζόν για τους Κέντρικ Ναν και Ταϊρίκ Τζόουνς, όπως έδειξαν μετά τη λήξη του αποψινού, Παναθηναϊκός…",
 "also": [],
 "id": "0d3ab3049abb"
+},
+{
+"title": "Παναθηναϊκός – Ολυμπιακός: Αγκαλιάστηκαν οι Ναν-Τζόουνς! (video)",
+"url": "https://www.novasports.gr/sport/mpasket/event/euroleague/article/15283696/panathinaikos-olympiakos-agkaliastikan-oi-nan-tzoouns-video/",
+"source": "novasports",
+"source_name": "Novasports",
+"official": false,
+"published": "2026-12-11T21:13+00:00",
+"sport": "basket",
+"snippet": "Περασμένα, ξεχασμένα τα όσα έγιναν μεταξύ τους στην περσινή σεζόν για τους Κέντρικ Ναν και Ταϊρίκ Τζόουνς, όπως έδειξαν μετά τη λήξη του αποψινού, Παναθηναϊκός…",
+"also": [],
+"id": "1c89bebc9409"
 },
 {
 "title": "Παναθηναϊκός - Ολυμπιακός: Πρώτη εντός έδρας νίκη για τους «πράσινους» ύστερα από 2.562 μέρες!",
@@ -5011,98 +5095,6 @@
 "snippet": "Από τις περυσινές αναμετρήσεις με την Ένωση στο Conference League, στη φετινή ευρωπαϊκή πρόκληση απέναντι στους «ερυθρόλευκους» στο Europa League. Οι...",
 "also": [],
 "id": "064f525fa9f2"
-},
-{
-"title": "Αλγουαθίλ: «Ο Ολυμπιακός πρέπει να σκέφτεται και να παίζει σαν πρωταθλητής»",
-"url": "https://www.ertsports.gr/podosfairo/europa-league/algouathil-o-olympiakos-prepei-na-skeftetai-kai-na-paizei-san-protathlitis/",
-"source": "ertsports",
-"source_name": "ERT Sports",
-"official": false,
-"published": "2026-12-09T17:52+00:00",
-"sport": "football",
-"snippet": "Τη νοοτροπία με την οποία πρέπει να αντιμετωπίζει κάθε παιχνίδι ο Ολυμπιακός ανέδειξε ο Ιμανόλ Αλγουαθίλ, στη συνέντευξη Τύπου πριν από την εκτός έδρας…",
-"also": [],
-"id": "d0654ec3c45b"
-},
-{
-"title": "Σμαϊλοβιτς: «Είναι υπέροχο να είσαι μέλος ενός συλλόγου σαν τον Ολυμπιακό»",
-"url": "https://sportday.gr/podosfairo/368058_smailovits-einai-yperocho-na-eisai-melos-enos-syllogou-san-ton-olympiako.html",
-"source": "sportday",
-"source_name": "Sportday",
-"official": false,
-"published": "2026-12-09T17:38+00:00",
-"sport": "football",
-"snippet": "Τι ανέφερε ο στόπερ του Ολυμπιακού στη συνέντευξη Τύπου",
-"also": [
-{
-"source": "sdna",
-"source_name": "SDNA",
-"url": "https://www.sdna.gr/podosfairo/1494992_smailobits-einai-yperoho-na-eisai-melos-enos-syllogoy-san-ton-olympiako",
-"title": "Σμαΐλοβιτς: «Είναι υπέροχο να είσαι μέλος ενός συλλόγου σαν τον Ολυμπιακό»",
-"published": "2026-12-09T17:47+00:00"
-}
-],
-"id": "afe68d10f992"
-},
-{
-"title": "Τσέλιε - Ολυμπιακός: Η κατάσταση του γηπέδου, τα λιγοστά χιόνια και που θα κάτσουν οι φίλοι των Πειραιωτών",
-"url": "https://www.gazzetta.gr/football/europa-league/2593793/tselie-olympiakos-i-katastasi-toy-gipedoy-ta-ligosta-hionia-kai-poy",
-"source": "gazzetta",
-"source_name": "Gazzetta",
-"official": false,
-"published": "2026-12-09T17:35+00:00",
-"sport": "football",
-"snippet": "Δείτε τα πλάνα του Gazzetta από το γήπεδο της Τσέλιε αλλά και το πού θα καθήσουν οι φιλοι του Ολυμπιακού. ΤΣΕΛΙΕ - ΑΠΟΣΤΟΛΗ: Δημήτρης Τομαράς.",
-"also": [],
-"id": "3483f36b329d"
-},
-{
-"title": "Η συνέντευξη Τύπου πριν τον αγώνα NK Celje – Ολυμπιακός",
-"url": "https://www.olympiacos.org/2026/12/09/i-synenteyksi-typou-prin-ton-agona-olympiakos-nk-celje/",
-"source": "olympiacos-org",
-"source_name": "Olympiacos.org",
-"official": true,
-"published": "2026-12-09T17:34+00:00",
-"sport": "football",
-"snippet": "Ο προπονητής του Ολυμπιακού, Ιμανόλ Αλγουαθίλ, και ο ποδοσφαιριστής της ομάδας, Ζινεντίν Σμαΐλοβιτς, μίλησαν στη συνέντευξη Τύπου ενόψει του αγώνα με την NK…",
-"also": [],
-"id": "0f43ab9d7541"
-},
-{
-"title": "Τσέλιε - Ολυμπιακός: Τα μέτρα της αστυνομίας και το κλείσιμο δρόμων",
-"url": "https://www.gazzetta.gr/football/europa-league/2593560/tselie-olympiakos-ta-metra-tis-astynomias-kai-kleisimo-dromon",
-"source": "gazzetta",
-"source_name": "Gazzetta",
-"official": false,
-"published": "2026-12-09T17:34+00:00",
-"sport": "football",
-"snippet": "Έφιππη αστυνομία, σκύλοι και ενισχυμένα μέτρα έχουν προβλεφθεί από τη μεριά των σλοβενικών Αρχών για το Τσέλιε - Ολυμπιακός. ΤΣΕΛΙΕ - ΑΠΟΣΤΟΛΗ: Δημήτρης…",
-"also": [],
-"id": "80bdd3986cf1"
-},
-{
-"title": "Σμαΐλοβιτς: «Δυνατή ομάδα στην Ευρώπη ο Ολυμπιακός, είναι υπέροχο να είσαι μέλος ενός τέτοιου συλλόγου»",
-"url": "http://www.sport-fm.gr/article/5166477",
-"source": "sport-fm",
-"source_name": "Sport FM",
-"official": false,
-"published": "2026-12-09T17:32+00:00",
-"sport": "general",
-"snippet": "Οι δηλώσεις του Ζινεντίν Σμαΐλοβιτς στη συνέντευξη Τύπου ενόψει του αγώνα του Ολυμπιακού με την Τσέλιε στη Σλοβενία (10/12, 19:45).",
-"also": [],
-"id": "995dc6cf3121"
-},
-{
-"title": "Ολυμπιακός: Οι ατάκες του Ιμανόλ για Τσέλιε, Έσε και τριάδα στην άμυνα",
-"url": "https://sportday.gr/podosfairo/368056_olympiakos-oi-atakes-tou-imanol-gia-tselie-ese-kai-triada-stin-amyna.html",
-"source": "sportday",
-"source_name": "Sportday",
-"official": false,
-"published": "2026-12-09T17:32+00:00",
-"sport": "football",
-"snippet": "Τι ανέφερε ο Βάσκος τεχνικός του Ολυμπιακού στη συνέντευξη Τύπου για το σημαντικό εκτός έδρας ματς της Πέμπτης.",
-"also": [],
-"id": "3f880d367863"
 }
 ]
 }
