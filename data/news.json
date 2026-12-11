@@ -1,7 +1,19 @@
 {
-"generated_at": "2026-12-11T12:33:31+00:00",
+"generated_at": "2026-12-11T12:48:38+00:00",
 "count": 400,
 "items": [
+{
+"title": "Ολυμπιακός: Αγωνία για Ρέτσο και Ζότα Σίλβα ενόψει Ατρομήτου",
+"url": "https://www.sdna.gr/podosfairo/1495600_olympiakos-agonia-gia-retso-kai-zota-silba-enopsei-atromitoy",
+"source": "sdna",
+"source_name": "SDNA",
+"official": false,
+"published": "2026-12-11T12:32+00:00",
+"sport": "football",
+"snippet": "Με προβλήματα επιστρέφει ο Ολυμπιακός από τη Σλοβενία, με τον Παναγιώτη Ρέτσο και τον Ζότα Σίλβα να είναι αμφίβολοι για τον αγώνα της Κυριακής...",
+"also": [],
+"id": "6c54822c33fe"
+},
 {
 "title": "Ατρόμητος – Ολυμπιακός: Ο Φορτούνης έχει ήδη έναν καλό οδηγό για τα κόρνερ",
 "url": "https://sportime.gr/olympiacos/atromitos-olimpiakos-o-fortounis-echi-idi-enan-kalo-odigo-gia-ta-korner?utm_source=rss&utm_medium=feed&utm_campaign=feed_all",
@@ -246,7 +258,7 @@
 "official": false,
 "published": "2026-12-11T09:40+00:00",
 "sport": "football",
-"snippet": "Η τρομερή ιστορία Σαβλιόλα - Μέσι που δεν γνωρίζουν αρκετοί και είχε γίνει viral.",
+"snippet": "Η τρομερή ιστορία Σαβιόλα - Μέσι που δεν γνωρίζουν αρκετοί και είχε γίνει viral.",
 "also": [],
 "id": "9fed1934586f"
 },
@@ -5114,18 +5126,6 @@
 "snippet": "Οι ώρες των συνεντεύξεων Τύπου και των προπονήσεων NK Celje - Ολυμπιακού.",
 "also": [],
 "id": "5ea7acb84beb"
-},
-{
-"title": "Ολυμπιακός: Η μεγάλη ευκαιρία των Αγγελόπουλων να φέρουν τον Παναθηναϊκό στο νέο ΣΕΦ",
-"url": "https://sportime.gr/olimpiakos/olimpiakos-i-megali-efkeria-ton-angelopoulon-na-feroun-ton-panathinaiko-sto-neo-sef?utm_source=rss&utm_medium=feed&utm_campaign=feed_all",
-"source": "sportime",
-"source_name": "Sportime",
-"official": false,
-"published": "2026-12-08T10:37+00:00",
-"sport": "basket",
-"snippet": "Το ντέρμπι του Ολυμπιακού με τον Παναθηναϊκό τον Μάρτιο αποκτά ξεχωριστή σημασία για τους Αγγελόπουλους και την επιστροφή στο ανακαινισμένο ΣΕΦ.",
-"also": [],
-"id": "f053be56a81f"
 }
 ]
 }
