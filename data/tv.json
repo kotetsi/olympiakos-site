@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-11T13:49:19+00:00",
+ "generated_at": "2026-12-11T19:52:40+00:00",
  "count": 6,
  "items": [
   {
@@ -60,11 +60,11 @@
     "COSMOTE SPORT 6"
    ],
    "sport": "volley",
-   "info": "CEV Challenge Cup 2027. Φάση των 16, 1η Αγωνιστική Γυναικών."
+   "info": "CEV Challenge Cup 2027. Φάση των 16, 1η Αγωνιστική Γυναικών. Περιγραφή: Γιώργος Μπιτσικώκος."
   }
  ],
  "checked": {
-  "programs": 3301,
+  "programs": 3306,
   "errors": []
  }
 }

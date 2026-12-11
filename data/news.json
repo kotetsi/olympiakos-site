@@ -1,7 +1,31 @@
 {
-"generated_at": "2026-12-11T19:37:24+00:00",
+"generated_at": "2026-12-11T19:52:33+00:00",
 "count": 400,
 "items": [
+{
+"title": "Παναθηναϊκός - Ολυμπιακός: Στο T-Center και ο Ντρου Νίκολας",
+"url": "https://www.gazzetta.gr/basketball/euroleague/2594403/panathinaikos-olympiakos-sto-t-center-kai-o-ntroy-nikolas",
+"source": "gazzetta",
+"source_name": "Gazzetta",
+"official": false,
+"published": "2026-12-11T19:40+00:00",
+"sport": "basket",
+"snippet": "Ο Ντρου Νίκολας βρίσκεται στην Αθήνα και πρακολουθεί το μεγάλο ντέρμπι του Παναθηναϊκού με τον Ολυμπιακό.",
+"also": [],
+"id": "b69146a70034"
+},
+{
+"title": "Ολυμπιακός: Ο Κόρι Τζόσεφ 17ος σε αγωνιστική επιρροή στη EuroLeague",
+"url": "https://sportime.gr/basket/olimpiakos-o-kori-tzosef-17os-se-agonistiki-epirroi-sti-euroleague?utm_source=rss&utm_medium=feed&utm_campaign=feed_all",
+"source": "sportime",
+"source_name": "Sportime",
+"official": false,
+"published": "2026-12-11T19:40+00:00",
+"sport": "basket",
+"snippet": "Ο Κόρι Τζόσεφ κατατάσσεται 17ος μεταξύ 194 παικτών της EuroLeague σε αγωνιστική επιρροή. Τα προηγμένα στατιστικά του Καναδού γκαρντ του Ολυμπιακού.",
+"also": [],
+"id": "86c344384808"
+},
 {
 "title": "Ιφί: Παρακολουθεί το ντέρμπι Παναθηναϊκός - Ολυμπιακός",
 "url": "https://www.gazzetta.gr/basketball/euroleague/2594400/ifi-parakoloythei-ntermpi-panathinaikos-olympiakos",
@@ -11,7 +35,15 @@
 "published": "2026-12-11T19:34+00:00",
 "sport": "basket",
 "snippet": "Ο Ναντίρ Ιφί παρακολουθεί το ντέρμπι «αιωνίων» μεταξύ του Παναθηναϊκού κόντρα στον Ολυμπιακό.",
-"also": [],
+"also": [
+{
+"source": "novasports",
+"source_name": "Novasports",
+"url": "https://www.novasports.gr/sport/mpasket/event/euroleague/article/15283459/ifi-parakolouthei-to-panathinaikos-olympiakos-kai-sxoliazei/",
+"title": "Ιφί: Παρακολουθεί το Παναθηναϊκός – Ολυμπιακός και… σχολιάζει!",
+"published": "2026-12-11T19:41+00:00"
+}
+],
 "id": "e5042d35a21e"
 },
 {
@@ -25,6 +57,18 @@
 "snippet": "Ο Τάισον Γουόρντ κάρφωσε εντυπωσιακά, προσφέροντας θέαμα στα πρώτα λεπτά του ντέρμπι, μεταξύ του Παναθηναϊκού κόντρα στον Ολυμπιακό.",
 "also": [],
 "id": "e35ae19a5010"
+},
+{
+"title": "Σταματέλος: «Τα δεδομένα με Ρέτσο και Ζότα Σίλβα - Τα μεταγραφικά 'θέλω' του Ολυμπιακού ενόψει Γενάρη»",
+"url": "http://www.sport-fm.gr/article/5166918",
+"source": "sport-fm",
+"source_name": "Sport FM",
+"official": false,
+"published": "2026-12-11T19:29+00:00",
+"sport": "football",
+"snippet": "Τα τελευταία νέα του Ολυμπιακού μετέφερε στον αέρα του bwinΣΠΟΡ FM 94,6 ο Νίκος Σταματέλος.",
+"also": [],
+"id": "efcbb4410dba"
 },
 {
 "title": "«Extra Time» LIVE μετά το Παναθηναϊκός – Ολυμπιακός",
@@ -5075,42 +5119,6 @@
 "snippet": "Όλα οσα θα κρίνουν τον νικητή ανάμεσα σε Ολυμπιακό και Παναθηναϊκό στην ανάλυση του PullUp! The post Ολυμπιακός & Παναθηναϊκός: Τα 6 “κλειδιά” που θα κρίνουν…",
 "also": [],
 "id": "92a02afe7b42"
-},
-{
-"title": "Ολυμπιακός: Ο Στουρνάρας την Κυριακή έπαιζε με τη Ζάκυνθο και τώρα πάει στο Europa League",
-"url": "https://sportime.gr/olimpiakos/olimpiakos-o-stournaras-tin-kiriaki-epeze-me-ti-zakintho-ke-tora-pai-sto-europa-league?utm_source=rss&utm_medium=feed&utm_campaign=feed_all",
-"source": "sportime",
-"source_name": "Sportime",
-"official": false,
-"published": "2026-12-09T11:03+00:00",
-"sport": "football",
-"snippet": "Ο Δημήτρης Στουρνάρας αγωνίστηκε την Κυριακή απέναντι στη Ζάκυνθο και σήμερα βρίσκεται στην αποστολή του Ολυμπιακού για το Europa League στη Σλοβενία.",
-"also": [],
-"id": "19fd91e89376"
-},
-{
-"title": "Europa League: Η αποστολή του Ολυμπιακού για την Τσέλιε",
-"url": "https://www.metrosport.gr/europa-league-i-apostoli-toy-olympiakoy-gia-tin-tselie-1336424",
-"source": "metrosport",
-"source_name": "Metrosport",
-"official": false,
-"published": "2026-12-09T11:00+00:00",
-"sport": "football",
-"snippet": "Ο Ολυμπιακός έκανε γνωστή την αποστολή του για την εκτός έδρας αναμέτρηση με την Τσέλιε (10/12, 19:45) στο πλαίσιο της 6ης αγωνιστικής της League ...",
-"also": [],
-"id": "515781e7031c"
-},
-{
-"title": "Ολυμπιακός: Το εντυπωσιακό σερί στην Ευρώπη",
-"url": "https://sportday.gr/podosfairo/368022_olympiakos-to-entyposiako-seri-stin-evropi.html",
-"source": "sportday",
-"source_name": "Sportday",
-"official": false,
-"published": "2026-12-09T10:52+00:00",
-"sport": "football",
-"snippet": "Ο Ολυμπιακός έχει δημιουργήσει κάτι το εξαιρετικό ενόψει και της εκτός έδρας αναμέτρησης με την Τσέλιε",
-"also": [],
-"id": "0c29074c8493"
 }
 ]
 }
