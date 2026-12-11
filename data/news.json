@@ -1,7 +1,19 @@
 {
-"generated_at": "2026-12-11T12:18:23+00:00",
+"generated_at": "2026-12-11T12:33:31+00:00",
 "count": 400,
 "items": [
+{
+"title": "Ατρόμητος – Ολυμπιακός: Ο Φορτούνης έχει ήδη έναν καλό οδηγό για τα κόρνερ",
+"url": "https://sportime.gr/olympiacos/atromitos-olimpiakos-o-fortounis-echi-idi-enan-kalo-odigo-gia-ta-korner?utm_source=rss&utm_medium=feed&utm_campaign=feed_all",
+"source": "sportime",
+"source_name": "Sportime",
+"official": false,
+"published": "2026-12-11T12:26+00:00",
+"sport": "general",
+"snippet": "Ο Ατρόμητος πλήρωσε δύο πανομοιότυπες εκτελέσεις κόρνερ στο Αγρίνιο και ο Κώστας Φορτούνης έχει την ευκαιρία να αξιοποιήσει τη συγκεκριμένη αδυναμία.",
+"also": [],
+"id": "c37912d4b1b3"
+},
 {
 "title": "Οι διαιτητές του Ολυμπιακός-ΠΑΟΚ και των ματς της 10ης στροφής",
 "url": "https://www.sdna.gr/mpasket/1495596_oi-diaitites-toy-olympiakos-paok-kai-ton-mats-tis-10is-strofis",
@@ -608,7 +620,7 @@
 "id": "4e7c9c702395"
 },
 {
-"title": "Παναθηναϊκός – Ολυμπιακός: Το πρώτο “αιώνιο” ντέρμπι της χρονιάς στο ΟΑΚΑ",
+"title": "Παναθηναϊκός – Ολυμπιακός: Το πρώτο “αιώνιο” ντέρμπι της σεζόν στο ΟΑΚΑ",
 "url": "https://www.eurohoops.net/el/euroleague-el-2/2047750/panathinaikos-olimpiakos-to-proto-eonio-ntermpi-tis-chronias-sto-oaka/",
 "source": "eurohoops",
 "source_name": "Eurohoops",
@@ -5114,26 +5126,6 @@
 "snippet": "Το ντέρμπι του Ολυμπιακού με τον Παναθηναϊκό τον Μάρτιο αποκτά ξεχωριστή σημασία για τους Αγγελόπουλους και την επιστροφή στο ανακαινισμένο ΣΕΦ.",
 "also": [],
 "id": "f053be56a81f"
-},
-{
-"title": "Ολυμπιακός: Ισπανική σφυρίχτρα στον αγώνα με την Τσέλιε",
-"url": "https://www.gazzetta.gr/football/europa-league/2593358/olympiakos-ispaniki-sfyrihtra-ston-agona-me-tin-tselie",
-"source": "gazzetta",
-"source_name": "Gazzetta",
-"official": false,
-"published": "2026-12-08T10:35+00:00",
-"sport": "football",
-"snippet": "Η UEFA έκανε γνωστούς τους διαιτητές για την 6η αγωνιστική της League Phase του Europa League και ο Ολυμπιακός θα έχει Ισπανό ρέφερι.",
-"also": [
-{
-"source": "ertsports",
-"source_name": "ERT Sports",
-"url": "https://www.ertsports.gr/podosfairo/europa-league/olympiakos-ispaniki-sfyrixtra-stin-anametrisi-me-tin-tselie/",
-"title": "Ολυμπιακός: Ισπανική σφυρίχτρα στην αναμέτρηση με την Τσέλιε",
-"published": "2026-12-08T10:40+00:00"
-}
-],
-"id": "1c1cf8dd1b0c"
 }
 ]
 }
