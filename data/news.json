@@ -1,7 +1,19 @@
 {
-"generated_at": "2026-12-11T13:34:06+00:00",
+"generated_at": "2026-12-11T13:49:14+00:00",
 "count": 400,
 "items": [
+{
+"title": "Διαπιστεύσεις ΜΜΕ για τον αγώνα με τον Παναιτωλικό",
+"url": "https://www.olympiacos.org/2026/12/11/diapisteyseis-mme-gia-ton-agona-me-ton-panaitoliko-5/",
+"source": "olympiacos-org",
+"source_name": "Olympiacos.org",
+"official": true,
+"published": "2026-12-11T13:37+00:00",
+"sport": "general",
+"snippet": "Ενημέρωση της ΠΑΕ Ολυμπιακός ενόψει της αναμέτρησης απέναντι στον Παναιτωλικό.",
+"also": [],
+"id": "5d7514dbb14c"
+},
 {
 "title": "Διαπιστεύσεις ΜΜΕ για τον αγώνα του Ολυμπιακού Κ23 με τον Πύργο",
 "url": "https://www.olympiacos.org/2026/12/11/diapisteyseis-mme-gia-ton-agona-tou-olympiakou-k23-me-ton-pyrgo/",
@@ -5122,18 +5134,6 @@
 "snippet": "Η adidas παρουσιάζει επαναφέρει ένα από τα πιο εμβληματικά μοντέλα της για μια νέα γενιά ποδοσφαιριστών.",
 "also": [],
 "id": "36ffd618e4e6"
-},
-{
-"title": "Ολυμπιακός: Ο Ντε Μπούργος θα σφυρίξει στη Σλοβενία",
-"url": "https://www.novasports.gr/sport/podosfairo/event/uefa-europa-league/article/15276436/olympiakos-o-nte-mpourgos-tha-sfyriksei-sti-slovenia/",
-"source": "novasports",
-"source_name": "Novasports",
-"official": false,
-"published": "2026-12-08T11:08+00:00",
-"sport": "football",
-"snippet": "Ο Ισπανός διαιτητής είχε σφυρίξει πέρυσι τον αγώνα του Παναθηναϊκού με τη Γιουνγκ Μπόις. Επίσης, σφύριξε τον αγώνα του ΠΑΟΚ με τη Λιόν. Βοηθοί του στον αγώνα…",
-"also": [],
-"id": "dc796ae3448c"
 }
 ]
 }
