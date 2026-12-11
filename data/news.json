@@ -1,7 +1,19 @@
 {
-"generated_at": "2026-12-11T12:03:16+00:00",
+"generated_at": "2026-12-11T12:18:23+00:00",
 "count": 400,
 "items": [
+{
+"title": "Οι διαιτητές του Ολυμπιακός-ΠΑΟΚ και των ματς της 10ης στροφής",
+"url": "https://www.sdna.gr/mpasket/1495596_oi-diaitites-toy-olympiakos-paok-kai-ton-mats-tis-10is-strofis",
+"source": "sdna",
+"source_name": "SDNA",
+"official": false,
+"published": "2026-12-11T12:08+00:00",
+"sport": "basket",
+"snippet": "Οι διαιτητές των αγώνων της 10ης αγωνιστικής της Stoiximan GBL έγιναν γνωστοί με το ενδιαφέρον να εστιάζεται στο Ολυμπιακός-ΠΑΟΚ.",
+"also": [],
+"id": "087aba6a9a09"
+},
 {
 "title": "Παναθηναϊκός - Ολυμπιακός: Το ντέρμπι των μπάτζετ!",
 "url": "https://www.gazzetta.gr/basketball/euroleague/2593990/panathinaikos-olympiakos-ntermpi-ton-mpatzet",
@@ -5122,18 +5134,6 @@
 }
 ],
 "id": "1c1cf8dd1b0c"
-},
-{
-"title": "Ολυμπιακός: Καταλήγει στην ενδεκάδα ο Αλγουαθίλ",
-"url": "https://www.novasports.gr/sport/podosfairo/event/super-league-1/article/15276401/olympiakos-kataligei-stin-endekada-o-algouathil-4/",
-"source": "novasports",
-"source_name": "Novasports",
-"official": false,
-"published": "2026-12-08T10:28+00:00",
-"sport": "football",
-"snippet": "Ο Βάσκος τεχνικός έχει στη διάθεσή του τον Σαντιέγκο Έσε, ο οποίος επέστρεψε σε κανονικό ρυθμό προπονήσεων. Ο έμπειρος προπονητής φέρεται να σκέφτεται σοβαρά…",
-"also": [],
-"id": "8257dac999af"
 }
 ]
 }
