@@ -1,7 +1,31 @@
 {
-"generated_at": "2026-12-11T14:34:39+00:00",
+"generated_at": "2026-12-11T14:49:47+00:00",
 "count": 400,
 "items": [
+{
+"title": "Ολυμπιακός: Πώς θα καλύψει ο Γιώργος Μπαρτζώκας την απουσία του Βεζένκοβ",
+"url": "https://www.gazzetta.gr/basketball/euroleague/2594294/olympiakos-pos-tha-kalypsei-o-giorgos-mpartzokas-tin-apoysia-toy",
+"source": "gazzetta",
+"source_name": "Gazzetta",
+"official": false,
+"published": "2026-12-11T14:40+00:00",
+"sport": "basket",
+"snippet": "Ο Γιώργος Μπαρτζώκας θα χρειαστεί να βρει τις απαραίτητες λύσεις, προκειμένου να καλύψει την απουσία του Σάσα Βεζένκοβ στο ντέρμπι με τον Παναθηναϊκό.",
+"also": [],
+"id": "a3888d4c83e5"
+},
+{
+"title": "Δημάτος: Το εύρος των πιθανών θέσεων για Ολυμπιακό, ΟΦΗ και Παναθηναϊκό στην Ευρώπη",
+"url": "https://www.metrosport.gr/dimatos-to-eyros-ton-pithanon-theseon-gia-olympiako-ofi-kai-panathinaiko-stin-eyropi-1336672",
+"source": "metrosport",
+"source_name": "Metrosport",
+"official": false,
+"published": "2026-12-11T14:35+00:00",
+"sport": "general",
+"snippet": "Τα διαφορετικά σενάρια που μπορούν να διαμορφωθούν για τις ελληνικές ομάδες στις ευρωπαϊκές διοργανώσεις, ενόψει της ολοκλήρωσης της League Phase, ...",
+"also": [],
+"id": "8452904e1768"
+},
 {
 "title": "Νέο πρόβλημα στον Ολυμπιακό: Νοκ άουτ ο Βεζένκοφ για Παναθηναϊκό-Τι ισχύει ενόψει ΠΑΟΚ",
 "url": "https://www.metrosport.gr/neo-provlima-ston-olympiako-nok-aoyt-o-vezenkof-gia-panathinaiko-ti-ischyei-enopsei-paok-1336698",
@@ -5110,30 +5134,6 @@
 "snippet": "Ο Ολυμπιακός δημοσίευσε στα Μέσα Κοινωνικής Δικτύωσης την παρακάμερα της προβολής του ντοκιμαντέρ \"13 Years Later\", με τους Γιώργο Μπαρτζώκα και τον Κώστα…",
 "also": [],
 "id": "295485d5cf26"
-},
-{
-"title": "Ολυμπιακός: Η παρκάμερα από το ντοκιμαντέρ της EuroLeague",
-"url": "https://www.gazzetta.gr/basketball/euroleague/2593414/olympiakos-i-parkamera-apo-ntokimanter-tis-euroleague",
-"source": "gazzetta",
-"source_name": "Gazzetta",
-"official": false,
-"published": "2026-12-08T14:26+00:00",
-"sport": "basket",
-"snippet": "Η ΚΑΕ Ολυμπιακός δημοσίευσε την παράκαμερα από την προβολή του ντοκιμαντέρ «13 years later» που έφτιαξε η EuroLeague.",
-"also": [],
-"id": "f1efe7204ed3"
-},
-{
-"title": "Νίκη με… buzzer beater για την ΑΕΚ πριν το ντέρμπι Κυπέλλου με τον Ολυμπιακό",
-"url": "https://www.ertsports.gr/omades/aek/niki-me-buzzer-beater-gia-tin-aek-prin-to-ntermpi-kypellou-me-ton-olympiako/",
-"source": "ertsports",
-"source_name": "ERT Sports",
-"official": false,
-"published": "2026-12-08T14:24+00:00",
-"sport": "handball",
-"snippet": "Η ΑΕΚ «καρδιοχτύπησε», αλλά ολοκλήρωσε νικηφόρα τις υποχρεώσεις της στην Α1 χάντμπολ των Ανδρών για το 2026, καθώς επιβλήθηκε 35-34 της Δράμας 1986 στην…",
-"also": [],
-"id": "2ea048a8cb54"
 }
 ]
 }
