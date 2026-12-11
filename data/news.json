@@ -1,7 +1,19 @@
 {
-"generated_at": "2026-12-11T13:18:56+00:00",
+"generated_at": "2026-12-11T13:34:06+00:00",
 "count": 400,
 "items": [
+{
+"title": "Διαπιστεύσεις ΜΜΕ για τον αγώνα του Ολυμπιακού Κ23 με τον Πύργο",
+"url": "https://www.olympiacos.org/2026/12/11/diapisteyseis-mme-gia-ton-agona-tou-olympiakou-k23-me-ton-pyrgo/",
+"source": "olympiacos-org",
+"source_name": "Olympiacos.org",
+"official": true,
+"published": "2026-12-11T13:33+00:00",
+"sport": "general",
+"snippet": "Ενημέρωση της Διεύθυνσης Επικοινωνίας της ΠΑΕ Ολυμπιακός για την αναμέτρηση με τον Πύργο.",
+"also": [],
+"id": "34a102634953"
+},
 {
 "title": "Ολυμπιακός: Αναμονή για τους Ρέτσο και Ζότα",
 "url": "https://www.novasports.gr/sport/podosfairo/event/super-league-1/article/15282162/olympiakos-anamoni-gia-tous-retso-kai-zota/",
@@ -23,7 +35,15 @@
 "published": "2026-12-11T12:32+00:00",
 "sport": "football",
 "snippet": "Με προβλήματα επιστρέφει ο Ολυμπιακός από τη Σλοβενία, με τον Παναγιώτη Ρέτσο και τον Ζότα Σίλβα να είναι αμφίβολοι για τον αγώνα της Κυριακής...",
-"also": [],
+"also": [
+{
+"source": "sportday",
+"source_name": "Sportday",
+"url": "https://sportday.gr/podosfairo/368246_olympiakos-ti-ischyei-me-retso-zota-silva-enopsei-atromitou.html",
+"title": "Ολυμπιακός: Τι ισχύει με Ρέτσο, Ζότα Σίλβα ενόψει Ατρόμητου",
+"published": "2026-12-11T13:33+00:00"
+}
+],
 "id": "6c54822c33fe"
 },
 {
@@ -5114,18 +5134,6 @@
 "snippet": "Ο Ισπανός διαιτητής είχε σφυρίξει πέρυσι τον αγώνα του Παναθηναϊκού με τη Γιουνγκ Μπόις. Επίσης, σφύριξε τον αγώνα του ΠΑΟΚ με τη Λιόν. Βοηθοί του στον αγώνα…",
 "also": [],
 "id": "dc796ae3448c"
-},
-{
-"title": "Ο Ισπανός, Ντε Μπούργος, στο ματς του Ολυμπιακού με την Τσέλιε",
-"url": "http://www.sport-fm.gr/article/5166201",
-"source": "sport-fm",
-"source_name": "Sport FM",
-"official": false,
-"published": "2026-12-08T10:44+00:00",
-"sport": "football",
-"snippet": "Ο Ρικάρντο Ντε Μπούργος θα είναι εκείνος που θα διευθύνει την αναμέτρηση του Ολυμπιακού με την Τσέλιε στη Σλοβενία για την 6η αγωνιστική της League Phase του…",
-"also": [],
-"id": "bb3e22f6f89e"
 }
 ]
 }
