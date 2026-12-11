@@ -1,7 +1,31 @@
 {
-"generated_at": "2026-12-11T16:05:34+00:00",
+"generated_at": "2026-12-11T16:20:38+00:00",
 "count": 400,
 "items": [
+{
+"title": "Ολυμπιακός δίχως Βεζένκοφ – Τι κάνει απέναντι στον Παναθηναϊκό!",
+"url": "https://www.novasports.gr/sport/mpasket/event/euroleague/article/15282797/olympiakos-dixos-vezenkof-ti-kanei-apenanti-ston-panathinaiko/",
+"source": "novasports",
+"source_name": "Novasports",
+"official": false,
+"published": "2026-12-11T16:13+00:00",
+"sport": "basket",
+"snippet": "Με μία σημαντική απουσία θα παραταχθεί ο Ολυμπιακός στο ντέρμπι με τον Παναθηναϊκό στο «T-Center», καθώς ο Σάσα Βεζένκοφ δεν θα βρίσκεται στη διάθεση του…",
+"also": [],
+"id": "c90561de5663"
+},
+{
+"title": "Τα εισιτήρια του αγώνα Ολυμπιακός – ΑΕΚ",
+"url": "https://www.olympiacos.org/2026/12/11/ta-eisitiria-tou-agona-olympiakos-aek-8/",
+"source": "olympiacos-org",
+"source_name": "Olympiacos.org",
+"official": true,
+"published": "2026-12-11T16:07+00:00",
+"sport": "general",
+"snippet": "Ενημέρωση της ΠΑΕ Ολυμπιακός για τα εισιτήρια του εντός έδρας αγώνα με την ΑΕΚ.",
+"also": [],
+"id": "c35dd0b3e931"
+},
 {
 "title": "Ολυμπιακός: Οπαδός του δέχτηκε επίθεση από αγνώστους…",
 "url": "https://www.novasports.gr/sport/podosfairo/event/super-league-1/article/15282800/olympiakos-opados-tou-dextike-epithesi-apo-agnostous/",
@@ -5079,30 +5103,6 @@
 "snippet": "Ο Κώστας Σλούκας έχει αρκετές παρουσίες στο ντοκιμαντέρ του Ολυμπιακού για τη Euroleague, με μία συγκεκριμένη σκηνή να προκαλεί ιδιαίτερη εντύπωση.",
 "also": [],
 "id": "ddbe85816b39"
-},
-{
-"title": "Νικολακόπουλος στους Galacticos by Elabet: «Αυτή είναι η πρόταση του Ολυμπιακού για Αντρέ - Ποια ομάδα είναι το μεγάλο εμπόδιο για τη μεταγραφή»",
-"url": "https://www.gazzetta.gr/football/superleague/2593460/nikolakopoylos-stoys-galacticos-elabet-ayti-einai-i-protasi-toy",
-"source": "gazzetta",
-"source_name": "Gazzetta",
-"official": false,
-"published": "2026-12-08T16:59+00:00",
-"sport": "football",
-"snippet": "Ο ρεπόρτερ Ολυμπιακού, Κώστας Νικολακόπουλος, αποκάλυψε στους Galacticos by Elabet τις πραγματικές παραμέτρους της περίπτωσης του Αντρέ Λουίζ.",
-"also": [],
-"id": "f990b9ca4f0e"
-},
-{
-"title": "Ολυμπιακός: Η τριάδα και ο Φρόιλερ",
-"url": "https://sportday.gr/podosfairo/367924_olympiakos-i-triada-kai-o-froiler.html",
-"source": "sportday",
-"source_name": "Sportday",
-"official": false,
-"published": "2026-12-08T16:55+00:00",
-"sport": "football",
-"snippet": "Ο Ολυμπιακός είναι μέσα σε όλους τους στόχους του σε Ελλάδα και Ευρώπη και υπάρχουν συγκεκριμένοι παίκτες που έχουν ξεχωρίσει.",
-"also": [],
-"id": "19e7284eb38e"
 }
 ]
 }
