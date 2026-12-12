@@ -1,7 +1,19 @@
 {
-"generated_at": "2026-12-12T08:14:29+00:00",
+"generated_at": "2026-12-12T08:29:43+00:00",
 "count": 400,
 "items": [
+{
+"title": "Ολυμπιακός: Αποθέωση για τον Τάιλερ Ντόρσεϊ από τους οπαδούς του Παναθηναϊκού",
+"url": "https://sportime.gr/podosfairo/olimpiakos-apotheosi-gia-ton-tailer-ntorsei-apo-tous-opadous-tou-panathinaikou?utm_source=rss&utm_medium=feed&utm_campaign=feed_all",
+"source": "sportime",
+"source_name": "Sportime",
+"official": false,
+"published": "2026-12-12T08:11+00:00",
+"sport": "football",
+"snippet": "Οι οπαδοί του Παναθηναϊκού χειροκρότησαν τον Τάιλερ Ντόρσεϊ στο ΟΑΚΑ, με την ιδιαίτερη υποδοχή να αποκτά άλλη διάσταση λόγω των εξελίξεων στον Ολυμπιακό.",
+"also": [],
+"id": "f2c2f45f4302"
+},
 {
 "title": "Volley League: Ντέρμπι ΠΑΟΚ – Παναθηναϊκός και δοκιμασία για τον Ολυμπιακό στην Κρήτη",
 "url": "https://sportday.gr/sports/volei/368339_volley-league-ntermpi-paok-panathinaikos-kai-dokimasia-gia-ton-olympiako-stin-kriti.html",
@@ -5083,18 +5095,6 @@
 "snippet": "Ο Ολυμπιακός αναζητά μπακ στο εξωτερικό ενώ υπάρχουν οι Βήχος, Μουντές και Καλουτσικίδης στην Ελλάδα και ο δικός του Νίκος Αθανασίου που ακόμη περιμένει.",
 "also": [],
 "id": "d35600051eb0"
-},
-{
-"title": "Ολυμπιακός: Το σερί επί του Παναθηναϊκού και η θέση του στην ιστορία της EuroLeague!",
-"url": "https://www.novasports.gr/sport/mpasket/event/diethneis-eurocup-mpasket/article/15279034/olympiakos-to-seri-epi-tou-panathinaikou-kai-i-thesi-tou-stin-istoria-tis-euroleague/",
-"source": "novasports",
-"source_name": "Novasports",
-"official": false,
-"published": "2026-12-09T20:10+00:00",
-"sport": "basket",
-"snippet": "Ο Ολυμπιακός έχει επικρατήσει στα 11 τελευταία ντέρμπι με τον Παναθηναϊκό στη EuroLeague, καταγράφοντας το μεγαλύτερο ενεργό σερί νικών μεταξύ δύο ομάδων και…",
-"also": [],
-"id": "0a46b344e0c9"
 }
 ]
 }
