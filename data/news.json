@@ -1,7 +1,19 @@
 {
-"generated_at": "2026-12-12T20:20:48+00:00",
+"generated_at": "2026-12-12T20:35:55+00:00",
 "count": 400,
 "items": [
+{
+"title": "Ολυμπιακός: Ανατροπή με Γκουστάβο Πουέρτα και Νότιγχαμ Φόρεστ",
+"url": "https://sportime.gr/podosfairo/olimpiakos-anatropi-me-gkoustavo-pouerta-ke-notigcham-forest?utm_source=rss&utm_medium=feed&utm_campaign=feed_all",
+"source": "sportime",
+"source_name": "Sportime",
+"official": false,
+"published": "2026-12-12T20:25+00:00",
+"sport": "football",
+"snippet": "Ο Ολυμπιακός απέκτησε τον Γκουστάβο Πουέρτα με 16 εκατ. ευρώ. Πιθανή μεταγραφή στη Νότιγχαμ το καλοκαίρι θα απαιτούσε μεγαλύτερο ποσό.",
+"also": [],
+"id": "caf95e7be46a"
+},
 {
 "title": "Τσανάκας: «Με αλλαγές σε όλες τις γραμμές ο Ολυμπιακός στο πιο κομβικό ματς από τα τρία μέχρι το τέλος της χρονιάς»",
 "url": "http://www.sport-fm.gr/article/5167147",
@@ -5036,18 +5048,6 @@
 "snippet": "Ο Αλέξης Βιρβίλης παρουσιάζει στο blog του στο gazzetta.gr άγνωστες ιστορίες από το «Stadion Z’ Dezele» που θα ανοίξει απόψε τις πύλες του για να υποδεχθεί…",
 "also": [],
 "id": "35336a533eb9"
-},
-{
-"title": "Με τα ερυθρόλευκα κόντρα στην Τσέλιε για το σημαντικό διπλό ο Ολυμπιακός",
-"url": "http://www.sport-fm.gr/article/5166652",
-"source": "sport-fm",
-"source_name": "Sport FM",
-"official": false,
-"published": "2026-12-10T13:11+00:00",
-"sport": "football",
-"snippet": "Με την παραδοσιακή ερυθρόλευκη ριγωτή του εμφάνιση θα αγωνιστεί απόψε ο Ολυμπιακός κόντρα στην Τσέλιε στη Σλοβενία για το Europa League.",
-"also": [],
-"id": "f9da5668a20e"
 }
 ]
 }
