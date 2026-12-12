@@ -1,7 +1,43 @@
 {
-"generated_at": "2026-12-12T12:31:52+00:00",
+"generated_at": "2026-12-12T12:46:59+00:00",
 "count": 400,
 "items": [
+{
+"title": "Ολυμπιακός: Πώς από το 9-0-0 είναι στο 3-3-1",
+"url": "https://www.gazzetta.gr/football/superleague/2594516/olympiakos-pos-apo-9-0-0-einai-sto-3-3-1",
+"source": "gazzetta",
+"source_name": "Gazzetta",
+"official": false,
+"published": "2026-12-12T12:45+00:00",
+"sport": "football",
+"snippet": "Ο Κώστας Νικολακόπουλος εξηγεί στο blog του στο Gazzetta πώς έπεσε ο Ολυμπιακός στα αποτελέσματα του.",
+"also": [],
+"id": "9b9306c1bd54"
+},
+{
+"title": "Ολυμπιακός: Η παρακάμερα του ντέρμπι με τον Παναθηναϊκό και όσα δεν είδατε",
+"url": "https://sportday.gr/video/368357_olympiakos-i-parakamera-tou-ntermpi-me-ton-panathinaiko-kai-osa-den-eidate-2.html",
+"source": "sportday",
+"source_name": "Sportday",
+"official": false,
+"published": "2026-12-12T12:45+00:00",
+"sport": "basket",
+"snippet": "",
+"also": [],
+"id": "ba2b160bf282"
+},
+{
+"title": "Ολυμπιακός: Τα τρίποντα στο ΟΑΚΑ (video)",
+"url": "https://www.novasports.gr/sport/mpasket/event/euroleague/article/15284689/olympiakos-ta-triponta-sto-oaka-video/",
+"source": "novasports",
+"source_name": "Novasports",
+"official": false,
+"published": "2026-12-12T12:39+00:00",
+"sport": "basket",
+"snippet": "Οι «ερυθρόλευκοι» ηττήθηκαν 83-76 στην αναμέτρηση των δυο ομάδων για τη 16η αγωνιστική της κανονικής περιόδου της Euroleague. Το σχετικό βίντεο:",
+"also": [],
+"id": "2da071fd19aa"
+},
 {
 "title": "Η παρακάμερα του Ολυμπιακού από το «αιώνιο» ντέρμπι (vid)",
 "url": "https://www.sdna.gr/mpasket/1495953_i-parakamera-toy-olympiakoy-apo-aionio-ntermpi-vid",
@@ -99,7 +135,7 @@
 "id": "55f4ed4a0d6e"
 },
 {
-"title": "Χέιζ-Ντέιβις: Η ανάρτηση με τα “red flags” και η αναφορά στον Ολυμπιακό (Video)",
+"title": "Χέιζ-Ντέιβις: Η ανάρτηση με τα “red flags” και η αναφορά στον Ολυμπιακό (video)",
 "url": "https://www.eurohoops.net/el/euroleague-el-2/2048456/cheiz-nteivis-i-anartisi-me-ta-red-flags-ke-i-anafora-ston-olimpiako-video/",
 "source": "eurohoops",
 "source_name": "Eurohoops",
@@ -5036,65 +5072,6 @@
 "snippet": "Ο Κώστας Σλούκας έχει την ευκαιρία να ξεπεράσει τον Βασίλη Σπανούλη στην ιστορική κατάταξη των σκόρερ της EuroLeague στο ντέρμπι με τον Ολυμπιακό.",
 "also": [],
 "id": "576fbd0864f7"
-},
-{
-"title": "Παναθηναϊκός – Ολυμπιακός: Οι διαιτητές του μεγάλου ντέρμπι της EuroLeague!",
-"url": "https://www.novasports.gr/sport/mpasket/event/euroleague/article/15279927/panathinaikos-olympiakos-oi-diaitites-tou-megalou-ntermpi-tis-euroleague/",
-"source": "novasports",
-"source_name": "Novasports",
-"official": false,
-"published": "2026-12-10T08:33+00:00",
-"sport": "basket",
-"snippet": "Όλα είναι έτοιμα για το μεγάλο ευρωπαϊκό ντέρμπι ανάμεσα στον Παναθηναϊκό και τον Ολυμπιακό, το οποίο θα διεξαχθεί την Παρασκευή 11 Δεκεμβρίου (21:15…",
-"also": [
-{
-"source": "metrosport",
-"source_name": "Metrosport",
-"url": "https://www.metrosport.gr/oi-diaitites-toy-megaloy-ntermpi-panathinaikos-aktor-olympiakos-1336543",
-"title": "Παναθηναϊκός AKTOR-Ολυμπιακός: Οι διαιτητές του μεγάλου ντέρμπι",
-"published": "2026-12-10T09:45+00:00"
-}
-],
-"id": "741e27bdfa26"
-},
-{
-"title": "Παναθηναϊκός – Ολυμπιακός: Οι διαιτητές στο ΟΑΚΑ",
-"url": "https://www.eurohoops.net/el/euroleague-el-2/2047236/panathinaikos-olimpiakos-i-dietites-sto-oaka-2/",
-"source": "eurohoops",
-"source_name": "Eurohoops",
-"official": false,
-"published": "2026-12-10T08:32+00:00",
-"sport": "basket",
-"snippet": "Δύο Ισπανοί κι ένας Σλοβένος θα διαιτητεύσουν το ντέρμπι \"αιωνίων\" στο ΟΑΚΑ (11/12, 21:15/Novasports Prime) για τη 16η αγωνιστική της Ευρωλίγκας. The post…",
-"also": [],
-"id": "a281bda4d527"
-},
-{
-"title": "Παναθηναϊκός - Ολυμπιακός: Αυτοί είναι οι διαιτητές του ντέρμπι",
-"url": "https://www.gazzetta.gr/basketball/euroleague/2593906/panathinaikos-olympiakos-aytoi-einai-oi-diaitites-toy-ntermpi",
-"source": "gazzetta",
-"source_name": "Gazzetta",
-"official": false,
-"published": "2026-12-10T08:32+00:00",
-"sport": "basket",
-"snippet": "Με δύο Ισπανούς και έναν Σλοβένο η διαιτητική τριάδα για το Παναθηναϊκός - Ολυμπιακός της Euroleague.",
-"also": [
-{
-"source": "sportday",
-"source_name": "Sportday",
-"url": "https://sportday.gr/basket/368121_panathinaikos-olympiakos-aftoi-einai-oi-diaitites-tou-ntermpi-tis-euroleague.html",
-"title": "Παναθηναϊκός – Ολυμπιακός: Αυτοί είναι οι διαιτητές του ντέρμπι της EuroLeague",
-"published": "2026-12-10T08:59+00:00"
-},
-{
-"source": "ertsports",
-"source_name": "ERT Sports",
-"url": "https://www.ertsports.gr/mpasket/euroleague/euroleague-oi-diaitites-tou-ntermpi-panathinaikos-olympiakos/",
-"title": "Euroleague: Οι διαιτητές του ντέρμπι Παναθηναϊκός – Ολυμπιακός",
-"published": "2026-12-10T09:32+00:00"
-}
-],
-"id": "8d1a150c2f6e"
 }
 ]
 }
