@@ -1,7 +1,19 @@
 {
-"generated_at": "2026-12-12T21:51:34+00:00",
+"generated_at": "2026-12-12T22:06:47+00:00",
 "count": 400,
 "items": [
+{
+"title": "Ολυμπιακός: Άλεκ Πίτερς, μπας και σου έλειψε ο Πειραιάς;",
+"url": "https://sportday.gr/basket/368330_olympiakos-alek-piters-mpas-kai-sou-eleipse-o-peiraias.html",
+"source": "sportday",
+"source_name": "Sportday",
+"official": false,
+"published": "2026-12-12T22:01+00:00",
+"sport": "basket",
+"snippet": "Ο Άλεκ Πίτερς θα ήταν η λύση σε... περισσότερα από ένα προβλήματα του Ολυμπιακού.",
+"also": [],
+"id": "343d001ae93a"
+},
 {
 "title": "Θρίλερ με μεταγραφή-ρεκόρ που κυνηγάει ο Ολυμπιακός",
 "url": "https://www.sdna.gr/podosfairo/1496111_thriler-me-metagrafi-rekor-poy-kynigaei-o-olympiakos",
@@ -5036,18 +5048,6 @@
 "snippet": "Ο Τζάστιν Άντερσον δηλώθηκε στη λίστα των ξένων του ΠΑΟΚ για τη Stoiximan GBL και πλέον είναι στη διάθεση του Αντρέα Τρινκιέρι για την αναμέτρηση με τον…",
 "also": [],
 "id": "c3c8416b0f5a"
-},
-{
-"title": "Μπαφές για Ολυμπιακό και Αγγελόπουλους: “Το μεγαλύτερο καράβι του κόσμου, με τους καλύτερους καπετάνιους”",
-"url": "https://www.eurohoops.net/el/euroleague-el-2/2047413/bafes-gia-olimpiako-angelopoulous-to-megalitero-karavi-tou-kosmou-me-tous-kaliterous-kapetanious/",
-"source": "eurohoops",
-"source_name": "Eurohoops",
-"official": false,
-"published": "2026-12-10T15:04+00:00",
-"sport": "basket",
-"snippet": "Ο Sports Director του Ολυμπιακού, Χρήστος Μπαφές, μίλησε για το βάρος της ευθύνης που υπάρχει στην ομάδα του Πειραιά και για την σιγουριά που προσφέρουν οι…",
-"also": [],
-"id": "6b16cabfa240"
 }
 ]
 }
