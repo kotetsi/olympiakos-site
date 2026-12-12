@@ -479,5 +479,20 @@
   "b_team": false,
   "comp": "CEV Challenge Cup 2027",
   "round": "Φάση των 16, 1η Αγωνιστική Γυναικών"
+ },
+ "2026-12-18-olympiakos-partizan": {
+  "title": "Ολυμπιακός - Παρτίζαν",
+  "home": "Ολυμπιακός",
+  "away": "Παρτίζαν",
+  "opp": "Παρτίζαν",
+  "oly_home": true,
+  "start": "2026-12-18T18:30+00:00",
+  "channels": [
+   "Novasports 4"
+  ],
+  "sport": "basket",
+  "b_team": false,
+  "comp": "EuroLeague 2026/27",
+  "round": ""
  }
 }
