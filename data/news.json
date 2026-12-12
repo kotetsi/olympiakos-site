@@ -1,7 +1,19 @@
 {
-"generated_at": "2026-12-12T15:03:10+00:00",
+"generated_at": "2026-12-12T15:18:16+00:00",
 "count": 400,
 "items": [
+{
+"title": "Πήρε το ντέρμπι κορυφής ο Ολυμπιακός απέναντι στον Αθηναϊκό",
+"url": "https://www.ertsports.gr/mpasket/a1-gynaikon-mpasket/pire-to-ntermpi-koryfis-o-olympiakos-apenanti-ston-athinaiko/",
+"source": "ertsports",
+"source_name": "ERT Sports",
+"official": false,
+"published": "2026-12-12T15:14+00:00",
+"sport": "basket",
+"snippet": "Ο Ολυμπιακός υποδέχθηκε τον Αθηναϊκό για την 10η αγωνιστική του πρωταθλήματος. Και οι δυο ομάδες είχαν καλά διαστήματα στον αγώνα, ωστόσο οι «ερυθρόλευκες» στο…",
+"also": [],
+"id": "66578e36997a"
+},
 {
 "title": "Ολυμπιακός (Γ) - Αθηναϊκός (Γ) 70-64: Τεράστια ανατροπή οι «ερυθρόλευκες», λύγισαν το μεγάλο φαβορί",
 "url": "https://www.gazzetta.gr/basketball/a1-mpasket-gynaikon/2594592/olympiakos-g-athinaikos-g-70-64-terastia-anatropi-oi",
@@ -25,6 +37,18 @@
 "snippet": "Ο Αλέξης Βιρβίλης εξηγεί στο blog του στο gazzetta.gr το ρεσιτάλ λαθών στο γκολ του Βέρμπιτς και τον Ζότα που είναι όαση σε σχέση με άλλους συμπαίκτες του στο…",
 "also": [],
 "id": "b3f608196182"
+},
+{
+"title": "Ανάγκασε τον Αθηναϊκό στην πρώτη ήττα της σεζόν και τον έπιασε στην κορυφή ο Ολυμπιακός!",
+"url": "http://www.sport-fm.gr/article/5167089",
+"source": "sport-fm",
+"source_name": "Sport FM",
+"official": false,
+"published": "2026-12-12T14:59+00:00",
+"sport": "general",
+"snippet": "Με την Ελεάνα Χριστινάκη να πραγματοποιεί εκπληκτική εμφάνιση, ο Ολυμπιακός πήρε το ντέρμπι επί του Αθηναϊκού με σκορ 70-64 στα Καμίνια και τον έπιασε την…",
+"also": [],
+"id": "afda76c0fcfe"
 },
 {
 "title": "Ολυμπιακός - Αθηναϊκός 70-64",
@@ -5009,30 +5033,6 @@
 "snippet": "Ο Ταϊρίκ Τζόουνς τέθηκε στη διάθεση του Γιώργου Μπαρτζώκα για τον Ολυμπιακό ενόψει του ντέρμπι με τον Παναθηναϊκό στο Telekom Center Athens το βράδυ της…",
 "also": [],
 "id": "0dac9f415409"
-},
-{
-"title": "Μπαρτζώκας για Παναθηναϊκό: “Μεγαλύτερο κίνητρο να μου επιτίθενται, συσπειρώνει τον Ολυμπιακό γύρω μου”",
-"url": "https://www.eurohoops.net/el/euroleague-el-2/2047299/bartzokas-gia-panathinaiko-megalitero-kinitro-na-mou-epitithete-sispironi-ton-olimpiako-giro-mou/",
-"source": "eurohoops",
-"source_name": "Eurohoops",
-"official": false,
-"published": "2026-12-10T10:54+00:00",
-"sport": "basket",
-"snippet": "Σαφής ο προπονητής του Ολυμπιακού, Γιώργος Μπαρτζώκας, για το αυριανό 11/12, 21.15, Novasports Prime) ντέρμπι με τον Παναθηναϊκό στο ΟΑΚΑ για τη 16η αγωνιστική…",
-"also": [],
-"id": "00eaba2c35c4"
-},
-{
-"title": "Μπαρτζώκας: «Ο Παναθηναϊκός είναι από τις καλύτερες ομάδες στην άμυνα – Οι καταγγελίες μου δίνουν μεγαλύτερο κίνητρο»!",
-"url": "https://www.novasports.gr/sport/mpasket/event/euroleague/article/15280035/mpartzokas-o-panathinaikos-einai-apo-tis-kalyteres-omades-stin-amyna-oi-kataggelies-mou-dinoun-megalytero-kinitro/",
-"source": "novasports",
-"source_name": "Novasports",
-"official": false,
-"published": "2026-12-10T10:53+00:00",
-"sport": "basket",
-"snippet": "Στην τελική ευθεία βρίσκεται η προετοιμασία του Ολυμπιακού για το πρώτο μεγάλο ντέρμπι «αιωνίων» της σεζόν απέναντι στον Παναθηναϊκό, στο πλαίσιο της 16ης…",
-"also": [],
-"id": "30ddcc60fe3d"
 }
 ]
 }
