@@ -1,7 +1,31 @@
 {
-"generated_at": "2026-12-12T18:04:40+00:00",
+"generated_at": "2026-12-12T18:19:48+00:00",
 "count": 400,
 "items": [
+{
+"title": "Ατρόμητος: Με Σταυρόπουλο αλλά χωρίς Μουντέ κόντρα στον Ολυμπιακό",
+"url": "https://www.gazzetta.gr/football/superleague/2594662/atromitos-me-stayropoylo-alla-horis-moynte-kontra-ston-olympiako",
+"source": "gazzetta",
+"source_name": "Gazzetta",
+"official": false,
+"published": "2026-12-12T18:09+00:00",
+"sport": "football",
+"snippet": "Η αποστολή του Ατρόμητου για την εντός έδρας αναμέτρηση της 14ης αγωνιστικής της Super League κόντρα στον Ολυμπιακό (13/12, 17:00).",
+"also": [],
+"id": "3ef0897e0499"
+},
+{
+"title": "Εκτός ο Μουντές, επιστρέφει ο Σταυρόπουλος με Ολυμπιακό τον Ατρόμητο",
+"url": "http://www.sport-fm.gr/article/5167132",
+"source": "sport-fm",
+"source_name": "Sport FM",
+"official": false,
+"published": "2026-12-12T18:07+00:00",
+"sport": "football",
+"snippet": "Με μία και μοναδική απουσία θα υποδεχτεί την Κυριακή τον Ολυμπιακό ο Ατρόμητος για τη 14η αγωνιστική της Stoiximan Super League.",
+"also": [],
+"id": "30acd51e0587"
+},
 {
 "title": "Βαθμολογία Stoiximan GBL: Το Περιστέρι έπιασε τον Άρη, έρχεται το ντέρμπι “Ολυμπιακός-ΠΑΟΚ”",
 "url": "https://www.eurohoops.net/el/heba-el/2048677/vathmologia-stoiximan-gbl-to-peristeri-epiase-ton-ari-erchete-to-ntermpi-olimpiakos-paok/",
@@ -5016,30 +5040,6 @@
 "snippet": "Ο Παναθηναϊκός υποδέχεται αύριο (11/12, 21.15) τον Ολυμπιακό για την 16η αγωνιστική της κανονικής περιόδου της Ευρωλίγκας. The post Χουάντσο για το…",
 "also": [],
 "id": "5a46222419fe"
-},
-{
-"title": "Ομπράντοβιτς ενόψει Ολυμπιακού: «Να ελέγξουν τα συναισθήματά τους – Εκτός Μήτογλου και Μαντζούκας»",
-"url": "https://www.novasports.gr/sport/mpasket/event/euroleague/article/15280065/omprantovits-enopsei-olympiakou-na-elegksoun-ta-synaisthimata-tous-ektos-mitoglou-kai-mantzoukas/",
-"source": "novasports",
-"source_name": "Novasports",
-"official": false,
-"published": "2026-12-10T12:09+00:00",
-"sport": "basket",
-"snippet": "Στην τελική ευθεία έχει μπει η προετοιμασία του Παναθηναϊκού με την προπόνηση της Πέμπτης ενόψει της αναμέτρησης απέναντι στον Ολυμπιακό (11/12, 21:15…",
-"also": [],
-"id": "58cc4d210cc7"
-},
-{
-"title": "Ομπράντοβιτς: «Να αξιοποιήσουμε την ποιότητά μας απέναντι στην καλή αμυντική λειτουργία του Ολυμπιακού»",
-"url": "http://www.sport-fm.gr/article/5166635",
-"source": "sport-fm",
-"source_name": "Sport FM",
-"official": false,
-"published": "2026-12-10T12:09+00:00",
-"sport": "basket",
-"snippet": "Οι δηλώσεις του Ζέλικο Ομπράντοβιτς ενόψει του πρώτου φετινού ντέρμπι των «αιωνίων» στη Euroleague, με τον Παναθηναϊκό να υποδέχεται τον Ολυμπιακό στη 16η…",
-"also": [],
-"id": "9cc6885f7271"
 }
 ]
 }
