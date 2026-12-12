@@ -1,7 +1,31 @@
 {
-"generated_at": "2026-12-12T18:34:56+00:00",
+"generated_at": "2026-12-12T18:50:03+00:00",
 "count": 400,
 "items": [
+{
+"title": "Τρινκιέρι: «Ο Ολυμπιακός ξέρει να τιμωρεί κάθε λάθος, θα χρειαστούμε τον υψηλότερο δυνατό βαθμό πειθαρχίας»",
+"url": "https://www.sdna.gr/mpasket/1496062_trinkieri-o-olympiakos-xerei-na-timorei-kathe-lathos-tha-hreiastoyme-ton-ypsilotero",
+"source": "sdna",
+"source_name": "SDNA",
+"official": false,
+"published": "2026-12-12T18:36+00:00",
+"sport": "basket",
+"snippet": "Στη συγκέντρωση και την πειθαρχία που θα πρέπει να επιδείξουν οι παίκτες του ΠΑΟΚ απέναντι στον Ολυμπιακό στάθηκε ο Αντρέα Τρινκιέρι, ενόψει της...",
+"also": [],
+"id": "2dde18811845"
+},
+{
+"title": "Ολυμπιακός:Τώρα είναι χρειάζεται μεταγραφή – Το ντέρμπι έδειξε τα όρια του ρόστερ",
+"url": "https://sportime.gr/basket/olimpiakostora-ine-chriazete-metagrafi-to-ntermpi-edixe-ta-oria-tou-roster?utm_source=rss&utm_medium=feed&utm_campaign=feed_all",
+"source": "sportime",
+"source_name": "Sportime",
+"official": false,
+"published": "2026-12-12T18:36+00:00",
+"sport": "basket",
+"snippet": "Η ήττα από τον Παναθηναϊκό και ο τραυματισμός του Σάσα Βεζένκοφ κάνουν επιτακτική την ανάγκη άμεσης μεταγραφικής ενίσχυσης του Ολυμπιακού.",
+"also": [],
+"id": "22eaf9c8116d"
+},
 {
 "title": "Ατρόμητος: Με Σταυρόπουλο αλλά χωρίς Μουντέ κόντρα στον Ολυμπιακό",
 "url": "https://www.gazzetta.gr/football/superleague/2594662/atromitos-me-stayropoylo-alla-horis-moynte-kontra-ston-olympiako",
@@ -5016,30 +5040,6 @@
 "snippet": "Με τις γνωστές απουσίες θα παραταχθεί ο Παναθηναϊκός στο ντέρμπι κόντρα στον Ολυμπιακό.",
 "also": [],
 "id": "90fcac1b2699"
-},
-{
-"title": "Ομπράντοβιτς: «Έχω εμπειρία από τα ντέρμπι με τον Ολυμπιακό»",
-"url": "https://www.gazzetta.gr/basketball/euroleague/2593954/omprantobits-eho-empeiria-apo-ta-ntermpi-me-ton-olympiako",
-"source": "gazzetta",
-"source_name": "Gazzetta",
-"official": false,
-"published": "2026-12-10T12:13+00:00",
-"sport": "basket",
-"snippet": "Ο Ζέλικο Ομπράντοβιτς στις δηλώσεις του πριν από το ντέρμπι του Παναθηναϊκού με τον Ολυμπιακό, μίλησε μεταξύ άλλων για τα σημεία που πρέπει να προσέξουν οι…",
-"also": [],
-"id": "25a9fbc00118"
-},
-{
-"title": "Χουάντσο για το “Παναθηναϊκός-Ολυμπιακός”: «Το πιο μεγάλο παιχνίδι στο μπάσκετ, ώρα να γυρίσουμε το νόμισμα»",
-"url": "https://www.eurohoops.net/el/euroleague-el-2/2047328/chouantso-gia-to-panathinaikos-olimpiakos-tha-ine-polemos-irthe-i-ora-na-girisoume-to-nomisma/",
-"source": "eurohoops",
-"source_name": "Eurohoops",
-"official": false,
-"published": "2026-12-10T12:11+00:00",
-"sport": "basket",
-"snippet": "Ο Παναθηναϊκός υποδέχεται αύριο (11/12, 21.15) τον Ολυμπιακό για την 16η αγωνιστική της κανονικής περιόδου της Ευρωλίγκας. The post Χουάντσο για το…",
-"also": [],
-"id": "5a46222419fe"
 }
 ]
 }
