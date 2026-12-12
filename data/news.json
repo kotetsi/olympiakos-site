@@ -1,5 +1,5 @@
 {
-"generated_at": "2026-12-12T16:18:46+00:00",
+"generated_at": "2026-12-12T16:33:52+00:00",
 "count": 400,
 "items": [
 {
@@ -35,7 +35,15 @@
 "published": "2026-12-12T15:59+00:00",
 "sport": "basket",
 "snippet": "Με τον Μάρκους Φόστερ στην αποστολή του αναχώρησε ο ΠΑΟΚ για την Αθήνα, με τη συμμετοχή του Αμερικανού στην αναμέτρηση με τον Ολυμπιακό να...",
-"also": [],
+"also": [
+{
+"source": "eurohoops",
+"source_name": "Eurohoops",
+"url": "https://www.eurohoops.net/el/heba-el/2048591/paok-me-foster-stin-apostoli-alla-teleftea-stigmi-i-simmetochi-tou-kontra-ston-olimpiako/",
+"title": "ΠΑΟΚ: Με Φόστερ στην αποστολή, αλλά τελευταία στιγμή η συμμετοχή του κόντρα στον Ολυμπιακό",
+"published": "2026-12-12T16:16+00:00"
+}
+],
 "id": "4a3b9046727d"
 },
 {
