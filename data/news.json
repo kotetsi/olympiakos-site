@@ -1,7 +1,31 @@
 {
-"generated_at": "2026-12-12T16:49:00+00:00",
+"generated_at": "2026-12-12T17:04:08+00:00",
 "count": 400,
 "items": [
+{
+"title": "Ιμανόλ: «Είμαστε Ολυμπιακός, δεν υπάρχουν δικαιολογίες - Μόνο νίκες για να δυσκολέψουμε τη ζωή του Παναθηναϊκού»",
+"url": "http://www.sport-fm.gr/article/5167113",
+"source": "sport-fm",
+"source_name": "Sport FM",
+"official": false,
+"published": "2026-12-12T16:51+00:00",
+"sport": "general",
+"snippet": "Ο Ιμανόλ Αλγουαθίλ μίλησε για την κόπωση μετά την Τσέλιε, το παιχνίδι με τον Ατρόμητο και την προσπάθεια του Ολυμπιακού να παραμείνει στη μάχη του…",
+"also": [],
+"id": "8506b5f20461"
+},
+{
+"title": "Ισόπαλοι οι Παίδες στο Περιστέρι",
+"url": "https://www.olympiacos.org/2026/12/12/isopaloi-oi-paides-sto-peristeri/",
+"source": "olympiacos-org",
+"source_name": "Olympiacos.org",
+"official": true,
+"published": "2026-12-12T16:48+00:00",
+"sport": "general",
+"snippet": "Η Κ15 του Ολυμπιακού έμεινε στο 0-0 με τον Ατρόμητο εκτός έδρας.",
+"also": [],
+"id": "3187c8d9d3d6"
+},
 {
 "title": "Ιμανόλ: «Είμαστε Ολυμπιακός, δεν υπάρχουν δικαιολογίες»",
 "url": "https://www.novasports.gr/sport/podosfairo/event/super-league-1/article/15285010/imanol-eimaste-olympiakos-den-yparxoun-dikaiologies/",
@@ -5009,38 +5033,6 @@
 }
 ],
 "id": "f44d86e754c2"
-},
-{
-"title": "Ομπράντοβιτς για Ολυμπιακό: “Πολύ σημαντικό να ελέγξουμε τα συναισθήματά μας”",
-"url": "https://www.eurohoops.net/el/euroleague-el-2/2047341/omprantovits-gia-olimpiako-poli-simantiko-na-elegxoume-ta-sinesthimata-mas/",
-"source": "eurohoops",
-"source_name": "Eurohoops",
-"official": false,
-"published": "2026-12-10T12:02+00:00",
-"sport": "basket",
-"snippet": "Ο προπονητής του Παναθηναϊκού, Ζέλικο Ομπράντοβιτς, υπενθύμισε πόσο καλά γνωρίζει τη σημασία των ντέρμπι με τον Ολυμπιακό, όπως αυτό στο ΟΑΚΑ (11/12…",
-"also": [
-{
-"source": "ertsports",
-"source_name": "ERT Sports",
-"url": "https://www.ertsports.gr/omades/panathinaikos/omprantovits-to-simantiko-einai-na-elegksoume-ta-synaisthimata-mas-ektos-mitoglou-kai-mantzoukas/",
-"title": "Ομπράντοβιτς: «Το σημαντικό είναι να ελέγξουμε τα συναισθήματά μας – Εκτός Μήτογλου και Μαντζούκας»",
-"published": "2026-12-10T12:13+00:00"
-}
-],
-"id": "426052391df5"
-},
-{
-"title": "Ομπράντοβιτς: «Το σημαντικό είναι να ελέγξουμε τα συναισθήματά μας - Όποιος παρακολουθεί τον Ολυμπιακό γνωρίζει τα δυνατά του σημεία»",
-"url": "https://www.sdna.gr/mpasket/1495237_omprantobits-simantiko-einai-na-elegxoyme-ta-synaisthimata-mas-opoios-parakoloythei",
-"source": "sdna",
-"source_name": "SDNA",
-"official": false,
-"published": "2026-12-10T11:56+00:00",
-"sport": "basket",
-"snippet": "Ο Ζέλικο Ομπράντοβιτς σε δηλώσεις του ενόψει του ντέρμπι με τον Ολυμπιακό (21:15), στάθηκε στο γεγονός πως οι παίκτες του πρέπει να ελέγξουν τα...",
-"also": [],
-"id": "a2a3a9dd8495"
 }
 ]
 }
