@@ -1,7 +1,19 @@
 {
-"generated_at": "2026-12-12T19:35:25+00:00",
+"generated_at": "2026-12-12T19:50:39+00:00",
 "count": 400,
 "items": [
+{
+"title": "ΟΦΗ – Ολυμπιακός 0-3: Άνετο πέρασμα από Κρήτη οι Πειραιώτες",
+"url": "https://www.gazzetta.gr/volleyball/volley-league/2594691/ofi-olympiakos-0-3-aneto-perasma-apo-kriti-oi-peiraiotes",
+"source": "gazzetta",
+"source_name": "Gazzetta",
+"official": false,
+"published": "2026-12-12T19:40+00:00",
+"sport": "volley",
+"snippet": "Σαρωτικός ο Ολυμπιακός πέρασε από το Ηράκλειο επικρατώντας με άνεση (3-0) του ΟΦΗ παραμένοντας στην 2η θέση με 6 νίκες και 2 ήττες.",
+"also": [],
+"id": "54fcc9d737cb"
+},
 {
 "title": "Ολυμπιακός: Το μήνυμα για τη μεγάλη τραγωδία στη Σερβία",
 "url": "https://www.gazzetta.gr/volleyball/2594680/olympiakos-minyma-gia-ti-megali-tragodia-sti-serbia",
@@ -5036,18 +5048,6 @@
 "snippet": "Βραδιά κομβικών αναμετρήσεων στην Ευρώπη για Ολυμπιακό, ΟΦΗ και Παναθηναϊκό, που αντιμετωπίζουν εκτός έδρας τις Τσέλιε...",
 "also": [],
 "id": "aa0fcfeae63a"
-},
-{
-"title": "Ολυμπιακός: Το βίντεο του Gazzetta από την προπόνηση με τον Ντόρσεϊ",
-"url": "https://www.gazzetta.gr/basketball/euroleague/2593956/olympiakos-binteo-toy-gazzetta-apo-tin-proponisi-me-ton-ntorsei",
-"source": "gazzetta",
-"source_name": "Gazzetta",
-"official": false,
-"published": "2026-12-10T12:21+00:00",
-"sport": "basket",
-"snippet": "Ο Τάιλερ Ντόρσεϊ ήταν στην προπόνηση του Ολυμπιακού πριν το ντέρμπι με τον Παναθηναϊκό.",
-"also": [],
-"id": "c0e31c3274c5"
 }
 ]
 }
