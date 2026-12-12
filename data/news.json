@@ -1,7 +1,19 @@
 {
-"generated_at": "2026-12-12T06:28:38+00:00",
+"generated_at": "2026-12-12T06:43:50+00:00",
 "count": 400,
 "items": [
+{
+"title": "Allwyn WBL1: Ντέρμπι κορυφής Ολυμπιακού–Αθηναϊκού στο σημερινό πρόγραμμα",
+"url": "https://www.sdna.gr/mpasket/1495659_allwyn-wbl1-ntermpi-koryfis-olympiakoy-athinaikoy-sto-simerino-programma",
+"source": "sdna",
+"source_name": "SDNA",
+"official": false,
+"published": "2026-12-12T06:40+00:00",
+"sport": "basket",
+"snippet": "Με δύο αναμετρήσεις ανοίγει σήμερα, Σάββατο 12 Δεκεμβρίου, η 10η αγωνιστική της Allwyn WBL1. Το ενδιαφέρον στρέφεται κυρίως στο ντέρμπι του...",
+"also": [],
+"id": "e3d0a3a3461e"
+},
 {
 "title": "Παναθηναϊκός: Προσοχή, δαγκώνει!",
 "url": "https://www.gazzetta.gr/basketball/euroleague/2594455/panathinaikos-prosohi-dagkonei",
@@ -5083,18 +5095,6 @@
 "snippet": "Το ρεπορτάζ του Ολυμπιακού από τον Γιώργο Τσανάκα.",
 "also": [],
 "id": "09f43cc4765f"
-},
-{
-"title": "Ο Ολυμπιακός ξανά στην κορυφή της Handball Premier και τώρα ΑΕΚ",
-"url": "https://www.gazzetta.gr/handball/a1-andron/2593818/o-olympiakos-xana-stin-koryfi-tis-handball-premier-kai-tora-aek",
-"source": "gazzetta",
-"source_name": "Gazzetta",
-"official": false,
-"published": "2026-12-09T19:22+00:00",
-"sport": "handball",
-"snippet": "Ο Ολυμπιακός επικράτησε εύκολα του Αθηναϊκού με 49-27 στην Ηλιούπολη κι επέστρεψε στην κορυφή της Handball Premier, πριν από το νοκ άουτ ντέρμπι του Κυπέλλου…",
-"also": [],
-"id": "08366224081e"
 }
 ]
 }
