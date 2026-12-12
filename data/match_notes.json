@@ -106,8 +106,8 @@
    ]
   },
   "2026-12-13-atromitos-olympiakos": {
-   "stakes": "Ο Ολυμπιακός είναι 2ος στη Super League με 29 βαθμούς σε 12 αγώνες, 7 πίσω από τον πρωτοπόρο Παναθηναϊκό, ο οποίος την ίδια μέρα παίζει στην Τούμπα με τον ΠΑΟΚ. Οι «ερυθρόλευκοι» έχουν και ένα παιχνίδι λιγότερο (με την ΑΕΚ, μετατέθηκε για τις 23/12). Ο Ατρόμητος είναι 12ος με 7 βαθμούς και έρχεται από ήττα στο Αγρίνιο.",
-   "updated": "2026-12-11",
+   "stakes": "Ο Ολυμπιακός είναι 2ος στη Super League με 29 βαθμούς σε 12 αγώνες, 7 πίσω από τον πρωτοπόρο Παναθηναϊκό (που την ίδια μέρα παίζει στην Τούμπα) και 3 μπροστά από την ΑΕΚ, με ένα ματς λιγότερο (το εξ αναβολής με την ΑΕΚ στις 23/12). Ο Ατρόμητος είναι 12ος με 7 βαθμούς, στη ζώνη του playout, και έρχεται από ήττα στο Αγρίνιο. Οι Πειραιώτες έχουν κερδίσει τις πέντε τελευταίες αναμετρήσεις των δύο ομάδων.",
+   "updated": "2026-12-12",
    "sources": [
     {
      "name": "Gazzetta",
@@ -120,6 +120,10 @@
     {
      "name": "PaixeBala",
      "url": "https://www.paixebala.gr/podosfairo/ellada/super-league/olympiakos/ponokefalos-algkouathil-me-tous-travmaties/"
+    },
+    {
+     "name": "Redfreaks",
+     "url": "https://www.redfreaks.gr/podosfairo/atromitos-olympiakos-kyriaki-peristeri-proepiskopisi/"
     }
    ],
    "absences": [
@@ -127,8 +131,8 @@
    ]
   },
   "2026-12-13-olympiakos-paok": {
-   "stakes": "Ντέρμπι για τη 10η αγωνιστική της GBL στη Sunel Arena. Ο ΠΑΟΚ είναι πρώτος και αήττητος (9-0), ενώ ο Ολυμπιακός έχει ρεκόρ 8-1 αλλά είναι 4ος λόγω αφαίρεσης δύο βαθμών. Με νίκη οι Πειραιώτες θα δώσουν στον ΠΑΟΚ την πρώτη του ήττα και θα τον πλησιάσουν στη βαθμολογία.",
-   "updated": "2026-12-10",
+   "stakes": "Ντέρμπι για τη 10η αγωνιστική της GBL στη Sunel Arena. Ο ΠΑΟΚ είναι πρώτος και αήττητος με 9-0, το καλύτερο ξεκίνημα στην ιστορία του, ενώ ο Ολυμπιακός (8-1) είναι 4ος λόγω αφαίρεσης δύο βαθμών και έρχεται από την ήττα στο ντέρμπι της EuroLeague. Οι «ερυθρόλευκοι» μετρούν 16 σερί νίκες κόντρα στον ΠΑΟΚ από τον Ιανουάριο του 2018 και με νίκη θα του δώσουν την πρώτη του ήττα.",
+   "updated": "2026-12-12",
    "sources": [
     {
      "name": "Sportime",
@@ -137,6 +141,10 @@
     {
      "name": "Athlos News",
      "url": "https://athlosnews.gr/1099812/kykloforoun-ta-eisitiria-gia-to-olybiakos-paok-gia-ti-10i-agonistiki-tis-gbl/"
+    },
+    {
+     "name": "PAOK24",
+     "url": "https://www.paok24.com/mpasket/658042/tha-spasei-rekor-26-5-eton-o-paok/"
     }
    ]
   },
@@ -232,6 +240,55 @@
     {
      "name": "to10.gr",
      "url": "https://www.to10.gr/podosfero/super-league-2/4479097/anagennisi-karditsas-olybiakos-v-0-0-isopalia-sti-laspomachia/"
+    }
+   ]
+  },
+  "2026-12-15-pari-olympiakos": {
+   "stakes": "Ο Ολυμπιακός μοιράζεται την κορυφή της EuroLeague με τον Παναθηναϊκό στο 12-4, μετά την ήττα στο ΟΑΚΑ που έκοψε σερί πέντε νικών. Η Παρί είναι 7η με 10-6, οπότε ένα διπλό στο Παρίσι κρατά τους Πειραιώτες στην πρώτη θέση και ανοίγει τη διαφορά από τη γαλλική ομάδα στις τρεις νίκες.",
+   "absences": [
+    "Ολυμπιακός: τραυματίας ο Μοντέρο, εκτός ομάδας παραμένει και ο Ντόρσεϊ (ενημέρωση 11/12)."
+   ],
+   "updated": "2026-12-12",
+   "sources": [
+    {
+     "name": "Eurohoops",
+     "url": "https://www.eurohoops.net/el/euroleague-el-2/2048025/evroligka-vathmologia-olimpiakos-panathinaikos-mazi-stin-korifi/"
+    },
+    {
+     "name": "Redfreaks",
+     "url": "https://www.redfreaks.gr/basket/olympiakos-mpasket-programma-paok-pari-partizan-aek-mpagern/"
+    },
+    {
+     "name": "basketballstats.eu",
+     "url": "https://basketballstats.eu"
+    }
+   ]
+  },
+  "2026-12-13-paok-olympiakos": {
+   "stakes": "Ντέρμπι στη Θεσσαλονίκη για τη 10η αγωνιστική. Ο ΠΑΟΚ ήταν 2ος με 23 βαθμούς μετά την 9η αγωνιστική, ενώ ο Ολυμπιακός, τότε 6ος με 15, πρόσθεσε άλλους δύο με το 3-2 στο εξ αναβολής ματς με τη ΖΑΟΝ (9/12) και θέλει νίκη για να πλησιάσει την τετράδα.",
+   "updated": "2026-12-12",
+   "sources": [
+    {
+     "name": "Fosonline",
+     "url": "https://www.fosonline.gr/volleyball/a-gynaikon/article/398128/volley-league-gynaikon-diplo-2is-thesis-o-paok-sti-n-smyrni"
+    },
+    {
+     "name": "Τα Νέα",
+     "url": "https://www.tanea.gr/2026/12/09/sports/othersports/zaon-olympiakos-2-3-epiki-anatropi-sto-zirineio-me-protagonistria-tin-mpanister/"
+    }
+   ]
+  },
+  "2026-12-14-aek-olympiakos": {
+   "stakes": "Ντέρμπι νοκ άουτ από νωρίς στο Κύπελλο Ελλάδας χάντμπολ ανδρών: ΑΕΚ και Ολυμπιακός κληρώθηκαν μαζί στη φάση των «16» και ο νικητής περνά στα προημιτελικά. Ο αγώνας γίνεται στην αίθουσα «Γ. Κασιμάτης» του ΟΑΚΑ.",
+   "updated": "2026-12-12",
+   "sources": [
+    {
+     "name": "Sportal",
+     "url": "https://www.sportal.gr/sports/article/i-klirosi-tou-kypellou-chantbol-andron-megalo-nterbi-aek-olybiakos-stin-fasi-ton-16"
+    },
+    {
+     "name": "Ενωσις",
+     "url": "https://www.enwsi.gr/1894436/aek/handball/aek-oi-diaitites-tou-agona-kypellou-me-ton-olybiako-tin-devtera-sto-g-kasimatis.html"
     }
    ]
   }
