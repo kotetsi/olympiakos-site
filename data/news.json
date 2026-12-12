@@ -1,7 +1,19 @@
 {
-"generated_at": "2026-12-12T05:58:24+00:00",
+"generated_at": "2026-12-12T06:13:30+00:00",
 "count": 400,
 "items": [
+{
+"title": "Παναθηναϊκός: Προσοχή, δαγκώνει!",
+"url": "https://www.gazzetta.gr/basketball/euroleague/2594455/panathinaikos-prosohi-dagkonei",
+"source": "gazzetta",
+"source_name": "Gazzetta",
+"official": false,
+"published": "2026-12-12T06:11+00:00",
+"sport": "basket",
+"snippet": "Ο Γιώργος Κούβαρης γράφει για τη νίκη του Παναθηναϊκού στο πρώτο μεγάλο ντέρμπι της σεζόν απέναντι στον Ολυμπιακό, στέκεται στον Ίζακ Μπόνγκα που γίνεται…",
+"also": [],
+"id": "85a4b5ff4754"
+},
 {
 "title": "To... τρολάρισμα του Χέις-Ντέιβις στους οπαδούς του Ολυμπιακού: «Μείνετε δυνατοί, αγόρια» (vid)",
 "url": "https://www.sdna.gr/mpasket/1495815_trolarisma-toy-heis-nteibis-stoys-opadoys-toy-olympiakoy-meinete-dynatoi-agoria-vid",
@@ -5083,18 +5095,6 @@
 "snippet": "Ο Ολυμπιακός επικράτησε εύκολα του Αθηναϊκού με 49-27 στην Ηλιούπολη κι επέστρεψε στην κορυφή της Handball Premier, πριν από το νοκ άουτ ντέρμπι του Κυπέλλου…",
 "also": [],
 "id": "08366224081e"
-},
-{
-"title": "Τσέλιε - Ολυμπιακός: Πού θα πρέπει να βρεθούν οι φίλαθλοί του για τον αγώνα",
-"url": "https://www.gazzetta.gr/football/europa-league/2593815/tselie-olympiakos-poy-tha-prepei-na-brethoyn-oi-filathloi-toy-gia",
-"source": "gazzetta",
-"source_name": "Gazzetta",
-"official": false,
-"published": "2026-12-09T19:20+00:00",
-"sport": "football",
-"snippet": "Το βράδυ της Τετάρτης υπήρξε ενημέρωση της ΠΑΕ Ολυμπιακός για τους φιλάθλους της ενόψει του αγώνα με τη Τσέλιε.",
-"also": [],
-"id": "332c318560d4"
 }
 ]
 }
