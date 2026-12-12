@@ -1,5 +1,5 @@
 {
-"generated_at": "2026-12-12T18:50:03+00:00",
+"generated_at": "2026-12-12T19:05:11+00:00",
 "count": 400,
 "items": [
 {
@@ -11,7 +11,15 @@
 "published": "2026-12-12T18:36+00:00",
 "sport": "basket",
 "snippet": "Στη συγκέντρωση και την πειθαρχία που θα πρέπει να επιδείξουν οι παίκτες του ΠΑΟΚ απέναντι στον Ολυμπιακό στάθηκε ο Αντρέα Τρινκιέρι, ενόψει της...",
-"also": [],
+"also": [
+{
+"source": "ertsports",
+"source_name": "ERT Sports",
+"url": "https://www.ertsports.gr/mpasket/gbl/trinkieri-o-olympiakos-kserei-na-timorei-kathe-lathos-tha-xreiastoume-ton-ypsilotero-dynato-vathmo-peitharxias/",
+"title": "Τρινκιέρι: «Ο Ολυμπιακός ξέρει να τιμωρεί κάθε λάθος, θα χρειαστούμε τον υψηλότερο δυνατό βαθμό πειθαρχίας»",
+"published": "2026-12-12T19:02+00:00"
+}
+],
 "id": "2dde18811845"
 },
 {
@@ -25,6 +33,18 @@
 "snippet": "Η ήττα από τον Παναθηναϊκό και ο τραυματισμός του Σάσα Βεζένκοφ κάνουν επιτακτική την ανάγκη άμεσης μεταγραφικής ενίσχυσης του Ολυμπιακού.",
 "also": [],
 "id": "22eaf9c8116d"
+},
+{
+"title": "Ολυμπιακός:Τώρα είναι που χρειάζεται μεταγραφή – Το ντέρμπι έδειξε τα όρια του ρόστερ",
+"url": "https://sportime.gr/basket/olimpiakostora-ine-pou-chriazete-metagrafi-to-ntermpi-edixe-ta-oria-tou-roster?utm_source=rss&utm_medium=feed&utm_campaign=feed_all",
+"source": "sportime",
+"source_name": "Sportime",
+"official": false,
+"published": "2026-12-12T18:36+00:00",
+"sport": "basket",
+"snippet": "Η ήττα από τον Παναθηναϊκό και ο τραυματισμός του Σάσα Βεζένκοφ κάνουν επιτακτική την ανάγκη άμεσης μεταγραφικής ενίσχυσης του Ολυμπιακού.",
+"also": [],
+"id": "4a440ac38899"
 },
 {
 "title": "Ατρόμητος: Με Σταυρόπουλο αλλά χωρίς Μουντέ κόντρα στον Ολυμπιακό",
@@ -5028,18 +5048,6 @@
 "snippet": "Έτοιμος για τις απαιτήσεις του ντέρμπι «αιωνίων» εμφανίστηκε ο Χουάντσο Ερνανγκόμεθ, στις δηλώσεις του την παραμονή της αναμέτρησης του Παναθηναϊκού απέναντι…",
 "also": [],
 "id": "5b52d39761fa"
-},
-{
-"title": "Εκτός Μήτογλου και Μαντζούκας απέναντι στον Ολυμπιακό",
-"url": "https://www.sdna.gr/mpasket/1495243_ektos-mitogloy-kai-mantzoykas-apenanti-ston-olympiako",
-"source": "sdna",
-"source_name": "SDNA",
-"official": false,
-"published": "2026-12-10T12:18+00:00",
-"sport": "basket",
-"snippet": "Με τις γνωστές απουσίες θα παραταχθεί ο Παναθηναϊκός στο ντέρμπι κόντρα στον Ολυμπιακό.",
-"also": [],
-"id": "90fcac1b2699"
 }
 ]
 }
