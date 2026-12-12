@@ -1,9 +1,57 @@
 {
-"generated_at": "2026-12-12T11:16:05+00:00",
+"generated_at": "2026-12-12T11:31:13+00:00",
 "count": 400,
 "items": [
 {
-"title": "Ολυμπιακός: Η αποστολή για τον Ατρόμητο",
+"title": "Ολυμπιακός: Ανακοίνωσε την αποστολή για το ματς απέναντι στον Ατρόμητο",
+"url": "https://www.ertsports.gr/super-league/olympiakos-anakoinose-tin-apostoli-gia-to-mats-apenanti-ston-atromito/",
+"source": "ertsports",
+"source_name": "ERT Sports",
+"official": false,
+"published": "2026-12-12T11:25+00:00",
+"sport": "football",
+"snippet": "Την προετοιμασία του για την αναμέτρηση με τον Ατρόμητο στο Περιστέρι ολοκλήρωσε ο Ολυμπιακός (13/12, 17:00, ΕΡΑ ΣΠΟΡ), με τους «ερυθρόλευκους» να γνωστοποιούν…",
+"also": [],
+"id": "20a1d1894078"
+},
+{
+"title": "Ολυμπιακός: Μέσα Μπέιλι, Ρέτσος και Ζότα για Ατρόμητο",
+"url": "http://www.sport-fm.gr/article/5167064",
+"source": "sport-fm",
+"source_name": "Sport FM",
+"official": false,
+"published": "2026-12-12T11:23+00:00",
+"sport": "general",
+"snippet": "Γνωστή έγινε η αποστολή του Ολυμπιακού για το εκτός έδρας παιχνίδι με τον Ατρόμητο.",
+"also": [],
+"id": "18e59c2dc0ab"
+},
+{
+"title": "Ολυμπιακός: Πάνοπλος στο Περιστέρι (pic)",
+"url": "https://www.novasports.gr/sport/podosfairo/event/super-league-1/article/15284644/olympiakos-panoplos-sto-peristeri-pic/",
+"source": "novasports",
+"source_name": "Novasports",
+"official": false,
+"published": "2026-12-12T11:21+00:00",
+"sport": "football",
+"snippet": "Οι δυο παίκτες ξεπέρασαν τα προβλήματα που αντιμετώπιζαν τις προηγούμενες ημέρες. Ο Έλληνας κεντρικός αμυντικός είχε ταλαιπωρηθεί από πυρετό, ενώ ο Πορτογάλος…",
+"also": [],
+"id": "fc55f0d37f67"
+},
+{
+"title": "Ολυμπιακός: Τα Family Sunday Games ενόψει ΠΑΟΚ",
+"url": "https://www.gazzetta.gr/basketball/basket-league/2594526/olympiakos-ta-family-sunday-games-enopsei-paok",
+"source": "gazzetta",
+"source_name": "Gazzetta",
+"official": false,
+"published": "2026-12-12T11:19+00:00",
+"sport": "basket",
+"snippet": "Σε μια άκρως διασκεδαστική πρωτοβουλία για μικρούς και μεγάλους προχωρά η ΚΑΕ Ολυμπιακός, που εγκαινιάζει τα Family Sunday Games στη SUNEL Arena, αρχής…",
+"also": [],
+"id": "0cd2989d7b20"
+},
+{
+"title": "Ολυμπιακός: Με Ρέτσο η αποστολή για τον Ατρόμητο",
 "url": "https://www.gazzetta.gr/football/superleague/2594524/olympiakos-i-apostoli-gia-ton-atromito",
 "source": "gazzetta",
 "source_name": "Gazzetta",
@@ -13,6 +61,18 @@
 "snippet": "Γνωστή έγινε η αποστολή του Ολυμπιακού για την εκτός έδρας αναμέτρηση με τον Ατρόμητο για την 14η «στροφή» της Super League.",
 "also": [],
 "id": "d67d9e41ee5f"
+},
+{
+"title": "Ολυμπιακός: Μέσα οι Ρέτσος, Ζότα Σίλβα για Περιστέρι - Έκπληξη με Μπέιλι",
+"url": "https://www.sdna.gr/podosfairo/1495935_olympiakos-mesa-oi-retsos-zota-silba-gia-peristeri-ekplixi-me-mpeili",
+"source": "sdna",
+"source_name": "SDNA",
+"official": false,
+"published": "2026-12-12T11:15+00:00",
+"sport": "football",
+"snippet": "Χωρίς νέα προβλήματα ολοκλήρωσε την προετοιμασία του ο Ολυμπιακός για το παιχνίδι με τον Ατρόμητο στο Περιστέρι, με τους Ρέτσο και Ζότα Σίλβα να...",
+"also": [],
+"id": "55f4ed4a0d6e"
 },
 {
 "title": "Χέιζ-Ντέιβις: Η ανάρτηση με τα “red flags” και η αναφορά στον Ολυμπιακό (Video)",
@@ -99,18 +159,6 @@
 "id": "97736877d1e0"
 },
 {
-"title": "Τα Family Sunday Games επιστρέφουν στον Ολυμπιακό ενόψει ΠΑΟΚ",
-"url": "http://www.sport-fm.gr/article/5167054",
-"source": "sport-fm",
-"source_name": "Sport FM",
-"official": false,
-"published": "2026-12-12T10:29+00:00",
-"sport": "general",
-"snippet": "Παιχνίδια, διαδραστικές δράσεις, δώρα και χριστουγεννιάτικες εκπλήξεις περιμένουν μικρούς και μεγάλους φιλάθλους του Ολυμπιακού, δύο ώρες πριν από το τζάμπολ…",
-"also": [],
-"id": "94dd4615e55d"
-},
-{
 "title": "Ολυμπιακός: Μια ήττα δε σημαίνει πως καθυστέρησε όμως ήρθε η ώρα για προσθήκες",
 "url": "https://sportday.gr/basket/368328_olympiakos-mia-itta-de-simainei-pos-kathysterise-omos-irthe-i-ora-gia-prosthikes.html",
 "source": "sportday",
@@ -145,6 +193,26 @@
 "snippet": "Ο Ολυμπιακός εγκαινιάζει την πρωτοβουλία Family Sunday Games, αρχής γενομένης από τον αγώνα με τον ΠΑΟΚ (13/12, 13:00), δίνοντας την ευκαιρία σε...",
 "also": [],
 "id": "212774d5dcbd"
+},
+{
+"title": "Επιστρέφουν τα Family Sunday Games στην SUNEL Arena για τον αγώνα του Ολυμπιακού με τον ΠΑΟΚ",
+"url": "https://www.sdna.gr/mpasket/1495908_epistrefoyn-ta-family-sunday-games-stin-sunel-arena-gia-ton-agona-toy-olympiakoy-me",
+"source": "sdna",
+"source_name": "SDNA",
+"official": false,
+"published": "2026-12-12T10:10+00:00",
+"sport": "basket",
+"snippet": "Ο Ολυμπιακός φέρνει ξανά την πρωτοβουλία Family Sunday Games στον αγώνα με τον ΠΑΟΚ (13/12, 13:00), δίνοντας την ευκαιρία σε μικρούς και μεγάλους να...",
+"also": [
+{
+"source": "sport-fm",
+"source_name": "Sport FM",
+"url": "http://www.sport-fm.gr/article/5167054",
+"title": "Τα Family Sunday Games επιστρέφουν στον Ολυμπιακό ενόψει ΠΑΟΚ",
+"published": "2026-12-12T10:29+00:00"
+}
+],
+"id": "579038e17965"
 },
 {
 "title": "Ολυμπιακός: Ξεκαθαρίζει η συμμετοχή Ρέτσου και Ζότα",
@@ -5027,66 +5095,6 @@
 "snippet": "Ο Παναθηναϊκός έχει πετύχει τέσσερις εντός έδρας νίκες στα ευρωπαϊκά ντέρμπι με τον Ολυμπιακό, με καθεμία να έχει μείνει χαραγμένη στο μυαλό του κόσμου για…",
 "also": [],
 "id": "24147e7bd72f"
-},
-{
-"title": "Στο σημερινό Center Fox η μεγάλη βραδιά για Ολυμπιακό, Παναθηναϊκό και ΟΦΗ & το Fund για \"Βικελίδης\"",
-"url": "https://www.sdna.gr/genikes-eidiseis/1495176_sto-simerino-center-fox-i-megali-bradia-gia-olympiako-panathinaiko-kai-ofi",
-"source": "sdna",
-"source_name": "SDNA",
-"official": false,
-"published": "2026-12-10T07:55+00:00",
-"sport": "general",
-"snippet": "Δείτε στη σημερινή εκπομπή με τους Βασίλη Βέργη και Γιάννη Σερέτη, το pre-game για τους αποψινούς ευρωπαϊκούς αγώνες των ελληνικών ομάδων και όλες οι...",
-"also": [],
-"id": "88db37f3d13f"
-},
-{
-"title": "Europa League: Τι πιθανότητες νίκης έχουν Ολυμπιακός και ΟΦΗ με Τσέλιε και Μπενφίκα",
-"url": "https://www.gazzetta.gr/football/europa-league/2593899/europa-league-ti-pithanotites-nikis-ehoyn-olympiakos-kai-ofi-me",
-"source": "gazzetta",
-"source_name": "Gazzetta",
-"official": false,
-"published": "2026-12-10T07:47+00:00",
-"sport": "football",
-"snippet": "Οι πιθανότητες νίκης Ολυμπιακού και ΟΦΗ απέναντι σε Τσέλιε και Μπενφίκα αντίστοιχα, για την 6η αγωνιστική του Europa League από το FMD.",
-"also": [],
-"id": "7f078a1c1e90"
-},
-{
-"title": "Για την νίκη που θα τον φέρει κοντά στην οκτάδα στοχεύει ο Ολυμπιακός στην Σλοβενία",
-"url": "https://www.ertsports.gr/podosfairo/europa-league/gia-tin-niki-pou-tha-ton-ferei-konta-stin-oktada-stoxeyei-o-olympiakos-stin-slovenia/",
-"source": "ertsports",
-"source_name": "ERT Sports",
-"official": false,
-"published": "2026-12-10T07:27+00:00",
-"sport": "football",
-"snippet": "Με στόχο να βρεθεί στην πρώτη οκτάδα της League Phase του Europa League, ο Ολυμπιακός αντιμετωπίζει την Τσέλιε στη Σλοβενία απόψε το βράδυ (10/12, 19:45, ΕΡΑ…",
-"also": [],
-"id": "d761e4278bd0"
-},
-{
-"title": "Ολυμπιακός: Με το mentality του να βγει νικητής στο «παγωμένο» Τσέλιε",
-"url": "https://www.gazzetta.gr/football/europa-league/2593859/olympiakos-me-mentality-toy-na-bgei-nikitis-sto-pagomeno-tselie",
-"source": "gazzetta",
-"source_name": "Gazzetta",
-"official": false,
-"published": "2026-12-10T07:21+00:00",
-"sport": "football",
-"snippet": "Οδεύοντας προς το τέλος της League Phase και έχοντας ακόμα 3 παιχνίδια να δώσει ο Ολυμπιακός βρίσκεται σε ένα σημείο όπου χρειάζεται κάθε δυνατή βαθμολογική…",
-"also": [],
-"id": "9201cb9099b0"
-},
-{
-"title": "Ολυμπιακός και ΠΑΟ έτοιμοι για το κόλπο της 8αδας! | Galacticos by Elabet",
-"url": "https://www.gazzetta.gr/football/superleague/2593891/olympiakos-kai-pao-etoimoi-gia-kolpo-tis-8adas-galacticos-elabet",
-"source": "gazzetta",
-"source_name": "Gazzetta",
-"official": false,
-"published": "2026-12-10T07:07+00:00",
-"sport": "football",
-"snippet": "Συντονιστείτε στις 13:30 στους Galacticos by Elabet για όλο το ρεπορτάζ από τις ευρωπαϊκές μάχες των ελληνικών ομάδων στην Ευρώπη.",
-"also": [],
-"id": "cfce09a9f348"
 }
 ]
 }
