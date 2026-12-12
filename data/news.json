@@ -1,7 +1,19 @@
 {
-"generated_at": "2026-12-12T17:34:32+00:00",
+"generated_at": "2026-12-12T17:49:33+00:00",
 "count": 400,
 "items": [
+{
+"title": "Ολυμπιακός: Τα μαρκαρίσματα με τα μάτια και ο... μοναχικός Ζότα!",
+"url": "https://www.gazzetta.gr/football/europa-league/2594270/olympiakos-ta-markarismata-me-ta-matia-kai-o-monahikos-zota",
+"source": "gazzetta",
+"source_name": "Gazzetta",
+"official": false,
+"published": "2026-12-12T17:45+00:00",
+"sport": "football",
+"snippet": "Ο Αλέξης Βιρβίλης εξηγεί στο blog του στο gazzetta.gr το ρεσιτάλ λαθών στο γκολ του Βέρμπιτς και τον Ζότα που είναι όαση σε σχέση με άλλους συμπαίκτες του στο…",
+"also": [],
+"id": "b3f608196182"
+},
 {
 "title": "Ιμανόλ: «Είμαστε Ολυμπιακός, δεν υπάρχουν δικαιολογίες - Μόνο νίκες για να δυσκολέψουμε τη ζωή του Παναθηναϊκού»",
 "url": "http://www.sport-fm.gr/article/5167113",
@@ -156,18 +168,6 @@
 "snippet": "Τι ματσάρα ήταν αυτή! Ο Ολυμπιακός νίκησε με 70-64 τον αήττητο μέχρι σήμερα Αθηναϊκό, σε ένα παιχνίδι που είχε ένταση, ανατροπές, δυνατές μονομαχίες και…",
 "also": [],
 "id": "d5371b48349b"
-},
-{
-"title": "Ολυμπιακός: Τα μαρκαρίσματα με τα μάτια και ο... μοναχικός Ζότα!",
-"url": "https://www.gazzetta.gr/football/europa-league/2594270/olympiakos-ta-markarismata-me-ta-matia-kai-o-monahikos-zota",
-"source": "gazzetta",
-"source_name": "Gazzetta",
-"official": false,
-"published": "2026-12-12T15:00+00:00",
-"sport": "football",
-"snippet": "Ο Αλέξης Βιρβίλης εξηγεί στο blog του στο gazzetta.gr το ρεσιτάλ λαθών στο γκολ του Βέρμπιτς και τον Ζότα που είναι όαση σε σχέση με άλλους συμπαίκτες του στο…",
-"also": [],
-"id": "b3f608196182"
 },
 {
 "title": "Ανάγκασε τον Αθηναϊκό στην πρώτη ήττα της σεζόν και τον έπιασε στην κορυφή ο Ολυμπιακός!",
