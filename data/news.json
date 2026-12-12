@@ -1,7 +1,19 @@
 {
-"generated_at": "2026-12-12T13:32:20+00:00",
+"generated_at": "2026-12-12T13:47:29+00:00",
 "count": 400,
 "items": [
+{
+"title": "Ολυμπιακός: Η νίκη στη Νέα Φιλαδέλφεια που έστειλε μήνυμα επιστροφής στον θρόνο",
+"url": "https://sportday.gr/podosfairo/368270_olympiakos-i-niki-sti-nea-filadelfeia-pou-esteile-minyma-epistrofis-ston-throno.html",
+"source": "sportday",
+"source_name": "Sportday",
+"official": false,
+"published": "2026-12-12T13:33+00:00",
+"sport": "football",
+"snippet": "Με την εκτός έδρας νίκη επί της ΑΕΚ με 2-0 στη Νέα Φιλαδέλφεια στις 12 Δεκεμβρίου 1965, ο Ολυμπιακός του Μάρτον Μπούκοβι έδειξε από πολύ νωρίς ότι ήταν…",
+"also": [],
+"id": "5d72a8681f0e"
+},
 {
 "title": "Ολυμπιακός: Τζόζεφ και ΜακΙντάιρ έδειξαν πως η μεταγραφή δεν μπορεί να περιμένει άλλο…",
 "url": "https://sportime.gr/basket/olimpiakos-tzozef-ke-makintair-edixan-pos-i-metagrafi-den-bori-na-perimeni-allo?utm_source=rss&utm_medium=feed&utm_campaign=feed_all",
@@ -5052,18 +5064,6 @@
 }
 ],
 "id": "8f8fe412b123"
-},
-{
-"title": "Ολυμπιακός: Το παράξενο σενάριο του Αλγουαθίλ με την Τορένσε",
-"url": "https://sportime.gr/olimpiakos/olimpiakos-to-paraxeno-senario-tou-algouathil-me-tin-torense?utm_source=rss&utm_medium=feed&utm_campaign=feed_all",
-"source": "sportime",
-"source_name": "Sportime",
-"official": false,
-"published": "2026-12-10T09:43+00:00",
-"sport": "football",
-"snippet": "Η Τορένσε βρίσκεται στους πιθανούς αντιπάλους του Ολυμπιακού στα πλέι οφ του Europa League και ο Αλγουαθίλ θα έχει τη δυνατότητα να αλλάξει την ευρωπαϊκή λίστα.",
-"also": [],
-"id": "71ef80268acd"
 }
 ]
 }
