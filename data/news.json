@@ -1,7 +1,19 @@
 {
-"generated_at": "2026-12-12T06:58:54+00:00",
+"generated_at": "2026-12-12T07:14:02+00:00",
 "count": 400,
 "items": [
+{
+"title": "Ολυμπιακός: Κρίσιμη προπόνηση για δύο και αποστολή για Ατρόμητο",
+"url": "http://www.sport-fm.gr/article/5166996",
+"source": "sport-fm",
+"source_name": "Sport FM",
+"official": false,
+"published": "2026-12-12T06:59+00:00",
+"sport": "general",
+"snippet": "Την τελευταία του προπόνηση πριν την εκτός έδρας αναμέτρηση με τον Ατρόμητο θα πραγματοποιήσει σήμερα ο Ολυμπιακός.",
+"also": [],
+"id": "d91ea98e850d"
+},
 {
 "title": "Allwyn WBL1: Ντέρμπι κορυφής Ολυμπιακού–Αθηναϊκού στο σημερινό πρόγραμμα",
 "url": "https://www.sdna.gr/mpasket/1495659_allwyn-wbl1-ntermpi-koryfis-olympiakoy-athinaikoy-sto-simerino-programma",
@@ -5083,18 +5095,6 @@
 "snippet": "Ο Ολυμπιακός «λύγισε» τον ΖΑΟΝ με 3-2 σετ στο Ζηρίνειο, σε ένα συναρπαστικό (εξ αναβολής) ντέρμπι που διεξήχθη στο πλαίσιο 8ης αγωνιστικής της Volley League…",
 "also": [],
 "id": "e9b4871cb9a7"
-},
-{
-"title": "Τσανάκας: «Ένας ακόμη λόγος που κάνει επιτακτική τη νίκη του Ολυμπιακού στο Τσέλιε»",
-"url": "http://www.sport-fm.gr/article/5166495",
-"source": "sport-fm",
-"source_name": "Sport FM",
-"official": false,
-"published": "2026-12-09T19:24+00:00",
-"sport": "general",
-"snippet": "Το ρεπορτάζ του Ολυμπιακού από τον Γιώργο Τσανάκα.",
-"also": [],
-"id": "09f43cc4765f"
 }
 ]
 }
