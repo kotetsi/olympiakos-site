@@ -1,7 +1,31 @@
 {
-"generated_at": "2026-12-12T19:50:39+00:00",
+"generated_at": "2026-12-12T20:05:40+00:00",
 "count": 400,
 "items": [
+{
+"title": "Ολυμπιακός: Ανάρτηση για την τραγωδία στη Σερβία",
+"url": "https://www.gazzetta.gr/football/superleague/2594698/olympiakos-anartisi-gia-tin-tragodia-sti-serbia",
+"source": "gazzetta",
+"source_name": "Gazzetta",
+"official": false,
+"published": "2026-12-12T19:57+00:00",
+"sport": "football",
+"snippet": "Ο Ολυμπιακός έστειλε μήνυμα συμπαράστασης στον λαό της Σερβίας.",
+"also": [],
+"id": "b4fec43e713a"
+},
+{
+"title": "Ολυμπιακός: Ο Παναγιώτης Ρέτσος ζήτησε να μπει στην αποστολή παρά την ίωση",
+"url": "https://sportime.gr/podosfairo/olimpiakos-o-panagiotis-retsos-zitise-na-bi-stin-apostoli-para-tin-iosi?utm_source=rss&utm_medium=feed&utm_campaign=feed_all",
+"source": "sportime",
+"source_name": "Sportime",
+"official": false,
+"published": "2026-12-12T19:47+00:00",
+"sport": "football",
+"snippet": "Ο Παναγιώτης Ρέτσος ζήτησε από τον Ιμανόλ Αλγουαθίλ να συμπεριληφθεί στην αποστολή του Ολυμπιακού, παρά την ίωση που τον ταλαιπωρεί.",
+"also": [],
+"id": "d4176ef157ad"
+},
 {
 "title": "ΟΦΗ – Ολυμπιακός 0-3: Άνετο πέρασμα από Κρήτη οι Πειραιώτες",
 "url": "https://www.gazzetta.gr/volleyball/volley-league/2594691/ofi-olympiakos-0-3-aneto-perasma-apo-kriti-oi-peiraiotes",
@@ -5024,30 +5048,6 @@
 "snippet": "Στη Νότια Κορέα θα συνεχίσει την προπονητική του καριέρα ο άλλοτε τεχνικός του Ολυμπιακού, Πάουλο Μπέντο.",
 "also": [],
 "id": "2ebd0397d129"
-},
-{
-"title": "Οικονόμου: Όσα είπε στο Gazz Floor by Novibet για Παναθηναϊκό, Ολυμπιακό, Μάνο Παπαδόπουλο και ΕΟΚ",
-"url": "https://www.gazzetta.gr/basketball/basket-league/2593959/oikonomoy-osa-eipe-sto-gazz-floor-novibet-gia-panathinaiko",
-"source": "gazzetta",
-"source_name": "Gazzetta",
-"official": false,
-"published": "2026-12-10T13:00+00:00",
-"sport": "basket",
-"snippet": "Ο Νίκος Οικονόμου βρέθηκε καλεσμένος στο Gazz Floor by Novibet και παραχώρησε μία συνέντευξη εφ' όλης της ύλης και μίλησε για τα προβλήματα που ταλανίζουν το…",
-"also": [],
-"id": "f8488f0318fe"
-},
-{
-"title": "Με Σα για το «διπλό» οκτάδας ο Ολυμπιακός, χωρίς «πρέπει» ο ΟΦΗ στο «Da Luz», σκοράρει ο Παναθηναϊκός στην Γερμανία",
-"url": "https://www.sdna.gr/stoihima/1495251_me-sa-gia-diplo-oktadas-o-olympiakos-horis-prepei-o-ofi-sto-da-luz-skorarei-o",
-"source": "sdna",
-"source_name": "SDNA",
-"official": false,
-"published": "2026-12-10T12:54+00:00",
-"sport": "general",
-"snippet": "Βραδιά κομβικών αναμετρήσεων στην Ευρώπη για Ολυμπιακό, ΟΦΗ και Παναθηναϊκό, που αντιμετωπίζουν εκτός έδρας τις Τσέλιε...",
-"also": [],
-"id": "aa0fcfeae63a"
 }
 ]
 }
