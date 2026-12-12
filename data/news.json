@@ -1,7 +1,19 @@
 {
-"generated_at": "2026-12-12T19:05:11+00:00",
+"generated_at": "2026-12-12T19:20:18+00:00",
 "count": 400,
 "items": [
+{
+"title": "Ολυμπιακός: Το μήνυμα για τη μεγάλη τραγωδία στη Σερβία",
+"url": "https://www.gazzetta.gr/volleyball/2594680/olympiakos-minyma-gia-ti-megali-tragodia-sti-serbia",
+"source": "gazzetta",
+"source_name": "Gazzetta",
+"official": false,
+"published": "2026-12-12T19:17+00:00",
+"sport": "volley",
+"snippet": "Ο Ολυμπιακός έστειλε το δικό του μήνυμα συμπαράστασης στη Σερβία, μετά την έκρηξη σε εργοστάσιο πυρομαχικών.",
+"also": [],
+"id": "99a2da40e083"
+},
 {
 "title": "Τρινκιέρι: «Ο Ολυμπιακός ξέρει να τιμωρεί κάθε λάθος, θα χρειαστούμε τον υψηλότερο δυνατό βαθμό πειθαρχίας»",
 "url": "https://www.sdna.gr/mpasket/1496062_trinkieri-o-olympiakos-xerei-na-timorei-kathe-lathos-tha-hreiastoyme-ton-ypsilotero",
@@ -5036,18 +5048,6 @@
 "snippet": "Ο Τάιλερ Ντόρσεϊ ήταν στην προπόνηση του Ολυμπιακού πριν το ντέρμπι με τον Παναθηναϊκό.",
 "also": [],
 "id": "c0e31c3274c5"
-},
-{
-"title": "Χουάντσο για το Παναθηναϊκός – Ολυμπιακός: «Μεγαλύτερο ντέρμπι και από το Ρεάλ – Μπαρτσελόνα, θα είναι… πόλεμος»",
-"url": "https://www.novasports.gr/sport/mpasket/event/euroleague/article/15280111/xouantso-gia-to-panathinaikos-olympiakos-megalytero-ntermpi-kai-apo-to-real-mpartselona-tha-einai-polemos/",
-"source": "novasports",
-"source_name": "Novasports",
-"official": false,
-"published": "2026-12-10T12:19+00:00",
-"sport": "basket",
-"snippet": "Έτοιμος για τις απαιτήσεις του ντέρμπι «αιωνίων» εμφανίστηκε ο Χουάντσο Ερνανγκόμεθ, στις δηλώσεις του την παραμονή της αναμέτρησης του Παναθηναϊκού απέναντι…",
-"also": [],
-"id": "5b52d39761fa"
 }
 ]
 }
