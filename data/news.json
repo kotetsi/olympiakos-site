@@ -1,7 +1,19 @@
 {
-"generated_at": "2026-12-12T00:25:19+00:00",
+"generated_at": "2026-12-12T00:40:26+00:00",
 "count": 400,
 "items": [
+{
+"title": "Μποζίκας: «Οι αλλαγές μας πόνεσαν σε όλο το παιχνίδι»",
+"url": "https://www.sdna.gr/mpasket/1495791_mpozikas-oi-allages-mas-ponesan-se-olo-paihnidi",
+"source": "sdna",
+"source_name": "SDNA",
+"official": false,
+"published": "2026-12-12T00:35+00:00",
+"sport": "basket",
+"snippet": "Ο Γιώργος Μποζίκας μετά την ήττα του Ολυμπιακού στο ντέρμπι με τον Παναθηναϊκό, στάθηκε στην κούραση και τις απουσίες που είχαν οι «ερυθρόλευκοι».",
+"also": [],
+"id": "b41824aa974b"
+},
 {
 "title": "Ολυμπιακός: Απλά μαθηματικά και σύνθετα προβλήματα",
 "url": "https://sportday.gr/blogs/depollas/368327_olympiakos-apla-mathimatika-kai-syntheta-provlimata.html",
@@ -5083,18 +5095,6 @@
 "snippet": "Σε ένα ντέρμπι που τα είχε όλα, ο Ολυμπιακός νίκησε τον ΖΑΟΝ στο Ζηρίνειο με 3-2 σετ, στον εξ αναβολής αγώνα της 8ης αγωνιστικής. Οι ερυθρόλευκες βρέθηκαν με…",
 "also": [],
 "id": "46e68b91339b"
-},
-{
-"title": "Ολυμπιακός: Οι οδηγίες προς τους φιλάθλους του ενόψει Τσέλιε",
-"url": "https://www.sdna.gr/podosfairo/1495008_olympiakos-oi-odigies-pros-toys-filathloys-toy-enopsei-tselie",
-"source": "sdna",
-"source_name": "SDNA",
-"official": false,
-"published": "2026-12-09T19:15+00:00",
-"sport": "football",
-"snippet": "Η ΠΑΕ Ολυμπιακός ενημέρωσε τους φιλάθλους της για τη διαδικασία προσέλευσης στο γήπεδο της Τσέλιε, έπειτα από οδηγίες της σλοβενικής αστυνομίας.",
-"also": [],
-"id": "80ad38f26380"
 }
 ]
 }
