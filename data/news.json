@@ -1,7 +1,31 @@
 {
-"generated_at": "2026-12-13T14:45:22+00:00",
+"generated_at": "2026-12-13T15:00:31+00:00",
 "count": 400,
 "items": [
+{
+"title": "Superbet League 2: Νίκες για Πανιώνιο και Ολυμπιακό Β, ήττα για τον ΠΑΟΚ Β",
+"url": "https://www.metrosport.gr/superbet-league-2-nikes-gia-panionio-kai-olympiako-v-itta-gia-ton-paok-v-1336913",
+"source": "metrosport",
+"source_name": "Metrosport",
+"official": false,
+"published": "2026-12-13T14:57+00:00",
+"sport": "general",
+"snippet": "Ο Πανιώνιος επικράτησε με 2-0 της Ελλάς Σύρου, βρίσκοντας τις λύσεις στο δεύτερο ημίχρονο. Οι γηπεδούχοι άνοιξαν το σκορ στο 53ο λεπτό με τον Ντίας, ...",
+"also": [],
+"id": "b582c6ba626c"
+},
+{
+"title": "Live: Ατρόμητος – Ολυμπιακός (audio)",
+"url": "https://www.ertsports.gr/super-league/live-atromitos-olympiakos-audio/",
+"source": "ertsports",
+"source_name": "ERT Sports",
+"official": false,
+"published": "2026-12-13T14:50+00:00",
+"sport": "football",
+"snippet": "Ο Ατρόμητος φιλοξενεί τον Ολυμπιακό στο πλαίσιο της 14ης αγωνιστικής του πρωταθλήματος, με τους Πειραιώτες να έχουν ξεκάθαρο στόχο την νίκη για να πλησιάσουν…",
+"also": [],
+"id": "788e0cb764d5"
+},
 {
 "title": "Live Streaming: ΠΑΟΚ – Ολυμπιακός",
 "url": "https://www.ertsports.gr/bolei/volley-league-gynaikon/live-streaming-paok-olympiakos/",
@@ -13,6 +37,18 @@
 "snippet": "Το ντέρμπι του ΠΑΟΚ με τον Ολυμπιακό είναι αυτό το οποίο δεσπόζει στην αγωνιστική της Volley League, με την ΕΡΤ2 ΣΠΟΡ να είναι παρούσα σε ένα ακόμα μεγάλο…",
 "also": [],
 "id": "13bf9fcb6a25"
+},
+{
+"title": "Ατρόμητος - Ολυμπιακός",
+"url": "https://www.sdna.gr/podosfairo/1494369_atromitos-olympiakos",
+"source": "sdna",
+"source_name": "SDNA",
+"official": false,
+"published": "2026-12-13T14:45+00:00",
+"sport": "football",
+"snippet": "Ο Χρήστος Μανδάς αποκαλύπτει το μυστικό της αλματωδούς εξέλιξής του στη Λάτσιο, αμέσως μετά τον θρίαμβο επί της Ρόμα που έφερε τους «λατσιάλι» στο +6.",
+"also": [],
+"id": "2fc98138a648"
 },
 {
 "title": "Ολυμπιακός: Ο Γιώργος Μπαρτζώκας απάντησε στην κριτική του Sportime ότι «καίει» τον Σάσα Βεζένκοφ",
@@ -575,7 +611,15 @@
 "published": "2026-12-13T10:50+00:00",
 "sport": "basket",
 "snippet": "Ο Ολυμπιακός φιλοξενεί τον ΠΑΟΚ στην \"SUNEL Arena\" με στόχο την νίκη που θα τον κρατήσει ζωντανό στο κυνήγι της πρώτης θέσης, ενώ ο \"Δικέφαλος του Βορρά\" θέλει…",
-"also": [],
+"also": [
+{
+"source": "sdna",
+"source_name": "SDNA",
+"url": "https://www.sdna.gr/bolei/1496300_live-paok-olympiakos",
+"title": "Live: ΠΑΟΚ - Ολυμπιακός",
+"published": "2026-12-13T14:45+00:00"
+}
+],
 "id": "57e8e4ca9029"
 },
 {
@@ -5004,42 +5048,6 @@
 "snippet": "",
 "also": [],
 "id": "f7ba70aab814"
-},
-{
-"title": "Ολυμπιακός: Οι 17 βαθμοί και τα σενάρια για την οκτάδα του Europa League",
-"url": "https://sportime.gr/podosfairo/olimpiakos-i-17-vathmi-ke-ta-senaria-gia-tin-oktada-tou-europa-league?utm_source=rss&utm_medium=feed&utm_campaign=feed_all",
-"source": "sportime",
-"source_name": "Sportime",
-"official": false,
-"published": "2026-12-10T19:53+00:00",
-"sport": "football",
-"snippet": "Ο Ολυμπιακός έχει 11 βαθμούς στο Europa League και κυνηγά την απευθείας πρόκριση στους «16». Τα σενάρια για την οκτάδα και οι δύο αναμετρήσεις.",
-"also": [],
-"id": "a41260e7ca7d"
-},
-{
-"title": "Τσέλιε – Ολυμπιακός 1-1: Τα highlights του ματς (vid)",
-"url": "https://www.gazzetta.gr/football/europa-league/2594115/tselie-olympiakos-1-1-ta-highlights-toy-mats-vid",
-"source": "gazzetta",
-"source_name": "Gazzetta",
-"official": false,
-"published": "2026-12-10T19:50+00:00",
-"sport": "football",
-"snippet": "Ο Ολυμπιακός πάλεψε και έχασε πολλές ευκαιρίες απέναντι στην Τσέλιε μένοντας ωστόσο στο 1-1 με τους Σλοβένους. Δείτε τις καλύτερες στιγμές του αγώνα.",
-"also": [],
-"id": "2b0693a60386"
-},
-{
-"title": "Βαθμολογία UEFA: Ο Ολυμπιακός έδωσε 200 βαθμούς στην Ελλάδα - Στους 487 η διαφορά από την Τσεχία",
-"url": "https://sportime.gr/podosfairo/vathmologia-uefa-o-olimpiakos-edose-200-vathmous-stin-ellada-stous-487-i-diafora-apo-tin-tsechia?utm_source=rss&utm_medium=feed&utm_campaign=feed_all",
-"source": "sportime",
-"source_name": "Sportime",
-"official": false,
-"published": "2026-12-10T19:50+00:00",
-"sport": "football",
-"snippet": "Ο Ολυμπιακός πρόσθεσε 200 βαθμούς στην Ελλάδα με την ισοπαλία απέναντι στην Τσέλιε και η διαφορά από την Τσεχία στη βαθμολογία της UEFA αυξήθηκε στους 487.",
-"also": [],
-"id": "6513de5a16c2"
 }
 ]
 }
