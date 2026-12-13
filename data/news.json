@@ -1,7 +1,31 @@
 {
-"generated_at": "2026-12-13T16:01:00+00:00",
+"generated_at": "2026-12-13T16:16:07+00:00",
 "count": 400,
 "items": [
+{
+"title": "Ατρόμητος - Ολυμπιακός: Ο Περέα το 1-0, ο Φορτούνης ισοφάρισε",
+"url": "https://www.gazzetta.gr/football/superleague/2594862/atromitos-olympiakos-o-perea-1-0-o-fortoynis-isofarise",
+"source": "gazzetta",
+"source_name": "Gazzetta",
+"official": false,
+"published": "2026-12-13T16:11+00:00",
+"sport": "football",
+"snippet": "Τα γκολ του Περέα και του Φορτούνη στην αναμέτρηση Ατρόμητος - Ολυμπιακός.",
+"also": [],
+"id": "e64bee35b983"
+},
+{
+"title": "Παγιαρές: «Τρεις σημαντικοί βαθμοί»",
+"url": "https://www.olympiacos.org/2026/12/13/pagiares-treis-simantikoi-vathmoi/",
+"source": "olympiacos-org",
+"source_name": "Olympiacos.org",
+"official": true,
+"published": "2026-12-13T16:04+00:00",
+"sport": "general",
+"snippet": "Η δήλωση του προπονητή του Ολυμπιακού Κ23, μετά τη νίκη επί του Πύργου.",
+"also": [],
+"id": "58c088a80ffb"
+},
 {
 "title": "Ολυμπιακός: Βρίσκει το φάρμακο για τα προβλήματά του",
 "url": "https://www.gazzetta.gr/basketball/basket-league/2594853/olympiakos-briskei-farmako-gia-ta-problimata-toy",
@@ -5039,30 +5063,6 @@
 "snippet": "«Ενδοοικογενειακό» όχι του Ολυμπιακού στη Νότιγχαμ, καθώς ο αγγλικός σύλλογος ήθελε να κάνει δικό του τον Πουέρτα στη μεταγραφική περίοδο του...",
 "also": [],
 "id": "867ae1489096"
-},
-{
-"title": "Ολυμπιακός: 28 τελικές, ένα γκολ - Οι αριθμοί της αναποτελεσματικότητας είναι ακόμα χειρότεροι από αυτό που φαίνεται",
-"url": "https://sportime.gr/podosfairo/olimpiakos-28-telikes-ena-gkol-i-arithmi-tis-anapotelesmatikotitas-ine-akoma-chiroteri-apo-afto-pou-fenete?utm_source=rss&utm_medium=feed&utm_campaign=feed_all",
-"source": "sportime",
-"source_name": "Sportime",
-"official": false,
-"published": "2026-12-10T20:15+00:00",
-"sport": "football",
-"snippet": "Ο Ολυμπιακός είχε 28 τελικές απέναντι στην Τσέλιε αλλά πέτυχε μόλις ένα γκολ. Οι αριθμοί αναδεικνύουν το πρόβλημα στην ποιότητα των ευκαιριών.",
-"also": [],
-"id": "59c1f6eb01e4"
-},
-{
-"title": "Ισόπαλος με NK Celje στη Σλοβενία",
-"url": "https://www.olympiacos.org/2026/12/10/isopalos-me-nk-celje-sti-slovenia/",
-"source": "olympiacos-org",
-"source_name": "Olympiacos.org",
-"official": true,
-"published": "2026-12-10T20:13+00:00",
-"sport": "football",
-"snippet": "Τον βαθμό της ισοπαλίας πήρε ο Ολυμπιακός εκτός έδρας κόντρα στην NK Celje, με το τελικό 1-1, για τη League Phase του UEFA Europa League.",
-"also": [],
-"id": "a8b806ddd4fb"
 }
 ]
 }
