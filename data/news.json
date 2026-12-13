@@ -1,7 +1,31 @@
 {
-"generated_at": "2026-12-13T08:27:08+00:00",
+"generated_at": "2026-12-13T08:42:16+00:00",
 "count": 400,
 "items": [
+{
+"title": "Η εξάδα ξένων του ΠΑΟΚ για το ντέρμπι με τον Ολυμπιακό",
+"url": "https://www.metrosport.gr/i-exada-xenon-toy-paok-gia-to-ntermpi-me-ton-olympiako-1336873",
+"source": "metrosport",
+"source_name": "Metrosport",
+"official": false,
+"published": "2026-12-13T08:39+00:00",
+"sport": "general",
+"snippet": "Μεγάλο τεστ κορυφής για τον ΠΑΟΚ, ο οποίος φιλοξενείται στη Sunel Arena (13/12, 13:00) από τον Ολυμπιακό, με στόχο να διευρύνει σε 10 τις συνεχόμενες ...",
+"also": [],
+"id": "f59f7179cb95"
+},
+{
+"title": "Ολυμπιακός: Δύο τραυματισμοί στον Ερυθρό Αστέρα περιπλέκουν τη μεταγραφή του Κρις Τζόουνς",
+"url": "https://sportime.gr/basket/olimpiakos-dio-travmatismi-ston-erithro-astera-periplekoun-ti-metagrafi-tou-kris-tzoouns?utm_source=rss&utm_medium=feed&utm_campaign=feed_all",
+"source": "sportime",
+"source_name": "Sportime",
+"official": false,
+"published": "2026-12-13T08:23+00:00",
+"sport": "basket",
+"snippet": "Οι τραυματισμοί των Τζάρεντ Μπάτλερ και Ντέιβιντ Κράμερ στον Ερυθρό Αστέρα δημιουργούν νέα δεδομένα για τον Κρις Τζόουνς και τον Ολυμπιακό.",
+"also": [],
+"id": "536ca10f62d8"
+},
 {
 "title": "Super League: Η Τούμπα κλέβει την παράσταση – Δοκιμασία για Ολυμπιακό και ευκαιρία για ΑΕΚ",
 "url": "http://www.sport-fm.gr/article/5167252",
@@ -4987,30 +5011,6 @@
 "snippet": "Ο Ρομάν Γιάρεμτσουκ θα ξεκινήσει στην κορυφή της επίθεσης, ενώ ο Σαντιάγκο Έσε, τελικά θα είναι στον πάγκο. Δείτε και ένα πολύ όμορφο βίντεο πριν την έναρξη…",
 "also": [],
 "id": "e59d9c4d5a15"
-},
-{
-"title": "Ολυμπιακός: Με Γιάρεμτσουκ στην κορυφή και Σα στον άξονα κόντρα στην Τσέλιε",
-"url": "https://www.sdna.gr/podosfairo/1495332_olympiakos-me-giaremtsoyk-stin-koryfi-kai-sa-ston-axona-kontra-stin-tselie",
-"source": "sdna",
-"source_name": "SDNA",
-"official": false,
-"published": "2026-12-10T16:33+00:00",
-"sport": "football",
-"snippet": "Γνωστή έγινε η ενδεκάδα του Ολυμπιακού για την αναμέτρηση με την Τσέλιε στη Σλοβενία, με τον Έσε να μένει στον πάγκο.",
-"also": [],
-"id": "c95668cd5f3c"
-},
-{
-"title": "Η ενδεκάδα του Ολυμπιακού απέναντι στη Τσέλιε",
-"url": "https://www.ertsports.gr/podosfairo/europa-league/i-endekada-tou-olympiakou-apenanti-sti-tselie/",
-"source": "ertsports",
-"source_name": "ERT Sports",
-"official": false,
-"published": "2026-12-10T16:33+00:00",
-"sport": "football",
-"snippet": "Ο Ιμανόλ Αλγουαθίλ έκανε γνωστές τις επιλογές του για την αναμέτρηση του Ολυμπιακού απέναντι στην Τσέλιε στη Σλοβενία στο πλαίσιο της 6ης αγωνιστικής της…",
-"also": [],
-"id": "ecbe12faf68d"
 }
 ]
 }
