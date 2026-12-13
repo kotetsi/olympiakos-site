@@ -1,7 +1,31 @@
 {
-"generated_at": "2026-12-13T19:17:36+00:00",
+"generated_at": "2026-12-13T19:32:51+00:00",
 "count": 400,
 "items": [
+{
+"title": "Superleague, η βαθμολογία: Ο Παναθηναϊκός σταθερά στο +7 από τον Ολυμπιακό και +10 από την ΑΕΚ!",
+"url": "https://www.gazzetta.gr/football/superleague/2594937/superleague-i-bathmologia-o-panathinaikos-stathera-sto-7-apo-ton",
+"source": "gazzetta",
+"source_name": "Gazzetta",
+"official": false,
+"published": "2026-12-13T19:30+00:00",
+"sport": "football",
+"snippet": "Ο Παναθηναϊκός με το «μεγάλο διπλό» στην Τούμπα, βρίσκεται στο +7 από τον Ολυμπιακό και στο +10 από την ΑΕΚ που πάντως έχουν αντίστοιχα ένα και δύο ματς…",
+"also": [],
+"id": "48a90fce33f9"
+},
+{
+"title": "Η Χόφενχαϊμ πάτησε την Μπάγερν και αυτή την ομάδα ο Ολυμπιακός πρέπει να την... κερδίσει",
+"url": "https://sportime.gr/podosfairo/i-chofenchaim-patise-tin-bagern-ke-afti-tin-omada-o-olimpiakos-prepi-na-tin-kerdisi?utm_source=rss&utm_medium=feed&utm_campaign=feed_all",
+"source": "sportime",
+"source_name": "Sportime",
+"official": false,
+"published": "2026-12-13T19:14+00:00",
+"sport": "football",
+"snippet": "Η Χόφενχαϊμ νίκησε με 3-1 την Μπάγερν Μονάχου και έστειλε ηχηρό μήνυμα στον Ολυμπιακό ενόψει της αναμέτρησής τους στο Europa League.",
+"also": [],
+"id": "6d3b1b1af226"
+},
 {
 "title": "Αλγκουαθίλ: «Να είμαστε πιο εύστοχοι, ο Φορτούνης βοήθησε πολύ»",
 "url": "https://www.gazzetta.gr/football/superleague/2594918/algkoyathil-na-eimaste-pio-eystohoi-o-fortoynis-boithise-poly",
@@ -171,14 +195,14 @@
 "id": "a4c3c992eb95"
 },
 {
-"title": "Σακ ΜακΚίσικ ξανά στον Ολυμπιακό: Ο Αμερικανός “έδωσε” τον εκστασιασμένο Φουρνιέ!",
+"title": "ΜακΚίσικ ξανά στον Ολυμπιακό: Ο “Σακ”… έδωσε τον εκστασιασμένο Φουρνιέ!",
 "url": "https://www.eurohoops.net/el/euroleague-el-2/2049221/makkisik-xana-ston-olimpiako-o-amerikanos-edose-ton-ekstasiasmeno-fournie/",
 "source": "eurohoops",
 "source_name": "Eurohoops",
 "official": false,
 "published": "2026-12-13T17:51+00:00",
 "sport": "basket",
-"snippet": "Ο Σακίλ ΜακΚίσικ επιστρέφει στον Ολυμπιακό και ο Εβάν Φουρνιέ δεν έκρυψε τον ενθουσιασμό του. The post Σακ ΜακΚίσικ ξανά στον Ολυμπιακό: Ο Αμερικανός “έδωσε”…",
+"snippet": "Ο Σακίλ ΜακΚίσικ επιστρέφει στον Ολυμπιακό και ο Εβάν Φουρνιέ δεν έκρυψε τον ενθουσιασμό του. The post ΜακΚίσικ ξανά στον Ολυμπιακό: Ο “Σακ”… έδωσε τον…",
 "also": [],
 "id": "c51900b2cef7"
 },
@@ -5024,30 +5048,6 @@
 "snippet": "Ο Γιάννης Γκούμας έκανε στο Gazzetta Magazino Post Game by Elabet την πρόβλεψη του για τον επικείμενο αγώνα του Ολυμπιακού κόντρα στη Χόφενχαϊμ στο Europa…",
 "also": [],
 "id": "4ddcf52502f4"
-},
-{
-"title": "Σταματέλος: «Πήγε να χάσει με… μιάμιση φάση ο Ολυμπιακός – Έλειψε η ποιότητα στα άκρα»",
-"url": "http://www.sport-fm.gr/article/5166809",
-"source": "sport-fm",
-"source_name": "Sport FM",
-"official": false,
-"published": "2026-12-11T08:45+00:00",
-"sport": "general",
-"snippet": "Το ρεπορτάζ του Ολυμπιακού από τον Νίκο Σταματέλο στον bwinΣΠΟΡ FM 94,6.",
-"also": [],
-"id": "8413d0569d7e"
-},
-{
-"title": "Europa League: Οι πιθανότητες Ολυμπιακού και ΟΦΗ (pic)",
-"url": "https://www.novasports.gr/sport/podosfairo/event/uefa-europa-league/article/15281940/europa-league-oi-pithanotites-olympiakou-kai-ofi-pic/",
-"source": "novasports",
-"source_name": "Novasports",
-"official": false,
-"published": "2026-12-11T08:29+00:00",
-"sport": "football",
-"snippet": "Σύμφωνα με τη «Football Meets Data», οι «ερυθρόλευκοι» έχουν πλέον 39% πιθανότητες για να βρεθούν στην πρώτη οκτάδα της LeaguePhase του EuropaLeαgue. Αυτή τη…",
-"also": [],
-"id": "81fc53c06aa6"
 }
 ]
 }
