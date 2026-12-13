@@ -1,7 +1,31 @@
 {
-"generated_at": "2026-12-13T12:44:14+00:00",
+"generated_at": "2026-12-13T12:59:22+00:00",
 "count": 400,
 "items": [
+{
+"title": "Ολυμπιακός Β - ΠΑΣ Πύργος",
+"url": "https://www.sdna.gr/podosfairo/1495878_olympiakos-b-pas-pyrgos",
+"source": "sdna",
+"source_name": "SDNA",
+"official": false,
+"published": "2026-12-13T12:55+00:00",
+"sport": "football",
+"snippet": "Παρακολουθείστε ζωντανά την εξέλιξη όλων των σημερινών αναμετρήσεων της Γ' Εθνικής.",
+"also": [],
+"id": "d2518b6b58d7"
+},
+{
+"title": "Οι επόμενοι αντίπαλοι Ολυμπιακού και ΠΑΟΚ στο μπάσκετ μέχρι το τέλος του 2026",
+"url": "https://sportime.gr/basket/i-epomeni-antipali-olimpiakou-ke-paok-sto-basket-mechri-to-telos-tou-2026?utm_source=rss&utm_medium=feed&utm_campaign=feed_all",
+"source": "sportime",
+"source_name": "Sportime",
+"official": false,
+"published": "2026-12-13T12:44+00:00",
+"sport": "basket",
+"snippet": "Το πρόγραμμα του Ολυμπιακού και του ΠΑΟΚ στο μπάσκετ μετά το μεταξύ τους ντέρμπι στη SUNEL Arena και μέχρι το τέλος του 2026 σε Ελλάδα και Ευρώπη.",
+"also": [],
+"id": "57652ebb06f1"
+},
 {
 "title": "Ολυμπιακός – ΠΑΟΚ: Ο Ταϊρί το έβαλε από το… σπίτι του (video)",
 "url": "https://www.eurohoops.net/el/heba-el/2048975/olimpiakos-paok-o-tairi-to-evale-apo-to-spiti-tou-video/",
@@ -5000,30 +5024,6 @@
 "snippet": "Ο πρώην παίκτης του Παναθηναϊκού, Μπέντζαμιν Βέρμπιτς, άνοιξε το σκορ για την Τσέλιε στον εντός έδρας αγώνα με τον Ολυμπιακό, με τρομερό γκολ.",
 "also": [],
 "id": "e509c2778a78"
-},
-{
-"title": "Ασύλληπτο και άπιαστο σουτ του Βέρμπιτς, 1-0 η Τσέλιε κόντρα στον Ολυμπιακό!",
-"url": "http://www.sport-fm.gr/article/5166697",
-"source": "sport-fm",
-"source_name": "Sport FM",
-"official": false,
-"published": "2026-12-10T18:20+00:00",
-"sport": "general",
-"snippet": "Ο Μπένιαμιν Βέρμπιτς με ασύλληπτο σουτ άνοιξε το σκορ για την Τσέλιε κόντρα στον Ολυμπιακό.",
-"also": [],
-"id": "25b787329ae5"
-},
-{
-"title": "Τσέλιε-Ολυμπιακός: 1-0 με γκολάρα πρώην του Παναθηναϊκού!",
-"url": "https://www.metrosport.gr/tselie-olympiakos-1-0-me-gkolara-proin-toy-panathinaikoy-1336611",
-"source": "metrosport",
-"source_name": "Metrosport",
-"official": false,
-"published": "2026-12-10T18:20+00:00",
-"sport": "football",
-"snippet": "Με ένα εκπληκτικό γκολ του Μπένιαμιν Βέρμπιτς, η Τσέλιε πήρε το προβάδισμα απέναντι στον Ολυμπιακό, γράφοντας το 1-0 στο 25ο λεπτό της αναμέτρησης, ...",
-"also": [],
-"id": "16be9d8a180f"
 }
 ]
 }
