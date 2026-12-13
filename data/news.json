@@ -1,7 +1,31 @@
 {
-"generated_at": "2026-12-13T15:45:57+00:00",
+"generated_at": "2026-12-13T16:01:00+00:00",
 "count": 400,
 "items": [
+{
+"title": "Ολυμπιακός: Βρίσκει το φάρμακο για τα προβλήματά του",
+"url": "https://www.gazzetta.gr/basketball/basket-league/2594853/olympiakos-briskei-farmako-gia-ta-problimata-toy",
+"source": "gazzetta",
+"source_name": "Gazzetta",
+"official": false,
+"published": "2026-12-13T16:00+00:00",
+"sport": "basket",
+"snippet": "Ο Παναγιώτης Ραμαντάνης γράφει για τη νίκη του Ολυμπιακού στο ντέρμπι με τον ΠΑΟΚ και τις λύσεις του Γιώργου Μπαρτζώκα, σε ένα παιχνίδι που έπρεπε να…",
+"also": [],
+"id": "9bfc38626563"
+},
+{
+"title": "Εντυπωσιακός ο Ολυμπιακός Κ23, 5-2 τον Πύργο",
+"url": "https://www.olympiacos.org/2026/12/13/entyposiakos-o-olympiakos-k23-5-2-ton-pyrgo/",
+"source": "olympiacos-org",
+"source_name": "Olympiacos.org",
+"official": true,
+"published": "2026-12-13T15:52+00:00",
+"sport": "football",
+"snippet": "Σημαντική νίκη για τους «ερυθρόλευκους» στο Ρέντη, για τη 15η αγωνιστική της Super League 2.",
+"also": [],
+"id": "42a44f360afe"
+},
 {
 "title": "Ολυμπιακός Β - ΠΑΣ Πύργος 5-2",
 "url": "https://www.sdna.gr/podosfairo/1496312_olympiakos-b-pas-pyrgos-5-2",
@@ -5039,30 +5063,6 @@
 "snippet": "Τον βαθμό της ισοπαλίας πήρε ο Ολυμπιακός εκτός έδρας κόντρα στην NK Celje, με το τελικό 1-1, για τη League Phase του UEFA Europa League.",
 "also": [],
 "id": "a8b806ddd4fb"
-},
-{
-"title": "Αντύπας: «Έπρεπε να το πάρει το παιχνίδι ο Ολυμπιακός - Να γίνει πιο αποτελεσματικός»",
-"url": "http://www.sport-fm.gr/article/5166716",
-"source": "sport-fm",
-"source_name": "Sport FM",
-"official": false,
-"published": "2026-12-10T20:05+00:00",
-"sport": "general",
-"snippet": "Το σχόλιο του Ηρακλή Αντύπα για την ισοπαλία του Ολυμπιακού με την Τσέλιε, στον bwinΣΠΟΡ FM 94,6.",
-"also": [],
-"id": "e02212ea4cf3"
-},
-{
-"title": "Ολυμπιακός: Το πρόγραμμα μέχρι το φινάλε της League Phase",
-"url": "https://www.sdna.gr/podosfairo/1495396_olympiakos-programma-mehri-finale-tis-league-phase",
-"source": "sdna",
-"source_name": "SDNA",
-"official": false,
-"published": "2026-12-10T20:00+00:00",
-"sport": "football",
-"snippet": "Μετά την ισοπαλία με την Τσέλιε στη Σλοβενία, ο Ολυμπιακός έχει μπροστά του δύο ακόμη αναμετρήσεις στη League Phase του Europa League.",
-"also": [],
-"id": "7135fb108c7a"
 }
 ]
 }
