@@ -494,5 +494,35 @@
   "b_team": false,
   "comp": "EuroLeague 2026/27",
   "round": ""
+ },
+ "2026-12-19-olympiakos-v-paok-v": {
+  "title": "Ολυμπιακός Β' - ΠΑΟΚ Β'",
+  "home": "Ολυμπιακός Β'",
+  "away": "ΠΑΟΚ Β'",
+  "opp": "ΠΑΟΚ Β'",
+  "oly_home": true,
+  "start": "2026-12-19T12:45+00:00",
+  "channels": [
+   "ΕΡΤ2"
+  ],
+  "sport": "football",
+  "b_team": true,
+  "comp": "",
+  "round": "16η Αγωνιστική"
+ },
+ "2026-12-19-olympiakos-kifisia": {
+  "title": "Ολυμπιακός - Κηφισιά",
+  "home": "Ολυμπιακός",
+  "away": "Κηφισιά",
+  "opp": "Κηφισιά",
+  "oly_home": true,
+  "start": "2026-12-19T17:30+00:00",
+  "channels": [
+   "ΕΡΤ2"
+  ],
+  "sport": "volley",
+  "b_team": false,
+  "comp": "Volley League Ανδρών 2026-27",
+  "round": "9η αγωνιστική"
  }
 }
