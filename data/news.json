@@ -1,7 +1,43 @@
 {
-"generated_at": "2026-12-13T11:13:38+00:00",
+"generated_at": "2026-12-13T11:28:40+00:00",
 "count": 400,
 "items": [
+{
+"title": "Ατρόμητος – Ολυμπιακός: Η ώρα και το κανάλι του αγώνα",
+"url": "https://sportime.gr/podosfairo/atromitos-olimpiakos-i-ora-ke-to-kanali-tou-agona?utm_source=rss&utm_medium=feed&utm_campaign=feed_all",
+"source": "sportime",
+"source_name": "Sportime",
+"official": false,
+"published": "2026-12-13T11:15+00:00",
+"sport": "football",
+"snippet": "Ο Ολυμπιακός αντιμετωπίζει τον Ατρόμητο στο Περιστέρι για τη 14η αγωνιστική της Super League. Η ώρα έναρξης και το κανάλι μετάδοσης του αγώνα.",
+"also": [],
+"id": "3ac374d45c9f"
+},
+{
+"title": "Ολυμπιακός - ΠΑΟΚ: Στη Sunel Arena o Ντόρσεϊ",
+"url": "https://www.gazzetta.gr/basketball/basket-league/2594792/olympiakos-paok-sti-sunel-arena-o-ntorsei",
+"source": "gazzetta",
+"source_name": "Gazzetta",
+"official": false,
+"published": "2026-12-13T11:14+00:00",
+"sport": "basket",
+"snippet": "Ο Τάιλερ Ντόρσεϊ βρίσκεται στη Sunel Arena για το παιχνίδι του Ολυμπιακού κόντρα στον ΠΑΟΚ.",
+"also": [],
+"id": "ccabddb9dfa2"
+},
+{
+"title": "Ολυμπιακός - ΠΑΟΚ: Η αγκαλιά και η κουβέντα Μπαρτζώκα - Τρινκιέρι (vid)",
+"url": "https://www.gazzetta.gr/basketball/basket-league/2594791/olympiakos-paok-i-agkalia-kai-i-koybenta-mpartzoka-trinkieri-vid",
+"source": "gazzetta",
+"source_name": "Gazzetta",
+"official": false,
+"published": "2026-12-13T11:13+00:00",
+"sport": "basket",
+"snippet": "Γιώργος Μπαρτζώκας και Αντρέα Τρινκιέρι είχαν τετ-α-τετ σε πολύ καλό κλίμα πριν το τζάμπολ στο Ολυμπιακός - ΠΑΟΚ (13/12, 13:00, LIVE στο Gazzetta).",
+"also": [],
+"id": "8f1a38efee19"
+},
 {
 "title": "Τόνι Πάρκερ στο Eurohoops: “Ολυμπιακός για repeat, πολύ δυνατός κι ο Παναθηναϊκός”",
 "url": "https://www.eurohoops.net/el/euroleague-el-2/2048897/toni-parker-sto-eurohoops-olimpiakos-gia-repeat-poli-dinatos-ki-o-panathinaikos/",
@@ -87,6 +123,18 @@
 "id": "e073b641c173"
 },
 {
+"title": "Χωρίς Βεζένκοφ ο Ολυμπιακός απέναντι στον ΠΑΟΚ",
+"url": "https://www.ertsports.gr/mpasket/gbl/xoris-vezenkof-o-olympiakos-apenanti-ston-paok/",
+"source": "ertsports",
+"source_name": "ERT Sports",
+"official": false,
+"published": "2026-12-13T10:01+00:00",
+"sport": "basket",
+"snippet": "Ο Γιώργος Μπαρτζώκας δεν θα έχει στην διάθεση του τον Σάσα Βεζένκοφ, ο οποίος ταλαιπωρείται από μυϊκό σπασμό στον δικέφαλο, γεγονός που τον άφησε και εκτός του…",
+"also": [],
+"id": "0695b6c147d9"
+},
+{
 "title": "Χωρίς Βεζένκοφ ο Ολυμπιακός κόντρα στον ΠΑΟΚ - Εκτός ΜακΙντάιρ και Τζόουνς",
 "url": "https://www.sdna.gr/mpasket/1496222_horis-bezenkof-o-olympiakos-kontra-ston-paok-ektos-makintair-kai-tzooyns",
 "source": "sdna",
@@ -96,6 +144,13 @@
 "sport": "basket",
 "snippet": "Χωρίς τον Σάσα Βεζένκοφ θα παραταχθεί ο Ολυμπιακός κόντρα στον ΠΑΟΚ (13:00) για την 10η αγωνιστική της GBL.",
 "also": [
+{
+"source": "sport-fm",
+"source_name": "Sport FM",
+"url": "http://www.sport-fm.gr/article/5167283",
+"title": "Οριστικά χωρίς Βεζένκοφ ο Ολυμπιακός με ΠΑΟΚ-Εκτός και οι ΜακΙντάιρ και Τζόουνς",
+"published": "2026-12-13T09:57+00:00"
+},
 {
 "source": "sportday",
 "source_name": "Sportday",
@@ -119,26 +174,6 @@
 }
 ],
 "id": "f80e41cb7782"
-},
-{
-"title": "Οριστικά χωρίς Βεζένκοφ ο Ολυμπιακός με ΠΑΟΚ",
-"url": "http://www.sport-fm.gr/article/5167283",
-"source": "sport-fm",
-"source_name": "Sport FM",
-"official": false,
-"published": "2026-12-13T09:57+00:00",
-"sport": "general",
-"snippet": "Χωρίς Βεζένκοφ ο Ολυμπιακός κόντρα στον ΠΑΟΚ (13:00, ΣΚΑΪ και ΣΠΟΡ FM TV).",
-"also": [
-{
-"source": "ertsports",
-"source_name": "ERT Sports",
-"url": "https://www.ertsports.gr/mpasket/gbl/xoris-vezenkof-o-olympiakos-apenanti-ston-paok/",
-"title": "Χωρίς Βεζένκοφ ο Ολυμπιακός απέναντι στον ΠΑΟΚ",
-"published": "2026-12-13T10:01+00:00"
-}
-],
-"id": "deb6c1d2af49"
 },
 {
 "title": "Ολυμπιακός: Δεν θα πάθετε και τίποτα, άμα κάνετε και καμία…",
@@ -4989,42 +5024,6 @@
 "snippet": "Ο Μπέντζαμιν Βέρμπιτς άνοιξε το σκορ για την Τσέλιε στο 25' με ένα εντυπωσιακό σουτ έξω από την περιοχή.",
 "also": [],
 "id": "c9f514aadf8b"
-},
-{
-"title": "Ολυμπιακός : Το ερώτημα με τον Ντόρσεϊ είναι γιατί δεν το έλεγε από το καλοκαίρι…",
-"url": "https://sportime.gr/basket/olimpiakos-to-erotima-me-ton-ntorsei-ine-giati-den-to-elege-apo-to-kalokeri?utm_source=rss&utm_medium=feed&utm_campaign=feed_all",
-"source": "sportime",
-"source_name": "Sportime",
-"official": false,
-"published": "2026-12-10T18:15+00:00",
-"sport": "basket",
-"snippet": "Η στάση του Τάιλερ Ντόρσεϊ στον Ολυμπιακό, οι συζητήσεις του καλοκαιριού για την ανανέωση του συμβολαίου του και οι επικείμενες εξελίξεις με τον ΠΑΟΚ.",
-"also": [],
-"id": "b7cee3d05c24"
-},
-{
-"title": "Τσέλιε – Ολυμπιακός: Καταπληκτική ενέργεια του Ζέλσον, άστοχος ο Φορτούνης (vid)",
-"url": "https://www.sdna.gr/podosfairo/1495349_tselie-olympiakos-katapliktiki-energeia-toy-zelson-astohos-o-fortoynis-vid",
-"source": "sdna",
-"source_name": "SDNA",
-"official": false,
-"published": "2026-12-10T18:11+00:00",
-"sport": "football",
-"snippet": "Ο Ζέλσον Μαρτίνς δημιούργησε ακόμη μία ευκαιρία για τον Ολυμπιακό, με τον Κώστα Φορτούνη να αστοχεί.",
-"also": [],
-"id": "f96ede5a3f95"
-},
-{
-"title": "Τσέλιε – Ολυμπιακός: Παρουσία Τσέφεριν ο αγώνας στη Σλοβενία",
-"url": "https://www.gazzetta.gr/football/europa-league/2594073/tselie-olympiakos-paroysia-tseferin-o-agonas-sti-slobenia",
-"source": "gazzetta",
-"source_name": "Gazzetta",
-"official": false,
-"published": "2026-12-10T18:07+00:00",
-"sport": "football",
-"snippet": "Όπως αναμενόταν να γίνει ο Αλεξάντερ Τσέφεριν ως Σλοβένος δεν έχασε την ευκαιρία να δει από κοντά το Τσέλιε – Ολυμπιακός.",
-"also": [],
-"id": "b94329930b70"
 }
 ]
 }
