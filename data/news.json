@@ -1,7 +1,19 @@
 {
-"generated_at": "2026-12-13T05:55:42+00:00",
+"generated_at": "2026-12-13T06:10:48+00:00",
 "count": 400,
 "items": [
+{
+"title": "Οι αθλητικές μεταδόσεις της ημέρας: Πού θα δούμε Ολυμπιακός-ΠΑΟK στην GBL και ΠΑΟΚ-Παναθηναϊκός στο ποδόσφαιρο",
+"url": "https://www.sdna.gr/monimes-stiles/metadoseis-tv/1496188_oi-athlitikes-metadoseis-tis-imeras-poy-tha-doyme-olympiakos",
+"source": "sdna",
+"source_name": "SDNA",
+"official": false,
+"published": "2026-12-13T05:34+00:00",
+"sport": "basket",
+"snippet": "Σπουδαία ντέρμπι σε ποδόσφαιρο και μπάσκετ, στις αθλητικές μεταδόσεις της Κυριακής (13/12).",
+"also": [],
+"id": "1b5d7930990e"
+},
 {
 "title": "Ολυμπιακός: Η τακτική των ερυθρολεύκων εντυπωσίασε ακόμη και το ChatGPT",
 "url": "https://sportime.gr/basket/olimpiakos-i-taktiki-ton-erithrolefkon-entiposiase-akomi-ke-to-chatgpt?utm_source=rss&utm_medium=feed&utm_campaign=feed_all",
@@ -5036,18 +5048,6 @@
 }
 ],
 "id": "1dcfabb40076"
-},
-{
-"title": "ΠΑΟΚ: Με Άντερσον απέναντι στον Ολυμπιακό-Δηλώθηκε στην GBL",
-"url": "https://www.metrosport.gr/paok-me-anterson-apenanti-ston-olympiako-dilothike-stin-gbl-1336593",
-"source": "metrosport",
-"source_name": "Metrosport",
-"official": false,
-"published": "2026-12-10T15:15+00:00",
-"sport": "basket",
-"snippet": "Μία σημαντική επιπλέον επιλογή προστίθεται στα χέρια του Αντρέα Τρινκιέρι ενόψει της αναμέτρησης του ΠΑΟΚ με τον Ολυμπιακό, καθώς ο Τζάστιν Άντερσον ...",
-"also": [],
-"id": "577ad1a9f828"
 }
 ]
 }
