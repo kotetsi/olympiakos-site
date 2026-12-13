@@ -1,7 +1,31 @@
 {
-"generated_at": "2026-12-13T14:15:07+00:00",
+"generated_at": "2026-12-13T14:30:20+00:00",
 "count": 400,
 "items": [
+{
+"title": "Ολυμπιακός - ΠΑΟΚ: Το τετ-α-τετ Ντόρσεϊ - Τρινκιέρι",
+"url": "https://www.gazzetta.gr/basketball/basket-league/2594831/olympiakos-paok-tet-tet-ntorsei-trinkieri",
+"source": "gazzetta",
+"source_name": "Gazzetta",
+"official": false,
+"published": "2026-12-13T14:21+00:00",
+"sport": "basket",
+"snippet": "Αντρέα Τρινκιέρι και Τάιλερ Ντόρσεϊ είχαν τετ-α-τετ μετά το τέλος του ντέρμπι Ολυμπιακός - ΠΑΟΚ στη SUNEL Arena.",
+"also": [],
+"id": "fd84408eaf4a"
+},
+{
+"title": "Η ενδεκάδα του Ολυμπιακού για την αναμέτρηση με τον Ατρόμητο",
+"url": "https://www.ertsports.gr/super-league/i-endekada-tou-olympiakou-gia-tin-anametrisi-me-ton-atromito/",
+"source": "ertsports",
+"source_name": "ERT Sports",
+"official": false,
+"published": "2026-12-13T14:10+00:00",
+"sport": "football",
+"snippet": "Γνωστές έγιναν οι επιλογές του Ιμανόλ Αλγουαθίλ για την αρχική σύνθεση του Ολυμπιακού στην εκτός έδρας αναμέτρηση με τον Ατρόμητο (17:00, ΕΡΑ ΣΠΟΡ), στο…",
+"also": [],
+"id": "c175e824b19e"
+},
 {
 "title": "«Διπλό» οι Έφηβοι με τον Ατρόμητο",
 "url": "https://www.olympiacos.org/2026/12/13/diplo-oi-efivoi-me-ton-atromito/",
@@ -211,7 +235,15 @@
 "published": "2026-12-13T13:32+00:00",
 "sport": "general",
 "snippet": "Ο Τάιλερ Ντόρσεϊ είχε μια χειραψία με τον τεχνικό του ΠΑΟΚ, Αντρέα Τρινκιέρι, μετά το τέλος της αναμέτρησης του Ολυμπιακού στη SUNEL Arena.",
-"also": [],
+"also": [
+{
+"source": "metrosport",
+"source_name": "Metrosport",
+"url": "https://www.metrosport.gr/olympiakos-paok-to-tet-a-tet-toy-trinkieri-me-ton-ntorsei-meta-to-mats-1336905",
+"title": "Ολυμπιακός - ΠΑΟΚ: Το τετ α τετ του Τρινκιέρι με τον Ντόρσεϊ μετά το ματς",
+"published": "2026-12-13T14:16+00:00"
+}
+],
 "id": "d56c0b428a6f"
 },
 {
@@ -5008,30 +5040,6 @@
 "snippet": "Τα έσοδα του Ολυμπιακού από την UEFA μετά την ισοπαλία με την Τσέλιε στη Σλοβενία έφτασαν τα 14.460.000 ευρώ.",
 "also": [],
 "id": "a66cc4ebb22b"
-},
-{
-"title": "Σάλιακας: «Αξίζαμε τη νίκη εκατό τοις εκατό»",
-"url": "https://www.sdna.gr/podosfairo/1495387_saliakas-axizame-ti-niki-ekato-tois-ekato",
-"source": "sdna",
-"source_name": "SDNA",
-"official": false,
-"published": "2026-12-10T19:45+00:00",
-"sport": "football",
-"snippet": "Ο Μανώλης Σάλιακας στάθηκε στην προσπάθεια του Ολυμπιακού, τονίζοντας πως οι «ερυθρόλευκοι» άξιζαν τη νίκη.",
-"also": [],
-"id": "32334afb83f0"
-},
-{
-"title": "Βαθμολογία Europa League: Παρέμεινε οριακά εκτός οκτάδας ο Ολυμπιακός",
-"url": "https://www.gazzetta.gr/football/europa-league/2594112/bathmologia-europa-league-paremeine-oriaka-ektos-oktadas-o",
-"source": "gazzetta",
-"source_name": "Gazzetta",
-"official": false,
-"published": "2026-12-10T19:43+00:00",
-"sport": "football",
-"snippet": "Δείτε πώς διαμορφώνεται η βαθμολογία της League Phase του Europa League μετά τα πρώτα ματς της Πέμπτης (10/12).",
-"also": [],
-"id": "fe89b5a08361"
 }
 ]
 }
