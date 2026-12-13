@@ -1,7 +1,19 @@
 {
-"generated_at": "2026-12-13T10:28:06+00:00",
+"generated_at": "2026-12-13T10:43:15+00:00",
 "count": 400,
 "items": [
+{
+"title": "Live: Ολυμπιακός - ΠΑΟΚ (Stoiximan GBL 2026-27)",
+"url": "https://www.sdna.gr/mpasket/1496212_live-olympiakos-paok-stoiximan-gbl-2026-27",
+"source": "sdna",
+"source_name": "SDNA",
+"official": false,
+"published": "2026-12-13T10:30+00:00",
+"sport": "basket",
+"snippet": "",
+"also": [],
+"id": "ad97114de94a"
+},
 {
 "title": "Ολυμπιακός - ΠΑΟΚ: Η δωδεκάδα των «ερυθρόλευκων»",
 "url": "https://www.gazzetta.gr/basketball/basket-league/2594782/olympiakos-paok-i-dodekada-ton-erythroleykon",
@@ -5005,18 +5017,6 @@
 "snippet": "Μόλις στο πρώτο λεπτό της αναμέτρησης ο Ολυμπιακός απείλησε την εστία της Τσέλιε με τον Ζότα Σίλβα.",
 "also": [],
 "id": "a3ad5bdde3bd"
-},
-{
-"title": "Ολυμπιακός μπάσκετ: Αυτός είναι ο ιδανικός παίκτης",
-"url": "https://sportime.gr/basket/olimpiakos-basket-aftos-ine-o-idanikos-pektis?utm_source=rss&utm_medium=feed&utm_campaign=feed_all",
-"source": "sportime",
-"source_name": "Sportime",
-"official": false,
-"published": "2026-12-10T17:41+00:00",
-"sport": "basket",
-"snippet": "Ο Χάρης Σταύρου εξήγησε γιατί ο Κρις Τζόουνς του Ερυθρού Αστέρα ταιριάζει απόλυτα στο αγωνιστικό πλάνο του Ολυμπιακού και γιατί θα τον αποκτούσε… χθες.",
-"also": [],
-"id": "9ccc6b570d28"
 }
 ]
 }
