@@ -1,5 +1,5 @@
 {
-"generated_at": "2026-12-13T10:58:23+00:00",
+"generated_at": "2026-12-13T11:13:38+00:00",
 "count": 400,
 "items": [
 {
@@ -10,7 +10,7 @@
 "official": false,
 "published": "2026-12-13T10:54+00:00",
 "sport": "basket",
-"snippet": "Ο Τόνι Πάρκερ μίλησε στο EurohoopsPOD και ξεχώρισε τον Ολυμπιακό και τον Παναθηναϊκό μεταξύ άλλων στη μάχη για την κατάκτηση της Ευρωλίγκας. The post Τόνι…",
+"snippet": "Ο Τόνι Πάρκερ μίλησε στο EurohooPOD και ξεχώρισε τον Ολυμπιακό και τον Παναθηναϊκό μεταξύ άλλων στη μάχη για την κατάκτηση της Ευρωλίγκας. The post Τόνι Πάρκερ…",
 "also": [],
 "id": "ce2682b0642e"
 },
@@ -87,18 +87,6 @@
 "id": "e073b641c173"
 },
 {
-"title": "Χωρίς Βεζένκοφ ο Ολυμπιακός απέναντι στον ΠΑΟΚ",
-"url": "https://www.ertsports.gr/mpasket/gbl/xoris-vezenkof-o-olympiakos-apenanti-ston-paok/",
-"source": "ertsports",
-"source_name": "ERT Sports",
-"official": false,
-"published": "2026-12-13T10:01+00:00",
-"sport": "basket",
-"snippet": "Ο Γιώργος Μπαρτζώκας δεν θα έχει στην διάθεση του τον Σάσα Βεζένκοφ, ο οποίος ταλαιπωρείται από μυϊκό σπασμό στον δικέφαλο, γεγονός που τον άφησε και εκτός του…",
-"also": [],
-"id": "0695b6c147d9"
-},
-{
 "title": "Χωρίς Βεζένκοφ ο Ολυμπιακός κόντρα στον ΠΑΟΚ - Εκτός ΜακΙντάιρ και Τζόουνς",
 "url": "https://www.sdna.gr/mpasket/1496222_horis-bezenkof-o-olympiakos-kontra-ston-paok-ektos-makintair-kai-tzooyns",
 "source": "sdna",
@@ -108,13 +96,6 @@
 "sport": "basket",
 "snippet": "Χωρίς τον Σάσα Βεζένκοφ θα παραταχθεί ο Ολυμπιακός κόντρα στον ΠΑΟΚ (13:00) για την 10η αγωνιστική της GBL.",
 "also": [
-{
-"source": "sport-fm",
-"source_name": "Sport FM",
-"url": "http://www.sport-fm.gr/article/5167283",
-"title": "Οριστικά χωρίς Βεζένκοφ ο Ολυμπιακός με ΠΑΟΚ-Εκτός και οι ΜακΙντάιρ και Τζόουνς",
-"published": "2026-12-13T09:57+00:00"
-},
 {
 "source": "sportday",
 "source_name": "Sportday",
@@ -138,6 +119,26 @@
 }
 ],
 "id": "f80e41cb7782"
+},
+{
+"title": "Οριστικά χωρίς Βεζένκοφ ο Ολυμπιακός με ΠΑΟΚ",
+"url": "http://www.sport-fm.gr/article/5167283",
+"source": "sport-fm",
+"source_name": "Sport FM",
+"official": false,
+"published": "2026-12-13T09:57+00:00",
+"sport": "general",
+"snippet": "Χωρίς Βεζένκοφ ο Ολυμπιακός κόντρα στον ΠΑΟΚ (13:00, ΣΚΑΪ και ΣΠΟΡ FM TV).",
+"also": [
+{
+"source": "ertsports",
+"source_name": "ERT Sports",
+"url": "https://www.ertsports.gr/mpasket/gbl/xoris-vezenkof-o-olympiakos-apenanti-ston-paok/",
+"title": "Χωρίς Βεζένκοφ ο Ολυμπιακός απέναντι στον ΠΑΟΚ",
+"published": "2026-12-13T10:01+00:00"
+}
+],
+"id": "deb6c1d2af49"
 },
 {
 "title": "Ολυμπιακός: Δεν θα πάθετε και τίποτα, άμα κάνετε και καμία…",
