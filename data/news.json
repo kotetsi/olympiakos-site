@@ -1,7 +1,31 @@
 {
-"generated_at": "2026-12-13T18:47:19+00:00",
+"generated_at": "2026-12-13T19:02:32+00:00",
 "count": 400,
 "items": [
+{
+"title": "Αλγκουαθίλ: «Να είμαστε πιο εύστοχοι, ο Φορτούνης βοήθησε πολύ»",
+"url": "https://www.gazzetta.gr/football/superleague/2594918/algkoyathil-na-eimaste-pio-eystohoi-o-fortoynis-boithise-poly",
+"source": "gazzetta",
+"source_name": "Gazzetta",
+"official": false,
+"published": "2026-12-13T18:48+00:00",
+"sport": "football",
+"snippet": "Ο Ολυμπιακός νίκησε τον Ατρόμητο με 2-1 και ο Αλγκουαθίλ στάθηκε στο ότι οι «Ερυθρόλευκοι» δημιουργούν πολλές ευκαιρίες αλλά δεν σημειώνουν τα γκολ που τους…",
+"also": [],
+"id": "74ce82cb0d75"
+},
+{
+"title": "Ολυμπιακός: Η σύζυγος του Σακίλ ΜακΚίσικ προαναγγέλλει την επιστροφή του",
+"url": "https://sportime.gr/basket/olimpiakos-i-sizigos-tou-sakil-makkisik-proanangelli-tin-epistrofi-tou?utm_source=rss&utm_medium=feed&utm_campaign=feed_all",
+"source": "sportime",
+"source_name": "Sportime",
+"official": false,
+"published": "2026-12-13T18:42+00:00",
+"sport": "basket",
+"snippet": "Η σύζυγος του Σακίλ ΜακΚίσικ προαναγγέλλει την επιστροφή του Αμερικανού στον Ολυμπιακό με ένα χαρακτηριστικό μήνυμα προς τους φίλους της ομάδας.",
+"also": [],
+"id": "5bd26354b17e"
+},
 {
 "title": "Ατρόμητος-Ολυμπιακός: Εκτέθηκε ο προκλητικός Ματσούκας",
 "url": "https://sportday.gr/podosfairo/368490_atromitos-olympiakos-ektethike-o-proklitikos-matsoukas.html",
@@ -5024,30 +5048,6 @@
 "snippet": "Σύμφωνα με τη «Football Meets Data», οι «ερυθρόλευκοι» έχουν πλέον 39% πιθανότητες για να βρεθούν στην πρώτη οκτάδα της LeaguePhase του EuropaLeαgue. Αυτή τη…",
 "also": [],
 "id": "81fc53c06aa6"
-},
-{
-"title": "Πρωινός Τύπος (11/12): «Δεν βοήθησαν οι αλλαγές του Νίστρουπ - Πικρή γεύση από την ισοπαλία του Ολυμπιακού»",
-"url": "https://www.sdna.gr/podosfairo/1495533_proinos-typos-11/12-den-boithisan-oi-allages-toy-nistroyp-pikri-geysi-apo-tin",
-"source": "sdna",
-"source_name": "SDNA",
-"official": false,
-"published": "2026-12-11T08:23+00:00",
-"sport": "football",
-"snippet": "Η ήττα του Παναθηναϊκού στο Φράιμπουργκ και η ισοπαλία του Ολυμπιακού στη Σλοβενία περνούν από τις ακτίνες Χ του Τύπου.",
-"also": [],
-"id": "fdea9b813951"
-},
-{
-"title": "Ολυμπιακός: Τέσσερα “ερυθρόλευκα κλικ” που πάγωσαν το T-Center!",
-"url": "https://www.novasports.gr/sport/mpasket/event/euroleague/article/15279561/olympiakos-tessera-erythroleyka-klik-pou-pagosan-to-t-center/",
-"source": "novasports",
-"source_name": "Novasports",
-"official": false,
-"published": "2026-12-11T08:19+00:00",
-"sport": "basket",
-"snippet": "Τα ντέρμπι ανάμεσα στον Παναθηναϊκό και τον Ολυμπιακό στη EuroLeague σπάνια κρίνονται απλώς από τη στατιστική ή την τακτική. Συνήθως, η ιστορία τους γράφεται…",
-"also": [],
-"id": "b71de670c9c4"
 }
 ]
 }
