@@ -1,7 +1,31 @@
 {
-"generated_at": "2026-12-13T15:15:37+00:00",
+"generated_at": "2026-12-13T15:30:43+00:00",
 "count": 400,
 "items": [
+{
+"title": "Superbet League 2: Τρίποντα ανόδου για Πανιώνιο και Καλλιθέα, χαμόγελα στο Ρέντη με πεντάρα! (video)",
+"url": "https://www.novasports.gr/sport/podosfairo/event/super-league-2/article/15286987/superbet-league-2-triponta-anodou-gia-panionio-kai-kallithea-xamogela-sto-renti-me-pentara-video/",
+"source": "novasports",
+"source_name": "Novasports",
+"official": false,
+"published": "2026-12-13T15:08+00:00",
+"sport": "football",
+"snippet": "Ο Πανιώνιος και η Athens Kallithea επιβεβαίωσαν την αγωνιστική τους δυναμική, πλησιάζοντας την κορυφή, την ώρα που ο Ολυμπιακός Β’ πήρε βαθιά βαθμολογική…",
+"also": [],
+"id": "53789e969cd9"
+},
+{
+"title": "Η Athens Kallithea παρέμεινε μόνη στη δεύτερη θέση, βγήκε από την επικίνδυνη ζώνη ο Ολυμπιακός Β’",
+"url": "https://www.ertsports.gr/podosfairo/super-league-2/i-athens-kallithea-paremeine-moni-sti-deyteri-thesi-vgike-apo-tin-epikindyni-zoni-o-olympiakos-v/",
+"source": "ertsports",
+"source_name": "ERT Sports",
+"official": false,
+"published": "2026-12-13T15:07+00:00",
+"sport": "football",
+"snippet": "Σημαντικές εντός έδρας νίκες πανήγυρισαν Athens Kallithea και Ολυμπιακός Β', καθώς επικράτησαν του ΠΑΟΚ Β' και του Πύργου, αντίστοιχα, κλείνοντας με χαμόγελα…",
+"also": [],
+"id": "798d873de294"
+},
 {
 "title": "Superbet League 2: Νίκες για Πανιώνιο και Ολυμπιακό Β, ήττα για τον ΠΑΟΚ Β",
 "url": "https://www.metrosport.gr/superbet-league-2-nikes-gia-panionio-kai-olympiako-v-itta-gia-ton-paok-v-1336913",
@@ -27,18 +51,6 @@
 "id": "57fe6a8d76bf"
 },
 {
-"title": "Live: Ατρόμητος – Ολυμπιακός (audio)",
-"url": "https://www.ertsports.gr/super-league/live-atromitos-olympiakos-audio/",
-"source": "ertsports",
-"source_name": "ERT Sports",
-"official": false,
-"published": "2026-12-13T14:50+00:00",
-"sport": "football",
-"snippet": "Ο Ατρόμητος φιλοξενεί τον Ολυμπιακό στο πλαίσιο της 14ης αγωνιστικής του πρωταθλήματος, με τους Πειραιώτες να έχουν ξεκάθαρο στόχο την νίκη για να πλησιάσουν…",
-"also": [],
-"id": "788e0cb764d5"
-},
-{
 "title": "Live Streaming: ΠΑΟΚ – Ολυμπιακός",
 "url": "https://www.ertsports.gr/bolei/volley-league-gynaikon/live-streaming-paok-olympiakos/",
 "source": "ertsports",
@@ -61,6 +73,33 @@
 "snippet": "Ο Χρήστος Μανδάς αποκαλύπτει το μυστικό της αλματωδούς εξέλιξής του στη Λάτσιο, αμέσως μετά τον θρίαμβο επί της Ρόμα που έφερε τους «λατσιάλι» στο +6.",
 "also": [],
 "id": "2fc98138a648"
+},
+{
+"title": "Live: Ατρόμητος - Ολυμπιακός",
+"url": "https://www.sdna.gr/podosfairo/1494369_live-atromitos-olympiakos",
+"source": "sdna",
+"source_name": "SDNA",
+"official": false,
+"published": "2026-12-13T14:45+00:00",
+"sport": "football",
+"snippet": "Ο Χρήστος Μανδάς αποκαλύπτει το μυστικό της αλματωδούς εξέλιξής του στη Λάτσιο, αμέσως μετά τον θρίαμβο επί της Ρόμα που έφερε τους «λατσιάλι» στο +6.",
+"also": [
+{
+"source": "ertsports",
+"source_name": "ERT Sports",
+"url": "https://www.ertsports.gr/super-league/live-atromitos-olympiakos-audio/",
+"title": "Live: Ατρόμητος – Ολυμπιακός (audio)",
+"published": "2026-12-13T14:50+00:00"
+},
+{
+"source": "ertsports",
+"source_name": "ERT Sports",
+"url": "https://www.ertsports.gr/super-league/live-atromitos-olympiakos-1-1-audio/",
+"title": "Live: Ατρόμητος – Ολυμπιακός 1-1 (audio)",
+"published": "2026-12-13T14:50+00:00"
+}
+],
+"id": "839af3bc2d30"
 },
 {
 "title": "Ολυμπιακός: Ο Γιώργος Μπαρτζώκας απάντησε στην κριτική του Sportime ότι «καίει» τον Σάσα Βεζένκοφ",
@@ -5024,30 +5063,6 @@
 "snippet": "Τα χρήματα που έχει στην κατοχή του ο Ολυμπιακός μέχρι στιγμής από το Europa League και αυτά που κυνηγάει.",
 "also": [],
 "id": "b1f443899ccc"
-},
-{
-"title": "Οι μεγάλες ευκαιρίες των «ερυθρόλευκων» και το απίθανο γκολ του Βέρμπιτς: Τα highlights του Τσέλιε-Ολυμπιακός",
-"url": "http://www.sport-fm.gr/article/5166717",
-"source": "sport-fm",
-"source_name": "Sport FM",
-"official": false,
-"published": "2026-12-10T19:56+00:00",
-"sport": "football",
-"snippet": "Το βίντεο με τα καλύτερα στιγμιότυπα από το ισόπαλο 1-1 του Ολυμπιακού κόντρα στην Τσέλιε.",
-"also": [],
-"id": "3cc731f20bb3"
-},
-{
-"title": "Ολυμπιακός: Στα 14,5 εκατ. ευρώ τα ευρωπαϊκά έσοδα μετά την Τσέλιε",
-"url": "https://sportime.gr/podosfairo/olimpiakos-sta-145-ekat-evro-ta-evropaika-esoda-meta-tin-tselie?utm_source=rss&utm_medium=feed&utm_campaign=feed_all",
-"source": "sportime",
-"source_name": "Sportime",
-"official": false,
-"published": "2026-12-10T19:55+00:00",
-"sport": "football",
-"snippet": "Ο Ολυμπιακός πρόσθεσε 150.000 ευρώ στα ευρωπαϊκά του έσοδα μετά την ισοπαλία με την Τσέλιε. Τα συνολικά χρήματα και τα επόμενα οικονομικά πριμ της UEFA.",
-"also": [],
-"id": "1a9ae9cc11de"
 }
 ]
 }
