@@ -246,9 +246,10 @@
   "2026-12-15-pari-olympiakos": {
    "stakes": "Ο Ολυμπιακός μοιράζεται την κορυφή της EuroLeague με τον Παναθηναϊκό στο 12-4, μετά την ήττα στο ΟΑΚΑ που έκοψε σερί πέντε νικών. Η Παρί είναι 7η με 10-6, οπότε ένα διπλό στο Παρίσι κρατά τους Πειραιώτες στην πρώτη θέση και ανοίγει τη διαφορά από τη γαλλική ομάδα στις τρεις νίκες.",
    "absences": [
-    "Ολυμπιακός: τραυματίας ο Μοντέρο, εκτός ομάδας παραμένει και ο Ντόρσεϊ (ενημέρωση 11/12)."
+    "Ολυμπιακός: αμφίβολος ο Σάσα Βεζένκοφ, που ένιωσε ενόχληση στον δικέφαλο μηριαίο στο ντέρμπι του ΟΑΚΑ· η μαγνητική θα έδειχνε τον χρόνο απουσίας του.",
+    "Ολυμπιακός: εκτός παραμένουν οι Μοντέρο και Ντόρσεϊ."
    ],
-   "updated": "2026-12-12",
+   "updated": "2026-12-13",
    "sources": [
     {
      "name": "Eurohoops",
@@ -261,6 +262,18 @@
     {
      "name": "basketballstats.eu",
      "url": "https://basketballstats.eu"
+    },
+    {
+     "name": "Agones.gr",
+     "url": "https://agones.gr/news/144958/olympiakos_exairetika_amfibolos_gia_paok_o_bezenkof"
+    },
+    {
+     "name": "Sportdog",
+     "url": "https://www.sportdog.gr/mpasket/basket-league/979104/to-ntermpi-anhkei-sto-parelthon-gia-ton-olympiako-ti-isxyei-me-bezenkof-enopsei-paok"
+    },
+    {
+     "name": "Eurohoops",
+     "url": "https://www.eurohoops.net/el/editors-blogs/2048428/olimpiakos-blog-ine-protathlitis-ke-den-psachni-dikeologies-ke-as-iche-ena-karo/"
     }
    ]
   },
@@ -289,6 +302,20 @@
     {
      "name": "Ενωσις",
      "url": "https://www.enwsi.gr/1894436/aek/handball/aek-oi-diaitites-tou-agona-kypellou-me-ton-olybiako-tin-devtera-sto-g-kasimatis.html"
+    }
+   ]
+  },
+  "2026-12-16-panathinaikos-olympiakos": {
+   "stakes": "Πρώτος από τους δύο τελικούς του Novibet League Cup «Νίκος Σαμαράς» ανδρών, στο κλειστό του Μετς· ο δεύτερος γίνεται στις 23/12 στο Ρέντη. Ο Ολυμπιακός, που πέρασε από τον Μίλωνα με 3-0 στον ημιτελικό, παίζει τον 11ο τελικό του στον θεσμό και κυνηγά το 9ο τρόπαιο, ενώ ο Παναθηναϊκός (3-1 τον ΟΦΗ στο Ηράκλειο) διεκδικεί το 5ο.",
+   "updated": "2026-12-13",
+   "sources": [
+    {
+     "name": "Greekvolley.gr",
+     "url": "https://greekvolley.gr/stous-telikous-tou-league-cup-o-olybiakos-apenanti-ston-panathinaiko-gia-ton-9o-titlo-tou/"
+    },
+    {
+     "name": "SDNA",
+     "url": "https://www.sdna.gr/bolei/1492653_panathinaikos-olympiakos-tote-tha-ginoyn-oi-telikoi-toy-league-cup"
     }
    ]
   }
