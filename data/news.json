@@ -1,5 +1,5 @@
 {
-"generated_at": "2026-12-13T15:00:31+00:00",
+"generated_at": "2026-12-13T15:15:37+00:00",
 "count": 400,
 "items": [
 {
@@ -8,11 +8,23 @@
 "source": "metrosport",
 "source_name": "Metrosport",
 "official": false,
-"published": "2026-12-13T14:57+00:00",
+"published": "2026-12-13T14:59+00:00",
 "sport": "general",
 "snippet": "Ο Πανιώνιος επικράτησε με 2-0 της Ελλάς Σύρου, βρίσκοντας τις λύσεις στο δεύτερο ημίχρονο. Οι γηπεδούχοι άνοιξαν το σκορ στο 53ο λεπτό με τον Ντίας, ...",
 "also": [],
 "id": "b582c6ba626c"
+},
+{
+"title": "Χτύπησε δις και πέρασε δεύτερη η Athens Kallithea, ο Λιάτσος έβγαλε τον Ολυμπιακό Β από τη ζώνη του υποβιβασμού!",
+"url": "http://www.sport-fm.gr/article/5167352",
+"source": "sport-fm",
+"source_name": "Sport FM",
+"official": false,
+"published": "2026-12-13T14:52+00:00",
+"sport": "football",
+"snippet": "Με δύο γκολ στην επανάληψη, η Athens Kallithea κέρδισε 2-0 τον ΠΑΟΚ Β, τον έριξε σε θέση υποβιβασμού ενώ πέρασε μόνη δεύτερη. Χατ-τρικ του Λιάτσου στο……",
+"also": [],
+"id": "57fe6a8d76bf"
 },
 {
 "title": "Live: Ατρόμητος – Ολυμπιακός (audio)",
@@ -147,7 +159,7 @@
 "id": "648e0f49e589"
 },
 {
-"title": "Με πέντε αλλαγές και εκπλήξεις η ενδεκάδα του Ολυμπιακού στο Περιστέρι!",
+"title": "Με έξι αλλαγές και εκπλήξεις η ενδεκάδα του Ολυμπιακού στο Περιστέρι!",
 "url": "http://www.sport-fm.gr/article/5167340",
 "source": "sport-fm",
 "source_name": "Sport FM",
@@ -5036,18 +5048,6 @@
 "snippet": "Ο Ολυμπιακός πρόσθεσε 150.000 ευρώ στα ευρωπαϊκά του έσοδα μετά την ισοπαλία με την Τσέλιε. Τα συνολικά χρήματα και τα επόμενα οικονομικά πριμ της UEFA.",
 "also": [],
 "id": "1a9ae9cc11de"
-},
-{
-"title": "Μπάμπης Χριστόγλου: «Καλύτερος ο Ολυμπιακός, μπορούσε τη νίκη»",
-"url": "https://sportday.gr/video/368185_mpampis-christoglou-kalyteros-o-olympiakos-mporouse-ti-niki.html",
-"source": "sportday",
-"source_name": "Sportday",
-"official": false,
-"published": "2026-12-10T19:54+00:00",
-"sport": "football",
-"snippet": "",
-"also": [],
-"id": "f7ba70aab814"
 }
 ]
 }
