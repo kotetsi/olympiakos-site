@@ -1,7 +1,19 @@
 {
-"generated_at": "2026-12-13T16:16:07+00:00",
+"generated_at": "2026-12-13T16:31:13+00:00",
 "count": 400,
 "items": [
+{
+"title": "Ολυμπιακός: Ζαλάδες και αναγκαστική αλλαγή για τον Κάρμο",
+"url": "http://www.sport-fm.gr/article/5167371",
+"source": "sport-fm",
+"source_name": "Sport FM",
+"official": false,
+"published": "2026-12-13T16:26+00:00",
+"sport": "general",
+"snippet": "Λίγο μετά τη συμπλήρωση μιας ώρας αγώνα στο Περιστέρι, ο Νταβίντ Κάρμο έγινε αναγκαστική αλλαγή καθώς ζαλιζόταν.",
+"also": [],
+"id": "a6d0b6d522ec"
+},
 {
 "title": "Ατρόμητος - Ολυμπιακός: Ο Περέα το 1-0, ο Φορτούνης ισοφάρισε",
 "url": "https://www.gazzetta.gr/football/superleague/2594862/atromitos-olympiakos-o-perea-1-0-o-fortoynis-isofarise",
@@ -168,6 +180,13 @@
 "source_name": "ERT Sports",
 "url": "https://www.ertsports.gr/super-league/live-atromitos-olympiakos-1-1-audio/",
 "title": "Live: Ατρόμητος – Ολυμπιακός 1-1 (audio)",
+"published": "2026-12-13T14:50+00:00"
+},
+{
+"source": "ertsports",
+"source_name": "ERT Sports",
+"url": "https://www.ertsports.gr/super-league/live-atromitos-olympiakos-1-2-audio/",
+"title": "Live: Ατρόμητος – Ολυμπιακός 1-2 (audio)",
 "published": "2026-12-13T14:50+00:00"
 }
 ],
@@ -5051,18 +5070,6 @@
 "snippet": "Ο Ιμανόλ Αλγουαθίλ χαρακτήρισε άδικη την ισοπαλία του Ολυμπιακού με την Τσέλιε, υποστηρίζοντας ότι οι παίκτες του έπαιξαν σαν πρωταθλητές στη Σλοβενία.",
 "also": [],
 "id": "38113aa77294"
-},
-{
-"title": "Ολυμπιακός: «Ζήτησε τον Πουέρτα η Νότιγχαμ, ανακοινώνεται από την αγγλική ομάδα για το 2027-28»",
-"url": "https://www.sdna.gr/podosfairo/1495404_olympiakos-zitise-ton-poyerta-i-notigham-anakoinonetai-apo-tin-aggliki-omada-gia",
-"source": "sdna",
-"source_name": "SDNA",
-"official": false,
-"published": "2026-12-10T20:24+00:00",
-"sport": "football",
-"snippet": "«Ενδοοικογενειακό» όχι του Ολυμπιακού στη Νότιγχαμ, καθώς ο αγγλικός σύλλογος ήθελε να κάνει δικό του τον Πουέρτα στη μεταγραφική περίοδο του...",
-"also": [],
-"id": "867ae1489096"
 }
 ]
 }
