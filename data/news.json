@@ -1,7 +1,19 @@
 {
-"generated_at": "2026-12-13T07:11:25+00:00",
+"generated_at": "2026-12-13T07:26:32+00:00",
 "count": 400,
 "items": [
+{
+"title": "Αθλητικές μεταδόσεις σήμερα: Το Ατρόμητος-Ολυμπιακός, το ΠΑΟΚ-Παναθηναϊκός και οι σημαντικότερες αναμετρήσεις της ημέρας",
+"url": "https://www.gazzetta.gr/football/superleague/2594747/athlitikes-metadoseis-simera-atromitos-olympiakos-paok-panathinaikos",
+"source": "gazzetta",
+"source_name": "Gazzetta",
+"official": false,
+"published": "2026-12-13T07:14+00:00",
+"sport": "football",
+"snippet": "Δείτε την ώρα και το κανάλι μετάδοσης των σημαντικότερων αναμετρήσεων της ημέρας.",
+"also": [],
+"id": "1e24b4d25cae"
+},
 {
 "title": "Αθλητικές Μεταδόσεις: Που θα δείτε Ολυμπιακός-ΠΑΟΚ στο μπάσκετ και ΠΑΟΚ- Παναθηναϊκός στο ποδόσφαιρο",
 "url": "https://sportday.gr/podosfairo/368424_athlitikes-metadoseis-pou-tha-deite-olympiakos-paok-sto-mpasket-kai-paok-panathinaikos-sto-podosfairo.html",
@@ -5014,18 +5026,6 @@
 "snippet": "Ο Αντρέ Λουίζ εξασφάλισε προσωρινή δικαστική απόφαση για τη λύση του συμβολαίου του με την Κορίνθιανς, εξέλιξη που δημιουργεί νέα δεδομένα στη...",
 "also": [],
 "id": "71f0397e9ced"
-},
-{
-"title": "Μπάτλερ: Δεν παίζει με Παναθηναϊκό & δημοσιεύματα τον θέλουν σε διαπραγματεύσεις με Ολυμπιακό",
-"url": "https://www.eurohoops.net/el/euroleague-el-2/2047450/erithros-asteras-batler-kramer-nok-aout-gia-to-mats-me-panathinaiko/",
-"source": "eurohoops",
-"source_name": "Eurohoops",
-"official": false,
-"published": "2026-12-10T16:06+00:00",
-"sport": "basket",
-"snippet": "Ο Τζάρεντ Μπάτλερ και ο Ντέιβιντ Κράμερ μπήκαν στην \"injury list\" του Ερυθρού Αστέρα και δεν προλαβαίνουν το ματς με τον Παναθηναϊκό στο ΟΑΚΑ, τη στιγμή που…",
-"also": [],
-"id": "3f4c4e26df49"
 }
 ]
 }
