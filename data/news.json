@@ -1,7 +1,19 @@
 {
-"generated_at": "2026-12-13T18:32:17+00:00",
+"generated_at": "2026-12-13T18:47:19+00:00",
 "count": 400,
 "items": [
+{
+"title": "Ατρόμητος-Ολυμπιακός: Εκτέθηκε ο προκλητικός Ματσούκας",
+"url": "https://sportday.gr/podosfairo/368490_atromitos-olympiakos-ektethike-o-proklitikos-matsoukas.html",
+"source": "sportday",
+"source_name": "Sportday",
+"official": false,
+"published": "2026-12-13T18:36+00:00",
+"sport": "football",
+"snippet": "Ο διαιτητής πήγε να «τινάξει στον αέρα» το ματς εναντίον του Ολυμπιακού.",
+"also": [],
+"id": "a603f9aa9ddd"
+},
 {
 "title": "Αλγουαθίλ: «Ικανοποιημένος που δημιούργουμε, αλλά να είμαστε πιο εύστοχοι»",
 "url": "https://www.olympiacos.org/2026/12/13/algouathil-ikanopoiimenos-pou-dimiourgoume-alla-na-eimaste-pio-eystoxoi/",
@@ -82,7 +94,7 @@
 "official": false,
 "published": "2026-12-13T17:53+00:00",
 "sport": "football",
-"snippet": "Ο Πορτογαλοανγκολέζος στόπερ βγήκε από τον αγώνα του Περιστερίου και μένει να φανεί στη συνέχεια το τι έχει.",
+"snippet": "Ο Πορτογαλοανγκολέζος στόπερ βγήκε από τον αγώνα του Περιστερίου και μένει να φανεί στη συνέχεια το τι έχει. Πήγε περισσότερο προληπτικά σε νοσοκομείο για…",
 "also": [],
 "id": "4a927b6b16be"
 },
@@ -5036,18 +5048,6 @@
 "snippet": "Τα ντέρμπι ανάμεσα στον Παναθηναϊκό και τον Ολυμπιακό στη EuroLeague σπάνια κρίνονται απλώς από τη στατιστική ή την τακτική. Συνήθως, η ιστορία τους γράφεται…",
 "also": [],
 "id": "b71de670c9c4"
-},
-{
-"title": "UEFA: Οι θέσεις που μπορούν να τερματίσουν οι Ολυμπιακός, ΟΦΗ, Παναθηναϊκός σε Europa, Conference League",
-"url": "https://sportday.gr/podosfairo/368229_uefa-oi-theseis-pou-mporoun-na-termatisoun-oi-olympiakos-ofi-panathinaikos-se-europa-conference-league.html",
-"source": "sportday",
-"source_name": "Sportday",
-"official": false,
-"published": "2026-12-11T08:10+00:00",
-"sport": "football",
-"snippet": "Οι Ολυμπιακός, Παναθηναϊκός έχουν ουσιαστικά εξασφαλίσει την πρόκριση στα νοκ άουτ σε Europa, Conference League, ενώ ελπίδες έχει και ο ΟΦΗ",
-"also": [],
-"id": "95d89ec8397e"
 }
 ]
 }
