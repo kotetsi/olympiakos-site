@@ -1,7 +1,31 @@
 {
-"generated_at": "2026-12-13T14:30:20+00:00",
+"generated_at": "2026-12-13T14:45:22+00:00",
 "count": 400,
 "items": [
+{
+"title": "Live Streaming: ΠΑΟΚ – Ολυμπιακός",
+"url": "https://www.ertsports.gr/bolei/volley-league-gynaikon/live-streaming-paok-olympiakos/",
+"source": "ertsports",
+"source_name": "ERT Sports",
+"official": false,
+"published": "2026-12-13T14:45+00:00",
+"sport": "volley",
+"snippet": "Το ντέρμπι του ΠΑΟΚ με τον Ολυμπιακό είναι αυτό το οποίο δεσπόζει στην αγωνιστική της Volley League, με την ΕΡΤ2 ΣΠΟΡ να είναι παρούσα σε ένα ακόμα μεγάλο…",
+"also": [],
+"id": "13bf9fcb6a25"
+},
+{
+"title": "Ολυμπιακός: Ο Γιώργος Μπαρτζώκας απάντησε στην κριτική του Sportime ότι «καίει» τον Σάσα Βεζένκοφ",
+"url": "https://sportime.gr/olympiakos-bc/olimpiakos-o-giorgos-bartzokas-apantise-stin-kritiki-tou-sportime-oti-kei-ton-sasa-vezenkof?utm_source=rss&utm_medium=feed&utm_campaign=feed_all",
+"source": "sportime",
+"source_name": "Sportime",
+"official": false,
+"published": "2026-12-13T14:28+00:00",
+"sport": "general",
+"snippet": "Ο Γιώργος Μπαρτζώκας απάντησε στην κριτική για την επιβάρυνση του Σάσα Βεζένκοφ και απέδωσε την κόπωσή του στα παράθυρα της FIBA.",
+"also": [],
+"id": "c6d0e9d1345b"
+},
 {
 "title": "Ολυμπιακός - ΠΑΟΚ: Το τετ-α-τετ Ντόρσεϊ - Τρινκιέρι",
 "url": "https://www.gazzetta.gr/basketball/basket-league/2594831/olympiakos-paok-tet-tet-ntorsei-trinkieri",
@@ -5016,30 +5040,6 @@
 "snippet": "Ο Ολυμπιακός πρόσθεσε 200 βαθμούς στην Ελλάδα με την ισοπαλία απέναντι στην Τσέλιε και η διαφορά από την Τσεχία στη βαθμολογία της UEFA αυξήθηκε στους 487.",
 "also": [],
 "id": "6513de5a16c2"
-},
-{
-"title": "Ολυμπιακός: Αλήθεια, πού είναι η βελτίωση στο γκολ με τον Ιμανόλ Αλγουαθίλ; Εσείς τη βλέπετε;",
-"url": "https://sportime.gr/podosfairo/olimpiakos-alithia-pou-ine-i-veltiosi-sto-gkol-me-ton-imanol-algouathil-esis-ti-vlepete?utm_source=rss&utm_medium=feed&utm_campaign=feed_all",
-"source": "sportime",
-"source_name": "Sportime",
-"official": false,
-"published": "2026-12-10T19:48+00:00",
-"sport": "football",
-"snippet": "Ο Ολυμπιακός εξακολουθεί να αντιμετωπίζει προβλήματα στο σκοράρισμα. Οι αριθμοί του Ιμανόλ Αλγουαθίλ, η σύγκριση με τον Μεντιλίμπαρ.",
-"also": [],
-"id": "f33a517a0040"
-},
-{
-"title": "Ολυμπιακός: Τα χρήματα που έχει εξασφαλίσει από την Ευρώπη κι αυτά που διεκδικεί",
-"url": "https://www.gazzetta.gr/football/europa-league/2594113/olympiakos-ta-hrimata-poy-ehei-exasfalisei-apo-tin-eyropi-ki-ayta",
-"source": "gazzetta",
-"source_name": "Gazzetta",
-"official": false,
-"published": "2026-12-10T19:46+00:00",
-"sport": "football",
-"snippet": "Τα έσοδα του Ολυμπιακού από την UEFA μετά την ισοπαλία με την Τσέλιε στη Σλοβενία έφτασαν τα 14.460.000 ευρώ.",
-"also": [],
-"id": "a66cc4ebb22b"
 }
 ]
 }
