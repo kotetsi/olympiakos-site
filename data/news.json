@@ -1,7 +1,19 @@
 {
-"generated_at": "2026-12-13T23:04:41+00:00",
+"generated_at": "2026-12-13T23:19:45+00:00",
 "count": 400,
 "items": [
+{
+"title": "Παρί χωρίς φρένα, κέρασε 108 πόντους τη Βιλερμπάν και περιμένει τον Ολυμπιακό",
+"url": "http://www.sport-fm.gr/article/5167456",
+"source": "sport-fm",
+"source_name": "Sport FM",
+"official": false,
+"published": "2026-12-13T22:32+00:00",
+"sport": "basket",
+"snippet": "Η Παρί πέρασε και από την έδρα της Βιλερμπάν με 108-89, επιβεβαιώνοντας την εξαιρετική αγωνιστική της κατάσταση, λίγες ημέρες πριν από την αναμέτρηση με τον…",
+"also": [],
+"id": "831fcbf121c0"
+},
 {
 "title": "Τα σχόλια στον bwinΣΠΟΡ FM για τη σπουδαία νίκη του Παναθηναϊκού, την ανατροπή του Ολυμπιακού και την τεσσάρα της ΑΕΚ",
 "url": "http://www.sport-fm.gr/article/5167450",
@@ -5020,26 +5032,6 @@
 "snippet": "Ο Γκέρσον Γιαμπουσέλε δίνει στον Ζέλικο Ομπράντοβιτς τη δυνατότητα να επιβάλει το παιχνίδι του Παναθηναϊκού στο αποψινό μεγάλο ντέρμπι με τον Ολυμπιακό.",
 "also": [],
 "id": "cf5ddb394ebc"
-},
-{
-"title": "Παναθηναϊκός – Ολυμπιακός: Η μητέρα των μαχών!",
-"url": "https://www.eurohoops.net/el/euroleague-el-2/2047899/panathinaikos-olimpiakos-i-mitera-ton-machon/",
-"source": "eurohoops",
-"source_name": "Eurohoops",
-"official": false,
-"published": "2026-12-11T10:32+00:00",
-"sport": "basket",
-"snippet": "Πρώτη σύγκρουση ανάμεσα στις δύο καλύτερες ομάδες της φετινής Ευρωλίγκας μέχρι τώρα. The post Παναθηναϊκός – Ολυμπιακός: Η μητέρα των μαχών! appeared first on…",
-"also": [
-{
-"source": "sdna",
-"source_name": "SDNA",
-"url": "https://www.sdna.gr/stoihima/1495590_panathinaikos-olympiakos-i-mitera-ton-mahon",
-"title": "Παναθηναϊκός-Ολυμπιακός: Η μητέρα των μαχών!",
-"published": "2026-12-11T11:39+00:00"
-}
-],
-"id": "2655eb16483d"
 }
 ]
 }
