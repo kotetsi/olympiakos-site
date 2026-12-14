@@ -1,7 +1,43 @@
 {
-"generated_at": "2026-12-14T21:01:44+00:00",
+"generated_at": "2026-12-14T21:16:45+00:00",
 "count": 400,
 "items": [
+{
+"title": "Ολυμπιακός: Διήμερο ρεπό έδωσε ο Αλγουαθίλ",
+"url": "http://www.sport-fm.gr/article/5167661",
+"source": "sport-fm",
+"source_name": "Sport FM",
+"official": false,
+"published": "2026-12-14T21:10+00:00",
+"sport": "general",
+"snippet": "Ανάσα για τους παίκτες του Ολυμπιακού ενόψει Παναιτωλικού και ΑΕΚ.",
+"also": [],
+"id": "8e868f21722a"
+},
+{
+"title": "Ολυμπιακός, ΠΑΟΚ και Παναθηναϊκός για τον Ρόντι Τζούνιορ Εφαγκέ",
+"url": "https://sportime.gr/podosfairo/olimpiakos-paok-ke-panathinaikos-gia-ton-ronti-tzounior-efagke?utm_source=rss&utm_medium=feed&utm_campaign=feed_all",
+"source": "sportime",
+"source_name": "Sportime",
+"official": false,
+"published": "2026-12-14T21:09+00:00",
+"sport": "football",
+"snippet": "Ολυμπιακός, ΠΑΟΚ και Παναθηναϊκός παρακολουθούν τον Ρόντι Τζούνιορ Εφαγκέ, τον 22χρονο επιθετικό του Άρη Λεμεσού με 13 γκολ σε 14 αγώνες πρωταθλήματος.",
+"also": [],
+"id": "e41b040b18f7"
+},
+{
+"title": "Ολυμπιακός: Στα… χνάρια Μεντιλίμπαρ και ο Ιμανόλ Αλγουαθίλ",
+"url": "https://sportime.gr/podosfairo/olimpiakos-sta-chnaria-mentilimpar-ke-o-imanol-algouathil?utm_source=rss&utm_medium=feed&utm_campaign=feed_all",
+"source": "sportime",
+"source_name": "Sportime",
+"official": false,
+"published": "2026-12-14T20:59+00:00",
+"sport": "football",
+"snippet": "Ο Ιμανόλ Αλγουαθίλ ακολουθεί την τακτική του Χοσέ Λουίς Μεντιλίμπαρ με τα ρεπό στον Ολυμπιακό, δίνοντας δύο ημέρες ξεκούρασης μετά τον Ατρόμητο ξανά.",
+"also": [],
+"id": "cc2eda9b0010"
+},
 {
 "title": "Τσανάκας: «Ο Ολυμπιακός έχει δύο βασικά ζητήματα που πρέπει να διορθώσει»",
 "url": "http://www.sport-fm.gr/article/5167656",
@@ -5019,42 +5055,6 @@
 "snippet": "Σε έντονους ρυθμούς κινείται το T-Center πριν από το τζάμπολ του ντέρμπι ανάμεσα στον Παναθηναϊκό και τον Ολυμπιακό, για τη 16η αγωνιστική της EuroLeague…",
 "also": [],
 "id": "3faf6615dd3b"
-},
-{
-"title": "Παναθηναϊκός – Ολυμπιακός: Θερμό χειροκρότημα στον Ντόρσεϊ!",
-"url": "https://www.novasports.gr/sport/mpasket/event/euroleague/article/15283379/panathinaikos-olympiakos-thermo-xeirokrotima-ston-ntorsei/",
-"source": "novasports",
-"source_name": "Novasports",
-"official": false,
-"published": "2026-12-11T19:10+00:00",
-"sport": "basket",
-"snippet": "Με θερμά χειροκροτήματα υποδέχτηκαν τον Τάιλερ Ντόρσεϊ οι φίλοι του Παναθηναϊκού στο T-Center, λίγο πριν από το ντέρμπι με τον Ολυμπιακό για τη 16η αγωνιστική…",
-"also": [],
-"id": "2cdda95009ee"
-},
-{
-"title": "Παναθηναϊκός - Ολυμπιακός: Ο Ντόρσεϊ ήρθε στο T-Center και οι φίλαθλοι του τριφυλλιού τον χειροκρότησαν",
-"url": "https://www.gazzetta.gr/basketball/euroleague/2594394/panathinaikos-olympiakos-o-ntorsei-irthe-sto-t-center-kai-oi",
-"source": "gazzetta",
-"source_name": "Gazzetta",
-"official": false,
-"published": "2026-12-11T19:08+00:00",
-"sport": "basket",
-"snippet": "Ο Τάιλερ Ντόρσεϊ βρέθηκε στο Telekom Center Athens για την αναμέτρηση του Ολυμπιακού με τον Παναθηναϊκό, παρότι δεν ακολούθησε την ερυθρόλευκη αποστολή και…",
-"also": [],
-"id": "adb952b11249"
-},
-{
-"title": "EuroLeague: Ολυμπιακός και Παναθηναϊκός είναι καλύτεροι από τις χρονιές που στέφθηκαν πρωταθλητές",
-"url": "https://sportime.gr/basket/euroleague-olimpiakos-ke-panathinaikos-ine-kaliteri-apo-tis-chronies-pou-stefthikan-protathlites?utm_source=rss&utm_medium=feed&utm_campaign=feed_all",
-"source": "sportime",
-"source_name": "Sportime",
-"official": false,
-"published": "2026-12-11T19:05+00:00",
-"sport": "basket",
-"snippet": "Ολυμπιακός και Παναθηναϊκός έχουν τέσσερις περισσότερες νίκες στη EuroLeague μετά τις πρώτες 15 αγωνιστικές συγκριτικά με τις σεζόν κατάκτησης του τροπαίου.",
-"also": [],
-"id": "f44ede7a3f10"
 }
 ]
 }
