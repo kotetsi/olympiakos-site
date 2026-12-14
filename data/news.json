@@ -1,7 +1,19 @@
 {
-"generated_at": "2026-12-14T13:27:21+00:00",
+"generated_at": "2026-12-14T13:42:29+00:00",
 "count": 400,
 "items": [
+{
+"title": "Ολυμπιακός: Τα γκολ ήρθαν από το αδύναμο σημείο…",
+"url": "https://www.gazzetta.gr/football/superleague/2595088/olympiakos-ta-gkol-irthan-apo-adynamo-simeio",
+"source": "gazzetta",
+"source_name": "Gazzetta",
+"official": false,
+"published": "2026-12-14T13:40+00:00",
+"sport": "football",
+"snippet": "Ο Κώστας Νικολακόπουλος στέκεται μέσα από το blog του στο Gazzetta σε κάποια σημεία του χθεσινού αγώνα του Ολυμπιακού.",
+"also": [],
+"id": "d1f79f52179e"
+},
 {
 "title": "Ολυμπιακός: Η νίκη επί του ΠΑΟΚ στα Άνω Λιόσια (video)",
 "url": "https://www.novasports.gr/sport/mpasket/event/basket-league/article/15289143/olympiakos-i-niki-epi-tou-paok-sta-ano-liosia-video/",
@@ -5036,18 +5048,6 @@
 "snippet": "Η ισοπαλία του Ολυμπιακού στη Σλοβενία ανέδειξε τις αδυναμίες του μεταγραφικού σχεδιασμού και την ανάγκη για ποιοτική ενίσχυση και διατήρηση σταθερού κορμού.",
 "also": [],
 "id": "23ce547a3f2b"
-},
-{
-"title": "Ολυμπιακός δίχως Βεζένκοφ – Τι κάνει απέναντι στον Παναθηναϊκό!",
-"url": "https://www.novasports.gr/sport/mpasket/event/euroleague/article/15282797/olympiakos-dixos-vezenkof-ti-kanei-apenanti-ston-panathinaiko/",
-"source": "novasports",
-"source_name": "Novasports",
-"official": false,
-"published": "2026-12-11T16:13+00:00",
-"sport": "basket",
-"snippet": "Με μία σημαντική απουσία θα παραταχθεί ο Ολυμπιακός στο ντέρμπι με τον Παναθηναϊκό στο «T-Center», καθώς ο Σάσα Βεζένκοφ δεν θα βρίσκεται στη διάθεση του…",
-"also": [],
-"id": "c90561de5663"
 }
 ]
 }
