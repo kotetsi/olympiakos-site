@@ -1,7 +1,31 @@
 {
-"generated_at": "2026-12-14T09:40:12+00:00",
+"generated_at": "2026-12-14T09:55:27+00:00",
 "count": 400,
 "items": [
+{
+"title": "Παρί - Ολυμπιακός: Οι διαιτητές της αναμέτρησης",
+"url": "https://www.gazzetta.gr/basketball/euroleague/2595047/pari-olympiakos-oi-diaitites-tis-anametrisis",
+"source": "gazzetta",
+"source_name": "Gazzetta",
+"official": false,
+"published": "2026-12-14T09:55+00:00",
+"sport": "basket",
+"snippet": "Γνωστοί έγιναν οι διαιτητές που θα σφυρίξουν την αναμέτρηση της Παρί κόντρα στον Ολυμπιακό, για την 17η αγωνιστική της EuroLeague.",
+"also": [],
+"id": "0a4768bcb45e"
+},
+{
+"title": "Ολυμπιακός: “Άλλος” Ντιλικίνα τον περιμένει στο Παρίσι",
+"url": "https://www.eurohoops.net/el/euroleague-el-2/2049397/olimpiakos-allos-ntilikina-ton-perimeni-sto-parisi/",
+"source": "eurohoops",
+"source_name": "Eurohoops",
+"official": false,
+"published": "2026-12-14T09:42+00:00",
+"sport": "basket",
+"snippet": "Ο Φρανκ Ντιλικίνα της Παρί δε θυμίζει σε σχεδόν τίποτα τον Φρανκ Ντιλικίνα του Ολυμπιακού, τον οποίο Ολυμπιακό περιμένει στην adidas Arena (15/12…",
+"also": [],
+"id": "eab6cbbdd8be"
+},
 {
 "title": "Ολυμπιακός: Ο πιθανός διάδοχος του Φορτούνη",
 "url": "https://sportime.gr/olimpiakos/olimpiakos-o-pithanos-diadochos-tou-fortouni?utm_source=rss&utm_medium=feed&utm_campaign=feed_all",
@@ -5009,30 +5033,6 @@
 "snippet": "Σοβαρή απώλεια της τελευταίας στιγμής στον Ολυμπιακό, καθώς ο Σάσα Βεζένκοφ δεν θα αγωνιστεί στο ντέρμπι με τον Παναθηναϊκό. Σύμφωνα με την ενημέρωση της ΚΑΕ…",
 "also": [],
 "id": "573a7a23f048"
-},
-{
-"title": "Οριστικό το σοκ στον Ολυμπιακό: Εκτός ντέρμπι ο Βεζένκοφ!",
-"url": "http://www.sport-fm.gr/article/5166858",
-"source": "sport-fm",
-"source_name": "Sport FM",
-"official": false,
-"published": "2026-12-11T14:00+00:00",
-"sport": "general",
-"snippet": "Ο Σάσα Βεζένκοφ βγήκε οριστικά νοκ-άουτ από τα πλάνα του Γιώργου Μπαρτζώκα για το ντέρμπι του Ολυμπιακού με τον Παναθηναϊκό στο Telekom Center Athens…",
-"also": [],
-"id": "172bdcda78d8"
-},
-{
-"title": "Aπώλεια για τον Ολυμπιακό: Εκτός από το ντέρμπι ο Βεζένκοφ!",
-"url": "https://www.sdna.gr/mpasket/1495624_apoleia-gia-ton-olympiako-ektos-apo-ntermpi-o-bezenkof",
-"source": "sdna",
-"source_name": "SDNA",
-"official": false,
-"published": "2026-12-11T13:55+00:00",
-"sport": "basket",
-"snippet": "Τεράστια απώλεια για τον Ολυμπιακό ενόψει του ντέρμπι με τον Παναθηναϊκό (21:15), καθώς ο Σάσα Βεζένκοφ θα μείνει εκτός λόγω τραυματισμού.",
-"also": [],
-"id": "d9de3db11ca2"
 }
 ]
 }
