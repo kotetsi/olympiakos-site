@@ -1,7 +1,19 @@
 {
-"generated_at": "2026-12-14T17:44:51+00:00",
+"generated_at": "2026-12-14T18:00:02+00:00",
 "count": 400,
 "items": [
+{
+"title": "ΑΕΚ: Πριμ από Ηλιόπουλο μετά τη νίκη επί του Ολυμπιακού",
+"url": "https://www.novasports.gr/sport/podosfairo/event/super-league-1/article/15289609/aek-prim-apo-iliopoulo-meta-ti-niki-epi-tou-olympiakou/",
+"source": "novasports",
+"source_name": "Novasports",
+"official": false,
+"published": "2026-12-14T17:46+00:00",
+"sport": "football",
+"snippet": "Η επιτυχία της ΑΕΚ απέναντι στον Ολυμπιακό έφερε και οικονομικές ανταμοιβές για τους παίκτες της ομάδας χάντμπολ. Πήρε το ντέρμπι και την πρόκριση επί του…",
+"also": [],
+"id": "bbc93c3299d1"
+},
 {
 "title": "O παίκτης του Ολυμπιακού που εκνεύρισε τον Αλγκουαθίλ και τον... έστειλε για ντους!",
 "url": "https://www.sdna.gr/monimes-stiles/paraskinia/1496719_o-paiktis-toy-olympiakoy-poy-ekneyrise-ton-algkoyathil-kai-ton",
@@ -5043,18 +5055,6 @@
 "snippet": "Ο Δημήτρης Διαμαντίδης μίλησε στην κάμερα της NOVA, λίγο πριν το μεγάλο ντέρμπι μεταξύ του Παναθηναϊκού κόντρα στον Ολυμπιακό.",
 "also": [],
 "id": "290110a607c2"
-},
-{
-"title": "Παναθηναϊκός - Ολυμπιακός: Ο Ζοακίμ Νοά άγγιξε το glass floor του T-Center για να νιώσει την αίσθηση!",
-"url": "https://www.gazzetta.gr/basketball/euroleague/2594383/panathinaikos-olympiakos-o-gioakim-noa-aggixe-glass-floor-toy-t",
-"source": "gazzetta",
-"source_name": "Gazzetta",
-"official": false,
-"published": "2026-12-11T18:25+00:00",
-"sport": "basket",
-"snippet": "Ο Ζοακίμ Νοά βρέθηκει στο Telekom Center Athens για να παρακολουθήσει από κοντά το μεγάλο ντέρμπι Παναθηναϊκού – Ολυμπιακού.",
-"also": [],
-"id": "de6143615f66"
 }
 ]
 }
