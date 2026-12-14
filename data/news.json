@@ -1,7 +1,19 @@
 {
-"generated_at": "2026-12-14T22:02:14+00:00",
+"generated_at": "2026-12-14T22:17:25+00:00",
 "count": 400,
 "items": [
+{
+"title": "Ολυμπιακός: Γκουστάβο… Σα κάτι να γίνεται",
+"url": "https://sportday.gr/podosfairo/368588_olympiakos-gkoustavo-sa-kati-na-ginetai.html",
+"source": "sportday",
+"source_name": "Sportday",
+"official": false,
+"published": "2026-12-14T22:02+00:00",
+"sport": "football",
+"snippet": "Ο Γκουστάβο Σα έχει βρει ρυθμό στον Ολυμπιακό του Αλγουαθίλ και έχει γίνει σε πρώτη φάση χρήσιμος.",
+"also": [],
+"id": "137035cacb6e"
+},
 {
 "title": "EuroLeague: Χρυσάφι για Ολυμπιακό, Παναθηναϊκό και ΠΑΟΚ από τα τηλεοπτικά",
 "url": "https://sportime.gr/basket/euroleague-chrisafi-gia-olimpiako-panathinaiko-ke-paok-apo-ta-tileoptika?utm_source=rss&utm_medium=feed&utm_campaign=feed_all",
@@ -5043,26 +5055,6 @@
 "snippet": "Αντιμέτωποι με ένα ιδιαίτερα ασυνήθιστο περιστατικό έχουν έρθει τα τελευταία 24ωρα οι υπεύθυνοι του «Γ. Καραϊσκάκης», αφού, δύο αλεπούδες έχουν κάνει την…",
 "also": [],
 "id": "555e32416abe"
-},
-{
-"title": "Παναθηναϊκός - Ολυμπιακός: Η αγκαλιά του Ομπράντοβιτς με τον Μπαρτζώκα",
-"url": "https://www.gazzetta.gr/basketball/euroleague/2594396/panathinaikos-olympiakos-i-agkalia-toy-omprantobits-me-ton-mpartzoka",
-"source": "gazzetta",
-"source_name": "Gazzetta",
-"official": false,
-"published": "2026-12-11T19:17+00:00",
-"sport": "basket",
-"snippet": "Ο Ζέλικο Ομπράντοβιτς τα είπε με τον Γιώργο Μπαρτζώκα πριν από την έναρξη του μεγάλου ντέρμπι.",
-"also": [
-{
-"source": "novasports",
-"source_name": "Novasports",
-"url": "https://www.novasports.gr/sport/mpasket/event/euroleague/article/15283404/panathinaikos-olympiakos-i-agkalia-ton-omprantovits-kai-mpartzoka/",
-"title": "Παναθηναϊκός – Ολυμπιακός: Η αγκαλιά των Ομπράντοβιτς και Μπαρτζώκα",
-"published": "2026-12-11T19:18+00:00"
-}
-],
-"id": "e4c7de58d7be"
 }
 ]
 }
