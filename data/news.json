@@ -1,7 +1,31 @@
 {
-"generated_at": "2026-12-14T08:24:36+00:00",
+"generated_at": "2026-12-14T08:39:42+00:00",
 "count": 400,
 "items": [
+{
+"title": "Ολυμπιακός: Ο Πλώτας διεκδικεί τον χρόνο του Ντόρσεϊ",
+"url": "https://sportime.gr/olimpiakos/olimpiakos-o-plotas-diekdiki-ton-chrono-tou-ntorsei?utm_source=rss&utm_medium=feed&utm_campaign=feed_all",
+"source": "sportime",
+"source_name": "Sportime",
+"official": false,
+"published": "2026-12-14T08:31+00:00",
+"sport": "general",
+"snippet": "Ο Νίκος Πλώτας έδειξε απέναντι στον ΠΑΟΚ ότι μπορεί να αποκτήσει σημαντικότερο ρόλο στον Ολυμπιακό, με φόντο την πιθανή αποχώρηση του Τάιλερ Ντόρσεϊ.",
+"also": [],
+"id": "e7ad6f82056b"
+},
+{
+"title": "Παρί-Ολυμπιακός: Οι διαιτητές του αγώνα",
+"url": "http://www.sport-fm.gr/article/5167525",
+"source": "sport-fm",
+"source_name": "Sport FM",
+"official": false,
+"published": "2026-12-14T08:09+00:00",
+"sport": "basket",
+"snippet": "Δείτε ποιοι διαιτητές ορίστηκαν στον αυριανό αγώνα Παρί-Ολυμπιακός για την EuroLeague.",
+"also": [],
+"id": "4e7fa0e42539"
+},
 {
 "title": "Στο σημερινό Center Fox το \"διπλό\" τίτλου του Παναθηναϊκού, ο ΠΑΟΚ κατά Γκαγκάτση-Λανουά και τα τρίποντα Ολυμπιακού και ΑΕΚ",
 "url": "https://www.sdna.gr/genikes-eidiseis/1496542_sto-simerino-center-fox-diplo-titloy-toy-panathinaikoy-o-paok-kata",
@@ -5001,45 +5025,6 @@
 "snippet": "Ενημέρωση της Διεύθυνσης Επικοινωνίας της ΠΑΕ Ολυμπιακός για την αναμέτρηση με τον Πύργο.",
 "also": [],
 "id": "34a102634953"
-},
-{
-"title": "Ολυμπιακός: Αναμονή για τους Ρέτσο και Ζότα",
-"url": "https://www.novasports.gr/sport/podosfairo/event/super-league-1/article/15282162/olympiakos-anamoni-gia-tous-retso-kai-zota/",
-"source": "novasports",
-"source_name": "Novasports",
-"official": false,
-"published": "2026-12-11T12:49+00:00",
-"sport": "football",
-"snippet": "Οι δυο ποδοσφαιριστές αποχώρησαν με προβλήματα από την αναμέτρηση με την Τσέλιε στη Σλοβενία και η συμμετοχή του στο κυριακάτικο ματς με τους Περιστεριώτες. Ο…",
-"also": [],
-"id": "fe5430ac2d13"
-},
-{
-"title": "Ολυμπιακός: Αγωνία για Ρέτσο και Ζότα Σίλβα ενόψει Ατρομήτου",
-"url": "https://www.sdna.gr/podosfairo/1495600_olympiakos-agonia-gia-retso-kai-zota-silba-enopsei-atromitoy",
-"source": "sdna",
-"source_name": "SDNA",
-"official": false,
-"published": "2026-12-11T12:32+00:00",
-"sport": "football",
-"snippet": "Με προβλήματα επιστρέφει ο Ολυμπιακός από τη Σλοβενία, με τον Παναγιώτη Ρέτσο και τον Ζότα Σίλβα να είναι αμφίβολοι για τον αγώνα της Κυριακής...",
-"also": [
-{
-"source": "sportday",
-"source_name": "Sportday",
-"url": "https://sportday.gr/podosfairo/368246_olympiakos-ti-ischyei-me-retso-zota-silva-enopsei-atromitou.html",
-"title": "Ολυμπιακός: Τι ισχύει με Ρέτσο, Ζότα Σίλβα ενόψει Ατρόμητου",
-"published": "2026-12-11T13:33+00:00"
-},
-{
-"source": "gazzetta",
-"source_name": "Gazzetta",
-"url": "https://www.gazzetta.gr/football/superleague/2594393/olympiakos-krinetai-gia-retso-kai-zota-enopsei-atromitoy",
-"title": "Ολυμπιακός: Κρίνεται για Ρέτσο και Ζότα ενόψει Ατρόμητου",
-"published": "2026-12-11T19:04+00:00"
-}
-],
-"id": "6c54822c33fe"
 }
 ]
 }
