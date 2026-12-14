@@ -1,7 +1,19 @@
 {
-"generated_at": "2026-12-14T06:38:39+00:00",
+"generated_at": "2026-12-14T06:53:47+00:00",
 "count": 400,
 "items": [
+{
+"title": "Ολυμπιακός: Ο προπονητής της Ρίβερ Πλέιτ ζήτησε τον Έσε",
+"url": "https://www.gazzetta.gr/football/superleague/2595014/olympiakos-o-proponitis-tis-riber-pleit-zitise-ton-ese",
+"source": "gazzetta",
+"source_name": "Gazzetta",
+"official": false,
+"published": "2026-12-14T06:50+00:00",
+"sport": "football",
+"snippet": "Ο Λεονάρντο Πόντσιο φαίνεται να ζήτησε από τη διοίκηση της Ρίβερ Πλέιτ την απόκτηση του Σαντιάγο Έσε του Ολυμπιακού και τον έθεσε ως προτεραιότητα για την…",
+"also": [],
+"id": "46bdc5d8156a"
+},
 {
 "title": "Ολυμπιακός: Μέγας είσαι Φορτούνη και θαυμαστά τα έργα σου!",
 "url": "https://sportday.gr/blogs/christakos/368492_olympiakos-megas-eisai-fortouni-kai-thavmasta-ta-erga-sou.html",
@@ -5020,18 +5032,6 @@
 "snippet": "Οι διαιτητές των αγώνων της 10ης αγωνιστικής της Stoiximan GBL έγιναν γνωστοί με το ενδιαφέρον να εστιάζεται στο Ολυμπιακός-ΠΑΟΚ.",
 "also": [],
 "id": "087aba6a9a09"
-},
-{
-"title": "Παναθηναϊκός - Ολυμπιακός: Το ντέρμπι των μπάτζετ!",
-"url": "https://www.gazzetta.gr/basketball/euroleague/2593990/panathinaikos-olympiakos-ntermpi-ton-mpatzet",
-"source": "gazzetta",
-"source_name": "Gazzetta",
-"official": false,
-"published": "2026-12-11T12:00+00:00",
-"sport": "basket",
-"snippet": "Ντέρμπι «αιωνίων» και ντέρμπι στα μπάτζετ. Αυτά είναι τα payroll του Παναθηναϊκού και του Ολυμπιακού που... ζαλίζουν.",
-"also": [],
-"id": "4b8b5b62e660"
 }
 ]
 }
