@@ -1,7 +1,31 @@
 {
-"generated_at": "2026-12-14T14:12:57+00:00",
+"generated_at": "2026-12-14T14:28:07+00:00",
 "count": 400,
 "items": [
+{
+"title": "Εντζάι: «Δεν έχουμε πολύ χρόνο για ξεκούραση και αντιμετωπίζουμε αρκετούς τραυματισμούς»",
+"url": "https://www.ertsports.gr/omades/olympiakos/entzai-den-exoume-poly-xrono-gia-ksekourasi-kai-antimetopizoume-arketous-traymatismous/",
+"source": "ertsports",
+"source_name": "ERT Sports",
+"official": false,
+"published": "2026-12-14T14:19+00:00",
+"sport": "basket",
+"snippet": "Στις απαιτήσεις της εκτός έδρας αναμέτρησης του Ολυμπιακού με την Παρί, αλλά και στην αγωνιστική κατάσταση των «ερυθρόλευκων», αναφέρθηκε ο Εμπάι Εντζάι κατά…",
+"also": [],
+"id": "ecb4ea1b5ea4"
+},
+{
+"title": "Ολυμπιακός: Ενδιαφέρον για Κλέιτον",
+"url": "https://www.novasports.gr/sport/podosfairo/event/super-league-1/article/15289361/olympiakos-endiaferon-gia-kleiton/",
+"source": "novasports",
+"source_name": "Novasports",
+"official": false,
+"published": "2026-12-14T14:17+00:00",
+"sport": "football",
+"snippet": "H Βίτζεβ Λοτζ φέρεται να έχει εκδηλώσει ενδιαφέρον για την απόκτηση του επιθετικού του Ολυμπιακού, Κλέιτον, σύμφωνα με το «Transferfeed», ο οποίος αναμένεται…",
+"also": [],
+"id": "941b90bbe606"
+},
 {
 "title": "Εντζάι: «Μερικοί από τους παίκτες μας είναι κουρασμένοι, πρέπει να ρίξουμε τον ρυθμό της Παρί»",
 "url": "https://www.sdna.gr/mpasket/1496647_entzai-merikoi-apo-toys-paiktes-mas-einai-koyrasmenoi-prepei-na-rixoyme-ton-rythmo",
@@ -5023,38 +5047,6 @@
 "snippet": "Ο Ολυμπιακός είδε έναν οπαδό του να καταλήγει στο νοσοκομείο, μετά από επίθεση από αγνώστους, κατόπιν της αναμέτρησης με την Τσέλιε.",
 "also": [],
 "id": "06b0f81b94d7"
-},
-{
-"title": "Κυκλοφορούν τη Δευτέρα τα εισιτήρια για το ντέρμπι του Ολυμπιακού με την ΑΕΚ",
-"url": "http://www.sport-fm.gr/article/5166899",
-"source": "sport-fm",
-"source_name": "Sport FM",
-"official": false,
-"published": "2026-12-11T17:06+00:00",
-"sport": "general",
-"snippet": "Η ΠΑΕ Ολυμπιακός ανακοίνωσε ότι η ηλεκτρονική διάθεση των εισιτηρίων για το ντέρμπι με την ΑΕΚ ξεκινά τη Δευτέρα 14 Δεκεμβρίου, με τις τιμές να κυμαίνονται από…",
-"also": [
-{
-"source": "novasports",
-"source_name": "Novasports",
-"url": "https://www.novasports.gr/sport/podosfairo/event/super-league-1/article/15282997/olympiakos-tin-deytera-14-12-kykloforoun-ta-eisitiria-gia-aek-pic/",
-"title": "Ολυμπιακός: Την Δευτέρα (14/12) κυκλοφορούν τα εισιτήρια για ΑΕΚ (pic)",
-"published": "2026-12-11T17:24+00:00"
-}
-],
-"id": "fac23dfcffe3"
-},
-{
-"title": "Νέα δεδομένα στον Ολυμπιακό - Τον έκανε αλλαγή ο Αλγουαθίλ και φέρνει παίκτη στη θέση του!",
-"url": "https://www.sdna.gr/podosfairo/1495684_nea-dedomena-ston-olympiako-ton-ekane-allagi-o-algoyathil-kai-fernei-paikti-sti",
-"source": "sdna",
-"source_name": "SDNA",
-"official": false,
-"published": "2026-12-11T16:40+00:00",
-"sport": "football",
-"snippet": "Σε πόσα παιχνίδια πλέον… αγνοείται, τι συνέβη με τον Ιμανόλ Αλγουαθίλ και γιατί φαίνεται να αλλάζει ο μεταγραφικός σχεδιασμός του Ιανουαρίου",
-"also": [],
-"id": "0667d33756e5"
 }
 ]
 }
