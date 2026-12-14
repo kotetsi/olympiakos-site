@@ -1,7 +1,31 @@
 {
-"generated_at": "2026-12-14T12:26:54+00:00",
+"generated_at": "2026-12-14T12:41:59+00:00",
 "count": 400,
 "items": [
+{
+"title": "Ολυμπιακός: Το πρώτο του Φορτούνη, ο κρυφός άσος Σα και ο «τελικός» με ΑΕΚ",
+"url": "https://www.gazzetta.gr/football/superleague/2594979/olympiakos-proto-toy-fortoyni-o-kryfos-asos-sa-kai-o-telikos-me-aek",
+"source": "gazzetta",
+"source_name": "Gazzetta",
+"official": false,
+"published": "2026-12-14T12:30+00:00",
+"sport": "football",
+"snippet": "Ο Αλέξης Βιρβίλης εξηγεί στο blog του στο gazzetta.gr όλα όσα έγιναν στο Περιστέρι με μεγάλο πρωταγωνιστή τον Κώστα Φορτούνη και «συνοδοιπόρο» τον Γκουστάβο…",
+"also": [],
+"id": "48137754919e"
+},
+{
+"title": "Ολυμπιακός - ΠΑΟΚ: Η παρακάμερα των «ερυθρόλευκων»",
+"url": "https://www.gazzetta.gr/basketball/basket-league/2595086/olympiakos-paok-i-parakamera-ton-erythroleykon",
+"source": "gazzetta",
+"source_name": "Gazzetta",
+"official": false,
+"published": "2026-12-14T12:28+00:00",
+"sport": "basket",
+"snippet": "Η ΚΑΕ Ολυμπιακός δημοσίευσε την παρακάμερα από την αναμέτρηση κόντρα στον ΠΑΟΚ, για την 10η αγωνιστική της GBL.",
+"also": [],
+"id": "44ea8d2de6f9"
+},
 {
 "title": "Ολυμπιακός: Φορτούνης πρωταθλήματος!",
 "url": "https://sportday.gr/podosfairo/368526_olympiakos-fortounis-protathlimatos.html",
@@ -5017,30 +5041,6 @@
 "snippet": "Ο Ολυμπιακός έχει αντιμετωπίσει τρεις φορές τον Παναθηναϊκό χωρίς τον Βεζένκοβ και όλα τα παιχνίδια είναι στη EuroLeague.",
 "also": [],
 "id": "a7586e560fa8"
-},
-{
-"title": "Ώρα ντέρμπι: Το πλεονέκτημα του Παναθηναϊκού που θα προσπαθήσει να «σβήσει» ο Ολυμπιακός",
-"url": "https://www.sdna.gr/mpasket/1495661_ora-ntermpi-pleonektima-toy-panathinaikoy-poy-tha-prospathisei-na-sbisei-o",
-"source": "sdna",
-"source_name": "SDNA",
-"official": false,
-"published": "2026-12-11T15:30+00:00",
-"sport": "basket",
-"snippet": "Το τεράστιο ντέρμπι του Παναθηναϊκού με τον Ολυμπιακό είναι, προφανέστατα, κορυφής. Αλλά όχι μόνο αυτό...",
-"also": [],
-"id": "94a8fb7f98ec"
-},
-{
-"title": "Δημοσκόπηση: Πόσο επηρεάζει τον Ολυμπιακό η απουσία του Σάσα Βεζένκοφ;",
-"url": "https://sportime.gr/basket/dimoskopisi-poso-epireazi-ton-olimpiako-i-apousia-tou-sasa-vezenkof?utm_source=rss&utm_medium=feed&utm_campaign=feed_all",
-"source": "sportime",
-"source_name": "Sportime",
-"official": false,
-"published": "2026-12-11T15:25+00:00",
-"sport": "basket",
-"snippet": "Ο Ολυμπιακός αντιμετωπίζει τον Παναθηναϊκό χωρίς τον Σάσα Βεζένκοφ. Ψηφίστε στη δημοσκόπηση του Sportime για το πόσο επηρεάζει η απουσία του το μεγάλο ντέρμπι.",
-"also": [],
-"id": "57a983b58f3f"
 }
 ]
 }
