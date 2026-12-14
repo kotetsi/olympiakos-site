@@ -1,7 +1,31 @@
 {
-"generated_at": "2026-12-14T11:11:09+00:00",
+"generated_at": "2026-12-14T11:26:15+00:00",
 "count": 400,
 "items": [
+{
+"title": "Ολυμπιακός: ΜακΚίσικ και το λάθος με τον Λαρεντζάκη",
+"url": "https://sportime.gr/olimpiakos/olimpiakos-makkisik-ke-to-lathos-me-ton-larentzaki?utm_source=rss&utm_medium=feed&utm_campaign=feed_all",
+"source": "sportime",
+"source_name": "Sportime",
+"official": false,
+"published": "2026-12-14T11:11+00:00",
+"sport": "general",
+"snippet": "Η επικείμενη επιστροφή του Σακίλ ΜακΚίσικ στον Ολυμπιακό αναδεικνύει τη σημασία της αποχώρησης του Λαρεντζάκη μετά την αγωνιστική απουσία του Ντόρσεϊ.",
+"also": [],
+"id": "c260bbb0f2c4"
+},
+{
+"title": "Δεσύλλας: «Βάζει πίεση σε ΑΕΚ και Ολυμπιακό ο Παναθηναϊκός-Αδικαιολόγητη φασαρία για τη διαιτησία»",
+"url": "http://www.sport-fm.gr/article/5167570",
+"source": "sport-fm",
+"source_name": "Sport FM",
+"official": false,
+"published": "2026-12-14T11:08+00:00",
+"sport": "general",
+"snippet": "Ο Διονύσης Δεσύλλας μίλησε για το… παράπλευρο κέρδος της μεγάλης νίκης του Παναθηναϊκού στην Τούμπα.",
+"also": [],
+"id": "cf0b2cb9e4b5"
+},
 {
 "title": "Τηλεθέαση: Σάρωσε το Ολυμπιακός – ΠΑΟΚ στον ΣΚΑΪ και πού να αρχίσουν τα play offs!",
 "url": "https://sportime.gr/media/tiletheasi-sarose-to-olimpiakos-paok-ston-skai-ke-pou-na-archisoun-ta-play-offs?utm_source=rss&utm_medium=feed&utm_campaign=feed_all",
@@ -5017,30 +5041,6 @@
 "snippet": "Η Λάτσιο εξετάζει τον δανεισμό του Λορέντσο Πιρόλα με οψιόν αγοράς ενώ ο Ολυμπιακός τοποθετεί την αφετηρία των διαπραγματεύσεων στα 25 εκατομμύρια ευρώ.",
 "also": [],
 "id": "98e75ec7ea68"
-},
-{
-"title": "Παναθηναϊκός – Ολυμπιακός: Το challenge που Μπαρτζώκας και Ομπράντοβιτς δεν μπορούν να κρατήσουν για το τέλος",
-"url": "https://sportime.gr/olympiacos/panathinaikos-olimpiakos-to-challenge-pou-bartzokas-ke-omprantovits-den-boroun-na-kratisoun-gia-to-telos?utm_source=rss&utm_medium=feed&utm_campaign=feed_all",
-"source": "sportime",
-"source_name": "Sportime",
-"official": false,
-"published": "2026-12-11T15:02+00:00",
-"sport": "basket",
-"snippet": "Ο κανονισμός της EuroLeague για τα challenges και η σημαντική προθεσμία που έχουν ο Γιώργος Μπαρτζώκας και ο Ζέλικο Ομπράντοβιτς στο αποψινό ντέρμπι.",
-"also": [],
-"id": "8e0205987c65"
-},
-{
-"title": "Βεζένκοφ: Όταν έλειψε από το ΟΑΚΑ, ο Ολυμπιακός… είχε Φαλ!",
-"url": "https://www.eurohoops.net/el/euroleague-el-2/2047973/vezenkof-defteri-seri-apousia-apo-evropaiko-eonio-ntermpi/",
-"source": "eurohoops",
-"source_name": "Eurohoops",
-"official": false,
-"published": "2026-12-11T14:53+00:00",
-"sport": "basket",
-"snippet": "Ο Σάσα Βεζένκοφ δεν θα αγωνιστεί λόγω τραυματισμού σε ευρωπαϊκό αιώνιο ντέρμπι στο ΟΑΚΑ για πρώτη φορά από το 2022 The post Βεζένκοφ: Όταν έλειψε από το ΟΑΚΑ…",
-"also": [],
-"id": "adea21cf8a5c"
 }
 ]
 }
