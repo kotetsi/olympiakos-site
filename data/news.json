@@ -1,7 +1,43 @@
 {
-"generated_at": "2026-12-14T16:59:28+00:00",
+"generated_at": "2026-12-14T17:14:35+00:00",
 "count": 400,
 "items": [
+{
+"title": "Ολυμπιακός: Σε κυκλοφορία τα εισιτήρια για το εξ αναβολής ντέρμπι κόντρα στην ΑΕΚ",
+"url": "https://sportday.gr/podosfairo/368574_olympiakos-se-kykloforia-ta-eisitiria-gia-to-eks-anavolis-ntermpi-kontra-stin-aek.html",
+"source": "sportday",
+"source_name": "Sportday",
+"official": false,
+"published": "2026-12-14T17:04+00:00",
+"sport": "football",
+"snippet": "Οι λεπτομέρειες",
+"also": [],
+"id": "a35701918028"
+},
+{
+"title": "Αντρέ Λουίζ: Εκτός τραπεζιού τα 15 εκατομμύρια της Νάπολι – Νέα δεδομένα για τον Ολυμπιακό",
+"url": "https://www.sdna.gr/podosfairo/1496711_antre-loyiz-ektos-trapezioy-ta-15-ekatommyria-tis-napoli-nea-dedomena-gia-ton",
+"source": "sdna",
+"source_name": "SDNA",
+"official": false,
+"published": "2026-12-14T17:00+00:00",
+"sport": "football",
+"snippet": "Η Κορίνθιανς και ο Βραζιλιάνος χαφ έχουν νέο κύκλο επαφών που δημιουργεί διαφορετικούς οικονομικούς όρους με φόντο το παζάρι του Ιανουαρίου. Η...",
+"also": [],
+"id": "4d4445723259"
+},
+{
+"title": "Novibet League Cup: Μία μέρα πιο νωρίς η ρεβάνς ανάμεσα σε Ολυμπιακό και Παναθηναϊκό",
+"url": "https://www.gazzetta.gr/volleyball/league-cup/2595162/novibet-league-cup-mia-mera-pio-noris-i-rebans-anamesa-se-olympiako",
+"source": "gazzetta",
+"source_name": "Gazzetta",
+"official": false,
+"published": "2026-12-14T17:00+00:00",
+"sport": "volley",
+"snippet": "Η ρεβάνς του τελικού του Novibet League Cup ανάμεσα στον Ολυμπιακό και τον Παναθηναϊκό θα διεξαχθεί μια μέρα πιο νωρίς και συγκεκριμένα στις 22/12 αντί για τις…",
+"also": [],
+"id": "7576d3bc0758"
+},
 {
 "title": "Ολυμπιακός: Τι έδειξαν οι εξετάσεις του Κάρμο",
 "url": "https://sportday.gr/podosfairo/368572_olympiakos-ti-edeiksan-oi-eksetaseis-tou-karmo.html",
@@ -59,7 +95,15 @@
 "published": "2026-12-14T16:41+00:00",
 "sport": "basket",
 "snippet": "Κατάμεστο θα είναι το Sap Garden για την αναμέτρηση της Μπάγερν κόντρα στον Ολυμπιακό (22/12, 21:00), καθώς η Βαυαρική ομάδα ανακοίνωσε πως τα...",
-"also": [],
+"also": [
+{
+"source": "novasports",
+"source_name": "Novasports",
+"url": "https://www.novasports.gr/sport/mpasket/event/euroleague/article/15289555/sold-out-to-mpagern-olympiakos/",
+"title": "Sold out το Μπάγερν – Ολυμπιακός",
+"published": "2026-12-14T16:59+00:00"
+}
+],
 "id": "d4212f430ed5"
 },
 {
@@ -5011,42 +5055,6 @@
 "snippet": "Στο T-Center έφτασε ο Τάιλερ Ντόρσεϊ περίπου μία ώρα πριν από το τζάμπολ του ντέρμπι ανάμεσα στον Παναθηναϊκό και τον Ολυμπιακό, για τη 16η αγωνιστική της…",
 "also": [],
 "id": "7117ebc79960"
-},
-{
-"title": "Ολυμπιακός: Αποθέωση της ΠΑΕ στους φιλάθλους που πήγαν Σλοβενία (pic)",
-"url": "https://www.novasports.gr/sport/podosfairo/event/uefa-europa-league/article/15283313/olympiakos-apotheosi-tis-pae-stous-filathlous-pou-pigan-slovenia-pic/",
-"source": "novasports",
-"source_name": "Novasports",
-"official": false,
-"published": "2026-12-11T18:23+00:00",
-"sport": "football",
-"snippet": "Ο Ολυμπιακός είχε για ακόμη μία φορά στο πλευρό του τον κόσμο του σε ευρωπαϊκή εκτός έδρας αναμέτρηση, με περίπου 1.300 φίλους των ερυθρόλευκων να ταξιδεύουν…",
-"also": [],
-"id": "7b11b5416a2d"
-},
-{
-"title": "Οι 12άδες Παναθηναϊκού και Ολυμπιακού",
-"url": "https://www.ertsports.gr/mpasket/euroleague/oi-12ades-panathinaikou-kai-olympiakou/",
-"source": "ertsports",
-"source_name": "ERT Sports",
-"official": false,
-"published": "2026-12-11T18:19+00:00",
-"sport": "basket",
-"snippet": "Λίγο πριν το τζάμπολ στο πρώτο ντέρμπι \"αιωνίων\" της φετινής σεζόν, έγιναν γνωστές οι συνθέσεις των δύο ομάδων για το μεγάλο παιχνίδι της 16ης αγωνιστικής της…",
-"also": [],
-"id": "2ee31e6b066b"
-},
-{
-"title": "Ολυμπιακός: Η 12άδα για το ντέρμπι με τον Παναθηναϊκό – Ποιοι έμειναν εκτός",
-"url": "https://www.novasports.gr/sport/mpasket/event/euroleague/article/15283230/olympiakos-i-12ada-gia-to-ntermpi-me-ton-panathinaiko-poioi-emeinan-ektos/",
-"source": "novasports",
-"source_name": "Novasports",
-"official": false,
-"published": "2026-12-11T18:18+00:00",
-"sport": "basket",
-"snippet": "Γνωστή έγινε η 12άδα του Ολυμπιακού για το πρώτο ντέρμπι «αιωνίων» της εφετινής σεζόν. Οι «ερυθρόλευκοι» αντιμετωπίζουν τον Παναθηναϊκό την Παρασκευή (11/12…",
-"also": [],
-"id": "e63544b911be"
 }
 ]
 }
