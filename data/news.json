@@ -1,5 +1,5 @@
 {
-"generated_at": "2026-12-14T08:39:42+00:00",
+"generated_at": "2026-12-14T08:54:51+00:00",
 "count": 400,
 "items": [
 {
@@ -23,7 +23,15 @@
 "published": "2026-12-14T08:09+00:00",
 "sport": "basket",
 "snippet": "Δείτε ποιοι διαιτητές ορίστηκαν στον αυριανό αγώνα Παρί-Ολυμπιακός για την EuroLeague.",
-"also": [],
+"also": [
+{
+"source": "novasports",
+"source_name": "Novasports",
+"url": "https://www.novasports.gr/sport/mpasket/event/euroleague/article/15288953/olympiakos-oi-diaitites-tou-agona-me-tin-pari-2/",
+"title": "Ολυμπιακός: Οι διαιτητές του αγώνα με την Παρί",
+"published": "2026-12-14T08:44+00:00"
+}
+],
 "id": "4e7fa0e42539"
 },
 {
