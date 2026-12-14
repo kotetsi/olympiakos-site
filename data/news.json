@@ -1,7 +1,19 @@
 {
-"generated_at": "2026-12-14T13:12:12+00:00",
+"generated_at": "2026-12-14T13:27:21+00:00",
 "count": 400,
 "items": [
+{
+"title": "Ολυμπιακός: Η νίκη επί του ΠΑΟΚ στα Άνω Λιόσια (video)",
+"url": "https://www.novasports.gr/sport/mpasket/event/basket-league/article/15289143/olympiakos-i-niki-epi-tou-paok-sta-ano-liosia-video/",
+"source": "novasports",
+"source_name": "Novasports",
+"official": false,
+"published": "2026-12-14T13:21+00:00",
+"sport": "basket",
+"snippet": "Οι «ερυθρόλευκοι» επικράτησαν 76-61 των «ασπρόμαυρων» και τους ανάγκασαν στην πρώτη τους φετινή ήττα στο ελληνικό πρωτάθλημα. Το σχετικό ποστάρισμα:",
+"also": [],
+"id": "35c4495ef3ae"
+},
 {
 "title": "Ολυμπιακός: Με τον Βεζένκοφ στο Παρίσι",
 "url": "https://www.novasports.gr/sport/mpasket/event/euroleague/article/15289149/olympiakos-me-ton-vezenkof-sto-parisi/",
@@ -5036,26 +5048,6 @@
 "snippet": "Με μία σημαντική απουσία θα παραταχθεί ο Ολυμπιακός στο ντέρμπι με τον Παναθηναϊκό στο «T-Center», καθώς ο Σάσα Βεζένκοφ δεν θα βρίσκεται στη διάθεση του…",
 "also": [],
 "id": "c90561de5663"
-},
-{
-"title": "Τα εισιτήρια του αγώνα Ολυμπιακός – ΑΕΚ",
-"url": "https://www.olympiacos.org/2026/12/11/ta-eisitiria-tou-agona-olympiakos-aek-8/",
-"source": "olympiacos-org",
-"source_name": "Olympiacos.org",
-"official": true,
-"published": "2026-12-11T16:07+00:00",
-"sport": "general",
-"snippet": "Ενημέρωση της ΠΑΕ Ολυμπιακός για τα εισιτήρια του εντός έδρας αγώνα με την ΑΕΚ.",
-"also": [
-{
-"source": "gazzetta",
-"source_name": "Gazzetta",
-"url": "https://www.gazzetta.gr/football/superleague/2594370/ta-eisitiria-toy-agona-olympiakos-aek-pote-bgainoyn-ta-eisitiria",
-"title": "Τα εισιτήρια του αγώνα Ολυμπιακός – ΑΕΚ: Πότε βγαίνουν τα εισιτήρια",
-"published": "2026-12-11T17:21+00:00"
-}
-],
-"id": "c35dd0b3e931"
 }
 ]
 }
