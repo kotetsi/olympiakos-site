@@ -1,7 +1,31 @@
 {
-"generated_at": "2026-12-14T09:09:58+00:00",
+"generated_at": "2026-12-14T09:25:04+00:00",
 "count": 400,
 "items": [
+{
+"title": "Ολυμπιακός: Ο πιθανός διάδοχος του Φορτούνη",
+"url": "https://sportime.gr/olimpiakos/olimpiakos-o-pithanos-diadochos-tou-fortouni?utm_source=rss&utm_medium=feed&utm_campaign=feed_all",
+"source": "sportime",
+"source_name": "Sportime",
+"official": false,
+"published": "2026-12-14T09:17+00:00",
+"sport": "general",
+"snippet": "Η συνεργασία του Κώστα Φορτούνη με τον Γκουστάβο Σα ανοίγει μια νέα συζήτηση για το μέλλον του Ολυμπιακού και την παραμονή του νεαρού Πορτογάλου.",
+"also": [],
+"id": "d7b688ced288"
+},
+{
+"title": "Ολυμπιακός: Ο Φορτούνης τον έβγαλε από τη δύσκολη θέση, οι αδυναμίες που προβληματίζουν (audio)",
+"url": "https://www.ertsports.gr/era-spor/olympiakos-o-fortounis-ton-evgale-apo-ti-dyskoli-thesi-oi-adynamies-pou-provlimatizoun-audio/",
+"source": "ertsports",
+"source_name": "ERT Sports",
+"official": false,
+"published": "2026-12-14T09:06+00:00",
+"sport": "football",
+"snippet": "Ο Μπάμπης Παπάζογλου ανέλυσε στην ΕΡΑ ΣΠΟΡ τη νίκη του Ολυμπιακού, στάθηκε στην καθοριστική παρουσία του Κώστα Φορτούνη και εξήγησε γιατί οι «ερυθρόλευκοι»…",
+"also": [],
+"id": "14b28fdddf10"
+},
 {
 "title": "Ολυμπιακός: Ο Πλώτας διεκδικεί τον χρόνο του Ντόρσεϊ",
 "url": "https://sportime.gr/olimpiakos/olimpiakos-o-plotas-diekdiki-ton-chrono-tou-ntorsei?utm_source=rss&utm_medium=feed&utm_campaign=feed_all",
@@ -5009,30 +5033,6 @@
 "snippet": "Τεράστια απώλεια για τον Ολυμπιακό ενόψει του ντέρμπι με τον Παναθηναϊκό (21:15), καθώς ο Σάσα Βεζένκοφ θα μείνει εκτός λόγω τραυματισμού.",
 "also": [],
 "id": "d9de3db11ca2"
-},
-{
-"title": "Διαπιστεύσεις ΜΜΕ για τον αγώνα με τον Παναιτωλικό",
-"url": "https://www.olympiacos.org/2026/12/11/diapisteyseis-mme-gia-ton-agona-me-ton-panaitoliko-5/",
-"source": "olympiacos-org",
-"source_name": "Olympiacos.org",
-"official": true,
-"published": "2026-12-11T13:37+00:00",
-"sport": "general",
-"snippet": "Ενημέρωση της ΠΑΕ Ολυμπιακός ενόψει της αναμέτρησης απέναντι στον Παναιτωλικό.",
-"also": [],
-"id": "5d7514dbb14c"
-},
-{
-"title": "Διαπιστεύσεις ΜΜΕ για τον αγώνα του Ολυμπιακού Κ23 με τον Πύργο",
-"url": "https://www.olympiacos.org/2026/12/11/diapisteyseis-mme-gia-ton-agona-tou-olympiakou-k23-me-ton-pyrgo/",
-"source": "olympiacos-org",
-"source_name": "Olympiacos.org",
-"official": true,
-"published": "2026-12-11T13:33+00:00",
-"sport": "general",
-"snippet": "Ενημέρωση της Διεύθυνσης Επικοινωνίας της ΠΑΕ Ολυμπιακός για την αναμέτρηση με τον Πύργο.",
-"also": [],
-"id": "34a102634953"
 }
 ]
 }
