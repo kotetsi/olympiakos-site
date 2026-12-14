@@ -1,7 +1,19 @@
 {
-"generated_at": "2026-12-14T18:15:09+00:00",
+"generated_at": "2026-12-14T18:30:19+00:00",
 "count": 400,
 "items": [
+{
+"title": "Ολυμπιακός: Στη δεκάδα των σκόρερ όλων των εποχών στους Πειραιώτες ο Φορτούνης",
+"url": "https://www.gazzetta.gr/football/superleague/2595186/olympiakos-sti-dekada-ton-skorer-olon-ton-epohon-stoys-peiraiotes-o",
+"source": "gazzetta",
+"source_name": "Gazzetta",
+"official": false,
+"published": "2026-12-14T18:17+00:00",
+"sport": "football",
+"snippet": "Ο Φορτούνης στις 11 Απριλίου 2024 είχε σημειώσει το προηγούμενο χρονικά του γκολ με τον Ολυμπιακό στη νίκη με 3-2 επί της Φενέρ, που ήταν το 94ο σε όλες τις…",
+"also": [],
+"id": "4f84ac053d71"
+},
 {
 "title": "ΑΕΚ: Πριμ από Ηλιόπουλο μετά τη νίκη επί του Ολυμπιακού",
 "url": "https://www.novasports.gr/sport/podosfairo/event/super-league-1/article/15289609/aek-prim-apo-iliopoulo-meta-ti-niki-epi-tou-olympiakou/",
@@ -5043,18 +5055,6 @@
 "snippet": "Ο Ολυμπιακός ευχαρίστησε τους φίλους της ομάδας που βρέθηκαν χθες στο πλευρό των «ερυθρόλευκων» στη Σλοβενία και στο ματς με την Τσέλιε.",
 "also": [],
 "id": "c3b570a257b7"
-},
-{
-"title": "Διαμαντίδης πριν από το ντέρμπι: «Μακάρι να συμβεί τελικός Euroleague Παναθηναϊκός - Ολυμπιακός»",
-"url": "https://www.gazzetta.gr/basketball/euroleague/2594384/diamantidis-prin-apo-ntermpi-makari-na-symbei-telikos-euroleague",
-"source": "gazzetta",
-"source_name": "Gazzetta",
-"official": false,
-"published": "2026-12-11T18:25+00:00",
-"sport": "basket",
-"snippet": "Ο Δημήτρης Διαμαντίδης μίλησε στην κάμερα της NOVA, λίγο πριν το μεγάλο ντέρμπι μεταξύ του Παναθηναϊκού κόντρα στον Ολυμπιακό.",
-"also": [],
-"id": "290110a607c2"
 }
 ]
 }
