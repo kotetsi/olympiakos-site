@@ -1,7 +1,31 @@
 {
-"generated_at": "2026-12-14T19:00:36+00:00",
+"generated_at": "2026-12-14T19:15:44+00:00",
 "count": 400,
 "items": [
+{
+"title": "Μεταγραφικό παρασκήνιο με δυνατό όνομα στον Ολυμπιακό",
+"url": "https://www.sdna.gr/monimes-stiles/paraskinia/1496740_metagrafiko-paraskinio-me-dynato-onoma-ston-olympiako",
+"source": "sdna",
+"source_name": "SDNA",
+"official": false,
+"published": "2026-12-14T19:10+00:00",
+"sport": "football",
+"snippet": "Εξελίξεις μετά τα Χριστούγεννα με δυνατό παίκτη.",
+"also": [],
+"id": "3b37c2f9be7c"
+},
+{
+"title": "Με Αγγελόπουλους στο Παρίσι ο Ολυμπιακός",
+"url": "https://www.novasports.gr/sport/mpasket/event/euroleague/article/15289704/me-aggelopoulous-sto-parisi-o-olympiakos/",
+"source": "novasports",
+"source_name": "Novasports",
+"official": false,
+"published": "2026-12-14T19:07+00:00",
+"sport": "basket",
+"snippet": "Οι «ερυθρόλευκοι» ταξίδεψαν στη γαλλική πρωτεύουσα ενόψει της αναμέτρησης με την Παρί για τη 17η αγωνιστική της EuroLeague και θα έχουν την έμπρακτη στήριξη…",
+"also": [],
+"id": "a96cbfa5ca07"
+},
 {
 "title": "Ολυμπιακός: «Αθόρυβα» πρώτος σε ασίστ μπακ ο Πέντερσεν",
 "url": "https://www.gazzetta.gr/football/superleague/2595176/olympiakos-athoryba-protos-stoys-akraioys-mpak-se-asist-o-pentersen",
@@ -5031,30 +5055,6 @@
 "snippet": "Ανατροπή με τον Τάιλερ Ντόρσεϊ, ο οποίος πήγε μόνος του στο ΟΑΚΑ για να στηρίξει τους συμπαίκτες του στον Ολυμπιακό στο μεγάλο ντέρμπι με τον Παναθηναϊκό.",
 "also": [],
 "id": "f5142d44b92a"
-},
-{
-"title": "Παναθηναϊκός-Ολυμπιακός: Οι δωδεκάδες του μεγάλου ντέρμπι της EuroLeague-Ποιοι έμειναν εκτός",
-"url": "https://www.metrosport.gr/panathinaikos-olympiakos-oi-dodekades-toy-megaloy-ntermpi-tis-euroleague-poioi-emeinan-ektos-1336731",
-"source": "metrosport",
-"source_name": "Metrosport",
-"official": false,
-"published": "2026-12-11T18:40+00:00",
-"sport": "basket",
-"snippet": "Με απουσίες θα παραταχθούν Παναθηναϊκός και Ολυμπιακός στο μεγάλο ντέρμπι της 16ης αγωνιστικής της EuroLeague, καθώς αμφότερες αντιμετωπίζουν ...",
-"also": [],
-"id": "0b3e209848fe"
-},
-{
-"title": "Ολυμπιακός: Ετοιμάζει άρον άρον τον Λορέντσο Σιπιόνι για τον Ατρόμητο ο Ιμανόλ Αλγουαθίλ",
-"url": "https://sportime.gr/podosfairo/olimpiakos-etimazi-aron-aron-ton-lorentso-sipioni-gia-ton-atromito-o-imanol-algouathil?utm_source=rss&utm_medium=feed&utm_campaign=feed_all",
-"source": "sportime",
-"source_name": "Sportime",
-"official": false,
-"published": "2026-12-11T18:35+00:00",
-"sport": "football",
-"snippet": "Ο Ιμανόλ Αλγουαθίλ ετοιμάζει τον Λορέντσο Σιπιόνι για την αναμέτρηση του Ολυμπιακού με τον Ατρόμητο, μετά τα εμφανή σημάδια κόπωσης του Ρέμο Φρόιλερ.",
-"also": [],
-"id": "7b7c8c1c0446"
 }
 ]
 }
