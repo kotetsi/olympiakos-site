@@ -132,7 +132,7 @@
   },
   "2026-12-13-olympiakos-paok": {
    "stakes": "Ντέρμπι για τη 10η αγωνιστική της GBL στη Sunel Arena. Ο ΠΑΟΚ είναι πρώτος και αήττητος με 9-0, το καλύτερο ξεκίνημα στην ιστορία του, ενώ ο Ολυμπιακός (8-1) είναι 4ος λόγω αφαίρεσης δύο βαθμών και έρχεται από την ήττα στο ντέρμπι της EuroLeague. Οι «ερυθρόλευκοι» μετρούν 16 σερί νίκες κόντρα στον ΠΑΟΚ από τον Ιανουάριο του 2018 και με νίκη θα του δώσουν την πρώτη του ήττα.",
-   "updated": "2026-12-12",
+   "updated": "2026-12-14",
    "sources": [
     {
      "name": "Sportime",
@@ -145,8 +145,22 @@
     {
      "name": "PAOK24",
      "url": "https://www.paok24.com/mpasket/658042/tha-spasei-rekor-26-5-eton-o-paok/"
+    },
+    {
+     "name": "ERT Sports",
+     "url": "https://www.ertsports.gr/mpasket/gbl/o-olympiakos-espase-to-aittito-tou-paok-me-didymous-pyrgous-entzai-kai-miloutinof/"
+    },
+    {
+     "name": "Gazzetta",
+     "url": "https://www.gazzetta.gr/basketball/basket-league/2594811/gbl-etsi-diamorfothike-i-bathmologia-meta-ntermpi-olympiakos-paok"
     }
-   ]
+   ],
+   "result": {
+    "home": 76,
+    "away": 61,
+    "scorers": "Ολυμπιακός: Φουρνιέ 16, Τζόζεφ 16, Εντζάι 15 (14 ριμπ.), Μιλουτίνοφ 12 (13 ριμπ.) · ΠΑΟΚ: Ταϊρί 13",
+    "summary": "Το ημίχρονο έκλεισε στο 32-30, όμως στην τρίτη περίοδο ο Ολυμπιακός έτρεξε σερί 18-0 και ξέφυγε. Ο ΠΑΟΚ πλησίασε στο 65-58 λίγο πριν το τέλος, αλλά οι Πειραιώτες έκλεισαν το ματς και του έδωσαν την πρώτη ήττα της σεζόν."
+   }
   },
   "2026-11-29-aris-olympiakos": {
    "result": {
@@ -244,12 +258,12 @@
    ]
   },
   "2026-12-15-pari-olympiakos": {
-   "stakes": "Ο Ολυμπιακός μοιράζεται την κορυφή της EuroLeague με τον Παναθηναϊκό στο 12-4, μετά την ήττα στο ΟΑΚΑ που έκοψε σερί πέντε νικών. Η Παρί είναι 7η με 10-6, οπότε ένα διπλό στο Παρίσι κρατά τους Πειραιώτες στην πρώτη θέση και ανοίγει τη διαφορά από τη γαλλική ομάδα στις τρεις νίκες.",
+   "stakes": "Ο Ολυμπιακός μοιράζεται την κορυφή της EuroLeague με τον Παναθηναϊκό στο 12-4, μετά την ήττα στο ΟΑΚΑ που έκοψε σερί πέντε νικών. Η Παρί (10-6) είναι η πιο φορμαρισμένη ομάδα της διοργάνωσης με εννέα σερί νίκες, την τελευταία 80-75 επί της Ρεάλ, οπότε ένα διπλό στο Παρίσι θα κρατούσε τους Πειραιώτες ψηλά και θα σταματούσε το σερί της.",
    "absences": [
-    "Ολυμπιακός: αμφίβολος ο Σάσα Βεζένκοφ, που ένιωσε ενόχληση στον δικέφαλο μηριαίο στο ντέρμπι του ΟΑΚΑ· η μαγνητική θα έδειχνε τον χρόνο απουσίας του.",
-    "Ολυμπιακός: εκτός παραμένουν οι Μοντέρο και Ντόρσεϊ."
+    "Ολυμπιακός: αμφίβολος ο Σάσα Βεζένκοφ (σπασμός στον δικέφαλο), που έχασε τα ματς με Παναθηναϊκό και ΠΑΟΚ· η μαγνητική βγήκε καθαρή, ταξίδεψε με την αποστολή και ο Μπαρτζώκας υπολογίζει να αγωνιστεί, με την τελική απόφαση να παίρνεται στη Γαλλία.",
+    "Ολυμπιακός: εκτός παραμένει ο Μοντέρο (μακροχρόνια απουσία)· ο Ντόρσεϊ δεν υπολογίζεται."
    ],
-   "updated": "2026-12-13",
+   "updated": "2026-12-14",
    "sources": [
     {
      "name": "Eurohoops",
@@ -274,12 +288,24 @@
     {
      "name": "Eurohoops",
      "url": "https://www.eurohoops.net/el/editors-blogs/2048428/olimpiakos-blog-ine-protathlitis-ke-den-psachni-dikeologies-ke-as-iche-ena-karo/"
+    },
+    {
+     "name": "Eurohoops",
+     "url": "https://eurohoops.net/el/heba-el/2049049/bartzokas-gia-vezenkof-kathari-i-magnitiki-tha-pexi-me-pari-provlima-ta-mats-tis-fiba-meta-apo-evroligka"
+    },
+    {
+     "name": "Pick and Roll",
+     "url": "https://www.pickandroll.gr/2026/12/13/ta-neotera-gia-vezenkov-enopsei-pari/"
+    },
+    {
+     "name": "Redfreaks",
+     "url": "https://www.redfreaks.gr/euroleague/pari-9-seri-nikes-olympiakos/"
     }
    ]
   },
   "2026-12-13-paok-olympiakos": {
    "stakes": "Ντέρμπι στη Θεσσαλονίκη για τη 10η αγωνιστική. Ο ΠΑΟΚ ήταν 2ος με 23 βαθμούς μετά την 9η αγωνιστική, ενώ ο Ολυμπιακός, τότε 6ος με 15, πρόσθεσε άλλους δύο με το 3-2 στο εξ αναβολής ματς με τη ΖΑΟΝ (9/12) και θέλει νίκη για να πλησιάσει την τετράδα.",
-   "updated": "2026-12-12",
+   "updated": "2026-12-14",
    "sources": [
     {
      "name": "Fosonline",
@@ -288,12 +314,26 @@
     {
      "name": "Τα Νέα",
      "url": "https://www.tanea.gr/2026/12/09/sports/othersports/zaon-olympiakos-2-3-epiki-anatropi-sto-zirineio-me-protagonistria-tin-mpanister/"
+    },
+    {
+     "name": "Sport24",
+     "url": "https://www.sport24.gr/volley/paok-olimpiakos-3-1-kiriarxes-oi-aspromavres-sti-mikra-piran-to-ntermpi-kai-sinexizoun-to-kinigi-tis-protias/"
+    },
+    {
+     "name": "Fosonline",
+     "url": "https://www.fosonline.gr/volleyball/a-gynaikon/article/398727/itta-gia-ton-olympiako-sto-ntermpi-me-ton-paok-3-1"
     }
-   ]
+   ],
+   "result": {
+    "home": 3,
+    "away": 1,
+    "scorers": "ΠΑΟΚ: Γουέδερινγκτον · Ολυμπιακός: Μπάνιστερ (κορυφαίες σε πόντους)",
+    "summary": "Ο Ολυμπιακός απάντησε στο χαμένο πρώτο σετ ισοφαρίζοντας 1-1, όμως ο ΠΑΟΚ κυριάρχησε στα δύο επόμενα και πήρε το ντέρμπι (σετ: 25-23, 21-25, 25-13, 25-20)."
+   }
   },
   "2026-12-14-aek-olympiakos": {
-   "stakes": "Ντέρμπι νοκ άουτ από νωρίς στο Κύπελλο Ελλάδας χάντμπολ ανδρών: ΑΕΚ και Ολυμπιακός κληρώθηκαν μαζί στη φάση των «16» και ο νικητής περνά στα προημιτελικά. Ο αγώνας γίνεται στην αίθουσα «Γ. Κασιμάτης» του ΟΑΚΑ.",
-   "updated": "2026-12-12",
+   "stakes": "Ντέρμπι νοκ άουτ από νωρίς στο Κύπελλο Ελλάδας χάντμπολ ανδρών: ΑΕΚ και Ολυμπιακός, οι δύο πρώτοι της Handball Premier, κληρώθηκαν μαζί στη φάση των «16» και ο νικητής περνά στους «8». Ο Ολυμπιακός έρχεται με 11 νίκες και μία ισοπαλία στις 12 τελευταίες αγωνιστικές, ενώ η ΑΕΚ έχει μόνο μία ήττα στο πρωτάθλημα, ακριβώς από τους Πειραιώτες.",
+   "updated": "2026-12-14",
    "sources": [
     {
      "name": "Sportal",
@@ -302,6 +342,10 @@
     {
      "name": "Ενωσις",
      "url": "https://www.enwsi.gr/1894436/aek/handball/aek-oi-diaitites-tou-agona-kypellou-me-ton-olybiako-tin-devtera-sto-g-kasimatis.html"
+    },
+    {
+     "name": "Onsports",
+     "url": "https://www.onsports.gr/spor/story/881335/aek---olympiakos-megalo-dermpi-sto-xantmpol-gia-tin-prokrisi-stous-8-tou-kypellou-elladas"
     }
    ]
   },
@@ -316,6 +360,20 @@
     {
      "name": "SDNA",
      "url": "https://www.sdna.gr/bolei/1492653_panathinaikos-olympiakos-tote-tha-ginoyn-oi-telikoi-toy-league-cup"
+    }
+   ]
+  },
+  "2026-12-17-olympiakos-le-kane": {
+   "stakes": "Πρώτος αγώνας για τους «16» του CEV Challenge Cup γυναικών, στο «Μελίνα Μερκούρη»· η ρεβάνς με τη γαλλική Βίρτους Λε Κανέ γίνεται στη Γαλλία στις 12 Ιανουαρίου. Ο Ολυμπιακός πέρασε στη φάση αυτή αποκλείοντας την Απόλλο 8 και θέλει καθαρή νίκη στην έδρα του για να ταξιδέψει με αβαντάζ, λίγες μέρες μετά την ήττα από τον ΠΑΟΚ στη Μίκρα.",
+   "updated": "2026-12-14",
+   "sources": [
+    {
+     "name": "Athletiko",
+     "url": "https://www.athletiko.gr/panathinaikos-olympiakos-zaon-kai-thira-synechizoyn-sto-cev-challenge-cup-oi-epomenoi-antipaloi-stis-16-120005"
+    },
+    {
+     "name": "Sport24",
+     "url": "https://www.sport24.gr/volley/olimpiakos-apollo-8-3-0-me-epivlitiko-tropo-stous-16-tou-challenge-cup-oi-erithrolefkes/"
     }
    ]
   }
