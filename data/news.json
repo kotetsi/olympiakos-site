@@ -1,7 +1,19 @@
 {
-"generated_at": "2026-12-14T20:31:23+00:00",
+"generated_at": "2026-12-14T20:46:30+00:00",
 "count": 400,
 "items": [
+{
+"title": "Τσανάκας: «Ο Ολυμπιακός έχει δύο βασικά ζητήματα που πρέπει να διορθώσει»",
+"url": "http://www.sport-fm.gr/article/5167656",
+"source": "sport-fm",
+"source_name": "Sport FM",
+"official": false,
+"published": "2026-12-14T20:43+00:00",
+"sport": "general",
+"snippet": "Ο Γιώργος Τσανάκας ανέλυσε στον bwinΣΠΟΡ FM 94,6 τη νίκη του Ολυμπιακού στο Περιστέρι, την εμφάνιση Φορτούνη και Σα, αλλά και τα δύο ζητήματα που πρέπει να…",
+"also": [],
+"id": "58de2398c608"
+},
 {
 "title": "Ολυμπιακός: Από τη... Χάποελ μάθαμε πόσο δύσκολη είναι η περίπτωση Μπάτλερ",
 "url": "https://sportime.gr/basket/olimpiakos-apo-ti-chapoel-mathame-poso-diskoli-ine-i-periptosi-batler?utm_source=rss&utm_medium=feed&utm_campaign=feed_all",
@@ -5043,18 +5055,6 @@
 "snippet": "Ολυμπιακός και Παναθηναϊκός έχουν τέσσερις περισσότερες νίκες στη EuroLeague μετά τις πρώτες 15 αγωνιστικές συγκριτικά με τις σεζόν κατάκτησης του τροπαίου.",
 "also": [],
 "id": "f44ede7a3f10"
-},
-{
-"title": "Live: Παναθηναϊκός – Ολυμπιακός",
-"url": "https://www.ertsports.gr/era-spor/live-panathinaikos-olympiakos/",
-"source": "ertsports",
-"source_name": "ERT Sports",
-"official": false,
-"published": "2026-12-11T19:00+00:00",
-"sport": "basket",
-"snippet": "Το μεγάλο ντέρμπι της 16ης αγωνιστικής στη EuroLeague, θα διεξαχθεί απόψε (21:15) στο \"Telekom Center Athens\" με τον Παναθηναϊκό να φιλοξενεί τον Ολυμπιακό…",
-"also": [],
-"id": "8bea2f61a0ee"
 }
 ]
 }
