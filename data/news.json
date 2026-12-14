@@ -1,7 +1,19 @@
 {
-"generated_at": "2026-12-14T06:08:29+00:00",
+"generated_at": "2026-12-14T06:23:33+00:00",
 "count": 400,
 "items": [
+{
+"title": "Ολυμπιακός: Προσπέρασε τον Ελ Αραμπί ο Φορτούνης",
+"url": "https://www.sdna.gr/podosfairo/1496528_olympiakos-prosperase-ton-el-arampi-o-fortoynis",
+"source": "sdna",
+"source_name": "SDNA",
+"official": false,
+"published": "2026-12-14T06:19+00:00",
+"sport": "football",
+"snippet": "Ο Κώστας Φορτούνης χθες σημείωσε το 95ο γκολ του με τη φανέλα του Ολυμπιακού.",
+"also": [],
+"id": "26bd764faa1a"
+},
 {
 "title": "Ολυμπιακός: Νέος κύκλος μεταγραφικών συσκέψεων μετά το Περιστέρι",
 "url": "http://www.sport-fm.gr/article/5167475",
@@ -5020,18 +5032,6 @@
 "snippet": "Το ρεπορτάζ του Ολυμπιακού από τον Κώστα Νικολακόπουλο στον bwinΣΠΟΡ FM 94,6.",
 "also": [],
 "id": "16715406236e"
-},
-{
-"title": "Ολυμπιακός – ΠΑΟΚ: Στα Λιόσια έρχεται ένας ΠΑΟΚ που μιλάει τη γλώσσα της EuroLeague",
-"url": "https://sportime.gr/olimpiakos/olimpiakos-paok-sta-liosia-erchete-enas-paok-pou-milai-ti-glossa-tis-euroleague?utm_source=rss&utm_medium=feed&utm_campaign=feed_all",
-"source": "sportime",
-"source_name": "Sportime",
-"official": false,
-"published": "2026-12-11T11:40+00:00",
-"sport": "basket",
-"snippet": "Ο Τζάστιν Άντερσον ενισχύει την περιφέρεια του ΠΑΟΚ και αυξάνει τις αγωνιστικές απαιτήσεις για τον Ολυμπιακό στην αναμέτρηση της Κυριακής στα Λιόσια.",
-"also": [],
-"id": "e35164dddbcb"
 }
 ]
 }
