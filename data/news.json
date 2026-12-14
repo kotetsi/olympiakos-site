@@ -1,7 +1,58 @@
 {
-"generated_at": "2026-12-14T12:57:05+00:00",
+"generated_at": "2026-12-14T13:12:12+00:00",
 "count": 400,
 "items": [
+{
+"title": "Ολυμπιακός: Με τον Βεζένκοφ στο Παρίσι",
+"url": "https://www.novasports.gr/sport/mpasket/event/euroleague/article/15289149/olympiakos-me-ton-vezenkof-sto-parisi/",
+"source": "novasports",
+"source_name": "Novasports",
+"official": false,
+"published": "2026-12-14T13:00+00:00",
+"sport": "basket",
+"snippet": "Ο Βούλγαρος παίκτης θα προσπαθήσει να τεθεί στη διάθεση του Γιώργου Μπαρτζώκα, για την αναμέτρηση ων δυο ομάδων την Τρίτη, στο πλαίσιο της 16ης αγωνιστικής της…",
+"also": [],
+"id": "43c8ec772511"
+},
+{
+"title": "Ολυμπιακός: Με Βεζένκοφ στο Παρίσι, ξανά εκτός ο Ντόρσεϊ",
+"url": "https://www.sdna.gr/mpasket/1496626_olympiakos-me-bezenkof-sto-parisi-xana-ektos-o-ntorsei",
+"source": "sdna",
+"source_name": "SDNA",
+"official": false,
+"published": "2026-12-14T12:55+00:00",
+"sport": "basket",
+"snippet": "Με 13 παίκτες θα ταξιδέψει ο Ολυμπιακός στη γαλλική πρωτεύουσα, με τον Σάσα Βεζένκοφ να βρίσκεται στην αποστολή και τον Τάιλερ Ντόρσεϊ να παραμένει...",
+"also": [
+{
+"source": "ertsports",
+"source_name": "ERT Sports",
+"url": "https://www.ertsports.gr/mpasket/euroleague/olympiakos-paei-parisi-o-vezenkof-ektos-ksana-o-ntorsei/",
+"title": "Ολυμπιακός: Πάει Παρίσι ο Βεζένκοφ, εκτός ξανά ο Ντόρσεϊ",
+"published": "2026-12-14T12:55+00:00"
+},
+{
+"source": "eurohoops",
+"source_name": "Eurohoops",
+"url": "https://www.eurohoops.net/el/euroleague-el-2/2049540/olimpiakos-me-vezenkof-sto-parisi-xana-ektos-o-ntorsei/",
+"title": "Ολυμπιακός: Με Βεζένκοφ στο Παρίσι, ξανά εκτός ο Ντόρσεϊ",
+"published": "2026-12-14T12:59+00:00"
+}
+],
+"id": "7fe49dead85e"
+},
+{
+"title": "Ολυμπιακός: Με 13 παίκτες στο Παρίσι-Στην αποστολή ο Βεζένκοφ",
+"url": "http://www.sport-fm.gr/article/5167593",
+"source": "sport-fm",
+"source_name": "Sport FM",
+"official": false,
+"published": "2026-12-14T12:55+00:00",
+"sport": "general",
+"snippet": "Ο Σάσα Βεζένκοφ ακολουθεί την αποστολή του Ολυμπιακού στη Γαλλία για το αυριανό ματς με την Παρί.",
+"also": [],
+"id": "6a31150feadc"
+},
 {
 "title": "Ολυμπιακός: Με 13 παίκτες στο Παρίσι η αποστολή, μέσα ο Βεζένκοβ εκτός ο Ντόρσεϊ",
 "url": "https://www.gazzetta.gr/basketball/euroleague/2595099/olympiakos-me-13-paiktes-sto-parisi-i-apostoli-mesa-o-bezenkob-ektos",
@@ -5005,42 +5056,6 @@
 }
 ],
 "id": "c35dd0b3e931"
-},
-{
-"title": "Ολυμπιακός: Οπαδός του δέχτηκε επίθεση από αγνώστους…",
-"url": "https://www.novasports.gr/sport/podosfairo/event/super-league-1/article/15282800/olympiakos-opados-tou-dextike-epithesi-apo-agnostous/",
-"source": "novasports",
-"source_name": "Novasports",
-"official": false,
-"published": "2026-12-11T16:02+00:00",
-"sport": "football",
-"snippet": "ύμφωνα σλοβένικα Μέσα, δέχθηκε επίθεση από αγνώστους και τραυματίστηκε με αιχμηρό αντικείμενο μετά την αναμέτρηση των δύο ομάδων. Σύμφωνα με όσα μεταδίδει η…",
-"also": [],
-"id": "1da90f66cbfe"
-},
-{
-"title": "Ολυμπιακός: Το διάστημα απουσίας του Βεζένκοφ – Ποια ματς χάνει",
-"url": "https://sportday.gr/basket/368266_olympiakos-to-diastima-apousias-tou-vezenkof-poia-mats-chanei.html",
-"source": "sportday",
-"source_name": "Sportday",
-"official": false,
-"published": "2026-12-11T15:57+00:00",
-"sport": "basket",
-"snippet": "Τα δεδομένα με τον Βούλγαρο παίκτη μετά το πρόβλημα που προέκυψε και τον αφήνει εκτός του αποψινού ντέρμπι.",
-"also": [],
-"id": "603490a6a350"
-},
-{
-"title": "Ολυμπιακός: Το ρεκόρ του Έσε…",
-"url": "https://www.novasports.gr/sport/podosfairo/event/super-league-1/article/15282776/olympiakos-to-rekor-tou-ese/",
-"source": "novasports",
-"source_name": "Novasports",
-"official": false,
-"published": "2026-12-11T15:51+00:00",
-"sport": "football",
-"snippet": "Ο Αργεντίνος μέσος, είναι ένας ακούραστος εργάτης, δίνει πολύτιμες λύσεις, γι’ αυτό άλλωστε αποτελεί «σταθερά» για τους ερυθρόλευκους. Έτσι λοιπόν, έφτασε τις…",
-"also": [],
-"id": "89105dc57680"
 }
 ]
 }
