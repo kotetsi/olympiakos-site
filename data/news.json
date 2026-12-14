@@ -1,7 +1,19 @@
 {
-"generated_at": "2026-12-14T06:53:47+00:00",
+"generated_at": "2026-12-14T07:08:56+00:00",
 "count": 400,
 "items": [
+{
+"title": "Ολυμπιακός: Οι τρεις παίκτες που ανταγωνίζονται τις μεταγραφές του Ιανουαρίου",
+"url": "https://sportime.gr/olimpiakos/olimpiakos-i-tris-pektes-pou-antagonizonte-tis-metagrafes-tou-ianouariou?utm_source=rss&utm_medium=feed&utm_campaign=feed_all",
+"source": "sportime",
+"source_name": "Sportime",
+"official": false,
+"published": "2026-12-14T06:57+00:00",
+"sport": "football",
+"snippet": "Η διαχείριση των Μάριους, Ρόκα και Σιπιόνι στο Περιστέρι, η μεταγραφική υπόθεση του Μέλε και οι περιορισμοί της ευρωπαϊκής λίστας του Ολυμπιακού.",
+"also": [],
+"id": "60fd02d5e6fb"
+},
 {
 "title": "Ολυμπιακός: Ο προπονητής της Ρίβερ Πλέιτ ζήτησε τον Έσε",
 "url": "https://www.gazzetta.gr/football/superleague/2595014/olympiakos-o-proponitis-tis-riber-pleit-zitise-ton-ese",
@@ -83,7 +95,15 @@
 "published": "2026-12-14T05:14+00:00",
 "sport": "handball",
 "snippet": "Δείτε αναλυτικά το σημερινό πρόγραμμα των αθλητικών μεταδόσεων.",
-"also": [],
+"also": [
+{
+"source": "sportday",
+"source_name": "Sportday",
+"url": "https://sportday.gr/podosfairo/368530_athlitikes-metadoseis-pou-tha-deite-aek-olympiakos-sto-chantmpol-kai-kifisia-ofi.html",
+"title": "Αθλητικές μεταδόσεις: Πού θα δείτε ΑΕΚ – Ολυμπιακός στο χάντμπολ και Κηφισιά-ΟΦΗ",
+"published": "2026-12-14T07:02+00:00"
+}
+],
 "id": "a5d4f6396e65"
 },
 {
@@ -5020,18 +5040,6 @@
 "snippet": "Ο Ατρόμητος πλήρωσε δύο πανομοιότυπες εκτελέσεις κόρνερ στο Αγρίνιο και ο Κώστας Φορτούνης έχει την ευκαιρία να αξιοποιήσει τη συγκεκριμένη αδυναμία.",
 "also": [],
 "id": "c37912d4b1b3"
-},
-{
-"title": "Οι διαιτητές του Ολυμπιακός-ΠΑΟΚ και των ματς της 10ης στροφής",
-"url": "https://www.sdna.gr/mpasket/1495596_oi-diaitites-toy-olympiakos-paok-kai-ton-mats-tis-10is-strofis",
-"source": "sdna",
-"source_name": "SDNA",
-"official": false,
-"published": "2026-12-11T12:08+00:00",
-"sport": "basket",
-"snippet": "Οι διαιτητές των αγώνων της 10ης αγωνιστικής της Stoiximan GBL έγιναν γνωστοί με το ενδιαφέρον να εστιάζεται στο Ολυμπιακός-ΠΑΟΚ.",
-"also": [],
-"id": "087aba6a9a09"
 }
 ]
 }
