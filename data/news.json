@@ -1,7 +1,31 @@
 {
-"generated_at": "2026-12-14T13:57:43+00:00",
+"generated_at": "2026-12-14T14:12:57+00:00",
 "count": 400,
 "items": [
+{
+"title": "Εντζάι: «Μερικοί από τους παίκτες μας είναι κουρασμένοι, πρέπει να ρίξουμε τον ρυθμό της Παρί»",
+"url": "https://www.sdna.gr/mpasket/1496647_entzai-merikoi-apo-toys-paiktes-mas-einai-koyrasmenoi-prepei-na-rixoyme-ton-rythmo",
+"source": "sdna",
+"source_name": "SDNA",
+"official": false,
+"published": "2026-12-14T14:04+00:00",
+"sport": "basket",
+"snippet": "Ο Εμπάι Εντζάι αναφέρθηκε στις δυσκολίες της αναμέτρησης του Ολυμπιακού με την Παρί, στην κόπωση των «ερυθρόλευκων» από τα διαδοχικά παιχνίδια, αλλά...",
+"also": [],
+"id": "7b03863cbf32"
+},
+{
+"title": "Ολυμπιακός: Ο Μπαρτζώκας μίλησε για την επιστροφή του ΜακΚίσικ!",
+"url": "https://www.novasports.gr/sport/mpasket/event/euroleague/article/15289343/olympiakos-o-mpartzokas-milise-gia-tin-epistrofi-tou-makkisik/",
+"source": "novasports",
+"source_name": "Novasports",
+"official": false,
+"published": "2026-12-14T14:01+00:00",
+"sport": "basket",
+"snippet": "Ο Ολυμπιακός ετοιμάζεται για την εκτός έδρας αναμέτρηση με την Παρί (15/12, 21:45 Novasports), στο πλαίσιο της EuroLeague, έχοντας ως στόχο να επιστρέψει στις…",
+"also": [],
+"id": "c36c0a22a015"
+},
 {
 "title": "Ολυμπιακός: Τα γκολ ήρθαν από το αδύναμο σημείο…",
 "url": "https://www.gazzetta.gr/football/superleague/2595088/olympiakos-ta-gkol-irthan-apo-adynamo-simeio",
@@ -5031,30 +5055,6 @@
 "snippet": "Σε πόσα παιχνίδια πλέον… αγνοείται, τι συνέβη με τον Ιμανόλ Αλγουαθίλ και γιατί φαίνεται να αλλάζει ο μεταγραφικός σχεδιασμός του Ιανουαρίου",
 "also": [],
 "id": "0667d33756e5"
-},
-{
-"title": "Ολυμπιακός: Μικρή μαθήτρια από την Ελβετία έκανε «κοπάνα» από το σχολείο για τους Πειραιώτες και τον Ρέτσο!",
-"url": "https://www.gazzetta.gr/football/europa-league/2594357/olympiakos-mikri-mathitria-apo-tin-elbetia-ekane-kopana-apo-sholeio",
-"source": "gazzetta",
-"source_name": "Gazzetta",
-"official": false,
-"published": "2026-12-11T16:38+00:00",
-"sport": "football",
-"snippet": "Φοβερό story από το Τσέλιε όπου μία μικρή μαθήτρια συνοδευόμενη από τη μαμά της βρέθηκε εκεί από το Λουγκάνο της Ελβετίας.",
-"also": [],
-"id": "aa877ac5a750"
-},
-{
-"title": "Ολυμπιακός: Τον Ιανουάριο χρειάζεται μεταγραφές στις θέσεις που πραγματικά πονάει",
-"url": "https://sportime.gr/podosfairo/olimpiakos-ton-ianouario-chriazete-metagrafes-stis-thesis-pou-pragmatika-ponai?utm_source=rss&utm_medium=feed&utm_campaign=feed_all",
-"source": "sportime",
-"source_name": "Sportime",
-"official": false,
-"published": "2026-12-11T16:25+00:00",
-"sport": "football",
-"snippet": "Η ισοπαλία του Ολυμπιακού στη Σλοβενία ανέδειξε τις αδυναμίες του μεταγραφικού σχεδιασμού και την ανάγκη για ποιοτική ενίσχυση και διατήρηση σταθερού κορμού.",
-"also": [],
-"id": "23ce547a3f2b"
 }
 ]
 }
