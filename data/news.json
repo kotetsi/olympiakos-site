@@ -1,5 +1,5 @@
 {
-"generated_at": "2026-12-14T09:55:27+00:00",
+"generated_at": "2026-12-14T10:10:32+00:00",
 "count": 400,
 "items": [
 {
@@ -11,7 +11,15 @@
 "published": "2026-12-14T09:55+00:00",
 "sport": "basket",
 "snippet": "Γνωστοί έγιναν οι διαιτητές που θα σφυρίξουν την αναμέτρηση της Παρί κόντρα στον Ολυμπιακό, για την 17η αγωνιστική της EuroLeague.",
-"also": [],
+"also": [
+{
+"source": "sdna",
+"source_name": "SDNA",
+"url": "https://www.sdna.gr/mpasket/1496585_oi-diaitites-tis-anametrisis-toy-olympiakoy-me-tin-pari",
+"title": "Οι διαιτητές της αναμέτρησης του Ολυμπιακού με την Παρί",
+"published": "2026-12-14T10:07+00:00"
+}
+],
 "id": "0a4768bcb45e"
 },
 {
