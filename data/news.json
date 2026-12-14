@@ -1,7 +1,31 @@
 {
-"generated_at": "2026-12-14T15:13:26+00:00",
+"generated_at": "2026-12-14T15:28:36+00:00",
 "count": 400,
 "items": [
+{
+"title": "Ολυμπιακός - ΑΕΚ: Κυκλοφόρησαν τα εισιτήρια του αγώνα",
+"url": "https://www.gazzetta.gr/football/superleague/2595144/olympiakos-aek-kykloforisan-ta-eisitiria-toy-agona",
+"source": "gazzetta",
+"source_name": "Gazzetta",
+"official": false,
+"published": "2026-12-14T15:25+00:00",
+"sport": "football",
+"snippet": "Κυκλοφόρησαν το απόγευμα της Δευτέρας τα εισιτήρια του αγώνα Ολυμπιακός - ΑΕΚ, που θα γίνει στις 23/12.",
+"also": [],
+"id": "86e1617fd5ae"
+},
+{
+"title": "Ολυμπιακός: Σπουδαία κίνηση από τον Μίλερ-ΜακΙντάιρ για την τραγωδία στη Σερβία",
+"url": "https://www.novasports.gr/sport/mpasket/event/euroleague/article/15289408/olympiakos-spoudaia-kinisi-apo-ton-miler-makintair-gia-tin-tragodia-sti-servia/",
+"source": "novasports",
+"source_name": "Novasports",
+"official": false,
+"published": "2026-12-14T15:12+00:00",
+"sport": "basket",
+"snippet": "Συγκεκριμένα, ο Αμερικανός γκαρντ του Ολυμπιακού προσέφερε σε δημοπρασία για φιλανθρωπικό σκοπό μια υπογεγραμμένη φανέλα του από τη θητεία του στον Ερυθρό…",
+"also": [],
+"id": "b54d7d18449d"
+},
 {
 "title": "Παναθηναϊκός-Ολυμπιακός: Η εντυπωσιακή mini-movie για το ντέρμπι των «αιωνίων»",
 "url": "https://sportday.gr/video/368562_panathinaikos-olympiakos-i-entyposiaki-mini-movie-gia-to-ntermpi-ton-aionion.html",
@@ -5023,30 +5047,6 @@
 "snippet": "Έντονες αποδοκιμασίες από τους φιλάθλους του Παναθηναϊκού δέχτηκε ο Ταϊρίκ Τζόουνς πριν από το τζάμπολ του ντέρμπι με τον Ολυμπιακό, για τη 16η αγωνιστική της…",
 "also": [],
 "id": "12af615dffe6"
-},
-{
-"title": "Παναθηναϊκός – Ολυμπιακός: Στο T-Center ο Νόα",
-"url": "https://www.novasports.gr/sport/mpasket/event/euroleague/article/15283236/panathinaikos-olympiakos-sto-t-center-o-noa/",
-"source": "novasports",
-"source_name": "Novasports",
-"official": false,
-"published": "2026-12-11T17:57+00:00",
-"sport": "basket",
-"snippet": "Μία ξεχωριστή παρουσία θα υπάρχει στις εξέδρες του T-Center για το πρώτο ντέρμπι «αιωνίων» της σεζόν, καθώς ο Γιοακίμ Νόα θα παρακολουθήσει από κοντά την…",
-"also": [],
-"id": "28d3739e3353"
-},
-{
-"title": "Ολυμπιακός: Ούτε στο γήπεδο για το ντέρμπι ο Τάιλερ Ντόρσεϊ",
-"url": "https://sportime.gr/basket/olimpiakos-oute-sto-gipedo-gia-to-ntermpi-o-tailer-ntorsei?utm_source=rss&utm_medium=feed&utm_campaign=feed_all",
-"source": "sportime",
-"source_name": "Sportime",
-"official": false,
-"published": "2026-12-11T17:53+00:00",
-"sport": "basket",
-"snippet": "Ο Τάιλερ Ντόρσεϊ απουσίαζε από την αποστολή του Ολυμπιακού που έφτασε στο T-Center για το μεγάλο ντέρμπι με τον Παναθηναϊκό στο πλαίσιο της EuroLeague.",
-"also": [],
-"id": "531fee13ad05"
 }
 ]
 }
