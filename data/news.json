@@ -1,7 +1,19 @@
 {
-"generated_at": "2026-12-14T11:41:24+00:00",
+"generated_at": "2026-12-14T11:56:31+00:00",
 "count": 400,
 "items": [
+{
+"title": "Το... παρασκήνιο της ήττας του ΠΑΟΚ απέναντι στον Ολυμπιακό",
+"url": "https://www.metrosport.gr/to-paraskinio-tis-ittas-toy-paok-apenanti-ston-olympiako-1337015",
+"source": "metrosport",
+"source_name": "Metrosport",
+"official": false,
+"published": "2026-12-14T11:36+00:00",
+"sport": "basket",
+"snippet": "Την πρώτη του ήττα μετά από 10 αγωνιστικές στο πρωτάθλημα της Stoiximan GBL γνώρισε ο ΠΑΟΚ απέναντι στον Ολυμπιακό , καθώς ηττήθηκε από τους ...",
+"also": [],
+"id": "634130bcf14f"
+},
 {
 "title": "GBL: Θέλει πολλά «ψωμιά» ακόμη για να «σπάσει» το δίπολο των «αιωνίων»!",
 "url": "https://www.gazzetta.gr/basketball/basket-league/2595030/gbl-thelei-polla-psomia-akomi-gia-na-spasei-dipolo-ton-aionion",
@@ -5029,18 +5041,6 @@
 "snippet": "Καλυμμένες θα είναι οι θέσεις στο «Telekom Center Athens» πίσω από τον πάγκο του Ολυμπιακού.",
 "also": [],
 "id": "5df41b9739b7"
-},
-{
-"title": "Ολυμπιακός: Το εντυπωσιακό 11-0 κόντρα στον Παναθηναϊκό στη EuroLeague",
-"url": "https://www.gazzetta.gr/basketball/euroleague/2594251/olympiakos-entyposiako-11-0-kontra-ston-panathinaiko-sti-euroleague",
-"source": "gazzetta",
-"source_name": "Gazzetta",
-"official": false,
-"published": "2026-12-11T15:10+00:00",
-"sport": "basket",
-"snippet": "Ο Ολυμπιακός έχει βρει τη «συνταγή» κόντρα στον Παναθηναϊκό στη EuroLeague και απέναντι στον μεγάλο του αντίπαλο, έχει πετύχει 11 διαδοχικές νίκες.",
-"also": [],
-"id": "89f54e23cff2"
 }
 ]
 }
