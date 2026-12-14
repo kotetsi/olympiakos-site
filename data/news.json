@@ -1,7 +1,31 @@
 {
-"generated_at": "2026-12-14T12:41:59+00:00",
+"generated_at": "2026-12-14T12:57:05+00:00",
 "count": 400,
 "items": [
+{
+"title": "Ολυμπιακός: Με 13 παίκτες στο Παρίσι η αποστολή, μέσα ο Βεζένκοβ εκτός ο Ντόρσεϊ",
+"url": "https://www.gazzetta.gr/basketball/euroleague/2595099/olympiakos-me-13-paiktes-sto-parisi-i-apostoli-mesa-o-bezenkob-ektos",
+"source": "gazzetta",
+"source_name": "Gazzetta",
+"official": false,
+"published": "2026-12-14T12:52+00:00",
+"sport": "basket",
+"snippet": "Με 13 παίκτες αναχωρεί σήμερα (14/12) ο Ολυμπιακός για το Παρίσι, ενόψει του αγώνα κόντρα στην Παρί. Μέσα ο Βεζένκοβ, εκτός ο Ντόρσεϊ.",
+"also": [],
+"id": "f2a7b4701083"
+},
+{
+"title": "«Ερυθρόλευκο» πάρτι στην κερκίδα: Η παρακάμερα του Ολυμπιακού από τη νίκη απέναντι στον ΠΑΟΚ",
+"url": "http://www.sport-fm.gr/article/5167590",
+"source": "sport-fm",
+"source_name": "Sport FM",
+"official": false,
+"published": "2026-12-14T12:39+00:00",
+"sport": "general",
+"snippet": "Ο Ολυμπιακός φιλοξένησε τον ΠΑΟΚ στη SUNEL Arena και, με μία εξαιρετική εμφάνιση, πήρε τη νίκη με 76-61. Δείτε την παρακάμερα της αναμέτρησης.",
+"also": [],
+"id": "e805519467ec"
+},
 {
 "title": "Ολυμπιακός: Το πρώτο του Φορτούνη, ο κρυφός άσος Σα και ο «τελικός» με ΑΕΚ",
 "url": "https://www.gazzetta.gr/football/superleague/2594979/olympiakos-proto-toy-fortoyni-o-kryfos-asos-sa-kai-o-telikos-me-aek",
@@ -5017,30 +5041,6 @@
 "snippet": "Ο Αργεντίνος μέσος, είναι ένας ακούραστος εργάτης, δίνει πολύτιμες λύσεις, γι’ αυτό άλλωστε αποτελεί «σταθερά» για τους ερυθρόλευκους. Έτσι λοιπόν, έφτασε τις…",
 "also": [],
 "id": "89105dc57680"
-},
-{
-"title": "Ολυμπιακός: Στο 39,5% οι πιθανότητες για την πρώτη οκτάδα του Europa League",
-"url": "http://www.sport-fm.gr/article/5166882",
-"source": "sport-fm",
-"source_name": "Sport FM",
-"official": false,
-"published": "2026-12-11T15:38+00:00",
-"sport": "football",
-"snippet": "Στο 39,5% ανέρχονται οι πιθανότητες του Ολυμπιακού να τερματίσει στην πρώτη οκτάδα του Europa League, με δύο αγωνιστικές να απομένουν για την ολοκλήρωση της…",
-"also": [],
-"id": "fc86fb2f5f60"
-},
-{
-"title": "Ολυμπιακός: Τα αποτελέσματα στα τρία ντέρμπι με τον Παναθηναϊκό χωρίς τον Βεζένκοβ",
-"url": "https://www.gazzetta.gr/basketball/euroleague/2594308/olympiakos-ta-apotelesmata-sta-tria-ntermpi-me-ton-panathinaiko-horis",
-"source": "gazzetta",
-"source_name": "Gazzetta",
-"official": false,
-"published": "2026-12-11T15:31+00:00",
-"sport": "basket",
-"snippet": "Ο Ολυμπιακός έχει αντιμετωπίσει τρεις φορές τον Παναθηναϊκό χωρίς τον Βεζένκοβ και όλα τα παιχνίδια είναι στη EuroLeague.",
-"also": [],
-"id": "a7586e560fa8"
 }
 ]
 }
