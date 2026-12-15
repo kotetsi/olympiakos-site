@@ -1,16 +1,52 @@
 {
-"generated_at": "2026-12-15T13:10:21+00:00",
+"generated_at": "2026-12-15T13:25:31+00:00",
 "count": 400,
 "items": [
 {
-"title": "Ολυμπιακός: Εξαιρετικά αμφίβολη η συμμετοχή του Βεζένκοφ",
+"title": "Superbet x Ολυμπιακός: «Να το πάμε λίγο αλλιώς;»",
+"url": "https://www.novasports.gr/category/every-day-bet/article/15290637/superbet-x-olympiakos-na-to-pame-ligo-allios-2/",
+"source": "novasports",
+"source_name": "Novasports",
+"official": false,
+"published": "2026-12-15T13:23+00:00",
+"sport": "general",
+"snippet": "Η νέα ταινία της Superbet για τον Ολυμπιακό, που μιλά στην καρδιά κάθε φιλάθλου! Ο Γιώργος Μπαρτζώκας δίνει το σύνθημα, οι παίκτες του Ολυμπιακού ξεκινούν το…",
+"also": [],
+"id": "b1557b173159"
+},
+{
+"title": "Παρί-Ολυμπιακός: Στάση για το Παριζιάνικο τραίνο",
+"url": "https://www.sdna.gr/stoihima/1496973_pari-olympiakos-stasi-gia-parizianiko-traino",
+"source": "sdna",
+"source_name": "SDNA",
+"official": false,
+"published": "2026-12-15T13:20+00:00",
+"sport": "general",
+"snippet": "Ο Ολυμπιακός ταξιδεύει στο Παρίσι για μια απαιτητική εκτός έδρας αποστολή απέναντι στην πιο φορμαρισμένη ομάδα της διοργάνωσης αυτήν την περίοδο και...",
+"also": [],
+"id": "90b456e96687"
+},
+{
+"title": "Άμεση αντίδραση για τον Ολυμπιακό στη Γαλλία με ειδικά στοιχήματα!",
+"url": "https://sportime.gr/sportime-bet/amesi-antidrasi-gia-ton-olimpiako-sti-gallia-me-idika-stichimata?utm_source=rss&utm_medium=feed&utm_campaign=feed_all",
+"source": "sportime",
+"source_name": "Sportime",
+"official": false,
+"published": "2026-12-15T13:08+00:00",
+"sport": "basket",
+"snippet": "Ο Ολυμπιακός αντιμετωπίζει την Παρί για τη 17η αγωνιστική της EuroLeague, αναζητώντας την επιστροφή στις νίκες μετά την ήττα από τον Παναθηναϊκό.",
+"also": [],
+"id": "52429147dc6d"
+},
+{
+"title": "Ολυμπιακός: Πολύ δύσκολα ο Βεζένκοφ με Παρί",
 "url": "https://www.eurohoops.net/el/euroleague-el-2/2050059/olimpiakos-exeretika-amfivoli-i-simmetochi-tou-vezenkof/",
 "source": "eurohoops",
 "source_name": "Eurohoops",
 "official": false,
 "published": "2026-12-15T13:05+00:00",
 "sport": "basket",
-"snippet": "Ο Σάσα Βεζένκοφ φαίνεται πως τελικά δεν θα αγωνιστεί απόψε κατά της Παρί (21:45, Novasports Prime). The post Ολυμπιακός: Εξαιρετικά αμφίβολη η συμμετοχή του…",
+"snippet": "Ο Σάσα Βεζένκοφ φαίνεται πως τελικά δεν θα αγωνιστεί απόψε κατά της Παρί (21:45, Novasports Prime). The post Ολυμπιακός: Πολύ δύσκολα ο Βεζένκοφ με Παρί…",
 "also": [],
 "id": "272a6390bcb8"
 },
@@ -47,7 +83,15 @@
 "published": "2026-12-15T12:46+00:00",
 "sport": "basket",
 "snippet": "Ο Ολυμπιακός βρίσκεται στη Γαλλία για την εκτός έδρας αναμέτρηση με την Παρί (15/12, 21:45, Novasports Prime), στο πλαίσιο της 17ης Αγωνιστικής για τη…",
-"also": [],
+"also": [
+{
+"source": "ertsports",
+"source_name": "ERT Sports",
+"url": "https://www.ertsports.gr/mpasket/euroleague/xoris-vezenkof-o-olympiakos-apenanti-stin-pari/",
+"title": "Χωρίς Βεζένκοφ ο Ολυμπιακός απέναντι στην Παρί",
+"published": "2026-12-15T13:12+00:00"
+}
+],
 "id": "7e6ce1097c36"
 },
 {
@@ -61,6 +105,18 @@
 "snippet": "Ο Ολυμπιακός δεν θα έχει στη διάθεσή του τον Σάσα Βεζένκοβ. Συνεχίζουν οι ενοχλήσεις που τον κράτησαν εκτός ντέρμπι.",
 "also": [],
 "id": "aee4dd5809ef"
+},
+{
+"title": "Ολυμπιακός: Αμφίβολος Βεζένκοβ κόντρα στην Παρί",
+"url": "https://www.gazzetta.gr/basketball/euroleague/2595378/olympiakos-amfibolos-bezenkob-kontra-stin-pari",
+"source": "gazzetta",
+"source_name": "Gazzetta",
+"official": false,
+"published": "2026-12-15T12:38+00:00",
+"sport": "basket",
+"snippet": "Ο Σάσα Βεζένκοβ είναι αμφίβολος για το παιχνίδι με την Παρί. Συνεχίζουν οι ενοχλήσεις που τον κράτησαν εκτός ντέρμπι.",
+"also": [],
+"id": "f80bdbaac201"
 },
 {
 "title": "Ολυμπιακός: Δεν παίζει με Παρί ο Βεζένκοφ",
@@ -4998,54 +5054,6 @@
 }
 ],
 "id": "e4fe5cde54e2"
-},
-{
-"title": "Η κριτική των παικτών του Ολυμπιακού: Οι απουσίες τον λύγισαν, δεν έφτανε μόνο ο Φουρνιέ",
-"url": "https://www.sdna.gr/mpasket/1495735_i-kritiki-ton-paikton-toy-olympiakoy-oi-apoysies-ton-lygisan-den-eftane-mono-o",
-"source": "sdna",
-"source_name": "SDNA",
-"official": false,
-"published": "2026-12-11T21:17+00:00",
-"sport": "basket",
-"snippet": "Οι απουσίες λύγισαν τον Ολυμπιακό στο δεύτερο μέρος, ο Εβάν Φουρνιέ έβγαλε κούραση, με τους Ουόρντ - Εντζάι να δίνουν λύσεις, δίχως να έχουν...",
-"also": [],
-"id": "55a4239439c0"
-},
-{
-"title": "Euroleague Ολυμπιακός: Στο Παρίσι ο επόμενος αγώνας για την επιστροφή στις νίκες",
-"url": "https://sportime.gr/basket/euroleague-olimpiakos-sto-parisi-o-epomenos-agonas-gia-tin-epistrofi-stis-nikes?utm_source=rss&utm_medium=feed&utm_campaign=feed_all",
-"source": "sportime",
-"source_name": "Sportime",
-"official": false,
-"published": "2026-12-11T21:15+00:00",
-"sport": "basket",
-"snippet": "Ο Ολυμπιακός ταξιδεύει στο Παρίσι μετά την ήττα από τον Παναθηναϊκό για τη EuroLeague. Η ημερομηνία και η ώρα της αναμέτρησης με τη γαλλική ομάδα.",
-"also": [],
-"id": "3cb6804a0fb1"
-},
-{
-"title": "Παναθηναϊκός - Ολυμπιακός: Ο Ομπράντοβιτς πήρε την πρώτη αιώνια μονομαχία με τον Μπαρτζώκα",
-"url": "https://www.gazzetta.gr/basketball/euroleague/2594421/panathinaikos-olympiakos-o-omprantobits-pire-tin-proti-aionia",
-"source": "gazzetta",
-"source_name": "Gazzetta",
-"official": false,
-"published": "2026-12-11T21:13+00:00",
-"sport": "basket",
-"snippet": "Ο Ζέλικο Ομπράντοβιτς ήταν ο νικητής στο πρώτο του ντέρμπι Παναθηναϊκός - Ολυμπιακός απέναντι στον Γιώργο Μπαρτζώκα, προσθέτοντας ακόμη μία ξεχωριστή στιγμή…",
-"also": [],
-"id": "3f08059567d9"
-},
-{
-"title": "Παναθηναϊκός – Ολυμπιακός: Αγκαλιάστηκαν οι Ναν-Τζόουνς!",
-"url": "https://www.novasports.gr/sport/mpasket/event/euroleague/article/15283696/panathinaikos-olympiakos-agkaliastikan-oi-nan-tzoouns/",
-"source": "novasports",
-"source_name": "Novasports",
-"official": false,
-"published": "2026-12-11T21:13+00:00",
-"sport": "basket",
-"snippet": "Περασμένα, ξεχασμένα τα όσα έγιναν μεταξύ τους στην περσινή σεζόν για τους Κέντρικ Ναν και Ταϊρίκ Τζόουνς, όπως έδειξαν μετά τη λήξη του αποψινού, Παναθηναϊκός…",
-"also": [],
-"id": "0d3ab3049abb"
 }
 ]
 }
