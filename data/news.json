@@ -1,7 +1,19 @@
 {
-"generated_at": "2026-12-15T21:00:47+00:00",
+"generated_at": "2026-12-15T21:15:52+00:00",
 "count": 400,
 "items": [
+{
+"title": "Ολυμπιακός: Το πείραμα με τον Τάιρικ Τζόουνς",
+"url": "https://sportime.gr/basket/olimpiakos-to-pirama-me-ton-tairik-tzoouns?utm_source=rss&utm_medium=feed&utm_campaign=feed_all",
+"source": "sportime",
+"source_name": "Sportime",
+"official": false,
+"published": "2026-12-15T21:08+00:00",
+"sport": "basket",
+"snippet": "Ο Γιώργος Μπαρτζώκας χρησιμοποίησε τον Τάιρικ Τζόουνς στη θέση «4» απέναντι στην Παρί, με τον Αμερικανό να μαζεύει 10 ριμπάουντ σε 16 λεπτά.",
+"also": [],
+"id": "19b6276cc3c2"
+},
 {
 "title": "Ολυμπιακός: Ο Αρμάντο Γκονσάλες ο ακριβότερος της Super League",
 "url": "https://sportime.gr/podosfairo/olimpiakos-o-armanto-gkonsales-o-akrivoteros-tis-super-league?utm_source=rss&utm_medium=feed&utm_campaign=feed_all",
@@ -5063,33 +5075,6 @@
 "snippet": "Η Κ15 του Ολυμπιακού έμεινε στο 0-0 με τον Ατρόμητο εκτός έδρας.",
 "also": [],
 "id": "3187c8d9d3d6"
-},
-{
-"title": "Ιμανόλ: «Είμαστε Ολυμπιακός, δεν υπάρχουν δικαιολογίες»",
-"url": "https://www.novasports.gr/sport/podosfairo/event/super-league-1/article/15285010/imanol-eimaste-olympiakos-den-yparxoun-dikaiologies/",
-"source": "novasports",
-"source_name": "Novasports",
-"official": false,
-"published": "2026-12-12T16:07+00:00",
-"sport": "football",
-"snippet": "Ο Ιμανόλ Αλγουαθίλ μίλησε στην κάμερα των καναλιών Novasports για την επόμενη ημέρα της ισοπαλίας του Ολυμπιακού με την Τσέλιε (1-1), την κόπωση των…",
-"also": [
-{
-"source": "gazzetta",
-"source_name": "Gazzetta",
-"url": "https://www.gazzetta.gr/football/superleague/2594637/imanol-eimaste-olympiakos-den-yparhoyn-dikaiologies",
-"title": "Αλγκουαθίλ: «Είμαστε Ολυμπιακός, δεν υπάρχουν δικαιολογίες»",
-"published": "2026-12-12T17:15+00:00"
-},
-{
-"source": "ertsports",
-"source_name": "ERT Sports",
-"url": "https://www.ertsports.gr/super-league/algouathil-eimaste-olympiakos-den-yparxoun-dikaiologies/",
-"title": "Αλγουαθίλ: «Είμαστε Ολυμπιακός δεν υπάρχουν δικαιολογίες»",
-"published": "2026-12-12T17:27+00:00"
-}
-],
-"id": "12b2c8be2411"
 }
 ]
 }
