@@ -1,7 +1,43 @@
 {
-"generated_at": "2026-12-15T12:25:04+00:00",
+"generated_at": "2026-12-15T12:40:04+00:00",
 "count": 400,
 "items": [
+{
+"title": "Ολυμπιακός: Χωρίς Βεζένκοβ κόντρα στην Παρί",
+"url": "https://www.gazzetta.gr/basketball/euroleague/2595378/olympiakos-horis-bezenkob-kontra-stin-pari",
+"source": "gazzetta",
+"source_name": "Gazzetta",
+"official": false,
+"published": "2026-12-15T12:38+00:00",
+"sport": "basket",
+"snippet": "Ο Ολυμπιακός δεν θα έχει στη διάθεσή του τον Σάσα Βεζένκοβ. Συνεχίζουν οι ενοχλήσεις που τον κράτησαν εκτός ντέρμπι.",
+"also": [],
+"id": "aee4dd5809ef"
+},
+{
+"title": "Ολυμπιακός: Δεν παίζει με Παρί ο Βεζένκοφ",
+"url": "https://www.sdna.gr/mpasket/1496964_olympiakos-den-paizei-me-pari-o-bezenkof",
+"source": "sdna",
+"source_name": "SDNA",
+"official": false,
+"published": "2026-12-15T12:29+00:00",
+"sport": "basket",
+"snippet": "Ο Σάσα Βεζένκοφ δεν θα αγωνιστεί απόψε με τον Ολυμπιακό κόντρα στην Παρί, καθώς κρίθηκε ανέτοιμος.",
+"also": [],
+"id": "c4c0baf05a18"
+},
+{
+"title": "Ολυμπιακός: Ο Μυστακίδης θέλει τον Ντόρσεϊ; Να πληρώσει σαν ομάδα EuroLeague!",
+"url": "https://sportime.gr/paok/olimpiakos-o-mistakidis-theli-ton-ntorsei-na-plirosi-san-omada-euroleague?utm_source=rss&utm_medium=feed&utm_campaign=feed_all",
+"source": "sportime",
+"source_name": "Sportime",
+"official": false,
+"published": "2026-12-15T12:23+00:00",
+"sport": "basket",
+"snippet": "Η διεκδίκηση της EuroLeague από τον ΠΑΟΚ δίνει στους Αγγελόπουλους έναν επιπλέον λόγο να μη διευκολύνουν οικονομικά τη μεταγραφή του Τάιλερ Ντόρσεϊ.",
+"also": [],
+"id": "b08452d65586"
+},
 {
 "title": "Από την ΕΡΤ2 Σπορ το Παναθηναϊκός – Ολυμπιακός για τον πρώτο τελικό του League Cup",
 "url": "https://www.sdna.gr/monimes-stiles/media/1496961_apo-tin-ert2-spor-panathinaikos-olympiakos-gia-ton-proto-teliko-toy",
@@ -5010,50 +5046,6 @@
 "snippet": "Όταν ο Παναθηναϊκός αιχμαλώτισε τον Φουρνιέ όλα τελείωσαν. Το σερί με τις άνωθεν βοήθειες τελείωσε και οι πράσινοι με άμυνα-τανάλια στην επανάληψη...",
 "also": [],
 "id": "2a53b5b3c905"
-},
-{
-"title": "Παναθηναϊκός - Ολυμπιακός: «Έσπασαν» το σερί οι «πράσινοι» μετά από 11 ήττες",
-"url": "https://www.gazzetta.gr/basketball/euroleague/2594327/panathinaikos-olympiakos-espasan-seri-oi-prasinoi-meta-apo-11-ittes",
-"source": "gazzetta",
-"source_name": "Gazzetta",
-"official": false,
-"published": "2026-12-11T21:11+00:00",
-"sport": "basket",
-"snippet": "Ο Παναθηναϊκός μετά τη νίκη επί του Ολυμπιακού... έσπασε σερί 11 συνεχόμενων ηττών από τους «ερυθρόλευκους» στη EuroLeague.",
-"also": [],
-"id": "12d3644eca45"
-},
-{
-"title": "Παναθηναϊκός: Νίκησε τον Ολυμπιακό μετά από 2.135 μέρες στην Ευρωλίγκα κι έσπασε το 0-11",
-"url": "https://www.eurohoops.net/el/euroleague-el-2/2048186/panathinaikos-nikise-ton-olimpiako-meta-apo-2-135-meres-stin-evroligka-ke-espase-to-11-0-seri/",
-"source": "eurohoops",
-"source_name": "Eurohoops",
-"official": false,
-"published": "2026-12-11T21:11+00:00",
-"sport": "basket",
-"snippet": "Για πρώτη φορά μετά από τις 5 Φεβρουαρίου του 2021, ο Παναθηναϊκός κέρδισε τον Ολυμπιακό στην Ευρωλίγκα και έσπασε το σερί 11 συνεχόμενων νικών που μετρούσαν…",
-"also": [],
-"id": "427cad6bde57"
-},
-{
-"title": "Παναθηναϊκός - Ολυμπιακός 83-76: «Πράσινη» ανωτερότητα και τέλος στο σερί",
-"url": "https://www.gazzetta.gr/basketball/euroleague/2594420/panathinaikos-olympiakos-83-76-prasini-anoterotita-kai-telos-sto-seri",
-"source": "gazzetta",
-"source_name": "Gazzetta",
-"official": false,
-"published": "2026-12-11T21:10+00:00",
-"sport": "basket",
-"snippet": "Ο Παναθηναϊκός ήταν ο μεγάλος νικητής στο πρώτο ντέρμπι «αιωνίων» για τη φετινή σεζόν, κερδίζοντας τον (χωρίς Βεζένκοβ) Ολυμπιακό με 83-76 για την 16η…",
-"also": [
-{
-"source": "metrosport",
-"source_name": "Metrosport",
-"url": "https://www.metrosport.gr/panathinaikos-olympiakos-83-76-prasini-kyriarchia-kai-telos-sto-erythroleyko-seri-1336738",
-"title": "Παναθηναϊκός-Ολυμπιακός 83-76: Πράσινη κυριαρχία και τέλος στο ερυθρόλευκο σερί!",
-"published": "2026-12-11T21:10+00:00"
-}
-],
-"id": "1e3841146f29"
 }
 ]
 }
