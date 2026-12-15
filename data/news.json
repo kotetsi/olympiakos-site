@@ -1,7 +1,31 @@
 {
-"generated_at": "2026-12-15T16:28:09+00:00",
+"generated_at": "2026-12-15T16:43:23+00:00",
 "count": 400,
 "items": [
+{
+"title": "Μπάντιο: «Εκπληκτική η ατμόσφαιρα κόντρα στον Ολυμπιακό»",
+"url": "https://www.gazzetta.gr/basketball/euroleague/2595454/mpantio-ekpliktiki-i-atmosfaira-kontra-ston-olympiako",
+"source": "gazzetta",
+"source_name": "Gazzetta",
+"official": false,
+"published": "2026-12-15T16:34+00:00",
+"sport": "basket",
+"snippet": "Οι δηλώσεις του Μπράνκου Μπάντιο στη Media Day του Παναθηναϊκού ενόψει της αυριανής (16/12, 21:15, LIVE στο Gazzetta) με τον Ερυθρό Αστέρα, στο πλαίσιο της…",
+"also": [],
+"id": "5a72fcbba359"
+},
+{
+"title": "Ολυμπιακός: Πότε αναμένεται να αγωνιστεί ο ΜακΚίσικ",
+"url": "https://sportday.gr/basket/368671_olympiakos-pote-anamenetai-na-agonistei-o-makkisik.html",
+"source": "sportday",
+"source_name": "Sportday",
+"official": false,
+"published": "2026-12-15T16:30+00:00",
+"sport": "basket",
+"snippet": "Ο Ολυμπιακός ανακοίνωσε την απόκτηση του Σακίλ ΜακΚίσικ. Πότε έρχεται στην Ελλάδα και πότε θα μπει στο παρκέ με τα ερυθρόλευκα.",
+"also": [],
+"id": "b0d2b8bebd59"
+},
 {
 "title": "Ολυμπιακός: Οι θέσεις που εκτιμάται ότι ενισχυθεί τον Γενάρη",
 "url": "https://www.gazzetta.gr/football/superleague/2595450/olympiakos-oi-theseis-poy-ektimatai-oti-enishythei-ton-genari",
@@ -5053,30 +5077,6 @@
 "snippet": "Ο Ιμανόλ Αλγουαθίλ καταστρώνει τα πλάνα του για τον αγώνα στο Περιστέρι, όπου θέλει η ομάδα του να πάρει τη νίκη, προκειμένου να συνεχίσει να βρίσκεται κοντά…",
 "also": [],
 "id": "d761f8d913a3"
-},
-{
-"title": "Τόμπσον: Επιστρέφει δυναμικά ενόψει Ολυμπιακού – «Προχωράμε παιχνίδι με παιχνίδι»",
-"url": "https://www.sdna.gr/mpasket/1495892_tompson-epistrefei-dynamika-enopsei-olympiakoy-prohorame-paihnidi-me-paihnidi",
-"source": "sdna",
-"source_name": "SDNA",
-"official": false,
-"published": "2026-12-12T09:17+00:00",
-"sport": "basket",
-"snippet": "Ο Ίθαν Τόμπσον πραγματοποίησε την καλύτερη εμφάνισή του μετά την επιστροφή του από τον τραυματισμό στη νίκη της Παρτιζάν επί της Μπαρτσελόνα και...",
-"also": [],
-"id": "4e4eedec410f"
-},
-{
-"title": "Ολυμπιακός: Ο Γιάννης Μπουρούσης αποκάλυψε μήνυμα για αποχώρηση του Τάιλερ Ντόρσεϊ μέχρι τη Δευτέρα",
-"url": "https://sportime.gr/basket/olimpiakos-o-giannis-bourousis-apokalipse-minima-gia-apochorisi-tou-tailer-ntorsei-mechri-ti-deftera?utm_source=rss&utm_medium=feed&utm_campaign=feed_all",
-"source": "sportime",
-"source_name": "Sportime",
-"official": false,
-"published": "2026-12-12T09:09+00:00",
-"sport": "basket",
-"snippet": "Ο Γιάννης Μπουρούσης αποκάλυψε ότι έλαβε μήνυμα για πιθανή αποχώρηση του Τάιλερ Ντόρσεϊ από τον Ολυμπιακό μέχρι τη Δευτέρα.",
-"also": [],
-"id": "98243208a5b5"
 }
 ]
 }
