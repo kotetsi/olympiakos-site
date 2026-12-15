@@ -1,7 +1,79 @@
 {
-"generated_at": "2026-12-15T15:12:21+00:00",
+"generated_at": "2026-12-15T15:27:28+00:00",
 "count": 400,
 "items": [
+{
+"title": "Ολυμπιακός: Το Depth Chart μετά την προσθήκη του ΜακΚίσικ",
+"url": "https://www.gazzetta.gr/basketball/euroleague/2595423/olympiakos-depth-chart-meta-tin-prosthiki-toy-makkisik",
+"source": "gazzetta",
+"source_name": "Gazzetta",
+"official": false,
+"published": "2026-12-15T15:19+00:00",
+"sport": "basket",
+"snippet": "Δείτε πως διαμορφώνεται το Depth Chart του Ολυμπιακού, μετά την προσθήκη του Σακίλ ΜακΚίσικ.",
+"also": [],
+"id": "f0f056fe9d8a"
+},
+{
+"title": "ΜακΚίσικ: Ντύνεται ξανά στα ερυθρόλευκα και δηλώνει κατενθουσιασμένος (video)",
+"url": "https://www.eurohoops.net/el/euroleague-el-2/2050129/makkisik-ntinete-xana-sta-erithrolefka-ke-diloni-katenthousiasmenos-video/",
+"source": "eurohoops",
+"source_name": "Eurohoops",
+"official": false,
+"published": "2026-12-15T15:18+00:00",
+"sport": "basket",
+"snippet": "Το βίντεο που ανήρτησε ο Σακίλ ΜακΚίσικ, λίγο μετά την ανακοίνωση της επιστροφής του στον Ολυμπιακό. The post ΜακΚίσικ: Ντύνεται ξανά στα ερυθρόλευκα και…",
+"also": [],
+"id": "add16a7ad36c"
+},
+{
+"title": "ΑΕΚ: Ραντεβού στη Νέα Φιλαδέλφεια για το ντέρμπι με τον Ολυμπιακό",
+"url": "https://www.novasports.gr/sport/podosfairo/event/super-league-1/article/15290812/aek-rantevou-sti-nea-filadelfeia-gia-to-ntermpi-me-ton-olympiako/",
+"source": "novasports",
+"source_name": "Novasports",
+"official": false,
+"published": "2026-12-15T15:17+00:00",
+"sport": "football",
+"snippet": "Στο… σπίτι τους θα έχουν τη δυνατότητα να παρακολουθήσουν οι φίλοι της ΑΕΚ το εκτός έδρας ντέρμπι με τον Ολυμπιακό στις 23 Δεκεμβρίου. Η «κιτρινόμαυρη» ΠΑΕ…",
+"also": [],
+"id": "369adaa4083d"
+},
+{
+"title": "ΑΕΚ: «Away Night» στο εστιατόριο του γηπέδου για το ντέρμπι με τον Ολυμπιακό",
+"url": "http://www.sport-fm.gr/article/5167807",
+"source": "sport-fm",
+"source_name": "Sport FM",
+"official": false,
+"published": "2026-12-15T15:17+00:00",
+"sport": "football",
+"snippet": "Τη διοργάνωση του ποδοσφαιρικού event των εκτός έδρας αγώνων του Champions League και για το επερχόμενο ντέρμπι πρωταθλήματος ανακοίνωσε η κιτρινόμαυρη ΠΑΕ.",
+"also": [],
+"id": "699af9b2caef"
+},
+{
+"title": "Επίσημη η επιστροφή του ΜακΚίσικ στον Ολυμπιακό",
+"url": "https://www.ertsports.gr/mpasket/episimi-i-epistrofi-tou-makkisik-ston-olympiako/",
+"source": "ertsports",
+"source_name": "ERT Sports",
+"official": false,
+"published": "2026-12-15T15:13+00:00",
+"sport": "basket",
+"snippet": "Επίσημη η επιστροφή του Σακίλ ΜακΚίσικ στον Ολυμπιακό. Οι «ερυθρόλευκοι» με ανακοίνωση τους γνωστοποίησαν την έναρξη της συνεργασίας τους με τον Αμερικανό άσο…",
+"also": [],
+"id": "8c8cbe3a47b3"
+},
+{
+"title": "ΜακΚίσικ: Ο Θρύλος επέστρεψε στον Ολυμπιακό",
+"url": "https://sportday.gr/basket/368657_makisik-o-thrylos-epestrepse-ston-olympiako.html",
+"source": "sportday",
+"source_name": "Sportday",
+"official": false,
+"published": "2026-12-15T15:11+00:00",
+"sport": "basket",
+"snippet": "Επίσημη η επιστροφή του Σακίλ ΜακΚίσικ στον Ολυμπιακό, με την ΚΑΕ να ανακοινώνει επίσημα τη μεγάλη επιστροφή.",
+"also": [],
+"id": "5c46c5c7c8d3"
+},
 {
 "title": "Ολυμπιακός: Ο ΜακΚίσικ επέστρεψε σπίτι του!",
 "url": "https://www.gazzetta.gr/basketball/euroleague/2595421/olympiakos-o-makkisik-epestrepse-spiti-toy",
@@ -13,6 +85,18 @@
 "snippet": "Η ΚΑΕ Ολυμπιακός ανακοίνωσε την επιστροφή του Σακίλ ΜακΚίσικ στα «ερυθρόλευκα».",
 "also": [],
 "id": "3fb617a438b3"
+},
+{
+"title": "«Κάποιες ιστορίες αξίζουν ένα ακόμα κεφάλαιο»: Ο Ολυμπιακός ανακοίνωσε την επιστροφή του ΜακΚίσικ",
+"url": "http://www.sport-fm.gr/article/5167802",
+"source": "sport-fm",
+"source_name": "Sport FM",
+"official": false,
+"published": "2026-12-15T15:04+00:00",
+"sport": "general",
+"snippet": "Η ΚΑΕ Ολυμπιακός επισημοποίησε την επιστροφή του Σακίλ ΜακΚίσικ!",
+"also": [],
+"id": "0c856ff2d443"
 },
 {
 "title": "Ολυμπιακός: Ο Σακ ΜακΚίσικ γύρισε στο λιμάνι του!",
@@ -4985,90 +5069,6 @@
 "snippet": "Ο Γιώργος Μποζίκας μετά την ήττα του Ολυμπιακού στο ντέρμπι με τον Παναθηναϊκό, στάθηκε στην κούραση και τις απουσίες που είχαν οι «ερυθρόλευκοι».",
 "also": [],
 "id": "b41824aa974b"
-},
-{
-"title": "Ολυμπιακός: Απλά μαθηματικά και σύνθετα προβλήματα",
-"url": "https://sportday.gr/blogs/depollas/368327_olympiakos-apla-mathimatika-kai-syntheta-provlimata.html",
-"source": "sportday",
-"source_name": "Sportday",
-"official": false,
-"published": "2026-12-11T22:46+00:00",
-"sport": "basket",
-"snippet": "Κέρδισε τις εντυπώσεις στο πρώτο ημίχρονο ο Ολυμπιακός, έχασε φυσιολογικά από τον Παναθηναϊκό AKTOR έχοντας ξανά ωσεί παρόντες τους Μίλερ-ΜακΙντάιρ και…",
-"also": [],
-"id": "ece792a6092e"
-},
-{
-"title": "Πρωτοσέλιδο Sportime (12/12): Παναθηναϊκός - Ολυμπιακός 83-76: Έσπασε το σερί των 11 ηττών",
-"url": "https://sportime.gr/protoselido-sportime/protoselido-sportime-1212-panathinaikos-olimpiakos-83-76-espase-to-seri-ton-11-itton?utm_source=rss&utm_medium=feed&utm_campaign=feed_all",
-"source": "sportime",
-"source_name": "Sportime",
-"official": false,
-"published": "2026-12-11T22:46+00:00",
-"sport": "basket",
-"snippet": "Ο Παναθηναϊκός νίκησε με 83-76 τον Ολυμπιακό στο T-Center, έβαλε τέλος στο σερί των 11 διαδοχικών ηττών στη EuroLeague και τον έπιασε στην κορυφή με 12-4.",
-"also": [],
-"id": "3d00aea4e9f3"
-},
-{
-"title": "Παναθηναϊκός - Ολυμπιακός: Πηγαδάκι σε χαλαρό κλίμα ανάμεσα σε Τζόουνς και Γκραντ",
-"url": "https://www.gazzetta.gr/basketball/euroleague/2594445/panathinaikos-olympiakos-pigadaki-se-halaro-klima-anamesa-se-tzooyns",
-"source": "gazzetta",
-"source_name": "Gazzetta",
-"official": false,
-"published": "2026-12-11T22:40+00:00",
-"sport": "basket",
-"snippet": "Ο Τζέριαν Γκραντ και ο Ταϊρίκ Τζόουνς τα έλεγαν σε χαλαρό κλίμα μετά το τέλος του ντέρμπι.",
-"also": [],
-"id": "05f42a9b4d24"
-},
-{
-"title": "Το μήνυμα του Μοντέρο μετά την ήττα του Ολυμπιακού στο ντέρμπι «αιωνίων»",
-"url": "http://www.sport-fm.gr/article/5166971",
-"source": "sport-fm",
-"source_name": "Sport FM",
-"official": false,
-"published": "2026-12-11T22:30+00:00",
-"sport": "general",
-"snippet": "Το δικό του μήνυμα για την ήττα του Ολυμπιακού από τον Παναθηναϊκό στο Telekom Center Athens έστειλε ο άτυχος της φετινής σεζόν των «ερυθρόλευκων», Γιαν…",
-"also": [],
-"id": "4beb2b010e69"
-},
-{
-"title": "Η ανάρτηση του Φουρνιέ μετά από την ήττα του Ολυμπιακού στο ντέρμπι: «Μόνο μέσα από τον πόνο σφυρηλατούμαστε»",
-"url": "http://www.sport-fm.gr/article/5166970",
-"source": "sport-fm",
-"source_name": "Sport FM",
-"official": false,
-"published": "2026-12-11T22:28+00:00",
-"sport": "general",
-"snippet": "Ο Εβάν Φουρνιέ έστειλε το μήνυμά του μέσω του προσωπικού του λογαριασμού στα social media, μετά από την ήττα του Ολυμπιακού στο ντέρμπι του με τον Παναθηναϊκό.",
-"also": [],
-"id": "c8d35c7a0b3c"
-},
-{
-"title": "Τα σχόλια στον bwinΣΠΟΡ FM 94,6 για τη νίκη του Παναθηναϊκού επί του Ολυμπιακού στο Telekom Center Athens",
-"url": "http://www.sport-fm.gr/article/5166969",
-"source": "sport-fm",
-"source_name": "Sport FM",
-"official": false,
-"published": "2026-12-11T22:22+00:00",
-"sport": "basket",
-"snippet": "Ακούστε τα σχόλια των παραγωγών και των ρεπόρτερ του bwinΣΠΟΡ FM 94,6 μετά από το τέλος του πρώτου ντέρμπι «αιωνίων» της σεζόν και της νίκης του Παναθηναϊκού…",
-"also": [],
-"id": "d5c010b2ac9a"
-},
-{
-"title": "Ομπράντοβιτς: «Κανείς στην ομάδα δεν σκέφτηκε το σερί του Ολυμπιακού - Ο Ναν ήταν άρρωστος στο νοσοκομείο»",
-"url": "http://www.sport-fm.gr/article/5166967",
-"source": "sport-fm",
-"source_name": "Sport FM",
-"official": false,
-"published": "2026-12-11T22:16+00:00",
-"sport": "basket",
-"snippet": "Όσα δήλωσε ο Ζέλικο Ομπράντοβιτς, στη συνέντευξη Τύπου μετά από την εντός έδρας νίκη του Παναθηναϊκού στο ντέρμπι του με τον Ολυμπιακό για τη 16η αγωνιτική της…",
-"also": [],
-"id": "2cfc99e1388a"
 }
 ]
 }
