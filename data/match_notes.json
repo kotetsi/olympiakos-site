@@ -260,10 +260,11 @@
   "2026-12-15-pari-olympiakos": {
    "stakes": "Ο Ολυμπιακός μοιράζεται την κορυφή της EuroLeague με τον Παναθηναϊκό στο 12-4, μετά την ήττα στο ΟΑΚΑ που έκοψε σερί πέντε νικών. Η Παρί (10-6) είναι η πιο φορμαρισμένη ομάδα της διοργάνωσης με εννέα σερί νίκες, την τελευταία 80-75 επί της Ρεάλ, οπότε ένα διπλό στο Παρίσι θα κρατούσε τους Πειραιώτες ψηλά και θα σταματούσε το σερί της.",
    "absences": [
-    "Ολυμπιακός: αμφίβολος ο Σάσα Βεζένκοφ (σπασμός στον δικέφαλο), που έχασε τα ματς με Παναθηναϊκό και ΠΑΟΚ· η μαγνητική βγήκε καθαρή, ταξίδεψε με την αποστολή και ο Μπαρτζώκας υπολογίζει να αγωνιστεί, με την τελική απόφαση να παίρνεται στη Γαλλία.",
-    "Ολυμπιακός: εκτός παραμένει ο Μοντέρο (μακροχρόνια απουσία)· ο Ντόρσεϊ δεν υπολογίζεται."
+    "Ολυμπιακός: ο Σάσα Βεζένκοφ (σπασμός στον δικέφαλο) δηλώθηκε διαθέσιμος στο δελτίο της 17ης αγωνιστικής μετά από δύο χαμένα ματς· τον τελικό λόγο έχει ο γιατρός της ομάδας.",
+    "Ολυμπιακός: εκτός οι Μοντέρο (εγχείρηση στο γόνατο) και Ντόρσεϊ (εκτός αποστολής)· δεν ταξίδεψαν επίσης οι Μπουρνελές, Καραγιαννίδης και Πάπας.",
+    "Παρί: εκτός ο Ετιέν και αμφίβολος ο Μαοζίνια Περέιρα, που έλειψαν και οι δύο από τις δύο προηγούμενες αγωνιστικές."
    ],
-   "updated": "2026-12-14",
+   "updated": "2026-12-15",
    "sources": [
     {
      "name": "Eurohoops",
@@ -300,6 +301,22 @@
     {
      "name": "Redfreaks",
      "url": "https://www.redfreaks.gr/euroleague/pari-9-seri-nikes-olympiakos/"
+    },
+    {
+     "name": "Eurohoops",
+     "url": "https://www.eurohoops.net/en/euroleague/2049866/injury-report-round-17-vezenkov-stevens-carr-back-available/"
+    },
+    {
+     "name": "Athletiko",
+     "url": "https://www.athletiko.gr/ti-ischyei-me-vezenkof-kai-tis-apoysies-toy-olympiakoy-kontra-stin-pari-to-iatriko-deltio-tis-euroleague-122658"
+    },
+    {
+     "name": "Αθήνα 9.84",
+     "url": "https://athina984.gr/2026/12/15/pari-olympiakos-apostoli-ypsiloy-kindynoy-gia-toys-erythroleykoys/"
+    },
+    {
+     "name": "Basketball News",
+     "url": "https://basketball-news.gr/olympiacos-paris-dorsey-vezenkov/"
     }
    ]
   },
@@ -333,7 +350,7 @@
   },
   "2026-12-14-aek-olympiakos": {
    "stakes": "Ντέρμπι νοκ άουτ από νωρίς στο Κύπελλο Ελλάδας χάντμπολ ανδρών: ΑΕΚ και Ολυμπιακός, οι δύο πρώτοι της Handball Premier, κληρώθηκαν μαζί στη φάση των «16» και ο νικητής περνά στους «8». Ο Ολυμπιακός έρχεται με 11 νίκες και μία ισοπαλία στις 12 τελευταίες αγωνιστικές, ενώ η ΑΕΚ έχει μόνο μία ήττα στο πρωτάθλημα, ακριβώς από τους Πειραιώτες.",
-   "updated": "2026-12-14",
+   "updated": "2026-12-15",
    "sources": [
     {
      "name": "Sportal",
@@ -346,12 +363,30 @@
     {
      "name": "Onsports",
      "url": "https://www.onsports.gr/spor/story/881335/aek---olympiakos-megalo-dermpi-sto-xantmpol-gia-tin-prokrisi-stous-8-tou-kypellou-elladas"
+    },
+    {
+     "name": "Sport24",
+     "url": "https://www.sport24.gr/handball/aek-olimpiakos-28-23-koukoulas-kai-mateous-ipegrapsan-ton-kitrinomavro-thriamvo-prokrisi-gia-tin-enosi-sta-proimitelika-tou-kipellou/"
+    },
+    {
+     "name": "Τα Νέα",
+     "url": "https://www.tanea.gr/2026/12/14/sports/othersports/aek-olympiakos-28-23-koukoulas-kai-mateous-ypegrapsan-tin-prokrisi-tis-enosis-sta-proimitelika-tou-kypellou/"
+    },
+    {
+     "name": "Sport FM",
+     "url": "https://www.sport-fm.gr/article/5167615"
     }
-   ]
+   ],
+   "result": {
+    "home": 28,
+    "away": 23,
+    "scorers": "Ολυμπιακός: Σμιντ 7, Κανιέτε 6, Παναγιώτου 4, Παπαβασίλης 3 · ΑΕΚ: Βίστοροπ 7, Τοριάνι 6, Κουκουλάς 6",
+    "summary": "Ο Ολυμπιακός ξεκίνησε καλύτερα (5-8), βρέθηκε πίσω στο ημίχρονο (16-14) και ξαναπέρασε μπροστά με 16-17 στην αρχή του δεύτερου μέρους. Η ΑΕΚ, με τον τερματοφύλακα Ματέους σε μεγάλη βραδιά, ξέφυγε στη συνέχεια και πήρε την πρόκριση για τους «8», αφήνοντας τους Πειραιώτες εκτός Κυπέλλου."
+   }
   },
   "2026-12-16-panathinaikos-olympiakos": {
-   "stakes": "Πρώτος από τους δύο τελικούς του Novibet League Cup «Νίκος Σαμαράς» ανδρών, στο κλειστό του Μετς· ο δεύτερος γίνεται στις 23/12 στο Ρέντη. Ο Ολυμπιακός, που πέρασε από τον Μίλωνα με 3-0 στον ημιτελικό, παίζει τον 11ο τελικό του στον θεσμό και κυνηγά το 9ο τρόπαιο, ενώ ο Παναθηναϊκός (3-1 τον ΟΦΗ στο Ηράκλειο) διεκδικεί το 5ο.",
-   "updated": "2026-12-13",
+   "stakes": "Πρώτος από τους δύο τελικούς του Novibet League Cup «Νίκος Σαμαράς» ανδρών, στο κλειστό του Μετς· ο δεύτερος μεταφέρθηκε στις 22/12 στο Ρέντη. Ο Ολυμπιακός, που πέρασε από τον Μίλωνα με 3-0 στον ημιτελικό, παίζει τον 11ο τελικό του στον θεσμό και κυνηγά το 9ο τρόπαιο, ενώ ο Παναθηναϊκός (3-1 τον ΟΦΗ στο Ηράκλειο) διεκδικεί το 5ο.",
+   "updated": "2026-12-15",
    "sources": [
     {
      "name": "Greekvolley.gr",
@@ -360,6 +395,14 @@
     {
      "name": "SDNA",
      "url": "https://www.sdna.gr/bolei/1492653_panathinaikos-olympiakos-tote-tha-ginoyn-oi-telikoi-toy-league-cup"
+    },
+    {
+     "name": "Sport24",
+     "url": "https://www.sport24.gr/volley/novibet-league-cup-nikos-samaras-allaxe-i-imerominia-tou-defterou-telikou-anamesa-se-olimpiako-kai-panathinaiko/"
+    },
+    {
+     "name": "Athletiko",
+     "url": "https://www.athletiko.gr/allagi-ston-deytero-teliko-toy-league-cup-nikos-samaras-i-nea-imerominia-ki-ora-122537"
     }
    ]
   },
@@ -376,6 +419,32 @@
      "url": "https://www.sport24.gr/volley/olimpiakos-apollo-8-3-0-me-epivlitiko-tropo-stous-16-tou-challenge-cup-oi-erithrolefkes/"
     }
    ]
+  },
+  "2026-12-18-olympiakos-partizan": {
+   "stakes": "Αγώνας για τη 18η αγωνιστική της EuroLeague στον Πειραιά, με δύο ομάδες από την πρώτη εξάδα. Μετά από 16 αγωνιστικές ο Ολυμπιακός ήταν στην κορυφή με 12-4, μαζί με τον Παναθηναϊκό, και η Παρτίζαν 6η με 10-6 μετά τη νίκη της επί της Μπαρτσελόνα (83-76). Οι Πειραιώτες έχουν 6-2 στην έδρα τους φέτος και με νίκη κρατούν πίσω τους έναν άμεσο διεκδικητή της εξάδας.",
+   "absences": [
+    "Ολυμπιακός: εκτός για μεγάλο διάστημα ο Μοντέρο (εγχείρηση στο γόνατο).",
+    "Παρτίζαν: οι Βιλντόζα (πρόβλημα στο χέρι) και Νάκιτς δεν ταξίδεψαν στην Πόλη για το ματς της 15/12 με την Εφές· η κατάστασή τους για τον Πειραιά δεν έχει ανακοινωθεί."
+   ],
+   "sources": [
+    {
+     "name": "Gazzetta",
+     "url": "https://www.gazzetta.gr/basketball/euroleague/2594418/euroleague-i-bathmologia-meta-ti-niki-toy-panathinaikoy-epi-toy"
+    },
+    {
+     "name": "Eurohoops",
+     "url": "https://www.eurohoops.net/en/euroleague/2049866/injury-report-round-17-vezenkov-stevens-carr-back-available/"
+    },
+    {
+     "name": "24sedam",
+     "url": "https://24sedam.rs/sport/kosarka/495034/najava-utakmice-efes-partizan/vest"
+    },
+    {
+     "name": "basketballstats.eu",
+     "url": "https://basketballstats.eu"
+    }
+   ],
+   "updated": "2026-12-15"
   }
  }
 }
