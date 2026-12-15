@@ -1,7 +1,31 @@
 {
-"generated_at": "2026-12-15T20:00:09+00:00",
+"generated_at": "2026-12-15T20:15:23+00:00",
 "count": 400,
 "items": [
+{
+"title": "Παρί - Ολυμπιακός: Η εντυπωσιακή ατμόσφαιρα από τους «ερυθρόλευκους»",
+"url": "https://www.gazzetta.gr/basketball/euroleague/2595536/pari-olympiakos-i-entyposiaki-atmosfaira-apo-toys-erythroleykoys",
+"source": "gazzetta",
+"source_name": "Gazzetta",
+"official": false,
+"published": "2026-12-15T20:06+00:00",
+"sport": "basket",
+"snippet": "Οι φίλοι του Ολυμπιακού δημιούργησαν εξαιρετική ατμόσφαιρα στην «Adidas Arena».",
+"also": [],
+"id": "3f7696eb796b"
+},
+{
+"title": "Ολυμπιακός: Ο Γιαζίτζι, η «νέα ευκαιρία» και η Τουρκία",
+"url": "https://www.novasports.gr/sport/podosfairo/event/super-league-1/article/15290823/olympiakos-o-giazitzi-i-nea-eykairia-kai-i-tourkia/",
+"source": "novasports",
+"source_name": "Novasports",
+"official": false,
+"published": "2026-12-15T20:01+00:00",
+"sport": "football",
+"snippet": "Ο Γιουσούφ Γιαζίτζι ετοιμάζεται να επιστρέψει στις αγωνιστικές υποχρεώσεις του Ολυμπιακού τον Ιανουάριο, με τις δύο πλευρές να επιθυμούν να δώσουν νέα ευκαιρία…",
+"also": [],
+"id": "83bd862e2b3a"
+},
 {
 "title": "Ολυμπιακός: Μήπως η λύση είναι οι δύο επιθετικοί;",
 "url": "https://sportime.gr/podosfairo/olimpiakos-mipos-i-lisi-ine-i-dio-epithetiki?utm_source=rss&utm_medium=feed&utm_campaign=feed_all",
@@ -5074,30 +5098,6 @@
 }
 ],
 "id": "4a3b9046727d"
-},
-{
-"title": "Επέστρεψαν στις νίκες οι Νέοι",
-"url": "https://www.olympiacos.org/2026/12/12/epestrepsan-stis-nikes-oi-neoi-2/",
-"source": "olympiacos-org",
-"source_name": "Olympiacos.org",
-"official": true,
-"published": "2026-12-12T15:58+00:00",
-"sport": "general",
-"snippet": "Η Κ19 του Ολυμπιακού νίκησε με 2-1 τον Ατρόμητο εντός έδρας.",
-"also": [],
-"id": "f7a79e40dfe7"
-},
-{
-"title": "Ολυμπιακός: “Έσπασε” το αήττητο του Αθηναϊκού και τον έπιασε στην κορυφή της Α1 Γυναικών",
-"url": "https://www.eurohoops.net/el/ellada/2048552/olimpiakos-espase-to-aittito-tou-athinaikou-ke-ton-epiase-stin-korifi-tis-a1-ginekon/",
-"source": "eurohoops",
-"source_name": "Eurohoops",
-"official": false,
-"published": "2026-12-12T15:50+00:00",
-"sport": "basket",
-"snippet": "Ο Ολυμπιακός πήρε το ντέρμπι απέναντι στον μέχρι πρότινος αήττητο Αθηναϊκό με 70-64 και τον έπιασε στην κορυφή της Α1 Γυναικών. The post Ολυμπιακός: “Έσπασε”…",
-"also": [],
-"id": "321ac0aaf085"
 }
 ]
 }
