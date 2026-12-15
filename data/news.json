@@ -1,7 +1,19 @@
 {
-"generated_at": "2026-12-15T06:36:51+00:00",
+"generated_at": "2026-12-15T06:52:00+00:00",
 "count": 400,
 "items": [
+{
+"title": "Ολυμπιακός: Ο Γενάρης θα φέρει και αποχωρήσεις",
+"url": "https://sportday.gr/podosfairo/368597_olympiakos-o-genaris-tha-ferei-kai-apochoriseis.html",
+"source": "sportday",
+"source_name": "Sportday",
+"official": false,
+"published": "2026-12-15T06:42+00:00",
+"sport": "football",
+"snippet": "Ο Ολυμπιακός θα πάρει, όμως όσο του ανοίγει η όρεξη, γίνεται και πιο βέβαιο πως θα δώσει...",
+"also": [],
+"id": "2867cd4e7a1b"
+},
 {
 "title": "Δοκιμασία στο Παρίσι για τον Ολυμπιακό",
 "url": "https://www.sdna.gr/mpasket/1496700_dokimasia-sto-parisi-gia-ton-olympiako",
@@ -5043,18 +5055,6 @@
 "snippet": "Ο Ντρου Νίκολας βρίσκεται στην Αθήνα και πρακολουθεί το μεγάλο ντέρμπι του Παναθηναϊκού με τον Ολυμπιακό.",
 "also": [],
 "id": "b69146a70034"
-},
-{
-"title": "Ολυμπιακός: Ο Κόρι Τζόσεφ 17ος σε αγωνιστική επιρροή στη EuroLeague",
-"url": "https://sportime.gr/basket/olimpiakos-o-kori-tzosef-17os-se-agonistiki-epirroi-sti-euroleague?utm_source=rss&utm_medium=feed&utm_campaign=feed_all",
-"source": "sportime",
-"source_name": "Sportime",
-"official": false,
-"published": "2026-12-11T19:40+00:00",
-"sport": "basket",
-"snippet": "Ο Κόρι Τζόσεφ κατατάσσεται 17ος μεταξύ 194 παικτών της EuroLeague σε αγωνιστική επιρροή. Τα προηγμένα στατιστικά του Καναδού γκαρντ του Ολυμπιακού.",
-"also": [],
-"id": "86c344384808"
 }
 ]
 }
