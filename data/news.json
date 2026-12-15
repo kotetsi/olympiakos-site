@@ -1,7 +1,43 @@
 {
-"generated_at": "2026-12-15T16:43:23+00:00",
+"generated_at": "2026-12-15T16:58:23+00:00",
 "count": 400,
 "items": [
+{
+"title": "ΜακΚίσικ: Φτάνει Αθήνα και ετοιμάζεται για ντεμπούτο με τον Ολυμπιακό",
+"url": "https://www.gazzetta.gr/basketball/euroleague/2595455/makkisik-ftanei-athina-kai-etoimazetai-gia-ntempoyto-me-ton-olympiako",
+"source": "gazzetta",
+"source_name": "Gazzetta",
+"official": false,
+"published": "2026-12-15T16:57+00:00",
+"sport": "basket",
+"snippet": "Ο Σακίλ ΜακΚίσικ επιστρέφει στην Αθήνα και ετοιμάζεται να φορέσει ξανά τα ερυθρόλευκα, με τον Ολυμπιακό να τον υπολογίζει άμεσα στα πλάνα του.",
+"also": [],
+"id": "5ecb7a134564"
+},
+{
+"title": "Βιρβίλης στο Q&A Ολυμπιακού: «Ο χαφ που αρέσει στον Ιμανόλ»",
+"url": "https://www.gazzetta.gr/football/superleague/2595417/birbilis-sto-qa-olympiakoy-o-haf-poy-aresei-ston-imanol",
+"source": "gazzetta",
+"source_name": "Gazzetta",
+"official": false,
+"published": "2026-12-15T16:54+00:00",
+"sport": "football",
+"snippet": "Ο Αλέξης Βιρβίλης μίλησε στο Q&A του Ολυμπιακού στο Gazzetta και στάθηκε στα όσα ισχύουν για χαφ στην ομάδα του Πειραιά.",
+"also": [],
+"id": "c4af3c4ad71b"
+},
+{
+"title": "Τέλος ο Τριλίνι από τον Ολυμπιακό",
+"url": "https://www.ertsports.gr/alla-spor/xantmpol/telos-o-trilini-apo-ton-olympiako/",
+"source": "ertsports",
+"source_name": "ERT Sports",
+"official": false,
+"published": "2026-12-15T16:47+00:00",
+"sport": "handball",
+"snippet": "Μια ημέρα μετά την ήττα-αποκλεισμό από την ΑΕΚ στους «16» του Κυπέλλου Ανδρών στο χάντμπολ, παρελθόν από την τεχνική ηγεσία του Ολυμπιακού/Ομίλου Ξυνή αποτελεί…",
+"also": [],
+"id": "184f52aa90e8"
+},
 {
 "title": "Μπάντιο: «Εκπληκτική η ατμόσφαιρα κόντρα στον Ολυμπιακό»",
 "url": "https://www.gazzetta.gr/basketball/euroleague/2595454/mpantio-ekpliktiki-i-atmosfaira-kontra-ston-olympiako",
@@ -5033,50 +5069,6 @@
 "snippet": "Για την πορεία του στον Παναθηναϊκό μίλησε ο Βιθέντε Ταμπόρδα στην Αργεντινή.",
 "also": [],
 "id": "01dd9095a3be"
-},
-{
-"title": "Ήρθαν τα Family Sunday Games στην SUNEL Arena για τον Ολυμπιακό",
-"url": "https://www.sdna.gr/mpasket/1495908_irthan-ta-family-sunday-games-stin-sunel-arena-gia-ton-olympiako",
-"source": "sdna",
-"source_name": "SDNA",
-"official": false,
-"published": "2026-12-12T10:10+00:00",
-"sport": "basket",
-"snippet": "Ο Ολυμπιακός εγκαινιάζει την πρωτοβουλία Family Sunday Games, αρχής γενομένης από τον αγώνα με τον ΠΑΟΚ (13/12, 13:00), δίνοντας την ευκαιρία σε...",
-"also": [],
-"id": "212774d5dcbd"
-},
-{
-"title": "Επιστρέφουν τα Family Sunday Games στην SUNEL Arena για τον αγώνα του Ολυμπιακού με τον ΠΑΟΚ",
-"url": "https://www.sdna.gr/mpasket/1495908_epistrefoyn-ta-family-sunday-games-stin-sunel-arena-gia-ton-agona-toy-olympiakoy-me",
-"source": "sdna",
-"source_name": "SDNA",
-"official": false,
-"published": "2026-12-12T10:10+00:00",
-"sport": "basket",
-"snippet": "Ο Ολυμπιακός φέρνει ξανά την πρωτοβουλία Family Sunday Games στον αγώνα με τον ΠΑΟΚ (13/12, 13:00), δίνοντας την ευκαιρία σε μικρούς και μεγάλους να...",
-"also": [
-{
-"source": "sport-fm",
-"source_name": "Sport FM",
-"url": "http://www.sport-fm.gr/article/5167054",
-"title": "Τα Family Sunday Games επιστρέφουν στον Ολυμπιακό ενόψει ΠΑΟΚ",
-"published": "2026-12-12T10:29+00:00"
-}
-],
-"id": "579038e17965"
-},
-{
-"title": "Ολυμπιακός: Ξεκαθαρίζει η συμμετοχή Ρέτσου και Ζότα",
-"url": "https://www.novasports.gr/sport/podosfairo/event/super-league-1/article/15284556/olympiakos-ksekatharizei-i-symmetoxi-retsou-kai-zota/",
-"source": "novasports",
-"source_name": "Novasports",
-"official": false,
-"published": "2026-12-12T09:33+00:00",
-"sport": "football",
-"snippet": "Ο Ιμανόλ Αλγουαθίλ καταστρώνει τα πλάνα του για τον αγώνα στο Περιστέρι, όπου θέλει η ομάδα του να πάρει τη νίκη, προκειμένου να συνεχίσει να βρίσκεται κοντά…",
-"also": [],
-"id": "d761f8d913a3"
 }
 ]
 }
