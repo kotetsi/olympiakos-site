@@ -1,7 +1,19 @@
 {
-"generated_at": "2026-12-15T06:06:29+00:00",
+"generated_at": "2026-12-15T06:21:36+00:00",
 "count": 400,
 "items": [
+{
+"title": "Ολυμπιακός: Έτοιμοι με Παναιτωλικό Μπέιλι και Κάρμο, το παλεύει ο Πουέρτα",
+"url": "http://www.sport-fm.gr/article/5167709",
+"source": "sport-fm",
+"source_name": "Sport FM",
+"official": false,
+"published": "2026-12-15T06:05+00:00",
+"sport": "general",
+"snippet": "Η ετοιμότητα Μπέιλι και Κάρμο για Παναιτωλικό και η διαχείριση του Αλγουαθίλ για το Ολυμπιακός-ΑΕΚ που ακολουθεί.",
+"also": [],
+"id": "9e2a1e8b0ae1"
+},
 {
 "title": "Ολυμπιακός: Όλα ΟΚ με Κάρμο – Έτοιμος ο Μπέιλι",
 "url": "https://www.sdna.gr/podosfairo/1496877_olympiakos-ola-ok-me-karmo-etoimos-o-mpeili",
@@ -23,7 +35,15 @@
 "published": "2026-12-15T05:14+00:00",
 "sport": "general",
 "snippet": "Δείτε αναλυτικά το σημερινό πρόγραμμα των αθλητικών μεταδόσεων.",
-"also": [],
+"also": [
+{
+"source": "sportday",
+"source_name": "Sportday",
+"url": "https://sportday.gr/epikairotita/368602_athlitikes-metadoseis-pou-tha-deite-to-pari-olympiakos-kai-ta-salon-vilpas-aek-ntertona-aris.html",
+"title": "Αθλητικές μεταδόσεις: Που θα δείτε το Παρί – Ολυμπιακός και τα Σαλόν Βίλπας – ΑΕΚ, Ντερτόνα – Άρης",
+"published": "2026-12-15T06:15+00:00"
+}
+],
 "id": "d0ebf66d5a9f"
 },
 {
@@ -5043,18 +5063,6 @@
 "snippet": "Ο Τάισον Γουόρντ κάρφωσε εντυπωσιακά, προσφέροντας θέαμα στα πρώτα λεπτά του ντέρμπι, μεταξύ του Παναθηναϊκού κόντρα στον Ολυμπιακό.",
 "also": [],
 "id": "e35ae19a5010"
-},
-{
-"title": "Σταματέλος: «Τα δεδομένα με Ρέτσο και Ζότα Σίλβα - Τα μεταγραφικά ''θέλω'' του Ολυμπιακού ενόψει Γενάρη»",
-"url": "http://www.sport-fm.gr/article/5166918",
-"source": "sport-fm",
-"source_name": "Sport FM",
-"official": false,
-"published": "2026-12-11T19:29+00:00",
-"sport": "football",
-"snippet": "Τα τελευταία νέα του Ολυμπιακού μετέφερε στον αέρα του bwinΣΠΟΡ FM 94,6 ο Νίκος Σταματέλος.",
-"also": [],
-"id": "efcbb4410dba"
 }
 ]
 }
