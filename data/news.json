@@ -1,7 +1,31 @@
 {
-"generated_at": "2026-12-15T06:52:00+00:00",
+"generated_at": "2026-12-15T07:07:03+00:00",
 "count": 400,
 "items": [
+{
+"title": "Euroleague: Αρχή στη «διαβολοβδομάδα» κόντρα στην Παρί ο Ολυμπιακός",
+"url": "https://www.gazzetta.gr/basketball/euroleague/2595194/euroleague-arhi-sti-diabolobdomada-kontra-stin-pari-o-olympiakos",
+"source": "gazzetta",
+"source_name": "Gazzetta",
+"official": false,
+"published": "2026-12-15T07:00+00:00",
+"sport": "basket",
+"snippet": "Ο Ολυμπιακός αντιμετωπίζει την Παρί για τη 17η αγωνιστική της Euroleague και την έναρξη μίας ακόμη «διαβολοβδομάδας».",
+"also": [],
+"id": "0c16e743e14b"
+},
+{
+"title": "Παρί – Ολυμπιακός: Δύσκολη αποστολή στο Παρίσι",
+"url": "https://www.novasports.gr/sport/mpasket/event/euroleague/article/15290364/pari-olympiakos-dyskoli-apostoli-sto-parisi/",
+"source": "novasports",
+"source_name": "Novasports",
+"official": false,
+"published": "2026-12-15T06:56+00:00",
+"sport": "basket",
+"snippet": "Μετά την ήττα από τον Παναθηναϊκό στη EuroLeague, ο Ολυμπιακός του Γιώργου Μπαρτζώκα θα προσπαθήσει να επιστρέψει στα θετικά αποτελέσματα απέναντι στην Παρί. Η…",
+"also": [],
+"id": "6ce740095267"
+},
 {
 "title": "Ολυμπιακός: Ο Γενάρης θα φέρει και αποχωρήσεις",
 "url": "https://sportday.gr/podosfairo/368597_olympiakos-o-genaris-tha-ferei-kai-apochoriseis.html",
@@ -5031,30 +5055,6 @@
 "snippet": "Ο Γκουστάβο Σα εντυπωσίασε απέναντι στην Τσέλιε σε πιο βαθύ ρόλο στη μεσαία γραμμή του Ολυμπιακού. Οι αριθμοί που βάζουν σε σκέψεις τον Ιμανόλ Αλγουαθίλ.",
 "also": [],
 "id": "81a4a531bed4"
-},
-{
-"title": "Ο Ναντίρ Ιφί βλέπει το Παναθηναϊκός-Ολυμπιακός",
-"url": "http://www.sport-fm.gr/article/5166931",
-"source": "sport-fm",
-"source_name": "Sport FM",
-"official": false,
-"published": "2026-12-11T19:52+00:00",
-"sport": "basket",
-"snippet": "Ο Γάλλος γκαρντ της Παρί παρακολουθεί το ντέρμπι των «αιωνίων» για την 16η αγωνιστική της EuroLeague και δημοσίευσε στιγμιότυπο από την αναμέτρηση στο X.",
-"also": [],
-"id": "3be0361f263c"
-},
-{
-"title": "Παναθηναϊκός - Ολυμπιακός: Στο T-Center και ο Ντρου Νίκολας",
-"url": "https://www.gazzetta.gr/basketball/euroleague/2594403/panathinaikos-olympiakos-sto-t-center-kai-o-ntroy-nikolas",
-"source": "gazzetta",
-"source_name": "Gazzetta",
-"official": false,
-"published": "2026-12-11T19:40+00:00",
-"sport": "basket",
-"snippet": "Ο Ντρου Νίκολας βρίσκεται στην Αθήνα και πρακολουθεί το μεγάλο ντέρμπι του Παναθηναϊκού με τον Ολυμπιακό.",
-"also": [],
-"id": "b69146a70034"
 }
 ]
 }
