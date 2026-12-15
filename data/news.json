@@ -1,7 +1,19 @@
 {
-"generated_at": "2026-12-15T13:25:31+00:00",
+"generated_at": "2026-12-15T13:40:39+00:00",
 "count": 400,
 "items": [
+{
+"title": "Ολυμπιακός: Η λύση Μπομπουά και ο Χίφι",
+"url": "https://sportime.gr/olimpiakos/olimpiakos-i-lisi-bompoua-ke-o-chifi?utm_source=rss&utm_medium=feed&utm_campaign=feed_all",
+"source": "sportime",
+"source_name": "Sportime",
+"official": false,
+"published": "2026-12-15T13:33+00:00",
+"sport": "football",
+"snippet": "Η μεταγραφή του Ροντρίγκ Μπομπουά στην Παρί δείχνει έναν διαφορετικό δρόμο στον Ολυμπιακό για την άμεση ενίσχυσή του και την περίπτωση του Ναντίρ Χίφι.",
+"also": [],
+"id": "330dcaf59045"
+},
 {
 "title": "Superbet x Ολυμπιακός: «Να το πάμε λίγο αλλιώς;»",
 "url": "https://www.novasports.gr/category/every-day-bet/article/15290637/superbet-x-olympiakos-na-to-pame-ligo-allios-2/",
@@ -13,18 +25,6 @@
 "snippet": "Η νέα ταινία της Superbet για τον Ολυμπιακό, που μιλά στην καρδιά κάθε φιλάθλου! Ο Γιώργος Μπαρτζώκας δίνει το σύνθημα, οι παίκτες του Ολυμπιακού ξεκινούν το…",
 "also": [],
 "id": "b1557b173159"
-},
-{
-"title": "Παρί-Ολυμπιακός: Στάση για το Παριζιάνικο τραίνο",
-"url": "https://www.sdna.gr/stoihima/1496973_pari-olympiakos-stasi-gia-parizianiko-traino",
-"source": "sdna",
-"source_name": "SDNA",
-"official": false,
-"published": "2026-12-15T13:20+00:00",
-"sport": "general",
-"snippet": "Ο Ολυμπιακός ταξιδεύει στο Παρίσι για μια απαιτητική εκτός έδρας αποστολή απέναντι στην πιο φορμαρισμένη ομάδα της διοργάνωσης αυτήν την περίοδο και...",
-"also": [],
-"id": "90b456e96687"
 },
 {
 "title": "Άμεση αντίδραση για τον Ολυμπιακό στη Γαλλία με ειδικά στοιχήματα!",
@@ -225,6 +225,26 @@
 "snippet": "Η οικονομική εκκρεμότητα της Ιντερνασιονάλ προς τον Ολυμπιακό από τη μεταγραφή του Ραμόν και η σημασία της για το μέλλον του Τάισον στον ΠΑΟΚ.",
 "also": [],
 "id": "e40771188915"
+},
+{
+"title": "Παρί – Ολυμπιακός: Στάση για το Παριζιάνικο τρένο",
+"url": "https://www.eurohoops.net/el/euroleague-el-2/2050084/pari-olimpiakos-stasi-gia-to-parizianiko-treno/",
+"source": "eurohoops",
+"source_name": "Eurohoops",
+"official": false,
+"published": "2026-12-15T11:27+00:00",
+"sport": "basket",
+"snippet": "Ο Ολυμπιακός ταξιδεύει στο Παρίσι για μια απαιτητική εκτός έδρας αποστολή απέναντι στην πιο φορμαρισμένη ομάδα της διοργάνωσης αυτήν την περίοδο και σε ένα…",
+"also": [
+{
+"source": "sdna",
+"source_name": "SDNA",
+"url": "https://www.sdna.gr/stoihima/1496973_pari-olympiakos-stasi-gia-parizianiko-traino",
+"title": "Παρί-Ολυμπιακός: Στάση για το Παριζιάνικο τραίνο",
+"published": "2026-12-15T13:20+00:00"
+}
+],
+"id": "097032a3d844"
 },
 {
 "title": "Super League: Δύο μέρες πριν από το πέναλτι κατά του Ολυμπιακού, ο Ματσούκας μπήκε στη λίστα των διεθνών",
@@ -5034,26 +5054,6 @@
 "snippet": "Οι πρώτες δηλώσεις του Ζέλικο Ομπράντοβιτς μετά τη νίκη του Παναθηναϊκού επί του Ολυμπιακού.",
 "also": [],
 "id": "187fa7dca4bb"
-},
-{
-"title": "Ομπράντοβιτς: «Ποτέ δεν είναι απλώς ένα ακόμη παιχνίδι το Παναθηναϊκός – Ολυμπιακός»",
-"url": "https://www.sdna.gr/mpasket/1495737_omprantobits-pote-den-einai-aplos-ena-akomi-paihnidi-panathinaikos-olympiakos",
-"source": "sdna",
-"source_name": "SDNA",
-"official": false,
-"published": "2026-12-11T21:19+00:00",
-"sport": "basket",
-"snippet": "Ο Ζέλικο Ομπράντοβιτς στάθηκε στη βελτίωση της αμυντικής εικόνας του Παναθηναϊκού στο δεύτερο ημίχρονο, ενώ αναφέρθηκε στην ιδιαίτερη σημασία που...",
-"also": [
-{
-"source": "gazzetta",
-"source_name": "Gazzetta",
-"url": "https://www.gazzetta.gr/basketball/euroleague/2594428/omprantobits-pote-den-einai-aplos-ena-akomi-paihnidi-oloi",
-"title": "Ομπράντοβιτς: «Ποτέ δεν είναι απλώς ένα ακόμη παιχνίδι, όλοι καταλαβαίνουν τι σημαίνει το Παναθηναϊκός – Ολυμπιακός»",
-"published": "2026-12-11T21:29+00:00"
-}
-],
-"id": "e4fe5cde54e2"
 }
 ]
 }
