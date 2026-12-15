@@ -1,7 +1,31 @@
 {
-"generated_at": "2026-12-15T09:53:31+00:00",
+"generated_at": "2026-12-15T10:08:40+00:00",
 "count": 400,
 "items": [
+{
+"title": "Νάπολι: Σε προχωρημένες επαφές με τον μεταγραφικό στόχο του Ολυμπιακού, Αντρέ Λουίζ",
+"url": "https://www.sdna.gr/podosfairo/1496926_napoli-se-prohorimenes-epafes-me-ton-metagrafiko-stoho-toy-olympiakoy-antre",
+"source": "sdna",
+"source_name": "SDNA",
+"official": false,
+"published": "2026-12-15T09:59+00:00",
+"sport": "football",
+"snippet": "Η Νάπολι βρίσκεται σε προχωρημένες επαφές για την απόκτηση του Αντρέ Λουίζ, με στόχο να ενισχύσει τη μεσαία γραμμή της.",
+"also": [],
+"id": "c44e487740d5"
+},
+{
+"title": "Ολυμπιακός: Πώς οι δύο «αιώνιοι» έκαναν τον Χίφι πλέι μέικερ",
+"url": "https://sportime.gr/olimpiakos/olimpiakos-pos-i-dio-eonii-ekanan-ton-chifi-plei-meiker?utm_source=rss&utm_medium=feed&utm_campaign=feed_all",
+"source": "sportime",
+"source_name": "Sportime",
+"official": false,
+"published": "2026-12-15T09:58+00:00",
+"sport": "general",
+"snippet": "Οι αποχωρήσεις του Τι Τζέι Σορτς και του Τάισον Γουόρντ από την Παρί βοήθησαν τον Ναντίρ Χίφι να εξελιχθεί σε οργανωτή και ηγέτη της γαλλικής ομάδας.",
+"also": [],
+"id": "ac33f7ae1f77"
+},
 {
 "title": "Παναθηναϊκός: «Σενάριο» για Βάργκας που απασχόλησε έντονα τον Ολυμπιακό!",
 "url": "https://www.novasports.gr/sport/podosfairo/event/super-league-1/article/15290463/panathinaikos-senario-gia-vargkas-pou-apasxolise-entona-ton-olympiako/",
@@ -5038,30 +5062,6 @@
 "snippet": "Ο Μπράιαντ Ντάνστον πέτυχε δύο κρίσιμα τρίποντα στο 4ο δεκάλεπτο του ντέρμπι, μεταξύ του Παναθηναϊκού κόντρα στον Ολυμπιακό.",
 "also": [],
 "id": "963e6b7accab"
-},
-{
-"title": "Ολυμπιακός: Μέχρι και οι οπαδοί του Παναθηναϊκού δίνουν το χέρι στον Τάιλερ Ντόρσεϊ",
-"url": "https://sportime.gr/basket/olimpiakos-mechri-ke-i-opadi-tou-panathinaikou-dinoun-to-cheri-ston-tailer-ntorsei?utm_source=rss&utm_medium=feed&utm_campaign=feed_all",
-"source": "sportime",
-"source_name": "Sportime",
-"official": false,
-"published": "2026-12-11T20:55+00:00",
-"sport": "basket",
-"snippet": "Οπαδός του Παναθηναϊκού έδωσε το χέρι στον Τάιλερ Ντόρσεϊ πριν από το ντέρμπι της EuroLeague. Το ιδιαίτερο στιγμιότυπο και η χιουμοριστική διάστασή του.",
-"also": [],
-"id": "5d45c9705274"
-},
-{
-"title": "Παναθηναϊκός - Ολυμπιακός: Το τρομερό τρίποντο του Φουρνιέ",
-"url": "https://www.gazzetta.gr/basketball/euroleague/2594415/panathinaikos-olympiakos-tromero-triponto-toy-foyrnie",
-"source": "gazzetta",
-"source_name": "Gazzetta",
-"official": false,
-"published": "2026-12-11T20:53+00:00",
-"sport": "basket",
-"snippet": "Τρομερό τρίποντο πέτυχε ο Εβάν Φουρνιέ στο φινάλε του τρίτου δεκαλέπτου της αναμέτρησης του Παναθηναϊκού κόντρα στον Ολυμπιακό.",
-"also": [],
-"id": "9647c344a7a8"
 }
 ]
 }
