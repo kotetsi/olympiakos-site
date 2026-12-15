@@ -1,7 +1,43 @@
 {
-"generated_at": "2026-12-15T12:55:13+00:00",
+"generated_at": "2026-12-15T13:10:21+00:00",
 "count": 400,
 "items": [
+{
+"title": "Ολυμπιακός: Εξαιρετικά αμφίβολη η συμμετοχή του Βεζένκοφ",
+"url": "https://www.eurohoops.net/el/euroleague-el-2/2050059/olimpiakos-exeretika-amfivoli-i-simmetochi-tou-vezenkof/",
+"source": "eurohoops",
+"source_name": "Eurohoops",
+"official": false,
+"published": "2026-12-15T13:05+00:00",
+"sport": "basket",
+"snippet": "Ο Σάσα Βεζένκοφ φαίνεται πως τελικά δεν θα αγωνιστεί απόψε κατά της Παρί (21:45, Novasports Prime). The post Ολυμπιακός: Εξαιρετικά αμφίβολη η συμμετοχή του…",
+"also": [],
+"id": "272a6390bcb8"
+},
+{
+"title": "Ιφί: Το ελληνικό και αινιγματικό μήνυμα πριν την αναμέτρηση του Ολυμπιακού με την Παρί",
+"url": "https://www.gazzetta.gr/basketball/euroleague/2595386/ifi-elliniko-kai-ainigmatiko-minyma-prin-tin-anametrisi-toy",
+"source": "gazzetta",
+"source_name": "Gazzetta",
+"official": false,
+"published": "2026-12-15T13:03+00:00",
+"sport": "basket",
+"snippet": "Ο Ναντίρ Ιφί απολαμβάνει... ελληνική σαλάτα λίγες ώρες πριν από το παιχνίδι με τον Ολυμπιακό.",
+"also": [],
+"id": "59c286b0b508"
+},
+{
+"title": "Σε απολογία Ολυμπιακός, ΑΕΚ και ΠΑΟΚ",
+"url": "http://www.sport-fm.gr/article/5167785",
+"source": "sport-fm",
+"source_name": "Sport FM",
+"official": false,
+"published": "2026-12-15T12:54+00:00",
+"sport": "football",
+"snippet": "Ενώπιον της πειθαρχικής επιτροπής της Stoiximan Super League θα βρεθούν οι τρεις ΠΑΕ.",
+"also": [],
+"id": "06e9fcc60f05"
+},
 {
 "title": "Ολυμπιακός: Χωρίς Βεζένκοφ με Παρί",
 "url": "https://www.novasports.gr/sport/mpasket/event/euroleague/article/15290611/olympiakos-xoris-vezenkof-me-pari/",
@@ -5010,42 +5046,6 @@
 "snippet": "Περασμένα, ξεχασμένα τα όσα έγιναν μεταξύ τους στην περσινή σεζόν για τους Κέντρικ Ναν και Ταϊρίκ Τζόουνς, όπως έδειξαν μετά τη λήξη του αποψινού, Παναθηναϊκός…",
 "also": [],
 "id": "0d3ab3049abb"
-},
-{
-"title": "Παναθηναϊκός – Ολυμπιακός: Αγκαλιάστηκαν οι Ναν-Τζόουνς! (video)",
-"url": "https://www.novasports.gr/sport/mpasket/event/euroleague/article/15283696/panathinaikos-olympiakos-agkaliastikan-oi-nan-tzoouns-video/",
-"source": "novasports",
-"source_name": "Novasports",
-"official": false,
-"published": "2026-12-11T21:13+00:00",
-"sport": "basket",
-"snippet": "Περασμένα, ξεχασμένα τα όσα έγιναν μεταξύ τους στην περσινή σεζόν για τους Κέντρικ Ναν και Ταϊρίκ Τζόουνς, όπως έδειξαν μετά τη λήξη του αποψινού, Παναθηναϊκός…",
-"also": [],
-"id": "1c89bebc9409"
-},
-{
-"title": "Παναθηναϊκός - Ολυμπιακός: Πρώτη εντός έδρας νίκη για τους «πράσινους» ύστερα από 2.562 μέρες!",
-"url": "https://www.gazzetta.gr/basketball/euroleague/2594366/panathinaikos-olympiakos-proti-entos-edras-niki-gia-toys-prasinoys",
-"source": "gazzetta",
-"source_name": "Gazzetta",
-"official": false,
-"published": "2026-12-11T21:12+00:00",
-"sport": "basket",
-"snippet": "Ο Παναθηναϊκός επικράτησε στο ντέρμπι της Euroleague του Ολυμπιακού και «ξόρκισε» κατάρα... επταετίας στα ματς του «Telekom Center Athens».",
-"also": [],
-"id": "d13e3244e1f1"
-},
-{
-"title": "Βαθμολογία Ευρωλίγκα: Ολυμπιακός & Παναθηναϊκός μαζί στην κορυφή",
-"url": "https://www.eurohoops.net/el/euroleague-el-2/2048025/evroligka-vathmologia-olimpiakos-panathinaikos-mazi-stin-korifi/",
-"source": "eurohoops",
-"source_name": "Eurohoops",
-"official": false,
-"published": "2026-12-11T21:12+00:00",
-"sport": "basket",
-"snippet": "Το πρώτο ντέρμπι \"αιωνίων\" στη χρονιά έβγαλε και \"αιώνιο\" δίδυμο στην κορυφή της Ευρωλίγκας: 1. Ολυμπιακός 2. Παναθηναϊκός. The post Βαθμολογία Ευρωλίγκα…",
-"also": [],
-"id": "7aeb5458ee95"
 }
 ]
 }
