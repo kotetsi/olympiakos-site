@@ -1,7 +1,19 @@
 {
-"generated_at": "2026-12-15T12:40:04+00:00",
+"generated_at": "2026-12-15T12:55:13+00:00",
 "count": 400,
 "items": [
+{
+"title": "Ολυμπιακός: Χωρίς Βεζένκοφ με Παρί",
+"url": "https://www.novasports.gr/sport/mpasket/event/euroleague/article/15290611/olympiakos-xoris-vezenkof-me-pari/",
+"source": "novasports",
+"source_name": "Novasports",
+"official": false,
+"published": "2026-12-15T12:46+00:00",
+"sport": "basket",
+"snippet": "Ο Ολυμπιακός βρίσκεται στη Γαλλία για την εκτός έδρας αναμέτρηση με την Παρί (15/12, 21:45, Novasports Prime), στο πλαίσιο της 17ης Αγωνιστικής για τη…",
+"also": [],
+"id": "7e6ce1097c36"
+},
 {
 "title": "Ολυμπιακός: Χωρίς Βεζένκοβ κόντρα στην Παρί",
 "url": "https://www.gazzetta.gr/basketball/euroleague/2595378/olympiakos-horis-bezenkob-kontra-stin-pari",
@@ -5034,18 +5046,6 @@
 "snippet": "Το πρώτο ντέρμπι \"αιωνίων\" στη χρονιά έβγαλε και \"αιώνιο\" δίδυμο στην κορυφή της Ευρωλίγκας: 1. Ολυμπιακός 2. Παναθηναϊκός. The post Βαθμολογία Ευρωλίγκα…",
 "also": [],
 "id": "7aeb5458ee95"
-},
-{
-"title": "Παναθηναϊκός - Ολυμπιακός 83-76",
-"url": "https://www.sdna.gr/mpasket/1495734_panathinaikos-olympiakos-83-76",
-"source": "sdna",
-"source_name": "SDNA",
-"official": false,
-"published": "2026-12-11T21:11+00:00",
-"sport": "basket",
-"snippet": "Όταν ο Παναθηναϊκός αιχμαλώτισε τον Φουρνιέ όλα τελείωσαν. Το σερί με τις άνωθεν βοήθειες τελείωσε και οι πράσινοι με άμυνα-τανάλια στην επανάληψη...",
-"also": [],
-"id": "2a53b5b3c905"
 }
 ]
 }
