@@ -1,7 +1,31 @@
 {
-"generated_at": "2026-12-15T06:21:36+00:00",
+"generated_at": "2026-12-15T06:36:51+00:00",
 "count": 400,
 "items": [
+{
+"title": "Δοκιμασία στο Παρίσι για τον Ολυμπιακό",
+"url": "https://www.sdna.gr/mpasket/1496700_dokimasia-sto-parisi-gia-ton-olympiako",
+"source": "sdna",
+"source_name": "SDNA",
+"official": false,
+"published": "2026-12-15T06:30+00:00",
+"sport": "basket",
+"snippet": "Ο Ολυμπιακός δοκιμάζεται στο Παρίσι κόντρα στην φορμαρισμένη Παρί (21:30) για την 17η αγωνιστική της Euroleague, με τους «ερυθρόλευκους» να στοχεύουν...",
+"also": [],
+"id": "a59725f42e3c"
+},
+{
+"title": "Παρί-Ολυμπιακός: Αποστολή υψηλής έντασης στο Παρίσι απέναντι στην πιο φορμαρισμένη ομάδα!",
+"url": "http://www.sport-fm.gr/article/5167625",
+"source": "sport-fm",
+"source_name": "Sport FM",
+"official": false,
+"published": "2026-12-15T06:11+00:00",
+"sport": "basket",
+"snippet": "Ο Ολυμπιακός δοκιμάζεται στο Παρίσι απέναντι στην πιο φορμαρισμένη ομάδα της EuroLeague, με στόχο να ελέγξει τον ρυθμό και να βάλει τέλος στο εντυπωσιακό σερί…",
+"also": [],
+"id": "d9b23911a1c8"
+},
 {
 "title": "Ολυμπιακός: Έτοιμοι με Παναιτωλικό Μπέιλι και Κάρμο, το παλεύει ο Πουέρτα",
 "url": "http://www.sport-fm.gr/article/5167709",
@@ -5031,38 +5055,6 @@
 "snippet": "Ο Κόρι Τζόσεφ κατατάσσεται 17ος μεταξύ 194 παικτών της EuroLeague σε αγωνιστική επιρροή. Τα προηγμένα στατιστικά του Καναδού γκαρντ του Ολυμπιακού.",
 "also": [],
 "id": "86c344384808"
-},
-{
-"title": "Ιφί: Παρακολουθεί το ντέρμπι Παναθηναϊκός - Ολυμπιακός",
-"url": "https://www.gazzetta.gr/basketball/euroleague/2594400/ifi-parakoloythei-ntermpi-panathinaikos-olympiakos",
-"source": "gazzetta",
-"source_name": "Gazzetta",
-"official": false,
-"published": "2026-12-11T19:34+00:00",
-"sport": "basket",
-"snippet": "Ο Ναντίρ Ιφί παρακολουθεί το ντέρμπι «αιωνίων» μεταξύ του Παναθηναϊκού κόντρα στον Ολυμπιακό.",
-"also": [
-{
-"source": "novasports",
-"source_name": "Novasports",
-"url": "https://www.novasports.gr/sport/mpasket/event/euroleague/article/15283459/ifi-parakolouthei-to-panathinaikos-olympiakos-kai-sxoliazei/",
-"title": "Ιφί: Παρακολουθεί το Παναθηναϊκός – Ολυμπιακός και… σχολιάζει!",
-"published": "2026-12-11T19:41+00:00"
-}
-],
-"id": "e5042d35a21e"
-},
-{
-"title": "Παναθηναϊκός - Ολυμπιακός: Η τρομερή... απογείωση του Γουόρντ",
-"url": "https://www.gazzetta.gr/basketball/euroleague/2594399/panathinaikos-olympiakos-i-tromeri-apogeiosi-toy-goyornt",
-"source": "gazzetta",
-"source_name": "Gazzetta",
-"official": false,
-"published": "2026-12-11T19:34+00:00",
-"sport": "basket",
-"snippet": "Ο Τάισον Γουόρντ κάρφωσε εντυπωσιακά, προσφέροντας θέαμα στα πρώτα λεπτά του ντέρμπι, μεταξύ του Παναθηναϊκού κόντρα στον Ολυμπιακό.",
-"also": [],
-"id": "e35ae19a5010"
 }
 ]
 }
