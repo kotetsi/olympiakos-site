@@ -1,7 +1,19 @@
 {
-"generated_at": "2026-12-15T15:57:44+00:00",
+"generated_at": "2026-12-15T16:12:52+00:00",
 "count": 400,
 "items": [
+{
+"title": "Ολυμπιακός: Τραπέζι των παικτών με πρωτοβουλία των Ρέτσου και Φορτούνη",
+"url": "https://www.gazzetta.gr/football/superleague/2595443/olympiakos-trapezi-ton-paikton-me-protoboylia-ton-retsoy-kai-fortoyni",
+"source": "gazzetta",
+"source_name": "Gazzetta",
+"official": false,
+"published": "2026-12-15T16:04+00:00",
+"sport": "football",
+"snippet": "Ένα τραπέζι που είχε αρχίσει να οργανώνεται καιρό πριν υλοποιήθηκε εν τέλει τη Δευτέρα στη Γλυφάδα. Ένα τραπέζι των παικτών του Ολυμπιακού.",
+"also": [],
+"id": "cc69171f3cd6"
+},
 {
 "title": "Ολυμπιακός: Πότε αναμένεται η άφιξη του ΜακΚίσικ στην Αθήνα",
 "url": "http://www.sport-fm.gr/article/5167815",
@@ -5065,18 +5077,6 @@
 "snippet": "Ο Στέφανος Μακρής αναλύει με την βοήθεια του Hudl Instat την νίκη του Παναθηναϊκού επί του Ολυμπιακού. Η “πράσινη” πεντάδα που άλλαξε τα δεδομένα στην 3η…",
 "also": [],
 "id": "bcf4ba39b606"
-},
-{
-"title": "Τρένο η Μίλαν του Ρούμπεν Αμορίμ που… πάτησε και τον Ολυμπιακό κάπου στα μισά",
-"url": "https://sportime.gr/podosfairo/treno-i-milan-tou-roumpen-amorim-pou-patise-ke-ton-olimpiako-kapou-sta-misa?utm_source=rss&utm_medium=feed&utm_campaign=feed_all",
-"source": "sportime",
-"source_name": "Sportime",
-"official": false,
-"published": "2026-12-12T07:51+00:00",
-"sport": "football",
-"snippet": "Η Μίλαν του Ρούμπεν Αμορίμ μετρά έξι διαδοχικές νίκες σε όλες τις διοργανώσεις, έχοντας μεταξύ των αντιπάλων που λύγισε στο σερί της και τον Ολυμπιακό.",
-"also": [],
-"id": "85fe2c10fe78"
 }
 ]
 }
