@@ -1,7 +1,43 @@
 {
-"generated_at": "2026-12-15T18:44:28+00:00",
+"generated_at": "2026-12-15T18:59:35+00:00",
 "count": 400,
 "items": [
+{
+"title": "Σύλλας: Ο Ελληνοκαναδός που εξελίχθηκε σε «χρυσάφι» στο στόχαστρο του Ολυμπιακού",
+"url": "https://www.gazzetta.gr/basketball/euroleague/2595520/syllas-o-ellinokanados-poy-exelihthike-se-hrysafi-sto-stohastro-toy",
+"source": "gazzetta",
+"source_name": "Gazzetta",
+"official": false,
+"published": "2026-12-15T18:59+00:00",
+"sport": "basket",
+"snippet": "Ο Τζον Σύλλας βρίσκεται κοντά στον Ολυμπιακό και το Gazzetta παρουσιάζει την αγωνιστική του διαδρομή, αναλύοντας τις φετινές επιδόσεις του με τη φανέλα του…",
+"also": [],
+"id": "58365add408b"
+},
+{
+"title": "«Έκλεισε» ο Σύλλας στον Ολυμπιακό",
+"url": "https://www.sdna.gr/mpasket/1497065_ekleise-o-syllas-ston-olympiako",
+"source": "sdna",
+"source_name": "SDNA",
+"official": false,
+"published": "2026-12-15T18:45+00:00",
+"sport": "basket",
+"snippet": "Ο Κόουλ-Τζον Σύλλας συμφώνησε με τον Ολυμπιακό, με τους «ερυθρόλευκους» να τονίζουν το ελληνικό τους στοιχείο. Απομένουν μόνο οι υπογραφές ανάμεσα...",
+"also": [],
+"id": "5c224f1622d3"
+},
+{
+"title": "Eurohoops: «Οδεύει προς Ολυμπιακό ο Σύλλας»",
+"url": "https://www.metrosport.gr/iraklis-odeyei-pros-olympiako-o-syllas-1337185",
+"source": "metrosport",
+"source_name": "Metrosport",
+"official": false,
+"published": "2026-12-15T18:42+00:00",
+"sport": "general",
+"snippet": "Κοντά στην απόκτηση του Τζον Σύλλας από τον Ηρακλή βρίσκεται σύμφωνα με τις πληροφορίες ο Ολυμπιακός, με τους «ερυθρόλευκους» να έχουν «σημαδέψει» τον...",
+"also": [],
+"id": "4b2798ad7842"
+},
 {
 "title": "Ολυμπιακός Μεταγραφές: Έντονο ενδιαφέρον για τον Τζον Σύλλα",
 "url": "https://sportday.gr/basket/368698_olympiakos-metagrafes-entono-endiaferon-gia-ton-tzon-sylla.html",
@@ -23,7 +59,15 @@
 "published": "2026-12-15T18:23+00:00",
 "sport": "basket",
 "snippet": "Την περίπτωση του Τζον Σύλλα του Ηρακλή εξετάζει ο Ολυμπιακός στην προσπάθειά του να ενισχύσει το ελληνικό στοιχείο του ρόστερ του και να αποκτήσει…",
-"also": [],
+"also": [
+{
+"source": "ertsports",
+"source_name": "ERT Sports",
+"url": "https://www.ertsports.gr/mpasket/o-tzon-syllas-sto-stoxastro-tou-olympiakou/",
+"title": "Ο Τζον Σύλλας στο στόχαστρο του Ολυμπιακού",
+"published": "2026-12-15T18:34+00:00"
+}
+],
 "id": "dac92051eae6"
 },
 {
@@ -5054,42 +5098,6 @@
 "snippet": "Ο Κώστας Νικολακόπουλος εξηγεί στο blog του στο Gazzetta πώς έπεσε ο Ολυμπιακός στα αποτελέσματα του.",
 "also": [],
 "id": "9b9306c1bd54"
-},
-{
-"title": "Ολυμπιακός: Η παρακάμερα του ντέρμπι με τον Παναθηναϊκό και όσα δεν είδατε",
-"url": "https://sportday.gr/video/368357_olympiakos-i-parakamera-tou-ntermpi-me-ton-panathinaiko-kai-osa-den-eidate-2.html",
-"source": "sportday",
-"source_name": "Sportday",
-"official": false,
-"published": "2026-12-12T12:45+00:00",
-"sport": "basket",
-"snippet": "",
-"also": [],
-"id": "ba2b160bf282"
-},
-{
-"title": "Ολυμπιακός: Τα τρίποντα στο ΟΑΚΑ (video)",
-"url": "https://www.novasports.gr/sport/mpasket/event/euroleague/article/15284689/olympiakos-ta-triponta-sto-oaka-video/",
-"source": "novasports",
-"source_name": "Novasports",
-"official": false,
-"published": "2026-12-12T12:39+00:00",
-"sport": "basket",
-"snippet": "Οι «ερυθρόλευκοι» ηττήθηκαν 83-76 στην αναμέτρηση των δυο ομάδων για τη 16η αγωνιστική της κανονικής περιόδου της Euroleague. Το σχετικό βίντεο:",
-"also": [],
-"id": "2da071fd19aa"
-},
-{
-"title": "Η παρακάμερα του Ολυμπιακού από το «αιώνιο» ντέρμπι (vid)",
-"url": "https://www.sdna.gr/mpasket/1495953_i-parakamera-toy-olympiakoy-apo-aionio-ntermpi-vid",
-"source": "sdna",
-"source_name": "SDNA",
-"official": false,
-"published": "2026-12-12T12:10+00:00",
-"sport": "basket",
-"snippet": "Ο Παναθηναϊκός AKTOR και ο Ολυμπιακός αναμετρήθηκαν χτες στο T-Center, με το αποτέλεσμα (83-76) να μην είναι το επιθυμητό για τους «ερυθρόλευκους»....",
-"also": [],
-"id": "204665013260"
 }
 ]
 }
