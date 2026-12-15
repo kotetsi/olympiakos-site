@@ -1,7 +1,19 @@
 {
-"generated_at": "2026-12-15T05:05:59+00:00",
+"generated_at": "2026-12-15T05:21:07+00:00",
 "count": 400,
 "items": [
+{
+"title": "Οι αθλητικές μεταδόσεις της ημέρας (15/12): Πού θα δούμε το Παρί-Ολυμπιακός, το Ντερτόνα-Άρης και το Σαλόν Βίλπας-ΑΕΚ",
+"url": "https://www.sdna.gr/monimes-stiles/metadoseis-tv/1496874_oi-athlitikes-metadoseis-tis-imeras-15/12-poy-tha-doyme-pari",
+"source": "sdna",
+"source_name": "SDNA",
+"official": false,
+"published": "2026-12-15T05:14+00:00",
+"sport": "general",
+"snippet": "Δείτε αναλυτικά το σημερινό πρόγραμμα των αθλητικών μεταδόσεων.",
+"also": [],
+"id": "d0ebf66d5a9f"
+},
 {
 "title": "Ολυμπιακός: Πώς η Πορτογαλία έκανε «8άρι» τον Γκουστάβο Σα",
 "url": "https://sportime.gr/podosfairo/olimpiakos-pos-i-portogalia-ekane-8ari-ton-gkoustavo-sa?utm_source=rss&utm_medium=feed&utm_campaign=feed_all",
@@ -5043,18 +5055,6 @@
 "snippet": "Όλη η δράση, το παρασκήνιο και η ανάλυση του ντέρμπι κορυφής! The post «Extra Time» LIVE μετά το Παναθηναϊκός – Ολυμπιακός appeared first on Eurohoops .",
 "also": [],
 "id": "1dcd350c2670"
-},
-{
-"title": "Καραϊσκάκη: Επιστολή προς τους αρμόδιους για αλεπούδες που βρέθηκαν στο γήπεδο από τη διοίκησή του",
-"url": "https://www.gazzetta.gr/football/superleague/2594397/karaiskaki-epistoli-pros-toys-armodioys-gia-alepoydes-poy-brethikan",
-"source": "gazzetta",
-"source_name": "Gazzetta",
-"official": false,
-"published": "2026-12-11T19:21+00:00",
-"sport": "football",
-"snippet": "Αλεπούδες εθεάθησαν σε χώρους του Καραϊσκάκη και η διοίκηση του γηπέδου έσπευσε να στείλει επιστολή προς στους αρμόδιους φορείς για να επιληφθούν της…",
-"also": [],
-"id": "0e3105dd6c9a"
 }
 ]
 }
