@@ -1,7 +1,19 @@
 {
-"generated_at": "2026-12-15T08:07:32+00:00",
+"generated_at": "2026-12-15T08:22:41+00:00",
 "count": 400,
 "items": [
+{
+"title": "Euroleague-Ολυμπιακός: Στο Παρίσι κόντρα στο σερί των Γάλλων",
+"url": "https://www.metrosport.gr/euroleague-olympiakos-sto-parisi-kontra-sto-seri-ton-gallon-1337086",
+"source": "metrosport",
+"source_name": "Metrosport",
+"official": false,
+"published": "2026-12-15T08:15+00:00",
+"sport": "basket",
+"snippet": "Να επιστρέψει στις νίκες μετά την ήττα στο ντέρμπι από τον Παναθηναϊκό, ζητά απόψε ο Ολυμπιακός αντιμετωπίζοντας στο Παρίσι την Παρί για την 17η ...",
+"also": [],
+"id": "c9d0c64fba69"
+},
 {
 "title": "Στο σημερινό Center Fox ο Παναθηναϊκός για 4Χ4 μεταγραφές, ο Ολυμπιακός για \"διπλό\" στο Παρίσι & οι αλλαγές στη Euroleague",
 "url": "https://www.sdna.gr/genikes-eidiseis/1496892_sto-simerino-center-fox-o-panathinaikos-gia-4h4-metagrafes-o-olympiakos",
@@ -5043,18 +5055,6 @@
 "snippet": "Ο Ολυμπιακός προηγείται με 44-43 του Παναθηναϊκού στο ημίχρονο του ντέρμπι της EuroLeague, με τον Εβάν Φουρνιέ να καλύπτει επιθετικά την απουσία του Βεζένκοφ.",
 "also": [],
 "id": "b723e58beb0f"
-},
-{
-"title": "Παναθηναϊκός - Ολυμπιακός: Το «καυτό» ημίχρονο του Φουρνιέ",
-"url": "https://www.gazzetta.gr/basketball/euroleague/2594407/panathinaikos-olympiakos-kayto-imihrono-toy-foyrnie",
-"source": "gazzetta",
-"source_name": "Gazzetta",
-"official": false,
-"published": "2026-12-11T20:02+00:00",
-"sport": "basket",
-"snippet": "Ο Εβάν Φουρνιέ... πετούσε φωτιές στο πρώτο ημίχρονο του ντέρμπι ανάμεσα στον Παναθηναϊκό και τον Ολυμπιακό.",
-"also": [],
-"id": "3eef8695bb1b"
 }
 ]
 }
