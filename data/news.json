@@ -1,7 +1,19 @@
 {
-"generated_at": "2026-12-15T18:29:19+00:00",
+"generated_at": "2026-12-15T18:44:28+00:00",
 "count": 400,
 "items": [
+{
+"title": "Ολυμπιακός Μεταγραφές: Έντονο ενδιαφέρον για τον Τζον Σύλλα",
+"url": "https://sportday.gr/basket/368698_olympiakos-metagrafes-entono-endiaferon-gia-ton-tzon-sylla.html",
+"source": "sportday",
+"source_name": "Sportday",
+"official": false,
+"published": "2026-12-15T18:39+00:00",
+"sport": "basket",
+"snippet": "Ο Ολυμπιακός διαπραγματεύεται με τον Ηρακλή για την απόκτηση του Κόουλ Τζον Σύλλα.",
+"also": [],
+"id": "77aefb9a8034"
+},
 {
 "title": "Ολυμπιακός: Στο μεταγραφικό στόχαστρο ο Τζον Σύλλας",
 "url": "https://www.novasports.gr/sport/mpasket/event/euroleague/article/15291032/olympiakos-sto-metagrafiko-stoxastro-o-tzon-syllas/",
@@ -5078,18 +5090,6 @@
 "snippet": "Ο Παναθηναϊκός AKTOR και ο Ολυμπιακός αναμετρήθηκαν χτες στο T-Center, με το αποτέλεσμα (83-76) να μην είναι το επιθυμητό για τους «ερυθρόλευκους»....",
 "also": [],
 "id": "204665013260"
-},
-{
-"title": "Τα τρίποντα του Ντάνστον και το... τετράποντο του Φουρνιέ: Η παρακάμερα από την ήττα του Ολυμπιακού στο Telekom Center",
-"url": "http://www.sport-fm.gr/article/5167071",
-"source": "sport-fm",
-"source_name": "Sport FM",
-"official": false,
-"published": "2026-12-12T12:03+00:00",
-"sport": "general",
-"snippet": "Η ΚΑΕ Ολυμπιακός δημοσίευσε την παρακάμερα από το ντέρμπι με τον Παναθηναϊκό, με ξεχωριστές στιγμές από την αναμέτρηση και πρωταγωνιστές τους Ντάνστον και…",
-"also": [],
-"id": "2458b2384fe1"
 }
 ]
 }
