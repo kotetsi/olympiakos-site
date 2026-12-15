@@ -1,7 +1,31 @@
 {
-"generated_at": "2026-12-15T18:14:12+00:00",
+"generated_at": "2026-12-15T18:29:19+00:00",
 "count": 400,
 "items": [
+{
+"title": "Ολυμπιακός: Στο μεταγραφικό στόχαστρο ο Τζον Σύλλας",
+"url": "https://www.novasports.gr/sport/mpasket/event/euroleague/article/15291032/olympiakos-sto-metagrafiko-stoxastro-o-tzon-syllas/",
+"source": "novasports",
+"source_name": "Novasports",
+"official": false,
+"published": "2026-12-15T18:23+00:00",
+"sport": "basket",
+"snippet": "Την περίπτωση του Τζον Σύλλα του Ηρακλή εξετάζει ο Ολυμπιακός στην προσπάθειά του να ενισχύσει το ελληνικό στοιχείο του ρόστερ του και να αποκτήσει…",
+"also": [],
+"id": "dac92051eae6"
+},
+{
+"title": "Ολυμπιακός: Τέσσερις παίκτες στο Top 10 της Super League με αξία 72,7 εκατ. ευρώ!",
+"url": "https://www.novasports.gr/sport/podosfairo/event/super-league-1/article/15290982/olympiakos-tesseris-paiktes-sto-top-10-tis-super-league-me-aksia-72-7-ekat-eyro/",
+"source": "novasports",
+"source_name": "Novasports",
+"official": false,
+"published": "2026-12-15T18:15+00:00",
+"sport": "football",
+"snippet": "Ερυθρόλευκη απόχρωση έχει η κατάταξη του Διεθνούς Παρατηρητηρίου Ποδοσφαίρου (CIES Football Observatory) αναφορικά με την εκτιμώμενη μεταγραφική αξία των…",
+"also": [],
+"id": "f97de038376d"
+},
 {
 "title": "Ολυμπιακός: Κοντά στην απόκτηση του Τζον Σύλλας",
 "url": "https://www.gazzetta.gr/basketball/euroleague/2595491/olympiakos-konta-stin-apoktisi-toy-tzon-syllas",
@@ -5066,30 +5090,6 @@
 "snippet": "Η ΚΑΕ Ολυμπιακός δημοσίευσε την παρακάμερα από το ντέρμπι με τον Παναθηναϊκό, με ξεχωριστές στιγμές από την αναμέτρηση και πρωταγωνιστές τους Ντάνστον και…",
 "also": [],
 "id": "2458b2384fe1"
-},
-{
-"title": "Ολυμπιακός: Ανακοίνωσε την αποστολή για το ματς απέναντι στον Ατρόμητο",
-"url": "https://www.ertsports.gr/super-league/olympiakos-anakoinose-tin-apostoli-gia-to-mats-apenanti-ston-atromito/",
-"source": "ertsports",
-"source_name": "ERT Sports",
-"official": false,
-"published": "2026-12-12T11:25+00:00",
-"sport": "football",
-"snippet": "Την προετοιμασία του για την αναμέτρηση με τον Ατρόμητο στο Περιστέρι ολοκλήρωσε ο Ολυμπιακός (13/12, 17:00, ΕΡΑ ΣΠΟΡ), με τους «ερυθρόλευκους» να γνωστοποιούν…",
-"also": [],
-"id": "20a1d1894078"
-},
-{
-"title": "Ολυμπιακός: Μέσα Μπέιλι, Ρέτσος και Ζότα για Ατρόμητο",
-"url": "http://www.sport-fm.gr/article/5167064",
-"source": "sport-fm",
-"source_name": "Sport FM",
-"official": false,
-"published": "2026-12-12T11:23+00:00",
-"sport": "general",
-"snippet": "Γνωστή έγινε η αποστολή του Ολυμπιακού για το εκτός έδρας παιχνίδι με τον Ατρόμητο.",
-"also": [],
-"id": "18e59c2dc0ab"
 }
 ]
 }
