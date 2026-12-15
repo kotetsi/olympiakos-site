@@ -1,7 +1,63 @@
 {
-"generated_at": "2026-12-15T15:42:36+00:00",
+"generated_at": "2026-12-15T15:57:44+00:00",
 "count": 400,
 "items": [
+{
+"title": "Ολυμπιακός: Πότε αναμένεται η άφιξη του ΜακΚίσικ στην Αθήνα",
+"url": "http://www.sport-fm.gr/article/5167815",
+"source": "sport-fm",
+"source_name": "Sport FM",
+"official": false,
+"published": "2026-12-15T15:56+00:00",
+"sport": "general",
+"snippet": "Δείτε πότε αναμένεται η επιστροφή του Σακίλ ΜακΚίσικ στη χώρα μας!",
+"also": [],
+"id": "79575c53578d"
+},
+{
+"title": "Ολυμπιακός: Το αινιγματικό post του Χιφί με… χωριάτικη πριν από τον αγώνα με τους «ερυθρόλευκους»",
+"url": "https://sportday.gr/basket/368638_olympiakos-to-ainigmatiko-post-tou-chifi-me-choriatiki-prin-apo-ton-agona-me-tous-erythrolefkous.html",
+"source": "sportday",
+"source_name": "Sportday",
+"official": false,
+"published": "2026-12-15T15:45+00:00",
+"sport": "basket",
+"snippet": "Ο Χιφί έκανε μία παράξενη ανάρτηση στα social media, όπου έτρωγε ελληνική χωριάτικη σαλάτα, πριν από το Παρί - Ολυμπιακός (15/12, 21:45).",
+"also": [],
+"id": "a673d045953e"
+},
+{
+"title": "ΜακΚίσικ is back: Top 5 εμφανίσεις στον Ολυμπιακό (videos)",
+"url": "https://www.eurohoops.net/el/euroleague-el-2/2050122/makkisik-is-back-top-5-emfanisis-ston-olimpiako-videos/",
+"source": "eurohoops",
+"source_name": "Eurohoops",
+"official": false,
+"published": "2026-12-15T15:38+00:00",
+"sport": "basket",
+"snippet": "Το Eurohoops συνέθεσε το Top 5 εμφανίσεων του Σακίλ ΜακΚίσικ στον Ολυμπιακό, όπου επέστρεψε, λες και δεν έφυγε ποτέ. The post ΜακΚίσικ is back: Top 5…",
+"also": [],
+"id": "76ed993eb50f"
+},
+{
+"title": "Το βίντεο του ΜακΚίσικ για την επιστροφή του: «Δύσκολο να φανταστώ έναν κόσμο στον οποίο δεν παίζω για τον Ολυμπιακό»",
+"url": "http://www.sport-fm.gr/article/5167809",
+"source": "sport-fm",
+"source_name": "Sport FM",
+"official": false,
+"published": "2026-12-15T15:35+00:00",
+"sport": "general",
+"snippet": "Η ανάρτηση που έκανε ο Σακίλ ΜακΚίσικ, λίγο μετά από την επισημοποίηση της επιστροφής του στον Ολυμπιακό!",
+"also": [
+{
+"source": "novasports",
+"source_name": "Novasports",
+"url": "https://www.novasports.gr/sport/mpasket/event/euroleague/article/15290833/to-minyma-tou-makkisik-gia-tin-epistrofi-tou-den-mporo-na-fantasto-enan-kosmo-ston-opoio-den-paizo-gia-ton-olympiako/",
+"title": "Το μήνυμα του ΜακΚίσικ για την επιστροφή του – «Δεν μπορώ να φανταστώ έναν κόσμο στον οποίο δεν παίζω για τον Ολυμπιακό»",
+"published": "2026-12-15T15:40+00:00"
+}
+],
+"id": "322cec6621f8"
+},
 {
 "title": "Ολυμπιακός: Την Τετάρτη στην Αθήνα ο ΜακΚίσικ",
 "url": "https://www.sdna.gr/mpasket/1497027_olympiakos-tin-tetarti-stin-athina-o-makkisik",
@@ -63,14 +119,14 @@
 "id": "f0f056fe9d8a"
 },
 {
-"title": "ΜακΚίσικ: Ντύνεται ξανά στα ερυθρόλευκα και δηλώνει κατενθουσιασμένος (video)",
+"title": "ΜακΚίσικ: Ξανά στα ερυθρόλευκα και δηλώνει κατενθουσιασμένος (video)",
 "url": "https://www.eurohoops.net/el/euroleague-el-2/2050129/makkisik-ntinete-xana-sta-erithrolefka-ke-diloni-katenthousiasmenos-video/",
 "source": "eurohoops",
 "source_name": "Eurohoops",
 "official": false,
 "published": "2026-12-15T15:18+00:00",
 "sport": "basket",
-"snippet": "Το βίντεο που ανήρτησε ο Σακίλ ΜακΚίσικ, λίγο μετά την ανακοίνωση της επιστροφής του στον Ολυμπιακό. The post ΜακΚίσικ: Ντύνεται ξανά στα ερυθρόλευκα και…",
+"snippet": "Το βίντεο που ανήρτησε ο Σακίλ ΜακΚίσικ, λίγο μετά την ανακοίνωση της επιστροφής του στον Ολυμπιακό. The post ΜακΚίσικ: Ξανά στα ερυθρόλευκα και δηλώνει…",
 "also": [],
 "id": "add16a7ad36c"
 },
@@ -5021,54 +5077,6 @@
 "snippet": "Η Μίλαν του Ρούμπεν Αμορίμ μετρά έξι διαδοχικές νίκες σε όλες τις διοργανώσεις, έχοντας μεταξύ των αντιπάλων που λύγισε στο σερί της και τον Ολυμπιακό.",
 "also": [],
 "id": "85fe2c10fe78"
-},
-{
-"title": "Ολυμπιακός: Δεύτερη… σπόντα στη σειρά από τον Κώστα Νικολακόπουλο για τον Ιμανόλ Αλγουαθίλ",
-"url": "https://sportime.gr/podosfairo/olimpiakos-defteri-sponta-sti-sira-apo-ton-kosta-nikolakopoulo-gia-ton-imanol-algouathil?utm_source=rss&utm_medium=feed&utm_campaign=feed_all",
-"source": "sportime",
-"source_name": "Sportime",
-"official": false,
-"published": "2026-12-12T07:31+00:00",
-"sport": "football",
-"snippet": "Ο Κώστας Νικολακόπουλος ασκεί νέα κριτική στον Ιμανόλ Αλγουαθίλ για τους χειρισμούς του απέναντι στην Τσέλιε, με αφορμή την πιθανή αλλαγή του Ζότα Σίλβα.",
-"also": [],
-"id": "660a5801d6f7"
-},
-{
-"title": "Πήρε «αιχμάλωτο» τον Ολυμπιακό με μπάσκετ Ομπράντοβιτς!",
-"url": "https://www.sdna.gr/mpasket/1495808_pire-aihmaloto-ton-olympiako-me-mpasket-omprantobits",
-"source": "sdna",
-"source_name": "SDNA",
-"official": false,
-"published": "2026-12-12T07:23+00:00",
-"sport": "basket",
-"snippet": "Ο Παναθηναϊκός Aktor έπαιξε... μπάσκετ Ομπράντοβιτς (άμυνα, στόχευση, έλεγχος του ρυθμού, επιθετικός πλουραλισμός) και πήρε «αιχμάλωτο» τον Ολυμπιακό...",
-"also": [],
-"id": "0497be8733e9"
-},
-{
-"title": "Παναθηναϊκός - Ολυμπιακός: Η ξεχωριστή αγκαλιά του Ζέλικο Ομπράντοβιτς με τον Κόντι Μίλερ-ΜακΙντάιρ",
-"url": "https://sportime.gr/basket/panathinaikos-olimpiakos-i-xechoristi-agkalia-tou-zeliko-omprantovits-me-ton-konti-miler-makintair?utm_source=rss&utm_medium=feed&utm_campaign=feed_all",
-"source": "sportime",
-"source_name": "Sportime",
-"official": false,
-"published": "2026-12-12T07:11+00:00",
-"sport": "basket",
-"snippet": "Ο Ζέλικο Ομπράντοβιτς και ο Κόντι Μίλερ-ΜακΙντάιρ αντάλλαξαν μια θερμή αγκαλιά μετά το ντέρμπι του Παναθηναϊκού με τον Ολυμπιακό στο T-Center της Αθήνας.",
-"also": [],
-"id": "94a7a87d3153"
-},
-{
-"title": "Ολυμπιακός: Κρίσιμη προπόνηση για δύο και αποστολή για Ατρόμητο",
-"url": "http://www.sport-fm.gr/article/5166996",
-"source": "sport-fm",
-"source_name": "Sport FM",
-"official": false,
-"published": "2026-12-12T06:59+00:00",
-"sport": "general",
-"snippet": "Την τελευταία του προπόνηση πριν την εκτός έδρας αναμέτρηση με τον Ατρόμητο θα πραγματοποιήσει σήμερα ο Ολυμπιακός.",
-"also": [],
-"id": "d91ea98e850d"
 }
 ]
 }
