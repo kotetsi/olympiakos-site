@@ -1,5 +1,5 @@
 {
-"generated_at": "2026-12-15T08:37:50+00:00",
+"generated_at": "2026-12-15T08:53:01+00:00",
 "count": 400,
 "items": [
 {
@@ -13,6 +13,18 @@
 "snippet": "Οι \"ερυθρόλευκοι\" είναι ξεκάθαρο πως επιθυμούν να παραμείνουν ανταγωνιστικοί σε όλες τις διοργανώσεις και για αυτό θα γίνουν κινήσεις στη χειμερινή μεταγραφική…",
 "also": [],
 "id": "4981ecefcf03"
+},
+{
+"title": "ΠΑΟΚ: Ο Ντόρσεϊ και η ζημιά στον Παναθηναϊκό που βολεύει τον Ολυμπιακό!",
+"url": "https://sportime.gr/paok/paok-o-ntorsei-ke-i-zimia-ston-panathinaiko-pou-volevi-ton-olimpiako?utm_source=rss&utm_medium=feed&utm_campaign=feed_all",
+"source": "sportime",
+"source_name": "Sportime",
+"official": false,
+"published": "2026-12-15T08:35+00:00",
+"sport": "football",
+"snippet": "Η πιθανή μεταγραφή του Τάιλερ Ντόρσεϊ στον ΠΑΟΚ αποκτά διαφορετική σημασία λόγω των επόμενων ντέρμπι με τον Παναθηναϊκό και της μάχης της κορυφής.",
+"also": [],
+"id": "b197cbb76392"
 },
 {
 "title": "Euroleague-Ολυμπιακός: Στο Παρίσι κόντρα στο σερί των Γάλλων",
@@ -162,6 +174,13 @@
 "url": "https://sportday.gr/epikairotita/368602_athlitikes-metadoseis-pou-tha-deite-to-pari-olympiakos-kai-ta-salon-vilpas-aek-ntertona-aris.html",
 "title": "Αθλητικές μεταδόσεις: Που θα δείτε το Παρί – Ολυμπιακός και τα Σαλόν Βίλπας – ΑΕΚ, Ντερτόνα – Άρης",
 "published": "2026-12-15T06:15+00:00"
+},
+{
+"source": "novasports",
+"source_name": "Novasports",
+"url": "https://www.novasports.gr/sport/mpasket/event/basketball-champions-league/article/15289788/me-pari-olympiakos-ntertona-aris-kai-salon-vilpas-aek-oi-metadoseis-tis-imeras/",
+"title": "Με Παρί – Ολυμπιακός, Ντερτόνα – Άρης και Σαλόν Βίλπας – ΑΕΚ οι μεταδόσεις της ημέρας",
+"published": "2026-12-15T08:47+00:00"
 }
 ],
 "id": "d0ebf66d5a9f"
@@ -5043,18 +5062,6 @@
 "snippet": "Ο Εβάν Φουρνιέ ήταν σε εξαιρετική κατάσταση στο πρώτο ημίχρονο του ντέρμπι του Ολυμπιακού με τον Παναθηναϊκό στο T-Center, για τη 16η αγωνιστική της…",
 "also": [],
 "id": "60fd4be9ccef"
-},
-{
-"title": "Παναθηναϊκός - Ολυμπιακός: Η παράδοξη πεντάδα με τον Ντάνστον στο «4»",
-"url": "https://www.gazzetta.gr/basketball/euroleague/2594409/panathinaikos-olympiakos-i-paradoxi-pentada-me-ton-ntanston-sto-4",
-"source": "gazzetta",
-"source_name": "Gazzetta",
-"official": false,
-"published": "2026-12-11T20:15+00:00",
-"sport": "basket",
-"snippet": "Ο Γιώργος Μπαρτζώκας χρησιμοποίησε τον Μπράιαντ Ντάνστον ως «4αρι» κόντρα στον Παναθηναϊκό.",
-"also": [],
-"id": "06fe3a25defc"
 }
 ]
 }
