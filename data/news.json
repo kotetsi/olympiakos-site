@@ -1,7 +1,19 @@
 {
-"generated_at": "2026-12-15T10:38:54+00:00",
+"generated_at": "2026-12-15T10:54:02+00:00",
 "count": 400,
 "items": [
+{
+"title": "Ολυμπιακός: Ο Φορτούνης βάζει σε μπελάδες τον Σιπιόνι",
+"url": "https://sportime.gr/olimpiakos/olimpiakos-o-fortounis-vazi-se-belades-ton-sipioni?utm_source=rss&utm_medium=feed&utm_campaign=feed_all",
+"source": "sportime",
+"source_name": "Sportime",
+"official": false,
+"published": "2026-12-15T10:45+00:00",
+"sport": "general",
+"snippet": "Η συνεργασία του Κώστα Φορτούνη με τον Γκουστάβο Σα δημιουργεί νέα δεδομένα για το μέλλον του Λορέντσο Σιπιόνι στον Ολυμπιακό ενόψει Ιανουαρίου.",
+"also": [],
+"id": "d62551706d6d"
+},
 {
 "title": "Ολυμπιακός: Τι ισχύει με Πουέρτα, Ελ Κααμπί και Γιαζίτσι",
 "url": "https://sportday.gr/podosfairo/368615_olympiakos-ti-ischyei-me-pouerta-el-kaampi-kai-giazitsi.html",
@@ -5050,18 +5062,6 @@
 "snippet": "Ο Παναθηναϊκός επικράτησε του Ολυμπιακού στο μεγάλο ντέρμπι της EuroLeague, με καθοριστική την τρίτη περίοδο και τους Πειραιώτες να στερούνται τον Βεζένκοφ.",
 "also": [],
 "id": "66db3e214be8"
-},
-{
-"title": "Παναθηναϊκός – Ολυμπιακός 83-76: Βάφτηκε “πράσινο” το πρώτο ντέρμπι “αιωνίων”",
-"url": "https://www.ertsports.gr/mpasket/euroleague/panathinaikos-olympiakos-83-76-vaftike-prasino-to-proto-ntermpi-aionion/",
-"source": "ertsports",
-"source_name": "ERT Sports",
-"official": false,
-"published": "2026-12-11T21:10+00:00",
-"sport": "basket",
-"snippet": "Για τη 16η αγωνιστική της Euroleague ο Παναθηναϊκός επικράτησε του Ολυμπιακού με 83-76 και τον έπιασε στην κορυφή του βαθμολογικού πίνακα. The post…",
-"also": [],
-"id": "86a1d71cb0d8"
 }
 ]
 }
