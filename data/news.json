@@ -1,7 +1,19 @@
 {
-"generated_at": "2026-12-15T14:41:20+00:00",
+"generated_at": "2026-12-15T14:57:13+00:00",
 "count": 400,
 "items": [
+{
+"title": "ΑΕΚ: Χριστουγεννιάτικη ατμόσφαιρα και ζωντανά το ντέρμπι με τον Ολυμπιακό στο εστιατόριο της Allwyn Arena",
+"url": "https://www.gazzetta.gr/football/superleague/2595414/aek-hristoygenniatiki-atmosfaira-kai-zontana-ntermpi-me-ton-olympiako",
+"source": "gazzetta",
+"source_name": "Gazzetta",
+"official": false,
+"published": "2026-12-15T14:51+00:00",
+"sport": "football",
+"snippet": "Οι φίλοι της ΑΕΚ έχουν τη δυνατότητα να κλείσουν τη θέση τους και να απολαύσουν το ντέρμπι με τον Ολυμπιακό στις 23/12 από το εστιατόριο της Allwyn Arena.",
+"also": [],
+"id": "0af7eede9750"
+},
 {
 "title": "Ερυθρόλευκο Bet Builder με «Ενισχυμένο» Φουρνιέ στο Παρίσι και δυνατό «boost» στη Βαλένθια",
 "url": "https://www.gazzetta.gr/basketball/euroleague/2595405/erythroleyko-bet-builder-me-enishymeno-foyrnie-sto-parisi-kai-dynato",
@@ -5049,18 +5061,6 @@
 "snippet": "",
 "also": [],
 "id": "7998bfbc6cc3"
-},
-{
-"title": "Μοντέρο: Το μήνυμα ενότητας μετά την ήττα του Ολυμπιακού από τον Παναθηναϊκό!",
-"url": "https://www.novasports.gr/sport/mpasket/event/euroleague/article/15283875/montero-to-minyma-enotitas-meta-tin-itta-tou-olympiakou-apo-ton-panathinaiko/",
-"source": "novasports",
-"source_name": "Novasports",
-"official": false,
-"published": "2026-12-11T21:56+00:00",
-"sport": "basket",
-"snippet": "Μήνυμα στήριξης και ενότητας προς τους συμπαίκτες του στον Ολυμπιακό έστειλε ο Γιαν Μοντέρο, λίγα λεπτά μετά την ήττα από τον Παναθηναϊκό με 83-76, στο Telekom…",
-"also": [],
-"id": "e1d9001efd5e"
 }
 ]
 }
