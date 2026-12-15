@@ -1,7 +1,19 @@
 {
-"generated_at": "2026-12-15T21:30:59+00:00",
+"generated_at": "2026-12-15T21:46:07+00:00",
 "count": 400,
 "items": [
+{
+"title": "Ολυμπιακός: Πού κατέληξε ο Άλαν Πουλίδο",
+"url": "https://sportime.gr/podosfairo/olimpiakos-pou-katelixe-o-alan-poulido?utm_source=rss&utm_medium=feed&utm_campaign=feed_all",
+"source": "sportime",
+"source_name": "Sportime",
+"official": false,
+"published": "2026-12-15T21:33+00:00",
+"sport": "football",
+"snippet": "Ο πρώην επιθετικός του Ολυμπιακού, Άλαν Πουλίδο, επιστρέφει στα γήπεδα με ομάδα του ερασιτεχνικού ποδοσφαίρου του Μεξικού.",
+"also": [],
+"id": "08fcdfb117a5"
+},
 {
 "title": "Ολυμπιακός: Το πείραμα με τον Τάιρικ Τζόουνς",
 "url": "https://sportime.gr/basket/olimpiakos-to-pirama-me-ton-tairik-tzoouns?utm_source=rss&utm_medium=feed&utm_campaign=feed_all",
@@ -5063,18 +5075,6 @@
 "snippet": "Ο Ιμανόλ Αλγουαθίλ μίλησε για την κόπωση μετά την Τσέλιε, το παιχνίδι με τον Ατρόμητο και την προσπάθεια του Ολυμπιακού να παραμείνει στη μάχη του…",
 "also": [],
 "id": "8506b5f20461"
-},
-{
-"title": "Ισόπαλοι οι Παίδες στο Περιστέρι",
-"url": "https://www.olympiacos.org/2026/12/12/isopaloi-oi-paides-sto-peristeri/",
-"source": "olympiacos-org",
-"source_name": "Olympiacos.org",
-"official": true,
-"published": "2026-12-12T16:48+00:00",
-"sport": "general",
-"snippet": "Η Κ15 του Ολυμπιακού έμεινε στο 0-0 με τον Ατρόμητο εκτός έδρας.",
-"also": [],
-"id": "3187c8d9d3d6"
 }
 ]
 }
