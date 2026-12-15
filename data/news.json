@@ -1,7 +1,51 @@
 {
-"generated_at": "2026-12-15T14:57:13+00:00",
+"generated_at": "2026-12-15T15:12:21+00:00",
 "count": 400,
 "items": [
+{
+"title": "Ολυμπιακός: Ο ΜακΚίσικ επέστρεψε σπίτι του!",
+"url": "https://www.gazzetta.gr/basketball/euroleague/2595421/olympiakos-o-makkisik-epestrepse-spiti-toy",
+"source": "gazzetta",
+"source_name": "Gazzetta",
+"official": false,
+"published": "2026-12-15T15:07+00:00",
+"sport": "basket",
+"snippet": "Η ΚΑΕ Ολυμπιακός ανακοίνωσε την επιστροφή του Σακίλ ΜακΚίσικ στα «ερυθρόλευκα».",
+"also": [],
+"id": "3fb617a438b3"
+},
+{
+"title": "Ολυμπιακός: Ο Σακ ΜακΚίσικ γύρισε στο λιμάνι του!",
+"url": "https://www.eurohoops.net/el/euroleague-el-2/2050118/olimpiakos-o-sak-makkisik-girise-sto-limani-tou/",
+"source": "eurohoops",
+"source_name": "Eurohoops",
+"official": false,
+"published": "2026-12-15T15:03+00:00",
+"sport": "basket",
+"snippet": "Παίκτης του Ολυμπιακού είναι ξανά πλέον και τυπικά ο Σακίλ ΜακΚίσικ, με συμβόλαιο για 1+1 χρόνια. The post Ολυμπιακός: Ο Σακ ΜακΚίσικ γύρισε στο λιμάνι του!…",
+"also": [],
+"id": "f99e30ef7709"
+},
+{
+"title": "Επίσημο: Επέστρεψε στον Ολυμπιακό ο Σακίλ ΜακΚίσικ",
+"url": "https://www.sdna.gr/mpasket/1497014_episimo-epestrepse-ston-olympiako-o-sakil-makkisik",
+"source": "sdna",
+"source_name": "SDNA",
+"official": false,
+"published": "2026-12-15T15:00+00:00",
+"sport": "basket",
+"snippet": "Ο Ολυμπιακός ανακοίνωσε και επίσημα την επιστροφή του Σακίλ ΜακΚίσικ, με τον Αμερικανό άσο να πιάνει ξανά λιμάνι μετά το πέρας της περσινής σεζόν.",
+"also": [
+{
+"source": "novasports",
+"source_name": "Novasports",
+"url": "https://www.novasports.gr/sport/mpasket/event/euroleague/article/15290796/episimo-epestrepse-ston-olympiako-o-makkisik/",
+"title": "Επίσημο: Επέστρεψε στον Ολυμπιακό ο ΜακΚίσικ",
+"published": "2026-12-15T15:06+00:00"
+}
+],
+"id": "37fe2d77460a"
+},
 {
 "title": "ΑΕΚ: Χριστουγεννιάτικη ατμόσφαιρα και ζωντανά το ντέρμπι με τον Ολυμπιακό στο εστιατόριο της Allwyn Arena",
 "url": "https://www.gazzetta.gr/football/superleague/2595414/aek-hristoygenniatiki-atmosfaira-kai-zontana-ntermpi-me-ton-olympiako",
@@ -5025,42 +5069,6 @@
 "snippet": "Όσα δήλωσε ο Ζέλικο Ομπράντοβιτς, στη συνέντευξη Τύπου μετά από την εντός έδρας νίκη του Παναθηναϊκού στο ντέρμπι του με τον Ολυμπιακό για τη 16η αγωνιτική της…",
 "also": [],
 "id": "2cfc99e1388a"
-},
-{
-"title": "Παναθηναϊκός - Ολυμπιακός 83-76: Το μήνυμα του Μοντέρο μετά το ντέρμπι",
-"url": "https://www.gazzetta.gr/basketball/euroleague/2594440/panathinaikos-olympiakos-83-76-minyma-toy-montero-meta-ntermpi",
-"source": "gazzetta",
-"source_name": "Gazzetta",
-"official": false,
-"published": "2026-12-11T22:03+00:00",
-"sport": "basket",
-"snippet": "Ο Γιαν Μοντέρο έκανε ένα σχόλιο στα social media μετά την ήττα του Ολυμπιακού στο ντέρμπι με τον Παναθηναϊκό.",
-"also": [],
-"id": "a6b7f73e7bdc"
-},
-{
-"title": "Το πανόραμα της Euroleague: Ο Παναθηναϊκός έβαψε πράσινο το ντέρμπι και έπιασε τον Ολυμπιακό στην κορυφή",
-"url": "https://www.sdna.gr/mpasket/1495748_panorama-tis-euroleague-o-panathinaikos-ebapse-prasino-ntermpi-kai-epiase-ton",
-"source": "sdna",
-"source_name": "SDNA",
-"official": false,
-"published": "2026-12-11T21:58+00:00",
-"sport": "basket",
-"snippet": "Ο Παναθηναϊκός ήταν ο μεγάλος νικητής του ντέρμπι «αιωνίων», πιάνοντας τον Ολυμπιακό στην κορυφή του βαθμολογικού πίνακα της Euroleague μετά την...",
-"also": [],
-"id": "a27b073fca90"
-},
-{
-"title": "Παναθηναϊκός – Ολυμπιακός 83-76: Τα highlights του μεγάλου ντέρμπι",
-"url": "https://sportday.gr/video/368323_panathinaikos-olympiakos-83-76-ta-highlights-tou-megalou-ntermpi.html",
-"source": "sportday",
-"source_name": "Sportday",
-"official": false,
-"published": "2026-12-11T21:58+00:00",
-"sport": "basket",
-"snippet": "",
-"also": [],
-"id": "7998bfbc6cc3"
 }
 ]
 }
