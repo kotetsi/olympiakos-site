@@ -1,7 +1,55 @@
 {
-"generated_at": "2026-12-15T15:27:28+00:00",
+"generated_at": "2026-12-15T15:42:36+00:00",
 "count": 400,
 "items": [
+{
+"title": "Ολυμπιακός: Την Τετάρτη στην Αθήνα ο ΜακΚίσικ",
+"url": "https://www.sdna.gr/mpasket/1497027_olympiakos-tin-tetarti-stin-athina-o-makkisik",
+"source": "sdna",
+"source_name": "SDNA",
+"official": false,
+"published": "2026-12-15T15:34+00:00",
+"sport": "basket",
+"snippet": "Ο Σακίκ ΜακΚίσικ θα φτάσει το πρωί της Τετάρτης (16/12, 8:40) στην Αθήνα με πτήση μέσω Κωνσταντινούπολης, με τον Αμερικανό άσο να εντάσσεται άμεσα...",
+"also": [],
+"id": "98cbf48beed5"
+},
+{
+"title": "ΜακΚίσικ: Αυτό είναι το deal με τον Ολυμπιακό, το συμβόλαιο και το buy - out με την Τουρκ Τέλεκομ",
+"url": "https://www.gazzetta.gr/basketball/euroleague/2595428/makkisik-ayto-einai-deal-me-ton-olympiako-symbolaio-kai-buy-out-me",
+"source": "gazzetta",
+"source_name": "Gazzetta",
+"official": false,
+"published": "2026-12-15T15:32+00:00",
+"sport": "basket",
+"snippet": "Ο Σακίλ ΜακΚίσικ επέστρεψε στον Ολυμπιακό, υπογράφοντας συμβόλαιο 1+1 ετών, με τους «ερυθρόλευκους» να έρχονται σε συμφωνία με την Τουρκ Τέλεκομ για την…",
+"also": [],
+"id": "ee42f97bc868"
+},
+{
+"title": "Ολυμπιακός: Την Τετάρτη η άφιξη του ΜακΚίσικ",
+"url": "https://www.novasports.gr/sport/mpasket/event/euroleague/article/15290827/olympiakos-tin-tetarti-i-afiksi-tou-makkisik/",
+"source": "novasports",
+"source_name": "Novasports",
+"official": false,
+"published": "2026-12-15T15:32+00:00",
+"sport": "basket",
+"snippet": "Το πρωί (08:40) της Τετάρτης (16/12) με πτήση από την Κωνσταντινούπολης θα φτάσει στην Ελλάδα ο Σακίλ ΜακΚίσικ, προκειμένου να ξεκινήσει τη δεύτερη θητεία του…",
+"also": [],
+"id": "2163a7e46fc1"
+},
+{
+"title": "Ξανά στα «ερυθρόλευκα» ο Σακίλ ΜακΚίσικ: Η ανακοίνωση του Ολυμπιακού",
+"url": "https://www.metrosport.gr/xana-sta-erythroleyka-o-sakil-makkisik-i-anakoinosi-toy-olympiakoy-1337161",
+"source": "metrosport",
+"source_name": "Metrosport",
+"official": false,
+"published": "2026-12-15T15:20+00:00",
+"sport": "general",
+"snippet": "Στην οικογένεια του Ολυμπιακού επιστρέφει ο Σακίλ ΜακΚίσικ, με την «ερυθρόλευκη» ΚΑΕ να ανακοινώνει τη συμφωνία της με τον Αμερικανό φόργουορντ. Μετά ...",
+"also": [],
+"id": "327e332f9fb9"
+},
 {
 "title": "Ολυμπιακός: Το Depth Chart μετά την προσθήκη του ΜακΚίσικ",
 "url": "https://www.gazzetta.gr/basketball/euroleague/2595423/olympiakos-depth-chart-meta-tin-prosthiki-toy-makkisik",
@@ -5021,54 +5069,6 @@
 "snippet": "Την τελευταία του προπόνηση πριν την εκτός έδρας αναμέτρηση με τον Ατρόμητο θα πραγματοποιήσει σήμερα ο Ολυμπιακός.",
 "also": [],
 "id": "d91ea98e850d"
-},
-{
-"title": "Allwyn WBL1: Ντέρμπι κορυφής Ολυμπιακού–Αθηναϊκού στο σημερινό πρόγραμμα",
-"url": "https://www.sdna.gr/mpasket/1495659_allwyn-wbl1-ntermpi-koryfis-olympiakoy-athinaikoy-sto-simerino-programma",
-"source": "sdna",
-"source_name": "SDNA",
-"official": false,
-"published": "2026-12-12T06:40+00:00",
-"sport": "basket",
-"snippet": "Με δύο αναμετρήσεις ανοίγει σήμερα, Σάββατο 12 Δεκεμβρίου, η 10η αγωνιστική της Allwyn WBL1. Το ενδιαφέρον στρέφεται κυρίως στο ντέρμπι του...",
-"also": [],
-"id": "e3d0a3a3461e"
-},
-{
-"title": "Παναθηναϊκός: Προσοχή, δαγκώνει!",
-"url": "https://www.gazzetta.gr/basketball/euroleague/2594455/panathinaikos-prosohi-dagkonei",
-"source": "gazzetta",
-"source_name": "Gazzetta",
-"official": false,
-"published": "2026-12-12T06:11+00:00",
-"sport": "basket",
-"snippet": "Ο Γιώργος Κούβαρης γράφει για τη νίκη του Παναθηναϊκού στο πρώτο μεγάλο ντέρμπι της σεζόν απέναντι στον Ολυμπιακό, στέκεται στον Ίζακ Μπόνγκα που γίνεται…",
-"also": [],
-"id": "85a4b5ff4754"
-},
-{
-"title": "To... τρολάρισμα του Χέις-Ντέιβις στους οπαδούς του Ολυμπιακού: «Μείνετε δυνατοί, αγόρια» (vid)",
-"url": "https://www.sdna.gr/mpasket/1495815_trolarisma-toy-heis-nteibis-stoys-opadoys-toy-olympiakoy-meinete-dynatoi-agoria-vid",
-"source": "sdna",
-"source_name": "SDNA",
-"official": false,
-"published": "2026-12-12T01:30+00:00",
-"sport": "basket",
-"snippet": "O Νάιτζελ Χέις-Ντέιβις με ανάρτησή του στο Instagram, θέλησε να πικάρει τους οπαδούς του Ολυμπιακού για την ήττα της ομάδας τους στο ντέρμπι...",
-"also": [],
-"id": "8ad46d736704"
-},
-{
-"title": "Μποζίκας: «Οι αλλαγές μας πόνεσαν σε όλο το παιχνίδι»",
-"url": "https://www.sdna.gr/mpasket/1495791_mpozikas-oi-allages-mas-ponesan-se-olo-paihnidi",
-"source": "sdna",
-"source_name": "SDNA",
-"official": false,
-"published": "2026-12-12T00:35+00:00",
-"sport": "basket",
-"snippet": "Ο Γιώργος Μποζίκας μετά την ήττα του Ολυμπιακού στο ντέρμπι με τον Παναθηναϊκό, στάθηκε στην κούραση και τις απουσίες που είχαν οι «ερυθρόλευκοι».",
-"also": [],
-"id": "b41824aa974b"
 }
 ]
 }
