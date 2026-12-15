@@ -1,7 +1,43 @@
 {
-"generated_at": "2026-12-15T12:09:49+00:00",
+"generated_at": "2026-12-15T12:25:04+00:00",
 "count": 400,
 "items": [
+{
+"title": "Από την ΕΡΤ2 Σπορ το Παναθηναϊκός – Ολυμπιακός για τον πρώτο τελικό του League Cup",
+"url": "https://www.sdna.gr/monimes-stiles/media/1496961_apo-tin-ert2-spor-panathinaikos-olympiakos-gia-ton-proto-teliko-toy",
+"source": "sdna",
+"source_name": "SDNA",
+"official": false,
+"published": "2026-12-15T12:19+00:00",
+"sport": "general",
+"snippet": "Σερβίς την Τετάρτη 16 Δεκεμβρίου στις 18:00 στο Μετς. Γράφει ο Μιντιάρχης, Νίκος Μποζιονέλος",
+"also": [],
+"id": "2aae4bcbfee9"
+},
+{
+"title": "Ολυμπιακός: Η αποθέωση του Κώστα Φορτούνη και η υπόκλιση του Ιμανόλ!",
+"url": "https://sportday.gr/podosfairo/368621_olympiakos-i-apotheosi-tou-kosta-fortouni-kai-i-ypoklisi-tou-imanol.html",
+"source": "sportday",
+"source_name": "Sportday",
+"official": false,
+"published": "2026-12-15T12:17+00:00",
+"sport": "football",
+"snippet": "Ο Κώστας Φορτούνης έγινε αποδέκτης θετικών σχολίων από τους συμπαίκτες του στον Ολυμπιακό, για την μαγική του εμφάνιση κόντρα στον Ατρόμητο, ενώ σε μια…",
+"also": [],
+"id": "835a37ecc180"
+},
+{
+"title": "Super League: Κλήση σε απολογία για ΑΕΚ, Ολυμπιακό και ΠΑΟΚ",
+"url": "https://www.novasports.gr/sport/podosfairo/event/super-league-1/article/15290576/super-league-klisi-se-apologia-gia-aek-olympiako-kai-paok/",
+"source": "novasports",
+"source_name": "Novasports",
+"official": false,
+"published": "2026-12-15T12:14+00:00",
+"sport": "football",
+"snippet": "Αναλυτικά η ανακοίνωση: Το Πρωτοβάθμιο Μονομελές Πειθαρχικό όργανο κάλεσε σε απολογία, την Πέμπτη, 17-12-2026 και ώρα 09:30, τους κάτωθι: 1/ ΠΑΕ ΑΕΚ: “Βάσει…",
+"also": [],
+"id": "709addd8ba69"
+},
 {
 "title": "Νικολακόπουλος: «Δείπνο και μεταγραφές στον Ολυμπιακό»",
 "url": "http://www.sport-fm.gr/article/5167773",
@@ -5018,50 +5054,6 @@
 }
 ],
 "id": "1e3841146f29"
-},
-{
-"title": "Ολυμπιακός: Η ώρα, η μέρα και ο επόμενος αντίπαλός του στη EuroLeague",
-"url": "https://www.gazzetta.gr/basketball/euroleague/2594419/olympiakos-i-ora-i-mera-kai-o-epomenos-antipalos-toy-sti-euroleague",
-"source": "gazzetta",
-"source_name": "Gazzetta",
-"official": false,
-"published": "2026-12-11T21:10+00:00",
-"sport": "basket",
-"snippet": "Ο Ολυμπιακός θα αντιμετωπίσει την Παρί για την 17η αγωνιστική της EuroLeague.",
-"also": [],
-"id": "6bce6e60a18c"
-},
-{
-"title": "EuroLeague: Η βαθμολογία μετά τη νίκη του Παναθηναϊκού επί του Ολυμπιακού",
-"url": "https://www.gazzetta.gr/basketball/euroleague/2594418/euroleague-i-bathmologia-meta-ti-niki-toy-panathinaikoy-epi-toy",
-"source": "gazzetta",
-"source_name": "Gazzetta",
-"official": false,
-"published": "2026-12-11T21:10+00:00",
-"sport": "basket",
-"snippet": "Δείτε πώς διαμορφώθηκε η βαθμολογία της EuroLeague μετά το ντέρμπι «αιωνίων» και τη νίκη του Παναθηναϊκού επί του Ολυμπιακού.",
-"also": [
-{
-"source": "novasports",
-"source_name": "Novasports",
-"url": "https://www.novasports.gr/sport/mpasket/event/euroleague/article/15282756/euroleague-i-vathmologia-meta-ti-niki-tou-panathinaikou-apenanti-ston-olympiako/",
-"title": "EuroLeague: Η βαθμολογία μετά τη νίκη του Παναθηναϊκού απέναντι στον Ολυμπιακό",
-"published": "2026-12-11T21:10+00:00"
-}
-],
-"id": "f166ae298891"
-},
-{
-"title": "Παναθηναϊκός-Ολυμπιακός 83-76: To ντέρμπι βάφτηκε “πράσινο” χάρη σε άμυνα, Φρανσίσκο και Μπόνγκα!",
-"url": "https://www.novasports.gr/sport/mpasket/event/euroleague/article/15283615/panathinaikos-olympiakos-83-76-to-ntermpi-vaftike-prasino-xari-se-amyna-fransisko-kai-mpongka/",
-"source": "novasports",
-"source_name": "Novasports",
-"official": false,
-"published": "2026-12-11T21:10+00:00",
-"sport": "basket",
-"snippet": "Σε ένα ντέρμπι που δικαίωσε τα προγνωστικά ο Παναθηναϊκός κατέβαλε την αντίσταση του πληγωμένου από τραυματισμούς Ολυμπιακού (απουσίασε κι ο Βεζένκοφ), με τις…",
-"also": [],
-"id": "4b4b407ee018"
 }
 ]
 }
