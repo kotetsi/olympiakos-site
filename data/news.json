@@ -1,7 +1,19 @@
 {
-"generated_at": "2026-12-16T15:11:17+00:00",
+"generated_at": "2026-12-16T15:26:26+00:00",
 "count": 400,
 "items": [
+{
+"title": "Ολυμπιακός: Ο Γιαζίτσι επιστρέφει και ο Αλγκουαθίλ τον περιμένει!",
+"url": "https://www.gazzetta.gr/football/superleague/2595531/olympiakos-o-giazitsi-epistrefei-kai-o-algkoyathil-ton-perimenei",
+"source": "gazzetta",
+"source_name": "Gazzetta",
+"official": false,
+"published": "2026-12-16T15:17+00:00",
+"sport": "football",
+"snippet": "Ο Αλέξης Βιρβίλης εξηγεί στο blog του στο gazzetta.gr όλα όσα σηματοδοτεί η επιστροφή του Γιουσούφ Γιαζίτσι στις προπονήσεις.",
+"also": [],
+"id": "03b163180003"
+},
 {
 "title": "Ολυμπιακός: Σφήνα της Λα Κορούνια και πρόσκληση στον Αντρέ Λουίζ",
 "url": "https://www.sdna.gr/podosfairo/1497342_olympiakos-sfina-tis-la-koroynia-kai-prosklisi-ston-antre-loyiz",
@@ -5057,18 +5069,6 @@
 "snippet": "Άλλαξε δίδυμο στα στόπερ ο Ιμανόλ, βασικοί Σιπιόνι και Γκονζάλες!",
 "also": [],
 "id": "773ee905c671"
-},
-{
-"title": "Ολυμπιακός: Η ενδεκάδα του αγώνα με τον Ατρόμητο",
-"url": "https://sportday.gr/podosfairo/368449_olympiakos-i-endekada-tou-agona-me-ton-atromito.html",
-"source": "sportday",
-"source_name": "Sportday",
-"official": false,
-"published": "2026-12-13T14:00+00:00",
-"sport": "football",
-"snippet": "Οι επιλογές του Ιμανόλ Αλγουαθίλ για τον εκτός έδρας αγώνα με τον Ατρόμητο (17:00), για την 14η αγωνιστική.",
-"also": [],
-"id": "2c44c053e17f"
 }
 ]
 }
