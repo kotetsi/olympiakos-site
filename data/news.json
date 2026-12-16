@@ -1,7 +1,31 @@
 {
-"generated_at": "2026-12-16T13:10:10+00:00",
+"generated_at": "2026-12-16T13:25:22+00:00",
 "count": 400,
 "items": [
+{
+"title": "Ανακοίνωση θέσεων για άτομα με οπτική αναπηρία στον αγώνα με τον Παναιτωλικό",
+"url": "https://www.olympiacos.org/2026/12/16/anakoinosi-theseon-gia-atoma-me-optiki-anapiria-ston-agona-me-ton-panaitoliko-4/",
+"source": "olympiacos-org",
+"source_name": "Olympiacos.org",
+"official": true,
+"published": "2026-12-16T13:17+00:00",
+"sport": "football",
+"snippet": "Ενημέρωση για τις θέσεις ατόμων με οπτική αναπηρία στο ματς Ολυμπιακός – Παναιτωλικός στο «Γ. Καραϊσκάκης».",
+"also": [],
+"id": "1b1fbb9f5dc7"
+},
+{
+"title": "Διαπιστεύσεις ΜΜΕ για τον αγώνα με την ΑΕΚ",
+"url": "https://www.olympiacos.org/2026/12/16/diapisteyseis-mme-gia-ton-agona-me-tin-aek-11/",
+"source": "olympiacos-org",
+"source_name": "Olympiacos.org",
+"official": true,
+"published": "2026-12-16T13:17+00:00",
+"sport": "general",
+"snippet": "Ενημέρωση της ΠΑΕ Ολυμπιακός ενόψει της αναμέτρησης απέναντι στην ΑΕΚ.",
+"also": [],
+"id": "4acfed936000"
+},
 {
 "title": "Ολυμπιακός: Ο Γιώργος Μπαρτζώκας γνώρισε τον δημιουργό της… “Μπαρτζωκόντα”",
 "url": "https://www.eurohoops.net/el/euroleague-el-2/2050769/olimpiakos-o-giorgos-bartzokas-gnorise-ton-dimiourgo-tis-mpartzokonta/",
@@ -5029,30 +5053,6 @@
 }
 ],
 "id": "9ad3c69b58ab"
-},
-{
-"title": "ΠΑΟΚ και Άρης έχουν ακόμη δρόμο για το επίπεδο του Ολυμπιακού και του Παναθηναϊκού",
-"url": "https://sportime.gr/basket/paok-ke-aris-echoun-akomi-dromo-gia-to-epipedo-tou-olimpiakou-ke-tou-panathinaikou?utm_source=rss&utm_medium=feed&utm_campaign=feed_all",
-"source": "sportime",
-"source_name": "Sportime",
-"official": false,
-"published": "2026-12-13T13:43+00:00",
-"sport": "basket",
-"snippet": "ΠΑΟΚ και Άρης έχουν ακόμη δρόμο για να φτάσουν στο επίπεδο του Ολυμπιακού και του Παναθηναϊκού στη EuroLeague. Η πρόοδος απαιτεί χρόνο.",
-"also": [],
-"id": "8023b2943279"
-},
-{
-"title": "Τρινκιέρι: «Δεν καλύπτεις σε λίγους μήνες μια διαφορά 20-25 χρόνων – Είναι άνθρωποι και οι παίκτες μου»",
-"url": "https://www.sdna.gr/mpasket/1496276_trinkieri-den-kalypteis-se-ligoys-mines-mia-diafora-20-25-hronon-einai-anthropoi",
-"source": "sdna",
-"source_name": "SDNA",
-"official": false,
-"published": "2026-12-13T13:35+00:00",
-"sport": "basket",
-"snippet": "Ο Αντρέα Τρινκιέρι στάθηκε στην κυριαρχία του Ολυμπιακού στα ριμπάουντ, στην ένταση και τη σκληράδα των «ερυθρόλευκων», υπερασπίστηκε την προσπάθεια...",
-"also": [],
-"id": "a852ea31f40c"
 }
 ]
 }
