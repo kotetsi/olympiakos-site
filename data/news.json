@@ -1,7 +1,19 @@
 {
-"generated_at": "2026-12-16T09:07:43+00:00",
+"generated_at": "2026-12-16T09:22:50+00:00",
 "count": 400,
 "items": [
+{
+"title": "Ολυμπιακός: Το συμβόλαιο του ΜακΚίσικ εκθέτει την επιλογή Κόντσαρ",
+"url": "https://sportime.gr/olimpiakos/olimpiakos-to-simvoleo-tou-makkisik-ektheti-tin-epilogi-kontsar?utm_source=rss&utm_medium=feed&utm_campaign=feed_all",
+"source": "sportime",
+"source_name": "Sportime",
+"official": false,
+"published": "2026-12-16T09:06+00:00",
+"sport": "general",
+"snippet": "Ο Σακίλ ΜακΚίσικ επέστρεψε στον Ολυμπιακό με συμβόλαιο 1+1 ετών. Η σύγκριση με το διετές του Κόντσαρ φέρνει στην επιφάνεια ένα λάθος στον σχεδιασμό.",
+"also": [],
+"id": "fe42e0b29964"
+},
 {
 "title": "Γιαμπουσέλε: Έτσι έζησε το πρώτο του ντέρμπι με τον Ολυμπιακό",
 "url": "https://www.gazzetta.gr/basketball/euroleague/2595638/giampoysele-etsi-ezise-proto-toy-ntermpi-me-ton-olympiako",
@@ -11,7 +23,15 @@
 "published": "2026-12-16T09:00+00:00",
 "sport": "basket",
 "snippet": "Ο Γκέρσον Γιαμπουσέλε ανάρτησε βίντεο στο YouTube όπου εξηγεί πώς έζησε ο ίδιος το πρώτο του ντέρμπι μεταξύ του Παναθηναϊκού κόντρα στον Ολυμπιακό.",
-"also": [],
+"also": [
+{
+"source": "novasports",
+"source_name": "Novasports",
+"url": "https://www.novasports.gr/sport/mpasket/event/euroleague/article/15292118/panathinaikos-etsi-ezise-to-ntermpi-me-olympiako-o-giampousele-video/",
+"title": "Παναθηναϊκός: Έτσι έζησε το ντέρμπι με Ολυμπιακό ο Γιαμπουσέλε (video)",
+"published": "2026-12-16T09:20+00:00"
+}
+],
 "id": "d3f83e2e756e"
 },
 {
@@ -5049,18 +5069,6 @@
 "snippet": "",
 "also": [],
 "id": "2373a75906ba"
-},
-{
-"title": "Έβγαλε αντίδραση βάζοντας τέλος στο αήττητο σερί του ΠΑΟΚ ο Ολυμπιακός!",
-"url": "http://www.sport-fm.gr/article/5167304",
-"source": "sport-fm",
-"source_name": "Sport FM",
-"official": false,
-"published": "2026-12-13T13:00+00:00",
-"sport": "basket",
-"snippet": "Ο Ολυμπιακός επιβλήθηκε 76-61 του ΠΑΟΚ και βγήκε νικητής από το ντέρμπι της 10ης αγωνιστικής της Stoiximan GBL, αναγκάζοντας τον Δικέφαλο του Βορρά στην πρώτη…",
-"also": [],
-"id": "6d40342a80a7"
 }
 ]
 }
