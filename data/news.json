@@ -1,7 +1,19 @@
 {
-"generated_at": "2026-12-16T07:36:50+00:00",
+"generated_at": "2026-12-16T07:51:58+00:00",
 "count": 400,
 "items": [
+{
+"title": "Νέο “ερυθρόλευκο” εμπόδιο για τον Παναθηναϊκό με στόχο το σερί",
+"url": "https://www.ertsports.gr/mpasket/euroleague/neo-erythroleyko-empodio-gia-ton-panathinaiko-me-stoxo-to-seri/",
+"source": "ertsports",
+"source_name": "ERT Sports",
+"official": false,
+"published": "2026-12-16T07:47+00:00",
+"sport": "basket",
+"snippet": "Ο Παναθηναϊκός μετρά τέσσερις διαδοχικές νίκες στη Euroleague, με τελευταία αυτή επί του Ολυμπιακού, για την 16η αγωνιστική. Την Τετάρτη (16/12, ΕΡΑ ΣΠΟΡ)…",
+"also": [],
+"id": "c0409f2507a9"
+},
 {
 "title": "Ο Ολυμπιακός κόντρα στη Σαμπαντέλ για μια θέση στα προημιτελικά του Champions League",
 "url": "https://www.gazzetta.gr/polo/len-champions-league/2595579/o-olympiakos-kontra-sti-sampantel-gia-mia-thesi-sta-proimitelika",
@@ -37,6 +49,18 @@
 "snippet": "Ο Σακίλ ΜακΚίσικ έφτασε το πρωί στην Ελλάδα από την Τουρκία για να ξεκινήσει η δεύτερη θητεία του στον Ολυμπιακό! The post Shaq is back: Ο Ολυμπιακός…",
 "also": [],
 "id": "0fca55255400"
+},
+{
+"title": "Ολυμπιακός: Στην Αθήνα και ξανά με τα ερυθρόλευκα ο Μακκίσικ",
+"url": "https://sportday.gr/basket/368740_olympiakos-stin-athina-kai-ksana-me-ta-erythrolefka-o-makkisik.html",
+"source": "sportday",
+"source_name": "Sportday",
+"official": false,
+"published": "2026-12-16T07:27+00:00",
+"sport": "basket",
+"snippet": "Ο Σακίλ ΜακΚίσικ αφίχθηκε νωρίς το πρωί στο αεροδρόμιο για να ξεκινήσει τη δεύτερη θητεία του στον Ολυμπιακό, φορώντας ξανά τα αγαπημένα του ερυθρόλευκα",
+"also": [],
+"id": "04eea4be0db7"
 },
 {
 "title": "Ολυμπιακός - Μέλε: Τι εκτιμούν στη Γερμανία για το μέλλον του",
@@ -5037,30 +5061,6 @@
 "snippet": "Ο Ολυμπιακός θα ασχοληθεί ξανά με την περίπτωση του Γιόακιμ Μέλε, καθώς η Βόλφσμπουργκ εμφανίζεται πλέον πιο διαλλακτική στο ενδεχόμενο πώλησής του.",
 "also": [],
 "id": "5fe8a1f4b340"
-},
-{
-"title": "LIVE το σπουδαίο ματς του ΠΑΟΚ με τον Ολυμπιακό στη Sunel Arena",
-"url": "https://www.metrosport.gr/live-to-spoydaio-mats-toy-paok-me-ton-olympiako-sti-sunel-arena-1336878",
-"source": "metrosport",
-"source_name": "Metrosport",
-"official": false,
-"published": "2026-12-13T10:45+00:00",
-"sport": "general",
-"snippet": "",
-"also": [],
-"id": "94bca4f12e5c"
-},
-{
-"title": "Live: Ολυμπιακός - ΠΑΟΚ (Stoiximan GBL 2026-27)",
-"url": "https://www.sdna.gr/mpasket/1496212_live-olympiakos-paok-stoiximan-gbl-2026-27",
-"source": "sdna",
-"source_name": "SDNA",
-"official": false,
-"published": "2026-12-13T10:30+00:00",
-"sport": "basket",
-"snippet": "",
-"also": [],
-"id": "ad97114de94a"
 }
 ]
 }
