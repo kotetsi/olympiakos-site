@@ -1,7 +1,39 @@
 {
-"generated_at": "2026-12-16T07:51:58+00:00",
+"generated_at": "2026-12-16T08:07:04+00:00",
 "count": 400,
 "items": [
+{
+"title": "ΜακΚίσικ: «Ήξερα ότι ήταν θέμα χρόνου να επιστρέψω στον Ολυμπιακό»",
+"url": "https://www.sdna.gr/mpasket/1497217_makkisik-ixera-oti-itan-thema-hronoy-na-epistrepso-ston-olympiako",
+"source": "sdna",
+"source_name": "SDNA",
+"official": false,
+"published": "2026-12-16T08:00+00:00",
+"sport": "basket",
+"snippet": "Ο Σακίελ ΜακΚίσικ προχώρησε σε δηλώσεις, μετά την άφιξή του στην Ελλάδα για τον Ολυμπιακό",
+"also": [
+{
+"source": "eurohoops",
+"source_name": "Eurohoops",
+"url": "https://www.eurohoops.net/el/euroleague-el-2/2050667/makkisik-itan-thema-chronou-na-epistrepso-ston-olimpiako/",
+"title": "ΜακΚίσικ: “Ήταν θέμα χρόνου να επιστρέψω στον Ολυμπιακό. Είμαστε σαν αδελφότητα”",
+"published": "2026-12-16T08:02+00:00"
+}
+],
+"id": "8a38c62f8d91"
+},
+{
+"title": "Ο εμβληματικός αρχηγός του Ολυμπιακού, Γιώργος Σιγάλας στο πλευρό του Μάνου Παπαδόπουλου!",
+"url": "https://www.sdna.gr/mpasket/1497211_o-emblimatikos-arhigos-toy-olympiakoy-giorgos-sigalas-sto-pleyro-toy-manoy",
+"source": "sdna",
+"source_name": "SDNA",
+"official": false,
+"published": "2026-12-16T07:51+00:00",
+"sport": "basket",
+"snippet": "Κίνηση με μεγάλη σημειολογία από τον συνδυασμό Μάνου Παπαδόπουλου που είχε στο πλευρό του στη συγκέντρωση της Θεσσαλονίκης τον επί σειρά ετών αρχηγό...",
+"also": [],
+"id": "841201fcc175"
+},
 {
 "title": "Νέο “ερυθρόλευκο” εμπόδιο για τον Παναθηναϊκό με στόχο το σερί",
 "url": "https://www.ertsports.gr/mpasket/euroleague/neo-erythroleyko-empodio-gia-ton-panathinaiko-me-stoxo-to-seri/",
@@ -5029,38 +5061,6 @@
 "snippet": "Ο Τόνι Πάρκερ μίλησε στο EurohooPOD και ξεχώρισε τον Ολυμπιακό και τον Παναθηναϊκό μεταξύ άλλων στη μάχη για την κατάκτηση της Ευρωλίγκας. The post Τόνι Πάρκερ…",
 "also": [],
 "id": "ce2682b0642e"
-},
-{
-"title": "Live: Ολυμπιακός – ΠΑΟΚ (audio)",
-"url": "https://www.ertsports.gr/mpasket/gbl/live-olympiakos-paok-audio/",
-"source": "ertsports",
-"source_name": "ERT Sports",
-"official": false,
-"published": "2026-12-13T10:50+00:00",
-"sport": "basket",
-"snippet": "Ο Ολυμπιακός φιλοξενεί τον ΠΑΟΚ στην \"SUNEL Arena\" με στόχο την νίκη που θα τον κρατήσει ζωντανό στο κυνήγι της πρώτης θέσης, ενώ ο \"Δικέφαλος του Βορρά\" θέλει…",
-"also": [
-{
-"source": "sdna",
-"source_name": "SDNA",
-"url": "https://www.sdna.gr/bolei/1496300_live-paok-olympiakos",
-"title": "Live: ΠΑΟΚ - Ολυμπιακός",
-"published": "2026-12-13T14:45+00:00"
-}
-],
-"id": "57e8e4ca9029"
-},
-{
-"title": "Ολυμπιακός μεταγραφές: Ο Μέλε παραμένει στο τραπέζι, πιο διαλλακτική πια η Βόλφσμπουργκ…",
-"url": "https://sportime.gr/podosfairo/olimpiakos-metagrafes-o-mele-parameni-sto-trapezi-pio-diallaktiki-pia-i-volfsmpourgk?utm_source=rss&utm_medium=feed&utm_campaign=feed_all",
-"source": "sportime",
-"source_name": "Sportime",
-"official": false,
-"published": "2026-12-13T10:45+00:00",
-"sport": "football",
-"snippet": "Ο Ολυμπιακός θα ασχοληθεί ξανά με την περίπτωση του Γιόακιμ Μέλε, καθώς η Βόλφσμπουργκ εμφανίζεται πλέον πιο διαλλακτική στο ενδεχόμενο πώλησής του.",
-"also": [],
-"id": "5fe8a1f4b340"
 }
 ]
 }
