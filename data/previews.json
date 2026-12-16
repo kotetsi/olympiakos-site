@@ -450,7 +450,7 @@
   "sport": "volley",
   "b_team": false,
   "comp": "",
-  "round": "Α' Τελικός"
+  "round": "Πρώτος τελικός"
  },
  "2026-12-20-olympiakos-panaitolikos": {
   "title": "Ολυμπιακός - Παναιτωλικός",
@@ -508,7 +508,7 @@
   "sport": "football",
   "b_team": true,
   "comp": "",
-  "round": "16η Αγωνιστική"
+  "round": "16η αγωνιστική"
  },
  "2026-12-19-olympiakos-kifisia": {
   "title": "Ολυμπιακός - Κηφισιά",
@@ -553,7 +553,7 @@
   "sport": "volley",
   "b_team": false,
   "comp": "",
-  "round": "Β' Τελικός"
+  "round": "Β' Τελικός και απονομή"
  },
  "2026-12-22-mpagern-monachoy-olympiakos": {
   "title": "Μπάγερν Μονάχου - Ολυμπιακός",

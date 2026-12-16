@@ -1,7 +1,43 @@
 {
-"generated_at": "2026-12-16T14:41:01+00:00",
+"generated_at": "2026-12-16T14:56:08+00:00",
 "count": 400,
 "items": [
+{
+"title": "Το… δικαστικό ανακοινωθέν του Ολυμπιακού: «Η ΚΑΕ Παναθηναϊκός έχει κάνει δύο ακόμα καταγγελίες εναντίον του Γιώργου Μπαρτζώκα»",
+"url": "https://sportday.gr/basket/368773_to-dikastiko-anakoinothen-tou-olympiakou-i-kae-panathinaikos-echei-kanei-dyo-akoma-katangelies-enantion-tou-giorgou-mpartzoka.html",
+"source": "sportday",
+"source_name": "Sportday",
+"official": false,
+"published": "2026-12-16T14:54+00:00",
+"sport": "basket",
+"snippet": "Τι αναφέρει η «ερυθρόλευκη» ΚΑΕ",
+"also": [],
+"id": "c864ac3b7b97"
+},
+{
+"title": "Ολυμπιακός: Δύο νέες καταγγελίες του Παναθηναϊκού για τον Μπαρτζώκα",
+"url": "https://www.eurohoops.net/el/heba-el/2050809/olimpiakos-dio-nees-katangelies-tou-panathinaikou-gia-ton-bartzoka/",
+"source": "eurohoops",
+"source_name": "Eurohoops",
+"official": false,
+"published": "2026-12-16T14:42+00:00",
+"sport": "basket",
+"snippet": "Νέες καταγγελίες της ΚΑΕ Παναθηναϊκός εις βάρος του Γιώργου Μπαρτζώκα. The post Ολυμπιακός: Δύο νέες καταγγελίες του Παναθηναϊκού για τον Μπαρτζώκα appeared…",
+"also": [],
+"id": "02b6f389e361"
+},
+{
+"title": "ΚΑΕ Ολυμπιακός: «Δύο ακόμα καταγγελίες του Παναθηναϊκού κατά του Μπαρτζώκα και της ομάδας μας - Τα λόγια πλέον έχουν στερέψει»",
+"url": "https://www.gazzetta.gr/basketball/basket-league/2595715/kae-olympiakos-dyo-akoma-kataggelies-toy-panathinaikoy-kata-toy",
+"source": "gazzetta",
+"source_name": "Gazzetta",
+"official": false,
+"published": "2026-12-16T14:41+00:00",
+"sport": "basket",
+"snippet": "Η ΚΑΕ Ολυμπιακός εξέδωσε ανακοίνωση, σχετικά με δύο νέες καταγγελίες που έκανε ο Παναθηναϊκός.",
+"also": [],
+"id": "3b9da51d64f1"
+},
 {
 "title": "Ολυμπιακός: «Δυο ακόμα καταγγελίες της ΚΑΕ Παναθηναϊκός - Τα λόγια έχουν στερέψει»»",
 "url": "https://www.sdna.gr/mpasket/1497332_olympiakos-dyo-akoma-kataggelies-tis-kae-panathinaikos-ta-logia-ehoyn-sterepsei",
@@ -11,7 +47,15 @@
 "published": "2026-12-16T14:39+00:00",
 "sport": "basket",
 "snippet": "Η ΚΑΕ Ολυμπιακός με ανακοίνωση της γνωστοποίησε πως η ΚΑΕ Παναθηναϊκός προχώρησε σε δυο νέες καταγγελίες εις βάρος του Γιώργου Μπαρτζώκα και των...",
-"also": [],
+"also": [
+{
+"source": "sport-fm",
+"source_name": "Sport FM",
+"url": "http://www.sport-fm.gr/article/5168016",
+"title": "ΚΑΕ Ολυμπιακός: «Δύο ακόμα καταγγελίες του Παναθηναϊκού κατά του Μπαρτζώκα και της ομάδας μας - Τα λόγια έχουν στερέψει»",
+"published": "2026-12-16T14:48+00:00"
+}
+],
 "id": "538fdc52c759"
 },
 {
@@ -5009,42 +5053,6 @@
 "snippet": "Ο Βάσκος τεχνικός Ιμανόλ Αλγκουαθίλ, πήρε τις αποφάσεις του για τον καταρτισμό της βασικής 11άδας της ομάδας του Ολυμπιακού με τον Ατρόμητο.",
 "also": [],
 "id": "ee5b2e23f825"
-},
-{
-"title": "Ξέσπασε ο Μπαρτζώκας για Βεζένκοφ: «Ακούω ότι ο Ολυμπιακός τον έχει “κάψει” – Εγώ κρίνω»",
-"url": "https://sportday.gr/basket/368459_ksespase-o-mpartzokas-gia-vezenkof-akouo-oti-o-olympiakos-ton-echei-kapsei-ego-krino.html",
-"source": "sportday",
-"source_name": "Sportday",
-"official": false,
-"published": "2026-12-13T13:58+00:00",
-"sport": "basket",
-"snippet": "Ο λόγος που ο προπονητής του Ολυμπιακού αναφέρθηκε ειδικά στην περίπτωση του Βούλγαρου και τι τον έχει ενοχλήσει.",
-"also": [],
-"id": "618ee2a4393f"
-},
-{
-"title": "Τρινκιέρι: «Ο Ολυμπιακός σε βγάζει από τη ζώνη άνεσής σου»",
-"url": "https://www.gazzetta.gr/basketball/basket-league/2594821/trinkieri-o-olympiakos-se-bgazei-apo-ti-zoni-anesis-soy",
-"source": "gazzetta",
-"source_name": "Gazzetta",
-"official": false,
-"published": "2026-12-13T13:51+00:00",
-"sport": "basket",
-"snippet": "Οι δηλώσεις του Αντρέα Τρινκιέρι στη flash interview μετά το πέρας του ντέρμπι του Ολυμπιακού με τον ΠΑΟΚ.",
-"also": [],
-"id": "4f8315c4676d"
-},
-{
-"title": "Ολυμπιακός: Τι μας έχει διδάξει η Ιστορία για τα περί κούρασης από την Ευρώπη",
-"url": "https://www.gazzetta.gr/football/europa-league/2594769/olympiakos-ti-mas-ehei-didaxei-i-istoria-gia-ta-peri-koyrasis-apo",
-"source": "gazzetta",
-"source_name": "Gazzetta",
-"official": false,
-"published": "2026-12-13T13:50+00:00",
-"sport": "football",
-"snippet": "Ο Αλέξης Βιρβίλης εξηγεί στο blog του στο gazzetta.gr γιατί ο Ιμανόλ Αλγκουαθίλ έχει απόλυτο δίκιο όταν υποστηρίζει ότι δεν θέλει να ακούει για επιβάρυνση από…",
-"also": [],
-"id": "62736b50618e"
 }
 ]
 }
