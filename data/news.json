@@ -1,7 +1,19 @@
 {
-"generated_at": "2026-12-16T11:08:54+00:00",
+"generated_at": "2026-12-16T11:24:02+00:00",
 "count": 400,
 "items": [
+{
+"title": "Ολυμπιακος: Αφού το έχει με τα νούμερα, πρέπει να τα βρει!",
+"url": "https://www.gazzetta.gr/football/superleague/2595659/olympiakos-afoy-ehei-me-ta-noymera-prepei-na-ta-brei",
+"source": "gazzetta",
+"source_name": "Gazzetta",
+"official": false,
+"published": "2026-12-16T11:15+00:00",
+"sport": "football",
+"snippet": "Ο Κ. Νικολακόπουλος γράφει στο blog του στο gazzetta για την ανάγκη να πάρει ο Ολυμπιακός αυτά που πρέπει από έναν παίκτη του που μπορεί πραγματικά να του…",
+"also": [],
+"id": "8943f1c5a690"
+},
 {
 "title": "Τζον Σίλας: Ως το καλοκαίρι στον Ηρακλή και μετά... Ολυμπιακός",
 "url": "https://www.metrosport.gr/syllas-anoichto-to-thema-tis-metagrafis-toy-ston-olympiako-1337245",
@@ -5057,18 +5069,6 @@
 "snippet": "Ο Τάιλερ Ντόρσεϊ παρακολούθησε με μαύρη φόρμα το Ολυμπιακός – ΠΑΟΚ, την ώρα που αναμένονται εξελίξεις σχετικά με την πιθανή μετακίνησή του στον Δικέφαλο.",
 "also": [],
 "id": "a62d21620433"
-},
-{
-"title": "Μπαρτζώκας για το -2 του Ολυμπιακού: «Το πρωτάθλημα στην κανονική διάρκεια δεν θα το παίξουμε επί ίσοις οροις»",
-"url": "https://www.sdna.gr/mpasket/1496270_mpartzokas-gia-2-toy-olympiakoy-protathlima-stin-kanoniki-diarkeia-den-tha-paixoyme",
-"source": "sdna",
-"source_name": "SDNA",
-"official": false,
-"published": "2026-12-13T13:18+00:00",
-"sport": "basket",
-"snippet": "Ο Γιώργος Μπαρτζώκας σε δηλώσεις του μετά την νίκη του Ολυμπιακού επί του ΠΑΟΚ στάθηκε στο -2 των «ερυθρολεύκων» σημειώνοντας ότι στην κανονική...",
-"also": [],
-"id": "55048d600ca0"
 }
 ]
 }
