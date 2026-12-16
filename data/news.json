@@ -1,7 +1,79 @@
 {
-"generated_at": "2026-12-16T17:58:14+00:00",
+"generated_at": "2026-12-16T18:13:23+00:00",
 "count": 400,
 "items": [
+{
+"title": "Παναθηναϊκός - Ολυμπιακός 3-1",
+"url": "https://www.sdna.gr/bolei/1497381_panathinaikos-olympiakos-3-1",
+"source": "sdna",
+"source_name": "SDNA",
+"official": false,
+"published": "2026-12-16T18:11+00:00",
+"sport": "volley",
+"snippet": "Ο Παναθηναϊκός με εξαιρετικό βόλεϊ νίκησε με 3-1 σετ τον Ολυμπιακό, στον πρώτο τελικό του Novibet League Cup «Νίκος Σαμαράς».",
+"also": [],
+"id": "0a301d73b279"
+},
+{
+"title": "Παναθηναϊκός – Ολυμπιακός 3-1: «Πράσινη» κυριαρχία και πρώτο βήμα για το Novibet League Cup",
+"url": "https://www.gazzetta.gr/volleyball/league-cup/2595776/panathinaikos-olympiakos-3-1-prasini-kyriarhia-kai-proto-bima-gia",
+"source": "gazzetta",
+"source_name": "Gazzetta",
+"official": false,
+"published": "2026-12-16T18:10+00:00",
+"sport": "volley",
+"snippet": "Σε μια ακόμα σπουδαία ματσάρα ανάμεσα στις δύο ομάδες, ο Παναθηναϊκός νίκησε τον Ολυμπιακό με 3-1 και έκανε το πρώτο βήμα για κατάκτηση του Novibet League Cup…",
+"also": [],
+"id": "f431e0a04cc3"
+},
+{
+"title": "Παναθηναϊκός – Ολυμπιακός 3-1 σετ: Πράσινη κυριαρχία και ραντεβού τίτλου στου Ρέντη",
+"url": "https://www.novasports.gr/sport/bolei/event/greece-volei-league-cup/article/15292837/panathinaikos-olympiakos-3-1-set-prasini-kyriarxia-kai-rantevou-titlou-stou-renti/",
+"source": "novasports",
+"source_name": "Novasports",
+"official": false,
+"published": "2026-12-16T18:10+00:00",
+"sport": "football",
+"snippet": "Ο Παναθηναϊκός έκανε το πρώτο βήμα για την κατάκτηση του League Cup «Νίκος Σαμαράς», επικρατώντας με 3-1 σετ του Ολυμπιακού στο κατάμεστο Μετς. Οι «πράσινοι»…",
+"also": [],
+"id": "8defd2c48e9e"
+},
+{
+"title": "Παναθηναϊκός – Ολυμπιακός 3-1: Έκαναν το πρώτο βήμα για το Λιγκ Καπ οι “πράσινοι”",
+"url": "https://www.ertsports.gr/bolei/panathinaikos-olympiakos-3-1-ekanan-to-proto-vima-gia-to-ligk-kap-oi-prasinoi/",
+"source": "ertsports",
+"source_name": "ERT Sports",
+"official": false,
+"published": "2026-12-16T18:10+00:00",
+"sport": "general",
+"snippet": "Ο Παναθηναϊκός επικράτησε με 3-1 σετ του Ολυμπιακού στον πρώτο τελικό για το Λιγκ Καπ Νίκος Σαμαράς και πήρε έτσι το προβάδισμα για την κατάκτηση του τροπαίου…",
+"also": [],
+"id": "8231c996eab6"
+},
+{
+"title": "Αγωνία στον Ολυμπιακό με Ατανάσοφ",
+"url": "https://www.novasports.gr/sport/bolei/event/greece-volei-league-cup/article/15292838/agonia-ston-olympiako-me-atanasof/",
+"source": "novasports",
+"source_name": "Novasports",
+"official": false,
+"published": "2026-12-16T18:06+00:00",
+"sport": "general",
+"snippet": "Συναγερμός σήμανε στον Ολυμπιακό, κατά τη διάρκεια του τρίτου σετ του πρώτου τελικού για το Novibet League Cup «Νίκος Σαμαράς». Ο ακραίος των Πειραιωτών Μάρτιν…",
+"also": [],
+"id": "bf22b5f597ce"
+},
+{
+"title": "Ολυμπιακός: Κατάμεστη η SUNEL Arena με Παρτίζαν, στην τελική ευθεία για το sold out!",
+"url": "http://www.sport-fm.gr/article/5168043",
+"source": "sport-fm",
+"source_name": "Sport FM",
+"official": false,
+"published": "2026-12-16T17:58+00:00",
+"sport": "general",
+"snippet": "Μόλις 1.000 εισιτήρια απομένουν για την αναμέτρηση του Ολυμπιακού με την Παρτίζαν, με τους «ερυθρόλευκους» να βρίσκονται μια ανάσα από ακόμη ένα sold out στη…",
+"also": [],
+"id": "de11a8c821b5"
+},
 {
 "title": "Ολυμπιακός: Κοντά σε sold out κόντρα στην Παρτίζαν - Πόσα εισιτήρια έχουν απομείνει",
 "url": "https://www.gazzetta.gr/basketball/euroleague/2595772/olympiakos-konta-se-sold-out-kontra-stin-partizan-posa-eisitiria",
@@ -4983,78 +5055,6 @@
 "snippet": "Το αμφισβητούμενο πέναλτι του Ματσούκα στη φάση του Κάρμο με τον Τσιγγάρα προκαλεί σοβαρά ερωτήματα για τη διαιτησία, τον Λανουά, την ΚΕΔ και την ΕΠΟ.",
 "also": [],
 "id": "bc48647c8aed"
-},
-{
-"title": "Ολυμπιακός: Ζαλάδες και αναγκαστική αλλαγή για τον Κάρμο",
-"url": "http://www.sport-fm.gr/article/5167371",
-"source": "sport-fm",
-"source_name": "Sport FM",
-"official": false,
-"published": "2026-12-13T16:26+00:00",
-"sport": "general",
-"snippet": "Λίγο μετά τη συμπλήρωση μιας ώρας αγώνα στο Περιστέρι, ο Νταβίντ Κάρμο έγινε αναγκαστική αλλαγή καθώς ζαλιζόταν.",
-"also": [],
-"id": "a6d0b6d522ec"
-},
-{
-"title": "Ατρόμητος - Ολυμπιακός: Ο Περέα το 1-0, ο Φορτούνης ισοφάρισε",
-"url": "https://www.gazzetta.gr/football/superleague/2594862/atromitos-olympiakos-o-perea-1-0-o-fortoynis-isofarise",
-"source": "gazzetta",
-"source_name": "Gazzetta",
-"official": false,
-"published": "2026-12-13T16:11+00:00",
-"sport": "football",
-"snippet": "Τα γκολ του Περέα και του Φορτούνη στην αναμέτρηση Ατρόμητος - Ολυμπιακός.",
-"also": [],
-"id": "e64bee35b983"
-},
-{
-"title": "Παγιαρές: «Τρεις σημαντικοί βαθμοί»",
-"url": "https://www.olympiacos.org/2026/12/13/pagiares-treis-simantikoi-vathmoi/",
-"source": "olympiacos-org",
-"source_name": "Olympiacos.org",
-"official": true,
-"published": "2026-12-13T16:04+00:00",
-"sport": "general",
-"snippet": "Η δήλωση του προπονητή του Ολυμπιακού Κ23, μετά τη νίκη επί του Πύργου.",
-"also": [],
-"id": "58c088a80ffb"
-},
-{
-"title": "Ολυμπιακός: Βρίσκει το φάρμακο για τα προβλήματά του",
-"url": "https://www.gazzetta.gr/basketball/basket-league/2594853/olympiakos-briskei-farmako-gia-ta-problimata-toy",
-"source": "gazzetta",
-"source_name": "Gazzetta",
-"official": false,
-"published": "2026-12-13T16:00+00:00",
-"sport": "basket",
-"snippet": "Ο Παναγιώτης Ραμαντάνης γράφει για τη νίκη του Ολυμπιακού στο ντέρμπι με τον ΠΑΟΚ και τις λύσεις του Γιώργου Μπαρτζώκα, σε ένα παιχνίδι που έπρεπε να…",
-"also": [],
-"id": "9bfc38626563"
-},
-{
-"title": "Εντυπωσιακός ο Ολυμπιακός Κ23, 5-2 τον Πύργο",
-"url": "https://www.olympiacos.org/2026/12/13/entyposiakos-o-olympiakos-k23-5-2-ton-pyrgo/",
-"source": "olympiacos-org",
-"source_name": "Olympiacos.org",
-"official": true,
-"published": "2026-12-13T15:52+00:00",
-"sport": "football",
-"snippet": "Σημαντική νίκη για τους «ερυθρόλευκους» στο Ρέντη, για τη 15η αγωνιστική της Super League 2.",
-"also": [],
-"id": "42a44f360afe"
-},
-{
-"title": "Ολυμπιακός Β - ΠΑΣ Πύργος 5-2",
-"url": "https://www.sdna.gr/podosfairo/1496312_olympiakos-b-pas-pyrgos-5-2",
-"source": "sdna",
-"source_name": "SDNA",
-"official": false,
-"published": "2026-12-13T15:39+00:00",
-"sport": "football",
-"snippet": "Τη δεύτερη διαδοχική του νίκη στη Superbet League 2 σημείωσε ο Ολυμπιακός Β, επικρατώντας με 5-2 του ΠΑΣ Πύργου, με τον Χρήστο Λιάτσο να βρίσκει...",
-"also": [],
-"id": "1899507563f9"
 }
 ]
 }
