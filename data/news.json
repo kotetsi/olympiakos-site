@@ -1,7 +1,31 @@
 {
-"generated_at": "2026-12-16T10:53:45+00:00",
+"generated_at": "2026-12-16T11:08:54+00:00",
 "count": 400,
 "items": [
+{
+"title": "Τζον Σίλας: Ως το καλοκαίρι στον Ηρακλή και μετά... Ολυμπιακός",
+"url": "https://www.metrosport.gr/syllas-anoichto-to-thema-tis-metagrafis-toy-ston-olympiako-1337245",
+"source": "metrosport",
+"source_name": "Metrosport",
+"official": false,
+"published": "2026-12-16T11:05+00:00",
+"sport": "general",
+"snippet": "Ως το καλοκαίρι μένει στον Ηρακλή και μετά... Ολυμπιακός για τον Τζον Κόουλ Σίλας. Οι συζητήσεις ανάμεσα στις δύο πλευρές έχουν προχωρήσει αρκετά, ...",
+"also": [],
+"id": "57c1a816e535"
+},
+{
+"title": "Παναθηναϊκός: Το ντοκιμαντέρ του Γιαμπουσέλε για το ντέρμπι με τον Ολυμπιακό (video)",
+"url": "https://www.eurohoops.net/el/euroleague-el-2/2050742/panathinaikos-to-ntokimanter-tou-giampousele-gia-to-ntermpi-me-ton-olimpiako-video/",
+"source": "eurohoops",
+"source_name": "Eurohoops",
+"official": false,
+"published": "2026-12-16T11:02+00:00",
+"sport": "basket",
+"snippet": "Ο Γκερσόν Γιαμπουσέλε παρουσίασε το πρώτο του ντοκιμαντέρ στο youtube με τίτλο \"The bear files\", το οποίο ασχολήθηκε με το μεγάλο ντέρμπι κατά του Ολυμπιακού…",
+"also": [],
+"id": "7f1a74351fea"
+},
 {
 "title": "ΑΕΚ: Η ευκαιρία του Νίκολιτς να βάλει πίεση στον Ολυμπιακό",
 "url": "https://sportime.gr/aek/aek-i-efkeria-tou-nikolits-na-vali-piesi-ston-olimpiako?utm_source=rss&utm_medium=feed&utm_campaign=feed_all",
@@ -5045,30 +5069,6 @@
 "snippet": "Ο Γιώργος Μπαρτζώκας σε δηλώσεις του μετά την νίκη του Ολυμπιακού επί του ΠΑΟΚ στάθηκε στο -2 των «ερυθρολεύκων» σημειώνοντας ότι στην κανονική...",
 "also": [],
 "id": "55048d600ca0"
-},
-{
-"title": "Ολυμπιακός – ΠΑΟΚ 76-61: Νίκησε ΠΑΟΚ και απουσίες (highlights)",
-"url": "https://www.novasports.gr/sport/mpasket/event/basket-league/article/15286733/olympiakos-paok-76-61-nikise-paok-kai-apousies-highlights/",
-"source": "novasports",
-"source_name": "Novasports",
-"official": false,
-"published": "2026-12-13T13:14+00:00",
-"sport": "basket",
-"snippet": "Στη Sunel Arena, για τη 10η αγωνιστική της Stoiximan GBL. Ο Ολυμπιακός επικράτησε του μέχρι χθες αήττητου ΠΑΟΚ με 76-61, βάζοντας τέλος στην καλύτερη εκκίνηση…",
-"also": [],
-"id": "2b89e0a3d306"
-},
-{
-"title": "Δείτε τα highlights από τη νίκη των «ερυθρόλευκων» επί του ΠΑΟΚ",
-"url": "http://www.sport-fm.gr/article/5167324",
-"source": "sport-fm",
-"source_name": "Sport FM",
-"official": false,
-"published": "2026-12-13T13:14+00:00",
-"sport": "basket",
-"snippet": "Ο Ολυμπιακός επικράτησε με 76-61 του ΠΑΟΚ στο ντέρμπι της 10ης αγωνιστικής της Stoiximan GBL, βγάζοντας αντίδραση και βάζοντας τέλος στο αήττητο σερί του…",
-"also": [],
-"id": "15b78d884961"
 }
 ]
 }
