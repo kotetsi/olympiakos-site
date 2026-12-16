@@ -1,7 +1,19 @@
 {
-"generated_at": "2026-12-16T21:00:29+00:00",
+"generated_at": "2026-12-16T21:15:38+00:00",
 "count": 400,
 "items": [
+{
+"title": "Ολυμπιακός: Στο τραπέζι ο Βραζιλιάνος Αλεράντρο",
+"url": "https://sportime.gr/podosfairo/olimpiakos-sto-trapezi-o-vrazilianos-alerantro?utm_source=rss&utm_medium=feed&utm_campaign=feed_all",
+"source": "sportime",
+"source_name": "Sportime",
+"official": false,
+"published": "2026-12-16T21:07+00:00",
+"sport": "football",
+"snippet": "Ο Ολυμπιακός εξετάζει τον 26χρονο Βραζιλιάνο Αλεράντρο, που ανήκει στην ΤΣΣΚΑ Μόσχας και έχει χρηματιστηριακή αξία 2,5 εκατομμυρίων ευρώ.",
+"also": [],
+"id": "beb14e4b16fc"
+},
 {
 "title": "Παναθηναϊκός – Ολυμπιακός: Την Πέμπτη θα κάνει μαγνητική ο Ατανάσοφ",
 "url": "https://www.gazzetta.gr/volleyball/league-cup/2595813/panathinaikos-olympiakos-tin-pempti-tha-kanei-magnitiki-o-atanasof",
@@ -5028,18 +5040,6 @@
 "snippet": "Ο 33χρονος Αμερικανός γκαρντ, όπως αναφέρει το εν λόγω δημοσίευμα, αναμένεται να αποχωρήσει άμεσα από τον Ερυθρό Αστέρα εξαιτίας των οικονομικών προβλημάτων…",
 "also": [],
 "id": "5ed1ad5771b9"
-},
-{
-"title": "Κυρίαρχος ο ΠΑΟΚ στο ντέρμπι με τον Ολυμπιακό",
-"url": "https://www.ertsports.gr/bolei/volley-league-gynaikon/kyriarxos-o-paok-sto-ntermpi-me-ton-olympiako/",
-"source": "ertsports",
-"source_name": "ERT Sports",
-"official": false,
-"published": "2026-12-13T17:21+00:00",
-"sport": "volley",
-"snippet": "Ο ΠΑΟΚ ήταν ο νικητής στο μεγάλο ντέρμπι με το οποίο έπεσε η αυλαία της 10ης αγωνιστικής καθώς επικράτησε με 3-1 του Ολυμπιακού στο κλειστό της Μίκρας. The…",
-"also": [],
-"id": "0681ee9e3884"
 }
 ]
 }
