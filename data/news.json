@@ -1,7 +1,19 @@
 {
-"generated_at": "2026-12-16T06:36:15+00:00",
+"generated_at": "2026-12-16T06:51:22+00:00",
 "count": 400,
 "items": [
+{
+"title": "Ολυμπιακός: Το Παρίσι φώναξε για μεταγραφή στον άσο",
+"url": "https://sportime.gr/olimpiakos/olimpiakos-to-parisi-fonaxe-gia-metagrafi-ston-aso?utm_source=rss&utm_medium=feed&utm_campaign=feed_all",
+"source": "sportime",
+"source_name": "Sportime",
+"official": false,
+"published": "2026-12-16T06:44+00:00",
+"sport": "football",
+"snippet": "Ο Ολυμπιακός νίκησε την Παρί, όμως η δημιουργία και τα λάθη των περιφερειακών του ανέδειξαν την ανάγκη για μεταγραφική ενίσχυση στον άσο.",
+"also": [],
+"id": "cc01e0ee4ed7"
+},
 {
 "title": "Παρί - Ολυμπιακός: Ο οίστρος του Φουρνιέ, η άμυνα στον Ιφί και ο Μιλουτίνοφ",
 "url": "https://www.gazzetta.gr/euroleague/2595598/pari-olympiakos-o-oistros-toy-foyrnie-i-amyna-ston-ifi-kai-o-miloytinof",
@@ -5063,18 +5075,6 @@
 "snippet": "Με τους Τζάστιν Άντερσον & Μάρκους Φόστερ, αλλά χωρίς τον Νίκο Χουγκάζ μεταξύ άλλων, o ΠΑΟΚ (9-0) στο παιχνίδι με τον Ολυμπιακό (8-1 & -2β.) στη SUNEL Arena…",
 "also": [],
 "id": "c21ee78936b2"
-},
-{
-"title": "Με Φόστερ ο ΠΑΟΚ απέναντι στον Ολυμπιακό",
-"url": "https://www.sdna.gr/mpasket/1496207_me-foster-o-paok-apenanti-ston-olympiako",
-"source": "sdna",
-"source_name": "SDNA",
-"official": false,
-"published": "2026-12-13T08:56+00:00",
-"sport": "basket",
-"snippet": "Με τον Μάρκους Φόστερ στη διάθεσή του θα παραταχθεί ο ΠΑΟΚ απέναντι στον Ολυμπιακό, με τον Αντρέα Τρινκιέρι να καταλήγει στην εξάδα των ξένων για τη...",
-"also": [],
-"id": "bc471d77c20b"
 }
 ]
 }
