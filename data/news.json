@@ -1,7 +1,19 @@
 {
-"generated_at": "2026-12-15T23:47:23+00:00",
+"generated_at": "2026-12-16T00:02:29+00:00",
 "count": 400,
 "items": [
+{
+"title": "Το πάρτι του Φουρνιέ στην πατρίδα του και τα υπόλοιπα highlights από τη νίκη του Ολυμπιακού στο Παρίσι",
+"url": "http://www.sport-fm.gr/article/5167891",
+"source": "sport-fm",
+"source_name": "Sport FM",
+"official": false,
+"published": "2026-12-15T23:55+00:00",
+"sport": "general",
+"snippet": "Δείτε τις καλύτερες στιγμές από τη μεγάλη νίκη του Ολυμπιακού επί της Παρί.",
+"also": [],
+"id": "d40f1eb4c9b5"
+},
 {
 "title": "Podcast Κοτζιά: Αυτό, που ετοιμάζει ο Ολυμπιακός και ο Σύλλας!",
 "url": "https://www.sdna.gr/mpasket/1497125_podcast-kotzia-ayto-poy-etoimazei-o-olympiakos-kai-o-syllas",
@@ -5063,18 +5075,6 @@
 "snippet": "Δείτε την ώρα και το κανάλι μετάδοσης των σημαντικότερων αναμετρήσεων της ημέρας.",
 "also": [],
 "id": "1e24b4d25cae"
-},
-{
-"title": "Η αποστολή του Ατρόμητου απέναντι στον Ολυμπιακό",
-"url": "https://www.ertsports.gr/omades/atromitos/i-apostoli-tou-atromitou-apenanti-ston-olympiako/",
-"source": "ertsports",
-"source_name": "ERT Sports",
-"official": false,
-"published": "2026-12-13T07:05+00:00",
-"sport": "football",
-"snippet": "Ολοκληρώθηκε η προετοιμασία του Ατρόμητου για την αναμέτρηση με τον Ολυμπιακό στο Περιστέρι (Κυριακή 13/12, 17:00, ΕΡΑ ΣΠΟΡ), στο πλαίσιο της 14ης αγωνιστικής…",
-"also": [],
-"id": "0c7d7e753de9"
 }
 ]
 }
