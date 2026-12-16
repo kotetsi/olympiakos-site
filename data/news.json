@@ -1,7 +1,19 @@
 {
-"generated_at": "2026-12-16T21:30:46+00:00",
+"generated_at": "2026-12-16T21:45:53+00:00",
 "count": 400,
 "items": [
+{
+"title": "Ολυμπιακός: Οι πιθανοί αντίπαλοι στα προημιτελικά του Champions League",
+"url": "https://www.gazzetta.gr/polo/len-champions-league/2595834/olympiakos-oi-pithanoi-antipaloi-sta-proimitelika-toy-champions",
+"source": "gazzetta",
+"source_name": "Gazzetta",
+"official": false,
+"published": "2026-12-16T21:37+00:00",
+"sport": "polo",
+"snippet": "Ολοκληρώθηκαν οι όμιλοι της φάσης των «16» του Champions League, ποιοι οι πιθανοί αντίπαλοι για τον Ολυμπιακό στην κλήρωση της Παρασκευής για την προημιτελική…",
+"also": [],
+"id": "6533b6d59e4a"
+},
 {
 "title": "Βαθμολογία Ευρωλίγκα: Ξανά μόνος πρώτος ο Ολυμπιακός, ακολουθεί ο Παναθηναϊκός σε τριπλή ισοβαθμία",
 "url": "https://www.eurohoops.net/el/euroleague-el-2/2051044/vathmologia-evroligka-xana-monos-protos-o-olimpiakos-akolouthi-o-panathinaikos-se-tripli-isovathmia/",
@@ -13,6 +25,18 @@
 "snippet": "Το \"διπλό\" του Ερυθρού Αστέρα στο ΟΑΚΑ άφησε τον Ολυμπιακό ξανά μόνο στην κορυφή της Ευρωλίγκας κι έριξε τον Παναθηναϊκό σε τριπλή ισοβαθμία στη δεύτερη θέση…",
 "also": [],
 "id": "d02727c9ddd5"
+},
+{
+"title": "EuroLeague: Μόνος πρώτος ο Ολυμπιακός, τέταρτος ο Παναθηναϊκός",
+"url": "https://sportime.gr/basket/euroleague-monos-protos-o-olimpiakos-tetartos-o-panathinaikos?utm_source=rss&utm_medium=feed&utm_campaign=feed_all",
+"source": "sportime",
+"source_name": "Sportime",
+"official": false,
+"published": "2026-12-16T21:25+00:00",
+"sport": "basket",
+"snippet": "Ο Ολυμπιακός παραμένει μόνος πρώτος στη EuroLeague με 13-4 ενώ ο Παναθηναϊκός υποχώρησε στην τέταρτη θέση με 12-5. Δείτε όλη τη βαθμολογία.",
+"also": [],
+"id": "9b0abe058f49"
 },
 {
 "title": "Βαθμολογία EuroLeague: Οι θέσεις Παναθηναϊκού και Ολυμπιακού",
@@ -5001,30 +5025,6 @@
 "snippet": "Με τον Κώστα Φορτούνη να πραγματοποιεί μεστή εμφάνιση και τον Ορτέγα σε καλή ημέρα, ο Ολυμπιακός έφυγε με το διπλό (1-2) από το Περιστέρι, για τη 14η…",
 "also": [],
 "id": "2eb0c5c8b2da"
-},
-{
-"title": "Ολυμπιακός: Επιστρέφει ο Σακίλ ΜακΚίσικ – Η σύντροφός του Μπέριλ επιβεβαίωσε το come back",
-"url": "https://sportday.gr/basket/368482_olympiakos-epistrefei-o-sakil-makkisik-i-syntrofos-tou-mperil-epivevaiose-to-come-back.html",
-"source": "sportday",
-"source_name": "Sportday",
-"official": false,
-"published": "2026-12-13T17:30+00:00",
-"sport": "basket",
-"snippet": "Έτοιμος για να φορέσει ξανά τα ερυθρόλευκα",
-"also": [],
-"id": "f0d718aca6d9"
-},
-{
-"title": "Ατρόμητος - Ολυμπιακός 1-2: Τα highlights του αγώνα",
-"url": "https://www.gazzetta.gr/football/superleague/2594886/atromitos-olympiakos-1-2-ta-highlights-toy-agona",
-"source": "gazzetta",
-"source_name": "Gazzetta",
-"official": false,
-"published": "2026-12-13T17:29+00:00",
-"sport": "football",
-"snippet": "Τα γκολ και οι καλύτερες φάσεις της αναμέτρησης Ατρόμητος - Ολυμπιακός 1-2.",
-"also": [],
-"id": "f0903248751e"
 }
 ]
 }
