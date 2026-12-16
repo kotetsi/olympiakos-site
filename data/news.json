@@ -1,7 +1,19 @@
 {
-"generated_at": "2026-12-16T19:14:08+00:00",
+"generated_at": "2026-12-16T19:29:16+00:00",
 "count": 400,
 "items": [
+{
+"title": "Πρόκριση-θρίλερ και πρωτιά σε “νεκρό” χρόνο για τον Ολυμπιακό απέναντι στην Σαμπατέλ",
+"url": "https://www.ertsports.gr/alla-spor/polo/prokrisi-thriler-kai-protia-se-nekro-xrono-gia-ton-olympiako-apenanti-stin-sampatel/",
+"source": "ertsports",
+"source_name": "ERT Sports",
+"official": false,
+"published": "2026-12-16T19:20+00:00",
+"sport": "polo",
+"snippet": "Ο Ολυμπιακός πήρε την πρόκριση στην επόμενη φάση μετά από ένα συγκλονιστικό παιχνίδι απέναντι στην Σαμπατέλ, με τους \"ερυθρόλευκους\" να παίρνουν τη νίκη με…",
+"also": [],
+"id": "a86e19363c32"
+},
 {
 "title": "Παναθηναϊκός – Ολυμπιακός 3-1: Τα highlights του αγώνα",
 "url": "https://www.gazzetta.gr/volleyball/league-cup/2595786/panathinaikos-olympiakos-3-1-ta-highlights-toy-agona",
@@ -13,6 +25,18 @@
 "snippet": "Ο Παναθηναϊκός έκανε το πρώτο από τα δύο βήματα που χρειάζονται για κατάκτηση του Novibet League Cup επικρατώντας με 3-1 του Ολυμπιακού στο Μετς. Δείτε τις…",
 "also": [],
 "id": "64d8d36115dc"
+},
+{
+"title": "Ολυμπιακός: Ο ειδικός όρος στο συμβόλαιο του Σακίλ ΜακΚίσικ",
+"url": "https://sportime.gr/basket/olimpiakos-o-idikos-oros-sto-simvoleo-tou-sakil-makkisik?utm_source=rss&utm_medium=feed&utm_campaign=feed_all",
+"source": "sportime",
+"source_name": "Sportime",
+"official": false,
+"published": "2026-12-16T19:11+00:00",
+"sport": "basket",
+"snippet": "Ο Σακίλ ΜακΚίσικ επέστρεψε στον Ολυμπιακό με έναν ειδικό όρο στο συμβόλαιό του για την αυτόματη ανανέωση της συνεργασίας τους.",
+"also": [],
+"id": "eca324559dd9"
 },
 {
 "title": "Champions League: Πρόκριση-θρίλερ και πρωτιά για τον Ολυμπιακό",
@@ -5023,30 +5047,6 @@
 "snippet": "Με τον καλύτερο δυνατό τρόπο μπήκε στον δεύτερο γύρο του πρωταθλήματος ο Ολυμπιακός, φεύγοντας με ένα πολύτιμο διπλό από την έδρα του Ατρομήτου με ...",
 "also": [],
 "id": "e4e2bc8c52f9"
-},
-{
-"title": "Ολυμπιακός: Από το «δεν υπάρχουν δικαιολογίες» στο «είμαστε κουρασμένοι» του Αλγουαθίλ ένα... Περιστέρι δρόμος",
-"url": "https://sportime.gr/podosfairo/olimpiakos-apo-to-den-iparchoun-dikeologies-sto-imaste-kourasmeni-tou-algouathil-ena-peristeri-dromos?utm_source=rss&utm_medium=feed&utm_campaign=feed_all",
-"source": "sportime",
-"source_name": "Sportime",
-"official": false,
-"published": "2026-12-13T17:00+00:00",
-"sport": "football",
-"snippet": "Ο Ιμανόλ Αλγουαθίλ είχε αποκλείσει τις δικαιολογίες περί κόπωσης πριν από τον Ατρόμητο. Η διαχείριση του ρόστερ βρίσκεται ξανά στο προσκήνιο.",
-"also": [],
-"id": "479de3973a88"
-},
-{
-"title": "ΠΑΟΚ – Ολυμπιακός 3-1: Σαρωτικές οι «ασπρόμαυρες» πήραν το ντέρμπι και έμειναν μόνες δεύτερες",
-"url": "https://www.gazzetta.gr/football/volley-league-gynaikon/2594879/paok-olympiakos-3-1-sarotikes-oi-aspromayres-piran-ntermpi",
-"source": "gazzetta",
-"source_name": "Gazzetta",
-"official": false,
-"published": "2026-12-13T16:59+00:00",
-"sport": "volley",
-"snippet": "Οι εξαιρετικές εμφανίσεις του ΠΑΟΚ συνεχίζονται με τις «ασπρόμαυρες» να επικρατούν του Ολυμπιακού με 3-1 και να φτάνουν στο 9-1 παραμένοντας στην 2η θέση του…",
-"also": [],
-"id": "18829ca2ad99"
 }
 ]
 }
