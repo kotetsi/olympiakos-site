@@ -1,7 +1,19 @@
 {
-"generated_at": "2026-12-16T14:10:45+00:00",
+"generated_at": "2026-12-16T14:25:53+00:00",
 "count": 400,
 "items": [
+{
+"title": "Παναθηναϊκός-Ολυμπιακός: Κατάμεστο το Μετς-Sold out ο πρώτος τελικός!",
+"url": "https://www.metrosport.gr/33-1797422890-vwgjy4sb1a-1337253",
+"source": "metrosport",
+"source_name": "Metrosport",
+"official": false,
+"published": "2026-12-16T14:20+00:00",
+"sport": "general",
+"snippet": "Κατάμεστο αναμένεται να είναι το κλειστό του Μετς από τους φίλους του Παναθηναϊκού για τον πρώτο τελικό του League Cup «Νίκος Σαμαράς», καθώς ...",
+"also": [],
+"id": "4776bd211375"
+},
 {
 "title": "Ανακοίνωση θέσεων για άτομα με οπτική αναπηρία στον αγώνα με τον Παναιτωλικό",
 "url": "https://www.olympiacos.org/2026/12/16/anakoinosi-theseon-gia-atoma-me-optiki-anapiria-ston-agona-me-ton-panaitoliko-4/",
@@ -5033,26 +5045,6 @@
 "snippet": "Ο Γιώργος Μπαρτζώκας απάντησε στην κριτική που δέχεται για τον χρόνο συμμετοχής του Σάσα Βεζένκοφ, εξέφρασε την έντονη δυσαρέσκειά του για τα...",
 "also": [],
 "id": "ea408ce638cf"
-},
-{
-"title": "Τρινκιέρι: «Χρειάζεται χρόνια για να μειώσεις την απόσταση απέναντι σε Ολυμπιακό και Παναθηναϊκό»",
-"url": "https://sportday.gr/video/368457_trinkieri-chreiazetai-chronia-gia-na-meioseis-tin-apostasi-apenanti-se-olympiako-kai-panathinaiko.html",
-"source": "sportday",
-"source_name": "Sportday",
-"official": false,
-"published": "2026-12-13T13:45+00:00",
-"sport": "basket",
-"snippet": "",
-"also": [
-{
-"source": "ertsports",
-"source_name": "ERT Sports",
-"url": "https://www.ertsports.gr/omades/paok/trinkieri-den-meioneis-tin-apostasi-apenanti-se-olympiako-kai-panathinaiko-mesa-se-mines-xreiazetai-xronia/",
-"title": "Τρινκιέρι: «Δεν μειώνεις την απόσταση απέναντι σε Ολυμπιακό και Παναθηναϊκό μέσα σε μήνες, χρειάζεται χρόνια»",
-"published": "2026-12-13T13:45+00:00"
-}
-],
-"id": "9ad3c69b58ab"
 }
 ]
 }
