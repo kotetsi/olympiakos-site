@@ -1,7 +1,31 @@
 {
-"generated_at": "2026-12-16T18:13:23+00:00",
+"generated_at": "2026-12-16T18:28:33+00:00",
 "count": 400,
 "items": [
+{
+"title": "Ολυμπιακός: Προ των πυλών το sold out με την Παρτίζαν",
+"url": "https://sportday.gr/basket/368812_olympiakos-pro-ton-pylon-to-sold-out-me-tin-partizan.html",
+"source": "sportday",
+"source_name": "Sportday",
+"official": false,
+"published": "2026-12-16T18:23+00:00",
+"sport": "basket",
+"snippet": "Ο Ολυμπιακός ετοιμάζεται για ακόμη ένα sold out λίγο πριν από το ματς με την Παρτίζα (18/12, 20:00), για τη 18η αγωνιστική της Euroleague.",
+"also": [],
+"id": "3fd65b2292c6"
+},
+{
+"title": "Παναθηναϊκός – Ολυμπιακός 3-1: Πράσινο το προβάδισμα στο Λιγκ Καπ",
+"url": "https://sportday.gr/sports/volei/368817_panathinaikos-olympiakos-3-1-prasino-to-provadisma-sto-ligk-kap.html",
+"source": "sportday",
+"source_name": "Sportday",
+"official": false,
+"published": "2026-12-16T18:21+00:00",
+"sport": "volley",
+"snippet": "Ο Παναθηναϊκός πήρε το πρώτο από τα δύο παιχνίδια που πρέπει να πάρει κόντρα στον Ολυμπιακό για να κατακτήσει το Λιγκ Καπ «Ν. Σαμαράς»",
+"also": [],
+"id": "941baf5bd13f"
+},
 {
 "title": "Παναθηναϊκός - Ολυμπιακός 3-1",
 "url": "https://www.sdna.gr/bolei/1497381_panathinaikos-olympiakos-3-1",
@@ -9,8 +33,8 @@
 "source_name": "SDNA",
 "official": false,
 "published": "2026-12-16T18:11+00:00",
-"sport": "volley",
-"snippet": "Ο Παναθηναϊκός με εξαιρετικό βόλεϊ νίκησε με 3-1 σετ τον Ολυμπιακό, στον πρώτο τελικό του Novibet League Cup «Νίκος Σαμαράς».",
+"sport": "general",
+"snippet": "Ο Ολυμπιακός προηγήθηκε 1-0, αλλά ο Παναθηναϊκός αντέδρασε σαν πρωταθλητής. Νίκησε ξανά τους Πειραιώτες με 3-1, πήρε τον πρώτο τελικό του Novibet...",
 "also": [],
 "id": "0a301d73b279"
 },
@@ -49,6 +73,30 @@
 "snippet": "Ο Παναθηναϊκός επικράτησε με 3-1 σετ του Ολυμπιακού στον πρώτο τελικό για το Λιγκ Καπ Νίκος Σαμαράς και πήρε έτσι το προβάδισμα για την κατάκτηση του τροπαίου…",
 "also": [],
 "id": "8231c996eab6"
+},
+{
+"title": "Παναθηναϊκός – Ολυμπιακός 3-1 σετ: Πράσινη κυριαρχία και ραντεβού τίτλου στου Ρέντη (videos)",
+"url": "https://www.novasports.gr/sport/bolei/event/greece-volei-league-cup/article/15292837/panathinaikos-olympiakos-3-1-set-prasini-kyriarxia-kai-rantevou-titlou-stou-renti-videos/",
+"source": "novasports",
+"source_name": "Novasports",
+"official": false,
+"published": "2026-12-16T18:10+00:00",
+"sport": "football",
+"snippet": "Ο Παναθηναϊκός έκανε το πρώτο βήμα για την κατάκτηση του League Cup «Νίκος Σαμαράς», επικρατώντας με 3-1 σετ του Ολυμπιακού στο κατάμεστο Μετς. Οι «πράσινοι»…",
+"also": [],
+"id": "7a9b5a732257"
+},
+{
+"title": "Παναθηναϊκός – Ολυμπιακός 3-1: Έκαναν το πρώτο βήμα για το Λιγκ Καπ οι “πράσινοι” (highlights)",
+"url": "https://www.ertsports.gr/bolei/panathinaikos-olympiakos-3-1-ekanan-to-proto-vima-gia-to-ligk-kap-oi-prasinoi-highlights/",
+"source": "ertsports",
+"source_name": "ERT Sports",
+"official": false,
+"published": "2026-12-16T18:10+00:00",
+"sport": "general",
+"snippet": "Ο Παναθηναϊκός επικράτησε με 3-1 σετ του Ολυμπιακού στον πρώτο τελικό για το Λιγκ Καπ Νίκος Σαμαράς και πήρε έτσι το προβάδισμα για την κατάκτηση του τροπαίου…",
+"also": [],
+"id": "5b319afb3293"
 },
 {
 "title": "Αγωνία στον Ολυμπιακό με Ατανάσοφ",
@@ -5007,54 +5055,6 @@
 "snippet": "Ο Ολυμπιακός ανέτρεψε το σκορ στο Περιστέρι με Φορτούνη και αυτογκόλ Τσακμάκη. Παρέμβαση VAR για το πέναλτι και εκπληκτικός Ατρόμητος.",
 "also": [],
 "id": "ea4022dfd1ff"
-},
-{
-"title": "ΠΑΟΚ - Ολυμπιακός 3-1",
-"url": "https://www.sdna.gr/bolei/1496332_paok-olympiakos-3-1",
-"source": "sdna",
-"source_name": "SDNA",
-"official": false,
-"published": "2026-12-13T16:50+00:00",
-"sport": "general",
-"snippet": "Ο ΠΑΟΚ ήταν ανώτερος σε όλα τα επίπεδα, νικώντας με σχετική άνεση τον Ολυμπιακό στη Μίκρα με 3-1 με σπουδαίες Άντερσον και Γουεδέρινκγτον.",
-"also": [],
-"id": "f2fd011920b4"
-},
-{
-"title": "Άντερσον για την ήττα του ΠΑΟΚ από τον Ολυμπιακό: “Να το πάρουμε ως μάθημα”",
-"url": "https://www.eurohoops.net/el/heba-el/2049165/tzastin-anterson-gia-itta-paok-apo-olimpiako-na-to-paroume-os-mathima/",
-"source": "eurohoops",
-"source_name": "Eurohoops",
-"official": false,
-"published": "2026-12-13T16:47+00:00",
-"sport": "basket",
-"snippet": "Ο Τζάστιν Άντερσον έκανε ντεμπούτο στη Stoiximan GBL με τον ΠΑΟΚ και δήλωσε ότι η ήττα από τον Ολυμπιακό θα πρέπει να αποτελέσει ένα μάθημα για την ομάδα του…",
-"also": [],
-"id": "fe6c37e2c998"
-},
-{
-"title": "Ολυμπιακός: Οι επόμενοι αντίπαλοι μέχρι το τέλος του 2026",
-"url": "https://sportime.gr/podosfairo/olimpiakos-i-epomeni-antipali-mechri-to-telos-tou-2026?utm_source=rss&utm_medium=feed&utm_campaign=feed_all",
-"source": "sportime",
-"source_name": "Sportime",
-"official": false,
-"published": "2026-12-13T16:41+00:00",
-"sport": "football",
-"snippet": "Το πρόγραμμα του Ολυμπιακού στο ποδόσφαιρο μετά την αναμέτρηση με τον Ατρόμητο στο Περιστέρι και μέχρι τη διακοπή των Χριστουγέννων.",
-"also": [],
-"id": "9a5f06584def"
-},
-{
-"title": "Ολυμπιακός: Ο Ματσούκας δικαιώνει τις φωνές Ολυμπιακού για τη διαιτησία - Το VAR τον φώναξε σε 4 δευτερόλεπτα",
-"url": "https://sportime.gr/podosfairo/olimpiakos-o-matsoukas-dikeoni-tis-fones-olimpiakou-gia-ti-dietisia-to-var-ton-fonaxe-se-4-defterolepta?utm_source=rss&utm_medium=feed&utm_campaign=feed_all",
-"source": "sportime",
-"source_name": "Sportime",
-"official": false,
-"published": "2026-12-13T16:27+00:00",
-"sport": "football",
-"snippet": "Το αμφισβητούμενο πέναλτι του Ματσούκα στη φάση του Κάρμο με τον Τσιγγάρα προκαλεί σοβαρά ερωτήματα για τη διαιτησία, τον Λανουά, την ΚΕΔ και την ΕΠΟ.",
-"also": [],
-"id": "bc48647c8aed"
 }
 ]
 }
