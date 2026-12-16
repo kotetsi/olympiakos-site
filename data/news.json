@@ -1,7 +1,31 @@
 {
-"generated_at": "2026-12-16T20:30:15+00:00",
+"generated_at": "2026-12-16T20:45:22+00:00",
 "count": 400,
 "items": [
+{
+"title": "Παναθηναϊκός – Ολυμπιακός: Την Πέμπτη θα κάνει μαγνητική ο Ατανάσοφ",
+"url": "https://www.gazzetta.gr/volleyball/league-cup/2595813/panathinaikos-olympiakos-tin-pempti-tha-kanei-magnitiki-o-atanasof",
+"source": "gazzetta",
+"source_name": "Gazzetta",
+"official": false,
+"published": "2026-12-16T20:37+00:00",
+"sport": "volley",
+"snippet": "Ο Μάρτιν Ατανάσοφ θα υποβληθεί την Πέμπτη σε μαγνητική προκειμένου να φανεί το μέγεθος του τραυματισμού του",
+"also": [],
+"id": "0a8afb8a4445"
+},
+{
+"title": "Επιτέλους ντέρμπι: Ο Παναθηναϊκός ήταν ο μεγάλος νικητής στο κατάμεστο Μετς κόντρα στον Ολυμπιακό (Highlights)",
+"url": "https://www.sdna.gr/bolei/1497408_epiteloys-ntermpi-o-panathinaikos-itan-o-megalos-nikitis-sto-katamesto-mets-kontra",
+"source": "sdna",
+"source_name": "SDNA",
+"official": false,
+"published": "2026-12-16T20:32+00:00",
+"sport": "general",
+"snippet": "Οι καλύτερες στιγμές του πρώτου τελικού του League Cup «Νίκος Σαμαράς»",
+"also": [],
+"id": "1deddb7fc680"
+},
 {
 "title": "Μετά το ματς με τον Ολυμπιακό: Ο Τρινκιέρι είπε την ατάκα της χρονιάς",
 "url": "https://www.sdna.gr/mpasket/1497370_meta-mats-me-ton-olympiako-o-trinkieri-eipe-tin-ataka-tis-hronias",
@@ -5016,45 +5040,6 @@
 "snippet": "Ο ΠΑΟΚ ήταν ο νικητής στο μεγάλο ντέρμπι με το οποίο έπεσε η αυλαία της 10ης αγωνιστικής καθώς επικράτησε με 3-1 του Ολυμπιακού στο κλειστό της Μίκρας. The…",
 "also": [],
 "id": "0681ee9e3884"
-},
-{
-"title": "Ολυμπιακός: Κοντά στην επιστροφή του ο ΜακΚίσικ",
-"url": "https://www.novasports.gr/sport/mpasket/event/euroleague/article/15287443/olympiakos-konta-stin-epistrofi-tou-o-makkisik/",
-"source": "novasports",
-"source_name": "Novasports",
-"official": false,
-"published": "2026-12-13T17:17+00:00",
-"sport": "basket",
-"snippet": "Ο Ολυμπιακός αναζητούσε εδώ και καιρό στην αγορά έναν έμπειρο περιφερειακό παίκτη με παραστάσεις από το υψηλότερο επίπεδο της EuroLeague. Η περίπτωση του…",
-"also": [
-{
-"source": "sdna",
-"source_name": "SDNA",
-"url": "https://www.sdna.gr/mpasket/1496349_konta-ston-olympiako-o-makkisik",
-"title": "Κοντά στον Ολυμπιακό ο ΜακΚίσικ",
-"published": "2026-12-13T17:18+00:00"
-},
-{
-"source": "eurohoops",
-"source_name": "Eurohoops",
-"url": "https://www.eurohoops.net/el/euroleague-el-2/2049201/olimpiakos-se-kalo-dromo-i-epistrofi-tou-makkisik/",
-"title": "ΜακΚίσικ η επιστροφή: Κοντά στον Ολυμπιακό",
-"published": "2026-12-13T17:29+00:00"
-}
-],
-"id": "3e345efc1e07"
-},
-{
-"title": "Η κριτική των παικτών του Ολυμπιακού: Ηγέτης Φορτούνης, καθοριστικός Ορτέγκα",
-"url": "https://www.sdna.gr/podosfairo/1496347_i-kritiki-ton-paikton-toy-olympiakoy-igetis-fortoynis-kathoristikos-ortegka",
-"source": "sdna",
-"source_name": "SDNA",
-"official": false,
-"published": "2026-12-13T17:15+00:00",
-"sport": "football",
-"snippet": "Ο Κώστας Φορτούνης ήταν ο κορυφαίος του Ολυμπιακού στη νίκη επί του Ατρομήτου, με τους Ορτέγκα και Γκουστάβο Σα να πραγματοποιούν εξαιρετική εμφάνιση.",
-"also": [],
-"id": "40b76bedf682"
 }
 ]
 }
