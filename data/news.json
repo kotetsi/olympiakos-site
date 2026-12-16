@@ -1,7 +1,19 @@
 {
-"generated_at": "2026-12-16T15:41:33+00:00",
+"generated_at": "2026-12-16T15:56:41+00:00",
 "count": 400,
 "items": [
+{
+"title": "Ολυμπιακός: Ο Κάρμο θα αρχίσει να παίζει περισσότερο...",
+"url": "https://sportime.gr/podosfairo/olimpiakos-o-karmo-tha-archisi-na-pezi-perissotero?utm_source=rss&utm_medium=feed&utm_campaign=feed_all",
+"source": "sportime",
+"source_name": "Sportime",
+"official": false,
+"published": "2026-12-16T15:45+00:00",
+"sport": "football",
+"snippet": "Η φημολογία για το μέλλον του Λορέντσο Πιρόλα στον Ολυμπιακό και το σκεπτικό πίσω από την πιθανή αύξηση του χρόνου συμμετοχής του Ντάβιντ Κάρμο.",
+"also": [],
+"id": "6877946a8ad7"
+},
 {
 "title": "Live: Παναθηναϊκός - Ολυμπιακός",
 "url": "https://www.sdna.gr/bolei/1497156_live-panathinaikos-olympiakos",
@@ -10,8 +22,16 @@
 "official": false,
 "published": "2026-12-16T15:40+00:00",
 "sport": "general",
-"snippet": "",
-"also": [],
+"snippet": "Η σύζυγος του αείμνηστου τραγουδιστή μίλησε για τις δύσκολες στιγμές που βιώνει εκείνη και η κόρη της μετά το θάνατο του Δημήτρη Κόκοτα",
+"also": [
+{
+"source": "ertsports",
+"source_name": "ERT Sports",
+"url": "https://www.ertsports.gr/bolei/live-streaming-panathinaikos-olympiakos/",
+"title": "Live Streaming: Παναθηναϊκός – Ολυμπιακός",
+"published": "2026-12-16T15:50+00:00"
+}
+],
 "id": "9558a31fbf5c"
 },
 {
@@ -51,7 +71,7 @@
 "id": "7391cde140ad"
 },
 {
-"title": "Η παρακάμερα του Ολυμπιακού από το το Παρίσι και η ομιλία του Μπαρτζώκα στα αποδυτήρια",
+"title": "Η παρακάμερα του Ολυμπιακού από το Παρίσι και η ομιλία του Μπαρτζώκα στα αποδυτήρια",
 "url": "http://www.sport-fm.gr/article/5168021",
 "source": "sport-fm",
 "source_name": "Sport FM",
@@ -5057,18 +5077,6 @@
 "snippet": "Αντρέα Τρινκιέρι και Τάιλερ Ντόρσεϊ είχαν τετ-α-τετ μετά το τέλος του ντέρμπι Ολυμπιακός - ΠΑΟΚ στη SUNEL Arena.",
 "also": [],
 "id": "fd84408eaf4a"
-},
-{
-"title": "Η ενδεκάδα του Ολυμπιακού για την αναμέτρηση με τον Ατρόμητο",
-"url": "https://www.ertsports.gr/super-league/i-endekada-tou-olympiakou-gia-tin-anametrisi-me-ton-atromito/",
-"source": "ertsports",
-"source_name": "ERT Sports",
-"official": false,
-"published": "2026-12-13T14:10+00:00",
-"sport": "football",
-"snippet": "Γνωστές έγιναν οι επιλογές του Ιμανόλ Αλγουαθίλ για την αρχική σύνθεση του Ολυμπιακού στην εκτός έδρας αναμέτρηση με τον Ατρόμητο (17:00, ΕΡΑ ΣΠΟΡ), στο…",
-"also": [],
-"id": "c175e824b19e"
 }
 ]
 }
