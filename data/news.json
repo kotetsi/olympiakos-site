@@ -1,7 +1,19 @@
 {
-"generated_at": "2026-12-16T10:23:27+00:00",
+"generated_at": "2026-12-16T10:38:35+00:00",
 "count": 400,
 "items": [
+{
+"title": "ΑΕΚ: Η ευκαιρία του Νίκολιτς να βάλει πίεση στον Ολυμπιακό",
+"url": "https://sportime.gr/aek/aek-i-efkeria-tou-nikolits-na-vali-piesi-ston-olimpiako?utm_source=rss&utm_medium=feed&utm_campaign=feed_all",
+"source": "sportime",
+"source_name": "Sportime",
+"official": false,
+"published": "2026-12-16T10:30+00:00",
+"sport": "football",
+"snippet": "Η ΑΕΚ του Μάρκο Νίκολιτς μπορεί με νίκη επί του Ατρομήτου να ισοβαθμήσει με τον Ολυμπιακό, πριν από το μεγάλο ντέρμπι των δύο ομάδων στο Καραϊσκάκη.",
+"also": [],
+"id": "b9ba52bb4445"
+},
 {
 "title": "Ολυμπιακός blog: Μία υπενθύμιση για το ποιος είναι ο κορυφαίος σέντερ",
 "url": "https://www.eurohoops.net/el/editors-blogs/2050708/olimpiakos-blog-mia-ipenthimise-gia-to-pios-ine-o-korifeos-senter/",
@@ -5057,18 +5069,6 @@
 "snippet": "Ο Ολυμπιακός επικράτησε με 76-61 του ΠΑΟΚ στο ντέρμπι της 10ης αγωνιστικής της Stoiximan GBL, βγάζοντας αντίδραση και βάζοντας τέλος στο αήττητο σερί του…",
 "also": [],
 "id": "15b78d884961"
-},
-{
-"title": "Ο Ολυμπιακός “έσπασε” το αήττητο του ΠΑΟΚ με… δίδυμους πύργους Εντζάι και Μιλουτίνοφ",
-"url": "https://www.ertsports.gr/mpasket/gbl/o-olympiakos-espase-to-aittito-tou-paok-me-didymous-pyrgous-entzai-kai-miloutinof/",
-"source": "ertsports",
-"source_name": "ERT Sports",
-"official": false,
-"published": "2026-12-13T13:06+00:00",
-"sport": "basket",
-"snippet": "Στο μεγάλο παιχνίδι της 10ης αγωνιστικής της GBL, ο Ολυμπιακός επικράτησε με 76-61 του ΠΑΟΚ στη \"SUNEL Arena\". Πρώτη ήττα για τους Θεσσαλονικείς, με τους…",
-"also": [],
-"id": "987c0e41565a"
 }
 ]
 }
