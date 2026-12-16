@@ -1,7 +1,19 @@
 {
-"generated_at": "2026-12-16T18:28:33+00:00",
+"generated_at": "2026-12-16T18:43:53+00:00",
 "count": 400,
 "items": [
+{
+"title": "Παναθηναϊκός – Ολυμπιακός: Αποχώρησε υποβασταζόμενος ο Ατανάσοφ",
+"url": "https://www.gazzetta.gr/volleyball/league-cup/2595777/panathinaikos-olympiakos-apohorise-ypobastazomenos-o-atanasof",
+"source": "gazzetta",
+"source_name": "Gazzetta",
+"official": false,
+"published": "2026-12-16T18:36+00:00",
+"sport": "volley",
+"snippet": "Ατυχία για τον Ολυμπιακό με τον Μάρτιν Ατανάσοφ να αποχωρεί υποβασταζόμενος από το τάραφλεξ στο 6-9 του τρίτου σετ.",
+"also": [],
+"id": "f5a7fdd7b589"
+},
 {
 "title": "Ολυμπιακός: Προ των πυλών το sold out με την Παρτίζαν",
 "url": "https://sportday.gr/basket/368812_olympiakos-pro-ton-pylon-to-sold-out-me-tin-partizan.html",
@@ -25,6 +37,18 @@
 "snippet": "Ο Παναθηναϊκός πήρε το πρώτο από τα δύο παιχνίδια που πρέπει να πάρει κόντρα στον Ολυμπιακό για να κατακτήσει το Λιγκ Καπ «Ν. Σαμαράς»",
 "also": [],
 "id": "941baf5bd13f"
+},
+{
+"title": "Ο Παναθηναϊκός έκανε το πρώτο βήμα για την κατάκτηση του League Cup, 3-1 τον Ολυμπιακό!",
+"url": "https://www.metrosport.gr/o-panathinaikos-ekane-to-proto-vima-gia-tin-kataktisi-toy-league-cup-3-1-ton-olympiako-1337306",
+"source": "metrosport",
+"source_name": "Metrosport",
+"official": false,
+"published": "2026-12-16T18:20+00:00",
+"sport": "general",
+"snippet": "Ο Παναθηναϊκός ήταν ο μεγάλος νικητής στον πρώτο τελικό του League Cup, επικρατώντας με 3-1 σετ του Ολυμπιακού και κάνοντας το πρώτο βήμα για την ...",
+"also": [],
+"id": "e69e35ac2824"
 },
 {
 "title": "Παναθηναϊκός - Ολυμπιακός 3-1",
@@ -5031,30 +5055,6 @@
 "snippet": "Ο Ολυμπιακός νίκησε με ανατροπή στο Περιστέρι τον Ατρόμητο με 2-1.",
 "also": [],
 "id": "347835c1091b"
-},
-{
-"title": "Ατρόμητος – Ολυμπιακός 1-2: Φορτούνης από άλλον πλανήτη, πήρε από το χέρι τους «ερυθρόλευκους»",
-"url": "https://sportday.gr/podosfairo/368470_atromitos-olympiakos-1-2-fortounis-apo-allon-planiti-pire-apo-to-cheri-tous-erythrolefkous.html",
-"source": "sportday",
-"source_name": "Sportday",
-"official": false,
-"published": "2026-12-13T16:53+00:00",
-"sport": "football",
-"snippet": "Ο Ορτέγκα έκοβε, ο Φορτούνης έραβε και ο Ολυμπιακός απέδρασε από την έδρα του Ατρομήτου με μεγάλη ανατροπή.",
-"also": [],
-"id": "0803ac9b518d"
-},
-{
-"title": "Ατρόμητος - Ολυμπιακός 1-2: Ανατροπή με περιπέτειες στο Περιστέρι αλλά υπάρχει πρόβλημα στον Ολυμπιακό που δεν βάζει γκολ",
-"url": "https://sportime.gr/podosfairo/atromitos-olimpiakos-1-2-anatropi-me-peripeties-sto-peristeri-alla-iparchi-provlima-ston-olimpiako-pou-den-vazi-gkol?utm_source=rss&utm_medium=feed&utm_campaign=feed_all",
-"source": "sportime",
-"source_name": "Sportime",
-"official": false,
-"published": "2026-12-13T16:53+00:00",
-"sport": "football",
-"snippet": "Ο Ολυμπιακός ανέτρεψε το σκορ στο Περιστέρι με Φορτούνη και αυτογκόλ Τσακμάκη. Παρέμβαση VAR για το πέναλτι και εκπληκτικός Ατρόμητος.",
-"also": [],
-"id": "ea4022dfd1ff"
 }
 ]
 }
