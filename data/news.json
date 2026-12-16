@@ -1,7 +1,19 @@
 {
-"generated_at": "2026-12-16T16:57:41+00:00",
+"generated_at": "2026-12-16T17:12:49+00:00",
 "count": 400,
 "items": [
+{
+"title": "Ολυμπιακός: Η επιστροφή του Γιαζίτσι στις προπονήσεις",
+"url": "https://sportday.gr/podosfairo/368774_olympiakos-i-epistrofi-tou-giazitsi-stis-proponiseis.html",
+"source": "sportday",
+"source_name": "Sportday",
+"official": false,
+"published": "2026-12-16T16:58+00:00",
+"sport": "football",
+"snippet": "Ο Ολυμπιακός έλαβε ευχάριστα νέα, καθώς ο Γιουσούφ Γιαζίτσι επέστρεψε στις προπονήσεις μετά τον σοβαρό τραυματισμό του.",
+"also": [],
+"id": "2c108bdf4a9a"
+},
 {
 "title": "Ακυρώθηκε τελευταία στιγμή η κλεισμένη μεταγραφή 10 εκατ. στον Ολυμπιακό",
 "url": "https://www.sdna.gr/monimes-stiles/paraskinia/1497362_akyrothike-teleytaia-stigmi-i-kleismeni-metagrafi-10-ekat-ston",
@@ -5043,18 +5055,6 @@
 "snippet": "Σημαντικές εντός έδρας νίκες πανήγυρισαν Athens Kallithea και Ολυμπιακός Β', καθώς επικράτησαν του ΠΑΟΚ Β' και του Πύργου, αντίστοιχα, κλείνοντας με χαμόγελα…",
 "also": [],
 "id": "798d873de294"
-},
-{
-"title": "Superbet League 2: Νίκες για Πανιώνιο και Ολυμπιακό Β, ήττα για τον ΠΑΟΚ Β",
-"url": "https://www.metrosport.gr/superbet-league-2-nikes-gia-panionio-kai-olympiako-v-itta-gia-ton-paok-v-1336913",
-"source": "metrosport",
-"source_name": "Metrosport",
-"official": false,
-"published": "2026-12-13T14:59+00:00",
-"sport": "general",
-"snippet": "Ο Πανιώνιος επικράτησε με 2-0 της Ελλάς Σύρου, βρίσκοντας τις λύσεις στο δεύτερο ημίχρονο. Οι γηπεδούχοι άνοιξαν το σκορ στο 53ο λεπτό με τον Ντίας, ...",
-"also": [],
-"id": "b582c6ba626c"
 }
 ]
 }
