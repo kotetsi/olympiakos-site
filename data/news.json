@@ -1,5 +1,5 @@
 {
-"generated_at": "2026-12-16T22:16:18+00:00",
+"generated_at": "2026-12-16T22:31:22+00:00",
 "count": 400,
 "items": [
 {
@@ -13,6 +13,18 @@
 "snippet": "Στην καλύτερη φετινή του εμφάνιση ο Κρις Τζόουνς ήταν αυτός που έκανε τη ζημιά στον Παναθηναϊκό, στη νίκη του Ερυθρού Αστέρα.",
 "also": [],
 "id": "d6ffb222ee1a"
+},
+{
+"title": "Ολυμπιακός: Ο Τζόουνς, ο Μοντέρο και η χημεία τους",
+"url": "https://sportime.gr/basket/olimpiakos-o-tzoouns-o-montero-ke-i-chimia-tous?utm_source=rss&utm_medium=feed&utm_campaign=feed_all",
+"source": "sportime",
+"source_name": "Sportime",
+"official": false,
+"published": "2026-12-16T22:13+00:00",
+"sport": "basket",
+"snippet": "Ο Ολυμπιακός εξετάζει τον Κρις Τζόουνς, με την προηγούμενη συνεργασία του με τον Ζαν Μοντέρο στη Βαλένθια να αποτελεί σημαντικό πλεονέκτημα.",
+"also": [],
+"id": "1a46d08e2fd8"
 },
 {
 "title": "Ερυθρός Αστέρας: 2/2 σε Ολυμπιακό & Παναθηναϊκό, 3/4 εκτός με τις ομάδες στην τετράδα",
@@ -5013,18 +5025,6 @@
 "snippet": "Εκτός έδρας νίκη του Ολυμπιακού επί του Ατρομήτου με 2-1, για τη 14η αγωνιστική της Stoiximan Super League.",
 "also": [],
 "id": "6017744a2f21"
-},
-{
-"title": "Ολυμπιακός: Στο νοσοκομείο ο Κάρμο!",
-"url": "https://www.novasports.gr/sport/podosfairo/event/super-league-1/article/15287590/olympiakos-sto-nosokomeio-o-karmo/",
-"source": "novasports",
-"source_name": "Novasports",
-"official": false,
-"published": "2026-12-13T17:51+00:00",
-"sport": "football",
-"snippet": "Ανησυχία προκάλεσε στον Ολυμπιακό ο τραυματισμός του Νταβίντ Κάρμο στο παιχνίδι με τον Ατρόμητο στο Περιστέρι, όπου οι «ερυθρόλευκοι» επικράτησαν με 2-1…",
-"also": [],
-"id": "a4c3c992eb95"
 }
 ]
 }
