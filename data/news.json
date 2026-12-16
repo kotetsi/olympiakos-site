@@ -1,7 +1,31 @@
 {
-"generated_at": "2026-12-16T07:06:31+00:00",
+"generated_at": "2026-12-16T07:21:41+00:00",
 "count": 400,
 "items": [
+{
+"title": "Ολυμπιακός - Μέλε: Τι εκτιμούν στη Γερμανία για το μέλλον του",
+"url": "https://www.gazzetta.gr/football/superleague/2595510/olympiakos-mele-ti-ektimoyn-sti-germania-gia-mellon-toy",
+"source": "gazzetta",
+"source_name": "Gazzetta",
+"official": false,
+"published": "2026-12-16T07:21+00:00",
+"sport": "football",
+"snippet": "Ο 29χρονος Δανός ακραίος μπακ παραμένει στη μεταγραφική επικαιρότητα στη Γερμανία. Τι γράφεται για το μέλλον του και τον Ολυμπιακό.",
+"also": [],
+"id": "df94443fcce5"
+},
+{
+"title": "Φουρνιέ: Αποθέωσε τους οπαδούς του Ολυμπιακού που βράθηκαν στο Παρίσι",
+"url": "https://www.gazzetta.gr/basketball/euroleague/2595615/foyrnie-apotheose-toys-opadoys-toy-olympiakoy-poy-brathikan-sto",
+"source": "gazzetta",
+"source_name": "Gazzetta",
+"official": false,
+"published": "2026-12-16T07:18+00:00",
+"sport": "basket",
+"snippet": "Ο Εβάν Φουρνιέ αποθέωσε τους οπαδούς του Ολυμπιακού που βρέθηκαν το βράδυ της Τρίτης (15/12) στο Παρίσι για να υποστηρίξουν τους «ερυθρόλευκους».",
+"also": [],
+"id": "edec0284ca99"
+},
 {
 "title": "Ολυμπιακός: Έφτασε Ελλάδα ο ΜακΚίσικ",
 "url": "https://www.gazzetta.gr/basketball/euroleague/2595609/olympiakos-eftase-ellada-o-makkisik",
@@ -11,8 +35,35 @@
 "published": "2026-12-16T07:00+00:00",
 "sport": "basket",
 "snippet": "Στην Ελλάδα βρίσκεται από το πρωί της Τετάρτης (16/12) ο Σακίλ ΜακΚίσικ, προκειμένου φορέσει εκ νέου τα «ερυθρόλευκα» για λογαριασμού του Ολυμπιακού.",
-"also": [],
+"also": [
+{
+"source": "sdna",
+"source_name": "SDNA",
+"url": "https://www.sdna.gr/mpasket/1497195_stin-ellada-gia-ton-olympiako-o-makkisik",
+"title": "Στην Ελλάδα για τον Ολυμπιακό ο ΜακΚίσικ",
+"published": "2026-12-16T07:05+00:00"
+},
+{
+"source": "novasports",
+"source_name": "Novasports",
+"url": "https://www.novasports.gr/sport/mpasket/event/euroleague/article/15292033/olympiakos-eftase-ellada-o-makkisik/",
+"title": "Ολυμπιακός: Έφτασε Ελλάδα ο ΜακΚίσικ!",
+"published": "2026-12-16T07:12+00:00"
+}
+],
 "id": "3a8293931664"
+},
+{
+"title": "Πρώτη μάχη Παναθηναϊκού-Ολυμπιακού στους τελικούς του Λιγκ Καπ «Νίκος Σαμαράς»",
+"url": "https://www.sdna.gr/bolei/1497194_proti-mahi-panathinaikoy-olympiakoy-stoys-telikoys-toy-ligk-kap-nikos-samaras",
+"source": "sdna",
+"source_name": "SDNA",
+"official": false,
+"published": "2026-12-16T07:00+00:00",
+"sport": "general",
+"snippet": "Η ώρα για την πρώτη μεγάλη μονομαχία του Παναθηναϊκού με τον Ολυμπιακό για το League Cup «Νίκος Σαμαράς» έφτασε. Οι δύο κορυφαίοι αντίπαλοι του...",
+"also": [],
+"id": "3dc1c7ed3d7e"
 },
 {
 "title": "Ολυμπιακός: Το Παρίσι φώναξε για μεταγραφή στον άσο",
@@ -5039,42 +5090,6 @@
 "snippet": "Οι Πειραιώτες θέλουν να παραμείνουν κοντά στην κορυφή της βαθμολογίας και να εκμεταλλευτούν τυχόν «στραβοπάτημα» του «αιωνίου» αντιπάλου στην Τούμπα, για να…",
 "also": [],
 "id": "470c53b8ca4d"
-},
-{
-"title": "Ολυμπιακός – ΠΑΟΚ: Η ώρα, το κανάλι – Δείτε το ματς ΕΔΩ",
-"url": "https://sportime.gr/basket/olimpiakos-paok-i-ora-to-kanali-dite-to-mats-edo?utm_source=rss&utm_medium=feed&utm_campaign=feed_all",
-"source": "sportime",
-"source_name": "Sportime",
-"official": false,
-"published": "2026-12-13T09:35+00:00",
-"sport": "basket",
-"snippet": "Ο Ολυμπιακός υποδέχεται τον αήττητο ΠΑΟΚ στη SUNEL Arena για τη 10η αγωνιστική της GBL. Η ώρα, το κανάλι και η LIVE μετάδοση του ντέρμπι.",
-"also": [],
-"id": "8a3903ef7629"
-},
-{
-"title": "Νικολακόπουλος: «Η πιθανή σύνθεση του Ολυμπιακού στο Περιστέρι»",
-"url": "http://www.sport-fm.gr/article/5167275",
-"source": "sport-fm",
-"source_name": "Sport FM",
-"official": false,
-"published": "2026-12-13T09:29+00:00",
-"sport": "general",
-"snippet": "Ο Κώστας Νικολακόπουλος στον bwinΣΠΟΡ FM 94,6 για την πιθανή ενδεκάδα του Ολυμπιακού με τον Ατρόμητο, την κόπωση των Φρόιλερ και Ζότα και την παράδοση των…",
-"also": [],
-"id": "cbd65d56fb36"
-},
-{
-"title": "ΠΑΟΚ: Οι έξι ξένοι και οι απόντες κόντρα στον Ολυμπιακό",
-"url": "https://sportday.gr/basket/368433_paok-oi-eksi-ksenoi-kai-oi-apontes-kontra-ston-olympiako.html",
-"source": "sportday",
-"source_name": "Sportday",
-"official": false,
-"published": "2026-12-13T09:13+00:00",
-"sport": "basket",
-"snippet": ": Ο Αντρέα Τρινκιέρι επέλεξε την εξάδα των ξένων του ΠΑΟΚ για την αναμέτρηση με τον Ολυμπιακό. Διαθέσιμος ο Φόστερ, εκτός Χουγκάζ και Περσίδης.",
-"also": [],
-"id": "c47b92a02292"
 }
 ]
 }
