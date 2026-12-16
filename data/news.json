@@ -1,5 +1,5 @@
 {
-"generated_at": "2026-12-16T20:15:05+00:00",
+"generated_at": "2026-12-16T20:30:15+00:00",
 "count": 400,
 "items": [
 {
@@ -47,7 +47,15 @@
 "published": "2026-12-16T19:20+00:00",
 "sport": "polo",
 "snippet": "Ο Ολυμπιακός πήρε την πρόκριση στην επόμενη φάση μετά από ένα συγκλονιστικό παιχνίδι απέναντι στην Σαμπατέλ, με τους \"ερυθρόλευκους\" να παίρνουν τη νίκη με…",
-"also": [],
+"also": [
+{
+"source": "novasports",
+"source_name": "Novasports",
+"url": "https://www.novasports.gr/sport/alla-spor/event/europi-alla-spor/article/15293185/prokrisi-thriler-kai-protia-se-nekro-xrono-gia-ton-olympiako-15-14-ti-sampantel/",
+"title": "Πρόκριση-θρίλερ και πρωτιά σε “νεκρό” χρόνο για τον Ολυμπιακό, 15-14 τη Σαμπαντέλ!",
+"published": "2026-12-16T20:14+00:00"
+}
+],
 "id": "a86e19363c32"
 },
 {
