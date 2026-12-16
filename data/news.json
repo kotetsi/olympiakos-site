@@ -1,7 +1,31 @@
 {
-"generated_at": "2026-12-16T16:27:28+00:00",
+"generated_at": "2026-12-16T16:42:34+00:00",
 "count": 400,
 "items": [
+{
+"title": "Ολυμπιακός: Η παρακάμερα από την μεγάλη βραδιά στο Παρίσι (video)",
+"url": "https://www.ertsports.gr/mpasket/euroleague/olympiakos-i-parakamera-apo-tin-megali-vradia-sto-parisi-video/",
+"source": "ertsports",
+"source_name": "ERT Sports",
+"official": false,
+"published": "2026-12-16T16:41+00:00",
+"sport": "basket",
+"snippet": "Η ΚΑΕ Ολυμπιακός δημοσίευσε την παρακάμερα από την χθεσινοβραδινή (15/12) αναμέτρηση με την Παρί για την 17η αγωνιστική της Euroleague, αποτυπώνοντας όσα…",
+"also": [],
+"id": "9d4b1541ff93"
+},
+{
+"title": "Παίκτες του Ολυμπιακού χάρισαν ξεχωριστές στιγμές σε μικρούς ασθενείς",
+"url": "https://www.ertsports.gr/podosfairo/paiktes-tou-olympiakou-xarisan-ksexoristes-stigmes-se-mikrous-astheneis/",
+"source": "ertsports",
+"source_name": "ERT Sports",
+"official": false,
+"published": "2026-12-16T16:26+00:00",
+"sport": "football",
+"snippet": "Μια ξεχωριστή πρωτοβουλία πραγματοποίησε την Τετάρτη (16/12) ο Ολυμπιακός, χαρίζοντας στιγμές χαράς και αισιοδοξίας σε μικρά παιδιά που νοσηλεύονται στο…",
+"also": [],
+"id": "b8d560d11463"
+},
 {
 "title": "Ο Ολυμπιακός δίπλα στα παιδιά της Παιδιατρικής Κλινικής του Ιατρικού Κέντρου Αθηνών",
 "url": "https://www.olympiacos.org/2026/12/16/o-olympiakos-dipla-sta-paidia-tis-paidiatrikis-klinikis-tou-iatrikou-kentrou-athinon/",
@@ -5031,52 +5055,6 @@
 "snippet": "Ο Χρήστος Μανδάς αποκαλύπτει το μυστικό της αλματωδούς εξέλιξής του στη Λάτσιο, αμέσως μετά τον θρίαμβο επί της Ρόμα που έφερε τους «λατσιάλι» στο +6.",
 "also": [],
 "id": "2fc98138a648"
-},
-{
-"title": "Live: Ατρόμητος - Ολυμπιακός",
-"url": "https://www.sdna.gr/podosfairo/1494369_live-atromitos-olympiakos",
-"source": "sdna",
-"source_name": "SDNA",
-"official": false,
-"published": "2026-12-13T14:45+00:00",
-"sport": "football",
-"snippet": "Ο Χρήστος Μανδάς αποκαλύπτει το μυστικό της αλματωδούς εξέλιξής του στη Λάτσιο, αμέσως μετά τον θρίαμβο επί της Ρόμα που έφερε τους «λατσιάλι» στο +6.",
-"also": [
-{
-"source": "ertsports",
-"source_name": "ERT Sports",
-"url": "https://www.ertsports.gr/super-league/live-atromitos-olympiakos-audio/",
-"title": "Live: Ατρόμητος – Ολυμπιακός (audio)",
-"published": "2026-12-13T14:50+00:00"
-},
-{
-"source": "ertsports",
-"source_name": "ERT Sports",
-"url": "https://www.ertsports.gr/super-league/live-atromitos-olympiakos-1-1-audio/",
-"title": "Live: Ατρόμητος – Ολυμπιακός 1-1 (audio)",
-"published": "2026-12-13T14:50+00:00"
-},
-{
-"source": "ertsports",
-"source_name": "ERT Sports",
-"url": "https://www.ertsports.gr/super-league/live-atromitos-olympiakos-1-2-audio/",
-"title": "Live: Ατρόμητος – Ολυμπιακός 1-2 (audio)",
-"published": "2026-12-13T14:50+00:00"
-}
-],
-"id": "839af3bc2d30"
-},
-{
-"title": "Ολυμπιακός: Ο Γιώργος Μπαρτζώκας απάντησε στην κριτική του Sportime ότι «καίει» τον Σάσα Βεζένκοφ",
-"url": "https://sportime.gr/olympiakos-bc/olimpiakos-o-giorgos-bartzokas-apantise-stin-kritiki-tou-sportime-oti-kei-ton-sasa-vezenkof?utm_source=rss&utm_medium=feed&utm_campaign=feed_all",
-"source": "sportime",
-"source_name": "Sportime",
-"official": false,
-"published": "2026-12-13T14:28+00:00",
-"sport": "general",
-"snippet": "Ο Γιώργος Μπαρτζώκας απάντησε στην κριτική για την επιβάρυνση του Σάσα Βεζένκοφ και απέδωσε την κόπωσή του στα παράθυρα της FIBA.",
-"also": [],
-"id": "c6d0e9d1345b"
 }
 ]
 }
