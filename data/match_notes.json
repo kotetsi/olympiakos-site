@@ -260,11 +260,11 @@
   "2026-12-15-pari-olympiakos": {
    "stakes": "Ο Ολυμπιακός μοιράζεται την κορυφή της EuroLeague με τον Παναθηναϊκό στο 12-4, μετά την ήττα στο ΟΑΚΑ που έκοψε σερί πέντε νικών. Η Παρί (10-6) είναι η πιο φορμαρισμένη ομάδα της διοργάνωσης με εννέα σερί νίκες, την τελευταία 80-75 επί της Ρεάλ, οπότε ένα διπλό στο Παρίσι θα κρατούσε τους Πειραιώτες ψηλά και θα σταματούσε το σερί της.",
    "absences": [
-    "Ολυμπιακός: ο Σάσα Βεζένκοφ (σπασμός στον δικέφαλο) δηλώθηκε διαθέσιμος στο δελτίο της 17ης αγωνιστικής μετά από δύο χαμένα ματς· τον τελικό λόγο έχει ο γιατρός της ομάδας.",
+    "Ολυμπιακός: ο Σάσα Βεζένκοφ ταξίδεψε στο Παρίσι αλλά δεν αγωνίστηκε, για να μη ρισκάρει την ενόχληση στον δικέφαλο.",
     "Ολυμπιακός: εκτός οι Μοντέρο (εγχείρηση στο γόνατο) και Ντόρσεϊ (εκτός αποστολής)· δεν ταξίδεψαν επίσης οι Μπουρνελές, Καραγιαννίδης και Πάπας.",
     "Παρί: εκτός ο Ετιέν και αμφίβολος ο Μαοζίνια Περέιρα, που έλειψαν και οι δύο από τις δύο προηγούμενες αγωνιστικές."
    ],
-   "updated": "2026-12-15",
+   "updated": "2026-12-16",
    "sources": [
     {
      "name": "Eurohoops",
@@ -317,6 +317,10 @@
     {
      "name": "Basketball News",
      "url": "https://basketball-news.gr/olympiacos-paris-dorsey-vezenkov/"
+    },
+    {
+     "name": "Sportime",
+     "url": "https://sportime.gr/basket/olimpiakos-o-bartzokas-anakinose-pote-ine-i-epistrofi-tou-vezenkof"
     }
    ]
   },
@@ -385,66 +389,111 @@
    }
   },
   "2026-12-16-panathinaikos-olympiakos": {
-   "stakes": "Πρώτος από τους δύο τελικούς του Novibet League Cup «Νίκος Σαμαράς» ανδρών, στο κλειστό του Μετς· ο δεύτερος μεταφέρθηκε στις 22/12 στο Ρέντη. Ο Ολυμπιακός, που πέρασε από τον Μίλωνα με 3-0 στον ημιτελικό, παίζει τον 11ο τελικό του στον θεσμό και κυνηγά το 9ο τρόπαιο, ενώ ο Παναθηναϊκός (3-1 τον ΟΦΗ στο Ηράκλειο) διεκδικεί το 5ο.",
-   "updated": "2026-12-15",
+   "stakes": "Πρώτος από τους δύο τελικούς του Novibet League Cup «Νίκος Σαμαράς» ανδρών, στο κλειστό του Μετς· ο δεύτερος γίνεται στις 22/12 στον Ρέντη. Με μία νίκη για κάθε ομάδα, όποια κι αν είναι τα σκορ, ο τίτλος κρίνεται σε χρυσό σετ 15 πόντων μετά τον δεύτερο αγώνα. Ο Ολυμπιακός, νικητής των δύο τελευταίων διοργανώσεων, κυνηγά το 9ο τρόπαιο και ο Παναθηναϊκός το 5ο.",
+   "updated": "2026-12-16",
    "sources": [
-    {
-     "name": "Greekvolley.gr",
-     "url": "https://greekvolley.gr/stous-telikous-tou-league-cup-o-olybiakos-apenanti-ston-panathinaiko-gia-ton-9o-titlo-tou/"
-    },
-    {
-     "name": "SDNA",
-     "url": "https://www.sdna.gr/bolei/1492653_panathinaikos-olympiakos-tote-tha-ginoyn-oi-telikoi-toy-league-cup"
-    },
     {
      "name": "Sport24",
      "url": "https://www.sport24.gr/volley/novibet-league-cup-nikos-samaras-allaxe-i-imerominia-tou-defterou-telikou-anamesa-se-olimpiako-kai-panathinaiko/"
     },
     {
-     "name": "Athletiko",
-     "url": "https://www.athletiko.gr/allagi-ston-deytero-teliko-toy-league-cup-nikos-samaras-i-nea-imerominia-ki-ora-122537"
+     "name": "in.gr",
+     "url": "https://www.in.gr/2026/12/16/sports/panathinaikos-olympiakos-sto-mets-i-proti-maxi-tou-ligk-kap"
+    },
+    {
+     "name": "ERT Sports",
+     "url": "https://www.ertsports.gr/bolei/volley-league-gynaikon/panathinaikos-kai-olympiakos-rixnontai-sti-maxi-ton-telikon-tou-league-cup-nikos-samaras/"
     }
    ]
   },
   "2026-12-17-olympiakos-le-kane": {
-   "stakes": "Πρώτος αγώνας για τους «16» του CEV Challenge Cup γυναικών, στο «Μελίνα Μερκούρη»· η ρεβάνς με τη γαλλική Βίρτους Λε Κανέ γίνεται στη Γαλλία στις 12 Ιανουαρίου. Ο Ολυμπιακός πέρασε στη φάση αυτή αποκλείοντας την Απόλλο 8 και θέλει καθαρή νίκη στην έδρα του για να ταξιδέψει με αβαντάζ, λίγες μέρες μετά την ήττα από τον ΠΑΟΚ στη Μίκρα.",
-   "updated": "2026-12-14",
+   "stakes": "Πρώτος αγώνας για τους «16» του CEV Challenge Cup γυναικών, στο «Μελίνα Μερκούρη»· η ρεβάνς με τη Λε Κανέ γίνεται στη Γαλλία στις 12 Ιανουαρίου. Η γαλλική ομάδα είναι 5η στο πρωτάθλημά της με 24 βαθμούς, τρεις από την κορυφή, και έρχεται από νίκη 3-2 επί της Μιλούζ. Ο Ολυμπιακός, που απέκλεισε την Απόλλο 8, θέλει προβάδισμα πριν από το ταξίδι.",
+   "updated": "2026-12-16",
    "sources": [
-    {
-     "name": "Athletiko",
-     "url": "https://www.athletiko.gr/panathinaikos-olympiakos-zaon-kai-thira-synechizoyn-sto-cev-challenge-cup-oi-epomenoi-antipaloi-stis-16-120005"
-    },
     {
      "name": "Sport24",
      "url": "https://www.sport24.gr/volley/olimpiakos-apollo-8-3-0-me-epivlitiko-tropo-stous-16-tou-challenge-cup-oi-erithrolefkes/"
+    },
+    {
+     "name": "Gazzetta",
+     "url": "https://www.gazzetta.gr/gwomen/volleyball/2595154/eyropaika-kypella-ebdomada-gemati-agones-me-5-omades-na-paleyoyn-gia"
+    },
+    {
+     "name": "SpikeLive",
+     "url": "https://spikelive.fr/ligue/laf"
     }
    ]
   },
   "2026-12-18-olympiakos-partizan": {
-   "stakes": "Αγώνας για τη 18η αγωνιστική της EuroLeague στον Πειραιά, με δύο ομάδες από την πρώτη εξάδα. Μετά από 16 αγωνιστικές ο Ολυμπιακός ήταν στην κορυφή με 12-4, μαζί με τον Παναθηναϊκό, και η Παρτίζαν 6η με 10-6 μετά τη νίκη της επί της Μπαρτσελόνα (83-76). Οι Πειραιώτες έχουν 6-2 στην έδρα τους φέτος και με νίκη κρατούν πίσω τους έναν άμεσο διεκδικητή της εξάδας.",
+   "stakes": "Μετά το 71-64 στο Παρίσι ο Ολυμπιακός έχει ρεκόρ 13-4 στη EuroLeague και υποδέχεται για τη 18η αγωνιστική την Παρτίζαν, που έπεσε στο 10-7 με την ήττα 89-76 από την Εφές στην Πόλη. Οι Πειραιώτες έχουν 6-2 στην έδρα τους και με νίκη θα βρεθούν τέσσερις νίκες μπροστά από τους Σέρβους, έναν από τους διεκδικητές της εξάδας.",
    "absences": [
-    "Ολυμπιακός: εκτός για μεγάλο διάστημα ο Μοντέρο (εγχείρηση στο γόνατο).",
-    "Παρτίζαν: οι Βιλντόζα (πρόβλημα στο χέρι) και Νάκιτς δεν ταξίδεψαν στην Πόλη για το ματς της 15/12 με την Εφές· η κατάστασή τους για τον Πειραιά δεν έχει ανακοινωθεί."
+    "Ολυμπιακός: ο Βεζένκοφ, που έχασε τα τρία τελευταία ματς λόγω ενόχλησης στον δικέφαλο, θα παίξει σύμφωνα με τον Γιώργο Μπαρτζώκα.",
+    "Ολυμπιακός: εκτός για λίγο καιρό ακόμα ο Μοντέρο (εγχείρηση στο γόνατο). Ο Ντόρσεϊ έμεινε εκτός στο Παρίσι για λόγους που δεν αφορούν τραυματισμό και η συμμετοχή του δεν έχει ξεκαθαριστεί.",
+    "Παρτίζαν: ο Βιλντόζα έσπασε μετακάρπιο στο αριστερό χέρι στις αρχές Δεκεμβρίου και χρειαζόταν χειρουργείο. Ο Νάκιτς έλειψε από το ματς με την Εφές και δεν υπάρχει νεότερη ενημέρωση."
    ],
    "sources": [
-    {
-     "name": "Gazzetta",
-     "url": "https://www.gazzetta.gr/basketball/euroleague/2594418/euroleague-i-bathmologia-meta-ti-niki-toy-panathinaikoy-epi-toy"
-    },
     {
      "name": "Eurohoops",
      "url": "https://www.eurohoops.net/en/euroleague/2049866/injury-report-round-17-vezenkov-stevens-carr-back-available/"
     },
     {
-     "name": "24sedam",
-     "url": "https://24sedam.rs/sport/kosarka/495034/najava-utakmice-efes-partizan/vest"
-    },
-    {
      "name": "basketballstats.eu",
      "url": "https://basketballstats.eu"
+    },
+    {
+     "name": "Newsit",
+     "url": "https://www.newsit.gr/athlitika/i-vathmologia-tis-euroleague-meta-ti-niki-tou-olympiakou-kai-to-epiko-diplo-tis-mpagern-monaxou-epi-tis-real-madritis/4848718/"
+    },
+    {
+     "name": "Sportime",
+     "url": "https://sportime.gr/basket/olimpiakos-o-bartzokas-anakinose-pote-ine-i-epistrofi-tou-vezenkof"
+    },
+    {
+     "name": "Onsports",
+     "url": "https://www.onsports.gr/basket/euroleague/story/881520/bartzokas-sti-syn-typou-o-vezenkof-tha-paiksei-sigoura-tin-paraskevi-prepei-na-prosarmozomaste"
+    },
+    {
+     "name": "B92",
+     "url": "https://www.b92.net/sport/kosarka/euroleague/290769/luka-vildosa-mora-na-operaciju-metakarpalne-kosti-leve-ruke/vest"
+    },
+    {
+     "name": "K1",
+     "url": "https://www.k1info.rs/sport/kosarka/144943/penjaroja-pred-efes/vest"
     }
    ],
-   "updated": "2026-12-15"
+   "updated": "2026-12-16"
+  },
+  "2026-12-19-olympiakos-v-paok-v": {
+   "stakes": "Αγώνας για τη 16η αγωνιστική της Super League 2, ανάμεσα σε δύο ομάδες που τις χωρίζει ένας βαθμός: ο Ολυμπιακός Β' είναι 12ος με 14 και ο ΠΑΟΚ Β' 13ος με 13. Οι «ερυθρόλευκοι» μετρούν δύο σερί νίκες, την τελευταία 5-2 επί του Πύργου με χατ τρικ του Χρήστου Λιάτσου, ενώ ο ΠΑΟΚ Β' έρχεται από ήττα 2-0 από την Athens Kallithea.",
+   "sources": [
+    {
+     "name": "Agones.gr",
+     "url": "https://agones.gr/news/145283/super_league_2_i_bathmologia_kai_ta_apotelesmata_meta_to_telos_tis_15is_agonistikis"
+    },
+    {
+     "name": "Athlos News",
+     "url": "https://athlosnews.gr/1102909/super-league-2-o-olybiakos-v-kerase-5ara-ton-pyrgo-kai-anevainei-o-panionios-lygise-tin-ellas-syrou-kai-i-athens-kallithea-ton-paok-v"
+    }
+   ],
+   "updated": "2026-12-16"
+  },
+  "2026-12-19-olympiakos-kifisia": {
+   "stakes": "Αγώνας για την 9η αγωνιστική της Volley League. Μετά από οκτώ αγωνιστικές ο Ολυμπιακός έχει 19 βαθμούς, όσους και ο Φλοίσβος, δύο λιγότερους από τον αήττητο Παναθηναϊκό, και στο τελευταίο του ματς πρωταθλήματος κέρδισε 3-0 τον ΟΦΗ στην Κρήτη. Η Κηφισιά είναι 7η με 11 βαθμούς και έρχεται από το 3-1 επί του Ρεθύμνου.",
+   "sources": [
+    {
+     "name": "Athletiko",
+     "url": "https://www.athletiko.gr/i-kalamata-ekleise-me-niki-tin-8i-agonistiki-o-panathinaikos-ekane-to-8-8-sti-novibet-volley-league-122238"
+    },
+    {
+     "name": "SDNA",
+     "url": "https://www.sdna.gr/bolei/1496116_bathmologia-den-koynaei-apo-tin-koryfi-o-aittitos-panathinaikos-deyteroi-olympiakos"
+    },
+    {
+     "name": "Sportsx",
+     "url": "https://sportsx.gr/volley-league"
+    }
+   ],
+   "updated": "2026-12-16"
   }
  }
 }
