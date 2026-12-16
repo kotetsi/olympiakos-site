@@ -1,18 +1,38 @@
 {
-"generated_at": "2026-12-16T14:56:08+00:00",
+"generated_at": "2026-12-16T15:11:17+00:00",
 "count": 400,
 "items": [
 {
-"title": "Το… δικαστικό ανακοινωθέν του Ολυμπιακού: «Η ΚΑΕ Παναθηναϊκός έχει κάνει δύο ακόμα καταγγελίες εναντίον του Γιώργου Μπαρτζώκα»",
-"url": "https://sportday.gr/basket/368773_to-dikastiko-anakoinothen-tou-olympiakou-i-kae-panathinaikos-echei-kanei-dyo-akoma-katangelies-enantion-tou-giorgou-mpartzoka.html",
+"title": "Ολυμπιακός: Σφήνα της Λα Κορούνια και πρόσκληση στον Αντρέ Λουίζ",
+"url": "https://www.sdna.gr/podosfairo/1497342_olympiakos-sfina-tis-la-koroynia-kai-prosklisi-ston-antre-loyiz",
+"source": "sdna",
+"source_name": "SDNA",
+"official": false,
+"published": "2026-12-16T15:03+00:00",
+"sport": "football",
+"snippet": "Η ισπανική ομάδα μπαίνει δυναμικά στη διεκδίκηση του 20χρονου χαφ της Κορίνθιανς, την ώρα που η Νάπολι εντείνει τις προσπάθειες για την απόκτησή του....",
+"also": [],
+"id": "108af486560e"
+},
+{
+"title": "ΚΑΕ Ολυμπιακός: «Η ΚΑΕ Παναθηναϊκός έχει κάνει δύο ακόμα καταγγελίες εναντίον του Γιώργου Μπαρτζώκα»",
+"url": "https://www.ertsports.gr/mpasket/gbl/kae-olympiakos-i-kae-panathinaikos-exei-kanei-dyo-akoma-kataggelies-enantion-tou-giorgou-mpartzoka/",
+"source": "ertsports",
+"source_name": "ERT Sports",
+"official": false,
+"published": "2026-12-16T14:45+00:00",
+"sport": "basket",
+"snippet": "Η ΚΑΕ Ολυμπιακός εξέδωσε ανακοίνωση, την οποία ονόμασε \"δικαστικό ανακοινωθέν\", ενημερώνοντας πως η ΚΑΕ Παναθηναϊκός προέβη σε δύο ακόμη καταγγελίες εναντίον…",
+"also": [
+{
 "source": "sportday",
 "source_name": "Sportday",
-"official": false,
-"published": "2026-12-16T14:54+00:00",
-"sport": "basket",
-"snippet": "Τι αναφέρει η «ερυθρόλευκη» ΚΑΕ",
-"also": [],
-"id": "c864ac3b7b97"
+"url": "https://sportday.gr/basket/368773_to-dikastiko-anakoinothen-tou-olympiakou-i-kae-panathinaikos-echei-kanei-dyo-akoma-katangelies-enantion-tou-giorgou-mpartzoka.html",
+"title": "Το… δικαστικό ανακοινωθέν του Ολυμπιακού: «Η ΚΑΕ Παναθηναϊκός έχει κάνει δύο ακόμα καταγγελίες εναντίον του Γιώργου Μπαρτζώκα»",
+"published": "2026-12-16T14:54+00:00"
+}
+],
+"id": "ea942332b8bd"
 },
 {
 "title": "Ολυμπιακός: Δύο νέες καταγγελίες του Παναθηναϊκού για τον Μπαρτζώκα",
@@ -23,7 +43,15 @@
 "published": "2026-12-16T14:42+00:00",
 "sport": "basket",
 "snippet": "Νέες καταγγελίες της ΚΑΕ Παναθηναϊκός εις βάρος του Γιώργου Μπαρτζώκα. The post Ολυμπιακός: Δύο νέες καταγγελίες του Παναθηναϊκού για τον Μπαρτζώκα appeared…",
-"also": [],
+"also": [
+{
+"source": "novasports",
+"source_name": "Novasports",
+"url": "https://www.novasports.gr/sport/mpasket/event/euroleague/article/15292665/olympiakos-dyo-nees-kataggelies-tou-panathinaikou-ston-mpartzoka/",
+"title": "Ολυμπιακός: «Δύο νέες καταγγελίες του Παναθηναϊκού στον Μπαρτζώκα»",
+"published": "2026-12-16T14:58+00:00"
+}
+],
 "id": "02b6f389e361"
 },
 {
@@ -5041,18 +5069,6 @@
 "snippet": "Οι επιλογές του Ιμανόλ Αλγουαθίλ για τον εκτός έδρας αγώνα με τον Ατρόμητο (17:00), για την 14η αγωνιστική.",
 "also": [],
 "id": "2c44c053e17f"
-},
-{
-"title": "Ολυμπιακός: Οι 11 του Αλγκουαθίλ για το ματς με τον Ατρόμητο",
-"url": "https://www.gazzetta.gr/football/superleague/2594414/olympiakos-oi-11-toy-algkoyathil-gia-mats-me-ton-atromito",
-"source": "gazzetta",
-"source_name": "Gazzetta",
-"official": false,
-"published": "2026-12-13T13:59+00:00",
-"sport": "football",
-"snippet": "Ο Βάσκος τεχνικός Ιμανόλ Αλγκουαθίλ, πήρε τις αποφάσεις του για τον καταρτισμό της βασικής 11άδας της ομάδας του Ολυμπιακού με τον Ατρόμητο.",
-"also": [],
-"id": "ee5b2e23f825"
 }
 ]
 }
