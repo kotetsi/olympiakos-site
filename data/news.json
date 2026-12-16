@@ -1,7 +1,31 @@
 {
-"generated_at": "2026-12-16T11:39:10+00:00",
+"generated_at": "2026-12-16T11:54:18+00:00",
 "count": 400,
 "items": [
+{
+"title": "Μπαρτζώκας: Συνάντησε τον δημιουργό του πίνακα «Μπαρτζωκόντα»",
+"url": "https://www.gazzetta.gr/basketball/euroleague/2595679/mpartzokas-synantise-ton-dimioyrgo-toy-pinaka-mpartzokonta",
+"source": "gazzetta",
+"source_name": "Gazzetta",
+"official": false,
+"published": "2026-12-16T11:41+00:00",
+"sport": "basket",
+"snippet": "Ο οπαδός του Ολυμπιακού που δημιούργησε το έργο τέχνης, «Μόνα Λίζα» του Λεονάρντο ντα Βίντσι, σε μορφή του Γιώργου Μπαρτζώκα, συνάντησε από κοντά τον προπονητή…",
+"also": [],
+"id": "03c1f3ff5b36"
+},
+{
+"title": "Νικολακόπουλος: «Οι παίκτες του Ολυμπιακού πρέπει να συνεκτιμήσουν τη… γενναιοδωρία του Ιμανόλ»",
+"url": "http://www.sport-fm.gr/article/5167987",
+"source": "sport-fm",
+"source_name": "Sport FM",
+"official": false,
+"published": "2026-12-16T11:33+00:00",
+"sport": "general",
+"snippet": "Ακούστε το ρεπορτάζ του Ολυμπιακού από τον Κώστα Νικολακόπουλο στον bwinΣΠΟΡ FM 94,6.",
+"also": [],
+"id": "797aa8514820"
+},
 {
 "title": "Ολυμπιακος: Αφού το έχει με τα νούμερα, πρέπει να τα βρει!",
 "url": "https://www.gazzetta.gr/football/superleague/2595659/olympiakos-afoy-ehei-me-ta-noymera-prepei-na-ta-brei",
@@ -5037,38 +5061,6 @@
 "snippet": "",
 "also": [],
 "id": "24d8c512df34"
-},
-{
-"title": "Τρινκιέρι: «Είμαστε ανταγωνιστικοί, αλλά θέλει χρόνια για να καλύψεις το χάσμα με Ολυμπιακό και Παναθηναϊκό»",
-"url": "http://www.sport-fm.gr/article/5167331",
-"source": "sport-fm",
-"source_name": "Sport FM",
-"official": false,
-"published": "2026-12-13T13:26+00:00",
-"sport": "general",
-"snippet": "Ο Αντρέα Τρινκιέρι θεωρεί πως ο ΠΑΟΚ χρειάζεται ακόμη προσπάθεια για να καλύψει τη διαφορά από Ολυμπιακό και Παναθηναϊκό.",
-"also": [
-{
-"source": "eurohoops",
-"source_name": "Eurohoops",
-"url": "https://www.eurohoops.net/el/heba-el/2048992/trinkieri-an-den-pernis-ta-rimpaount-den-echis-oxigono/",
-"title": "Τρινκιέρι για Ολυμπιακό & Παναθηναϊκό: “Είμαστε έτοιμοι να ανταγωνιστούμε, αλλά θέλει χρόνια να μειώσεις το χάσμα”",
-"published": "2026-12-13T13:28+00:00"
-}
-],
-"id": "d222defd0fc8"
-},
-{
-"title": "Ολυμπιακός – ΠΑΟΚ: Ο Ντόρσεϊ με μαύρη και όχι κόκκινη φόρμα…",
-"url": "https://sportime.gr/basket/olimpiakos-paok-o-ntorsei-me-mavri-ke-ochi-kokkini-forma?utm_source=rss&utm_medium=feed&utm_campaign=feed_all",
-"source": "sportime",
-"source_name": "Sportime",
-"official": false,
-"published": "2026-12-13T13:24+00:00",
-"sport": "basket",
-"snippet": "Ο Τάιλερ Ντόρσεϊ παρακολούθησε με μαύρη φόρμα το Ολυμπιακός – ΠΑΟΚ, την ώρα που αναμένονται εξελίξεις σχετικά με την πιθανή μετακίνησή του στον Δικέφαλο.",
-"also": [],
-"id": "a62d21620433"
 }
 ]
 }
