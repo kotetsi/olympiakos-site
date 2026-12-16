@@ -1,7 +1,19 @@
 {
-"generated_at": "2026-12-16T22:31:22+00:00",
+"generated_at": "2026-12-16T22:46:30+00:00",
 "count": 400,
 "items": [
+{
+"title": "Τζόουνς: Απάντησε για το ενδιαφέρον του Ολυμπιακού!",
+"url": "https://www.novasports.gr/sport/mpasket/event/euroleague/article/15293622/tzoouns-apantise-gia-to-endiaferon-tou-olympiakou/",
+"source": "novasports",
+"source_name": "Novasports",
+"official": false,
+"published": "2026-12-16T22:41+00:00",
+"sport": "basket",
+"snippet": "Ο Κρις Τζόουνς ήταν ο απόλυτος πρωταγωνιστής της νίκης του Ερυθρού Αστέρα απέναντι στον Παναθηναϊκό, οδηγώντας την ομάδα του σε ένα σπουδαίο αποτέλεσμα στο…",
+"also": [],
+"id": "fa40441e94ff"
+},
 {
 "title": "Ο μεταγραφικός στόχος του Ολυμπιακού «σκότωσε» τον Παναθηναϊκό: Όλα όσα έκανε ο Κρις Τζόουνς",
 "url": "https://sportday.gr/basket/368855_o-metagrafikos-stochos-tou-olympiakou-skotose-ton-panathinaiko-ola-osa-ekane-o-kris-tzoouns.html",
@@ -5013,18 +5025,6 @@
 "snippet": "Έντονη κινητικότητα επικρατεί στο στρατόπεδο του Ολυμπιακού τις τελευταίες μέρες, καθώς οι πρωταθλητές Ελλάδας και Ευρώπης αναζητούν δύο ποιοτικές ...",
 "also": [],
 "id": "90e6a4122a05"
-},
-{
-"title": "Πέρασε από το Περιστέρι ο Θρύλος",
-"url": "https://www.olympiacos.org/2026/12/13/perase-apo-to-peristeri-o-thrylos-2/",
-"source": "olympiacos-org",
-"source_name": "Olympiacos.org",
-"official": true,
-"published": "2026-12-13T17:52+00:00",
-"sport": "football",
-"snippet": "Εκτός έδρας νίκη του Ολυμπιακού επί του Ατρομήτου με 2-1, για τη 14η αγωνιστική της Stoiximan Super League.",
-"also": [],
-"id": "6017744a2f21"
 }
 ]
 }
