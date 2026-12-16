@@ -1,7 +1,19 @@
 {
-"generated_at": "2026-12-16T06:51:22+00:00",
+"generated_at": "2026-12-16T07:06:31+00:00",
 "count": 400,
 "items": [
+{
+"title": "Ολυμπιακός: Έφτασε Ελλάδα ο ΜακΚίσικ",
+"url": "https://www.gazzetta.gr/basketball/euroleague/2595609/olympiakos-eftase-ellada-o-makkisik",
+"source": "gazzetta",
+"source_name": "Gazzetta",
+"official": false,
+"published": "2026-12-16T07:00+00:00",
+"sport": "basket",
+"snippet": "Στην Ελλάδα βρίσκεται από το πρωί της Τετάρτης (16/12) ο Σακίλ ΜακΚίσικ, προκειμένου φορέσει εκ νέου τα «ερυθρόλευκα» για λογαριασμού του Ολυμπιακού.",
+"also": [],
+"id": "3a8293931664"
+},
 {
 "title": "Ολυμπιακός: Το Παρίσι φώναξε για μεταγραφή στον άσο",
 "url": "https://sportime.gr/olimpiakos/olimpiakos-to-parisi-fonaxe-gia-metagrafi-ston-aso?utm_source=rss&utm_medium=feed&utm_campaign=feed_all",
@@ -5063,18 +5075,6 @@
 "snippet": ": Ο Αντρέα Τρινκιέρι επέλεξε την εξάδα των ξένων του ΠΑΟΚ για την αναμέτρηση με τον Ολυμπιακό. Διαθέσιμος ο Φόστερ, εκτός Χουγκάζ και Περσίδης.",
 "also": [],
 "id": "c47b92a02292"
-},
-{
-"title": "ΠΑΟΚ: “Μέσα” Άντερσον & Φόστερ με Ολυμπιακό, γαστρεντερίτιδα ο Χουγκάζ",
-"url": "https://www.eurohoops.net/el/heba-el/2048834/paok-mesa-anterson-foster-me-olimpiako-gastrenteritida-o-chougkaz/",
-"source": "eurohoops",
-"source_name": "Eurohoops",
-"official": false,
-"published": "2026-12-13T09:08+00:00",
-"sport": "basket",
-"snippet": "Με τους Τζάστιν Άντερσον & Μάρκους Φόστερ, αλλά χωρίς τον Νίκο Χουγκάζ μεταξύ άλλων, o ΠΑΟΚ (9-0) στο παιχνίδι με τον Ολυμπιακό (8-1 & -2β.) στη SUNEL Arena…",
-"also": [],
-"id": "c21ee78936b2"
 }
 ]
 }
