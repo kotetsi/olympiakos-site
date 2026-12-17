@@ -1,7 +1,85 @@
 {
-"generated_at": "2026-12-17T14:26:52+00:00",
+"generated_at": "2026-12-17T14:42:14+00:00",
 "count": 400,
 "items": [
+{
+"title": "Καταγγελία του Ολυμπιακού στην UEFA για ΕΠΟ και ΚΕΔ",
+"url": "https://www.sdna.gr/podosfairo/1497683_kataggelia-toy-olympiakoy-stin-uefa-gia-gkagkatsi-kai-lanoya",
+"source": "sdna",
+"source_name": "SDNA",
+"official": false,
+"published": "2026-12-17T14:31+00:00",
+"sport": "football",
+"snippet": "Καταγγελία στην UEFA κατά της ΕΠΟ και την ΚΕΔ έχει καταθέσει η ΠΑΕ Ολυμπιακός.",
+"also": [],
+"id": "9451cb2c82c6"
+},
+{
+"title": "Παναιτωλικός: Με τη στήριξη του κόσμου του στο «Γ. Καραϊσκάκης» κόντρα στον Ολυμπιακό",
+"url": "https://www.novasports.gr/sport/podosfairo/event/super-league-1/article/15294337/panaitolikos-me-ti-stiriksi-tou-kosmou-tou-sto-g-karaiskakis-kontra-ston-olympiako/",
+"source": "novasports",
+"source_name": "Novasports",
+"official": false,
+"published": "2026-12-17T14:30+00:00",
+"sport": "football",
+"snippet": "Η ομάδα του Αγρινίου ετοιμάζεται να ολοκληρώσει τη χρονιά των 100 ετών από την ίδρυση του συλλόγου με μια απαιτητική δοκιμασία στο «Γεώργιος Καραϊσκάκης». Στον…",
+"also": [],
+"id": "422b0fe26cfd"
+},
+{
+"title": "Καταγγελία του Ολυμπιακού στην UEFA για Γκαγκάτση-Λανουά!",
+"url": "http://www.sport-fm.gr/article/5168263",
+"source": "sport-fm",
+"source_name": "Sport FM",
+"official": false,
+"published": "2026-12-17T14:30+00:00",
+"sport": "general",
+"snippet": "Επιστολή στην οποία μιλούν για «οργανωμένο σχέδιο» με πρωταγωνιστές τον πρόεδρο της ΕΠΟ και τον αρχιδιαιτητή, καταγγέλλουν παράνομους ορισμούς και ζητούν…",
+"also": [
+{
+"source": "ertsports",
+"source_name": "ERT Sports",
+"url": "https://www.ertsports.gr/omades/olympiakos/kataggelia-tou-olympiakou-stin-uefa-gia-gkagkatsi-kai-lanoua-zita-allagi-tis-ked/",
+"title": "Καταγγελία του Ολυμπιακού στην UEFA για Γκαγκάτση και Λανουά, ζητά αλλαγή της ΚΕΔ",
+"published": "2026-12-17T14:30+00:00"
+},
+{
+"source": "sportime",
+"source_name": "Sportime",
+"url": "https://sportime.gr/epo-diaitisia/olimpiakos-katangelia-stin-uefa-gia-lanoua-ke-gkagkatsi-zita-allages-stin-ked?utm_source=rss&utm_medium=feed&utm_campaign=feed_all",
+"title": "Ολυμπιακός: Καταγγελία στην UEFA για Λανουά και Γκαγκάτση – Ζητά αλλαγές στην ΚΕΔ!",
+"published": "2026-12-17T14:31+00:00"
+},
+{
+"source": "novasports",
+"source_name": "Novasports",
+"url": "https://www.novasports.gr/sport/podosfairo/event/super-league-1/article/15294341/olympiakos-kataggelia-stin-uefa-gia-gkagkatsi-kai-lanoua/",
+"title": "Ολυμπιακός: Καταγγελία στην UEFA για Γκαγκάτση και Λανουά!",
+"published": "2026-12-17T14:33+00:00"
+}
+],
+"id": "5936b43b734b"
+},
+{
+"title": "Ολυμπιακός: Σοβαρότατες καταγγελίες σε UEFA για Γκαγκάτση και Λανουά!",
+"url": "https://sportday.gr/podosfairo/368901_olympiakos-katangelia-kolafos-se-uefa-gia-gkagkatsi-kai-lanoua.html",
+"source": "sportday",
+"source_name": "Sportday",
+"official": false,
+"published": "2026-12-17T14:28+00:00",
+"sport": "football",
+"snippet": "Ο Ολυμπιακός δεν κάθεται με σταυρωμένα τα χέρια για την κατάσταση που επικρατεί στο ελληνικό ποδόσφαιρο και προχωρά με αποφασιστικά βήματα.",
+"also": [
+{
+"source": "gazzetta",
+"source_name": "Gazzetta",
+"url": "https://www.gazzetta.gr/football/superleague/2595990/olympiakos-sobares-kataggelies-me-epistoli-stin-uefa-gia-lanoya",
+"title": "Ολυμπιακός: Σοβαρές καταγγελίες με επιστολή στην UEFA για Λανουά - Γκαγκάτση!",
+"published": "2026-12-17T14:30+00:00"
+}
+],
+"id": "7981d25fbfb8"
+},
 {
 "title": "Ολυμπιακός: Ο Σκελότο, το... βαρύ επώνυμο και οι «σειρήνες» από την Αργεντινή",
 "url": "https://www.sdna.gr/podosfairo/1497680_olympiakos-o-skeloto-bary-eponymo-kai-oi-seirines-apo-tin-argentini",
@@ -4984,54 +5062,6 @@
 "snippet": "Με 13 παίκτες αναχωρεί σήμερα (14/12) ο Ολυμπιακός για το Παρίσι, ενόψει του αγώνα κόντρα στην Παρί. Μέσα ο Βεζένκοβ, εκτός ο Ντόρσεϊ.",
 "also": [],
 "id": "f2a7b4701083"
-},
-{
-"title": "«Ερυθρόλευκο» πάρτι στην κερκίδα: Η παρακάμερα του Ολυμπιακού από τη νίκη απέναντι στον ΠΑΟΚ",
-"url": "http://www.sport-fm.gr/article/5167590",
-"source": "sport-fm",
-"source_name": "Sport FM",
-"official": false,
-"published": "2026-12-14T12:39+00:00",
-"sport": "general",
-"snippet": "Ο Ολυμπιακός φιλοξένησε τον ΠΑΟΚ στη SUNEL Arena και, με μία εξαιρετική εμφάνιση, πήρε τη νίκη με 76-61. Δείτε την παρακάμερα της αναμέτρησης.",
-"also": [],
-"id": "e805519467ec"
-},
-{
-"title": "Ολυμπιακός: Το πρώτο του Φορτούνη, ο κρυφός άσος Σα και ο «τελικός» με ΑΕΚ",
-"url": "https://www.gazzetta.gr/football/superleague/2594979/olympiakos-proto-toy-fortoyni-o-kryfos-asos-sa-kai-o-telikos-me-aek",
-"source": "gazzetta",
-"source_name": "Gazzetta",
-"official": false,
-"published": "2026-12-14T12:30+00:00",
-"sport": "football",
-"snippet": "Ο Αλέξης Βιρβίλης εξηγεί στο blog του στο gazzetta.gr όλα όσα έγιναν στο Περιστέρι με μεγάλο πρωταγωνιστή τον Κώστα Φορτούνη και «συνοδοιπόρο» τον Γκουστάβο…",
-"also": [],
-"id": "48137754919e"
-},
-{
-"title": "Ολυμπιακός - ΠΑΟΚ: Η παρακάμερα των «ερυθρόλευκων»",
-"url": "https://www.gazzetta.gr/basketball/basket-league/2595086/olympiakos-paok-i-parakamera-ton-erythroleykon",
-"source": "gazzetta",
-"source_name": "Gazzetta",
-"official": false,
-"published": "2026-12-14T12:28+00:00",
-"sport": "basket",
-"snippet": "Η ΚΑΕ Ολυμπιακός δημοσίευσε την παρακάμερα από την αναμέτρηση κόντρα στον ΠΑΟΚ, για την 10η αγωνιστική της GBL.",
-"also": [],
-"id": "44ea8d2de6f9"
-},
-{
-"title": "Ολυμπιακός: Φορτούνης πρωταθλήματος!",
-"url": "https://sportday.gr/podosfairo/368526_olympiakos-fortounis-protathlimatos.html",
-"source": "sportday",
-"source_name": "Sportday",
-"official": false,
-"published": "2026-12-14T12:23+00:00",
-"sport": "football",
-"snippet": "Τα όσα έκανε ο Κώστας Φορτούνης απέναντι στον Ατρόμητο... δεν είχαν λογική, όμως ο Ολυμπιακός πρέπει να αποκτήσει και άλλες σταθερές.",
-"also": [],
-"id": "41a77a14422d"
 }
 ]
 }
