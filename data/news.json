@@ -1,7 +1,19 @@
 {
-"generated_at": "2026-12-17T07:22:26+00:00",
+"generated_at": "2026-12-17T07:37:39+00:00",
 "count": 400,
 "items": [
+{
+"title": "Ολυμπιακός: Η ρήτρα του Αλεράντρο που δεν ενεργοποιήθηκε",
+"url": "https://sportime.gr/olimpiakos/olimpiakos-i-ritra-tou-alerantro-pou-den-energopiithike?utm_source=rss&utm_medium=feed&utm_campaign=feed_all",
+"source": "sportime",
+"source_name": "Sportime",
+"official": false,
+"published": "2026-12-17T07:31+00:00",
+"sport": "general",
+"snippet": "Η Ιντερνασιονάλ δεν υποχρεώνεται να αγοράσει τον Αλεράντρο, σύμφωνα με το Globo. Τι αναφέρει η ΤΣΣΚΑ Μόσχας για τον δανεισμό και γιατί αφορά τον Ολυμπιακό.",
+"also": [],
+"id": "7221ec0a98e3"
+},
 {
 "title": "Ολυμπιακός: Στο προσκήνιο Νους και Αθανασίου ενόψει Ιανουαρίου",
 "url": "https://www.sdna.gr/podosfairo/1497549_olympiakos-sto-proskinio-noys-kai-athanasioy-enopsei-ianoyarioy",
@@ -5013,18 +5025,6 @@
 "snippet": "Ο διαιτητής πήγε να «τινάξει στον αέρα» το ματς εναντίον του Ολυμπιακού.",
 "also": [],
 "id": "a603f9aa9ddd"
-},
-{
-"title": "Αλγουαθίλ: «Ικανοποιημένος που δημιούργουμε, αλλά να είμαστε πιο εύστοχοι»",
-"url": "https://www.olympiacos.org/2026/12/13/algouathil-ikanopoiimenos-pou-dimiourgoume-alla-na-eimaste-pio-eystoxoi/",
-"source": "olympiacos-org",
-"source_name": "Olympiacos.org",
-"official": true,
-"published": "2026-12-13T18:27+00:00",
-"sport": "general",
-"snippet": "Η συνέντευξη Τύπου του προπονητή του Ολυμπιακού, Ιμανόλ Αλγουαθίλ, μετά τη νίκη επί του Ατρομήτου στο Περιστέρι.",
-"also": [],
-"id": "5de2edb0a189"
 }
 ]
 }
