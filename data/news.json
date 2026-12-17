@@ -1,7 +1,31 @@
 {
-"generated_at": "2026-12-17T10:54:48+00:00",
+"generated_at": "2026-12-17T11:10:01+00:00",
 "count": 400,
 "items": [
+{
+"title": "Πρόστιμα στις ΠΑΕ ΑΕΚ, Ολυμπιακός, ΠΑΟΚ, Ατρόμητος και Καλαμάτα",
+"url": "https://www.ertsports.gr/super-league/prostima-stis-pae-aek-olympiakos-paok-atromitos-kai-kalamata/",
+"source": "ertsports",
+"source_name": "ERT Sports",
+"official": false,
+"published": "2026-12-17T11:00+00:00",
+"sport": "football",
+"snippet": "Ενώπιον του αθλητικού δικαστή βρέθηκαν σήμερα (17/12) πέντε ομάδες της Super League για παραβάσεις που καταγράφηκαν στα παιχνίδια τους, στο πλαίσιο της 14ης…",
+"also": [],
+"id": "98ca34b58938"
+},
+{
+"title": "Ολυμπιακός: Τι έκαναν Μαρίνοβιτς και Άλμαν στην Πόλη πριν από το ματς",
+"url": "https://sportime.gr/olimpiakos/olimpiakos-ti-ekanan-marinovits-ke-alman-stin-poli-prin-apo-to-mats?utm_source=rss&utm_medium=feed&utm_campaign=feed_all",
+"source": "sportime",
+"source_name": "Sportime",
+"official": false,
+"published": "2026-12-17T10:54+00:00",
+"sport": "general",
+"snippet": "Οι Μαρίνοβιτς και Άλμαν της Παρτίζαν είδαν από την εξέδρα το Μπεσίκτας – Μιλάνο στην ημέρα ξεκούρασής τους πριν από τον αγώνα με τον Ολυμπιακό.",
+"also": [],
+"id": "d5ed31d46e36"
+},
 {
 "title": "Παναθηναϊκός, Ολυμπιακός: Πρόστιμα από την Euroleague",
 "url": "https://www.gazzetta.gr/basketball/euroleague/2595929/panathinaikos-olympiakos-prostima-apo-tin-euroleague",
@@ -87,7 +111,7 @@
 "id": "0635f754003b"
 },
 {
-"title": "Κουβαρής στο Gazz Floor by Novibet: «Και με Βεζένκοβ ο Ολυμπιακός δεν θα άλλαζε το ματς – Ήταν πολλά με λίγα»",
+"title": "Κούβαρης στο Gazz Floor by Novibet: «Και με Βεζένκοβ ο Ολυμπιακός δεν θα άλλαζε το ματς – Ήταν πολλά με λίγα»",
 "url": "https://www.gazzetta.gr/basketball/euroleague/2595915/koybaris-sto-gazz-floor-novibet-kai-me-bezenkob-o-olympiakos-den-tha",
 "source": "gazzetta",
 "source_name": "Gazzetta",
@@ -5001,38 +5025,6 @@
 "snippet": "Ο Ολυμπιακός ανοίγει νέο κύκλο μεταγραφικών συζητήσεων μετά τη νίκη στο Περιστέρι. Οι περιπτώσεις Αντρέ, Ντομίνγκες και Μπουνταουί, το μέλλον του Σιπιόνι και η…",
 "also": [],
 "id": "f668d928f04d"
-},
-{
-"title": "Ολυμπιακός: Ο Φορτούνης ξεπέρασε τον Ελ Αραμπί και πλησιάζει τον Ζιοβάνι!",
-"url": "http://www.sport-fm.gr/article/5167471",
-"source": "sport-fm",
-"source_name": "Sport FM",
-"official": false,
-"published": "2026-12-14T05:15+00:00",
-"sport": "football",
-"snippet": "Ο Κώστας Φορτούνης έφτασε τα 95 γκολ με τη φανέλα του Ολυμπιακού, ξεπέρασε τους Ελ Αραμπί και Συμεωνίδη και πλησιάζει τον Ζιοβάνι.",
-"also": [],
-"id": "8cc438175bac"
-},
-{
-"title": "Οι αθλητικές μεταδόσεις της ημέρας (14/12): Πού θα δούμε το ΑΕΚ-Ολυμπιακός στο χάντμπολ κα το Κηφισιά-ΟΦΗ",
-"url": "https://www.sdna.gr/monimes-stiles/metadoseis-tv/1496524_oi-athlitikes-metadoseis-tis-imeras-14/12-poy-tha-doyme-aek",
-"source": "sdna",
-"source_name": "SDNA",
-"official": false,
-"published": "2026-12-14T05:14+00:00",
-"sport": "handball",
-"snippet": "Δείτε αναλυτικά το σημερινό πρόγραμμα των αθλητικών μεταδόσεων.",
-"also": [
-{
-"source": "sportday",
-"source_name": "Sportday",
-"url": "https://sportday.gr/podosfairo/368530_athlitikes-metadoseis-pou-tha-deite-aek-olympiakos-sto-chantmpol-kai-kifisia-ofi.html",
-"title": "Αθλητικές μεταδόσεις: Πού θα δείτε ΑΕΚ – Ολυμπιακός στο χάντμπολ και Κηφισιά-ΟΦΗ",
-"published": "2026-12-14T07:02+00:00"
-}
-],
-"id": "a5d4f6396e65"
 }
 ]
 }
