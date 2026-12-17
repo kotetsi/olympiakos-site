@@ -1,7 +1,43 @@
 {
-"generated_at": "2026-12-17T11:55:27+00:00",
+"generated_at": "2026-12-17T12:10:33+00:00",
 "count": 400,
 "items": [
+{
+"title": "Ολυμπιακός: Με Βεζένκοφ κόντρα στην Παρτιζάν, εκτός ο Παπανικολάου - Παρών και ο ΜακΚίσικ",
+"url": "https://www.sdna.gr/mpasket/1497630_olympiakos-me-bezenkof-kontra-stin-partizan-ektos-o-papanikolaoy-paron-kai-o",
+"source": "sdna",
+"source_name": "SDNA",
+"official": false,
+"published": "2026-12-17T12:01+00:00",
+"sport": "basket",
+"snippet": "Ο Σάσα Βεζένκοφ είναι στη διάθεση του Ολυμπιακού για το ματς με την Παρτιζαν. Εκτός ο Κώστας Παπανικολάου με Covid. Μέσα και ο Σακίελ ΜακΚίσικ.",
+"also": [],
+"id": "ce12c35ff86d"
+},
+{
+"title": "Ολυμπιακός: Όταν η ΚΑΕ αποκαλούσε ...ηγέτη τον Γουάλας",
+"url": "https://sportime.gr/olimpiakos/olimpiakos-otan-i-kae-apokalouse-igeti-ton-goualas?utm_source=rss&utm_medium=feed&utm_campaign=feed_all",
+"source": "sportime",
+"source_name": "Sportime",
+"official": false,
+"published": "2026-12-17T11:58+00:00",
+"sport": "general",
+"snippet": "Η ΚΑΕ Ολυμπιακός είχε ξεχωρίσει τον Κίτον Γουάλας στο παιχνίδι με τη Μακάμπι στη Λεμεσό. Η εμφάνισή του και το διετές συμβόλαιό του.",
+"also": [],
+"id": "7e00d969b140"
+},
+{
+"title": "Τι είπε ο Μπαρτζώκας για την περίφημη «Μπαρτζωκόντα» | Gazz Floor by Novibet",
+"url": "https://www.gazzetta.gr/basketball/euroleague/2595947/ti-eipe-o-mpartzokas-gia-tin-perifimi-mpartzokonta-gazz-floor-novibet",
+"source": "gazzetta",
+"source_name": "Gazzetta",
+"official": false,
+"published": "2026-12-17T11:56+00:00",
+"sport": "basket",
+"snippet": "Ο δημιουργός της περίφημης «Μπαρτζωκόντα», Μιχάλης Κόμης, βρέθηκε καλεσμένος στο Gazz Floor by Novibet και αποκάλυψε την αντίδραση του Ερυθρόλευκου προπονητή.",
+"also": [],
+"id": "7c9c21044e0c"
+},
 {
 "title": "Ολυμπιακός: Ο Πέρο Μιλόσεβιτς νέος προπονητής",
 "url": "https://www.gazzetta.gr/handball/2595944/olympiakos-o-pero-milosebits-neos-proponitis",
@@ -39,6 +75,18 @@
 "id": "c1600ffcdbd5"
 },
 {
+"title": "Το γλυκό που πρότεινε στους φίλους του Ολυμπιακού ο Φουρνιέ (pic)",
+"url": "http://www.sport-fm.gr/article/5168228",
+"source": "sport-fm",
+"source_name": "Sport FM",
+"official": false,
+"published": "2026-12-17T11:38+00:00",
+"sport": "general",
+"snippet": "Αντί να ζητήσει ο ίδιος ιδέες (όπως το συνηθίζει) αυτή τη φορά ο Γάλλος σταρ έκανε τη δική του γευστική πρόταση.",
+"also": [],
+"id": "57364792c512"
+},
+{
 "title": "Ολυμπιακός: Χωρίς Παπανικολάου με Παρτιζάν – Μέσα ο Βεζένκοφ, τι ισχύει με ΜακΚίσικ",
 "url": "https://www.eurohoops.net/el/euroleague-el-2/2051311/olimpiakos-choris-papanikolaou-me-partizan-mesa-o-vezenkof-ti-ischii-me-makkisik/",
 "source": "eurohoops",
@@ -59,7 +107,15 @@
 "published": "2026-12-17T11:33+00:00",
 "sport": "basket",
 "snippet": "Ο Κώστας Παπανικολάου δεν θα παίξει κόντρα στην Παρτίζαν. Τι είπε ο Γιώργος Μπαρτζώκας για τον αρχηγό του Ολυμπιακού.",
-"also": [],
+"also": [
+{
+"source": "metrosport",
+"source_name": "Metrosport",
+"url": "https://www.metrosport.gr/olympiakos-choris-papanikolaoy-kontra-stin-partizan-epistrefei-o-vezenkof-1337373",
+"title": "Ολυμπιακός: Χωρίς Παπανικολάου κόντρα στην Παρτιζάν, επιστρέφει ο Βεζένκοφ",
+"published": "2026-12-17T12:05+00:00"
+}
+],
 "id": "c7a730ccea2f"
 },
 {
@@ -4976,62 +5032,6 @@
 "snippet": "Ο Φρανκ Ντιλικίνα της Παρί δε θυμίζει σε σχεδόν τίποτα τον Φρανκ Ντιλικίνα του Ολυμπιακού, τον οποίο Ολυμπιακό περιμένει στην adidas Arena (15/12…",
 "also": [],
 "id": "eab6cbbdd8be"
-},
-{
-"title": "Ολυμπιακός: Ο πιθανός διάδοχος του Φορτούνη",
-"url": "https://sportime.gr/olimpiakos/olimpiakos-o-pithanos-diadochos-tou-fortouni?utm_source=rss&utm_medium=feed&utm_campaign=feed_all",
-"source": "sportime",
-"source_name": "Sportime",
-"official": false,
-"published": "2026-12-14T09:17+00:00",
-"sport": "general",
-"snippet": "Η συνεργασία του Κώστα Φορτούνη με τον Γκουστάβο Σα ανοίγει μια νέα συζήτηση για το μέλλον του Ολυμπιακού και την παραμονή του νεαρού Πορτογάλου.",
-"also": [],
-"id": "d7b688ced288"
-},
-{
-"title": "Ολυμπιακός: Ο Φορτούνης τον έβγαλε από τη δύσκολη θέση, οι αδυναμίες που προβληματίζουν (audio)",
-"url": "https://www.ertsports.gr/era-spor/olympiakos-o-fortounis-ton-evgale-apo-ti-dyskoli-thesi-oi-adynamies-pou-provlimatizoun-audio/",
-"source": "ertsports",
-"source_name": "ERT Sports",
-"official": false,
-"published": "2026-12-14T09:06+00:00",
-"sport": "football",
-"snippet": "Ο Μπάμπης Παπάζογλου ανέλυσε στην ΕΡΑ ΣΠΟΡ τη νίκη του Ολυμπιακού, στάθηκε στην καθοριστική παρουσία του Κώστα Φορτούνη και εξήγησε γιατί οι «ερυθρόλευκοι»…",
-"also": [],
-"id": "14b28fdddf10"
-},
-{
-"title": "Ολυμπιακός: Ο Πλώτας διεκδικεί τον χρόνο του Ντόρσεϊ",
-"url": "https://sportime.gr/olimpiakos/olimpiakos-o-plotas-diekdiki-ton-chrono-tou-ntorsei?utm_source=rss&utm_medium=feed&utm_campaign=feed_all",
-"source": "sportime",
-"source_name": "Sportime",
-"official": false,
-"published": "2026-12-14T08:31+00:00",
-"sport": "general",
-"snippet": "Ο Νίκος Πλώτας έδειξε απέναντι στον ΠΑΟΚ ότι μπορεί να αποκτήσει σημαντικότερο ρόλο στον Ολυμπιακό, με φόντο την πιθανή αποχώρηση του Τάιλερ Ντόρσεϊ.",
-"also": [],
-"id": "e7ad6f82056b"
-},
-{
-"title": "Παρί-Ολυμπιακός: Οι διαιτητές του αγώνα",
-"url": "http://www.sport-fm.gr/article/5167525",
-"source": "sport-fm",
-"source_name": "Sport FM",
-"official": false,
-"published": "2026-12-14T08:09+00:00",
-"sport": "basket",
-"snippet": "Δείτε ποιοι διαιτητές ορίστηκαν στον αυριανό αγώνα Παρί-Ολυμπιακός για την EuroLeague.",
-"also": [
-{
-"source": "novasports",
-"source_name": "Novasports",
-"url": "https://www.novasports.gr/sport/mpasket/event/euroleague/article/15288953/olympiakos-oi-diaitites-tou-agona-me-tin-pari-2/",
-"title": "Ολυμπιακός: Οι διαιτητές του αγώνα με την Παρί",
-"published": "2026-12-14T08:44+00:00"
-}
-],
-"id": "4e7fa0e42539"
 }
 ]
 }
