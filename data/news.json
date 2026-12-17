@@ -1,7 +1,19 @@
 {
-"generated_at": "2026-12-17T10:24:12+00:00",
+"generated_at": "2026-12-17T10:39:41+00:00",
 "count": 400,
 "items": [
+{
+"title": "Παναθηναϊκός, Ολυμπιακός: Πρόστιμα από την Euroleague",
+"url": "https://www.gazzetta.gr/basketball/euroleague/2595929/panathinaikos-olympiakos-prostima-apo-tin-euroleague",
+"source": "gazzetta",
+"source_name": "Gazzetta",
+"official": false,
+"published": "2026-12-17T10:36+00:00",
+"sport": "basket",
+"snippet": "Η Euroleague ανακοίνωσε πως επέβαλλε πρόστιμα σε Παναθηναϊκό και Ολυμπιακό.",
+"also": [],
+"id": "b87a8f465e5b"
+},
 {
 "title": "Ολυμπιακός: Στο μεταγραφικό στόχαστρο ο Νικολάς Μπάρος Σκελότο (vid)",
 "url": "https://www.sdna.gr/podosfairo/1497602_olympiakos-sto-metagrafiko-stohastro-o-nikolas-mparos-skeloto-vid",
@@ -5021,18 +5033,6 @@
 }
 ],
 "id": "a5d4f6396e65"
-},
-{
-"title": "Ορτέγκα: «Πήραμε τους βαθμούς που χρειαζόταν για να μείνουμε κοντά στον Παναθηναϊκό»",
-"url": "https://www.sdna.gr/podosfairo/1496463_ortegka-pirame-toys-bathmoys-poy-hreiazotan-gia-na-meinoyme-konta-ston",
-"source": "sdna",
-"source_name": "SDNA",
-"official": false,
-"published": "2026-12-13T23:59+00:00",
-"sport": "football",
-"snippet": "Ο τερματοφύλακας του Ολυμπιακού, Στέφαν Ορτέγκα, μετά τη νίκη επί του Ατρόμητου, τόνισε ότι οι «ερυθρόλευκοι» πέτυχαν τον στόχο να μείνουν κοντά στον...",
-"also": [],
-"id": "135cc6c4add9"
 }
 ]
 }
