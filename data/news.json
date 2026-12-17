@@ -1,7 +1,19 @@
 {
-"generated_at": "2026-12-17T17:28:59+00:00",
+"generated_at": "2026-12-17T17:44:10+00:00",
 "count": 400,
 "items": [
+{
+"title": "Τζόουνς ενόψει Ολυμπιακού: «Έχουμε πιθανότητες να κερδίσουμε αν παίξουμε το μπάσκετ μας»",
+"url": "https://www.sdna.gr/mpasket/1497686_tzooyns-enopsei-olympiakoy-ehoyme-pithanotites-na-kerdisoyme-paixoyme-mpasket-mas",
+"source": "sdna",
+"source_name": "SDNA",
+"official": false,
+"published": "2026-12-17T17:40+00:00",
+"sport": "basket",
+"snippet": "Ο Καρλίκ Τζόουνς σε δηλώσεις του ανέφερε ότι η Παρτιζάν έχει πιθανότητες να κερδίσει τον Ολυμπιακό (18/12, 20:30), αρκεί να παίξει το μπάσκετ της.",
+"also": [],
+"id": "59ac6550644f"
+},
 {
 "title": "Ολυμπιακός: Η σημερινή προπόνηση είχε... Σπανούλη",
 "url": "https://www.gazzetta.gr/basketball/euroleague/2596050/olympiakos-i-simerini-proponisi-eihe-spanoyli",
@@ -5043,18 +5055,6 @@
 "snippet": "Τα αποτελέσματα και η βαθμολογία της Volley League μετά την ολοκλήρωση της 8ης αγωνιστικής",
 "also": [],
 "id": "ab4b41bcff53"
-},
-{
-"title": "Σενάριο για Ολυμπιακό, Παναθηναϊκό και ΠΑΟΚ με τον πρώτο σκόρερ της Κύπρου (vid)",
-"url": "https://www.sdna.gr/podosfairo/1496690_senario-gia-olympiako-panathinaiko-kai-paok-me-ton-proto-skorer-tis-kyproy-vid",
-"source": "sdna",
-"source_name": "SDNA",
-"official": false,
-"published": "2026-12-14T15:43+00:00",
-"sport": "football",
-"snippet": "Στο μεταγραφικό στόχαστρο του Ολυμπιακού, του Παναθηναϊκού και του ΠΑΟΚ φέρεται να βρίσκεται ο Γκαμπονέζος επιθετικός του Άρη Λεμεσού, Ρόντι Τζούνιορ...",
-"also": [],
-"id": "438e484992c3"
 }
 ]
 }
