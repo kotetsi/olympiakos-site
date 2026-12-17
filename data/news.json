@@ -1,9 +1,33 @@
 {
-"generated_at": "2026-12-17T22:17:31+00:00",
+"generated_at": "2026-12-17T22:32:38+00:00",
 "count": 400,
 "items": [
 {
-"title": "Βαθμολογία Ευρωλίγκα: Η ασταμάτητη Φενέρ πέρασε 2η και καταδιώκει Ολυμπιακό.",
+"title": "Ίπσουιτς: Δύο πρώην προπονητές του Ολυμπιακού υποψήφιοι για τον πάγκο",
+"url": "https://www.novasports.gr/sport/podosfairo/event/premier-league/article/15294838/ipsouits-dyo-proin-proponites-tou-olympiakou-ypopsifioi-gia-ton-pagko/",
+"source": "novasports",
+"source_name": "Novasports",
+"official": false,
+"published": "2026-12-17T22:21+00:00",
+"sport": "football",
+"snippet": "Η θητεία του Γκάρι Ο’Νιλ στο Πόρτμαν Ρόουντ μοιάζει όλο και πιο πιθανό να φτάσει πρόωρα στο τέλος της, καθώς η Ίπσουιτς παραμένει χωρίς νίκη για εννέα…",
+"also": [],
+"id": "f1b4227a10fc"
+},
+{
+"title": "Ολυμπιακός Γαλλικού: Η επιστροφή μετά από 11 χρόνια και μια πορεία που εντυπωσιάζει",
+"url": "https://www.metrosport.gr/olympiakos-gallikoy-i-epistrofi-meta-apo-11-chronia-kai-mia-poreia-poy-entyposiazei-1337384",
+"source": "metrosport",
+"source_name": "Metrosport",
+"official": false,
+"published": "2026-12-17T22:20+00:00",
+"sport": "general",
+"snippet": "O Oλυμπιακός Γαλλικού είναι μια ομάδα με έντονο τοπικό στοιχείο, ανθρώπους που προσφέρουν αφιλοκερδώς και ένα εντυπωσιακό ξεκίνημα με 8 νίκες σε 8 ...",
+"also": [],
+"id": "4b80cdf0152c"
+},
+{
+"title": "Βαθμολογία Ευρωλίγκα: Η ασταμάτητη Φενέρ πέρασε 2η και καταδιώκει Ολυμπιακό",
 "url": "https://www.eurohoops.net/el/euroleague-el-2/2051439/vathmologia-evroligka-i-astamatiti-fener-perase-2i-ke-katadioki-olimpiako/",
 "source": "eurohoops",
 "source_name": "Eurohoops",
@@ -5015,30 +5039,6 @@
 "snippet": "Στο ντέρμπι των «αιωνίων» ο Παναθηναϊκός επιχείρησε 40 τρίποντα σημειώνοντας ρεκόρ ομάδας στην Euroleague στην συγκεκριμένη κατηγορία και το Gazzetta εξηγεί…",
 "also": [],
 "id": "34fdbe2e49c5"
-},
-{
-"title": "Ολυμπιακός: Στο ραντάρ ο Ρόντι Τζούνιορ Εφαγκέ",
-"url": "https://sportime.gr/podosfairo/olimpiakos-sto-rantar-o-ronti-tzounior-efagke?utm_source=rss&utm_medium=feed&utm_campaign=feed_all",
-"source": "sportime",
-"source_name": "Sportime",
-"official": false,
-"published": "2026-12-14T19:25+00:00",
-"sport": "football",
-"snippet": "Ολυμπιακός, Παναθηναϊκός και ΠΑΟΚ παρακολουθούν τον Ρόντι Τζούνιορ Εφαγκέ, τον 22χρονο επιθετικό του Άρη Λεμεσού με 13 γκολ σε 14 ματς του πρωταθλήματος.",
-"also": [],
-"id": "86e290ff1c26"
-},
-{
-"title": "Μεταγραφικό παρασκήνιο με δυνατό όνομα στον Ολυμπιακό",
-"url": "https://www.sdna.gr/monimes-stiles/paraskinia/1496740_metagrafiko-paraskinio-me-dynato-onoma-ston-olympiako",
-"source": "sdna",
-"source_name": "SDNA",
-"official": false,
-"published": "2026-12-14T19:10+00:00",
-"sport": "football",
-"snippet": "Εξελίξεις μετά τα Χριστούγεννα με δυνατό παίκτη.",
-"also": [],
-"id": "3b37c2f9be7c"
 }
 ]
 }
