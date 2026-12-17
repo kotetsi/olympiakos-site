@@ -1,7 +1,31 @@
 {
-"generated_at": "2026-12-17T14:57:25+00:00",
+"generated_at": "2026-12-17T15:12:42+00:00",
 "count": 400,
 "items": [
+{
+"title": "Ολυμπιακός, μεταγραφές: Επί τάπητος και το όνομα του μπακ χαφ Καμπίγιο από τους Μεξικανούς",
+"url": "https://www.gazzetta.gr/football/superleague/2596008/olympiakos-metagrafes-epi-tapitos-kai-onoma-toy-mpak-haf-kampigio-apo",
+"source": "gazzetta",
+"source_name": "Gazzetta",
+"official": false,
+"published": "2026-12-17T15:10+00:00",
+"sport": "football",
+"snippet": "Εκτός από τα πολλά πλέον ονόματα Αργεντίνων χαφ ο Ολυμπιακός συνδέεται και με άλλους Μεξικανούς παίκτες και ενώ πλησιάζει ο Γενάρης.",
+"also": [],
+"id": "ef1cb7c8e590"
+},
+{
+"title": "Πενιαρόγια: «Ο Ολυμπιακός δεν είναι μια ομάδα που εξαρτάται από έναν μόνο παίκτη, πρόκειται για ένα ποιοτικό σύνολο»",
+"url": "https://www.gazzetta.gr/basketball/euroleague/2596006/peniarogia-o-olympiakos-den-einai-mia-omada-poy-exartatai-apo-enan",
+"source": "gazzetta",
+"source_name": "Gazzetta",
+"official": false,
+"published": "2026-12-17T15:09+00:00",
+"sport": "basket",
+"snippet": "Διαβάστε όλα όσα είπε ο Ζοαν Πενιαρόγια στις δηλώσεις του ενόψει της αναμέτρησης του Ολυμπιακού κόντρα στην Παρτίζαν.",
+"also": [],
+"id": "413d1ae45d02"
+},
 {
 "title": "Ολυμπιακός: Ο ΜακΚίσικ αναμένεται να κάνει… δεύτερο ντεμπούτο με την Παρτιζάν – Μέσα ο Βεζένκοφ – Για ποιο λόγο μένει εκτός ο Παπανικολάου",
 "url": "https://sportday.gr/basket/368905_olympiakos-o-makkisik-anamenetai-na-kanei-deftero-ntempouto-me-tin-partizan-mesa-o-vezenkof-gia-poio-logo-menei-ektos-o-papanikolaou.html",
@@ -13,6 +37,18 @@
 "snippet": "Τι ανέφερε ο Γιώργος Μπαρτζώκας",
 "also": [],
 "id": "f6deecd2bb78"
+},
+{
+"title": "Ολυμπιακός: Καταγγελία στην UEFA για τη διαιτησία και ΚΕΔ/ΕΠΟ",
+"url": "https://www.metrosport.gr/olympiakos-kataggelia-stin-uefa-gia-ti-diaitisia-kai-ked-epo-1337393",
+"source": "metrosport",
+"source_name": "Metrosport",
+"official": false,
+"published": "2026-12-17T14:50+00:00",
+"sport": "football",
+"snippet": "Με τον πλέον επίσημο τρόπο εξέφρασε τα παράπονά του ο Ολυμπιακός για τα όσα διαδραματίστηκαν στο πρώτο μισό της Stoiximan Super League όσον αφορά τη ...",
+"also": [],
+"id": "da3e363d8f35"
 },
 {
 "title": "ΑΕΚ: Συνεχίζεται η διάθεση των εισιτηρίων για το ματς με τον Ολυμπιακό",
@@ -5011,64 +5047,6 @@
 "snippet": "Οι «ερυθρόλευκοι» επικράτησαν 76-61 των «ασπρόμαυρων» και τους ανάγκασαν στην πρώτη τους φετινή ήττα στο ελληνικό πρωτάθλημα. Το σχετικό ποστάρισμα:",
 "also": [],
 "id": "35c4495ef3ae"
-},
-{
-"title": "Ολυμπιακός: Με τον Βεζένκοφ στο Παρίσι",
-"url": "https://www.novasports.gr/sport/mpasket/event/euroleague/article/15289149/olympiakos-me-ton-vezenkof-sto-parisi/",
-"source": "novasports",
-"source_name": "Novasports",
-"official": false,
-"published": "2026-12-14T13:00+00:00",
-"sport": "basket",
-"snippet": "Ο Βούλγαρος παίκτης θα προσπαθήσει να τεθεί στη διάθεση του Γιώργου Μπαρτζώκα, για την αναμέτρηση ων δυο ομάδων την Τρίτη, στο πλαίσιο της 16ης αγωνιστικής της…",
-"also": [],
-"id": "43c8ec772511"
-},
-{
-"title": "Ολυμπιακός: Με Βεζένκοφ στο Παρίσι, ξανά εκτός ο Ντόρσεϊ",
-"url": "https://www.sdna.gr/mpasket/1496626_olympiakos-me-bezenkof-sto-parisi-xana-ektos-o-ntorsei",
-"source": "sdna",
-"source_name": "SDNA",
-"official": false,
-"published": "2026-12-14T12:55+00:00",
-"sport": "basket",
-"snippet": "Με 13 παίκτες θα ταξιδέψει ο Ολυμπιακός στη γαλλική πρωτεύουσα, με τον Σάσα Βεζένκοφ να βρίσκεται στην αποστολή και τον Τάιλερ Ντόρσεϊ να παραμένει...",
-"also": [
-{
-"source": "ertsports",
-"source_name": "ERT Sports",
-"url": "https://www.ertsports.gr/mpasket/euroleague/olympiakos-paei-parisi-o-vezenkof-ektos-ksana-o-ntorsei/",
-"title": "Ολυμπιακός: Πάει Παρίσι ο Βεζένκοφ, εκτός ξανά ο Ντόρσεϊ",
-"published": "2026-12-14T12:55+00:00"
-},
-{
-"source": "eurohoops",
-"source_name": "Eurohoops",
-"url": "https://www.eurohoops.net/el/euroleague-el-2/2049540/olimpiakos-me-vezenkof-sto-parisi-xana-ektos-o-ntorsei/",
-"title": "Ολυμπιακός: Με Βεζένκοφ στο Παρίσι, ξανά εκτός ο Ντόρσεϊ",
-"published": "2026-12-14T12:59+00:00"
-},
-{
-"source": "metrosport",
-"source_name": "Metrosport",
-"url": "https://www.metrosport.gr/olympiakos-ektos-apostolis-xana-o-ntorsei-sto-parisi-me-ton-vezenkof-1337029",
-"title": "Ολυμπιακός: Εκτός αποστολής ξανά ο Ντόρσεϊ, στο Παρίσι με τον Βεζένκοφ",
-"published": "2026-12-14T13:46+00:00"
-}
-],
-"id": "7fe49dead85e"
-},
-{
-"title": "Ολυμπιακός: Με 13 παίκτες στο Παρίσι - Στην αποστολή ο Βεζένκοφ",
-"url": "http://www.sport-fm.gr/article/5167593",
-"source": "sport-fm",
-"source_name": "Sport FM",
-"official": false,
-"published": "2026-12-14T12:55+00:00",
-"sport": "general",
-"snippet": "Ο Σάσα Βεζένκοφ ακολουθεί την αποστολή του Ολυμπιακού στη Γαλλία για το αυριανό ματς με την Παρί.",
-"also": [],
-"id": "6a31150feadc"
 }
 ]
 }
