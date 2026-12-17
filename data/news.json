@@ -1,7 +1,31 @@
 {
-"generated_at": "2026-12-17T18:59:56+00:00",
+"generated_at": "2026-12-17T19:15:13+00:00",
 "count": 400,
 "items": [
+{
+"title": "Ολυμπιακός: Επιβλητικός και με 3-0 σετ τη Βίρτους Λε Κανέ με 11 μπλοκ",
+"url": "https://www.gazzetta.gr/volleyball/challenge-cup/2596071/olympiakos-epiblitikos-kai-me-3-0-set-ti-birtoys-le-kane-me-11",
+"source": "gazzetta",
+"source_name": "Gazzetta",
+"official": false,
+"published": "2026-12-17T19:01+00:00",
+"sport": "volley",
+"snippet": "Μια από τις τοπ φετινές του εμφανίσεις και σε άκρως απαιτητικό ευρωπαϊκό ματς έκανε ο Ολυμπιακός. Η ομάδα βόλεϊ των γυναικών του νίκησε 3-0 σετ τη Βίρτους Λε…",
+"also": [],
+"id": "93d76527cced"
+},
+{
+"title": "Παναθηναϊκός – Μπράιτον: Με δύο πρώην «ερυθρόλευκους» στην ενδεκάδα οι Άγγλοι – Βασικοί Κωστούλας και Κοστίνια!",
+"url": "https://sportime.gr/podosfairo/panathinaikos-braiton-me-dio-proin-erithrolefkous-stin-endekada-i-angli-vasiki-kostoulas-ke-kostinia?utm_source=rss&utm_medium=feed&utm_campaign=feed_all",
+"source": "sportime",
+"source_name": "Sportime",
+"official": false,
+"published": "2026-12-17T18:59+00:00",
+"sport": "football",
+"snippet": "Ο Μπάμπης Κωστούλας και ο Κοστίνια βρίσκονται στην αρχική ενδεκάδα της Μπράιτον για την αναμέτρηση με τον Παναθηναϊκό στο ΟΑΚΑ.",
+"also": [],
+"id": "cdf486b1706a"
+},
 {
 "title": "Άνετος και ωραίος ο Ολυμπιακός έβαλε γερές βάσεις πρόκρισης κόντρα στην Λε Κανέ",
 "url": "https://www.sdna.gr/bolei/1497733_anetos-kai-oraios-o-olympiakos-ebale-geres-baseis-prokrisis-kontra-stin-le-kane",
@@ -5023,30 +5047,6 @@
 "snippet": "Η Κορίνθιανς και ο Βραζιλιάνος χαφ έχουν νέο κύκλο επαφών που δημιουργεί διαφορετικούς οικονομικούς όρους με φόντο το παζάρι του Ιανουαρίου. Η...",
 "also": [],
 "id": "4d4445723259"
-},
-{
-"title": "Novibet League Cup: Μία μέρα πιο νωρίς η ρεβάνς ανάμεσα σε Ολυμπιακό και Παναθηναϊκό",
-"url": "https://www.gazzetta.gr/volleyball/league-cup/2595162/novibet-league-cup-mia-mera-pio-noris-i-rebans-anamesa-se-olympiako",
-"source": "gazzetta",
-"source_name": "Gazzetta",
-"official": false,
-"published": "2026-12-14T17:00+00:00",
-"sport": "volley",
-"snippet": "Η ρεβάνς του τελικού του Novibet League Cup ανάμεσα στον Ολυμπιακό και τον Παναθηναϊκό θα διεξαχθεί μια μέρα πιο νωρίς και συγκεκριμένα στις 22/12 αντί για τις…",
-"also": [],
-"id": "7576d3bc0758"
-},
-{
-"title": "Ολυμπιακός: Τι έδειξαν οι εξετάσεις του Κάρμο",
-"url": "https://sportday.gr/podosfairo/368572_olympiakos-ti-edeiksan-oi-eksetaseis-tou-karmo.html",
-"source": "sportday",
-"source_name": "Sportday",
-"official": false,
-"published": "2026-12-14T16:51+00:00",
-"sport": "football",
-"snippet": "Υπενθυμίζεται πως ο κεντρικός αμυντικός των «ερυθρόλευκων» αποχώρησε από τον αγωνιστικό χώρο στο 62ο λεπτό του αγώνα με τον Ατρόμητο, καθώς αισθάνθηκε ζαλάδες.",
-"also": [],
-"id": "aab0a4844b11"
 }
 ]
 }
