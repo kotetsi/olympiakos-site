@@ -1,7 +1,19 @@
 {
-"generated_at": "2026-12-17T12:55:55+00:00",
+"generated_at": "2026-12-17T13:11:06+00:00",
 "count": 400,
 "items": [
+{
+"title": "Χάντμπολ: Επίσημα στον Ολυμπιακό ο Μιλόσεβιτς",
+"url": "https://www.ertsports.gr/omades/olympiakos/xantmpol-episima-ston-olympiako-o-milosevits/",
+"source": "ertsports",
+"source_name": "ERT Sports",
+"official": false,
+"published": "2026-12-17T13:07+00:00",
+"sport": "handball",
+"snippet": "Ο Ολυμπιακός Σ.Φ.Π. ανακοίνωσε σήμερα (17/12) την έναρξη της συνεργασίας του με τον Πέρο Μιλόσεβιτς, ο οποίος αναλαμβάνει την τεχνική ηγεσία της ανδρικής…",
+"also": [],
+"id": "e3c900cbf1d9"
+},
 {
 "title": "Πεναριόγια: «Ο Ολυμπιακός δεν είναι ένας παίκτης»",
 "url": "https://www.novasports.gr/sport/mpasket/event/euroleague/article/15294236/penariogia-o-olympiakos-den-einai-enas-paiktis/",
@@ -37,6 +49,18 @@
 "snippet": "Ο Μαυροβούνιος τεχνικός θα αντικαταστήσει τον Ρικάρντο Τριλίνι, ο οποίος απομακρύνθηκε από τον πάγκο της ομάδας. Η σχετική ανακοίνωση: «Ο Ολυμπιακός ΣΦΠ…",
 "also": [],
 "id": "ff18177e04c3"
+},
+{
+"title": "Οι πρώτες φωτογραφίες από την επιστροφή ΜακΚίσικ στις προπονήσεις του Ολυμπιακού",
+"url": "http://www.sport-fm.gr/article/5168244",
+"source": "sport-fm",
+"source_name": "Sport FM",
+"official": false,
+"published": "2026-12-17T12:40+00:00",
+"sport": "general",
+"snippet": "Ο Σακίλ ΜακΚίσικ φόρεσε τα ερυθρόλευκα ξανά και έπιασε δουλειά.",
+"also": [],
+"id": "57c2d3bdc076"
 },
 {
 "title": "Ο Ολυμπιακός εξετάζει την περίπτωση του Κίτον Γουάλας",
@@ -5008,30 +5032,6 @@
 "snippet": "Η νίκη (83-76) του Παναθηναϊκού επί του Ολυμπιακού στο ΟΑΚΑ (11/12) μέσα από τα \"μάτια\" της Ευρωλίγκας. The post Παναθηναϊκός – Ολυμπιακός: Το ντέρμπι…",
 "also": [],
 "id": "846b26beff41"
-},
-{
-"title": "Το... παρασκήνιο της ήττας του ΠΑΟΚ απέναντι στον Ολυμπιακό",
-"url": "https://www.metrosport.gr/to-paraskinio-tis-ittas-toy-paok-apenanti-ston-olympiako-1337015",
-"source": "metrosport",
-"source_name": "Metrosport",
-"official": false,
-"published": "2026-12-14T11:36+00:00",
-"sport": "basket",
-"snippet": "Την πρώτη του ήττα μετά από 10 αγωνιστικές στο πρωτάθλημα της Stoiximan GBL γνώρισε ο ΠΑΟΚ απέναντι στον Ολυμπιακό , καθώς ηττήθηκε από τους ...",
-"also": [],
-"id": "634130bcf14f"
-},
-{
-"title": "GBL: Θέλει πολλά «ψωμιά» ακόμη για να «σπάσει» το δίπολο των «αιωνίων»!",
-"url": "https://www.gazzetta.gr/basketball/basket-league/2595030/gbl-thelei-polla-psomia-akomi-gia-na-spasei-dipolo-ton-aionion",
-"source": "gazzetta",
-"source_name": "Gazzetta",
-"official": false,
-"published": "2026-12-14T11:31+00:00",
-"sport": "basket",
-"snippet": "Ο Αντώνης Καλκαβούρας επικεντρώνεται στην «πράσινη» επιστροφή στην κορυφή της βαθμολογίας αλλά και στην μείωση της «ερυθρόλευκης» απόστασης από ΠΑΟΚ και Άρη…",
-"also": [],
-"id": "cab255206b84"
 }
 ]
 }
