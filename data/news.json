@@ -1,7 +1,31 @@
 {
-"generated_at": "2026-12-17T05:36:24+00:00",
+"generated_at": "2026-12-17T05:51:34+00:00",
 "count": 400,
 "items": [
+{
+"title": "Ολυμπιακός: Ο Τζόουνς τον πλήγωσε στο ΣΕΦ, τον κράτησε πρώτο",
+"url": "https://sportime.gr/panathinaikos/olimpiakos-o-tzoouns-ton-pligose-sto-sef-ton-kratise-proto?utm_source=rss&utm_medium=feed&utm_campaign=feed_all",
+"source": "sportime",
+"source_name": "Sportime",
+"official": false,
+"published": "2026-12-17T05:36+00:00",
+"sport": "basket",
+"snippet": "Ο Κρις Τζόουνς με δύο καθοριστικά τρίποντα απέναντι στους αιωνίους άλλαξε τη μάχη της κορυφής και έδωσε νέο βάρος στη μεταγραφική συζήτηση του Ολυμπιακού.",
+"also": [],
+"id": "6b892ec776f5"
+},
+{
+"title": "«Μάχη» Ολυμπιακού και ΠΑΟΚ για Κρις Τζόουνς-Τι δηλώνει ο παίκτης",
+"url": "http://www.sport-fm.gr/article/5168137",
+"source": "sport-fm",
+"source_name": "Sport FM",
+"official": false,
+"published": "2026-12-17T05:27+00:00",
+"sport": "general",
+"snippet": "Ολυμπιακός και ΠΑΟΚ «πολιορκούν» τον Ερυθρό Αστέρα για τον Κρις Τζόουνς.",
+"also": [],
+"id": "a61cadeee9e0"
+},
 {
 "title": "Ραψωδία στο τάραφλεξ: O πόντος της σεζόν σημειώθηκε στο Παναθηναϊκός-Ολυμπιακός! (vid)",
 "url": "https://www.sdna.gr/bolei/1497496_rapsodia-sto-taraflex-o-pontos-tis-sezon-simeiothike-sto-panathinaikos-olympiakos-vid",
@@ -5001,30 +5025,6 @@
 "snippet": "Τι έχει βελτιώσει ο Ιμανόλ Αλγουαθίλ στον Ολυμπιακό σε σχέση με τον Χοσέ Λουίς Μεντιλίμπαρ; Τα προβλήματα παραμένουν και τα ερωτήματα πληθαίνουν.",
 "also": [],
 "id": "cab4782727d9"
-},
-{
-"title": "Φοράει και πάλι τα ερυθρόλευκα ο Σακίλ ΜακΚίσικ",
-"url": "https://www.ertsports.gr/omades/olympiakos/foraei-kai-pali-ta-erythroleyka-o-sakil-makkisik/",
-"source": "ertsports",
-"source_name": "ERT Sports",
-"official": false,
-"published": "2026-12-13T17:57+00:00",
-"sport": "basket",
-"snippet": "Παίκτης του Ολυμπιακού πρόκειται να γίνει και πάλι ο Σακίλ ΜακΚίσικ, καθώς έχει συμφωνήσει με τους Πειραιώτες, οι οποίοι βρίσκονται σε προχωρημένες συζητήσεις…",
-"also": [],
-"id": "9b8a1a7cc5eb"
-},
-{
-"title": "ΜακΚίσικ: «Elated» – Η ανάρτηση του Αμερικάνου, που είναι προ των πυλών του Ολυμπιακού",
-"url": "https://www.sdna.gr/mpasket/1496364_makkisik-elated-i-anartisi-en-meso-ton-senarion-epistrofis-ston-olympiako",
-"source": "sdna",
-"source_name": "SDNA",
-"official": false,
-"published": "2026-12-13T17:55+00:00",
-"sport": "basket",
-"snippet": "Ο Σακίελ ΜακΚίσικ έγραψε τη λέξη «Elated», δηλαδή «ενθουσιασμένος», σε ανάρτησή του στα μέσα κοινωνικής δικτύωσης, την ώρα που η υπόθεση της...",
-"also": [],
-"id": "df6914c21f43"
 }
 ]
 }
