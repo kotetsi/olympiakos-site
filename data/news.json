@@ -1,7 +1,55 @@
 {
-"generated_at": "2026-12-17T18:29:34+00:00",
+"generated_at": "2026-12-17T18:44:51+00:00",
 "count": 400,
 "items": [
+{
+"title": "Τσανάκας: «Δυναμική κίνηση του Ολυμπιακού, δεν θα καθόταν με σταυρωμένα χέρια»",
+"url": "http://www.sport-fm.gr/article/5168312",
+"source": "sport-fm",
+"source_name": "Sport FM",
+"official": false,
+"published": "2026-12-17T18:40+00:00",
+"sport": "general",
+"snippet": "Τα τελευταία νέα του Ολυμπιακού, όπως τα μετέφερε στον bwinΣΠΟΡ FM 94,6 o Γιώργος Τσανάκας.",
+"also": [],
+"id": "74ac09d627ba"
+},
+{
+"title": "Ολυμπιακός – Λε Κανέ 3-0: «Καθαρή» νίκη και βήμα πρόκρισης στα προημιτελικά",
+"url": "https://www.novasports.gr/sport/bolei/event/diethneis-cev-cup-gynaikon-volei/article/15294555/olympiakos-le-kane-3-0-kathari-niki-kai-vima-prokrisis-sta-proimitelika/",
+"source": "novasports",
+"source_name": "Novasports",
+"official": false,
+"published": "2026-12-17T18:37+00:00",
+"sport": "general",
+"snippet": "Με το επιβλητικό 3-0 σετ επί της γαλλικής Βίρτους Λε Κανέ στο κλειστό «Μελίνα Μερκούρη», ο Ολυμπιακός έβαλε γερές βάσεις για την είσοδό του στα προημιτελικά…",
+"also": [],
+"id": "7c34c8f2916b"
+},
+{
+"title": "Ολυμπιακός: Προπόνηση ενόψει Παρτίζαν με παρόντα τον Σπανούλη junior",
+"url": "https://www.metrosport.gr/olympiakos-proponisi-enopsei-partizan-me-paronta-ton-spanoyli-junior-1337411",
+"source": "metrosport",
+"source_name": "Metrosport",
+"official": false,
+"published": "2026-12-17T18:35+00:00",
+"sport": "basket",
+"snippet": "Την τελευταία του προπόνηση στο βοηθητικό του ΣΕΦ ενόψει του αγώνα με την Παρτίζαν για την Ευρωλίγκα πραγματοποίησε το απόγευμα της Πέμπτης (17/12) ο ...",
+"also": [],
+"id": "d2bebbb2e420"
+},
+{
+"title": "Αυτόν τον Μεξικάνο βλέπει ο Ολυμπιακός και δεν είναι ο Πινέδα",
+"url": "https://www.sdna.gr/monimes-stiles/paraskinia/1497676_ayton-ton-mexikano-blepei-o-olympiakos-kai-den-einai-o-pineda",
+"source": "sdna",
+"source_name": "SDNA",
+"official": false,
+"published": "2026-12-17T18:30+00:00",
+"sport": "football",
+"snippet": "Πρόκειται για ποδοσφαιριστή με σημαντική εμπειρία και ποιότητα.",
+"also": [],
+"id": "1f0c6c46b850"
+},
 {
 "title": "Ολυμπιακός: Παρουσία… Σπανούλη η προπόνηση πριν την Παρτίζαν!",
 "url": "https://www.eurohoops.net/el/euroleague-el-2/2051443/olimpiakos-parousia-spanouli-i-proponisi-prin-tin-partizan/",
@@ -4999,62 +5047,6 @@
 "snippet": "Η ΑΕΚ ήταν η νικήτρια στο ντέρμπι με τον -κάτοχο του τίτλου- Ολυμπιακό/Όμιλο Ξυνή για τους «16» του Κυπέλλου ανδρών στο χάντμπολ, φάση από την οποία «μπαίνουν»…",
 "also": [],
 "id": "2876c6bf8fc4"
-},
-{
-"title": "ΑΕΚ-Ολυμπιακός 28-23: Σπουδαία πρόκριση για τους “κιτρινόμαυρους στους “8” του Κυπέλλου (highlights)",
-"url": "https://www.ertsports.gr/alla-spor/xantmpol/aek-olympiakos-28-23-spoudaia-prokrisi-gia-tous-kitrinomayrous-stous-8-tou-kypellou-highlights/",
-"source": "ertsports",
-"source_name": "ERT Sports",
-"official": false,
-"published": "2026-12-14T16:46+00:00",
-"sport": "handball",
-"snippet": "Η ΑΕΚ ήταν η νικήτρια στο ντέρμπι με τον κάτοχο του τίτλου Ολυμπιακό/Όμιλο Ξυνή για τους «16» του Κυπέλλου ανδρών στο χάντμπολ, φάση από την οποία «μπαίνουν»…",
-"also": [],
-"id": "7d15da19b4d1"
-},
-{
-"title": "ΑΕΚ - Ολυμπιακός 28-23",
-"url": "https://www.sdna.gr/hantmpol/1496708_aek-olympiakos-28-23",
-"source": "sdna",
-"source_name": "SDNA",
-"official": false,
-"published": "2026-12-14T16:45+00:00",
-"sport": "handball",
-"snippet": "Η ΑΕΚ επικράτησε με 28-23 του Ολυμπιακού στο μεγάλο ντέρμπι της φάσης των «16» του Κυπέλλου Ελλάδας χάντμπολ ανδρών, εξασφαλίζοντας την παρουσία της...",
-"also": [],
-"id": "c05945b125a2"
-},
-{
-"title": "Sold-out η αναμέτρηση της Μπάγερν με τον Ολυμπιακό",
-"url": "https://www.sdna.gr/mpasket/1496696_sold-out-i-anametrisi-tis-mpagern-me-ton-olympiako",
-"source": "sdna",
-"source_name": "SDNA",
-"official": false,
-"published": "2026-12-14T16:41+00:00",
-"sport": "basket",
-"snippet": "Κατάμεστο θα είναι το Sap Garden για την αναμέτρηση της Μπάγερν κόντρα στον Ολυμπιακό (22/12, 21:00), καθώς η Βαυαρική ομάδα ανακοίνωσε πως τα...",
-"also": [
-{
-"source": "novasports",
-"source_name": "Novasports",
-"url": "https://www.novasports.gr/sport/mpasket/event/euroleague/article/15289555/sold-out-to-mpagern-olympiakos/",
-"title": "Sold out το Μπάγερν – Ολυμπιακός",
-"published": "2026-12-14T16:59+00:00"
-}
-],
-"id": "d4212f430ed5"
-},
-{
-"title": "ΑΕΚ - Ολυμπιακός 28-23: «Κιτρινόμαυρο» τείχος στο ΟΑΚΑ και πρόκριση στο Κύπελλο Ελλάδας",
-"url": "https://www.gazzetta.gr/handball/2595159/aek-olympiakos-28-23-kitrinomayro-teihos-sto-oaka-kai-prokrisi-sto-kypello-elladas",
-"source": "gazzetta",
-"source_name": "Gazzetta",
-"official": false,
-"published": "2026-12-14T16:40+00:00",
-"sport": "handball",
-"snippet": "Η ΑΕΚ με μεγάλο πρωταγωνιστή τον τερματοφύλακα Ματέους Ντε Σόουζα, νίκησε τον κάτοχο του Κυπέλλου Ολυμπιακό με 28-23 στο ΟΑΚΑ, πέρασε στα προημιτελικά, όμως…",
-"also": [],
-"id": "eef2e72bb601"
 }
 ]
 }
