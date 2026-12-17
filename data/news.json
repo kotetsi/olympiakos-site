@@ -1,18 +1,30 @@
 {
-"generated_at": "2026-12-17T14:42:14+00:00",
+"generated_at": "2026-12-17T14:57:25+00:00",
 "count": 400,
 "items": [
 {
-"title": "Καταγγελία του Ολυμπιακού στην UEFA για ΕΠΟ και ΚΕΔ",
-"url": "https://www.sdna.gr/podosfairo/1497683_kataggelia-toy-olympiakoy-stin-uefa-gia-gkagkatsi-kai-lanoya",
-"source": "sdna",
-"source_name": "SDNA",
+"title": "Ολυμπιακός: Ο ΜακΚίσικ αναμένεται να κάνει… δεύτερο ντεμπούτο με την Παρτιζάν – Μέσα ο Βεζένκοφ – Για ποιο λόγο μένει εκτός ο Παπανικολάου",
+"url": "https://sportday.gr/basket/368905_olympiakos-o-makkisik-anamenetai-na-kanei-deftero-ntempouto-me-tin-partizan-mesa-o-vezenkof-gia-poio-logo-menei-ektos-o-papanikolaou.html",
+"source": "sportday",
+"source_name": "Sportday",
 "official": false,
-"published": "2026-12-17T14:31+00:00",
-"sport": "football",
-"snippet": "Καταγγελία στην UEFA κατά της ΕΠΟ και την ΚΕΔ έχει καταθέσει η ΠΑΕ Ολυμπιακός.",
+"published": "2026-12-17T14:51+00:00",
+"sport": "basket",
+"snippet": "Τι ανέφερε ο Γιώργος Μπαρτζώκας",
 "also": [],
-"id": "9451cb2c82c6"
+"id": "f6deecd2bb78"
+},
+{
+"title": "ΑΕΚ: Συνεχίζεται η διάθεση των εισιτηρίων για το ματς με τον Ολυμπιακό",
+"url": "http://www.sport-fm.gr/article/5168260",
+"source": "sport-fm",
+"source_name": "Sport FM",
+"official": false,
+"published": "2026-12-17T14:37+00:00",
+"sport": "general",
+"snippet": "Η ΚΑΕ ΑΕΚ ενημέρωσε το φίλαθλο κοινό του συλλόγου πως συνεχίζεται η ηλεκτρονική διάθεση εισιτηρίων για το κυριακάτικο εντός έδρας παιχνίδι με αντίπαλο τον…",
+"also": [],
+"id": "eb47c13fd235"
 },
 {
 "title": "Παναιτωλικός: Με τη στήριξη του κόσμου του στο «Γ. Καραϊσκάκης» κόντρα στον Ολυμπιακό",
@@ -42,6 +54,13 @@
 "url": "https://www.ertsports.gr/omades/olympiakos/kataggelia-tou-olympiakou-stin-uefa-gia-gkagkatsi-kai-lanoua-zita-allagi-tis-ked/",
 "title": "Καταγγελία του Ολυμπιακού στην UEFA για Γκαγκάτση και Λανουά, ζητά αλλαγή της ΚΕΔ",
 "published": "2026-12-17T14:30+00:00"
+},
+{
+"source": "sdna",
+"source_name": "SDNA",
+"url": "https://www.sdna.gr/podosfairo/1497683_kataggelia-toy-olympiakoy-stin-uefa-gia-gkagkatsi-kai-lanoya",
+"title": "Καταγγελία του Ολυμπιακού στην UEFA για Γκαγκάτση και Λανουά!",
+"published": "2026-12-17T14:31+00:00"
 },
 {
 "source": "sportime",
@@ -5050,18 +5069,6 @@
 "snippet": "Ο Σάσα Βεζένκοφ ακολουθεί την αποστολή του Ολυμπιακού στη Γαλλία για το αυριανό ματς με την Παρί.",
 "also": [],
 "id": "6a31150feadc"
-},
-{
-"title": "Ολυμπιακός: Με 13 παίκτες στο Παρίσι η αποστολή, μέσα ο Βεζένκοβ εκτός ο Ντόρσεϊ",
-"url": "https://www.gazzetta.gr/basketball/euroleague/2595099/olympiakos-me-13-paiktes-sto-parisi-i-apostoli-mesa-o-bezenkob-ektos",
-"source": "gazzetta",
-"source_name": "Gazzetta",
-"official": false,
-"published": "2026-12-14T12:52+00:00",
-"sport": "basket",
-"snippet": "Με 13 παίκτες αναχωρεί σήμερα (14/12) ο Ολυμπιακός για το Παρίσι, ενόψει του αγώνα κόντρα στην Παρί. Μέσα ο Βεζένκοβ, εκτός ο Ντόρσεϊ.",
-"also": [],
-"id": "f2a7b4701083"
 }
 ]
 }
