@@ -1,7 +1,19 @@
 {
-"generated_at": "2026-12-17T15:27:46+00:00",
+"generated_at": "2026-12-17T15:42:59+00:00",
 "count": 400,
 "items": [
+{
+"title": "Ολυμπιακός: Μόνο μία φορά δεν βρήκε τον τρόπο ο Αλγουαθίλ!",
+"url": "https://sportime.gr/podosfairo/olimpiakos-mono-mia-fora-den-vrike-ton-tropo-o-algouathil?utm_source=rss&utm_medium=feed&utm_campaign=feed_all",
+"source": "sportime",
+"source_name": "Sportime",
+"official": false,
+"published": "2026-12-17T15:27+00:00",
+"sport": "football",
+"snippet": "Ο Ολυμπιακός έχει βρεθεί πίσω στο σκορ σε τέσσερα παιχνίδια με τον Ιμανόλ Αλγουαθίλ στον πάγκο του και στα τρία εξ αυτών έφτασε στη νίκη.",
+"also": [],
+"id": "990d1abbb2e3"
+},
 {
 "title": "Στο Μαρκόπουλο Ολυμπιακός Β με ΠΑΟΚ Β",
 "url": "https://www.metrosport.gr/sto-markopoylo-olympiakos-v-me-paok-v-1337382",
@@ -5035,18 +5047,6 @@
 "snippet": "Ο Εμπάι Εντζάι αναφέρθηκε στις δυσκολίες της αναμέτρησης του Ολυμπιακού με την Παρί, στην κόπωση των «ερυθρόλευκων» από τα διαδοχικά παιχνίδια, αλλά...",
 "also": [],
 "id": "7b03863cbf32"
-},
-{
-"title": "Ολυμπιακός: Ο Μπαρτζώκας μίλησε για την επιστροφή του ΜακΚίσικ!",
-"url": "https://www.novasports.gr/sport/mpasket/event/euroleague/article/15289343/olympiakos-o-mpartzokas-milise-gia-tin-epistrofi-tou-makkisik/",
-"source": "novasports",
-"source_name": "Novasports",
-"official": false,
-"published": "2026-12-14T14:01+00:00",
-"sport": "basket",
-"snippet": "Ο Ολυμπιακός ετοιμάζεται για την εκτός έδρας αναμέτρηση με την Παρί (15/12, 21:45 Novasports), στο πλαίσιο της EuroLeague, έχοντας ως στόχο να επιστρέψει στις…",
-"also": [],
-"id": "c36c0a22a015"
 }
 ]
 }
