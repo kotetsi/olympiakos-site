@@ -1,7 +1,43 @@
 {
-"generated_at": "2026-12-17T11:25:08+00:00",
+"generated_at": "2026-12-17T11:40:17+00:00",
 "count": 400,
 "items": [
+{
+"title": "Ολυμπιακός: Χωρίς Παπανικολάου με Παρτιζάν – Μέσα ο Βεζένκοφ, τι ισχύει με ΜακΚίσικ",
+"url": "https://www.eurohoops.net/el/euroleague-el-2/2051311/olimpiakos-choris-papanikolaou-me-partizan-mesa-o-vezenkof-ti-ischii-me-makkisik/",
+"source": "eurohoops",
+"source_name": "Eurohoops",
+"official": false,
+"published": "2026-12-17T11:36+00:00",
+"sport": "basket",
+"snippet": "Ο Κώστας Παπανικολάου δεν θα αγωνιστεί αύριο κατά της Παρτιζάν στη Sunel Arena (18/12, 20:30, Novasports 4). The post Ολυμπιακός: Χωρίς Παπανικολάου με…",
+"also": [],
+"id": "95e68498d963"
+},
+{
+"title": "Παπανικολάου: Χωρίς τον αρχηγό του ο Ολυμπιακός κόντρα στην Παρτίζαν",
+"url": "https://www.gazzetta.gr/basketball/euroleague/2595938/papanikolaoy-horis-ton-arhigo-toy-o-olympiakos-kontra-stin-partizan",
+"source": "gazzetta",
+"source_name": "Gazzetta",
+"official": false,
+"published": "2026-12-17T11:33+00:00",
+"sport": "basket",
+"snippet": "Ο Κώστας Παπανικολάου δεν θα παίξει κόντρα στην Παρτίζαν. Τι είπε ο Γιώργος Μπαρτζώκας για τον αρχηγό του Ολυμπιακού.",
+"also": [],
+"id": "c7a730ccea2f"
+},
+{
+"title": "Διαπιστεύσεις ΜΜΕ για τον αγώνα του Ολυμπιακού Κ23 με τον ΠΑΟΚ Β’",
+"url": "https://www.olympiacos.org/2026/12/17/diapisteyseis-mme-gia-ton-agona-tou-olympiakou-k23-me-ton-paok-v/",
+"source": "olympiacos-org",
+"source_name": "Olympiacos.org",
+"official": true,
+"published": "2026-12-17T11:24+00:00",
+"sport": "general",
+"snippet": "Ενημέρωση της Διεύθυνσης Επικοινωνίας της ΠΑΕ Ολυμπιακός για την αναμέτρηση με τον ΠΑΟΚ Β'.",
+"also": [],
+"id": "f4143f972817"
+},
 {
 "title": "Ολυμπιακός: Τον Ραμόν τον πούλησαν, ακόμη χρωστούν",
 "url": "https://sportime.gr/olimpiakos/olimpiakos-ton-ramon-ton-poulisan-akomi-chrostoun?utm_source=rss&utm_medium=feed&utm_campaign=feed_all",
@@ -4996,42 +5032,6 @@
 "snippet": "Ο Λεονάρντο Πόντσιο φαίνεται να ζήτησε από τη διοίκηση της Ρίβερ Πλέιτ την απόκτηση του Σαντιάγο Έσε του Ολυμπιακού και τον έθεσε ως προτεραιότητα για την…",
 "also": [],
 "id": "46bdc5d8156a"
-},
-{
-"title": "Ολυμπιακός: Μέγας είσαι Φορτούνη και θαυμαστά τα έργα σου!",
-"url": "https://sportday.gr/blogs/christakos/368492_olympiakos-megas-eisai-fortouni-kai-thavmasta-ta-erga-sou.html",
-"source": "sportday",
-"source_name": "Sportday",
-"official": false,
-"published": "2026-12-14T06:30+00:00",
-"sport": "football",
-"snippet": "Με τέτοιον Κώστα Φορτούνη ο Ολυμπιακός δεν θα μπορούσε να μην πάρει τη νίκη στη δύσκολη εξόρμηση στο Περιστέρι κόντρα στον Ατρόμητο. Γράφει ο Αλέξανδρος…",
-"also": [],
-"id": "dc4624b0815b"
-},
-{
-"title": "Ολυμπιακός: Στην κορυφή της μεταγραφικής λίστας της Ρίβερ Πλέιτ ο Έσε",
-"url": "https://www.sdna.gr/podosfairo/1496531_olympiakos-stin-koryfi-tis-metagrafikis-listas-tis-riber-pleit-o-ese",
-"source": "sdna",
-"source_name": "SDNA",
-"official": false,
-"published": "2026-12-14T06:28+00:00",
-"sport": "football",
-"snippet": "O Σαντιάγο Έσε βρίσκεται στην κορυφή της μεταγραφικής λίστας της Ρίβερ Πλέιτ, σύμφωνα με δημοσίευμα του «El Crack Deportivo».",
-"also": [],
-"id": "12f5cdc7b6b7"
-},
-{
-"title": "Ολυμπιακός: Προσπέρασε τον Ελ Αραμπί ο Φορτούνης",
-"url": "https://www.sdna.gr/podosfairo/1496528_olympiakos-prosperase-ton-el-arampi-o-fortoynis",
-"source": "sdna",
-"source_name": "SDNA",
-"official": false,
-"published": "2026-12-14T06:19+00:00",
-"sport": "football",
-"snippet": "Ο Κώστας Φορτούνης χθες σημείωσε το 95ο γκολ του με τη φανέλα του Ολυμπιακού.",
-"also": [],
-"id": "26bd764faa1a"
 }
 ]
 }
