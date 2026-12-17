@@ -1,7 +1,19 @@
 {
-"generated_at": "2026-12-17T15:58:06+00:00",
+"generated_at": "2026-12-17T16:13:15+00:00",
 "count": 400,
 "items": [
+{
+"title": "Πρόσφεραν χαμόγελα και δώρα οι παίκτες του Ολυμπιακού",
+"url": "https://www.novasports.gr/sport/podosfairo/event/super-league-1/article/15294435/prosferan-xamogela-kai-dora-oi-paiktes-tou-olympiakou/",
+"source": "novasports",
+"source_name": "Novasports",
+"official": false,
+"published": "2026-12-17T16:05+00:00",
+"sport": "football",
+"snippet": "Αναλυτικά όσα αναφέρει η ΠΑΕ Ολυμπιακός: «Ερυθρόλευκα» χαμόγελα και δώρα μοίρασαν οι ποδοσφαιριστές του Ολυμπιακού, χαρίζοντας στα παιδιά στιγμές χαράς και…",
+"also": [],
+"id": "897768bb608a"
+},
 {
 "title": "Κάρλικ Τζόουνς για Ολυμπιακό: “‘Εχουμε καλές πιθανότητες να κερδίσουμε”",
 "url": "https://www.eurohoops.net/el/euroleague-el-2/2051413/karlik-tzoouns-gia-olimpiako-echoume-kales-pithanotites-na-kerdisoume/",
@@ -107,7 +119,15 @@
 "published": "2026-12-17T15:13+00:00",
 "sport": "basket",
 "snippet": "Ο Κάρλικ Τζόουνς έκανε το δικό του σχόλιο ενόψει του αγώνα της Παρτίζαν κόντρα στον Ολυμπιακό.",
-"also": [],
+"also": [
+{
+"source": "novasports",
+"source_name": "Novasports",
+"url": "https://www.novasports.gr/sport/mpasket/event/euroleague/article/15294416/karlik-tzoouns-o-olympiakos-einai-mia-poly-empeiri-kai-poiotiki-omada/",
+"title": "Κάρλικ Τζόουνς: «Ο Ολυμπιακός είναι μία πολύ έμπειρη και ποιοτική ομάδα»",
+"published": "2026-12-17T16:02+00:00"
+}
+],
 "id": "c0308cfe7449"
 },
 {
@@ -5035,18 +5055,6 @@
 "snippet": "Σπουδαίο νοκ-άουτ παιχνίδι για τη φάση των \"16\" του Κυπέλλου Χάντμπολ Ανδρών, με την ΑΕΚ να υποδέχεται τον Ολυμπιακό στην αίθουσα \"Γ. Κασιμάτης\" του ΟΑΚΑ, με…",
 "also": [],
 "id": "56277bb89655"
-},
-{
-"title": "Παναθηναϊκός, Ολυμπιακός και ΠΑΟΚ για Γκαμπονέζο φορ!",
-"url": "https://www.novasports.gr/sport/podosfairo/event/super-league-1/article/15289390/panathinaikos-olympiakos-kai-paok-gia-gkamponezo-for/",
-"source": "novasports",
-"source_name": "Novasports",
-"official": false,
-"published": "2026-12-14T14:48+00:00",
-"sport": "football",
-"snippet": "Στο μεταγραφικό προσκήνιο για τον Παναθηναϊκό, τον Ολυμπιακό και τον ΠΑΟΚ φέρεται να βρίσκεται ο Ρόντι Τζούνιορ Εφαγκέ, ο οποίος έχει ξεχωρίσει με τις…",
-"also": [],
-"id": "57b79025a8d9"
 }
 ]
 }
