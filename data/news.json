@@ -1,7 +1,43 @@
 {
-"generated_at": "2026-12-17T11:40:17+00:00",
+"generated_at": "2026-12-17T11:55:27+00:00",
 "count": 400,
 "items": [
+{
+"title": "Ολυμπιακός: Ο Πέρο Μιλόσεβιτς νέος προπονητής",
+"url": "https://www.gazzetta.gr/handball/2595944/olympiakos-o-pero-milosebits-neos-proponitis",
+"source": "gazzetta",
+"source_name": "Gazzetta",
+"official": false,
+"published": "2026-12-17T11:51+00:00",
+"sport": "handball",
+"snippet": "Ο Πέρο Μιλόσεβιτς θα είναι ο αντικαταστάτης του Ρικάρντο Τριλίνι στην τεχνική ηγεσία της ομάδας χάντμπολ ανδρών του Ολυμπιακού.",
+"also": [],
+"id": "97a2889c4e49"
+},
+{
+"title": "Επαγγελματικό συμβόλαιο στον Μπράνη από τον Ολυμπιακό",
+"url": "http://www.sport-fm.gr/article/5168230",
+"source": "sport-fm",
+"source_name": "Sport FM",
+"official": false,
+"published": "2026-12-17T11:41+00:00",
+"sport": "general",
+"snippet": "Ο Ολυμπιακός έδεσε με επαγγελματικό συμβόλαιο τον βασικό τερματοφύλακα της Κ17, Βασίλη Μπράνη.",
+"also": [],
+"id": "c57cfd453c82"
+},
+{
+"title": "Ολυμπιακός: Με Βεζένκοβ κόντρα στην Παρτίζαν",
+"url": "https://www.gazzetta.gr/basketball/euroleague/2595942/olympiakos-me-bezenkob-kontra-stin-partizan",
+"source": "gazzetta",
+"source_name": "Gazzetta",
+"official": false,
+"published": "2026-12-17T11:40+00:00",
+"sport": "basket",
+"snippet": "Ο Σάσα Βεζένκοβ αναμένεται να είναι κανονικά στην αποστολή του Ολυμπιακού κόντρα στην Παρτίζαν.",
+"also": [],
+"id": "c1600ffcdbd5"
+},
 {
 "title": "Ολυμπιακός: Χωρίς Παπανικολάου με Παρτιζάν – Μέσα ο Βεζένκοφ, τι ισχύει με ΜακΚίσικ",
 "url": "https://www.eurohoops.net/el/euroleague-el-2/2051311/olimpiakos-choris-papanikolaou-me-partizan-mesa-o-vezenkof-ti-ischii-me-makkisik/",
@@ -4996,42 +5032,6 @@
 }
 ],
 "id": "4e7fa0e42539"
-},
-{
-"title": "Στο σημερινό Center Fox το \"διπλό\" τίτλου του Παναθηναϊκού, ο ΠΑΟΚ κατά Γκαγκάτση-Λανουά και τα τρίποντα Ολυμπιακού και ΑΕΚ",
-"url": "https://www.sdna.gr/genikes-eidiseis/1496542_sto-simerino-center-fox-diplo-titloy-toy-panathinaikoy-o-paok-kata",
-"source": "sdna",
-"source_name": "SDNA",
-"official": false,
-"published": "2026-12-14T07:55+00:00",
-"sport": "general",
-"snippet": "Δείτε στη σημερινή εκπομπή με τους Βασίλη Βέργη και Γιάννη Σερέτη, όλο τον απόηχο της 14ης αγωνιστικής του πρωταθλήματος.",
-"also": [],
-"id": "3170fdc6ac09"
-},
-{
-"title": "Ολυμπιακός: Οι τρεις παίκτες που ανταγωνίζονται τις μεταγραφές του Ιανουαρίου",
-"url": "https://sportime.gr/olimpiakos/olimpiakos-i-tris-pektes-pou-antagonizonte-tis-metagrafes-tou-ianouariou?utm_source=rss&utm_medium=feed&utm_campaign=feed_all",
-"source": "sportime",
-"source_name": "Sportime",
-"official": false,
-"published": "2026-12-14T06:57+00:00",
-"sport": "football",
-"snippet": "Η διαχείριση των Μάριους, Ρόκα και Σιπιόνι στο Περιστέρι, η μεταγραφική υπόθεση του Μέλε και οι περιορισμοί της ευρωπαϊκής λίστας του Ολυμπιακού.",
-"also": [],
-"id": "60fd02d5e6fb"
-},
-{
-"title": "Ολυμπιακός: Ο προπονητής της Ρίβερ Πλέιτ ζήτησε τον Έσε",
-"url": "https://www.gazzetta.gr/football/superleague/2595014/olympiakos-o-proponitis-tis-riber-pleit-zitise-ton-ese",
-"source": "gazzetta",
-"source_name": "Gazzetta",
-"official": false,
-"published": "2026-12-14T06:50+00:00",
-"sport": "football",
-"snippet": "Ο Λεονάρντο Πόντσιο φαίνεται να ζήτησε από τη διοίκηση της Ρίβερ Πλέιτ την απόκτηση του Σαντιάγο Έσε του Ολυμπιακού και τον έθεσε ως προτεραιότητα για την…",
-"also": [],
-"id": "46bdc5d8156a"
 }
 ]
 }
