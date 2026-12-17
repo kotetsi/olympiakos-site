@@ -1,7 +1,19 @@
 {
-"generated_at": "2026-12-17T18:44:51+00:00",
+"generated_at": "2026-12-17T18:59:56+00:00",
 "count": 400,
 "items": [
+{
+"title": "Άνετος και ωραίος ο Ολυμπιακός έβαλε γερές βάσεις πρόκρισης κόντρα στην Λε Κανέ",
+"url": "https://www.sdna.gr/bolei/1497733_anetos-kai-oraios-o-olympiakos-ebale-geres-baseis-prokrisis-kontra-stin-le-kane",
+"source": "sdna",
+"source_name": "SDNA",
+"official": false,
+"published": "2026-12-17T18:45+00:00",
+"sport": "football",
+"snippet": "Το σύνολο του Κοβάσεβιτς είχε σε μεγάλη μέρα την Μπάνιστερ και δεν δυσκολεύτηκε να πάρει τη νίκη με 3-0 κόντρα στις Γαλλίδες μέσα στου Ρέντη",
+"also": [],
+"id": "b8c57c740b53"
+},
 {
 "title": "Τσανάκας: «Δυναμική κίνηση του Ολυμπιακού, δεν θα καθόταν με σταυρωμένα χέρια»",
 "url": "http://www.sport-fm.gr/article/5168312",
@@ -5035,18 +5047,6 @@
 "snippet": "Υπενθυμίζεται πως ο κεντρικός αμυντικός των «ερυθρόλευκων» αποχώρησε από τον αγωνιστικό χώρο στο 62ο λεπτό του αγώνα με τον Ατρόμητο, καθώς αισθάνθηκε ζαλάδες.",
 "also": [],
 "id": "aab0a4844b11"
-},
-{
-"title": "Πήρε το ντέρμπι και την πρόκριση επί του Ολυμπιακού η ΑΕΚ!",
-"url": "https://www.novasports.gr/sport/alla-spor/event/ellada/article/15289548/pire-to-ntermpi-kai-tin-prokrisi-epi-tou-olympiakou-i-aek/",
-"source": "novasports",
-"source_name": "Novasports",
-"official": false,
-"published": "2026-12-14T16:48+00:00",
-"sport": "handball",
-"snippet": "Η ΑΕΚ ήταν η νικήτρια στο ντέρμπι με τον -κάτοχο του τίτλου- Ολυμπιακό/Όμιλο Ξυνή για τους «16» του Κυπέλλου ανδρών στο χάντμπολ, φάση από την οποία «μπαίνουν»…",
-"also": [],
-"id": "2876c6bf8fc4"
 }
 ]
 }
