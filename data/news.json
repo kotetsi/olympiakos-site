@@ -1,7 +1,31 @@
 {
-"generated_at": "2026-12-17T10:09:05+00:00",
+"generated_at": "2026-12-17T10:24:12+00:00",
 "count": 400,
 "items": [
+{
+"title": "Ολυμπιακός: Στο μεταγραφικό στόχαστρο ο Νικολάς Μπάρος Σκελότο (vid)",
+"url": "https://www.sdna.gr/podosfairo/1497602_olympiakos-sto-metagrafiko-stohastro-o-nikolas-mparos-skeloto-vid",
+"source": "sdna",
+"source_name": "SDNA",
+"official": false,
+"published": "2026-12-17T10:21+00:00",
+"sport": "football",
+"snippet": "Το όνομα του Νικολάς Μπάρος Σκελότο συνδέουν με τον Ολυμπιακό δημοσιεύματα από την Αργεντινή, ενόψει της χειμερινής μεταγραφικής περιόδου.",
+"also": [],
+"id": "559729a807df"
+},
+{
+"title": "Ολυμπιακός – Ο Έσε στους υποψήφιους διαδόχους του Βέρα",
+"url": "https://sportime.gr/olimpiakos/olimpiakos-o-ese-stous-ipopsifious-diadochous-tou-vera?utm_source=rss&utm_medium=feed&utm_campaign=feed_all",
+"source": "sportime",
+"source_name": "Sportime",
+"official": false,
+"published": "2026-12-17T10:14+00:00",
+"sport": "football",
+"snippet": "Η Ρίβερ δεν σκοπεύει να χρησιμοποιήσει την οψιόν αγοράς του Φάουστο Βέρα. Τι αλλάζει για τον μεταγραφικό σχεδιασμό της και τον Σαντιάγο Έσε του Ολυμπιακού.",
+"also": [],
+"id": "a37f6183d207"
+},
 {
 "title": "Ολυμπιακός: Ψάχνει, αλλά δεν παίρνει...",
 "url": "https://www.gazzetta.gr/football/2595911/olympiakos-psahnei-alla-den-pairnei",
@@ -71,7 +95,15 @@
 "published": "2026-12-17T09:42+00:00",
 "sport": "basket",
 "snippet": "Συνολικό πρόστιμο 17.000 ευρώ για δύο αγώνες στον Ολυμπιακό και 10.000 ευρώ στον Παναθηναϊκό για το ντέρμπι αιωνίων επέβαλε η ΕuroLeague.",
-"also": [],
+"also": [
+{
+"source": "sdna",
+"source_name": "SDNA",
+"url": "https://www.sdna.gr/mpasket/1497599_prostima-apo-tin-euroleague-se-panathinaiko-kai-olympiako",
+"title": "Πρόστιμα από την Euroleague σε Παναθηναϊκό και Ολυμπιακό",
+"published": "2026-12-17T10:12+00:00"
+}
+],
 "id": "f97a481b6e8d"
 },
 {
@@ -5001,30 +5033,6 @@
 "snippet": "Ο τερματοφύλακας του Ολυμπιακού, Στέφαν Ορτέγκα, μετά τη νίκη επί του Ατρόμητου, τόνισε ότι οι «ερυθρόλευκοι» πέτυχαν τον στόχο να μείνουν κοντά στον...",
 "also": [],
 "id": "135cc6c4add9"
-},
-{
-"title": "Σαν Αντόνιο Σπερς - Λος Άντζελες Κλίπερς",
-"url": "https://www.sdna.gr/mpasket/1494760_san-antonio-spers-los-antzeles-klipers",
-"source": "sdna",
-"source_name": "SDNA",
-"official": false,
-"published": "2026-12-13T23:55+00:00",
-"sport": "basket",
-"snippet": "Ο τερματοφύλακας του Ολυμπιακού, Στέφαν Ορτέγκα, μετά τη νίκη επί του Ατρόμητου, τόνισε ότι οι «ερυθρόλευκοι» πέτυχαν τον στόχο να μείνουν κοντά στον...",
-"also": [],
-"id": "a40b170bca19"
-},
-{
-"title": "Παρί χωρίς φρένα, κέρασε 108 πόντους τη Βιλερμπάν και περιμένει τον Ολυμπιακό",
-"url": "http://www.sport-fm.gr/article/5167456",
-"source": "sport-fm",
-"source_name": "Sport FM",
-"official": false,
-"published": "2026-12-13T22:32+00:00",
-"sport": "basket",
-"snippet": "Η Παρί πέρασε και από την έδρα της Βιλερμπάν με 108-89, επιβεβαιώνοντας την εξαιρετική αγωνιστική της κατάσταση, λίγες ημέρες πριν από την αναμέτρηση με τον…",
-"also": [],
-"id": "831fcbf121c0"
 }
 ]
 }
