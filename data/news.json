@@ -1,7 +1,19 @@
 {
-"generated_at": "2026-12-17T11:10:01+00:00",
+"generated_at": "2026-12-17T11:25:08+00:00",
 "count": 400,
 "items": [
+{
+"title": "Ολυμπιακός: Τον Ραμόν τον πούλησαν, ακόμη χρωστούν",
+"url": "https://sportime.gr/olimpiakos/olimpiakos-ton-ramon-ton-poulisan-akomi-chrostoun?utm_source=rss&utm_medium=feed&utm_campaign=feed_all",
+"source": "sportime",
+"source_name": "Sportime",
+"official": false,
+"published": "2026-12-17T11:17+00:00",
+"sport": "general",
+"snippet": "Η Ιντερνασιονάλ πούλησε τον Ραμόν στη Βιτόρια, αλλά το Globo αναφέρει ότι παραμένει ενεργή η απαγόρευση για την οφειλή προς τον Ολυμπιακό.",
+"also": [],
+"id": "b497ca2e153f"
+},
 {
 "title": "Πρόστιμα στις ΠΑΕ ΑΕΚ, Ολυμπιακός, ΠΑΟΚ, Ατρόμητος και Καλαμάτα",
 "url": "https://www.ertsports.gr/super-league/prostima-stis-pae-aek-olympiakos-paok-atromitos-kai-kalamata/",
@@ -138,6 +150,13 @@
 "url": "https://www.sdna.gr/mpasket/1497599_prostima-apo-tin-euroleague-se-panathinaiko-kai-olympiako",
 "title": "Πρόστιμα από την Euroleague σε Παναθηναϊκό και Ολυμπιακό",
 "published": "2026-12-17T10:12+00:00"
+},
+{
+"source": "ertsports",
+"source_name": "ERT Sports",
+"url": "https://www.ertsports.gr/mpasket/i-euroleague-timorise-me-prostima-olympiako-kai-panathinaiko/",
+"title": "Η EuroLeague τιμώρησε με πρόστιμα Ολυμπιακό και Παναθηναϊκό",
+"published": "2026-12-17T11:15+00:00"
 }
 ],
 "id": "f97a481b6e8d"
@@ -5013,18 +5032,6 @@
 "snippet": "Ο Κώστας Φορτούνης χθες σημείωσε το 95ο γκολ του με τη φανέλα του Ολυμπιακού.",
 "also": [],
 "id": "26bd764faa1a"
-},
-{
-"title": "Ολυμπιακός: Νέος κύκλος μεταγραφικών συσκέψεων μετά το Περιστέρι",
-"url": "http://www.sport-fm.gr/article/5167475",
-"source": "sport-fm",
-"source_name": "Sport FM",
-"official": false,
-"published": "2026-12-14T05:45+00:00",
-"sport": "football",
-"snippet": "Ο Ολυμπιακός ανοίγει νέο κύκλο μεταγραφικών συζητήσεων μετά τη νίκη στο Περιστέρι. Οι περιπτώσεις Αντρέ, Ντομίνγκες και Μπουνταουί, το μέλλον του Σιπιόνι και η…",
-"also": [],
-"id": "f668d928f04d"
 }
 ]
 }
