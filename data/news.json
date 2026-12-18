@@ -1,7 +1,31 @@
 {
-"generated_at": "2026-12-18T08:41:30+00:00",
+"generated_at": "2026-12-18T08:56:57+00:00",
 "count": 400,
 "items": [
+{
+"title": "Ολυμπιακός: Ετοιμάζεται για την ενδεκάδα ο Μπέιλι",
+"url": "https://www.novasports.gr/sport/podosfairo/event/super-league-1/article/15295535/olympiakos-etoimazetai-gia-tin-endekada-o-mpeili/",
+"source": "novasports",
+"source_name": "Novasports",
+"official": false,
+"published": "2026-12-18T08:52+00:00",
+"sport": "football",
+"snippet": "Ο Ιμανόλ Αλγουαθίλ φέρεται να ετοιμάζει τον Τζαμαϊκανό παίκτη για την ενδεκάδα των Πειραιωτών, τον οποίο θέλει σε καλή κατάσταση, εν όψει και της αναμέτρησης…",
+"also": [],
+"id": "27d7326cbd64"
+},
+{
+"title": "Μόντε Μόρις: Ο πρώην του Ολυμπιακού συνεχίζει στην G-League",
+"url": "https://www.eurohoops.net/el/nba-news-el/2051684/monte-moris-o-proin-tou-olimpiakou-sinechizi-stin-g-league/",
+"source": "eurohoops",
+"source_name": "Eurohoops",
+"official": false,
+"published": "2026-12-18T08:40+00:00",
+"sport": "basket",
+"snippet": "O Μόντε Μόρις βρήκε δουλειά στην G-League. The post Μόντε Μόρις: Ο πρώην του Ολυμπιακού συνεχίζει στην G-League appeared first on Eurohoops .",
+"also": [],
+"id": "c498c9b0b1aa"
+},
 {
 "title": "Euroleague: Ο Ολυμπιακός με Βεζένκοφ, ΜακΚίσικ και… φόρα κόντρα στην Παρτίζαν",
 "url": "https://www.metrosport.gr/euroleague-o-olympiakos-me-vezenkof-makkisik-kai-fora-kontra-stin-partizan-1337469",
@@ -5016,30 +5040,6 @@
 "snippet": "Με στόχο να επιστρέψει στα θετικά αποτελέσματα μετά την ήττα από τον Παναθηναϊκό, ο Ολυμπιακός δοκιμάζεται απόψε (15/12, 21:45, ΕΡΑ ΣΠΟΡ) στην έδρα της Παρί…",
 "also": [],
 "id": "6a904f1ba79e"
-},
-{
-"title": "Ολυμπιακός: Ο Γενάρης θα φέρει και αποχωρήσεις",
-"url": "https://sportday.gr/podosfairo/368597_olympiakos-o-genaris-tha-ferei-kai-apochoriseis.html",
-"source": "sportday",
-"source_name": "Sportday",
-"official": false,
-"published": "2026-12-15T06:42+00:00",
-"sport": "football",
-"snippet": "Ο Ολυμπιακός θα πάρει, όμως όσο του ανοίγει η όρεξη, γίνεται και πιο βέβαιο πως θα δώσει...",
-"also": [],
-"id": "2867cd4e7a1b"
-},
-{
-"title": "Δοκιμασία στο Παρίσι για τον Ολυμπιακό",
-"url": "https://www.sdna.gr/mpasket/1496700_dokimasia-sto-parisi-gia-ton-olympiako",
-"source": "sdna",
-"source_name": "SDNA",
-"official": false,
-"published": "2026-12-15T06:30+00:00",
-"sport": "basket",
-"snippet": "Ο Ολυμπιακός δοκιμάζεται στο Παρίσι κόντρα στην φορμαρισμένη Παρί (21:30) για την 17η αγωνιστική της Euroleague, με τους «ερυθρόλευκους» να στοχεύουν...",
-"also": [],
-"id": "a59725f42e3c"
 }
 ]
 }
