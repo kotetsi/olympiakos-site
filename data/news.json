@@ -1,7 +1,19 @@
 {
-"generated_at": "2026-12-18T00:49:15+00:00",
+"generated_at": "2026-12-18T01:04:40+00:00",
 "count": 400,
 "items": [
+{
+"title": "DPG για Ολυμπιακό: «Δεν έχετε πρόβλημα με τις καταγγελίες, έχετε όταν δεν είστε εσείς αυτοί που τις κάνουν»",
+"url": "https://www.sdna.gr/mpasket/1497847_dpg-gia-olympiako-den-ehete-problima-me-tis-kataggelies-ehete-otan-den-eiste-eseis",
+"source": "sdna",
+"source_name": "SDNA",
+"official": false,
+"published": "2026-12-18T00:59+00:00",
+"sport": "basket",
+"snippet": "Ο ισχυρός άνδρας της ΚΑΕ Παναθηναϊκός, Δημήτρης Γιαννακόπουλος έδωσε την δική του απάντηση στον Ολυμπιακό, αναδημοσιεύοντας κείμενο που αναφέρεται...",
+"also": [],
+"id": "b5f4adeb2f4b"
+},
 {
 "title": "Ίπσουιτς: Δύο πρώην προπονητές του Ολυμπιακού υποψήφιοι για τον πάγκο",
 "url": "https://www.novasports.gr/sport/podosfairo/event/premier-league/article/15294838/ipsouits-dyo-proin-proponites-tou-olympiakou-ypopsifioi-gia-ton-pagko/",
@@ -5027,18 +5039,6 @@
 "snippet": "Ο Οφέρ Γιανάι αποκάλυψε ότι ο Ερυθρός Αστέρας ζητά δύο εκατ. ευρώ για τον Τζάρεντ Μπάτλερ, αναδεικνύοντας τη δυσκολία της υπόθεσης για τον Ολυμπιακό.",
 "also": [],
 "id": "136c0775b461"
-},
-{
-"title": "Παναθηναϊκός: Τα 40 «εκτελεσμένα» τρίποντα στο ντέρμπι με τον Ολυμπιακό είχαν εξήγηση",
-"url": "https://www.gazzetta.gr/basketball/euroleague/2595202/panathinaikos-ta-40-ektelesmena-triponta-toy-panathinaikoy-sto",
-"source": "gazzetta",
-"source_name": "Gazzetta",
-"official": false,
-"published": "2026-12-14T19:30+00:00",
-"sport": "basket",
-"snippet": "Στο ντέρμπι των «αιωνίων» ο Παναθηναϊκός επιχείρησε 40 τρίποντα σημειώνοντας ρεκόρ ομάδας στην Euroleague στην συγκεκριμένη κατηγορία και το Gazzetta εξηγεί…",
-"also": [],
-"id": "34fdbe2e49c5"
 }
 ]
 }
