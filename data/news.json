@@ -1,5 +1,5 @@
 {
-"generated_at": "2026-12-18T22:39:55+00:00",
+"generated_at": "2026-12-18T22:55:07+00:00",
 "count": 400,
 "items": [
 {
@@ -230,6 +230,18 @@
 "id": "45026810f9f9"
 },
 {
+"title": "Ολυμπιακός: Πήρε θέση για Ντόρσεϊ ο Μπαφές! (video)",
+"url": "https://www.novasports.gr/sport/mpasket/event/euroleague/article/15297194/olympiakos-pire-thesi-gia-ntorsei-o-mpafes-video/",
+"source": "novasports",
+"source_name": "Novasports",
+"official": false,
+"published": "2026-12-18T21:12+00:00",
+"sport": "basket",
+"snippet": "Ο Χρήστος Μπαφές τοποθετήθηκε για την υπόθεση του Τάιλερ Ντόρσεϊ, μετά τη νίκη του Ολυμπιακού επί της Παρτίζαν με 80-71, στο πλαίσιο της 18ης αγωνιστικής της…",
+"also": [],
+"id": "dec672ffb1ed"
+},
+{
 "title": "Ντόρσεϊ: Εκτός Ολυμπιακού επ’ αόριστον και κλήση σε απολογία",
 "url": "https://www.eurohoops.net/el/euroleague-el-2/2052054/olimpiakos-ektos-omadas-ep-aoriston-o-ntorsei-klithike-se-apologia/",
 "source": "eurohoops",
@@ -414,18 +426,6 @@
 "id": "2d2a14211616"
 },
 {
-"title": "EuroLeague: Ο επόμενος αντίπαλος του Ολυμπιακού, η ημέρα και η ώρα",
-"url": "https://sportime.gr/basket/euroleague-o-epomenos-antipalos-tou-olimpiakou-i-imera-ke-i-ora?utm_source=rss&utm_medium=feed&utm_campaign=feed_all",
-"source": "sportime",
-"source_name": "Sportime",
-"official": false,
-"published": "2026-12-18T20:39+00:00",
-"sport": "basket",
-"snippet": "Ο Ολυμπιακός αντιμετωπίζει την Μπάγερν Μονάχου στη Γερμανία για τη 19η αγωνιστική της EuroLeague. Η ημέρα και η ώρα της αναμέτρησης.",
-"also": [],
-"id": "4eefa1ae9e0d"
-},
-{
 "title": "EuroLeague - Βαθμολογία: Μόνος πρώτος ο Ολυμπιακός μετά τη νίκη επί της Παρτιζάν",
 "url": "https://sportime.gr/basket/euroleague-vathmologia-monos-protos-o-olimpiakos-meta-ti-niki-epi-tis-partizan?utm_source=rss&utm_medium=feed&utm_campaign=feed_all",
 "source": "sportime",
@@ -592,6 +592,26 @@
 "snippet": "Ο Ολυμπιακός δυσκολεύθηκε ιδιαίτερα απέναντι στη μαχητική Παρτίζαν, όμως στο τέλος βρήκε λύσεις στην επίθεση, ανέβασε ένταση στην άμυνα και έφτασε σε μια ακόμη…",
 "also": [],
 "id": "cb78343c6edf"
+},
+{
+"title": "Ολυμπιακός: Η ώρα, η μέρα και ο επόμενος αντίπαλός του στη EuroLeague",
+"url": "https://www.gazzetta.gr/basketball/euroleague/2596409/olympiakos-i-ora-i-mera-kai-o-epomenos-antipalos-toy-sti-euroleague",
+"source": "gazzetta",
+"source_name": "Gazzetta",
+"official": false,
+"published": "2026-12-18T20:30+00:00",
+"sport": "basket",
+"snippet": "Ο Ολυμπιακός για τη 19η αγωνιστική της EuroLeague θα αντιμετωπίσει την Μπάγερν.",
+"also": [
+{
+"source": "sportime",
+"source_name": "Sportime",
+"url": "https://sportime.gr/basket/euroleague-o-epomenos-antipalos-tou-olimpiakou-i-imera-ke-i-ora?utm_source=rss&utm_medium=feed&utm_campaign=feed_all",
+"title": "EuroLeague: Ο επόμενος αντίπαλος του Ολυμπιακού, η ημέρα και η ώρα",
+"published": "2026-12-18T20:39+00:00"
+}
+],
+"id": "c6e3761a20bb"
 },
 {
 "title": "Ολυμπιακός - Παρτίζαν: Διπλή τεχνική ποινή και αποβολή για τον Πεναρόγια",
@@ -5082,18 +5102,6 @@
 "snippet": "Η Ρίβερ Πλέιτ έκανε γνωστό το ενδιαφέρον της προς τον Ολυμπιακό για τον Σαντιάγο Έσε, αλλά πήρε και άμεσα την απάντηση της",
 "also": [],
 "id": "627f0889c5d6"
-},
-{
-"title": "Ολυμπιακός: Πότε και με ποιον παίζει στη EuroLeague",
-"url": "https://sportime.gr/olympiakos-bc/olimpiakos-pote-ke-me-pion-pezi-sti-euroleague?utm_source=rss&utm_medium=feed&utm_campaign=feed_all",
-"source": "sportime",
-"source_name": "Sportime",
-"official": false,
-"published": "2026-12-15T22:00+00:00",
-"sport": "basket",
-"snippet": "Ο Ολυμπιακός υποδέχεται την Παρτίζαν στις 18 Δεκεμβρίου για τη 18η αγωνιστική της EuroLeague, μετά τη μεγάλη νίκη του στο Παρίσι.",
-"also": [],
-"id": "f0110bd10b37"
 }
 ]
 }
