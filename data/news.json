@@ -1,7 +1,31 @@
 {
-"generated_at": "2026-12-18T17:35:35+00:00",
+"generated_at": "2026-12-18T17:50:48+00:00",
 "count": 400,
 "items": [
+{
+"title": "Ολυμπιακός: Με ΜακΚίσικ η δωδεκάδα κόντρα στην Παρτίζαν",
+"url": "https://www.gazzetta.gr/basketball/euroleague/2596316/olympiakos-me-makkisik-i-dodekada-kontra-stin-partizan",
+"source": "gazzetta",
+"source_name": "Gazzetta",
+"official": false,
+"published": "2026-12-18T17:42+00:00",
+"sport": "basket",
+"snippet": "Γνωστή έγινε η δωδεκάδα του Ολυμπιακού κόντρα στην Παρτίζαν, με τον Σακίλ ΜακΚίσικ να είναι διαθέσιμος.",
+"also": [],
+"id": "22ae8a5a2900"
+},
+{
+"title": "Ολυμπιακός για Γιαννακόπουλο: “Αναβλήθηκε για Σεπτέμβριο 2027 η δίκη για παράβαση του αθλητικού νόμου”",
+"url": "https://www.eurohoops.net/el/heba-el/2051867/olimpiakos-gia-giannakopoulo-anavlithike-gia-septemvrio-2027-i-diki-gia-paravasi-tou-athlitikou-nomou/",
+"source": "eurohoops",
+"source_name": "Eurohoops",
+"official": false,
+"published": "2026-12-18T17:36+00:00",
+"sport": "basket",
+"snippet": "Η ΚΑΕ Ολυμπιακός ανακοίνωσε λεπτομέρειες για τη δίκη του ιδιοκτήτη της ΚΑΕ Παναθηναϊκός, Δημήτρη Γιαννακόπουλου, για τα γεγονότα της 1ης Ιουνίου 2025. The post…",
+"also": [],
+"id": "13fd36b0a4e4"
+},
 {
 "title": "Ολυμπιακός: «Ακόμη μια φορά απών ο Γιαννακόπουλος – Αναβολή γιατί αρρώστησε ξαφνικά η δικηγόρος του κατηγορουμένου»",
 "url": "https://www.novasports.gr/sport/mpasket/event/euroleague/article/15296354/olympiakos-akomi-mia-fora-apon-o-giannakopoulos-anavoli-giati-arrostise-ksafnika-i-dikigoros-tou-katigoroumenou/",
@@ -13,6 +37,50 @@
 "snippet": "Αναβολή για τον Σεπτέμβριο του 2027 πήρε ακόμη μία ποινική υπόθεση που αφορά τον Δημήτρη Γιαννακόπουλο, σύμφωνα με ανακοίνωση της ΚΑΕ Ολυμπιακός. Αναλυτικά…",
 "also": [],
 "id": "8fde81345193"
+},
+{
+"title": "ΚΑΕ Ολυμπιακός: «Αναβλήθηκε η δίκη για την υπόθεση του Δημήτρη Γιαννακόπουλου»",
+"url": "https://www.sdna.gr/mpasket/1498071_kae-olympiakos-anablithike-i-diki-gia-tin-ypothesi-toy-dimitri-giannakopoyloy",
+"source": "sdna",
+"source_name": "SDNA",
+"official": false,
+"published": "2026-12-18T17:33+00:00",
+"sport": "basket",
+"snippet": "Η ΚΑΕ Ολυμπιακός με ανακοίνωση της ενημέρωσε πως αναβλήθηκε η δίκη για την υπόθεση του Δημήτρη Γιαννακόπουλου για όσα συνέβησαν στον περσινό δεύτερο...",
+"also": [
+{
+"source": "ertsports",
+"source_name": "ERT Sports",
+"url": "https://www.ertsports.gr/mpasket/olympiakos-i-diki-tou-dimitri-giannakopoulou-anavlithike/",
+"title": "Ολυμπιακός: «Η δίκη του Δημήτρη Γιαννακόπουλου αναβλήθηκε»",
+"published": "2026-12-18T17:34+00:00"
+}
+],
+"id": "fc0bb6b57a1e"
+},
+{
+"title": "ΚΑΕ Ολυμπιακός: «Αναβλήθηκε η δίκη για τις χυδαίες ύβρεις, γιατί αρρώστησε ξαφνικά η δικηγόρος...»",
+"url": "http://www.sport-fm.gr/article/5168544",
+"source": "sport-fm",
+"source_name": "Sport FM",
+"official": false,
+"published": "2026-12-18T17:32+00:00",
+"sport": "general",
+"snippet": "Συνέχεια στο γαϊτανάκι τοποθετήσεων και ανακοινώσεων δίνει η ΚΑΕ Ολυμπιακός που αναφέρεται σε αναβολή δίκης για χυδαίες απειλές κατά των ιδιοκτητών του και…",
+"also": [],
+"id": "1553b429087a"
+},
+{
+"title": "Ολυμπιακός και Καράσκο – «Θέλει να επιστρέψει στην Ευρώπη»!",
+"url": "https://www.novasports.gr/sport/podosfairo/event/super-league-1/article/15296277/olympiakos-kai-karasko-thelei-na-epistrepsei-stin-eyropi/",
+"source": "novasports",
+"source_name": "Novasports",
+"official": false,
+"published": "2026-12-18T17:30+00:00",
+"sport": "football",
+"snippet": "Την περίπτωση του Γιανίκ Καράσκο φέρνει στο προσκήνιο για τον Ολυμπιακό το «Transferfeed». Σύμφωνα με το σχετικό δημοσίευμα, ο 33χρονος εξτρέμ προτάθηκε στους…",
+"also": [],
+"id": "486e2a630607"
 },
 {
 "title": "ΜακΚίσικ: Η επιστροφή του στον Ολυμπιακό και η εμφάνισή του στη Sunel Arena",
@@ -701,7 +769,15 @@
 "published": "2026-12-18T08:32+00:00",
 "sport": "basket",
 "snippet": "Ο Ολυμπιακός άφησε γρήγορα πίσω του την ήττα στο «αιώνιο» ντέρμπι με τον Παναθηναϊκό αφού μέσα σε λίγες μέρες έμεινε ξανά μόνος στην κορυφή της ...",
-"also": [],
+"also": [
+{
+"source": "sdna",
+"source_name": "SDNA",
+"url": "https://www.sdna.gr/mpasket/1498075_olympiakos-me-makkisik-kai-bezenkof-kontra-stin-partizan",
+"title": "Ολυμπιακός: Mε ΜακΚίσικ και Βεζένκοφ κόντρα στην Παρτίζαν",
+"published": "2026-12-18T17:48+00:00"
+}
+],
 "id": "b397f77c765b"
 },
 {
@@ -4982,66 +5058,6 @@
 "snippet": "Τη διοργάνωση του ποδοσφαιρικού event των εκτός έδρας αγώνων του Champions League και για το επερχόμενο ντέρμπι πρωταθλήματος ανακοίνωσε η κιτρινόμαυρη ΠΑΕ.",
 "also": [],
 "id": "699af9b2caef"
-},
-{
-"title": "Επίσημη η επιστροφή του ΜακΚίσικ στον Ολυμπιακό",
-"url": "https://www.ertsports.gr/mpasket/episimi-i-epistrofi-tou-makkisik-ston-olympiako/",
-"source": "ertsports",
-"source_name": "ERT Sports",
-"official": false,
-"published": "2026-12-15T15:13+00:00",
-"sport": "basket",
-"snippet": "Επίσημη η επιστροφή του Σακίλ ΜακΚίσικ στον Ολυμπιακό. Οι «ερυθρόλευκοι» με ανακοίνωση τους γνωστοποίησαν την έναρξη της συνεργασίας τους με τον Αμερικανό άσο…",
-"also": [],
-"id": "8c8cbe3a47b3"
-},
-{
-"title": "ΜακΚίσικ: Ο Θρύλος επέστρεψε στον Ολυμπιακό",
-"url": "https://sportday.gr/basket/368657_makisik-o-thrylos-epestrepse-ston-olympiako.html",
-"source": "sportday",
-"source_name": "Sportday",
-"official": false,
-"published": "2026-12-15T15:11+00:00",
-"sport": "basket",
-"snippet": "Επίσημη η επιστροφή του Σακίλ ΜακΚίσικ στον Ολυμπιακό, με την ΚΑΕ να ανακοινώνει επίσημα τη μεγάλη επιστροφή.",
-"also": [],
-"id": "5c46c5c7c8d3"
-},
-{
-"title": "Ολυμπιακός: Ο ΜακΚίσικ επέστρεψε σπίτι του!",
-"url": "https://www.gazzetta.gr/basketball/euroleague/2595421/olympiakos-o-makkisik-epestrepse-spiti-toy",
-"source": "gazzetta",
-"source_name": "Gazzetta",
-"official": false,
-"published": "2026-12-15T15:07+00:00",
-"sport": "basket",
-"snippet": "Η ΚΑΕ Ολυμπιακός ανακοίνωσε την επιστροφή του Σακίλ ΜακΚίσικ στα «ερυθρόλευκα».",
-"also": [],
-"id": "3fb617a438b3"
-},
-{
-"title": "«Κάποιες ιστορίες αξίζουν ένα ακόμα κεφάλαιο»: Ο Ολυμπιακός ανακοίνωσε την επιστροφή του ΜακΚίσικ",
-"url": "http://www.sport-fm.gr/article/5167802",
-"source": "sport-fm",
-"source_name": "Sport FM",
-"official": false,
-"published": "2026-12-15T15:04+00:00",
-"sport": "general",
-"snippet": "Η ΚΑΕ Ολυμπιακός επισημοποίησε την επιστροφή του Σακίλ ΜακΚίσικ!",
-"also": [],
-"id": "0c856ff2d443"
-},
-{
-"title": "Ολυμπιακός: Ο Σακ ΜακΚίσικ γύρισε στο λιμάνι του!",
-"url": "https://www.eurohoops.net/el/euroleague-el-2/2050118/olimpiakos-o-sak-makkisik-girise-sto-limani-tou/",
-"source": "eurohoops",
-"source_name": "Eurohoops",
-"official": false,
-"published": "2026-12-15T15:03+00:00",
-"sport": "basket",
-"snippet": "Παίκτης του Ολυμπιακού είναι ξανά πλέον και τυπικά ο Σακίλ ΜακΚίσικ, με συμβόλαιο για 1+1 χρόνια. The post Ολυμπιακός: Ο Σακ ΜακΚίσικ γύρισε στο λιμάνι του!…",
-"also": [],
-"id": "f99e30ef7709"
 }
 ]
 }
