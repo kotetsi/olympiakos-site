@@ -1,7 +1,43 @@
 {
-"generated_at": "2026-12-18T15:18:15+00:00",
+"generated_at": "2026-12-18T15:33:32+00:00",
 "count": 400,
 "items": [
+{
+"title": "Ολυμπιακός: Η Γκρέμιο ανοίγει δρόμο επιστροφής για τον Κλέιτον",
+"url": "https://sportime.gr/podosfairo/olimpiakos-i-gkremio-anigi-dromo-epistrofis-gia-ton-kleiton?utm_source=rss&utm_medium=feed&utm_campaign=feed_all",
+"source": "sportime",
+"source_name": "Sportime",
+"official": false,
+"published": "2026-12-18T15:25+00:00",
+"sport": "football",
+"snippet": "Η Γκρέμιο ενδιαφέρεται για τον Κλέιτον, ο οποίος βρίσκεται στην πόρτα της εξόδου του Ολυμπιακού ενόψει της χειμερινής μεταγραφικής περιόδου.",
+"also": [],
+"id": "2b952e598ce1"
+},
+{
+"title": "Το ελληνικό ποδόσφαιρο ομορφαίνει και αναβαθμίζεται: Τα νέα γήπεδα-«στολίδια» για Παναθηναϊκό, Ολυμπιακό και ΠΑΟΚ",
+"url": "https://www.gazzetta.gr/football/superleague/2596268/elliniko-podosfairo-omorfainei-kai-anabathmizetai-ta-nea-gipeda",
+"source": "gazzetta",
+"source_name": "Gazzetta",
+"official": false,
+"published": "2026-12-18T15:23+00:00",
+"sport": "football",
+"snippet": "Ο ΠΑΟΚ παρουσίασε το χρονοδιάγραμμα για τη «Φωλιά του Δικέφαλου Αετού» και το Gazzetta σας θυμίζει πότε θα είναι έτοιμα τα νέα γήπεδα των Παναθηναϊκού και…",
+"also": [],
+"id": "d89045aba8f6"
+},
+{
+"title": "Μιλουτίνοφ: Αποκάλυψε σε σέρβικο μέσο το συμβόλαιό του με τον Ολυμπιακό και το ενδιαφέρον της Παρτίζαν",
+"url": "https://www.gazzetta.gr/basketball/euroleague/2596310/miloytinof-apokalypse-se-serbiko-meso-symbolaio-toy-me-ton-olympiako",
+"source": "gazzetta",
+"source_name": "Gazzetta",
+"official": false,
+"published": "2026-12-18T15:20+00:00",
+"sport": "basket",
+"snippet": "Ο Νίκολα Μιλουτίνοφ παραχώρησε εκτενή συνέντευξη στη σερβική ιστοσελίδα «Meridian Sport» αποκαλύπτοντας μεταξύ άλλων τη διάρκεια του συμβολαίου του με τον…",
+"also": [],
+"id": "021eaa19ae65"
+},
 {
 "title": "Οι διαιτητές της 11ης αγωνιστικής: Ο Πουρσανίδης στο ΑΕΚ - Ολυμπιακός",
 "url": "https://www.sdna.gr/mpasket/1498021_oi-diaitites-tis-11is-agonistikis-o-poyrsanidis-sto-aek-olympiakos",
@@ -23,7 +59,15 @@
 "published": "2026-12-18T15:12+00:00",
 "sport": "basket",
 "snippet": "Για το μέλλον του στον Ολυμπιακό, το ενδιαφέρον που είχε εκδηλώσει στο παρελθόν η Παρτίζαν, αλλά και τους προσωπικούς του στόχους για τα επόμενα χρόνια, μίλησε…",
-"also": [],
+"also": [
+{
+"source": "eurohoops",
+"source_name": "Eurohoops",
+"url": "https://www.eurohoops.net/el/euroleague-el-2/2051823/miloutinof-pistevo-oti-i-opsion-tha-energopiithi-tha-ime-ston-olimpiako-tin-epomeni-sezon/",
+"title": "Μιλουτίνοφ: “Πιστεύω ότι η οψιόν θα ενεργοποιηθεί, θα είμαι στον Ολυμπιακό την επόμενη σεζόν”",
+"published": "2026-12-18T15:26+00:00"
+}
+],
 "id": "2b2ba9249152"
 },
 {
@@ -5035,42 +5079,6 @@
 "snippet": "Ο Σάσα Βεζένκοβ είναι αμφίβολος για το παιχνίδι με την Παρί. Συνεχίζουν οι ενοχλήσεις που τον κράτησαν εκτός ντέρμπι.",
 "also": [],
 "id": "f80bdbaac201"
-},
-{
-"title": "Ολυμπιακός: Δεν παίζει με Παρί ο Βεζένκοφ",
-"url": "https://www.sdna.gr/mpasket/1496964_olympiakos-den-paizei-me-pari-o-bezenkof",
-"source": "sdna",
-"source_name": "SDNA",
-"official": false,
-"published": "2026-12-15T12:29+00:00",
-"sport": "basket",
-"snippet": "Ο Σάσα Βεζένκοφ δεν θα αγωνιστεί απόψε με τον Ολυμπιακό κόντρα στην Παρί, καθώς κρίθηκε ανέτοιμος.",
-"also": [],
-"id": "c4c0baf05a18"
-},
-{
-"title": "Ολυμπιακός: Ο Μυστακίδης θέλει τον Ντόρσεϊ; Να πληρώσει σαν ομάδα EuroLeague!",
-"url": "https://sportime.gr/paok/olimpiakos-o-mistakidis-theli-ton-ntorsei-na-plirosi-san-omada-euroleague?utm_source=rss&utm_medium=feed&utm_campaign=feed_all",
-"source": "sportime",
-"source_name": "Sportime",
-"official": false,
-"published": "2026-12-15T12:23+00:00",
-"sport": "basket",
-"snippet": "Η διεκδίκηση της EuroLeague από τον ΠΑΟΚ δίνει στους Αγγελόπουλους έναν επιπλέον λόγο να μη διευκολύνουν οικονομικά τη μεταγραφή του Τάιλερ Ντόρσεϊ.",
-"also": [],
-"id": "b08452d65586"
-},
-{
-"title": "Από την ΕΡΤ2 Σπορ το Παναθηναϊκός – Ολυμπιακός για τον πρώτο τελικό του League Cup",
-"url": "https://www.sdna.gr/monimes-stiles/media/1496961_apo-tin-ert2-spor-panathinaikos-olympiakos-gia-ton-proto-teliko-toy",
-"source": "sdna",
-"source_name": "SDNA",
-"official": false,
-"published": "2026-12-15T12:19+00:00",
-"sport": "general",
-"snippet": "Σερβίς την Τετάρτη 16 Δεκεμβρίου στις 18:00 στο Μετς. Γράφει ο Μιντιάρχης, Νίκος Μποζιονέλος",
-"also": [],
-"id": "2aae4bcbfee9"
 }
 ]
 }
