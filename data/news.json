@@ -1,7 +1,55 @@
 {
-"generated_at": "2026-12-18T18:05:58+00:00",
+"generated_at": "2026-12-18T18:21:13+00:00",
 "count": 400,
 "items": [
+{
+"title": "Live: Ολυμπιακός – Παρτίζαν (audio)",
+"url": "https://www.ertsports.gr/mpasket/euroleague/live-olympiakos-partizan-audio/",
+"source": "ertsports",
+"source_name": "ERT Sports",
+"official": false,
+"published": "2026-12-18T18:15+00:00",
+"sport": "basket",
+"snippet": "Ο Ολυμπιακός φιλοξενεί την Παρτίζαν στην \"SUNEL Arena\", με στόχο να παραμείνει στην κορυφή της βαθμολογίας και να κάνει το 2/2 στην διπλή εβδομάδα. The post…",
+"also": [],
+"id": "252f0cb79c8f"
+},
+{
+"title": "Σα: «Μπορώ να αποδώσω πολύ καλύτερα στον Ολυμπιακό»",
+"url": "https://www.novasports.gr/sport/podosfairo/event/super-league-1/article/15296565/sa-mporo-na-apodoso-poly-kalytera-ston-olympiako/",
+"source": "novasports",
+"source_name": "Novasports",
+"official": false,
+"published": "2026-12-18T18:11+00:00",
+"sport": "football",
+"snippet": "Τις δυσκολίες που περιμένει να αντιμετωπίσει ο Ολυμπιακός απέναντι στον Παναιτωλικό, αλλά και την προσωπική του αγωνιστική κατάσταση, σχολίασε ο Γκουστάβο Σα…",
+"also": [],
+"id": "e94d8084c94f"
+},
+{
+"title": "Ολυμπιακός: Με ΜακΚίσικ η 12άδα των «ερυθρολεύκων» κόντρα στην Παρτίζαν",
+"url": "https://sportday.gr/basket/369022_olympiakos-me-makkisik-i-12ada-ton-erythrolefkon-kontra-stin-partizan.html",
+"source": "sportday",
+"source_name": "Sportday",
+"official": false,
+"published": "2026-12-18T18:06+00:00",
+"sport": "basket",
+"snippet": "Ο Σακίλ ΜακΚίσικ επέστρεψε και εντάχθηκε κατευθείαν στη δωδεκάδα των «ερυθρολεύκων» για το ματς με την Παρτίζαν (18/12, 20:30), για τη 18η αγωνιστική της…",
+"also": [],
+"id": "041dfb24e9d3"
+},
+{
+"title": "Παναθηναϊκός: Μπορεί ο Κέντρικ Ναν να πάει στον Ολυμπιακό;",
+"url": "https://sportime.gr/basket/panathinaikos-bori-o-kentrik-nan-na-pai-ston-olimpiako?utm_source=rss&utm_medium=feed&utm_campaign=feed_all",
+"source": "sportime",
+"source_name": "Sportime",
+"official": false,
+"published": "2026-12-18T18:06+00:00",
+"sport": "basket",
+"snippet": "Μπορεί ο Κέντρικ Ναν να υπογράψει στον Ολυμπιακό αν αποχωρήσει από τον Παναθηναϊκό; Τι ισχύει με το συμβόλαιό του και τους κανονισμούς.",
+"also": [],
+"id": "55364cd317f7"
+},
 {
 "title": "Live: Ολυμπιακός - Παρτιζάν (Euroleague 2026-27)",
 "url": "https://www.sdna.gr/mpasket/1498011_live-olympiakos-partizan-euroleague-2026-27",
@@ -25,18 +73,6 @@
 "snippet": "Η ΚΑΕ Ολυμπιακός ενημέρωσε ότι η δίκη του Δημήτρη Γιαννακόπουλου αναβλήθηκε για τον Σεπτέμβριο του 2027.",
 "also": [],
 "id": "63ad1bdae4ca"
-},
-{
-"title": "Ολυμπιακός: Με ΜακΚίσικ και Βεζένκοφ η 12άδα για Παρτίζαν",
-"url": "https://www.eurohoops.net/el/euroleague-el-2/2051809/olimpiakos-me-makkisik-ke-vezenkof-i-12ada-gia-partizan/",
-"source": "eurohoops",
-"source_name": "Eurohoops",
-"official": false,
-"published": "2026-12-18T17:49+00:00",
-"sport": "basket",
-"snippet": "Έγινε γνωστή η 12άδα του Ολυμπιακού για την αναμέτρηση κόντρα στην Παρτίζαν. The post Ολυμπιακός: Με ΜακΚίσικ και Βεζένκοφ η 12άδα για Παρτίζαν appeared first…",
-"also": [],
-"id": "9580ee131038"
 },
 {
 "title": "Ολυμπιακός: Με ΜακΚίσικ η δωδεκάδα κόντρα στην Παρτίζαν",
@@ -814,11 +850,25 @@
 "published": "2026-12-18T17:48+00:00"
 },
 {
+"source": "eurohoops",
+"source_name": "Eurohoops",
+"url": "https://www.eurohoops.net/el/euroleague-el-2/2051809/olimpiakos-me-makkisik-ke-vezenkof-i-12ada-gia-partizan/",
+"title": "Ολυμπιακός: Με ΜακΚίσικ και Βεζένκοφ κόντρα στην Παρτίζαν",
+"published": "2026-12-18T17:49+00:00"
+},
+{
 "source": "ertsports",
 "source_name": "ERT Sports",
 "url": "https://www.ertsports.gr/mpasket/euroleague/me-vezenkof-kai-makkisik-o-olympiakos-kontra-stin-partizan/",
 "title": "Με Βεζένκοφ και ΜακΚίσικ ο Ολυμπιακός κόντρα στην Παρτίζαν",
 "published": "2026-12-18T17:50+00:00"
+},
+{
+"source": "sport-fm",
+"source_name": "Sport FM",
+"url": "http://www.sport-fm.gr/article/5168549",
+"title": "Ολυμπιακός: Με ΜακΚίσικ και Βεζένκοφ η 12άδα κόντρα στην Παρτίζαν!",
+"published": "2026-12-18T17:53+00:00"
 }
 ],
 "id": "b397f77c765b"
@@ -5029,42 +5079,6 @@
 "snippet": "Ο Σακίλ ΜακΚίσικ επέστρεψε στον Ολυμπιακό, υπογράφοντας συμβόλαιο 1+1 ετών, με τους «ερυθρόλευκους» να έρχονται σε συμφωνία με την Τουρκ Τέλεκομ για την…",
 "also": [],
 "id": "ee42f97bc868"
-},
-{
-"title": "Ολυμπιακός: Την Τετάρτη η άφιξη του ΜακΚίσικ",
-"url": "https://www.novasports.gr/sport/mpasket/event/euroleague/article/15290827/olympiakos-tin-tetarti-i-afiksi-tou-makkisik/",
-"source": "novasports",
-"source_name": "Novasports",
-"official": false,
-"published": "2026-12-15T15:32+00:00",
-"sport": "basket",
-"snippet": "Το πρωί (08:40) της Τετάρτης (16/12) με πτήση από την Κωνσταντινούπολης θα φτάσει στην Ελλάδα ο Σακίλ ΜακΚίσικ, προκειμένου να ξεκινήσει τη δεύτερη θητεία του…",
-"also": [],
-"id": "2163a7e46fc1"
-},
-{
-"title": "Ξανά στα «ερυθρόλευκα» ο Σακίλ ΜακΚίσικ: Η ανακοίνωση του Ολυμπιακού",
-"url": "https://www.metrosport.gr/xana-sta-erythroleyka-o-sakil-makkisik-i-anakoinosi-toy-olympiakoy-1337161",
-"source": "metrosport",
-"source_name": "Metrosport",
-"official": false,
-"published": "2026-12-15T15:20+00:00",
-"sport": "general",
-"snippet": "Στην οικογένεια του Ολυμπιακού επιστρέφει ο Σακίλ ΜακΚίσικ, με την «ερυθρόλευκη» ΚΑΕ να ανακοινώνει τη συμφωνία της με τον Αμερικανό φόργουορντ. Μετά ...",
-"also": [],
-"id": "327e332f9fb9"
-},
-{
-"title": "Ολυμπιακός: Το Depth Chart μετά την προσθήκη του ΜακΚίσικ",
-"url": "https://www.gazzetta.gr/basketball/euroleague/2595423/olympiakos-depth-chart-meta-tin-prosthiki-toy-makkisik",
-"source": "gazzetta",
-"source_name": "Gazzetta",
-"official": false,
-"published": "2026-12-15T15:19+00:00",
-"sport": "basket",
-"snippet": "Δείτε πως διαμορφώνεται το Depth Chart του Ολυμπιακού, μετά την προσθήκη του Σακίλ ΜακΚίσικ.",
-"also": [],
-"id": "f0f056fe9d8a"
 }
 ]
 }
