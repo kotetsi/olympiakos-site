@@ -1,7 +1,19 @@
 {
-"generated_at": "2026-12-18T07:09:53+00:00",
+"generated_at": "2026-12-18T07:25:05+00:00",
 "count": 400,
 "items": [
+{
+"title": "Ολυμπιακός, μεταγραφές: Ο Αργεντίνος χαφ που αρέσει στον Κορδόν",
+"url": "https://www.gazzetta.gr/football/superleague/2596048/olympiakos-metagrafes-o-argentinos-haf-poy-aresei-ston-kordon",
+"source": "gazzetta",
+"source_name": "Gazzetta",
+"official": false,
+"published": "2026-12-18T07:21+00:00",
+"sport": "football",
+"snippet": "Ο Αντόνιο Κορδόν έχει τσεκάρει καιρό τώρα την αγορά της Αργεντινής και έχει και ένα συγκεκριμένο όνομα που έχει... λοκάρει για τον Ολυμπιακό.",
+"also": [],
+"id": "80d365e8760a"
+},
 {
 "title": "Euroleague: Φινάλε στη 18η αγωνιστική με δοκιμασίες για Ολυμπιακό και Παναθηναϊκό",
 "url": "https://www.gazzetta.gr/basketball/euroleague/2596166/euroleague-finale-sti-18i-agonistiki-me-dokimasies-gia-olympiako-kai",
@@ -5035,18 +5047,6 @@
 "snippet": "Οι εμφανίσεις του Γκουστάβο Σα με την Πορτογαλία Κ21 και οι τραυματισμοί στον Ολυμπιακό αλλάζουν τον αγωνιστικό σχεδιασμό του Ιμανόλ Αλγουαθίλ.",
 "also": [],
 "id": "387d44a88355"
-},
-{
-"title": "Ολυμπιακός: Γκουστάβο… Σα κάτι να γίνεται",
-"url": "https://sportday.gr/podosfairo/368588_olympiakos-gkoustavo-sa-kati-na-ginetai.html",
-"source": "sportday",
-"source_name": "Sportday",
-"official": false,
-"published": "2026-12-14T22:02+00:00",
-"sport": "football",
-"snippet": "Ο Γκουστάβο Σα έχει βρει ρυθμό στον Ολυμπιακό του Αλγουαθίλ και έχει γίνει σε πρώτη φάση χρήσιμος.",
-"also": [],
-"id": "137035cacb6e"
 }
 ]
 }
