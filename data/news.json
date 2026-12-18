@@ -1,7 +1,19 @@
 {
-"generated_at": "2026-12-18T02:05:51+00:00",
+"generated_at": "2026-12-18T02:21:20+00:00",
 "count": 400,
 "items": [
+{
+"title": "Γιαννακόπουλος: «Το πρόβλημά σας είναι όταν σας κάνουν καταγγελίες»",
+"url": "http://www.sport-fm.gr/article/5168376",
+"source": "sport-fm",
+"source_name": "Sport FM",
+"official": false,
+"published": "2026-12-18T01:43+00:00",
+"sport": "general",
+"snippet": "Ο Δημήτρης Γιαννακόπουλος έδωσε τη δική του απάντηση στην ΚΑΕ Ολυμπιακός, αναδημοσιεύοντας κείμενο που αναφέρεται στις καταγγελίες των «ερυθρόλευκων» κατά της…",
+"also": [],
+"id": "819d0237feff"
+},
 {
 "title": "DPG για Ολυμπιακό: «Δεν έχετε πρόβλημα με τις καταγγελίες, έχετε όταν δεν είστε εσείς αυτοί που τις κάνουν»",
 "url": "https://www.sdna.gr/mpasket/1497847_dpg-gia-olympiako-den-ehete-problima-me-tis-kataggelies-ehete-otan-den-eiste-eseis",
@@ -5027,18 +5039,6 @@
 "snippet": "Ο Γιώργος Τσανάκας ανέλυσε στον bwinΣΠΟΡ FM 94,6 τη νίκη του Ολυμπιακού στο Περιστέρι, την εμφάνιση Φορτούνη και Σα, αλλά και τα δύο ζητήματα που πρέπει να…",
 "also": [],
 "id": "58de2398c608"
-},
-{
-"title": "Ολυμπιακός: Από τη... Χάποελ μάθαμε πόσο δύσκολη είναι η περίπτωση Μπάτλερ",
-"url": "https://sportime.gr/basket/olimpiakos-apo-ti-chapoel-mathame-poso-diskoli-ine-i-periptosi-batler?utm_source=rss&utm_medium=feed&utm_campaign=feed_all",
-"source": "sportime",
-"source_name": "Sportime",
-"official": false,
-"published": "2026-12-14T19:42+00:00",
-"sport": "basket",
-"snippet": "Ο Οφέρ Γιανάι αποκάλυψε ότι ο Ερυθρός Αστέρας ζητά δύο εκατ. ευρώ για τον Τζάρεντ Μπάτλερ, αναδεικνύοντας τη δυσκολία της υπόθεσης για τον Ολυμπιακό.",
-"also": [],
-"id": "136c0775b461"
 }
 ]
 }
