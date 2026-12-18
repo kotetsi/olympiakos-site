@@ -1,7 +1,19 @@
 {
-"generated_at": "2026-12-18T13:31:10+00:00",
+"generated_at": "2026-12-18T13:46:21+00:00",
 "count": 400,
 "items": [
+{
+"title": "Ολυμπιακός: Διαφορετικά δεδομένα για Νους και Αθανασίου",
+"url": "https://www.gazzetta.gr/football/superleague/2596062/olympiakos-diaforetika-dedomena-gia-noys-kai-athanasioy",
+"source": "gazzetta",
+"source_name": "Gazzetta",
+"official": false,
+"published": "2026-12-18T13:32+00:00",
+"sport": "football",
+"snippet": "Ο Αλέξης Βιρβίλης εξηγεί στο blog του στο Gazzetta.gr όλα όσα συμβαίνουν με τους Νίκο Αθανασίου και Τιάγκο Νους ενόψει Γενάρη.",
+"also": [],
+"id": "2037082a659b"
+},
 {
 "title": "Ολυμπιακός, Παναθηναϊκός: Το Final Four θέλει μεγάλα ρόστερ, οι «αιώνιοι» όμως παίζουν καλύτερα με απουσίες!",
 "url": "https://www.gazzetta.gr/basketball/euroleague/2596249/olympiakos-panathinaikos-final-four-thelei-megala-roster-oi-aionioi",
@@ -5052,18 +5064,6 @@
 "snippet": "Η ΕΠΟ ανακοίνωσε τον Μιχάλη Ματσούκα ως νέο διεθνή διαιτητή για το 2027, δύο ημέρες πριν από την επίμαχη υπόδειξη πέναλτι κατά του Ολυμπιακού.",
 "also": [],
 "id": "0270aab0b570"
-},
-{
-"title": "Ολυμπιακός: Ο Φορτούνης βάζει σε μπελάδες τον Σιπιόνι",
-"url": "https://sportime.gr/olimpiakos/olimpiakos-o-fortounis-vazi-se-belades-ton-sipioni?utm_source=rss&utm_medium=feed&utm_campaign=feed_all",
-"source": "sportime",
-"source_name": "Sportime",
-"official": false,
-"published": "2026-12-15T10:45+00:00",
-"sport": "general",
-"snippet": "Η συνεργασία του Κώστα Φορτούνη με τον Γκουστάβο Σα δημιουργεί νέα δεδομένα για το μέλλον του Λορέντσο Σιπιόνι στον Ολυμπιακό ενόψει Ιανουαρίου.",
-"also": [],
-"id": "d62551706d6d"
 }
 ]
 }
