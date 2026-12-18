@@ -1,7 +1,19 @@
 {
-"generated_at": "2026-12-18T07:40:16+00:00",
+"generated_at": "2026-12-18T07:55:45+00:00",
 "count": 400,
 "items": [
+{
+"title": "Ολυμπιακός: Για την παραμονή στην κορυφή",
+"url": "https://www.novasports.gr/sport/mpasket/event/euroleague/article/15295462/olympiakos-gia-tin-paramoni-stin-koryfi-2/",
+"source": "novasports",
+"source_name": "Novasports",
+"official": false,
+"published": "2026-12-18T07:40+00:00",
+"sport": "basket",
+"snippet": "Οι Πειραιώτες προέρχονται από την εκτός έδρας νίκη επί της Παρί και θέλουν να δώσουν συνέχεια στις καλές τους εμφανίσεις στη φετινή διοργάνωση. Ο Ολυμπιακός…",
+"also": [],
+"id": "471c09c70696"
+},
 {
 "title": "Euroleague 18η αγωνιστική: Ο Ολυμπιακός για να παραμείνει στην κορυφή – Την επιστροφή στις νίκες ο Παναθηναϊκός",
 "url": "https://www.ertsports.gr/mpasket/euroleague/euroleague-18i-agonistiki-o-olympiakos-gia-na-parameinei-stin-koryfi-tin-epistrofi-stis-nikes-o-panathinaikos/",
@@ -5020,33 +5032,6 @@
 "snippet": "Οι Κάρμο και Μπέιλι αναμένεται να είναι στη διάθεση του Ολυμπιακού για το παιχνίδι με τον Παναιτωλικό.",
 "also": [],
 "id": "0b36bc88e791"
-},
-{
-"title": "Οι αθλητικές μεταδόσεις της ημέρας (15/12): Πού θα δούμε το Παρί-Ολυμπιακός, το Ντερτόνα-Άρης και το Σαλόν Βίλπας-ΑΕΚ",
-"url": "https://www.sdna.gr/monimes-stiles/metadoseis-tv/1496874_oi-athlitikes-metadoseis-tis-imeras-15/12-poy-tha-doyme-pari",
-"source": "sdna",
-"source_name": "SDNA",
-"official": false,
-"published": "2026-12-15T05:14+00:00",
-"sport": "general",
-"snippet": "Δείτε αναλυτικά το σημερινό πρόγραμμα των αθλητικών μεταδόσεων.",
-"also": [
-{
-"source": "sportday",
-"source_name": "Sportday",
-"url": "https://sportday.gr/epikairotita/368602_athlitikes-metadoseis-pou-tha-deite-to-pari-olympiakos-kai-ta-salon-vilpas-aek-ntertona-aris.html",
-"title": "Αθλητικές μεταδόσεις: Που θα δείτε το Παρί – Ολυμπιακός και τα Σαλόν Βίλπας – ΑΕΚ, Ντερτόνα – Άρης",
-"published": "2026-12-15T06:15+00:00"
-},
-{
-"source": "novasports",
-"source_name": "Novasports",
-"url": "https://www.novasports.gr/sport/mpasket/event/basketball-champions-league/article/15289788/me-pari-olympiakos-ntertona-aris-kai-salon-vilpas-aek-oi-metadoseis-tis-imeras/",
-"title": "Με Παρί – Ολυμπιακός, Ντερτόνα – Άρης και Σαλόν Βίλπας – ΑΕΚ οι μεταδόσεις της ημέρας",
-"published": "2026-12-15T08:47+00:00"
-}
-],
-"id": "d0ebf66d5a9f"
 }
 ]
 }
