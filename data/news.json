@@ -1,7 +1,55 @@
 {
-"generated_at": "2026-12-18T21:23:57+00:00",
+"generated_at": "2026-12-18T21:39:09+00:00",
 "count": 400,
 "items": [
+{
+"title": "«Συναγερμός» στον Ολυμπιακό - Προχωρημένες πλέον οι συζητήσεις με Ιμπάρα",
+"url": "https://www.sdna.gr/podosfairo/1498132_synagermos-ston-olympiako-prohorimenes-pleon-oi-syzitiseis-me-impara",
+"source": "sdna",
+"source_name": "SDNA",
+"official": false,
+"published": "2026-12-18T21:35+00:00",
+"sport": "football",
+"snippet": "Προχωρά η υπόθεση του Φράνκο Ιμπάρα, ο οποίος απασχολεί τις τελευταίες εβδομάδες τον Ολυμπιακό...",
+"also": [],
+"id": "3c0d0a4a3abd"
+},
+{
+"title": "Ολυμπιακός: Τα καλύτερα στιγμιότυπα της νίκης επί της Παρτιζάν",
+"url": "https://sportday.gr/video/369046_olympiakos-ta-kalytera-stigmiotypa-tis-nikis-epi-tis-partizan.html",
+"source": "sportday",
+"source_name": "Sportday",
+"official": false,
+"published": "2026-12-18T21:35+00:00",
+"sport": "basket",
+"snippet": "",
+"also": [],
+"id": "ec5600727715"
+},
+{
+"title": "Σκληρή επίθεση Θύρας 7 στον Ντόρσεϊ: «Γύρνα από εκεί όπου ήρθες, αχάριστε!»",
+"url": "https://www.metrosport.gr/skliri-epithesi-thyras-7-ston-ntorsei-gyrna-apo-ekei-opoy-irthes-achariste-1337561",
+"source": "metrosport",
+"source_name": "Metrosport",
+"official": false,
+"published": "2026-12-18T21:30+00:00",
+"sport": "general",
+"snippet": "Στα άκρα οδηγούνται οι σχέσεις του Τάιλερ Ντόρσεϊ με τον Ολυμπιακό μετά από όλα όσα διαδραματίστηκαν στο περιθώριο του αγώνα των «ερυθρόλευκων» με την...",
+"also": [],
+"id": "8908865bcf8c"
+},
+{
+"title": "Τελειώνει ο Ντόρσεϊ από τον Ολυμπιακό: Έφυγε στο ημίχρονο με εντολή της ΚΑΕ και τέθηκε ξανά εκτός ομάδας",
+"url": "https://www.metrosport.gr/teleionei-o-ntorsei-apo-ton-olympiako-efyge-sto-imichrono-me-entoli-tis-kae-kai-tethike-xana-ektos-omadas-1337560",
+"source": "metrosport",
+"source_name": "Metrosport",
+"official": false,
+"published": "2026-12-18T21:22+00:00",
+"sport": "general",
+"snippet": "Σε οριστική ρήξη οδηγούνται οι σχέσεις του Τάιλερ Ντόρσεϊ με τον Ολυμπιακό, έπειτα από τα όσα εκτυλίχθηκαν στην αναμέτρηση της 18ης αγωνιστικής της ...",
+"also": [],
+"id": "f2a4a03ded91"
+},
 {
 "title": "Μπαρτζώκας: «Ο εφησυχασμός είναι ο εχθρός του Ολυμπιακού»",
 "url": "https://www.ertsports.gr/omades/olympiakos/mpartzokas-o-efisyxasmos-einai-o-exthros-tou-olympiakou/",
@@ -11,8 +59,28 @@
 "published": "2026-12-18T21:19+00:00",
 "sport": "basket",
 "snippet": "Ο Γιώργος Μπαρτζώκας στις δηλώσεις του στην συνέντευξη Τύπου της αναμέτρησης απέναντι στην Παρτίζαν τόνισε πως ο εφησυχασμός είναι ο μεγαλύτερος εχθρός της…",
-"also": [],
+"also": [
+{
+"source": "novasports",
+"source_name": "Novasports",
+"url": "https://www.novasports.gr/sport/mpasket/event/euroleague/article/15297257/mpartzokas-o-efisyxasmos-einai-exthros-tou-olympiakou/",
+"title": "Μπαρτζώκας: «Ο εφησυχασμός είναι εχθρός του Ολυμπιακού»",
+"published": "2026-12-18T21:31+00:00"
+}
+],
 "id": "b8af866fdda7"
+},
+{
+"title": "«Αφυπνίστηκε από την άμυνα, μαεστρική καθοδήγηση από τον Τζόσεφ»: Το σχόλιο Ζέρβα για τον Ολυμπιακό",
+"url": "http://www.sport-fm.gr/article/5168582",
+"source": "sport-fm",
+"source_name": "Sport FM",
+"official": false,
+"published": "2026-12-18T21:15+00:00",
+"sport": "general",
+"snippet": "Ο Νίκος Ζέρβας σχολιάζει στον bwinΣΠΟΡ FM 94,6 τη νίκη του Ολυμπιακού επί της Παρτίζαν, τους πρωταγωνιστές του παιχνιδιού και το… μελανό σημείο με τον Ντόρσεϊ.",
+"also": [],
+"id": "4cadad00a03a"
 },
 {
 "title": "Ολυμπιακός: Εκτός ομάδας επ’ αόριστον ο Τάιλερ Ντόρσεϊ",
@@ -66,6 +134,18 @@
 "id": "45026810f9f9"
 },
 {
+"title": "Ντόρσεϊ: Εκτός Ολυμπιακού επ’ αόριστον και κλήση σε απολογία",
+"url": "https://www.eurohoops.net/el/euroleague-el-2/2052054/olimpiakos-ektos-omadas-ep-aoriston-o-ntorsei-klithike-se-apologia/",
+"source": "eurohoops",
+"source_name": "Eurohoops",
+"official": false,
+"published": "2026-12-18T21:10+00:00",
+"sport": "basket",
+"snippet": "Ο Ολυμπιακός έθεσε εκτός ομάδας επ' αόριστον τον Τάιλερ Ντόρσεϊ, ο οποίος θα κληθεί σε απολογία. The post Ντόρσεϊ: Εκτός Ολυμπιακού επ’ αόριστον και κλήση σε…",
+"also": [],
+"id": "d64fe64fa7f7"
+},
+{
 "title": "Ολυμπιακός: Η Θύρα 7 στέλνει τον Ντόρσεϊ στην έξοδο - «Αχάριστε, γύρνα εκεί απ’ όπου ήρθες»",
 "url": "https://sportime.gr/basket/olimpiakos-i-thira-7-stelni-ton-ntorsei-stin-exodo-achariste-girna-eki-ap-opou-irthes?utm_source=rss&utm_medium=feed&utm_campaign=feed_all",
 "source": "sportime",
@@ -86,15 +166,7 @@
 "published": "2026-12-18T21:08+00:00",
 "sport": "basket",
 "snippet": "Ο Sports Director της ΚΑΕ Ολυμπιακός, Χρήστος Μπαφές, τοποθετήθηκε για την κατάσταση με τον Τάιλερ Ντόρσεϊ αναφέροντας πως θα κληθεί σε απολογία.",
-"also": [
-{
-"source": "eurohoops",
-"source_name": "Eurohoops",
-"url": "https://www.eurohoops.net/el/euroleague-el-2/2052054/olimpiakos-ektos-omadas-ep-aoriston-o-ntorsei-klithike-se-apologia/",
-"title": "Ολυμπιακός: Εκτός ομάδας επ’ αόριστον ο Ντόρσεϊ, κλήθηκε σε απολογία",
-"published": "2026-12-18T21:10+00:00"
-}
-],
+"also": [],
 "id": "d192ec1be6e1"
 },
 {
@@ -368,6 +440,18 @@
 "snippet": "Ο Ολυμπιακός έδειξε στο παρκέ της SUNEL Arena πολλές πνευματικές αρετές και επικράτησε 80-71 της Παρτιζάν. The post ΑΝΘΕΚΤΙΚΟΣ Ολυμπιακός, πήρε την……",
 "also": [],
 "id": "caa80a6da498"
+},
+{
+"title": "Ολυμπιακός-Παρτίζαν 80-71: Με την αύρα του πρωτοπόρου, το “καθάρισε” στην τέταρτη περίοδο (highlights)",
+"url": "https://www.novasports.gr/sport/mpasket/event/euroleague/article/15297039/olympiakos-partizan-80-71-me-tin-ayra-tou-protoporou-to-katharise-stin-tetarti-periodo-highlights/",
+"source": "novasports",
+"source_name": "Novasports",
+"official": false,
+"published": "2026-12-18T20:31+00:00",
+"sport": "basket",
+"snippet": "Ο Ολυμπιακός βγάζοντας αντίδραση στην τέταρτη περίοδο και παίρνοντας ξανά προβάδισμα στο παιχνίδι σε εκείνο το διάστημα (στην τρίτη περίοδο για παράδειγμα δεν…",
+"also": [],
+"id": "df27c11d373e"
 },
 {
 "title": "Ολυμπιακός - Παρτίζαν 80-71: Άμυνα «γρανίτη» και δίδυμο... φωτιά Φουρνιέ και Βεζένκοβ",
@@ -5010,90 +5094,6 @@
 "snippet": "Ο \"λαβωμένος\" Ολυμπιακός έπαιξε με συνοχή και αυταπάρνηση στο Παρίσι, κράτησε πολύ χαμηλά την Παρί των εννέα συνεχόμενων νικών και πανηγύρισε ένα σπουδαίο…",
 "also": [],
 "id": "d3ad98ffdb9f"
-},
-{
-"title": "Παρί-Ολυμπιακός 64-71: Το όνομα μου είναι Φουρνιέ, Εβάν Φουρνιέ…",
-"url": "https://www.novasports.gr/sport/mpasket/event/euroleague/article/15291451/pari-olympiakos-64-71-to-onoma-mou-einai-fournie-evan-fournie/",
-"source": "novasports",
-"source_name": "Novasports",
-"official": false,
-"published": "2026-12-15T21:48+00:00",
-"sport": "basket",
-"snippet": "Μια σπουδαία εκτός έδρας νίκη απέναντι σε μια ομάδα με σερί εννέα νικών. Ο Γάλλος αδιαφιλονίκητος ηγέτης με 22π., η άμυνα τσάκιζε κόκκαλα, έλεγχος των…",
-"also": [],
-"id": "8d4e73cb1601"
-},
-{
-"title": "Βαθμολογία Euroleague: Παραμένει κορυφή ο Ολυμπιακός",
-"url": "http://www.sport-fm.gr/article/5167870",
-"source": "sport-fm",
-"source_name": "Sport FM",
-"official": false,
-"published": "2026-12-15T21:48+00:00",
-"sport": "basket",
-"snippet": "Δείτε πώς διαμορφώθηκε η βαθμολογία της Εuroleague μετά τη νίκη του Ολυμπιακού επί της Παρί.",
-"also": [],
-"id": "371e6526e211"
-},
-{
-"title": "Ολυμπιακός με άμυνα για σεμινάριο, άλωσε με επιβλητική νίκη το Παρίσι!",
-"url": "http://www.sport-fm.gr/article/5167856",
-"source": "sport-fm",
-"source_name": "Sport FM",
-"official": false,
-"published": "2026-12-15T21:48+00:00",
-"sport": "general",
-"snippet": "Ο Ολυμπιακός είχε για μεγαλύτερο όπλο τις εξαιρετικές του άμυνες και νίκησε 71-64 μέσα στην έδρα της φορμαρισμένης Παρί, επιστρέφοντας στον σωστό δρόμο μετά…",
-"also": [],
-"id": "0b7a7bd080e5"
-},
-{
-"title": "Παρί – Ολυμπιακός 64-71: Ο Θρύλος έβγαλε δαγκάνες και ξέσκισε το σερί των Παριζιάνων",
-"url": "https://sportday.gr/basket/368720_pari-olympiakos-64-71-o-thrylos-evgale-dagkanes-kai-kseskise-to-seri-ton-parizianon.html",
-"source": "sportday",
-"source_name": "Sportday",
-"official": false,
-"published": "2026-12-15T21:48+00:00",
-"sport": "basket",
-"snippet": "Τι κι αν η Παρί είχε εννιά νίκες σερί, ο Ολυμπιακός την έκανε κομμάτια με φανταστική άμυνα, εκπληκτικό Φουρνιέ και εικόνα... ομαδάρας παρά την απουσία του…",
-"also": [],
-"id": "b34f3a4e29c8"
-},
-{
-"title": "Παρί - Ολυμπιακός 64-71: Την έπνιξε με την άμυνά του",
-"url": "https://sportime.gr/basket/pari-olimpiakos-64-71-tin-epnixe-me-tin-amina-tou?utm_source=rss&utm_medium=feed&utm_campaign=feed_all",
-"source": "sportime",
-"source_name": "Sportime",
-"official": false,
-"published": "2026-12-15T21:48+00:00",
-"sport": "basket",
-"snippet": "Ο Ολυμπιακός κυριάρχησε αμυντικά απέναντι στην Παρί, με πρωταγωνιστές τους Εβάν Φουρνιέ και Τάιρικ Τζόουνς, παραμένοντας στην κορυφή της EuroLeague.",
-"also": [],
-"id": "fe37c9158dfe"
-},
-{
-"title": "Ο Ολυμπιακός δεν... μάσησε από τις απουσίες και τη φόρμα της Παρί και πέρασε από τη Γαλλία",
-"url": "https://www.metrosport.gr/o-olympiakos-den-masise-apo-tis-apoysies-kai-ti-forma-tis-pari-kai-perase-apo-ti-gallia-1337208",
-"source": "metrosport",
-"source_name": "Metrosport",
-"official": false,
-"published": "2026-12-15T21:48+00:00",
-"sport": "general",
-"snippet": "Παρά τις πολλές, αλλά και σημαντικές, απουσίες, αλλά και την εξαιρετική φόρμα της Παρί, ο Ολυμπιακός κατάφερε να επικρατήσει με 71-64 στο Παρίσι, ...",
-"also": [],
-"id": "c23a032e7b4d"
-},
-{
-"title": "Παρί-Ολυμπιακός 64-71: Το όνομα μου είναι Φουρνιέ, Εβάν Φουρνιέ… (highlights)",
-"url": "https://www.novasports.gr/sport/mpasket/event/euroleague/article/15291451/pari-olympiakos-64-71-to-onoma-mou-einai-fournie-evan-fournie-highlights/",
-"source": "novasports",
-"source_name": "Novasports",
-"official": false,
-"published": "2026-12-15T21:48+00:00",
-"sport": "basket",
-"snippet": "Μια σπουδαία εκτός έδρας νίκη απέναντι σε μια ομάδα με σερί εννέα νικών. Ο Γάλλος αδιαφιλονίκητος ηγέτης με 22π., η άμυνα τσάκιζε κόκκαλα, έλεγχος των…",
-"also": [],
-"id": "4ce3af5aee01"
 }
 ]
 }
