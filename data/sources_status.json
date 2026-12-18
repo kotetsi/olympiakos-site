@@ -1,5 +1,5 @@
 {
- "checked_at": "2026-12-18T03:37:27+00:00",
+ "checked_at": "2026-12-18T03:52:38+00:00",
  "sources": {
   "olympiacos-org": {
    "name": "Olympiacos.org",
@@ -21,15 +21,11 @@
    "feeds": [
     "https://www.sdna.gr/latest.xml"
    ],
-   "items": 1,
-   "errors": [],
-   "diag": [
-    {
-     "feed": "https://www.sdna.gr/latest.xml",
-     "raw": 20,
-     "newest": "2026-12-18T03:29"
-    }
-   ]
+   "items": 0,
+   "errors": [
+    "https://www.sdna.gr/latest.xml: HTTP Error 403: Forbidden"
+   ],
+   "diag": []
   },
   "gazzetta": {
    "name": "Gazzetta",
