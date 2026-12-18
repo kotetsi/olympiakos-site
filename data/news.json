@@ -1,7 +1,31 @@
 {
-"generated_at": "2026-12-18T06:54:41+00:00",
+"generated_at": "2026-12-18T07:09:53+00:00",
 "count": 400,
 "items": [
+{
+"title": "Euroleague: Φινάλε στη 18η αγωνιστική με δοκιμασίες για Ολυμπιακό και Παναθηναϊκό",
+"url": "https://www.gazzetta.gr/basketball/euroleague/2596166/euroleague-finale-sti-18i-agonistiki-me-dokimasies-gia-olympiako-kai",
+"source": "gazzetta",
+"source_name": "Gazzetta",
+"official": false,
+"published": "2026-12-18T06:57+00:00",
+"sport": "basket",
+"snippet": "Πού θα δείτε τη δράση της ημέρας (18/12) της Euroleague. Ο Ολυμπιακός φιλοξενεί την Παρτίζαν, στη Γερμανία με τη Μπάγερν ο Παναθηναϊκός.",
+"also": [],
+"id": "3553654c717f"
+},
+{
+"title": "Ολυμπιακός: Με Παρτιζάν και … ΜακΚίσικ για να παραμείνει μόνος πρώτος",
+"url": "https://www.eurohoops.net/el/euroleague-el-2/2051638/olimpiakos-me-partizan-ke-makkisik-gia-na-paramini-monos-protos/",
+"source": "eurohoops",
+"source_name": "Eurohoops",
+"official": false,
+"published": "2026-12-18T06:55+00:00",
+"sport": "basket",
+"snippet": "Ο Ολυμπιακός φιλοξενεί την Παρτιζάν απόψε στη Sunel Arena (18/12, 20:30, Novasports 4). The post Ολυμπιακός: Με Παρτιζάν και … ΜακΚίσικ για να παραμείνει μόνος…",
+"also": [],
+"id": "59c7085cbb1f"
+},
 {
 "title": "Ολυμπιακός – Ποιος κλείνει τον δρόμο στον Σκελότο",
 "url": "https://sportime.gr/olimpiakos/olimpiakos-pios-klini-ton-dromo-ston-skeloto?utm_source=rss&utm_medium=feed&utm_campaign=feed_all",
@@ -5023,30 +5047,6 @@
 "snippet": "Ο Γκουστάβο Σα έχει βρει ρυθμό στον Ολυμπιακό του Αλγουαθίλ και έχει γίνει σε πρώτη φάση χρήσιμος.",
 "also": [],
 "id": "137035cacb6e"
-},
-{
-"title": "EuroLeague: Χρυσάφι για Ολυμπιακό, Παναθηναϊκό και ΠΑΟΚ από τα τηλεοπτικά",
-"url": "https://sportime.gr/basket/euroleague-chrisafi-gia-olimpiako-panathinaiko-ke-paok-apo-ta-tileoptika?utm_source=rss&utm_medium=feed&utm_campaign=feed_all",
-"source": "sportime",
-"source_name": "Sportime",
-"official": false,
-"published": "2026-12-14T21:44+00:00",
-"sport": "basket",
-"snippet": "Το νέο τηλεοπτικό συμβόλαιο της EuroLeague μπορεί να αποφέρει έως 27,3 εκατ. ευρώ ετησίως στην ελληνική αγορά. Τα οφέλη για Ολυμπιακό, ΠΑΟ και ΠΑΟΚ.",
-"also": [],
-"id": "3159ad981eb4"
-},
-{
-"title": "Γιαμπουσέλε για Παναθηναϊκό & Ολυμπιακό: “Είμαστε αντίπαλοι στο παρκέ, όχι εχθροί”",
-"url": "https://www.eurohoops.net/el/euroleague-el-2/2049805/giampousele-gia-panathinaiko-olimpiako-imaste-antipali-sto-parke-ochi-echthri/",
-"source": "eurohoops",
-"source_name": "Eurohoops",
-"official": false,
-"published": "2026-12-14T21:43+00:00",
-"sport": "basket",
-"snippet": "Ο Γκερσόν Γιαμπουσέλε ήταν καλεσμένος στην \"Magenta TV\", όπου μίλησε μεταξύ άλλων και για την αντιπαλότητα του Παναθηναϊκού με τον Ολυμπιακό. The post…",
-"also": [],
-"id": "5419c7b12e64"
 }
 ]
 }
