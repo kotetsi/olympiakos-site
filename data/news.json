@@ -1,7 +1,31 @@
 {
-"generated_at": "2026-12-18T21:54:19+00:00",
+"generated_at": "2026-12-18T22:09:32+00:00",
 "count": 400,
 "items": [
+{
+"title": "Mπαρτζώκας: «Εφησυχασμός στο πρώτο ημίχρονο, είναι ο εχθρός του Ολυμπιακού - Στα τελευταία 15\" παίξαμε με τις αρχές μας»",
+"url": "http://www.sport-fm.gr/article/5168603",
+"source": "sport-fm",
+"source_name": "Sport FM",
+"official": false,
+"published": "2026-12-18T22:04+00:00",
+"sport": "general",
+"snippet": "Όσα δήλωσε ο Γιώργος Μπαρτζώκας στη συνέντευξη Τύπου μετά τη νίκη του Ολυμπιακού επί της Παρτίζαν.",
+"also": [],
+"id": "3c7bd483732e"
+},
+{
+"title": "«Οι διαιτητές φρέναραν την Παρτιζάν με τον Ολυμπιακό στην Αθήνα» γράφουν στη Σερβία",
+"url": "https://www.sdna.gr/mpasket/1498138_oi-diaitites-frenaran-tin-partizan-me-ton-olympiako-stin-athina-grafoyn-sti-serbia",
+"source": "sdna",
+"source_name": "SDNA",
+"official": false,
+"published": "2026-12-18T21:58+00:00",
+"sport": "basket",
+"snippet": "Έντονη κριτική στη διαιτησία του αγώνα της Sunel Arena, που βρήκε νικητή τον Ολυμπιακό κόντρα στην Παρτιζάν, ασκούν στη Σερβία.",
+"also": [],
+"id": "fbe3c6eb1af2"
+},
 {
 "title": "Τα σχόλια στον bwinΣΠΟΡ FM 94,6 για τις νίκες του Ολυμπιακού και Παναθηναϊκού στην Ευρωλίγκα",
 "url": "http://www.sport-fm.gr/article/5168592",
@@ -75,7 +99,7 @@
 "id": "ec5600727715"
 },
 {
-"title": "Σκληρή επίθεση Θύρας 7 στον Ντόρσεϊ: «Γύρνα από εκεί όπου ήρθες, αχάριστε!»",
+"title": "Σκληρή επίθεση Θύρας 7 στον Ντόρσεϊ: «Γύρνα εκεί από όπου ήρθες, αχάριστε!»",
 "url": "https://www.metrosport.gr/skliri-epithesi-thyras-7-ston-ntorsei-gyrna-apo-ekei-opoy-irthes-achariste-1337561",
 "source": "metrosport",
 "source_name": "Metrosport",
@@ -274,7 +298,15 @@
 "published": "2026-12-18T20:54+00:00",
 "sport": "basket",
 "snippet": "Δείτε πώς διαμορφώθηκε η βαθμολογία της EuroLeague, μετά τη νίκη του Ολυμπιακού επί της Παρτίζαν και του Παναθηναϊκού κόντρα στην Μπάγερν στο Μόναχο.",
-"also": [],
+"also": [
+{
+"source": "sdna",
+"source_name": "SDNA",
+"url": "https://www.sdna.gr/mpasket/1498139_panorama-tis-euroleague-meta-tis-nikes-panathinaikoy-kai-olympiakoy",
+"title": "Το πανόραμα της Euroleague μετά τις νίκες Παναθηναϊκού και Ολυμπιακού",
+"published": "2026-12-18T22:03+00:00"
+}
+],
 "id": "f48996b26415"
 },
 {
@@ -5062,30 +5094,6 @@
 "snippet": "Ο ΠΑΟΚ επιχείρησε να αποκτήσει τον Τζον Σύλλας, αναγκάζοντας τον Ολυμπιακό να επισπεύσει τις διαδικασίες της μεταγραφής.",
 "also": [],
 "id": "5bc1ce3a24a3"
-},
-{
-"title": "ΑΤΣΑΛΙΝΟΣ Ολυμπιακός έσβησε την Παρί και της έσπασε το σερί",
-"url": "https://www.eurohoops.net/el/euroleague-el-2/2050345/epivlitikos-olimpiakos-strangalise-tin-pari-ke-tis-espase-to-seri/",
-"source": "eurohoops",
-"source_name": "Eurohoops",
-"official": false,
-"published": "2026-12-15T21:51+00:00",
-"sport": "basket",
-"snippet": "Ο Ολυμπιακός υποχρεώσε την Παρί σε... επιθετικό εφιάλτη και έσπασε με εμφατικό τρόπο το αήττητο εννέα αγώνων της. The post ΑΤΣΑΛΙΝΟΣ Ολυμπιακός έσβησε την Παρί…",
-"also": [],
-"id": "356c4d47e17e"
-},
-{
-"title": "Ολυμπιακός: Επέστρεψε στις νίκες και βελτίωσε το ρεκόρ του σε 13-4",
-"url": "https://www.sdna.gr/mpasket/1497106_olympiakos-epestrepse-stis-nikes-kai-beltiose-rekor-toy-se-13-4",
-"source": "sdna",
-"source_name": "SDNA",
-"official": false,
-"published": "2026-12-15T21:50+00:00",
-"sport": "basket",
-"snippet": "Ο Ολυμπιακός πήρε τη νίκη απέναντι στην Παρί (64-71) και έτσι βελτίωσε το ρεκόρ του σε 13-4.",
-"also": [],
-"id": "3354d99b3659"
 }
 ]
 }
