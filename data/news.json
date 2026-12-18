@@ -1,7 +1,19 @@
 {
-"generated_at": "2026-12-18T10:28:37+00:00",
+"generated_at": "2026-12-18T10:43:49+00:00",
 "count": 400,
 "items": [
+{
+"title": "Ο 714ος αγώνας των Βετεράνων του Θρύλου",
+"url": "https://www.olympiacos.org/2026/12/18/o-714os-agonas-ton-veteranon-tou-thrylou/",
+"source": "olympiacos-org",
+"source_name": "Olympiacos.org",
+"official": true,
+"published": "2026-12-18T10:40+00:00",
+"sport": "general",
+"snippet": "Οι Βετεράνοι του Ολυμπιακού θα αντιμετωπίσουν την ομάδα Ποινικολόγων.",
+"also": [],
+"id": "02cfcfdf3f29"
+},
 {
 "title": "Ολυμπιακός: Έχει σκεφτεί γιατί η καμπύλη του είναι κάπως έτσι;",
 "url": "https://www.gazzetta.gr/football/superleague/2596186/olympiakos-ehei-skeftei-giati-i-kampyli-toy-einai-kapos-etsi",
@@ -71,7 +83,15 @@
 "published": "2026-12-18T09:31+00:00",
 "sport": "polo",
 "snippet": "Την πρωταθλήτρια Ευρώπης Μπαρτσελονέτα, τη Ραντίτσκι Κραγκούγεβατς του Αγγελου Βλαχόπουλου και τη Μαρσέιγ (που στον προηγούμενο γύρο αντιμετώπισε τον...",
-"also": [],
+"also": [
+{
+"source": "ertsports",
+"source_name": "ERT Sports",
+"url": "https://www.ertsports.gr/alla-spor/polo/mpartseloneta-rantnitski-kai-marseig-antipaloi-tou-olympiakou-stous-8-tou-champions-league/",
+"title": "Μπαρτσελονέτα, Ραντνίτσκι και Μαρσέιγ αντίπαλοι του Ολυμπιακού στους «8» του Champions League",
+"published": "2026-12-18T10:40+00:00"
+}
+],
 "id": "d56555a64818"
 },
 {
@@ -5028,18 +5048,6 @@
 "snippet": "Ο Νίκος Ζέρβας μετέφερε στον αέρα του bwinΣΠΟΡ FM 94,6 τα δεδομένα για την αναμέτρηση του Ολυμπιακού με την Παρί, ενώ αναφέρθηκε και στις μεταγραφικές…",
 "also": [],
 "id": "4921589c6898"
-},
-{
-"title": "Ολυμπιακός: Γιατί το γύρισε άρον άρον και το έπαιξε αλά Τσέλιε!",
-"url": "https://www.gazzetta.gr/2595342/olympiakos-giati-gyrise-aron-aron-kai-epaixe-ala-tselie",
-"source": "gazzetta",
-"source_name": "Gazzetta",
-"official": false,
-"published": "2026-12-15T09:04+00:00",
-"sport": "football",
-"snippet": "Ο Κώστας Νικολακόπουλος σχολιάζει στο blog του στο Gazzetta τι έγινε στα τελευταία παιχνίδια του Ολυμπιακού από πλευράς Ιμανόλ.",
-"also": [],
-"id": "7dd5fd2ce5a6"
 }
 ]
 }
