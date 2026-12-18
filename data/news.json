@@ -1,7 +1,19 @@
 {
-"generated_at": "2026-12-18T14:47:34+00:00",
+"generated_at": "2026-12-18T15:02:46+00:00",
 "count": 400,
 "items": [
+{
+"title": "Ολυμπιακός: Unfollow από Ντόρσεϊ",
+"url": "https://sportday.gr/basket/368974_olympiakos-unfollow-apo-ntorsei.html",
+"source": "sportday",
+"source_name": "Sportday",
+"official": false,
+"published": "2026-12-18T14:50+00:00",
+"sport": "basket",
+"snippet": "Ο Ολυμπιακός βλέπει τον Τάιλερ Ντόρσεϊ να απομακρύνεται όλο και περισσότερο, με τον ομογενή γκαρντ να κάνει unfollow στο instagram τη σελίδα των «ερυθρολεύκων».",
+"also": [],
+"id": "d8fc4df46809"
+},
 {
 "title": "Ολυμπιακός: Οι επιστροφές ενόψει Παναιτωλικού, η καταγγελία στην UEFA και τα μεταγραφικά σενάρια",
 "url": "https://www.sdna.gr/podosfairo/1498013_olympiakos-oi-epistrofes-enopsei-panaitolikoy-i-kataggelia-stin-uefa-kai-ta",
@@ -23,7 +35,22 @@
 "published": "2026-12-18T14:10+00:00",
 "sport": "basket",
 "snippet": "Ο Τάιλερ Ντόρσεϊ σταμάτησε να ακολουθεί τον Ολυμπιακό στο Instagram.",
-"also": [],
+"also": [
+{
+"source": "metrosport",
+"source_name": "Metrosport",
+"url": "https://www.metrosport.gr/neo-chtypima-ntorsei-sto-instagram-ekane-unfollow-ton-olympiako-1337529",
+"title": "Νέο χτύπημα Ντόρσεϊ στο Instagram: Έκανε unfollow τον Ολυμπιακό!",
+"published": "2026-12-18T14:50+00:00"
+},
+{
+"source": "novasports",
+"source_name": "Novasports",
+"url": "https://www.novasports.gr/sport/mpasket/event/euroleague/article/15296097/ekane-unfollow-ton-olympiako-o-ntorsei/",
+"title": "Έκανε unfollow τον Ολυμπιακό ο Ντόρσεϊ",
+"published": "2026-12-18T14:52+00:00"
+}
+],
 "id": "7863082d3667"
 },
 {
@@ -5044,18 +5071,6 @@
 "snippet": "Kαλά είναι τα νέα για τον Γιώργο Μπαρτζώκα, καθώς η επιστροφή του Σάσα Βεζένκοφ στη δωδεκάδα για το αποψινό ματς με την Παρί θεωρείται σχεδόν σίγουρη!",
 "also": [],
 "id": "4236a707b813"
-},
-{
-"title": "ΠΑΟΚ: Το χρέος στον Ολυμπιακό και ο Τάισον",
-"url": "https://sportime.gr/paok/paok-to-chreos-ston-olimpiako-ke-o-taison?utm_source=rss&utm_medium=feed&utm_campaign=feed_all",
-"source": "sportime",
-"source_name": "Sportime",
-"official": false,
-"published": "2026-12-15T11:35+00:00",
-"sport": "football",
-"snippet": "Η οικονομική εκκρεμότητα της Ιντερνασιονάλ προς τον Ολυμπιακό από τη μεταγραφή του Ραμόν και η σημασία της για το μέλλον του Τάισον στον ΠΑΟΚ.",
-"also": [],
-"id": "e40771188915"
 }
 ]
 }
