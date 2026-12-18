@@ -1,7 +1,55 @@
 {
-"generated_at": "2026-12-18T17:20:22+00:00",
+"generated_at": "2026-12-18T17:35:35+00:00",
 "count": 400,
 "items": [
+{
+"title": "Ολυμπιακός: «Ακόμη μια φορά απών ο Γιαννακόπουλος – Αναβολή γιατί αρρώστησε ξαφνικά η δικηγόρος του κατηγορουμένου»",
+"url": "https://www.novasports.gr/sport/mpasket/event/euroleague/article/15296354/olympiakos-akomi-mia-fora-apon-o-giannakopoulos-anavoli-giati-arrostise-ksafnika-i-dikigoros-tou-katigoroumenou/",
+"source": "novasports",
+"source_name": "Novasports",
+"official": false,
+"published": "2026-12-18T17:33+00:00",
+"sport": "basket",
+"snippet": "Αναβολή για τον Σεπτέμβριο του 2027 πήρε ακόμη μία ποινική υπόθεση που αφορά τον Δημήτρη Γιαννακόπουλο, σύμφωνα με ανακοίνωση της ΚΑΕ Ολυμπιακός. Αναλυτικά…",
+"also": [],
+"id": "8fde81345193"
+},
+{
+"title": "ΜακΚίσικ: Η επιστροφή του στον Ολυμπιακό και η εμφάνισή του στη Sunel Arena",
+"url": "https://www.gazzetta.gr/basketball/euroleague/2596368/makkisik-i-epistrofi-toy-ston-olympiako-kai-i-emfanisi-toy-sti-sunel",
+"source": "gazzetta",
+"source_name": "Gazzetta",
+"official": false,
+"published": "2026-12-18T17:28+00:00",
+"sport": "basket",
+"snippet": "Ο Σακίλ ΜακΚίσικ είναι έτοιμος για την πρώτη του εμφάνιση μετά την επιστροφή του στον Ολυμπιακό.",
+"also": [],
+"id": "feb15f15fcfb"
+},
+{
+"title": "Ολυμπιακός: «Αναβλήθηκε η δίκη για τις απειλές Γιαννακόπουλου - Αρρώστησε ξαφνικά η δικηγόρος του, αυτός ήταν απών»",
+"url": "https://www.gazzetta.gr/basketball/euroleague/2596365/olympiakos-anablithike-i-diki-gia-tis-apeiles-giannakopoyloy",
+"source": "gazzetta",
+"source_name": "Gazzetta",
+"official": false,
+"published": "2026-12-18T17:27+00:00",
+"sport": "basket",
+"snippet": "Η ΚΑΕ Ολυμπιακός εξέδωσε ανακοίνωση σχετικά με τη αναβολή που πήρε η δίκη σε υπόθεση κατά του Δημήτρη Γιαννακόπουλου κατά τη διάρκεια των τελικών της GBL τη…",
+"also": [],
+"id": "5d9e1caf9691"
+},
+{
+"title": "Οι οπαδοί της Μπράιτον γίνονται και Ολυμπιακός λόγω Κωστούλα!",
+"url": "https://sportime.gr/podosfairo/i-opadi-tis-braiton-ginonte-ke-olimpiakos-logo-kostoula?utm_source=rss&utm_medium=feed&utm_campaign=feed_all",
+"source": "sportime",
+"source_name": "Sportime",
+"official": false,
+"published": "2026-12-18T17:26+00:00",
+"sport": "football",
+"snippet": "Ο Μπάμπης Κοστούλας δημιουργεί με τα γκόλ του μια ιδιαίτερη ποδοσφαιρική σύνδεση μεταξύ των οπαδών της Μπράιτον και του Ολυμπιακού.",
+"also": [],
+"id": "b1990bc81d18"
+},
 {
 "title": "Ο Νίστρουπ και η Premier League, ο Ολυμπιακός και η καταγγελία, η ΑΕΚ και το διπλό!",
 "url": "https://www.gazzetta.gr/football/superleague/2596360/o-nistroyp-kai-i-premier-league-o-olympiakos-kai-i-kataggelia-i-aek",
@@ -4994,62 +5042,6 @@
 "snippet": "Παίκτης του Ολυμπιακού είναι ξανά πλέον και τυπικά ο Σακίλ ΜακΚίσικ, με συμβόλαιο για 1+1 χρόνια. The post Ολυμπιακός: Ο Σακ ΜακΚίσικ γύρισε στο λιμάνι του!…",
 "also": [],
 "id": "f99e30ef7709"
-},
-{
-"title": "Επίσημο: Επέστρεψε στον Ολυμπιακό ο Σακίλ ΜακΚίσικ",
-"url": "https://www.sdna.gr/mpasket/1497014_episimo-epestrepse-ston-olympiako-o-sakil-makkisik",
-"source": "sdna",
-"source_name": "SDNA",
-"official": false,
-"published": "2026-12-15T15:00+00:00",
-"sport": "basket",
-"snippet": "Ο Ολυμπιακός ανακοίνωσε και επίσημα την επιστροφή του Σακίλ ΜακΚίσικ, με τον Αμερικανό άσο να πιάνει ξανά λιμάνι μετά το πέρας της περσινής σεζόν.",
-"also": [
-{
-"source": "novasports",
-"source_name": "Novasports",
-"url": "https://www.novasports.gr/sport/mpasket/event/euroleague/article/15290796/episimo-epestrepse-ston-olympiako-o-makkisik/",
-"title": "Επίσημο: Επέστρεψε στον Ολυμπιακό ο ΜακΚίσικ",
-"published": "2026-12-15T15:06+00:00"
-}
-],
-"id": "37fe2d77460a"
-},
-{
-"title": "ΑΕΚ: Χριστουγεννιάτικη ατμόσφαιρα και ζωντανά το ντέρμπι με τον Ολυμπιακό στο εστιατόριο της Allwyn Arena",
-"url": "https://www.gazzetta.gr/football/superleague/2595414/aek-hristoygenniatiki-atmosfaira-kai-zontana-ntermpi-me-ton-olympiako",
-"source": "gazzetta",
-"source_name": "Gazzetta",
-"official": false,
-"published": "2026-12-15T14:51+00:00",
-"sport": "football",
-"snippet": "Οι φίλοι της ΑΕΚ έχουν τη δυνατότητα να κλείσουν τη θέση τους και να απολαύσουν το ντέρμπι με τον Ολυμπιακό στις 23/12 από το εστιατόριο της Allwyn Arena.",
-"also": [],
-"id": "0af7eede9750"
-},
-{
-"title": "Ερυθρόλευκο Bet Builder με «Ενισχυμένο» Φουρνιέ στο Παρίσι και δυνατό «boost» στη Βαλένθια",
-"url": "https://www.gazzetta.gr/basketball/euroleague/2595405/erythroleyko-bet-builder-me-enishymeno-foyrnie-sto-parisi-kai-dynato",
-"source": "gazzetta",
-"source_name": "Gazzetta",
-"official": false,
-"published": "2026-12-15T14:23+00:00",
-"sport": "basket",
-"snippet": "Η αγωνιστική δράση στη Euroleague συνεχίζεται, με τον Ολυμπιακό να ταξιδεύει στο Παρίσι για να αντιμετωπίσει μια από τις πιο φορμαρισμένες ομάδες της…",
-"also": [],
-"id": "1b488b8d69d8"
-},
-{
-"title": "Η πραγματική Ατλαντίδα βυθισμένη ανοικτά μεσογειακής ακτής; Η ανακάλυψη που αναζωπύρωσε τον θρύλο",
-"url": "https://www.gazzetta.gr/plus/2595399/i-pragmatiki-atlantida-bythismeni-anoikta-mesogeiakis-aktis-i-anakalypsi-poy",
-"source": "gazzetta",
-"source_name": "Gazzetta",
-"official": false,
-"published": "2026-12-15T14:15+00:00",
-"sport": "general",
-"snippet": "Δύτες ανακάλυψαν τα ερείπια ενός οικισμού που φέρεται να αποτελούσε κομβικό σημείο για το ναυτικό εμπόριο.",
-"also": [],
-"id": "a39b2b0d5077"
 }
 ]
 }
