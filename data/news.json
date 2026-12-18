@@ -1,7 +1,31 @@
 {
-"generated_at": "2026-12-18T06:09:15+00:00",
+"generated_at": "2026-12-18T06:24:20+00:00",
 "count": 400,
 "items": [
+{
+"title": "Euroleague: Θέλει να χτίσει σερί ο Ολυμπιακός - Ψάχνει την επιστροφή στις νίκες ο Παναθηναϊκός",
+"url": "https://www.sdna.gr/mpasket/1497746_euroleague-thelei-na-htisei-seri-o-olympiakos-psahnei-tin-epistrofi-stis-nikes-o",
+"source": "sdna",
+"source_name": "SDNA",
+"official": false,
+"published": "2026-12-18T06:20+00:00",
+"sport": "basket",
+"snippet": "Με έξι αναμετρήσεις ολοκληρώνεται σήμερα (18/12) η 18η αγωνιστική της Euroleague, με το ελληνικό ενδιαφέρον να επικεντρώνεται στις αναμετρήσεις του...",
+"also": [],
+"id": "c24c907256c0"
+},
+{
+"title": "Ολυμπιακός: Υποψήφιος για 11άδα ο Μπέιλι με Παναιτωλικό-Πολύ δύσκολα με ΑΕΚ ο Πουέρτα",
+"url": "http://www.sport-fm.gr/article/5168404",
+"source": "sport-fm",
+"source_name": "Sport FM",
+"official": false,
+"published": "2026-12-18T06:07+00:00",
+"sport": "general",
+"snippet": "Ο Λίον Μπέιλι έχει πολλές πιθανότητες να είναι βασικός στο Ολυμπιακός-Παναιτωλικός την Κυριακή.",
+"also": [],
+"id": "7a1f87c1c0af"
+},
 {
 "title": "Ολυμπιακός-Παρτίζαν: Απαιτητικό τεστ κορυφής για τους «ερυθρόλευκους»",
 "url": "http://www.sport-fm.gr/article/5168297",
@@ -5023,30 +5047,6 @@
 "snippet": "Ποδοσφαιριστής που απασχόλησε σοβαρά τους Πειραιώτες το καλοκαίρι, εξετάζεται εκ νέου εν όψει Ιανουαρίου. Γιατί θεωρείται πολύεργαλείο, τι θέλει η...",
 "also": [],
 "id": "18dd70bcb907"
-},
-{
-"title": "Ολυμπιακός: Διήμερο ρεπό έδωσε ο Αλγουαθίλ",
-"url": "http://www.sport-fm.gr/article/5167661",
-"source": "sport-fm",
-"source_name": "Sport FM",
-"official": false,
-"published": "2026-12-14T21:10+00:00",
-"sport": "general",
-"snippet": "Ανάσα για τους παίκτες του Ολυμπιακού ενόψει Παναιτωλικού και ΑΕΚ.",
-"also": [],
-"id": "8e868f21722a"
-},
-{
-"title": "Ολυμπιακός, ΠΑΟΚ και Παναθηναϊκός για τον Ρόντι Τζούνιορ Εφαγκέ",
-"url": "https://sportime.gr/podosfairo/olimpiakos-paok-ke-panathinaikos-gia-ton-ronti-tzounior-efagke?utm_source=rss&utm_medium=feed&utm_campaign=feed_all",
-"source": "sportime",
-"source_name": "Sportime",
-"official": false,
-"published": "2026-12-14T21:09+00:00",
-"sport": "football",
-"snippet": "Ολυμπιακός, ΠΑΟΚ και Παναθηναϊκός παρακολουθούν τον Ρόντι Τζούνιορ Εφαγκέ, τον 22χρονο επιθετικό του Άρη Λεμεσού με 13 γκολ σε 14 αγώνες πρωταθλήματος.",
-"also": [],
-"id": "e41b040b18f7"
 }
 ]
 }
