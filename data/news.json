@@ -1,7 +1,31 @@
 {
-"generated_at": "2026-12-18T08:26:18+00:00",
+"generated_at": "2026-12-18T08:41:30+00:00",
 "count": 400,
 "items": [
+{
+"title": "Euroleague: Ο Ολυμπιακός με Βεζένκοφ, ΜακΚίσικ και… φόρα κόντρα στην Παρτίζαν",
+"url": "https://www.metrosport.gr/euroleague-o-olympiakos-me-vezenkof-makkisik-kai-fora-kontra-stin-partizan-1337469",
+"source": "metrosport",
+"source_name": "Metrosport",
+"official": false,
+"published": "2026-12-18T08:32+00:00",
+"sport": "basket",
+"snippet": "Ο Ολυμπιακός άφησε γρήγορα πίσω του την ήττα στο «αιώνιο» ντέρμπι με τον Παναθηναϊκό αφού μέσα σε λίγες μέρες έμεινε ξανά μόνος στην κορυφή της ...",
+"also": [],
+"id": "b397f77c765b"
+},
+{
+"title": "Σε ομάδα της G-League μετά τον Ολυμπιακό ο Μόντε Μόρις",
+"url": "http://www.sport-fm.gr/article/5168428",
+"source": "sport-fm",
+"source_name": "Sport FM",
+"official": false,
+"published": "2026-12-18T08:12+00:00",
+"sport": "general",
+"snippet": "Ο Μόντε Μόρις υπέγραψε στους Αϊόβα Γουλβς, τη θυγατρική των Τίμπεργουλβς στην G-League.",
+"also": [],
+"id": "b2039b3874a3"
+},
 {
 "title": "Στο σημερινό Center Fox Πανάθα προς \"16\", Ολυμπιακός στην UEFA κατά ΕΠΟ, η Νέα Τούμπα και η διπλή μάχη στην Ευρωλίγκα",
 "url": "https://www.sdna.gr/genikes-eidiseis/1497914_sto-simerino-center-fox-panatha-pros-16-olympiakos-stin-uefa-kata-epo-i",
@@ -607,7 +631,15 @@
 "published": "2026-12-17T15:20+00:00",
 "sport": "general",
 "snippet": "Πρεμιέρα του δευτέρου γύρου για το πρωτάθλημα της Superbet League 2 με πολλά ντέρμπι στο πρόγραμμα. Ο αγώνας του Ολυμπιακού Β με τον ΠΑΟΚ Β θα γίνει ...",
-"also": [],
+"also": [
+{
+"source": "sdna",
+"source_name": "SDNA",
+"url": "https://www.sdna.gr/podosfairo/1497931_sto-markopoylo-o-paok-b-apenanti-ston-olympiako-b",
+"title": "Στο Μαρκόπουλο ο ΠΑΟΚ Β απέναντι στον Ολυμπιακό Β",
+"published": "2026-12-18T08:35+00:00"
+}
+],
 "id": "3e2edcf7d83a"
 },
 {
@@ -5008,30 +5040,6 @@
 "snippet": "Ο Ολυμπιακός δοκιμάζεται στο Παρίσι κόντρα στην φορμαρισμένη Παρί (21:30) για την 17η αγωνιστική της Euroleague, με τους «ερυθρόλευκους» να στοχεύουν...",
 "also": [],
 "id": "a59725f42e3c"
-},
-{
-"title": "Παρί-Ολυμπιακός: Αποστολή υψηλής έντασης στο Παρίσι απέναντι στην πιο φορμαρισμένη ομάδα!",
-"url": "http://www.sport-fm.gr/article/5167625",
-"source": "sport-fm",
-"source_name": "Sport FM",
-"official": false,
-"published": "2026-12-15T06:11+00:00",
-"sport": "basket",
-"snippet": "Ο Ολυμπιακός δοκιμάζεται στο Παρίσι απέναντι στην πιο φορμαρισμένη ομάδα της EuroLeague, με στόχο να ελέγξει τον ρυθμό και να βάλει τέλος στο εντυπωσιακό σερί…",
-"also": [],
-"id": "d9b23911a1c8"
-},
-{
-"title": "Ολυμπιακός: Έτοιμοι με Παναιτωλικό Μπέιλι και Κάρμο, το παλεύει ο Πουέρτα",
-"url": "http://www.sport-fm.gr/article/5167709",
-"source": "sport-fm",
-"source_name": "Sport FM",
-"official": false,
-"published": "2026-12-15T06:05+00:00",
-"sport": "general",
-"snippet": "Η ετοιμότητα Μπέιλι και Κάρμο για Παναιτωλικό και η διαχείριση του Αλγουαθίλ για το Ολυμπιακός-ΑΕΚ που ακολουθεί.",
-"also": [],
-"id": "9e2a1e8b0ae1"
 }
 ]
 }
