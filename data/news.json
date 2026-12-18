@@ -1,7 +1,31 @@
 {
-"generated_at": "2026-12-18T12:45:37+00:00",
+"generated_at": "2026-12-18T13:00:45+00:00",
 "count": 400,
 "items": [
+{
+"title": "Ολυμπιακός, Παναθηναϊκός: Το Final Four θέλει μεγάλα ρόστερ, οι «αιώνιοι» όμως παίζουν καλύτερα με απουσίες!",
+"url": "https://www.gazzetta.gr/basketball/euroleague/2596249/olympiakos-panathinaikos-final-four-thelei-megala-roster-oi-aionioi",
+"source": "gazzetta",
+"source_name": "Gazzetta",
+"official": false,
+"published": "2026-12-18T12:45+00:00",
+"sport": "basket",
+"snippet": "Ο Αντώνης Καλκαβούρας σχολιάζει τα έως τώρα πεπραγμένα των δύο μεγάλων φαβορί για την κατάκτηση του εφετινού ευρωπαϊκού τροπαίου κι εστιάζει στην αντίδραση που…",
+"also": [],
+"id": "fa0798144a67"
+},
+{
+"title": "Ολυμπιακός, Παναθηναϊκός: Ο κίνδυνος να κλείσουν θύρες",
+"url": "https://sportime.gr/basket/olimpiakos-panathinaikos-o-kindinos-na-klisoun-thires?utm_source=rss&utm_medium=feed&utm_campaign=feed_all",
+"source": "sportime",
+"source_name": "Sportime",
+"official": false,
+"published": "2026-12-18T12:43+00:00",
+"sport": "basket",
+"snippet": "Οι ποινές των δύο αιωνίων για συνθήματα βασίζονται σε άρθρο που είχε οδηγήσει πέρσι και σε περιορισμό χωρητικότητας γηπέδου στη EuroLeague.",
+"also": [],
+"id": "10ecfc5c5a98"
+},
 {
 "title": "Stoiximan GBL: Οι διαιτητές στο “ΑΕΚ – Ολυμπιακός” και το πρόγραμμα της 11ης αγωνιστικής",
 "url": "https://www.eurohoops.net/el/heba-el/2051736/stoiximan-gbl-to-programma-ke-i-dietites-tis-11is-agonistikis-me-aek-olimpiakos/",
@@ -5040,30 +5064,6 @@
 "snippet": "Η συνεργασία του Κώστα Φορτούνη με τον Γκουστάβο Σα δημιουργεί νέα δεδομένα για το μέλλον του Λορέντσο Σιπιόνι στον Ολυμπιακό ενόψει Ιανουαρίου.",
 "also": [],
 "id": "d62551706d6d"
-},
-{
-"title": "Ολυμπιακός: Τι ισχύει με Πουέρτα, Ελ Κααμπί και Γιαζίτσι",
-"url": "https://sportday.gr/podosfairo/368615_olympiakos-ti-ischyei-me-pouerta-el-kaampi-kai-giazitsi.html",
-"source": "sportday",
-"source_name": "Sportday",
-"official": false,
-"published": "2026-12-15T10:35+00:00",
-"sport": "football",
-"snippet": "Ο Ολυμπιακός έχει τους Πουέρτα, Ελ Κααμπί και Γιαζίτσι στη λίστα με τους τραυματίες, πέραν του Τσικίνιο, έχοντας σημαντικές εξελίξεις το τελευταίο διάστημα",
-"also": [],
-"id": "414e48a7cfed"
-},
-{
-"title": "Ολυμπιακός: Ο Αλγουαθίλ ζητά γκολ και ο Λιάτσος έβαλε τρία στο Ρέντη",
-"url": "https://sportime.gr/olimpiakos/olimpiakos-o-algouathil-zita-gkol-ke-o-liatsos-evale-tria-sto-renti?utm_source=rss&utm_medium=feed&utm_campaign=feed_all",
-"source": "sportime",
-"source_name": "Sportime",
-"official": false,
-"published": "2026-12-15T10:29+00:00",
-"sport": "football",
-"snippet": "Ο Χρήστος Λιάτσος πέτυχε χατ τρικ με τον Ολυμπιακό Κ23 την ημέρα που ο Ιμανόλ Αλγουαθίλ ζήτησε περισσότερη αποτελεσματικότητα από την πρώτη ομάδα.",
-"also": [],
-"id": "8912ef92f5da"
 }
 ]
 }
