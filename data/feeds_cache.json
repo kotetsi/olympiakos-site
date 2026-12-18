@@ -29,5 +29,8 @@
  ],
  "gazzetta": [
   "https://www.gazzetta.gr/rss"
+ ],
+ "sdna": [
+  "https://www.sdna.gr/latest.xml"
  ]
 }
