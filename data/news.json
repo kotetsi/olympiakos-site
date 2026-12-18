@@ -1,7 +1,31 @@
 {
-"generated_at": "2026-12-18T23:25:29+00:00",
+"generated_at": "2026-12-18T23:40:39+00:00",
 "count": 400,
 "items": [
+{
+"title": "Τζόζεφ: «Μάθημα για τον Ολυμπιακό αυτή η νίκη - Το θέμα είναι το αποτέλεσμα, όχι η προσωπική επίδοση»",
+"url": "http://www.sport-fm.gr/article/5168608",
+"source": "sport-fm",
+"source_name": "Sport FM",
+"official": false,
+"published": "2026-12-18T23:32+00:00",
+"sport": "general",
+"snippet": "Ο Κόρι Τζόζεφ αναφέρθηκε στη σημασία της νίκης του Ολυμπιακού, τονίζοντας πως η ομάδα πρέπει να παραμένει συγκεντρωμένη ανεξάρτητα από τις προσωπικές επιδόσεις.",
+"also": [],
+"id": "852fd60ff10a"
+},
+{
+"title": "Τα highlights από τη νίκη του Ολυμπιακού επί της Παρτιζάν (vid)",
+"url": "https://www.sdna.gr/mpasket/1498161_ta-highlights-apo-ti-niki-toy-olympiakoy-epi-tis-partizan-vid",
+"source": "sdna",
+"source_name": "SDNA",
+"official": false,
+"published": "2026-12-18T23:28+00:00",
+"sport": "basket",
+"snippet": "Μόνος πρώτος παρέμεινε ο Ολυμπιακός, μετά από μία αγχωτική νίκη επί της Παρτιζάν, με 80-71, στη SUNEL Arena, για την 18η αγωνιστική της Euroleague.",
+"also": [],
+"id": "cb964033bc25"
+},
 {
 "title": "Τζόουνς: «Προσπαθήσαμε να είμαστε συνεπείς στην άμυνα»",
 "url": "https://www.sdna.gr/mpasket/1498142_tzooyns-prospathisame-na-eimaste-synepeis-stin-amyna",
@@ -534,7 +558,7 @@
 "id": "4ebb04ecb2f9"
 },
 {
-"title": "ΑΝΘΕΚΤΙΚΟΣ Ολυμπιακός, υπέταξε και την Παρτιζάν κι απολαμβάνει τη μοναξιά της κορυφής",
+"title": "ΑΝΘΕΚΤΙΚΟΣ Ολυμπιακός, υπέταξε και την Παρτιζάν κι απολαμβάνει την κορυφή",
 "url": "https://www.eurohoops.net/el/euroleague-el-2/2051903/anthektikos-olimpiakos-ipetaxe-ke-tin-partizan/",
 "source": "eurohoops",
 "source_name": "Eurohoops",
@@ -5078,30 +5102,6 @@
 "snippet": "Ο Ολυμπιακός «στρογγυλοκάθισε» μόνος του στην κορυφή, μετά το διπλό στο Παρίσι, τουλάχιστον ως το αυριανό ματς του Παναθηναϊκού απέναντι στον Ερυθρό...",
 "also": [],
 "id": "f69d5ab62b2c"
-},
-{
-"title": "Βαθμολογία Ευρωλίγκα: Ακλόνητος Ολυμπιακός σε Παρίσι & κορυφή κι εν αναμονή Παναθηναϊκού",
-"url": "https://www.eurohoops.net/el/euroleague-el-2/2050444/vathmologia-evroligka-aklonitos-olimpiakos-se-parisi-korifi-ki-en-anamoni-panathinaikou/",
-"source": "eurohoops",
-"source_name": "Eurohoops",
-"official": false,
-"published": "2026-12-15T22:04+00:00",
-"sport": "basket",
-"snippet": "Πρώτη ομάδα στις 13 νίκες στην Ευρωλίγκα ο Ολυμπιακός, που νίκησε και τις απουσίες στο Παρίσι. The post Βαθμολογία Ευρωλίγκα: Ακλόνητος Ολυμπιακός σε Παρίσι &…",
-"also": [],
-"id": "3a9dc6311f50"
-},
-{
-"title": "Tηλεφώνημα Ρίβερ για Έσε - Η απάντηση του Ολυμπιακού και η τιμή πώλησης",
-"url": "https://www.sdna.gr/podosfairo/1497109_tilefonima-riber-gia-ese-i-apantisi-toy-olympiakoy-kai-i-timi-polisis",
-"source": "sdna",
-"source_name": "SDNA",
-"official": false,
-"published": "2026-12-15T22:00+00:00",
-"sport": "football",
-"snippet": "Η Ρίβερ Πλέιτ έκανε γνωστό το ενδιαφέρον της προς τον Ολυμπιακό για τον Σαντιάγο Έσε, αλλά πήρε και άμεσα την απάντηση της",
-"also": [],
-"id": "627f0889c5d6"
 }
 ]
 }
