@@ -1,7 +1,43 @@
 {
-"generated_at": "2026-12-18T11:14:18+00:00",
+"generated_at": "2026-12-18T11:29:27+00:00",
 "count": 400,
 "items": [
+{
+"title": "Champions League: Οι αντίπαλοι του Ολυμπιακού",
+"url": "https://www.novasports.gr/sport/polo/event/len-champions-league/article/15295660/champions-league-oi-antipaloi-tou-olympiakou/",
+"source": "novasports",
+"source_name": "Novasports",
+"official": false,
+"published": "2026-12-18T11:18+00:00",
+"sport": "polo",
+"snippet": "Οι «ερυθρόλευκοι» θα αντιμετωπίσουν τις Μπαρτσελονέτα, Ραντνίτσκι και Μαρσέιγ, με στόχο να πάρουν το εισιτήριο της πρόκρισης στο Final 4 της διοργάνωσης. Η…",
+"also": [],
+"id": "7eeed7340e25"
+},
+{
+"title": "Stoiximan Super League: Οι διαιτητές της 11ης αγωνιστικής-Ποιοι σφυρίζουν ΑΕΚ-Ολυμπιακός",
+"url": "http://www.sport-fm.gr/article/5168466",
+"source": "sport-fm",
+"source_name": "Sport FM",
+"official": false,
+"published": "2026-12-18T11:14+00:00",
+"sport": "basket",
+"snippet": "Δείτε τους διαιτητές της 11ης αγωνιστικής της Stoiximan GBL.",
+"also": [],
+"id": "6f3a271cb407"
+},
+{
+"title": "Ολυμπιακός : Ποιος μπορεί να ξηλώσει την ΚΕΔ του Λανουά",
+"url": "https://sportime.gr/epo-diaitisia/olimpiakos-pios-bori-na-xilosi-tin-ked-tou-lanoua?utm_source=rss&utm_medium=feed&utm_campaign=feed_all",
+"source": "sportime",
+"source_name": "Sportime",
+"official": false,
+"published": "2026-12-18T11:12+00:00",
+"sport": "general",
+"snippet": "Ποιο αρχείο οφείλει να τηρεί η ΚΕΔ του Λανουά και ποιος έχει αρμοδιότητα να την παύσει. Τι προβλέπει η ΕΠΟ για το ζήτημα που έθεσε ο Ολυμπιακός.",
+"also": [],
+"id": "87a60fc2423c"
+},
 {
 "title": "«Ερυθρόλευκα» τρίποντα από Εβάν και Σάσα με Ενισχυμένες Αποδόσεις* έως 3.30!",
 "url": "https://www.sdna.gr/stoihima/1497975_erythroleyka-triponta-apo-eban-kai-sasa-me-enishymenes-apodoseis-eos-330",
@@ -5012,42 +5048,6 @@
 "snippet": "Η Νάπολι βρίσκεται σε προχωρημένες επαφές για την απόκτηση του Αντρέ Λουίζ, με στόχο να ενισχύσει τη μεσαία γραμμή της.",
 "also": [],
 "id": "c44e487740d5"
-},
-{
-"title": "Ολυμπιακός: Πώς οι δύο «αιώνιοι» έκαναν τον Χίφι πλέι μέικερ",
-"url": "https://sportime.gr/olimpiakos/olimpiakos-pos-i-dio-eonii-ekanan-ton-chifi-plei-meiker?utm_source=rss&utm_medium=feed&utm_campaign=feed_all",
-"source": "sportime",
-"source_name": "Sportime",
-"official": false,
-"published": "2026-12-15T09:58+00:00",
-"sport": "general",
-"snippet": "Οι αποχωρήσεις του Τι Τζέι Σορτς και του Τάισον Γουόρντ από την Παρί βοήθησαν τον Ναντίρ Χίφι να εξελιχθεί σε οργανωτή και ηγέτη της γαλλικής ομάδας.",
-"also": [],
-"id": "ac33f7ae1f77"
-},
-{
-"title": "Παναθηναϊκός: «Σενάριο» για Βάργκας που απασχόλησε έντονα τον Ολυμπιακό!",
-"url": "https://www.novasports.gr/sport/podosfairo/event/super-league-1/article/15290463/panathinaikos-senario-gia-vargkas-pou-apasxolise-entona-ton-olympiako/",
-"source": "novasports",
-"source_name": "Novasports",
-"official": false,
-"published": "2026-12-15T09:47+00:00",
-"sport": "football",
-"snippet": "Πριν από μερικούς μήνες το όνομα του Ρούμπεν Βάργκας από τη Σεβίλλη συνδέθηκε με τα μεταγραφικά του Ολυμπιακού. Όμως ο 28χρονος διεθνής ποδοσφαιριστής…",
-"also": [],
-"id": "92a368c1e615"
-},
-{
-"title": "«Η Νάπολι προχωράει για τον Αντρέ που ήθελαν Ολυμπιακός και Νότιγχαμ»",
-"url": "http://www.sport-fm.gr/article/5167751",
-"source": "sport-fm",
-"source_name": "Sport FM",
-"official": false,
-"published": "2026-12-15T09:24+00:00",
-"sport": "football",
-"snippet": "Ο Αντρέ Λουίζ που βρίσκεται στο στόχαστρο του Ολυμπιακού και της Νότιγχαμ Φόρεστ, φαίνεται πως πλησιάζει προς τη μεταγραφή του από την Κορίνθιανς στη Νάπολι.",
-"also": [],
-"id": "98ba76b49d5a"
 }
 ]
 }
