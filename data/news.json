@@ -1,7 +1,19 @@
 {
-"generated_at": "2026-12-18T22:09:32+00:00",
+"generated_at": "2026-12-18T22:24:45+00:00",
 "count": 400,
 "items": [
+{
+"title": "Τζόσεφ: «Μάθημα για τον Ολυμπιακό αυτή η νίκη»",
+"url": "https://www.sdna.gr/mpasket/1498140_tzosef-mathima-gia-ton-olympiako-ayti-i-niki",
+"source": "sdna",
+"source_name": "SDNA",
+"official": false,
+"published": "2026-12-18T22:13+00:00",
+"sport": "basket",
+"snippet": "Ο Ολυμπιακός επικράτησε δύσκολα της Παρτιζάν με 80-71, με τον Κόρι Τζόσεφ να βάζει το δικό του λιθαράκι",
+"also": [],
+"id": "fe0989e42fc1"
+},
 {
 "title": "Mπαρτζώκας: «Εφησυχασμός στο πρώτο ημίχρονο, είναι ο εχθρός του Ολυμπιακού - Στα τελευταία 15\" παίξαμε με τις αρχές μας»",
 "url": "http://www.sport-fm.gr/article/5168603",
@@ -5082,18 +5094,6 @@
 "snippet": "Ο Ολυμπιακός τη 18η αγωνιστική της EuroLeague, θα αντιμετωπίσει την Παρτίζαν.",
 "also": [],
 "id": "d87191e12a40"
-},
-{
-"title": "ΠΑΟΚ: Πήγε να κλέψει τον Τζον Σύλλας από τον Ολυμπιακό",
-"url": "https://sportime.gr/basket/paok-pige-na-klepsi-ton-tzon-sillas-apo-ton-olimpiako?utm_source=rss&utm_medium=feed&utm_campaign=feed_all",
-"source": "sportime",
-"source_name": "Sportime",
-"official": false,
-"published": "2026-12-15T21:51+00:00",
-"sport": "basket",
-"snippet": "Ο ΠΑΟΚ επιχείρησε να αποκτήσει τον Τζον Σύλλας, αναγκάζοντας τον Ολυμπιακό να επισπεύσει τις διαδικασίες της μεταγραφής.",
-"also": [],
-"id": "5bc1ce3a24a3"
 }
 ]
 }
