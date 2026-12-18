@@ -1,7 +1,43 @@
 {
-"generated_at": "2026-12-18T19:22:23+00:00",
+"generated_at": "2026-12-18T19:37:33+00:00",
 "count": 400,
 "items": [
+{
+"title": "Ολυμπιακός για Καντιού: «9 εκατομμύρια οι απαιτήσεις!»",
+"url": "https://www.novasports.gr/sport/podosfairo/event/ligue-1/article/15296748/olympiakos-gia-kantiou-9-ekatommyria-oi-apaitiseis/",
+"source": "novasports",
+"source_name": "Novasports",
+"official": false,
+"published": "2026-12-18T19:30+00:00",
+"sport": "football",
+"snippet": "Την περίπτωση του Νοά Καντιού της Λοριάν φέρεται να εξετάζει ο Ολυμπιακός, σύμφωνα με ρεπορτάζ από το εξωτερικό. Ο 28χρονος χαφ φαίνεται πως συγκεντρώνει…",
+"also": [],
+"id": "2fd7fb5b6a66"
+},
+{
+"title": "Ολυμπιακός: Ο Μπαρτζώκας μπήκε μπροστά για τον Ντόρσεϊ",
+"url": "https://sportime.gr/basket/olimpiakos-o-bartzokas-bike-brosta-gia-ton-ntorsei?utm_source=rss&utm_medium=feed&utm_campaign=feed_all",
+"source": "sportime",
+"source_name": "Sportime",
+"official": false,
+"published": "2026-12-18T19:28+00:00",
+"sport": "basket",
+"snippet": "Ο Γιώργος Μπαρτζώκας παρενέβη στη Sunel Arena και ζήτησε από τους οπαδούς του Ολυμπιακού να σταματήσουν τις αποδοκιμασίες προς τον Ντόρσεϊ.",
+"also": [],
+"id": "3f8e9d8edc2f"
+},
+{
+"title": "Ολυμπιακός: Νέα ένταση με Ντόρσεϊ!",
+"url": "https://www.novasports.gr/sport/mpasket/event/euroleague/article/15296837/olympiakos-nea-entasi-me-ntorsei/",
+"source": "novasports",
+"source_name": "Novasports",
+"official": false,
+"published": "2026-12-18T19:27+00:00",
+"sport": "basket",
+"snippet": "Νέα ένταση σημειώθηκε στο ημίχρονο της αναμέτρησης του Ολυμπιακού με την Παρτίζαν, με πρωταγωνιστή και πάλι τον Τάιλερ Ντόρσεϊ. Ολυμπιακός: Ένταση με Ντόρσεϊ …",
+"also": [],
+"id": "6fce6f29f4c5"
+},
 {
 "title": "Extra Time LIVE μετά τις μάχες Ολυμπιακού και Παναθηναϊκού στην Ευρωλίγκα",
 "url": "https://www.eurohoops.net/el/trademarks-el/2051926/extra-time-live-meta-tis-maches-olimpiakou-ke-panathinaikou-stin-evroligka/",
@@ -5035,42 +5071,6 @@
 "snippet": "Με στόχο την επιστροφή στα θετικά αποτελέσματα, έπειτα από την ήττα στο ντέρμπι από τον Παναθηναϊκό, ο Ολυμπιακός αντιμετωπίζει απόψε (15/12, 21:45) την Παρί…",
 "also": [],
 "id": "56fdbe576241"
-},
-{
-"title": "Παρί - Ολυμπιακός: Χωρίς Βεζένκοβ η «ερυθρόλευκη» δωδεκάδα",
-"url": "https://www.gazzetta.gr/basketball/euroleague/2595465/pari-olympiakos-horis-bezenkob-i-erythroleyki-dodekada",
-"source": "gazzetta",
-"source_name": "Gazzetta",
-"official": false,
-"published": "2026-12-15T17:18+00:00",
-"sport": "basket",
-"snippet": "Ο Σάσα Βεζένκοβ δεν θα βρίσκεται στη δωδεκάδα του Ολυμπιακού για το παιχνίδι με την Παρί.",
-"also": [],
-"id": "e526911fae13"
-},
-{
-"title": "Η δωδεκάδα του Ολυμπιακού στην αναμέτρησή του με την Παρί",
-"url": "http://www.sport-fm.gr/article/5167828",
-"source": "sport-fm",
-"source_name": "Sport FM",
-"official": false,
-"published": "2026-12-15T17:17+00:00",
-"sport": "basket",
-"snippet": "Δείτε τη δωδεκάδα με την οποία θα παραταχθεί ο Ολυμπιακός, στην εκτός έδρας αναμέτρησή του με την Παρί για τη 17η αγωνιστική της Ευρωλίγκας.",
-"also": [],
-"id": "a40f09a34166"
-},
-{
-"title": "Ραμαντάνης στο Q&A Ολυμπιακού: «Αυτά ισχύουν για Κρις Τζόουνς»",
-"url": "https://www.gazzetta.gr/basketball/euroleague/2595412/ramantanis-sto-qa-olympiakoy-ayta-ishyoyn-gia-kris-tzooyns",
-"source": "gazzetta",
-"source_name": "Gazzetta",
-"official": false,
-"published": "2026-12-15T17:16+00:00",
-"sport": "basket",
-"snippet": "Ο Παναγιώτης Ραμαντάνης αναφέρθηκε στις μεταγραφικές υποθέσεις του Ολυμπιακού και στην περίπτωση του Κρις Τζόουνς.",
-"also": [],
-"id": "bc52701f7dc2"
 }
 ]
 }
