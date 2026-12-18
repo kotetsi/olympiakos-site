@@ -1,7 +1,31 @@
 {
-"generated_at": "2026-12-18T09:58:07+00:00",
+"generated_at": "2026-12-18T10:13:22+00:00",
 "count": 400,
 "items": [
+{
+"title": "Εξάντληση θέσεων ΑμεΑ για τον αγώνα Ολυμπιακός – Παναιτωλικός",
+"url": "https://www.olympiacos.org/2026/12/18/eksantlisi-theseon-amea-gia-ton-agona-olympiakos-panaitolikos-3/",
+"source": "olympiacos-org",
+"source_name": "Olympiacos.org",
+"official": true,
+"published": "2026-12-18T10:10+00:00",
+"sport": "football",
+"snippet": "Ενημέρωση της ΠΑΕ Ολυμπιακός για τις θέσεις ΑμεΑ της αναμέτρησης στο «Γ. Καραϊσκάκης».",
+"also": [],
+"id": "a16456347e78"
+},
+{
+"title": "Ολυμπιακός – ΑΕΚ: Έκοψαν τον Μάγερ, τώρα ποιος τον κόβει;",
+"url": "https://sportime.gr/aek/olimpiakos-aek-ekopsan-ton-mager-tora-pios-ton-kovi?utm_source=rss&utm_medium=feed&utm_campaign=feed_all",
+"source": "sportime",
+"source_name": "Sportime",
+"official": false,
+"published": "2026-12-18T10:05+00:00",
+"sport": "general",
+"snippet": "Ο Μάγερ είπε πού βολεύεται στην ΑΕΚ. Στην ίδια πλευρά ο Φορτούνης έβγαλε τον Μπρούνο στην περιοχή του Ατρομήτου. Το ρίσκο για τον Νίκολιτς.",
+"also": [],
+"id": "225d38ce74fd"
+},
 {
 "title": "Σταματέλος: «Το βλέμμα στον Μπέιλι, μέρα με τη μέρα για Πουέρτα στον Ολυμπιακό κόντρα στην ΑΕΚ»",
 "url": "http://www.sport-fm.gr/article/5168443",
@@ -5016,30 +5040,6 @@
 "snippet": "Οι \"ερυθρόλευκοι\" είναι ξεκάθαρο πως επιθυμούν να παραμείνουν ανταγωνιστικοί σε όλες τις διοργανώσεις και για αυτό θα γίνουν κινήσεις στη χειμερινή μεταγραφική…",
 "also": [],
 "id": "4981ecefcf03"
-},
-{
-"title": "ΠΑΟΚ: Ο Ντόρσεϊ και η ζημιά στον Παναθηναϊκό που βολεύει τον Ολυμπιακό!",
-"url": "https://sportime.gr/paok/paok-o-ntorsei-ke-i-zimia-ston-panathinaiko-pou-volevi-ton-olimpiako?utm_source=rss&utm_medium=feed&utm_campaign=feed_all",
-"source": "sportime",
-"source_name": "Sportime",
-"official": false,
-"published": "2026-12-15T08:35+00:00",
-"sport": "football",
-"snippet": "Η πιθανή μεταγραφή του Τάιλερ Ντόρσεϊ στον ΠΑΟΚ αποκτά διαφορετική σημασία λόγω των επόμενων ντέρμπι με τον Παναθηναϊκό και της μάχης της κορυφής.",
-"also": [],
-"id": "b197cbb76392"
-},
-{
-"title": "Euroleague-Ολυμπιακός: Στο Παρίσι κόντρα στο σερί των Γάλλων",
-"url": "https://www.metrosport.gr/euroleague-olympiakos-sto-parisi-kontra-sto-seri-ton-gallon-1337086",
-"source": "metrosport",
-"source_name": "Metrosport",
-"official": false,
-"published": "2026-12-15T08:15+00:00",
-"sport": "basket",
-"snippet": "Να επιστρέψει στις νίκες μετά την ήττα στο ντέρμπι από τον Παναθηναϊκό, ζητά απόψε ο Ολυμπιακός αντιμετωπίζοντας στο Παρίσι την Παρί για την 17η ...",
-"also": [],
-"id": "c9d0c64fba69"
 }
 ]
 }
