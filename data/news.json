@@ -1,7 +1,19 @@
 {
-"generated_at": "2026-12-18T22:24:45+00:00",
+"generated_at": "2026-12-18T22:39:55+00:00",
 "count": 400,
 "items": [
+{
+"title": "Τζόουνς: «Προσπαθήσαμε να είμαστε συνεπείς στην άμυνα»",
+"url": "https://www.sdna.gr/mpasket/1498142_tzooyns-prospathisame-na-eimaste-synepeis-stin-amyna",
+"source": "sdna",
+"source_name": "SDNA",
+"official": false,
+"published": "2026-12-18T22:28+00:00",
+"sport": "basket",
+"snippet": "Ο Ταϊρίκ Τζόουνς χαρακτήρισε την άμυνα του Ολυμπιακού ως το «κλειδί» για τη νίκη κόντρα στην Παρτιζάν, τονίζοντας ότι οι παίκτες των «ερυθρόλευκων»...",
+"also": [],
+"id": "f244c5245bf3"
+},
 {
 "title": "Τζόσεφ: «Μάθημα για τον Ολυμπιακό αυτή η νίκη»",
 "url": "https://www.sdna.gr/mpasket/1498140_tzosef-mathima-gia-ton-olympiako-ayti-i-niki",
@@ -46,7 +58,7 @@
 "official": false,
 "published": "2026-12-18T21:48+00:00",
 "sport": "basket",
-"snippet": "Ακούστε πως σχολίασαν οι παραγωγοί του bwinΣΠΟΡ FM 94,6 τις μεγάλες νίκες του Ολυμπιακού και Παναθηναϊκού κόντρα σε Παρτίζαν και Μπάγερν Μονάχου αντίστοιχα για…",
+"snippet": "Ακούστε πώς σχολίασαν οι παραγωγοί του bwinΣΠΟΡ FM 94,6 τις μεγάλες νίκες του Ολυμπιακού και Παναθηναϊκού κόντρα σε Παρτίζαν και Μπάγερν Μονάχου αντίστοιχα για…",
 "also": [],
 "id": "28dec1b7dafc"
 },
@@ -5082,18 +5094,6 @@
 "snippet": "Ο Ολυμπιακός υποδέχεται την Παρτίζαν στις 18 Δεκεμβρίου για τη 18η αγωνιστική της EuroLeague, μετά τη μεγάλη νίκη του στο Παρίσι.",
 "also": [],
 "id": "f0110bd10b37"
-},
-{
-"title": "Ολυμπιακός: Η ώρα, η μέρα και ο επόμενος αντίπαλός του στη EuroLeague",
-"url": "https://www.gazzetta.gr/basketball/euroleague/2595564/olympiakos-i-ora-i-mera-kai-o-epomenos-antipalos-toy-sti-euroleague",
-"source": "gazzetta",
-"source_name": "Gazzetta",
-"official": false,
-"published": "2026-12-15T21:53+00:00",
-"sport": "basket",
-"snippet": "Ο Ολυμπιακός τη 18η αγωνιστική της EuroLeague, θα αντιμετωπίσει την Παρτίζαν.",
-"also": [],
-"id": "d87191e12a40"
 }
 ]
 }
