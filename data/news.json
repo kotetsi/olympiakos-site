@@ -1,5 +1,5 @@
 {
-"generated_at": "2026-12-18T11:44:39+00:00",
+"generated_at": "2026-12-18T11:59:51+00:00",
 "count": 400,
 "items": [
 {
@@ -47,7 +47,15 @@
 "published": "2026-12-18T11:06+00:00",
 "sport": "basket",
 "snippet": "Ο Ολυμπιακός υποδέχεται την Παρτιζάν απόψε, Παρασκευή 18 Δεκεμβρίου, στις 20:30, για τη EuroLeague.",
-"also": [],
+"also": [
+{
+"source": "novasports",
+"source_name": "Novasports",
+"url": "https://www.novasports.gr/category/every-day-bet/article/15295690/erythroleyka-triponta-apo-evan-kai-sasa-me-enisxymenes-apodoseis-eos-3-30/",
+"title": "«Ερυθρόλευκα» τρίποντα από Εβάν και Σάσα με Ενισχυμένες Αποδόσεις* έως 3.30!",
+"published": "2026-12-18T11:44+00:00"
+}
+],
 "id": "3b74c5100728"
 },
 {
