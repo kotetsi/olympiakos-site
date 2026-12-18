@@ -1,7 +1,31 @@
 {
-"generated_at": "2026-12-18T19:37:33+00:00",
+"generated_at": "2026-12-18T19:52:45+00:00",
 "count": 400,
 "items": [
+{
+"title": "Ολυμπιακός - Παρτίζαν: Νέα έκταση στα επεισόδια με Ντόρσεϊ με ρίψη αντικειμένων στο ημίχρονο",
+"url": "https://www.gazzetta.gr/basketball/euroleague/2596395/olympiakos-partizan-nea-ektasi-sta-epeisodia-me-ntorsei-me-ripsi",
+"source": "gazzetta",
+"source_name": "Gazzetta",
+"official": false,
+"published": "2026-12-18T19:45+00:00",
+"sport": "basket",
+"snippet": "Το επεισόδιο με πρωταγωνιστή τον Τάιλερ Ντόρσεϊ είχε και συνέχεια στο ημίχρονο του Ολυμπιακός – Παρτίζαν, καθώς ο γκαρντ των «ερυθρόλευκων» δέχθηκε εκ νέου…",
+"also": [],
+"id": "3308ac0f6b10"
+},
+{
+"title": "Ντόρσεϊ: Δεν παρουσιάστηκε στο γήπεδο για το δεύτερο ημίχρονο του Ολυμπιακός - Παρτίζαν",
+"url": "https://www.gazzetta.gr/basketball/euroleague/2596393/ntorsei-den-paroysiastike-sto-gipedo-gia-deytero-imihrono-toy",
+"source": "gazzetta",
+"source_name": "Gazzetta",
+"official": false,
+"published": "2026-12-18T19:42+00:00",
+"sport": "basket",
+"snippet": "Ο Τάιλερ Ντόρσεϊ δεν εμφανίστηκε στο δεύτερο ημίχρονο του αγώνα Ολυμπιακός - Παρτίζαν.",
+"also": [],
+"id": "6792dc3fe3c6"
+},
 {
 "title": "Ολυμπιακός για Καντιού: «9 εκατομμύρια οι απαιτήσεις!»",
 "url": "https://www.novasports.gr/sport/podosfairo/event/ligue-1/article/15296748/olympiakos-gia-kantiou-9-ekatommyria-oi-apaitiseis/",
@@ -5047,30 +5071,6 @@
 "snippet": "Από τον Ηρακλή στον Ολυμπιακό θα συνεχίσει την καριέρα του ο Ελληνοκαναδός Κόουλ Σίλας. The post Ολυμπιακός: Παίρνει Σίλας από Ηρακλή! appeared first on…",
 "also": [],
 "id": "db2a6c3b3531"
-},
-{
-"title": "Ολυμπιακός: Ο Ιμανόλ Αλγουαθίλ ξεπέρασε στα ρεπό και τον Μεντιλίμπαρ!",
-"url": "https://sportime.gr/podosfairo/olimpiakos-o-imanol-algouathil-xeperase-sta-repo-ke-ton-mentilimpar?utm_source=rss&utm_medium=feed&utm_campaign=feed_all",
-"source": "sportime",
-"source_name": "Sportime",
-"official": false,
-"published": "2026-12-15T17:33+00:00",
-"sport": "football",
-"snippet": "Ο Ιμανόλ Αλγουαθίλ σκοπεύει να δώσει εννέα ημέρες άδεια στους παίκτες του Ολυμπιακού για τις γιορτές, ξεπερνώντας ακόμα και τον Μεντιλίμπαρ.",
-"also": [],
-"id": "171040bc1cbf"
-},
-{
-"title": "Ολυμπιακός: Η δωδεκάδα για την αναμέτρηση με την Παρί – Οριστικά εκτός ο Βεζένκοφ",
-"url": "https://www.novasports.gr/sport/mpasket/event/euroleague/article/15290932/olympiakos-i-dodekada-gia-tin-anametrisi-me-tin-pari-oristika-ektos-o-vezenkof/",
-"source": "novasports",
-"source_name": "Novasports",
-"official": false,
-"published": "2026-12-15T17:30+00:00",
-"sport": "basket",
-"snippet": "Με στόχο την επιστροφή στα θετικά αποτελέσματα, έπειτα από την ήττα στο ντέρμπι από τον Παναθηναϊκό, ο Ολυμπιακός αντιμετωπίζει απόψε (15/12, 21:45) την Παρί…",
-"also": [],
-"id": "56fdbe576241"
 }
 ]
 }
