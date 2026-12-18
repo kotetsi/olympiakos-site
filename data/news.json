@@ -1,7 +1,19 @@
 {
-"generated_at": "2026-12-18T05:54:06+00:00",
+"generated_at": "2026-12-18T06:09:15+00:00",
 "count": 400,
 "items": [
+{
+"title": "Ολυμπιακός-Παρτίζαν: Απαιτητικό τεστ κορυφής για τους «ερυθρόλευκους»",
+"url": "http://www.sport-fm.gr/article/5168297",
+"source": "sport-fm",
+"source_name": "Sport FM",
+"official": false,
+"published": "2026-12-18T06:00+00:00",
+"sport": "basket",
+"snippet": "Ο Ολυμπιακός υποδέχεται στη Sunel Arena την Παρτίζαν, για τη 18η αγωνιστική της Ευρωλίγκας και ψάχνοντας τη νίκη που θα τον διατηρήσει μόνο στην κορυφή της…",
+"also": [],
+"id": "0d74c386e42f"
+},
 {
 "title": "Οι αθλητικές μεταδόσεις της ημέρας (18/12): Πού θα δούμε το Ολυμπιακός-Παρτιζάν και το Μπάγερν-Παναθηναϊκός",
 "url": "https://www.sdna.gr/monimes-stiles/metadoseis-tv/1497889_oi-athlitikes-metadoseis-tis-imeras-18/12-poy-tha-doyme",
@@ -11,7 +23,15 @@
 "published": "2026-12-18T05:14+00:00",
 "sport": "general",
 "snippet": "Δείτε αναλυτικά το σημερινό πρόγραμμα των αθλητικών μεταδόσεων.",
-"also": [],
+"also": [
+{
+"source": "sportday",
+"source_name": "Sportday",
+"url": "https://sportday.gr/epikairotita/368932_athlitikes-metadoseis-pou-tha-deite-to-olympiakos-partizan-kai-to-mpagern-panathinaikos-aktor.html",
+"title": "Αθλητικές μεταδόσεις: Που θα δείτε το Ολυμπιακός-Παρτιζάν και το Μπάγερν-Παναθηναϊκός AKTOR",
+"published": "2026-12-18T06:00+00:00"
+}
+],
 "id": "dfc521a5b2b8"
 },
 {
@@ -5027,18 +5047,6 @@
 "snippet": "Ολυμπιακός, ΠΑΟΚ και Παναθηναϊκός παρακολουθούν τον Ρόντι Τζούνιορ Εφαγκέ, τον 22χρονο επιθετικό του Άρη Λεμεσού με 13 γκολ σε 14 αγώνες πρωταθλήματος.",
 "also": [],
 "id": "e41b040b18f7"
-},
-{
-"title": "Ολυμπιακός: Στα… χνάρια Μεντιλίμπαρ και ο Ιμανόλ Αλγουαθίλ",
-"url": "https://sportime.gr/podosfairo/olimpiakos-sta-chnaria-mentilimpar-ke-o-imanol-algouathil?utm_source=rss&utm_medium=feed&utm_campaign=feed_all",
-"source": "sportime",
-"source_name": "Sportime",
-"official": false,
-"published": "2026-12-14T20:59+00:00",
-"sport": "football",
-"snippet": "Ο Ιμανόλ Αλγουαθίλ ακολουθεί την τακτική του Χοσέ Λουίς Μεντιλίμπαρ με τα ρεπό στον Ολυμπιακό, δίνοντας δύο ημέρες ξεκούρασης μετά τον Ατρόμητο ξανά.",
-"also": [],
-"id": "cc2eda9b0010"
 }
 ]
 }
