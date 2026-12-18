@@ -1,7 +1,31 @@
 {
-"generated_at": "2026-12-18T10:13:22+00:00",
+"generated_at": "2026-12-18T10:28:37+00:00",
 "count": 400,
 "items": [
+{
+"title": "Ολυμπιακός: Έχει σκεφτεί γιατί η καμπύλη του είναι κάπως έτσι;",
+"url": "https://www.gazzetta.gr/football/superleague/2596186/olympiakos-ehei-skeftei-giati-i-kampyli-toy-einai-kapos-etsi",
+"source": "gazzetta",
+"source_name": "Gazzetta",
+"official": false,
+"published": "2026-12-18T10:15+00:00",
+"sport": "football",
+"snippet": "Ο Κώστας Νικολακόπουλος γράφει στο blog του στο gazzetta για να έναν άσο του Ολυμπιακού που ποτέ δεν είναι αργά για να βγάλει αυτό που κρύβει μέσα του…",
+"also": [],
+"id": "e8a05757b62b"
+},
+{
+"title": "«Ο Ολυμπιακός είχε αποφασίσει να “σηκώσει” το θέμα της διαιτησίας» (audio)",
+"url": "https://www.ertsports.gr/omades/olympiakos/o-olympiakos-eixe-apofasisei-na-sikosei-to-thema-tis-diaitisias-audio/",
+"source": "ertsports",
+"source_name": "ERT Sports",
+"official": false,
+"published": "2026-12-18T10:14+00:00",
+"sport": "football",
+"snippet": "Ο Μπάμπης Παπάζογλου αναφέρθηκε στην καταγγελία του Ολυμπιακού στην UEFA βάζοντας στο στόχαστρο τον πρόεδρο της ΕΠΟ, Μάκη Γκαγκάτση, και τον επικεφαλής της…",
+"also": [],
+"id": "6259c8cf59d8"
+},
 {
 "title": "Εξάντληση θέσεων ΑμεΑ για τον αγώνα Ολυμπιακός – Παναιτωλικός",
 "url": "https://www.olympiacos.org/2026/12/18/eksantlisi-theseon-amea-gia-ton-agona-olympiakos-panaitolikos-3/",
@@ -5016,30 +5040,6 @@
 "snippet": "Ο Κώστας Νικολακόπουλος σχολιάζει στο blog του στο Gazzetta τι έγινε στα τελευταία παιχνίδια του Ολυμπιακού από πλευράς Ιμανόλ.",
 "also": [],
 "id": "7dd5fd2ce5a6"
-},
-{
-"title": "Κλειδωσε ο νέος χαφ, το σερί της Παρί & ο ΜακΚίσικ | Ολυμπιακός Q&A by Interwetten",
-"url": "https://www.gazzetta.gr/football/euroleague/2595338/kleidose-o-neos-haf-seri-tis-pari-o-makkisik-olympiakos-qa-interwetten",
-"source": "gazzetta",
-"source_name": "Gazzetta",
-"official": false,
-"published": "2026-12-15T08:55+00:00",
-"sport": "basket",
-"snippet": "Συντονιστείτε στις 15:45 στο Qna του Ολυμπιακού, με τον Αλέξη Βιρβίλη και τον Παναγιώτη Ραμαντάνη να απαντούν σε όλες τις ερωτήσεις των φιλάθλων των…",
-"also": [],
-"id": "567f70dfc82e"
-},
-{
-"title": "Ολυμπιακός: «Μετά το ντέρμπι με την ΑΕΚ θα ασχοληθεί με τις μεταγραφές, όλα καλά με τον Κάρμο» (audio)",
-"url": "https://www.ertsports.gr/era-spor/olympiakos-meta-to-ntermpi-me-tin-aek-tha-asxolithei-me-tis-metagrafes-ola-kala-me-ton-karmo-audio/",
-"source": "ertsports",
-"source_name": "ERT Sports",
-"official": false,
-"published": "2026-12-15T08:36+00:00",
-"sport": "football",
-"snippet": "Οι \"ερυθρόλευκοι\" είναι ξεκάθαρο πως επιθυμούν να παραμείνουν ανταγωνιστικοί σε όλες τις διοργανώσεις και για αυτό θα γίνουν κινήσεις στη χειμερινή μεταγραφική…",
-"also": [],
-"id": "4981ecefcf03"
 }
 ]
 }
