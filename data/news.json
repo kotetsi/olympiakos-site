@@ -1,7 +1,19 @@
 {
-"generated_at": "2026-12-18T06:39:34+00:00",
+"generated_at": "2026-12-18T06:54:41+00:00",
 "count": 400,
 "items": [
+{
+"title": "Ολυμπιακός – Ποιος κλείνει τον δρόμο στον Σκελότο",
+"url": "https://sportime.gr/olimpiakos/olimpiakos-pios-klini-ton-dromo-ston-skeloto?utm_source=rss&utm_medium=feed&utm_campaign=feed_all",
+"source": "sportime",
+"source_name": "Sportime",
+"official": false,
+"published": "2026-12-18T06:40+00:00",
+"sport": "general",
+"snippet": "Ο προπονητής της Χιμνάσια εξήγησε γιατί ο Σκελότο διεκδικεί τη θέση του Μιραμόν. Η πρόταση στη Λιλ και η κίνηση του Ματίας Αλμέιδα στο Μεξικό.",
+"also": [],
+"id": "c54098989618"
+},
 {
 "title": "Ολυμπιακός: Ετοιμάζει Μπέιλι για Παναιτωλικό ο Αλγκουαθίλ",
 "url": "https://www.sdna.gr/podosfairo/1497899_olympiakos-etoimazei-mpeili-gia-panaitoliko-o-algkoyathil",
@@ -13,6 +25,18 @@
 "snippet": "Ο Λίον Μπέιλι συγκεντρώνει αρκετές πιθανότητες να επιστρέψει στο βασικό σχήμα του Ολυμπιακού στην κυριακάτικη αναμέτρηση με τον Παναιτωλικό (17:00)...",
 "also": [],
 "id": "293eec8fc933"
+},
+{
+"title": "Παναθηναϊκός κατά Ολυμπιακού: «96 οι καταγγελίες-Μόνο τα 7, 41 και 22 μετρούν»",
+"url": "https://www.metrosport.gr/panathinaikos-kata-olympiakoy-96-oi-kataggelies-mono-ta-7-41-kai-22-metroyn-1337431",
+"source": "metrosport",
+"source_name": "Metrosport",
+"official": false,
+"published": "2026-12-18T06:35+00:00",
+"sport": "general",
+"snippet": "Η ΚΑΕ Παναθηναϊκός απάντησε στις αιτιάσεις του Ολυμπιακού, αποκαλύπτοντας πως έχει δεχθεί συνολικά 96 καταγγελίες από την «ερυθρόλευκη» πλευρά, με ...",
+"also": [],
+"id": "4292e68285e4"
 },
 {
 "title": "Euroleague: Θέλει να χτίσει σερί ο Ολυμπιακός - Ψάχνει την επιστροφή στις νίκες ο Παναθηναϊκός",
@@ -5023,30 +5047,6 @@
 "snippet": "Ο Γκερσόν Γιαμπουσέλε ήταν καλεσμένος στην \"Magenta TV\", όπου μίλησε μεταξύ άλλων και για την αντιπαλότητα του Παναθηναϊκού με τον Ολυμπιακό. The post…",
 "also": [],
 "id": "5419c7b12e64"
-},
-{
-"title": "Ολυμπιακός: «Ξανά για Μέλε!»",
-"url": "https://www.novasports.gr/sport/podosfairo/event/2-bundesliga/article/15289948/olympiakos-ksana-gia-mele/",
-"source": "novasports",
-"source_name": "Novasports",
-"official": false,
-"published": "2026-12-14T21:28+00:00",
-"sport": "football",
-"snippet": "Ο Γιόακιμ Μέλε φέρεται να απασχολεί εκ νέου τον Ολυμπιακό, καθώς πλησιάζει η μεταγραφική περίοδος του Ιανουαρίου. Όπως αναφέρει το Transferfeed, ο Δανός…",
-"also": [],
-"id": "da08498cd698"
-},
-{
-"title": "ΑΕΚ – Ολυμπιακός 28-23: Τα highlights",
-"url": "https://sportday.gr/video/368591_aek-olympiakos-28-23-ta-highlights.html",
-"source": "sportday",
-"source_name": "Sportday",
-"official": false,
-"published": "2026-12-14T21:28+00:00",
-"sport": "handball",
-"snippet": "",
-"also": [],
-"id": "612101659b9e"
 }
 ]
 }

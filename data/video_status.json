@@ -1,5 +1,5 @@
 {
- "checked_at": "2026-12-18T06:39:37+00:00",
+ "checked_at": "2026-12-18T06:54:43+00:00",
  "channels": {
   "olympiacos-fc": {
    "name": "Olympiacos FC",
@@ -37,9 +37,9 @@
   "novasports": {
    "name": "Novasports",
    "channel_id": "UCFuua6kISqtOetefT0fkqzA",
-   "ok": true,
+   "ok": false,
    "items": 0,
-   "error": ""
+   "error": "HTTP Error 503: Service Unavailable"
   }
  }
 }
