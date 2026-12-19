@@ -1,7 +1,19 @@
 {
-"generated_at": "2026-12-19T08:48:25+00:00",
+"generated_at": "2026-12-19T09:03:36+00:00",
 "count": 400,
 "items": [
+{
+"title": "Ντόρσεϊ: Το ξέσπασμά του, η στάση του Ολυμπιακού και οι πρόσφατες εξελίξεις",
+"url": "https://www.gazzetta.gr/basketball/euroleague/2596487/ntorsei-xespasma-toy-i-stasi-toy-olympiakoy-kai-oi-prosfates",
+"source": "gazzetta",
+"source_name": "Gazzetta",
+"official": false,
+"published": "2026-12-19T09:00+00:00",
+"sport": "basket",
+"snippet": "Όλα όσα έχουν γίνει με τον Τάιλερ Ντόρσεϊ και πως φτάσαμε στο σημείο να μείνει εκτός Ολυμπιακού επ' αόριστον.",
+"also": [],
+"id": "69384466fb9a"
+},
 {
 "title": "Ολυμπιακός: Προχωρούν οι επαφές στα μεταγραφικά",
 "url": "https://www.novasports.gr/sport/podosfairo/event/super-league-1/article/15297937/olympiakos-proxoroun-oi-epafes-sta-metagrafika/",
@@ -13,6 +25,18 @@
 "snippet": "Οι Πειραιώτες έχουν στρέψει την προσοχή του στην απόκτηση ενός παίκτη για τον άξονα της μεσαία γραμμής, καθώς εκεί θεωρεί πως χρειάζεται ενίσχυση η ομάδα του ο…",
 "also": [],
 "id": "1caf473f2d30"
+},
+{
+"title": "Πότε συμφέρει τον Παναθηναϊκό να νικήσει ο Ολυμπιακός την ΑΕΚ",
+"url": "https://sportime.gr/super-league/pote-simferi-ton-panathinaiko-na-nikisi-o-olimpiakos-tin-aek?utm_source=rss&utm_medium=feed&utm_campaign=feed_all",
+"source": "sportime",
+"source_name": "Sportime",
+"official": false,
+"published": "2026-12-19T08:45+00:00",
+"sport": "football",
+"snippet": "",
+"also": [],
+"id": "1aea17f9c2c0"
 },
 {
 "title": "Ο σίγουρος «φευγάτος» του Ολυμπιακού τον Ιανουάριο",
@@ -5078,30 +5102,6 @@
 "snippet": "Ακούστε όλα όσα ειπώθηκαν από τους παραγωγούς του bwinΣΠΟΡ FM 94,6 για τη νίκη του Ολυμπιακού επί της Παρί στη 17η αγωνιστική της Euroleague.",
 "also": [],
 "id": "4d2f42eb0269"
-},
-{
-"title": "Μιλουτίνοφ για Ολυμπιακό: “Ωραίο να είμαστε πρωταθλητές Ευρώπης, να το επαναλάβουμε”",
-"url": "https://www.eurohoops.net/el/euroleague-el-2/2050571/miloutinof-gia-olimpiako-oreo-na-imaste-protathlites-evropis-na-epanalavoume-tin-persini-epitichia/",
-"source": "eurohoops",
-"source_name": "Eurohoops",
-"official": false,
-"published": "2026-12-15T22:44+00:00",
-"sport": "basket",
-"snippet": "Ο Νίκολα Μιλουτίνοφ μίλησε για την κατάκτηση του τροπαίου της Ευρωλίγκας την περσινή σεζόν και την πιθανή επανάληψή της, φέτος, μετά από τη νίκη του Ολυμπιακού…",
-"also": [],
-"id": "1597780e7d83"
-},
-{
-"title": "Πρωτοσέλιδο Sportime (16/12): Ο Μπαρτζώκας ζωγράφισε και ο Μιλουτίνοφ μεταμόρφωσε τον Ολυμπιακό",
-"url": "https://sportime.gr/protoselido-sportime/protoselido-sportime-1612-o-bartzokas-zografise-ke-o-miloutinof-metamorfose-ton-olimpiako?utm_source=rss&utm_medium=feed&utm_campaign=feed_all",
-"source": "sportime",
-"source_name": "Sportime",
-"official": false,
-"published": "2026-12-15T22:41+00:00",
-"sport": "general",
-"snippet": "Ο Γιώργος Μπαρτζώκας παρέδωσε μαθήματα τακτικής στο Παρίσι και ο Νίκολα Μιλουτίνοφ μεταμόρφωσε τον Ολυμπιακό στη μεγάλη εκτός έδρας νίκη του επί της Παρί.",
-"also": [],
-"id": "9e5d9659eb3a"
 }
 ]
 }
