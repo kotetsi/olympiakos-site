@@ -1,7 +1,19 @@
 {
-"generated_at": "2026-12-19T16:40:00+00:00",
+"generated_at": "2026-12-19T16:55:12+00:00",
 "count": 400,
 "items": [
+{
+"title": "Άνετα το Μαρκόπουλο ο Ολυμπιακός",
+"url": "https://www.ertsports.gr/bolei/volley-league-gynaikon/aneta-to-markopoulo-o-olympiakos/",
+"source": "ertsports",
+"source_name": "ERT Sports",
+"official": false,
+"published": "2026-12-19T16:52+00:00",
+"sport": "volley",
+"snippet": "Με νίκη ολοκλήρωσε τον πρώτο γύρο της Volley League γυναικών ο Ολυμπιακός, ο οποίος επιβλήθηκε του Μαρκοπούλου Revoil στο κλειστό του Ρέντη με 3-0 σετ. The…",
+"also": [],
+"id": "c540f301518f"
+},
 {
 "title": "Ολυμπιακός: Πώς ο Γιώργος Μπαρτζώκας άλλαξε την ομάδα του",
 "url": "https://sportime.gr/basket/olimpiakos-pos-o-giorgos-bartzokas-allaxe-tin-omada-tou?utm_source=rss&utm_medium=feed&utm_campaign=feed_all",
@@ -5083,26 +5095,6 @@
 "snippet": "Η ΚΑΕ Ολυμπιακός εξέδωσε ανακοίνωση, σχετικά με δύο νέες καταγγελίες που έκανε ο Παναθηναϊκός.",
 "also": [],
 "id": "3b9da51d64f1"
-},
-{
-"title": "Ολυμπιακός: «Δυο ακόμα καταγγελίες της ΚΑΕ Παναθηναϊκός - Τα λόγια έχουν στερέψει»»",
-"url": "https://www.sdna.gr/mpasket/1497332_olympiakos-dyo-akoma-kataggelies-tis-kae-panathinaikos-ta-logia-ehoyn-sterepsei",
-"source": "sdna",
-"source_name": "SDNA",
-"official": false,
-"published": "2026-12-16T14:39+00:00",
-"sport": "basket",
-"snippet": "Η ΚΑΕ Ολυμπιακός με ανακοίνωση της γνωστοποίησε πως η ΚΑΕ Παναθηναϊκός προχώρησε σε δυο νέες καταγγελίες εις βάρος του Γιώργου Μπαρτζώκα και των...",
-"also": [
-{
-"source": "sport-fm",
-"source_name": "Sport FM",
-"url": "http://www.sport-fm.gr/article/5168016",
-"title": "ΚΑΕ Ολυμπιακός: «Δύο ακόμα καταγγελίες του Παναθηναϊκού κατά του Μπαρτζώκα και της ομάδας μας - Τα λόγια έχουν στερέψει»",
-"published": "2026-12-16T14:48+00:00"
-}
-],
-"id": "538fdc52c759"
 }
 ]
 }
