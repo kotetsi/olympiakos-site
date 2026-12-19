@@ -1,7 +1,19 @@
 {
-"generated_at": "2026-12-19T16:55:12+00:00",
+"generated_at": "2026-12-19T17:10:24+00:00",
 "count": 400,
 "items": [
+{
+"title": "Έκλεισαν νικηφόρα τον πρώτο γύρο Ολυμπιακός και Βουλιαγμένη",
+"url": "https://www.ertsports.gr/alla-spor/polo/water-polo-league/ekleisan-nikifora-ton-proto-gyro-olympiakos-kai-vouliagmeni/",
+"source": "ertsports",
+"source_name": "ERT Sports",
+"official": false,
+"published": "2026-12-19T17:02+00:00",
+"sport": "polo",
+"snippet": "Ο Ολυμπιακός ολοκλήρωσε αήττητος των πρώτο γύρο της Waterpolo League μετά το 24-9 επί των Χανίων, ενώ η Βουλιαγμένη επιβλήθηκε εξίσου άνετα του Παλαιού Φαλήρου…",
+"also": [],
+"id": "f739e9ae92d3"
+},
 {
 "title": "Άνετα το Μαρκόπουλο ο Ολυμπιακός",
 "url": "https://www.ertsports.gr/bolei/volley-league-gynaikon/aneta-to-markopoulo-o-olympiakos/",
@@ -5083,18 +5095,6 @@
 }
 ],
 "id": "02b6f389e361"
-},
-{
-"title": "ΚΑΕ Ολυμπιακός: «Δύο ακόμα καταγγελίες του Παναθηναϊκού κατά του Μπαρτζώκα και της ομάδας μας - Τα λόγια πλέον έχουν στερέψει»",
-"url": "https://www.gazzetta.gr/basketball/basket-league/2595715/kae-olympiakos-dyo-akoma-kataggelies-toy-panathinaikoy-kata-toy",
-"source": "gazzetta",
-"source_name": "Gazzetta",
-"official": false,
-"published": "2026-12-16T14:41+00:00",
-"sport": "basket",
-"snippet": "Η ΚΑΕ Ολυμπιακός εξέδωσε ανακοίνωση, σχετικά με δύο νέες καταγγελίες που έκανε ο Παναθηναϊκός.",
-"also": [],
-"id": "3b9da51d64f1"
 }
 ]
 }
