@@ -1,7 +1,31 @@
 {
-"generated_at": "2026-12-19T17:10:24+00:00",
+"generated_at": "2026-12-19T17:25:38+00:00",
 "count": 400,
 "items": [
+{
+"title": "Ολυμπιακός - Μαρκόπουλο 3-0: Άνετη νίκη οι «ερυθρόλευκες»",
+"url": "https://www.gazzetta.gr/volleyball/volley-league-gynaikon/2596621/olympiakos-markopoylo-3-0-aneti-niki-oi-erythroleykes",
+"source": "gazzetta",
+"source_name": "Gazzetta",
+"official": false,
+"published": "2026-12-19T17:23+00:00",
+"sport": "volley",
+"snippet": "Με τον Μπράνκο Κοβάτσεβιτς να ξεκουράζει την Μπάνιστερ και η Ανδρικοπούλου να είναι πρώτη σκόρερ, ο Ολυμπιακός δεν είχε πρόβλημα να επικρατήσει με 3-0 του…",
+"also": [],
+"id": "ad9bc600b8e6"
+},
+{
+"title": "Live Streaming: Ολυμπιακός – Κηφισιά",
+"url": "https://www.ertsports.gr/bolei/volley-league/live-streaming-olympiakos-kifisia-2/",
+"source": "ertsports",
+"source_name": "ERT Sports",
+"official": false,
+"published": "2026-12-19T17:15+00:00",
+"sport": "volley",
+"snippet": "Στο κλειστό του Ρέντη ο Ολυμπιακός θα υποδεχθεί την Κηφισιά για την 9η αγωνιστική της Volley League Ανδρών και θέλει τη νίκη, για να μείνει κοντά στην κορυφή…",
+"also": [],
+"id": "1c8bdb3cd20e"
+},
 {
 "title": "Έκλεισαν νικηφόρα τον πρώτο γύρο Ολυμπιακός και Βουλιαγμένη",
 "url": "https://www.ertsports.gr/alla-spor/polo/water-polo-league/ekleisan-nikifora-ton-proto-gyro-olympiakos-kai-vouliagmeni/",
@@ -5055,46 +5079,6 @@
 "snippet": "Η ισπανική ομάδα μπαίνει δυναμικά στη διεκδίκηση του 20χρονου χαφ της Κορίνθιανς, την ώρα που η Νάπολι εντείνει τις προσπάθειες για την απόκτησή του....",
 "also": [],
 "id": "108af486560e"
-},
-{
-"title": "ΚΑΕ Ολυμπιακός: «Η ΚΑΕ Παναθηναϊκός έχει κάνει δύο ακόμα καταγγελίες εναντίον του Γιώργου Μπαρτζώκα»",
-"url": "https://www.ertsports.gr/mpasket/gbl/kae-olympiakos-i-kae-panathinaikos-exei-kanei-dyo-akoma-kataggelies-enantion-tou-giorgou-mpartzoka/",
-"source": "ertsports",
-"source_name": "ERT Sports",
-"official": false,
-"published": "2026-12-16T14:45+00:00",
-"sport": "basket",
-"snippet": "Η ΚΑΕ Ολυμπιακός εξέδωσε ανακοίνωση, την οποία ονόμασε \"δικαστικό ανακοινωθέν\", ενημερώνοντας πως η ΚΑΕ Παναθηναϊκός προέβη σε δύο ακόμη καταγγελίες εναντίον…",
-"also": [
-{
-"source": "sportday",
-"source_name": "Sportday",
-"url": "https://sportday.gr/basket/368773_to-dikastiko-anakoinothen-tou-olympiakou-i-kae-panathinaikos-echei-kanei-dyo-akoma-katangelies-enantion-tou-giorgou-mpartzoka.html",
-"title": "Το… δικαστικό ανακοινωθέν του Ολυμπιακού: «Η ΚΑΕ Παναθηναϊκός έχει κάνει δύο ακόμα καταγγελίες εναντίον του Γιώργου Μπαρτζώκα»",
-"published": "2026-12-16T14:54+00:00"
-}
-],
-"id": "ea942332b8bd"
-},
-{
-"title": "Ολυμπιακός: Δύο νέες καταγγελίες του Παναθηναϊκού για τον Μπαρτζώκα",
-"url": "https://www.eurohoops.net/el/heba-el/2050809/olimpiakos-dio-nees-katangelies-tou-panathinaikou-gia-ton-bartzoka/",
-"source": "eurohoops",
-"source_name": "Eurohoops",
-"official": false,
-"published": "2026-12-16T14:42+00:00",
-"sport": "basket",
-"snippet": "Νέες καταγγελίες της ΚΑΕ Παναθηναϊκός εις βάρος του Γιώργου Μπαρτζώκα. The post Ολυμπιακός: Δύο νέες καταγγελίες του Παναθηναϊκού για τον Μπαρτζώκα appeared…",
-"also": [
-{
-"source": "novasports",
-"source_name": "Novasports",
-"url": "https://www.novasports.gr/sport/mpasket/event/euroleague/article/15292665/olympiakos-dyo-nees-kataggelies-tou-panathinaikou-ston-mpartzoka/",
-"title": "Ολυμπιακός: «Δύο νέες καταγγελίες του Παναθηναϊκού στον Μπαρτζώκα»",
-"published": "2026-12-16T14:58+00:00"
-}
-],
-"id": "02b6f389e361"
 }
 ]
 }
