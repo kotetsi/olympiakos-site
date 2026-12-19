@@ -1,7 +1,19 @@
 {
-"generated_at": "2026-12-19T11:05:13+00:00",
+"generated_at": "2026-12-19T11:20:26+00:00",
 "count": 400,
 "items": [
+{
+"title": "Σταθερά στο πλευρό της Ιεράς Μητρόπολης Πειραιώς ο Βαγγέλης Μαρινάκης και ο Ολυμπιακός",
+"url": "https://www.olympiacos.org/2026/12/19/stathera-sto-pleyro-tis-ieras-mitropolis-peiraios-o-vaggelis-marinakis-kai-o-olympiakos/",
+"source": "olympiacos-org",
+"source_name": "Olympiacos.org",
+"official": true,
+"published": "2026-12-19T11:08+00:00",
+"sport": "general",
+"snippet": "Η ΠΑΕ Ολυμπιακός και ο Πρόεδρός της, Βαγγέλης Μαρινάκης, βρίσκονται πάντοτε στο πλευρό της Ιεράς Μητρόπολης Πειραιώς και στηρίζουν έμπρακτα το κοινωνικό της…",
+"also": [],
+"id": "d04b5fbd5c2b"
+},
 {
 "title": "Ολυμπιακός: Κανονικά ο Γιάρεμτσουκ κόντρα στον Παναιτωλικό",
 "url": "https://www.sdna.gr/podosfairo/1498299_olympiakos-kanonika-o-giaremtsoyk-kontra-ston-panaitoliko",
@@ -27,18 +39,6 @@
 "id": "5d8fb0fab697"
 },
 {
-"title": "Ολυμπιακός: Με Μπέιλι και Έσε η αποστολή για Παναιτωλικό",
-"url": "http://www.sport-fm.gr/article/5168689",
-"source": "sport-fm",
-"source_name": "Sport FM",
-"official": false,
-"published": "2026-12-19T10:50+00:00",
-"sport": "football",
-"snippet": "Με τους Λίον Μπέιλι και Σαντιάγκο Έσε στην αποστολή, ο Ολυμπιακός υποδέχεται τον Παναιτωλικό στο Καραϊσκάκη.",
-"also": [],
-"id": "bc5bbf3feee8"
-},
-{
 "title": "Ολυμπιακός: Με Γιάρεμτσουκ η αποστολή για τον Παναιτωλικό",
 "url": "https://sportday.gr/podosfairo/369068_olympiakos-me-giaremtsouk-i-apostoli-gia-ton-panaitoliko.html",
 "source": "sportday",
@@ -47,7 +47,15 @@
 "published": "2026-12-19T10:46+00:00",
 "sport": "football",
 "snippet": "Ο Ιμανόλ Αλγουαθίλ ανακοίνωσε την αποστολή του Ολυμπιακού για την αναμέτρηση με τον Παναιτωλικό. Στους 23 εκλεκτούς ο Ρόμαν Γιάρεμτσουκ.",
-"also": [],
+"also": [
+{
+"source": "sport-fm",
+"source_name": "Sport FM",
+"url": "http://www.sport-fm.gr/article/5168689",
+"title": "Ολυμπιακός: Με Γιάρεμτσουκ και Μπέιλι η αποστολή για Παναιτωλικό",
+"published": "2026-12-19T10:50+00:00"
+}
+],
 "id": "ae2b81ea3bb3"
 },
 {
