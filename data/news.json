@@ -1,7 +1,31 @@
 {
-"generated_at": "2026-12-19T11:50:49+00:00",
+"generated_at": "2026-12-19T12:06:02+00:00",
 "count": 400,
 "items": [
+{
+"title": "O Ολυμπιακός χρειάζεται έναν δυνατό εξτρέμ και ήδη κοιτάζει την αγορά",
+"url": "https://www.gazzetta.gr/football/superleague/2596375/o-olympiakos-hreiazetai-enan-dynato-extrem-kai-idi-koitazei-tin-agora",
+"source": "gazzetta",
+"source_name": "Gazzetta",
+"official": false,
+"published": "2026-12-19T12:00+00:00",
+"sport": "football",
+"snippet": "Ο Αλέξης Βιρβίλης εξηγεί στο blog του στο Gazzetta για ποιο λόγο ο Ολυμπιακός εξετάζει την αγορά για έναν εξτρέμ που θα έχει την... ταμπέλα του «κάνω τη…",
+"also": [],
+"id": "7a23d0008263"
+},
+{
+"title": "Ολυμπιακός: Επίσημη καταγγελία της Παρτίζαν στη EuroLeague για τη διαιτησία",
+"url": "https://sportime.gr/basket/olimpiakos-episimi-katangelia-tis-partizan-sti-euroleague-gia-ti-dietisia?utm_source=rss&utm_medium=feed&utm_campaign=feed_all",
+"source": "sportime",
+"source_name": "Sportime",
+"official": false,
+"published": "2026-12-19T11:54+00:00",
+"sport": "basket",
+"snippet": "Η Παρτίζαν κατέθεσε καταγγελία στη EuroLeague για τη διαιτησία του αγώνα με τον Ολυμπιακό, με επίκεντρο την αποβολή του Χοάν Πεναρόγια.",
+"also": [],
+"id": "ad53126b2f50"
+},
 {
 "title": "Ολυμπιακός: Με 23 ποδοσφαιριστές η αποστολή για την αναμέτρηση με τον Παναιτωλικό",
 "url": "https://www.ertsports.gr/super-league/olympiakos-me-23-podosfairistes-i-apostoli-gia-tin-anametrisi-me-ton-panaitoliko/",
@@ -5079,45 +5103,6 @@
 "snippet": "Στην Αθήνα για λογαριασμό του Ολυμπιακού ο Σακίλ ΜακΚίσικ!",
 "also": [],
 "id": "4622587ca800"
-},
-{
-"title": "Ολυμπιακός: Ο Ντόντα Χολ κινδυνεύει να χάσει τον ρόλο του",
-"url": "https://sportime.gr/olimpiakos/olimpiakos-o-ntonta-chol-kindinevi-na-chasi-ton-rolo-tou?utm_source=rss&utm_medium=feed&utm_campaign=feed_all",
-"source": "sportime",
-"source_name": "Sportime",
-"official": false,
-"published": "2026-12-16T07:17+00:00",
-"sport": "basket",
-"snippet": "Ο περιορισμένος χρόνος του Ντόντα Χολ στο Παρίσι και η επιστροφή του Σάσα Βεζένκοφ δυσκολεύουν τη διεκδίκηση μεγαλύτερου ρόλου στη EuroLeague.",
-"also": [],
-"id": "d8d1c83ec618"
-},
-{
-"title": "Ολυμπιακός: Έφτασε Ελλάδα ο ΜακΚίσικ",
-"url": "https://www.gazzetta.gr/basketball/euroleague/2595609/olympiakos-eftase-ellada-o-makkisik",
-"source": "gazzetta",
-"source_name": "Gazzetta",
-"official": false,
-"published": "2026-12-16T07:00+00:00",
-"sport": "basket",
-"snippet": "Στην Ελλάδα βρίσκεται από το πρωί της Τετάρτης (16/12) ο Σακίλ ΜακΚίσικ, προκειμένου φορέσει εκ νέου τα «ερυθρόλευκα» για λογαριασμού του Ολυμπιακού.",
-"also": [
-{
-"source": "sdna",
-"source_name": "SDNA",
-"url": "https://www.sdna.gr/mpasket/1497195_stin-ellada-gia-ton-olympiako-o-makkisik",
-"title": "Στην Ελλάδα για τον Ολυμπιακό ο ΜακΚίσικ",
-"published": "2026-12-16T07:05+00:00"
-},
-{
-"source": "novasports",
-"source_name": "Novasports",
-"url": "https://www.novasports.gr/sport/mpasket/event/euroleague/article/15292033/olympiakos-eftase-ellada-o-makkisik/",
-"title": "Ολυμπιακός: Έφτασε Ελλάδα ο ΜακΚίσικ!",
-"published": "2026-12-16T07:12+00:00"
-}
-],
-"id": "3a8293931664"
 }
 ]
 }
