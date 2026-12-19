@@ -580,39 +580,86 @@
     {
      "name": "Τα Νέα",
      "url": "https://www.tanea.gr/2026/12/15/sports/vilpas-aek-70-79-perase-apo-ti-finlandia-kai-sfragise-tin-prokrisi-stous-16-tou-bcl/"
+    },
+    {
+     "name": "in.gr",
+     "url": "https://www.in.gr/2026/12/18/sports/o-olympiakos-thetei-ektos-omadas-o-ntorsei-klithike-ksana-se-apologia"
     }
    ],
-   "updated": "2026-12-17"
+   "updated": "2026-12-19",
+   "absences": [
+    "Ολυμπιακός: εκτός ομάδας επ' αόριστον ο Τάιλερ Ντόρσεϊ, με απόφαση του συλλόγου μετά το ματς με την Παρτίζαν (18/12)."
+   ]
   },
   "2026-12-20-olympiakos-panaitolikos": {
-   "stakes": "Ο Ολυμπιακός είναι 3ος στη Super League με 32 βαθμούς, ισόβαθμος με την ΑΕΚ και 7 πίσω από τον πρωτοπόρο Παναθηναϊκό, που έχει ένα ματς περισσότερο. Μετρά τρεις σερί νίκες στο πρωτάθλημα και θέλει άλλη μία πριν από το εξ αναβολής ντέρμπι με την ΑΕΚ στις 23/12. Ο Παναιτωλικός είναι 9ος με 15 βαθμούς, έρχεται από ήττα 2-1 από την Καλαμάτα και είχε χάσει 2-0 από τους Πειραιώτες στο Αγρίνιο τον Οκτώβριο.",
+   "stakes": "Ο Ολυμπιακός μοιράζεται τη 2η θέση της Super League με την ΑΕΚ (32 βαθμοί), 7 πίσω από τον Παναθηναϊκό, που έχει δώσει ένα παιχνίδι παραπάνω. Έρχεται από τρεις διαδοχικές νίκες στο πρωτάθλημα και θέλει να συνεχίσει έτσι πριν από το εξ αναβολής ντέρμπι με την ΑΕΚ στις 23/12. Ο Παναιτωλικός είναι 9ος με 15 βαθμούς, ηττήθηκε 2-1 στην Καλαμάτα και είχε χάσει 2-0 εντός έδρας από τους Πειραιώτες στον πρώτο γύρο.",
    "absences": [
-    "Ολυμπιακός: εκτός οι Ελ Κααμπί και Τσικίνιο. Ο Πουέρτα (γόνατο) έχει ελάχιστες πιθανότητες να προλάβει το ματς.",
+    "Ολυμπιακός: εκτός οι Ελ Κααμπί και Τσικίνιο, που βελτιώνονται αλλά δεν έχουν επιστρέψει ακόμη στις ομαδικές προπονήσεις· σε πρόγραμμα αποθεραπείας και ο Γιαζιτζί.",
+    "Ολυμπιακός: αμφίβολος ο Πουέρτα (γόνατο)· κατά τον Αλγκουασίλ είναι κοντά στην επιστροφή, χωρίς να είναι σίγουρο ότι προλαβαίνει.",
     "Ολυμπιακός: διαθέσιμοι αναμένονται ο Μπέιλι, που ξεπέρασε τον τραυματισμό του, και ο Κάρμο, που είχε ζαλάδες μετά το ματς με τον Ατρόμητο."
    ],
    "sources": [
     {
-     "name": "SDNA",
-     "url": "https://www.sdna.gr/podosfairo/1497384_bathmologia-stoiximan-super-league-i-aek-epiase-ton-olympiako-kai-meiose-sto-7"
+     "name": "Athletic.gr",
+     "url": "https://www.athletic.gr/superleague-1/1070356-super-league-me-tria-paichnidia-archizei-i-15i-agonistiki/"
+    },
+    {
+     "name": "Ο Φίλαθλος",
+     "url": "https://filathlos.gr/algouathil-o-pouerta-einai-konta-stin-epistrofi-tou/"
     },
     {
      "name": "SDNA",
      "url": "https://www.sdna.gr/podosfairo/1497330_olympiakos-oi-epistrofes-deipno-ton-arhigon-kai-enniaimero-repo"
     },
     {
-     "name": "Sport FM",
-     "url": "https://www.sport-fm.gr/article/5167709"
-    },
-    {
-     "name": "Δημοκρατία",
-     "url": "https://www.dimokratia.gr/athlitika/778164/o-olympiakos-thelei-na-apochairetisei-to-2026-me-dyo-nikes-sto-faliro/"
-    },
-    {
      "name": "Πατρίς",
      "url": "https://www.patrisnews.com/super-league-ta-apotelesmata-tis-14is-agonistikis-i-vathmologia-kai-to-programma-tis-epomenis/"
     }
    ],
-   "updated": "2026-12-17"
+   "updated": "2026-12-19"
+  },
+  "2026-12-22-mpagern-monachoy-olympiakos": {
+   "stakes": "Ο Ολυμπιακός είναι μόνος πρώτος στη EuroLeague με 14-4, μία νίκη μπροστά από Φενέρμπαχτσε και Παναθηναϊκό (13-5), και έρχεται από δύο σερί νίκες, επί της Παρί στο Παρίσι και της Παρτίζαν (80-71) στο ΣΕΦ. Η Μπάγερν είναι 18η με 5-13 και στην προηγούμενη αγωνιστική έχασε 85-70 στην έδρα της από τον Παναθηναϊκό. Μακριά από τον Πειραιά οι «ερυθρόλευκοι» έχουν φέτος 7-2.",
+   "absences": [
+    "Ολυμπιακός: εκτός ομάδας επ' αόριστον ο Τάιλερ Ντόρσεϊ, με απόφαση του συλλόγου μετά το ματς με την Παρτίζαν (18/12)· θα κληθεί σε απολογία.",
+    "Μπάγερν: ο Μάρτζον Μπόσαμπ χειρουργήθηκε στον αντίχειρα στις αρχές Δεκεμβρίου και, σύμφωνα με τον σύλλογο, είναι εκτός μέχρι νεωτέρας."
+   ],
+   "sources": [
+    {
+     "name": "Gazzetta",
+     "url": "https://www.gazzetta.gr/basketball/euroleague/2596407/euroleague-pos-diamorfothike-i-bathmologia-meta-ti-niki-toy"
+    },
+    {
+     "name": "in.gr",
+     "url": "https://www.in.gr/2026/12/18/sports/o-olympiakos-thetei-ektos-omadas-o-ntorsei-klithike-ksana-se-apologia"
+    },
+    {
+     "name": "FC Bayern Basketball",
+     "url": "https://fcbayern.com/basketball/en/news/2026-27/12/injury-marjon-beauchamp"
+    }
+   ],
+   "updated": "2026-12-19"
+  },
+  "2026-12-22-olympiakos-panathinaikos": {
+   "stakes": "Δεύτερος και τελευταίος τελικός του Novibet League Cup «Νίκος Σαμαράς» ανδρών, στο «Μελίνα Μερκούρη». Ο Παναθηναϊκός κέρδισε 3-1 τον πρώτο στο Μετς και του αρκεί μία νίκη για να πάρει τον τίτλο· ο Ολυμπιακός πρέπει να επικρατήσει με οποιοδήποτε σκορ για να στείλει την κούπα σε χρυσό σετ στους 15 πόντους.",
+   "absences": [
+    "Ολυμπιακός: αμφίβολος ο Μάρτιν Ατανάσοφ, που χτύπησε στο γόνατο στον πρώτο τελικό (16/12) και υποβλήθηκε σε εξετάσεις για να φανεί η έκταση του τραυματισμού."
+   ],
+   "sources": [
+    {
+     "name": "Sport24",
+     "url": "https://www.sport24.gr/volley/olimpiakos-panathinaikos-i-imera-kai-i-ora-tou-defterou-telikou-pou-tha-krinei-ton-titlo-tou-novibet-league-cup-nikos-samaras/"
+    },
+    {
+     "name": "Novasports",
+     "url": "https://www.novasports.gr/sport/bolei/event/greece-volei-league-cup/article/15292838/agonia-ston-olympiako-me-atanasof/"
+    },
+    {
+     "name": "Gazzetta",
+     "url": "https://www.gazzetta.gr/volleyball/league-cup/2595813/panathinaikos-olympiakos-tin-pempti-tha-kanei-magnitiki-o-atanasof"
+    }
+   ],
+   "updated": "2026-12-19"
   }
  }
 }
