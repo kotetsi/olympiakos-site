@@ -1,7 +1,67 @@
 {
-"generated_at": "2026-12-19T14:38:13+00:00",
+"generated_at": "2026-12-19T14:53:26+00:00",
 "count": 400,
 "items": [
+{
+"title": "Μεγάλο διπλό της Κ19 του ΠΑΟΚ στου Ρέντη",
+"url": "https://www.metrosport.gr/megalo-diplo-tis-k19-toy-paok-stoy-renti-1337599",
+"source": "metrosport",
+"source_name": "Metrosport",
+"official": false,
+"published": "2026-12-19T14:51+00:00",
+"sport": "football",
+"snippet": "Σπουδαία εκτός έδρας νίκη πανηγύρισε η Κ19 του ΠΑΟΚ, η οποία επικράτησε με 2-1 του Ολυμπιακού στου Ρέντη. Η αναμέτρηση ξεκίνησε με εντυπωσιακό ρυθμό, ...",
+"also": [],
+"id": "1564a05f4cb0"
+},
+{
+"title": "Ολυμπιακός Β' - ΠΑΟΚ Β' 1-0: Νίκη παραμονής με Ζουγλή",
+"url": "https://www.gazzetta.gr/football/superleague-2/2596572/olympiakos-b-paok-b-1-0-niki-paramonis-me-zoygli",
+"source": "gazzetta",
+"source_name": "Gazzetta",
+"official": false,
+"published": "2026-12-19T14:43+00:00",
+"sport": "football",
+"snippet": "Ο Ολυμπιακός Β' πήρε με 1-0 το ντέρμπι με τον ΠΑΟΚ Β'.",
+"also": [],
+"id": "ad888747da34"
+},
+{
+"title": "Έκλεισε τον πρώτο γύρο με νίκη ο Ολυμπιακός, άνετο 3-0 επί του Μαρκοπούλου",
+"url": "https://www.sdna.gr/bolei/1498359_ekleise-ton-proto-gyro-me-niki-o-olympiakos-aneto-3-0-epi-toy-markopoyloy",
+"source": "sdna",
+"source_name": "SDNA",
+"official": false,
+"published": "2026-12-19T14:40+00:00",
+"sport": "general",
+"snippet": "Το σύνολο του Κοβάτσεβιτς με σβηστές τις μηχανές επικράτησε της ομάδας των Μεσογείων",
+"also": [],
+"id": "e4d339602108"
+},
+{
+"title": "«Χτύπησε» με Ζουγλή και πήρε το εξάποντο ο Ολυμπιακός Β απέναντι στον ΠΑΟΚ Β",
+"url": "http://www.sport-fm.gr/article/5168713",
+"source": "sport-fm",
+"source_name": "Sport FM",
+"official": false,
+"published": "2026-12-19T14:39+00:00",
+"sport": "football",
+"snippet": "Ο Νίκος Ζουγλής πέτυχε το μοναδικό γκολ στο Μαρκόπουλο, με τον Ολυμπιακό Β να πανηγυρίζει τρίτη διαδοχική νίκη και να παίρνει σημαντική βαθμολογική ανάσα…",
+"also": [],
+"id": "60a282689b90"
+},
+{
+"title": "Ολυμπιακός Β’ - ΠΑΟΚ Β’ 1-0: Το γκολ της νίκης ο Νίκος Ζουγλής - Υπάρχει... παλμός στον Ολυμπιακό",
+"url": "https://sportime.gr/podosfairo/olimpiakos-v-paok-v-1-0-to-gkol-tis-nikis-o-nikos-zouglis-iparchi-palmos-ston-olimpiako?utm_source=rss&utm_medium=feed&utm_campaign=feed_all",
+"source": "sportime",
+"source_name": "Sportime",
+"official": false,
+"published": "2026-12-19T14:37+00:00",
+"sport": "football",
+"snippet": "Ο Νίκος Ζουγλής με όμορφη ατομική προσπάθεια στο 21ο λεπτό έκανε το 1-0 για τον Ολυμπιακό Β’ απέναντι στον ΠΑΟΚ Β’ στη Super League 2.",
+"also": [],
+"id": "7a9f2b598ad7"
+},
 {
 "title": "Ολυμπιακός Β - ΠΑΟΚ Β 1-0",
 "url": "https://www.sdna.gr/podosfairo/1498365_olympiakos-b-paok-b-1-0",
@@ -311,7 +371,15 @@
 "published": "2026-12-19T11:34+00:00",
 "sport": "general",
 "snippet": "Ο Κώστας Νικολακόπουλος αποκαλύπτει γιατί ο Πόποβιτς έμεινε εκτός αποστολής του Ολυμπιακού με τον Παναιτωλικό και ποιος θα είναι η εναλλακτική του Ορτέγα.",
-"also": [],
+"also": [
+{
+"source": "sportday",
+"source_name": "Sportday",
+"url": "https://sportday.gr/podosfairo/369089_olympiakos-ti-synevi-me-ton-popovits-ki-emeine-ektos-apostolis.html",
+"title": "Ολυμπιακός: Τι συνέβη με τον Πόποβιτς κι έμεινε εκτός αποστολής",
+"published": "2026-12-19T14:45+00:00"
+}
+],
 "id": "bd7f675e1f5e"
 },
 {
@@ -5035,66 +5103,6 @@
 "snippet": "Η ΑΕΚ του Μάρκο Νίκολιτς μπορεί με νίκη επί του Ατρομήτου να ισοβαθμήσει με τον Ολυμπιακό, πριν από το μεγάλο ντέρμπι των δύο ομάδων στο Καραϊσκάκη.",
 "also": [],
 "id": "b9ba52bb4445"
-},
-{
-"title": "Ολυμπιακός blog: Μία υπενθύμιση για το ποιος είναι ο κορυφαίος σέντερ",
-"url": "https://www.eurohoops.net/el/editors-blogs/2050708/olimpiakos-blog-mia-ipenthimise-gia-to-pios-ine-o-korifeos-senter/",
-"source": "eurohoops",
-"source_name": "Eurohoops",
-"official": false,
-"published": "2026-12-16T10:14+00:00",
-"sport": "basket",
-"snippet": "Ο Νίκολα Μιλουτίνοφ έστειλε από το Παρίσι μία ευγενική υπενθύμιση για το ποιος είναι ο καλύτερος σέντερ της Ευρωλίγκας... The post Ολυμπιακός blog: Μία…",
-"also": [],
-"id": "9a2a3e06f929"
-},
-{
-"title": "Τα γαλλικά του Ολυμπιακού (video)",
-"url": "https://www.novasports.gr/sport/mpasket/event/euroleague/article/15292153/ta-gallika-tou-olympiakou-video/",
-"source": "novasports",
-"source_name": "Novasports",
-"official": false,
-"published": "2026-12-16T10:11+00:00",
-"sport": "basket",
-"snippet": "Ιδανική εκκίνηση για τον Ολυμπιακό στη διπλή αγωνιστική της EuroLeague, οι Πειραιώτες επιβλήθηκαν της Παρί και παρέμειναν στην κορυφή της βαθμολογίας. Στα…",
-"also": [],
-"id": "4fc1cb150db5"
-},
-{
-"title": "Η… γαλλική καλημέρα του Ολυμπιακού με πρωταγωνιστή τον Φουρνιέ (vid)",
-"url": "https://www.sdna.gr/mpasket/1497246_i-galliki-kalimera-toy-olympiakoy-me-protagonisti-ton-foyrnie-vid",
-"source": "sdna",
-"source_name": "SDNA",
-"official": false,
-"published": "2026-12-16T10:00+00:00",
-"sport": "basket",
-"snippet": "Ο Ολυμπιακός έστειλε τη δική του «καλημέρα» από το Παρίσι, με τον Εβάν Φουρνιέ να συγκεντρώνει πάνω του τα βλέμματα και να απολαμβάνει την αποθέωση...",
-"also": [],
-"id": "deef202e0c14"
-},
-{
-"title": "Ο Ολυμπιακός δεν έχει όρια!",
-"url": "https://www.gazzetta.gr/basketball/euroleague/2595580/o-olympiakos-den-ehei-oria",
-"source": "gazzetta",
-"source_name": "Gazzetta",
-"official": false,
-"published": "2026-12-16T10:00+00:00",
-"sport": "basket",
-"snippet": "Παρότι αγωνίστηκε χωρίς τον Σάσα Βεζένκοβ, τον Γιαν Μοντέρο και τον Τάιλερ Ντόρσεϊ, με τον Σακίλ ΜακΚίσικ να ετοιμάζεται για την επιστροφή του, ο Ολυμπιακός…",
-"also": [],
-"id": "b85609384a6a"
-},
-{
-"title": "Ολυμπιακός μεταγραφές: Σαφάρι στην αγορά για το γκολ!",
-"url": "https://sportday.gr/podosfairo/368749_olympiakos-metagrafes-safari-stin-agora-gia-to-gkol.html",
-"source": "sportday",
-"source_name": "Sportday",
-"official": false,
-"published": "2026-12-16T09:54+00:00",
-"sport": "football",
-"snippet": "Η τελευταία μεταγραφική σύσκεψη ξεκαθάρισε πολλά στον Ολυμπιακό, ο οποίος είναι στην αγορά και αναζητά παίκτες που θα βοηθήσουν στο σκοράρισμα. Σενάριο για…",
-"also": [],
-"id": "4d5fea8ee875"
 }
 ]
 }
