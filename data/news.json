@@ -1,7 +1,31 @@
 {
-"generated_at": "2026-12-19T12:21:15+00:00",
+"generated_at": "2026-12-19T12:36:27+00:00",
 "count": 400,
 "items": [
+{
+"title": "Live Streaming: Ολυμπιακός Β’ – ΠΑΟΚ Β’",
+"url": "https://www.ertsports.gr/podosfairo/super-league-2/live-streaming-olympiakos-v-paok-v/",
+"source": "ertsports",
+"source_name": "ERT Sports",
+"official": false,
+"published": "2026-12-19T12:30+00:00",
+"sport": "football",
+"snippet": "Ο Ολυμπιακός Β' φιλοξενεί τον ΠΑΟΚ Β', στο πλαίσιο της 16ης αγωνιστικής της Super League 2, στην αναμέτρηση που ανοίγει το πρόγραμμα της μέρας. The post Live…",
+"also": [],
+"id": "09a8097b2851"
+},
+{
+"title": "Ολυμπιακός: Ούτε στην αποστολή πλέον ο Κλέιτον",
+"url": "https://sportime.gr/podosfairo/olimpiakos-oute-stin-apostoli-pleon-o-kleiton?utm_source=rss&utm_medium=feed&utm_campaign=feed_all",
+"source": "sportime",
+"source_name": "Sportime",
+"official": false,
+"published": "2026-12-19T12:17+00:00",
+"sport": "football",
+"snippet": "Ο Κλέιτον έμεινε ξανά εκτός αποστολής του Ολυμπιακού, αυτή τη φορά για την αναμέτρηση με τον Παναιτωλικό, ενόψει της χειμερινής μεταγραφικής περιόδου.",
+"also": [],
+"id": "f71a96189818"
+},
 {
 "title": "Ολυμπιακός (παρακάμερα): Η αποθέωση στον Σακ και το παιδάκι που… άφησε το σχολείο στη Χίο για το ματς",
 "url": "https://www.eurohoops.net/el/euroleague-el-2/2052408/olimpiakos-parakamera-i-apotheosi-ston-sak-ke-to-pedaki-pou-afise-to-scholio-sti-chio-gia-to-mats/",
@@ -5079,30 +5103,6 @@
 "snippet": "Ο 29χρονος Δανός ακραίος μπακ παραμένει στη μεταγραφική επικαιρότητα στη Γερμανία. Τι γράφεται για το μέλλον του και τον Ολυμπιακό.",
 "also": [],
 "id": "df94443fcce5"
-},
-{
-"title": "Παναθηναϊκός – Ερυθρός Αστέρας: Ο μαγικός αριθμός που ρίχνει απόψε τον Ολυμπιακό από την κορυφή",
-"url": "https://sportime.gr/basket/panathinaikos-erithros-asteras-o-magikos-arithmos-pou-richni-apopse-ton-olimpiako-apo-tin-korifi?utm_source=rss&utm_medium=feed&utm_campaign=feed_all",
-"source": "sportime",
-"source_name": "Sportime",
-"official": false,
-"published": "2026-12-16T07:21+00:00",
-"sport": "basket",
-"snippet": "Ο Παναθηναϊκός παίζει απόψε (21:15) με τον Ερυθρό Αστέρα. Με νίκη πιάνει τον Ολυμπιακό στο 13-4, ενώ με +17 περνά πρώτος στην επίσημη κατάταξη της EuroLeague.",
-"also": [],
-"id": "351e316503fc"
-},
-{
-"title": "Φουρνιέ: Αποθέωσε τους οπαδούς του Ολυμπιακού που βράθηκαν στο Παρίσι",
-"url": "https://www.gazzetta.gr/basketball/euroleague/2595615/foyrnie-apotheose-toys-opadoys-toy-olympiakoy-poy-brathikan-sto",
-"source": "gazzetta",
-"source_name": "Gazzetta",
-"official": false,
-"published": "2026-12-16T07:18+00:00",
-"sport": "basket",
-"snippet": "Ο Εβάν Φουρνιέ αποθέωσε τους οπαδούς του Ολυμπιακού που βρέθηκαν το βράδυ της Τρίτης (15/12) στο Παρίσι για να υποστηρίξουν τους «ερυθρόλευκους».",
-"also": [],
-"id": "edec0284ca99"
 }
 ]
 }
