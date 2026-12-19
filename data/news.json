@@ -1,7 +1,19 @@
 {
-"generated_at": "2026-12-19T08:02:40+00:00",
+"generated_at": "2026-12-19T08:18:05+00:00",
 "count": 400,
 "items": [
+{
+"title": "Παρτιζάν: Διαμαρτυρίες στη EuroLeague για τη διαιτησία με τον Ολυμπιακό",
+"url": "https://sportday.gr/basket/369058_partizan-diamartyries-sti-euroleague-gia-ti-diaitisia-me-ton-olympiako.html",
+"source": "sportday",
+"source_name": "Sportday",
+"official": false,
+"published": "2026-12-19T08:12+00:00",
+"sport": "basket",
+"snippet": "Η Παρτιζάν εξέφρασε επίσημα στη EuroLeague τα παράπονά της για τη διαιτησία στην ήττα από τον Ολυμπιακό με 80-70 και αναμένει την αξιολόγηση των επίμαχων…",
+"also": [],
+"id": "deeaa486212c"
+},
 {
 "title": "Ολυμπιακός: Η ιεραρχία των εξτρέμ και η έξτρα προσδοκία",
 "url": "https://www.gazzetta.gr/football/superleague/2596377/olympiakos-i-ierarhia-ton-extrem-kai-i-extra-prosdokia",
@@ -5090,18 +5102,6 @@
 "snippet": "",
 "also": [],
 "id": "ac53c99c033c"
-},
-{
-"title": "Παρί - Ολυμπιακός 64-71: Τα highlights του ματς (vid)",
-"url": "https://www.gazzetta.gr/basketball/euroleague/2595572/pari-olympiakos-64-71-ta-highlights-toy-mats-vid",
-"source": "gazzetta",
-"source_name": "Gazzetta",
-"official": false,
-"published": "2026-12-15T22:25+00:00",
-"sport": "basket",
-"snippet": "Ο Ολυμπιακός επικράτησε της Παρί με 71-64 και βελτίωσε το ρεκόρ του σε 13-4, σπάζοντας παράλληλα το σερί των εννέα διαδοχικών νικών των Γάλλων.",
-"also": [],
-"id": "6bc7773703e2"
 }
 ]
 }
