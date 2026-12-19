@@ -1,7 +1,31 @@
 {
-"generated_at": "2026-12-19T13:22:11+00:00",
+"generated_at": "2026-12-19T13:37:21+00:00",
 "count": 400,
 "items": [
+{
+"title": "Ολυμπιακός: Η νίκη επί της Παρτιζάν (video)",
+"url": "https://www.novasports.gr/sport/mpasket/event/euroleague/article/15298220/olympiakos-i-niki-epi-tis-partizan-video/",
+"source": "novasports",
+"source_name": "Novasports",
+"official": false,
+"published": "2026-12-19T13:32+00:00",
+"sport": "basket",
+"snippet": "Οι «ερυθρόλευκοι» επικράτησαν 80-71 της σερβικής ομάδας στα Άνω Λιόσια και έφτασαν τις 14 νίκες σε 18 ματς στη φετινή κανονική περίοδο της Euroleague. Δείτε τα…",
+"also": [],
+"id": "da3639085a22"
+},
+{
+"title": "Σάκοτα: «Να δείξουμε τον καλύτερό μας εαυτό με τον Ολυμπιακό»",
+"url": "https://www.gazzetta.gr/basketball/basket-league/2596540/sakota-na-deixoyme-ton-kalytero-mas-eayto-me-ton-olympiako",
+"source": "gazzetta",
+"source_name": "Gazzetta",
+"official": false,
+"published": "2026-12-19T13:31+00:00",
+"sport": "basket",
+"snippet": "Ο Ντράγκαν Σάκοτα, στις δηλώσεις του πριν από το παιχνίδι με τον Ολυμπιακό, αναφέρθηκε στο δύσκολο πρόγραμμα που έχει μπροστά της η ΑΕΚ.",
+"also": [],
+"id": "020a737515e0"
+},
 {
 "title": "Ολυμπιακός - Παρτίζαν: Η φωτογραφία της επίμαχης φάσης με τον Τζόουνς",
 "url": "https://sportime.gr/basket/olimpiakos-partizan-i-fotografia-tis-epimachis-fasis-me-ton-tzoouns?utm_source=rss&utm_medium=feed&utm_campaign=feed_all",
@@ -5079,30 +5103,6 @@
 "snippet": "Κίνηση με μεγάλη σημειολογία από τον συνδυασμό Μάνου Παπαδόπουλου που είχε στο πλευρό του στη συγκέντρωση της Θεσσαλονίκης τον επί σειρά ετών αρχηγό...",
 "also": [],
 "id": "841201fcc175"
-},
-{
-"title": "Νέο “ερυθρόλευκο” εμπόδιο για τον Παναθηναϊκό με στόχο το σερί",
-"url": "https://www.ertsports.gr/mpasket/euroleague/neo-erythroleyko-empodio-gia-ton-panathinaiko-me-stoxo-to-seri/",
-"source": "ertsports",
-"source_name": "ERT Sports",
-"official": false,
-"published": "2026-12-16T07:47+00:00",
-"sport": "basket",
-"snippet": "Ο Παναθηναϊκός μετρά τέσσερις διαδοχικές νίκες στη Euroleague, με τελευταία αυτή επί του Ολυμπιακού, για την 16η αγωνιστική. Την Τετάρτη (16/12, ΕΡΑ ΣΠΟΡ)…",
-"also": [],
-"id": "c0409f2507a9"
-},
-{
-"title": "Ο Ολυμπιακός κόντρα στη Σαμπαντέλ για μια θέση στα προημιτελικά του Champions League",
-"url": "https://www.gazzetta.gr/polo/len-champions-league/2595579/o-olympiakos-kontra-sti-sampantel-gia-mia-thesi-sta-proimitelika",
-"source": "gazzetta",
-"source_name": "Gazzetta",
-"official": false,
-"published": "2026-12-16T07:33+00:00",
-"sport": "polo",
-"snippet": "O Ολυμπιακός φιλοξενείται από τη Σαμπαντέλ στην Ισπανία σε «τελικό» πρόκρισης στα προημιτελικά του Champions League. To πανόραμα στους τέσσερις ομίλους.",
-"also": [],
-"id": "fdcdfed378d5"
 }
 ]
 }
