@@ -1,7 +1,19 @@
 {
-"generated_at": "2026-12-19T22:30:06+00:00",
+"generated_at": "2026-12-19T22:45:20+00:00",
 "count": 400,
 "items": [
+{
+"title": "Εκτός τέσσερις στον Παναιτωλικό για «Καραϊσκάκης»",
+"url": "http://www.sport-fm.gr/article/5168806",
+"source": "sport-fm",
+"source_name": "Sport FM",
+"official": false,
+"published": "2026-12-19T22:38+00:00",
+"sport": "football",
+"snippet": "Με τέσσερις απουσίες θα αγωνιστεί κόντρα στον Ολυμπιακός στο «Γεώργιος Καραϊσκάκης» την Κυριακή ο Παναιτωλικός για τη 15η αγωνιστική της Stoiximan Super League.",
+"also": [],
+"id": "ad93f807b3a2"
+},
 {
 "title": "Ολυμπιακός: Το παράθυρο ευκαιρίας για τον Χισάμ Μπουνταουί - Βίντεο",
 "url": "https://sportime.gr/podosfairo/olimpiakos-to-parathiro-efkerias-gia-ton-chisam-bountaoui-vinteo?utm_source=rss&utm_medium=feed&utm_campaign=feed_all",
@@ -5067,18 +5079,6 @@
 "snippet": "Σε μια ακόμα σπουδαία ματσάρα ανάμεσα στις δύο ομάδες, ο Παναθηναϊκός νίκησε τον Ολυμπιακό με 3-1 και έκανε το πρώτο βήμα για κατάκτηση του Novibet League Cup…",
 "also": [],
 "id": "f431e0a04cc3"
-},
-{
-"title": "Παναθηναϊκός – Ολυμπιακός 3-1 σετ: Πράσινη κυριαρχία και ραντεβού τίτλου στου Ρέντη",
-"url": "https://www.novasports.gr/sport/bolei/event/greece-volei-league-cup/article/15292837/panathinaikos-olympiakos-3-1-set-prasini-kyriarxia-kai-rantevou-titlou-stou-renti/",
-"source": "novasports",
-"source_name": "Novasports",
-"official": false,
-"published": "2026-12-16T18:10+00:00",
-"sport": "football",
-"snippet": "Ο Παναθηναϊκός έκανε το πρώτο βήμα για την κατάκτηση του League Cup «Νίκος Σαμαράς», επικρατώντας με 3-1 σετ του Ολυμπιακού στο κατάμεστο Μετς. Οι «πράσινοι»…",
-"also": [],
-"id": "8defd2c48e9e"
 }
 ]
 }
