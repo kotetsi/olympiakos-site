@@ -1,7 +1,19 @@
 {
-"generated_at": "2026-12-19T18:11:28+00:00",
+"generated_at": "2026-12-19T18:26:38+00:00",
 "count": 400,
 "items": [
+{
+"title": "Παπαθεοδώρου για τις εκλογές της ΕΟΚ: «Όλα εξαρτώνται από το πώς θα συμπεριφερθούν Ολυμπιακός και Παναθηναϊκός»",
+"url": "https://www.gazzetta.gr/basketball/basket-league/2596638/papatheodoroy",
+"source": "gazzetta",
+"source_name": "Gazzetta",
+"official": false,
+"published": "2026-12-19T18:25+00:00",
+"sport": "basket",
+"snippet": "Όσα δήλωσε ο προπονητής του Αμαρουσίου, Ηλίας Παπαθεοδώρου, στη συνέντευξη Τύπου αμέσως μετά τη νίκη της ομάδας του εις βάρος του ΠΑΟΚ με 86-70 στο κλειστό του…",
+"also": [],
+"id": "b5afd51438c0"
+},
 {
 "title": "Ρούμπεν Βέζο: Βρήκε ομάδα μετά τον Ολυμπιακό",
 "url": "https://www.gazzetta.gr/football/primeira-liga/2596637/roympen-bezo-brike-omada-meta-ton-olympiako",
@@ -5067,18 +5079,6 @@
 }
 ],
 "id": "9558a31fbf5c"
-},
-{
-"title": "Ολυμπιακός: Επέστρεψε ο Γιαζίτζι, το πλάνο για την αγωνιστική του επάνοδο",
-"url": "https://www.sdna.gr/podosfairo/1497353_olympiakos-epestrepse-o-giazitzi-plano-gia-tin-agonistiki-toy-epanodo",
-"source": "sdna",
-"source_name": "SDNA",
-"official": false,
-"published": "2026-12-16T15:38+00:00",
-"sport": "football",
-"snippet": "Ευχάριστα νέα στον Ολυμπιακό, με τον Γιουσούφ Γιαζίτζι να προπονείται κανονικά με την υπόλοιπη ομάδα για πρώτη φορά μετά τον σοβαρό τραυματισμό του.",
-"also": [],
-"id": "3e01b7c81635"
 }
 ]
 }
