@@ -1,7 +1,31 @@
 {
-"generated_at": "2026-12-19T13:37:21+00:00",
+"generated_at": "2026-12-19T13:52:33+00:00",
 "count": 400,
 "items": [
+{
+"title": "Ολυμπιακός Κ19 - ΠΑΟΚ Κ19 1-2",
+"url": "https://www.sdna.gr/podosfairo/1498351_olympiakos-k19-paok-k19-1-2",
+"source": "sdna",
+"source_name": "SDNA",
+"official": false,
+"published": "2026-12-19T13:47+00:00",
+"sport": "football",
+"snippet": "Ακόμα και αν αγωνίστηκε με παίκτη λιγότερο για 45 λεπτά, η Κ19 του ΠΑΟΚ έμεινε «όρθια» στο Ρέντη, κέρδισε τον Ολυμπιακό (1-2) και έβαλε... φωτιά στη...",
+"also": [],
+"id": "6baf65472c87"
+},
+{
+"title": "Σάκοτα ενόψει Ολυμπιακού: «Αντιμετωπίζουμε την καλύτερη ομάδα της Ευρώπης»",
+"url": "https://www.sdna.gr/mpasket/1498347_sakota-enopsei-olympiakoy-antimetopizoyme-tin-kalyteri-omada-tis-eyropis",
+"source": "sdna",
+"source_name": "SDNA",
+"official": false,
+"published": "2026-12-19T13:34+00:00",
+"sport": "basket",
+"snippet": "Ο Ντράγκαν Σάκοτα ενόψει του ματς με τον Ολυμπιακό τόνισε πως η ΑΕΚ θα αντιμετωπίσει την καλύτερη ομάδα της Ευρώπης.",
+"also": [],
+"id": "74e7a53fad52"
+},
 {
 "title": "Ολυμπιακός: Η νίκη επί της Παρτιζάν (video)",
 "url": "https://www.novasports.gr/sport/mpasket/event/euroleague/article/15298220/olympiakos-i-niki-epi-tis-partizan-video/",
@@ -5079,30 +5103,6 @@
 }
 ],
 "id": "8a38c62f8d91"
-},
-{
-"title": "ΜακΚίσικ: «Ήξερα ότι ήταν θέμα χρόνου να επιστρέψω στον Ολυμπιακό» (vid)",
-"url": "https://www.sdna.gr/mpasket/1497217_makkisik-ixera-oti-itan-thema-hronoy-na-epistrepso-ston-olympiako-vid",
-"source": "sdna",
-"source_name": "SDNA",
-"official": false,
-"published": "2026-12-16T08:00+00:00",
-"sport": "basket",
-"snippet": "Ο Σακίελ ΜακΚίσικ προχώρησε σε δηλώσεις, μετά την άφιξή του στην Ελλάδα για τον Ολυμπιακό",
-"also": [],
-"id": "2ff878d66e8a"
-},
-{
-"title": "Ο εμβληματικός αρχηγός του Ολυμπιακού, Γιώργος Σιγάλας στο πλευρό του Μάνου Παπαδόπουλου!",
-"url": "https://www.sdna.gr/mpasket/1497211_o-emblimatikos-arhigos-toy-olympiakoy-giorgos-sigalas-sto-pleyro-toy-manoy",
-"source": "sdna",
-"source_name": "SDNA",
-"official": false,
-"published": "2026-12-16T07:51+00:00",
-"sport": "basket",
-"snippet": "Κίνηση με μεγάλη σημειολογία από τον συνδυασμό Μάνου Παπαδόπουλου που είχε στο πλευρό του στη συγκέντρωση της Θεσσαλονίκης τον επί σειρά ετών αρχηγό...",
-"also": [],
-"id": "841201fcc175"
 }
 ]
 }
