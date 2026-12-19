@@ -1,7 +1,19 @@
 {
-"generated_at": "2026-12-19T18:41:49+00:00",
+"generated_at": "2026-12-19T18:57:01+00:00",
 "count": 400,
 "items": [
+{
+"title": "Παρτίζαν: Γι' αυτό έχασε από τον Ολυμπιακό...",
+"url": "https://www.sdna.gr/mpasket/1498434_partizan-gi-ayto-ehase-apo-ton-olympiako",
+"source": "sdna",
+"source_name": "SDNA",
+"official": false,
+"published": "2026-12-19T18:46+00:00",
+"sport": "basket",
+"snippet": "Οι αλλαγές του Πεναρόγια στην τρίτη περίοδο, οι αμυντικές προσαρμογές του Ολυμπιακού και η αδυναμία της Παρτίζαν να ελέγξει τα ριμπάουντ αποδείχθηκαν...",
+"also": [],
+"id": "79c16ff87d4e"
+},
 {
 "title": "Γεμίζει το «Γ.Καραϊσκάκης», ολοταχώς για sold-out το Ολυμπιακός - Παναιτωλικός",
 "url": "http://www.sport-fm.gr/article/5168761",
@@ -5059,18 +5071,6 @@
 "snippet": "Μια ξεχωριστή πρωτοβουλία πραγματοποίησε την Τετάρτη (16/12) ο Ολυμπιακός, χαρίζοντας στιγμές χαράς και αισιοδοξίας σε μικρά παιδιά που νοσηλεύονται στο…",
 "also": [],
 "id": "b8d560d11463"
-},
-{
-"title": "Ο Ολυμπιακός δίπλα στα παιδιά της Παιδιατρικής Κλινικής του Ιατρικού Κέντρου Αθηνών",
-"url": "https://www.olympiacos.org/2026/12/16/o-olympiakos-dipla-sta-paidia-tis-paidiatrikis-klinikis-tou-iatrikou-kentrou-athinon/",
-"source": "olympiacos-org",
-"source_name": "Olympiacos.org",
-"official": true,
-"published": "2026-12-16T16:03+00:00",
-"sport": "football",
-"snippet": "«Ερυθρόλευκα» χαμόγελα και δώρα μοίρασαν οι ποδοσφαιριστές του Ολυμπιακού, χαρίζοντας στα παιδιά στιγμές χαράς και αισιοδοξίας.",
-"also": [],
-"id": "8ebbbf944ab3"
 }
 ]
 }
