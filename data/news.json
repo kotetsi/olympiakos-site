@@ -1,5 +1,5 @@
 {
-"generated_at": "2026-12-19T14:07:43+00:00",
+"generated_at": "2026-12-19T14:23:01+00:00",
 "count": 400,
 "items": [
 {
@@ -25,6 +25,18 @@
 "snippet": "Ο Ντράγκαν Σάκοτα αντιμετωπίζει σημαντικές απουσίες ενόψει του ντέρμπι της ΑΕΚ με τον Ολυμπιακό, με τους Λαρεντζάκη και Λεκαβίτσιους εκτός προπόνησης και τον…",
 "also": [],
 "id": "987ea27151de"
+},
+{
+"title": "ΑΕΚ: Χωρίς Λαρεντζάκη, Κατσίβελη και Λεκαβίτσιους κόντρα στον Ολυμπιακό",
+"url": "https://www.ertsports.gr/mpasket/gbl/aek-xoris-larentzaki-katsiveli-kai-lekavitsious-kontra-ston-olympiako/",
+"source": "ertsports",
+"source_name": "ERT Sports",
+"official": false,
+"published": "2026-12-19T14:02+00:00",
+"sport": "basket",
+"snippet": "Με σημαντικά αγωνιστικά προβλήματα θα υποδεχθεί η ΑΕΚ τον Ολυμπιακό την Κυριακή (20/12, 13:00, ΕΡΑ ΣΠΟΡ), στη SUNEL Arena, στο πλαίσιο της 11ης αγωνιστικής της…",
+"also": [],
+"id": "dc68e6e68f8f"
 },
 {
 "title": "Ολυμπιακός: Στο Μεξικό διαψεύδουν την πρόταση για τον Ντιέγκο Καμπίγιο",
@@ -399,7 +411,15 @@
 "published": "2026-12-19T09:20+00:00",
 "sport": "basket",
 "snippet": "Η Παρτιζάν κατέθεσε επίσημη διαμαρτυρία στην Ευρωλίγκα για τη διαιτησία του αγώνα της με τον Ολυμπιακό. The post Παρτιζάν: “Επίσημη διαμαρτυρία για τη…",
-"also": [],
+"also": [
+{
+"source": "metrosport",
+"source_name": "Metrosport",
+"url": "https://www.metrosport.gr/partizan-kata-diaitisias-episimi-diamartyria-gia-to-mats-me-ton-olympiako-1337575",
+"title": "Παρτιζάν κατά διαιτησίας: Επίσημη διαμαρτυρία για το ματς με τον Ολυμπιακό",
+"published": "2026-12-19T14:15+00:00"
+}
+],
 "id": "e83d297df28c"
 },
 {
@@ -5083,18 +5103,6 @@
 "snippet": "Ο Ολυμπιακός δέχτηκε μόλις 64 πόντους από μία εκ των καλύτερων επιθέσεων της Ευρωλίγκας. The post Ολυμπιακός: Υποχρέωσε την Παρί στη χειρότερη επιθετική της…",
 "also": [],
 "id": "dd769118f750"
-},
-{
-"title": "Ολυμπιακός: Ο Φουρνιέ έδειξε γιατί λείπει ο Ντόρσεϊ",
-"url": "https://sportime.gr/olimpiakos/olimpiakos-o-fournie-edixe-giati-lipi-o-ntorsei?utm_source=rss&utm_medium=feed&utm_campaign=feed_all",
-"source": "sportime",
-"source_name": "Sportime",
-"official": false,
-"published": "2026-12-16T08:55+00:00",
-"sport": "general",
-"snippet": "Η εμφάνιση του Εβάν Φουρνιέ απέναντι στην Παρί ανέδειξε την ανάγκη του Ολυμπιακού για δεύτερο σκόρερ στην περιφέρεια και την αξία του Τάιλερ Ντόρσεϊ.",
-"also": [],
-"id": "b8259066bc31"
 }
 ]
 }
