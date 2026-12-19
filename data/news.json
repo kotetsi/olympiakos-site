@@ -1,7 +1,43 @@
 {
-"generated_at": "2026-12-19T17:56:01+00:00",
+"generated_at": "2026-12-19T18:11:28+00:00",
 "count": 400,
 "items": [
+{
+"title": "Ρούμπεν Βέζο: Βρήκε ομάδα μετά τον Ολυμπιακό",
+"url": "https://www.gazzetta.gr/football/primeira-liga/2596637/roympen-bezo-brike-omada-meta-ton-olympiako",
+"source": "gazzetta",
+"source_name": "Gazzetta",
+"official": false,
+"published": "2026-12-19T18:10+00:00",
+"sport": "football",
+"snippet": "Τον επόμενο σταθμό της καριέρας του βρήκε ο Ρούμπεν Βέζο, με τον προπονητή της Εστρέλα Αμαδόρα να αποκαλύπτει πως προχωρά η μεταγραφή του πρώην αμυντικού του…",
+"also": [],
+"id": "9a56788015ce"
+},
+{
+"title": "Ολυμπιακός: “Κινητικότητα για Ντόρσεϊ στο Ισραήλ”",
+"url": "https://www.novasports.gr/sport/mpasket/event/euroleague/article/15298990/olympiakos-kinitikotita-gia-ntorsei-sto-israil/",
+"source": "novasports",
+"source_name": "Novasports",
+"official": false,
+"published": "2026-12-19T18:06+00:00",
+"sport": "basket",
+"snippet": "Σε τροχιά ρήξης —και πιθανής εξόδου— βρίσκεται η υπόθεση του Τάιλερ Ντόρσεϊ στον Ολυμπιακό, μετά το επεισόδιο της Παρασκευής (18/12) στη SUNEL Arena κόντρα…",
+"also": [],
+"id": "c113e7e159d6"
+},
+{
+"title": "Σαν τον Παπακανέλλο ο Ολυμπιακός εξτρέμ δεν έχει τώρα",
+"url": "https://sportime.gr/podosfairo/san-ton-papakanello-o-olimpiakos-extrem-den-echi-tora?utm_source=rss&utm_medium=feed&utm_campaign=feed_all",
+"source": "sportime",
+"source_name": "Sportime",
+"official": false,
+"published": "2026-12-19T18:01+00:00",
+"sport": "football",
+"snippet": "Ο Αντώνης Παπακανέλλος διαθέτει στοιχεία που λείπουν από τους εξτρέμ του Ολυμπιακού, όπως η ντρίμπλα και η δημιουργία σε μικρούς χώρους.",
+"also": [],
+"id": "2067c7a3ef4b"
+},
 {
 "title": "Ολυμπιακός: Το «ναι» του Σκαριόλο και το deal για τον Τζάρεντ Μπάτλερ",
 "url": "https://sportime.gr/basket/olimpiakos-to-ne-tou-skariolo-ke-to-deal-gia-ton-tzarent-batler?utm_source=rss&utm_medium=feed&utm_campaign=feed_all",
@@ -5043,42 +5079,6 @@
 "snippet": "Ευχάριστα νέα στον Ολυμπιακό, με τον Γιουσούφ Γιαζίτζι να προπονείται κανονικά με την υπόλοιπη ομάδα για πρώτη φορά μετά τον σοβαρό τραυματισμό του.",
 "also": [],
 "id": "3e01b7c81635"
-},
-{
-"title": "Ολυμπιακός: Επίσκεψη σε μικρούς ασθενείς",
-"url": "https://www.novasports.gr/sport/podosfairo/event/super-league-1/article/15292705/olympiakos-episkepsi-se-mikrous-astheneis/",
-"source": "novasports",
-"source_name": "Novasports",
-"official": false,
-"published": "2026-12-16T15:34+00:00",
-"sport": "football",
-"snippet": "Μια όμορφη πρωτοβουλία με έντονο κοινωνικό μήνυμα ανέλαβε ο Ολυμπιακός, λίγες ημέρες πριν από τα Χριστούγεννα, προσφέροντας στιγμές χαράς σε μικρούς ασθενείς…",
-"also": [],
-"id": "6c7c4b5f2234"
-},
-{
-"title": "Ολυμπιακός: Η «ερυθρόλευκη» παρακάμερα από το ματς στο Παρίσι",
-"url": "https://www.gazzetta.gr/basketball/euroleague/2595736/olympiakos-i-erythroleyki-parakamera-apo-mats-sto-parisi",
-"source": "gazzetta",
-"source_name": "Gazzetta",
-"official": false,
-"published": "2026-12-16T15:29+00:00",
-"sport": "basket",
-"snippet": "Δείτε την παρακάμερα του Ολυμπιακού από το παιχνίδι με την Παρί στη Γαλλία.",
-"also": [],
-"id": "7391cde140ad"
-},
-{
-"title": "Η παρακάμερα του Ολυμπιακού από το Παρίσι και η ομιλία του Μπαρτζώκα στα αποδυτήρια",
-"url": "http://www.sport-fm.gr/article/5168021",
-"source": "sport-fm",
-"source_name": "Sport FM",
-"official": false,
-"published": "2026-12-16T15:29+00:00",
-"sport": "basket",
-"snippet": "Η ΚΑΕ Ολυμπιακός δημοσίευσε το βίντεο με την παρακάμερα από την εκτός έδρας αναμέτρηση με την Παρί, για τη 17η αγωνιστική της Ευρωλίγκας!",
-"also": [],
-"id": "3121f6b2437a"
 }
 ]
 }
