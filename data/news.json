@@ -1,7 +1,43 @@
 {
-"generated_at": "2026-12-19T10:50:02+00:00",
+"generated_at": "2026-12-19T11:05:13+00:00",
 "count": 400,
 "items": [
+{
+"title": "Ολυμπιακός: Κανονικά ο Γιάρεμτσουκ κόντρα στον Παναιτωλικό",
+"url": "https://www.sdna.gr/podosfairo/1498299_olympiakos-kanonika-o-giaremtsoyk-kontra-ston-panaitoliko",
+"source": "sdna",
+"source_name": "SDNA",
+"official": false,
+"published": "2026-12-19T10:56+00:00",
+"sport": "football",
+"snippet": "Ο Ιμανόλ Αλγκουαθίλ ανακοίνωσε την αποστολή του Ολυμπιακού για το κυριακάτικο παιχνίδι με τον Παναιτωλικό.",
+"also": [],
+"id": "655eaa196c1e"
+},
+{
+"title": "«Ένσταση της Παρτιζάν και αξιολόγηση της διαιτησίας με τον Ολυμπιακό» (pic)",
+"url": "https://www.sdna.gr/mpasket/1498291_enstasi-tis-partizan-kai-axiologisi-tis-diaitisias-me-ton-olympiako-pic",
+"source": "sdna",
+"source_name": "SDNA",
+"official": false,
+"published": "2026-12-19T10:54+00:00",
+"sport": "basket",
+"snippet": "Η Παρτιζάν έχει έντονα παράπονα από τη διαιτησία στην ήττα από τον Ολυμπιακό για την 18η αγωνιστική της Euroleague.",
+"also": [],
+"id": "5d8fb0fab697"
+},
+{
+"title": "Ολυμπιακός: Με Μπέιλι και Έσε η αποστολή για Παναιτωλικό",
+"url": "http://www.sport-fm.gr/article/5168689",
+"source": "sport-fm",
+"source_name": "Sport FM",
+"official": false,
+"published": "2026-12-19T10:50+00:00",
+"sport": "football",
+"snippet": "Με τους Λίον Μπέιλι και Σαντιάγκο Έσε στην αποστολή, ο Ολυμπιακός υποδέχεται τον Παναιτωλικό στο Καραϊσκάκη.",
+"also": [],
+"id": "bc5bbf3feee8"
+},
 {
 "title": "Ολυμπιακός: Με Γιάρεμτσουκ η αποστολή για τον Παναιτωλικό",
 "url": "https://sportday.gr/podosfairo/369068_olympiakos-me-giaremtsouk-i-apostoli-gia-ton-panaitoliko.html",
@@ -5066,42 +5102,6 @@
 "snippet": "Ο Στέφανος Μακρής αναλύει με την βοήθεια του Hudl Instat την νίκη του Ολυμπιακού επί της Παρί. Το νέο ρεσιτάλ του Φουρνιέ, ο παράγοντας Μιλουτίνοφ, η πεντάδα…",
 "also": [],
 "id": "8e3b6491c0cb"
-},
-{
-"title": "Ολυμπιακός: Η φωνή του Αθανασίου δε μπορεί να αγνοηθεί",
-"url": "https://sportday.gr/podosfairo/368733_olympiakos-i-foni-tou-athanasiou-de-mporei-na-agnoithei.html",
-"source": "sportday",
-"source_name": "Sportday",
-"official": false,
-"published": "2026-12-16T06:27+00:00",
-"sport": "football",
-"snippet": "Ο Νίκος Αθανασίου είναι ένας ποδοσφαιριστής που απλά δε μπορεί να ολοκληρώσει συμβόλαιο πριν δοκιμαστεί στον Ολυμπιακό...",
-"also": [],
-"id": "743acbd6dc4f"
-},
-{
-"title": "Ολυμπιακός: Η Νάπολι συζητάει με τον Αντρέ της Κορίνθιανς, που συνδέθηκε με τους Πειραιώτες",
-"url": "https://www.gazzetta.gr/football/serie/2595605/olympiakos-i-napoli-syzitaei-me-ton-antre-tis-korinthians-poy-syndethike-me",
-"source": "gazzetta",
-"source_name": "Gazzetta",
-"official": false,
-"published": "2026-12-16T06:22+00:00",
-"sport": "football",
-"snippet": "Η Νάπολι έχει ορίσει ως προτεραιότητά της για τον Γενάρη την απόκτηση του Αντρέ Λουίζ της Κορίνθιανς, για τον οποίο ενδιαφέρθηκε πρόσφατα ο Ολυμπιακός.",
-"also": [],
-"id": "a8f30362ce98"
-},
-{
-"title": "Ολυμπιακός: Ο ΜακΚίσικ έρχεται να σώσει και τον Γουόρντ",
-"url": "https://sportime.gr/olimpiakos/olimpiakos-o-makkisik-erchete-na-sosi-ke-ton-gouornt?utm_source=rss&utm_medium=feed&utm_campaign=feed_all",
-"source": "sportime",
-"source_name": "Sportime",
-"official": false,
-"published": "2026-12-16T06:21+00:00",
-"sport": "general",
-"snippet": "Η εμφάνιση του Τάισον Γουόρντ απέναντι στην Παρί εξηγεί γιατί η επιστροφή του Σακίλ ΜακΚίσικ δίνει μια πολύτιμη λύση στον Γιώργο Μπαρτζώκα.",
-"also": [],
-"id": "17f1dd8f494f"
 }
 ]
 }
