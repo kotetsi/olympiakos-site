@@ -1,7 +1,31 @@
 {
-"generated_at": "2026-12-19T10:19:38+00:00",
+"generated_at": "2026-12-19T10:34:50+00:00",
 "count": 400,
 "items": [
+{
+"title": "Γκονζάλες: Το όνειρο της Premier League, ο Ολυμπιακός και ο θαυμασμός για τον Χάαλαντ (vid)",
+"url": "https://www.sdna.gr/podosfairo/1498280_gkonzales-oneiro-tis-premier-league-o-olympiakos-kai-o-thaymasmos-gia-ton",
+"source": "sdna",
+"source_name": "SDNA",
+"official": false,
+"published": "2026-12-19T10:30+00:00",
+"sport": "football",
+"snippet": "Για την παρουσία του στον Ολυμπιακό, τις φιλοδοξίες του και τα ποδοσφαιρικά του πρότυπα μίλησε ο Αρμάντο Γκονζάλες, σε συνέντευξη που παραχώρησε στο...",
+"also": [],
+"id": "d6d7708b04c3"
+},
+{
+"title": "Ολυμπιακός: Η ανησυχία μου για τον Ολυμπιακό…",
+"url": "https://www.gazzetta.gr/football/superleague/2596508/olympiakos-i-anisyhia-moy-gia-ton-olympiako",
+"source": "gazzetta",
+"source_name": "Gazzetta",
+"official": false,
+"published": "2026-12-19T10:27+00:00",
+"sport": "football",
+"snippet": "Ο Κώστας Νικολακόπουλος γράφει στο blog του στο Gazzetta πολλά και διάφορα για τον Ολυμπιακό με αφορμή τα δύο τελευταία παιχνίδια του μέσα στο 2026.",
+"also": [],
+"id": "4d373b7486a9"
+},
 {
 "title": "Ολυμπιακός blog: Σερβικό deja vu, αλλά με αίσιο φινάλε",
 "url": "https://www.eurohoops.net/el/editors-blogs/2052360/olimpiakos-blog-serviko-deja-vu-alla-me-esio-finale/",
@@ -5078,30 +5102,6 @@
 "snippet": "Το Eurohoops συνέθεσε το Top 5 εμφανίσεων του Σακίλ ΜακΚίσικ στον Ολυμπιακό, όπου επέστρεψε, λες και δεν έφυγε ποτέ. The post ΜακΚίσικ is back: Top 5…",
 "also": [],
 "id": "76ed993eb50f"
-},
-{
-"title": "Αθλητικές μεταδόσεις: Που θα δείτε το Παναθηναϊκός AKTOR – Ερυθρός Αστέρας, το Ατρόμητος – ΑΕΚ και τα ΠΑΟ – Ολυμπιακός, ΠΑΟΚ – Λιετκαμπέλις",
-"url": "https://sportday.gr/epikairotita/368737_athlitikes-metadoseis-pou-tha-deite-to-panathinaikos-aktor-erythros-asteras-to-atromitos-aek-kai-ta-pao-olympiakos-paok-lietkampelis.html",
-"source": "sportday",
-"source_name": "Sportday",
-"official": false,
-"published": "2026-12-16T06:00+00:00",
-"sport": "general",
-"snippet": "Ξεχωρίζουν στις αθλητικές μεταδόσεις σήμερα Τετάρτη (16/12) το Παναθηναϊκός AKTOR - Ερυθρός Αστέρας και τα Ατρόμητος - ΑΕΚ, ΠΑΟ - Ολυμπιακός, ΠΑΟΚ …",
-"also": [],
-"id": "be6f2195f197"
-},
-{
-"title": "Παρί – Ολυμπιακός: Ο Φαγέ ήταν η απάντηση που έψαχναν οι Γάλλοι στο τρίποντο",
-"url": "https://sportime.gr/euroleague/pari-olimpiakos-o-fage-itan-i-apantisi-pou-epsachnan-i-galli-sto-triponto?utm_source=rss&utm_medium=feed&utm_campaign=feed_all",
-"source": "sportime",
-"source_name": "Sportime",
-"official": false,
-"published": "2026-12-16T05:57+00:00",
-"sport": "basket",
-"snippet": "Η ήττα της Παρί από τον Ολυμπιακό ανέδειξε τον περιορισμένο επιθετικό ρόλο του Μουχαμέντ Φαγέ και μια νέα δυνατότητα συνεργασίας με τον Ναντίρ Ιφί.",
-"also": [],
-"id": "6b8ff74b03d3"
 }
 ]
 }
