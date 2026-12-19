@@ -1,7 +1,19 @@
 {
-"generated_at": "2026-12-19T15:23:51+00:00",
+"generated_at": "2026-12-19T15:39:19+00:00",
 "count": 400,
 "items": [
+{
+"title": "Παγιαρές: «Μπορούσαμε και άλλα γκολ»",
+"url": "https://www.olympiacos.org/2026/12/19/pagiares-mporousame-kai-alla-gkol/",
+"source": "olympiacos-org",
+"source_name": "Olympiacos.org",
+"official": true,
+"published": "2026-12-19T15:22+00:00",
+"sport": "football",
+"snippet": "Ο προπονητής του Ολυμπιακού Κ23, Άλεξ Παγιαρές, μίλησε μετά τη νίκη επί του ΠΑΟΚ Β'.",
+"also": [],
+"id": "d6a3438445ca"
+},
 {
 "title": "Με το απόλυτο ο Ολυμπιακός, σταθερά στην τετράδα η Βουλιαγμένη",
 "url": "https://www.sdna.gr/polo/1498377_me-apolyto-o-olympiakos-stathera-stin-tetrada-i-boyliagmeni",
@@ -5091,18 +5103,6 @@
 "snippet": "Ενημέρωση για τις θέσεις ατόμων με οπτική αναπηρία στο ματς Ολυμπιακός – Παναιτωλικός στο «Γ. Καραϊσκάκης».",
 "also": [],
 "id": "1b1fbb9f5dc7"
-},
-{
-"title": "Διαπιστεύσεις ΜΜΕ για τον αγώνα με την ΑΕΚ",
-"url": "https://www.olympiacos.org/2026/12/16/diapisteyseis-mme-gia-ton-agona-me-tin-aek-11/",
-"source": "olympiacos-org",
-"source_name": "Olympiacos.org",
-"official": true,
-"published": "2026-12-16T13:17+00:00",
-"sport": "general",
-"snippet": "Ενημέρωση της ΠΑΕ Ολυμπιακός ενόψει της αναμέτρησης απέναντι στην ΑΕΚ.",
-"also": [],
-"id": "4acfed936000"
 }
 ]
 }
