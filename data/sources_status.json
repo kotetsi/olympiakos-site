@@ -1,5 +1,5 @@
 {
- "checked_at": "2026-12-19T13:52:33+00:00",
+ "checked_at": "2026-12-19T14:07:43+00:00",
  "sources": {
   "olympiacos-org": {
    "name": "Olympiacos.org",
@@ -12,7 +12,7 @@
     {
      "feed": "https://www.olympiacos.org/feed",
      "raw": 21,
-     "newest": "2026-12-19T11:08"
+     "newest": "2026-12-19T13:52"
     }
    ]
   },
@@ -21,13 +21,13 @@
    "feeds": [
     "https://www.sdna.gr/latest.xml"
    ],
-   "items": 3,
+   "items": 2,
    "errors": [],
    "diag": [
     {
      "feed": "https://www.sdna.gr/latest.xml",
      "raw": 20,
-     "newest": "2026-12-19T13:50"
+     "newest": "2026-12-19T14:03"
     }
    ]
   },
@@ -42,7 +42,7 @@
     {
      "feed": "https://www.gazzetta.gr/rss",
      "raw": 50,
-     "newest": "2026-12-19T13:46"
+     "newest": "2026-12-19T14:05"
     }
    ]
   },
@@ -57,7 +57,7 @@
     {
      "feed": "https://www.novasports.gr/feed",
      "raw": 50,
-     "newest": "2026-12-19T13:50"
+     "newest": "2026-12-19T14:00"
     }
    ]
   },
@@ -79,7 +79,7 @@
     {
      "feed": "https://www.sport-fm.gr/list/2.feed",
      "raw": 20,
-     "newest": "2026-12-19T13:26"
+     "newest": "2026-12-19T14:02"
     },
     {
      "feed": "https://www.sport-fm.gr/list/3.feed",
@@ -93,13 +93,13 @@
    "feeds": [
     "https://www.sportday.gr/feed"
    ],
-   "items": 3,
+   "items": 5,
    "errors": [],
    "diag": [
     {
      "feed": "https://www.sportday.gr/feed",
      "raw": 16,
-     "newest": "2026-12-19T12:47"
+     "newest": "2026-12-19T14:03"
     }
    ]
   },
@@ -115,12 +115,12 @@
     {
      "feed": "https://sportime.gr/feed",
      "raw": 50,
-     "newest": "2026-12-19T13:25"
+     "newest": "2026-12-19T13:57"
     },
     {
      "feed": "https://sportime.gr/feed/news",
      "raw": 50,
-     "newest": "2026-12-19T13:25"
+     "newest": "2026-12-19T13:57"
     }
    ]
   },
@@ -136,7 +136,7 @@
     {
      "feed": "https://www.metrosport.gr/feed",
      "raw": 50,
-     "newest": "2026-12-19T13:45"
+     "newest": "2026-12-19T14:00"
     },
     {
      "feed": "https://www.metrosport.gr/feed/atom",
