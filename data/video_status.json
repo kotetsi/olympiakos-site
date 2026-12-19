@@ -1,5 +1,5 @@
 {
- "checked_at": "2026-12-19T06:31:21+00:00",
+ "checked_at": "2026-12-19T06:46:32+00:00",
  "channels": {
   "olympiacos-fc": {
    "name": "Olympiacos FC",
@@ -30,9 +30,9 @@
   "cosmote-tv": {
    "name": "COSMOTE TV",
    "channel_id": "UCm5qBjYuLgAxEv77PAhnodA",
-   "ok": false,
+   "ok": true,
    "items": 0,
-   "error": "HTTP Error 503: Service Unavailable"
+   "error": ""
   },
   "novasports": {
    "name": "Novasports",

@@ -1,7 +1,31 @@
 {
-"generated_at": "2026-12-19T06:31:18+00:00",
+"generated_at": "2026-12-19T06:46:30+00:00",
 "count": 400,
 "items": [
+{
+"title": "Ολυμπιακός: Πρόβλημα με Γιάρεμτσουκ ενόψει Παναιτωλικού",
+"url": "https://www.sdna.gr/podosfairo/1498238_olympiakos-problima-me-giaremtsoyk-enopsei-panaitolikoy",
+"source": "sdna",
+"source_name": "SDNA",
+"official": false,
+"published": "2026-12-19T06:38+00:00",
+"sport": "football",
+"snippet": "Η συμμετοχή του Ρόμαν Γιάρεμτσουκ στην αποστολή του Ολυμπιακού για το παιχνίδι με τον Παναιτωλικό θα κριθεί σήμερα.",
+"also": [],
+"id": "0c1198ea83ec"
+},
+{
+"title": "Ολυμπιακός: Σκασμένοι παίκτες, σκαστές πάσες και «σκασμός»",
+"url": "https://sportday.gr/blogs/depollas/369051_olympiakos-skasmenoi-paiktes-skastes-pases-kai-skasmos.html",
+"source": "sportday",
+"source_name": "Sportday",
+"official": false,
+"published": "2026-12-19T06:30+00:00",
+"sport": "basket",
+"snippet": "Το σοκαριστικό 13/1 της Παρτίζαν και ο Ολυμπιακός που δεν σοκάρεται ούτε όταν υπάρχει έλλειμμα ενέργειας. Ο Τζόουνς έδωσε οντότητα στο «5» στο δεύτερο μέρος…",
+"also": [],
+"id": "ee1a24665d42"
+},
 {
 "title": "Τζόζεφ: «Μάθημα για τον Ολυμπιακό αυτή η νίκη - Το θέμα είναι το αποτέλεσμα, όχι η προσωπική επίδοση»",
 "url": "http://www.sport-fm.gr/article/5168608",
@@ -5078,30 +5102,6 @@
 "snippet": "Ο Νίκος Ζέρβας σχολίασε από το Παρίσι για τον bwinΣΠΟΡ FM 94,6 τον τρόπο που ο Ολυμπιακός με ηγέτη τον Φουρνιέ ξεπέρασε με άνεση το εμπόδιο της Παρί.",
 "also": [],
 "id": "ffae34b3f565"
-},
-{
-"title": "Η κριτική των παικτών του Ολυμπιακού: Άμυνα από ατσάλι και Φουρνιέ... σαν το σπίτι του",
-"url": "https://www.sdna.gr/mpasket/1497112_i-kritiki-ton-paikton-toy-olympiakoy-amyna-apo-atsali-kai-foyrnie-san-spiti-toy",
-"source": "sdna",
-"source_name": "SDNA",
-"official": false,
-"published": "2026-12-15T22:15+00:00",
-"sport": "basket",
-"snippet": "Ο Ολυμπιακός με άμυνα ατσάλι βραχυκύκλωσε την Παρί, ο Φουρνιέ έπαιζε λες και βρισκόταν στο.. σπίτι του, με τους Μιλουτίνοφ και Τζόουνς να κυριαρχούν...",
-"also": [],
-"id": "6115e784ce3a"
-},
-{
-"title": "Το πανόραμα της Euroleague: Κορυφή για Ολυμπιακό, υποχώρησε η Ρεάλ",
-"url": "https://www.sdna.gr/mpasket/1497077_panorama-tis-euroleague-koryfi-gia-olympiako-ypohorise-i-real",
-"source": "sdna",
-"source_name": "SDNA",
-"official": false,
-"published": "2026-12-15T22:05+00:00",
-"sport": "basket",
-"snippet": "Ο Ολυμπιακός «στρογγυλοκάθισε» μόνος του στην κορυφή, μετά το διπλό στο Παρίσι, τουλάχιστον ως το αυριανό ματς του Παναθηναϊκού απέναντι στον Ερυθρό...",
-"also": [],
-"id": "f69d5ab62b2c"
 }
 ]
 }
