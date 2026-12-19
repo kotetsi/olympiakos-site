@@ -1,7 +1,43 @@
 {
-"generated_at": "2026-12-19T20:12:58+00:00",
+"generated_at": "2026-12-19T20:28:10+00:00",
 "count": 400,
 "items": [
+{
+"title": "Ο Παναθηναϊκός έχασε την ευκαιρία να πάρει ρεκόρ από τον Ολυμπιακό",
+"url": "https://www.gazzetta.gr/polo/a1-andron/2596679/o-panathinaikos-ehase-tin-eykairia-na-parei-rekor-apo-ton-olympiako",
+"source": "gazzetta",
+"source_name": "Gazzetta",
+"official": false,
+"published": "2026-12-19T20:16+00:00",
+"sport": "polo",
+"snippet": "Ο Παναθηναϊκός χαλάρωσε στο 4ο οκτάλεπτο στην εντός έδρας νίκη επί της Γλυφάδας με 30-6 κι έχασε την ευκαιρία να «σπάσει» το ρεκόρ μεγαλύτερης διαφοράς σε…",
+"also": [],
+"id": "42194cb1f214"
+},
+{
+"title": "Ο Χέινς πήρε πάνω του τον Ολυμπιακό και του έδωσε τη νίκη επί της Κηφισιάς με 3-0",
+"url": "https://www.sdna.gr/taxonomy/term/1498449_o-heins-pire-pano-toy-ton-olympiako-kai-toy-edose-ti-niki-epi-tis-kifisias-me",
+"source": "sdna",
+"source_name": "SDNA",
+"official": false,
+"published": "2026-12-19T20:15+00:00",
+"sport": "general",
+"snippet": "Οι ερυθρόλευκοι με τον Αμερικανό διαγώνιο σε μεγάλα κέφια πήραν μια εύκολη νίκη και ετοιμάζονται για τον τελικό της Τρίτης κόντρα στον Παναθηναϊκό",
+"also": [],
+"id": "0c67a48482d9"
+},
+{
+"title": "Ολυμπιακός: Θα ρίξει τα τσιμέντα αν έρθει ο Νικολάς Μπάρος Σελότο - Βίντεο",
+"url": "https://sportime.gr/podosfairo/olimpiakos-tha-rixi-ta-tsimenta-an-erthi-o-nikolas-baros-seloto-vinteo?utm_source=rss&utm_medium=feed&utm_campaign=feed_all",
+"source": "sportime",
+"source_name": "Sportime",
+"official": false,
+"published": "2026-12-19T20:07+00:00",
+"sport": "football",
+"snippet": "Ο Ολυμπιακός εξετάζει τον 20χρονο Νικολάς Μπάρος Σελότο της Χιμνάσια Λα Πλάτα ενώ παραμένει στο μεταγραφικό κάδρο ο Πέταρ Στάνιτς.",
+"also": [],
+"id": "3458b90f1869"
+},
 {
 "title": "Με 5 απουσίες η ΑΕΚ κόντρα στον Ολυμπιακό",
 "url": "https://www.sdna.gr/mpasket/1498356_me-5-apoysies-i-aek-kontra-ston-olympiako",
@@ -5043,42 +5079,6 @@
 "snippet": "Συναγερμός σήμανε στον Ολυμπιακό, κατά τη διάρκεια του τρίτου σετ του πρώτου τελικού για το Novibet League Cup «Νίκος Σαμαράς». Ο ακραίος των Πειραιωτών Μάρτιν…",
 "also": [],
 "id": "bf22b5f597ce"
-},
-{
-"title": "Ολυμπιακός: Κατάμεστη η SUNEL Arena με Παρτίζαν, στην τελική ευθεία για το sold out!",
-"url": "http://www.sport-fm.gr/article/5168043",
-"source": "sport-fm",
-"source_name": "Sport FM",
-"official": false,
-"published": "2026-12-16T17:58+00:00",
-"sport": "general",
-"snippet": "Μόλις 1.000 εισιτήρια απομένουν για την αναμέτρηση του Ολυμπιακού με την Παρτίζαν, με τους «ερυθρόλευκους» να βρίσκονται μια ανάσα από ακόμη ένα sold out στη…",
-"also": [],
-"id": "de11a8c821b5"
-},
-{
-"title": "Ολυμπιακός: Κοντά σε sold out κόντρα στην Παρτίζαν - Πόσα εισιτήρια έχουν απομείνει",
-"url": "https://www.gazzetta.gr/basketball/euroleague/2595772/olympiakos-konta-se-sold-out-kontra-stin-partizan-posa-eisitiria",
-"source": "gazzetta",
-"source_name": "Gazzetta",
-"official": false,
-"published": "2026-12-16T17:53+00:00",
-"sport": "basket",
-"snippet": "Βροντερό παρών αναμένεται να δώσουν οι φίλοι του Ολυμπιακού στο παιχνίδι με την Παρτίζαν.",
-"also": [],
-"id": "39ee86bab547"
-},
-{
-"title": "Ολυμπιακός: Ολοταχώς για sold - out με Παρτίζαν",
-"url": "https://www.sdna.gr/mpasket/1497377_olympiakos-olotahos-gia-sold-out-me-partizan",
-"source": "sdna",
-"source_name": "SDNA",
-"official": false,
-"published": "2026-12-16T17:51+00:00",
-"sport": "basket",
-"snippet": "Κατάμεστη αναμένεται να είναι η Sunel Arena για την αναμέτρηση του Ολυμπιακού κόντρα στην Παρτίζαν, καθώς όπως ενημέρωσε η «ερυθρόλευκη» ΚΑΕ, μόλις...",
-"also": [],
-"id": "5f108518c7a5"
 }
 ]
 }
