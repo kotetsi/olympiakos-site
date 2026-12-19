@@ -1,7 +1,31 @@
 {
-"generated_at": "2026-12-19T12:36:27+00:00",
+"generated_at": "2026-12-19T12:51:44+00:00",
 "count": 400,
 "items": [
+{
+"title": "Ολυμπιακός: Η παρακάμερα από τη νίκη κόντρα στην Παρτιζάν (vid)",
+"url": "https://www.sdna.gr/mpasket/1498310_olympiakos-i-parakamera-apo-ti-niki-kontra-stin-partizan-vid",
+"source": "sdna",
+"source_name": "SDNA",
+"official": false,
+"published": "2026-12-19T12:44+00:00",
+"sport": "basket",
+"snippet": "Δείτε την «ερυθρόλευκη» παρακάμερα από τη νίκη του Ολυμπιακού απέναντι στην Παρτιζάν.",
+"also": [],
+"id": "8a21f8a4136d"
+},
+{
+"title": "Ολυμπιακός Β - ΠΑΟΚ Β",
+"url": "https://www.sdna.gr/podosfairo/1497929_olympiakos-b-paok-b",
+"source": "sdna",
+"source_name": "SDNA",
+"official": false,
+"published": "2026-12-19T12:40+00:00",
+"sport": "football",
+"snippet": "Ορισμένοι έχουν ήδη εξασφαλίσει τις υπηρεσίες ειδικών διαπραγματευτών για την περίπτωση που πέσουν θύματα εκβιασμού από χάκερ. Αλλοι ζητούν από τους...",
+"also": [],
+"id": "8d696914f0fa"
+},
 {
 "title": "Live Streaming: Ολυμπιακός Β’ – ΠΑΟΚ Β’",
 "url": "https://www.ertsports.gr/podosfairo/super-league-2/live-streaming-olympiakos-v-paok-v/",
@@ -5079,30 +5103,6 @@
 "snippet": "Ο Σακίλ ΜακΚίσικ έφτασε το πρωί στην Ελλάδα από την Τουρκία για να ξεκινήσει η δεύτερη θητεία του στον Ολυμπιακό! The post Shaq is back: Ο Ολυμπιακός…",
 "also": [],
 "id": "0fca55255400"
-},
-{
-"title": "Ολυμπιακός: Στην Αθήνα και ξανά με τα ερυθρόλευκα ο Μακκίσικ",
-"url": "https://sportday.gr/basket/368740_olympiakos-stin-athina-kai-ksana-me-ta-erythrolefka-o-makkisik.html",
-"source": "sportday",
-"source_name": "Sportday",
-"official": false,
-"published": "2026-12-16T07:27+00:00",
-"sport": "basket",
-"snippet": "Ο Σακίλ ΜακΚίσικ αφίχθηκε νωρίς το πρωί στο αεροδρόμιο για να ξεκινήσει τη δεύτερη θητεία του στον Ολυμπιακό, φορώντας ξανά τα αγαπημένα του ερυθρόλευκα",
-"also": [],
-"id": "04eea4be0db7"
-},
-{
-"title": "Ολυμπιακός - Μέλε: Τι εκτιμούν στη Γερμανία για το μέλλον του",
-"url": "https://www.gazzetta.gr/football/superleague/2595510/olympiakos-mele-ti-ektimoyn-sti-germania-gia-mellon-toy",
-"source": "gazzetta",
-"source_name": "Gazzetta",
-"official": false,
-"published": "2026-12-16T07:21+00:00",
-"sport": "football",
-"snippet": "Ο 29χρονος Δανός ακραίος μπακ παραμένει στη μεταγραφική επικαιρότητα στη Γερμανία. Τι γράφεται για το μέλλον του και τον Ολυμπιακό.",
-"also": [],
-"id": "df94443fcce5"
 }
 ]
 }
