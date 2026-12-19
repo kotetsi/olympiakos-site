@@ -1,7 +1,31 @@
 {
-"generated_at": "2026-12-19T08:33:16+00:00",
+"generated_at": "2026-12-19T08:48:25+00:00",
 "count": 400,
 "items": [
+{
+"title": "Ολυμπιακός: Προχωρούν οι επαφές στα μεταγραφικά",
+"url": "https://www.novasports.gr/sport/podosfairo/event/super-league-1/article/15297937/olympiakos-proxoroun-oi-epafes-sta-metagrafika/",
+"source": "novasports",
+"source_name": "Novasports",
+"official": false,
+"published": "2026-12-19T08:46+00:00",
+"sport": "football",
+"snippet": "Οι Πειραιώτες έχουν στρέψει την προσοχή του στην απόκτηση ενός παίκτη για τον άξονα της μεσαία γραμμής, καθώς εκεί θεωρεί πως χρειάζεται ενίσχυση η ομάδα του ο…",
+"also": [],
+"id": "1caf473f2d30"
+},
+{
+"title": "Ο σίγουρος «φευγάτος» του Ολυμπιακού τον Ιανουάριο",
+"url": "https://www.sdna.gr/podosfairo/1498060_o-sigoyros-feygatos-toy-olympiakoy-ton-ianoyario",
+"source": "sdna",
+"source_name": "SDNA",
+"official": false,
+"published": "2026-12-19T08:44+00:00",
+"sport": "football",
+"snippet": "Ο Ιανουάριος πλησιάζει και ο Ιμανόλ έχει αρχίσει να παίρνει τις αποφάσεις του για το ρόστερ του Ολυμπιακού.",
+"also": [],
+"id": "4d7ca6149cb2"
+},
 {
 "title": "Πρωινός Τύπος (19/12): «Επέστρεψε για τα καλά στο ευρωπαϊκό προσκήνιο - Η σκληράδα έδωσε τη νίκη στον Ολυμπιακό»",
 "url": "https://www.sdna.gr/podosfairo/1498249_proinos-typos-19/12-epestrepse-gia-ta-kala-sto-eyropaiko-proskinio-i-sklirada",
@@ -5078,30 +5102,6 @@
 "snippet": "Ο Γιώργος Μπαρτζώκας παρέδωσε μαθήματα τακτικής στο Παρίσι και ο Νίκολα Μιλουτίνοφ μεταμόρφωσε τον Ολυμπιακό στη μεγάλη εκτός έδρας νίκη του επί της Παρί.",
 "also": [],
 "id": "9e5d9659eb3a"
-},
-{
-"title": "Ολυμπιακός: Ο Μπαρτζώκας ανακοίνωσε πότε είναι η επιστροφή του Βεζένκοφ",
-"url": "https://sportime.gr/basket/olimpiakos-o-bartzokas-anakinose-pote-ine-i-epistrofi-tou-vezenkof?utm_source=rss&utm_medium=feed&utm_campaign=feed_all",
-"source": "sportime",
-"source_name": "Sportime",
-"official": false,
-"published": "2026-12-15T22:36+00:00",
-"sport": "basket",
-"snippet": "Ο Γιώργος Μπαρτζώκας ανακοίνωσε την επιστροφή του Σάσα Βεζένκοφ στην αναμέτρηση του Ολυμπιακού με την Παρτίζαν στη EuroLeague.",
-"also": [],
-"id": "bd7cc3a0f427"
-},
-{
-"title": "Ολυμπιακός: Τα highlights της νίκης επί της Παρί",
-"url": "https://sportday.gr/video/368730_olympiakos-ta-highlights-tis-nikis-epi-tis-pari.html",
-"source": "sportday",
-"source_name": "Sportday",
-"official": false,
-"published": "2026-12-15T22:35+00:00",
-"sport": "basket",
-"snippet": "",
-"also": [],
-"id": "9e7bb334fe3e"
 }
 ]
 }
