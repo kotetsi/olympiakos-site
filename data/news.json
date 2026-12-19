@@ -1,7 +1,19 @@
 {
-"generated_at": "2026-12-19T21:13:53+00:00",
+"generated_at": "2026-12-19T21:29:05+00:00",
 "count": 400,
 "items": [
+{
+"title": "Πώς ο Κώστας Μανωλάς θα φέρει 20 εκατομμύρια στον Ολυμπιακό",
+"url": "https://www.sdna.gr/monimes-stiles/paraskinia/1498476_pos-o-kostas-manolas-tha-ferei-20-ekatommyria-ston-olympiako",
+"source": "sdna",
+"source_name": "SDNA",
+"official": false,
+"published": "2026-12-19T21:14+00:00",
+"sport": "general",
+"snippet": "Ο παίκτης που αποτέλεσε μια επιτυχημένη κίνηση του Ολυμπιακού από το τμήμα scouting και με την υποστήριξη του Κώστα Μανωλά, για να φτάσει πλέον να...",
+"also": [],
+"id": "62f60e02af4f"
+},
 {
 "title": "Ο Παναθηναϊκός έχασε την ευκαιρία να πάρει ρεκόρ από τον Ολυμπιακό",
 "url": "https://www.gazzetta.gr/polo/a1-andron/2596679/o-panathinaikos-ehase-tin-eykairia-na-parei-rekor-apo-ton-olympiako",
@@ -97,6 +109,18 @@
 "snippet": "Με πρώτο σκόρερ τον Τζέικ Χέινς, ο οποίος σημείωσε 17 πόντους με 4 άσσους, και με υπεροχή σε σερβίς και μπλοκ, ο Ολυμπιακός ΟΝΕΧ νίκησε την Κηφισιά με 3-0…",
 "also": [],
 "id": "4ba3518ce433"
+},
+{
+"title": "Ο Ολυμπιακός “καθάρισε” την Κηφισιά πριν τη ρεβάνς των τελικών του League Cup με τον Παναθηναϊκό (highlights)",
+"url": "https://www.ertsports.gr/bolei/volley-league/o-olympiakos-katharise-tin-kifisia-prin-ti-revans-ton-telikon-tou-league-cup-me-ton-panathinaiko-highlights/",
+"source": "ertsports",
+"source_name": "ERT Sports",
+"official": false,
+"published": "2026-12-19T19:44+00:00",
+"sport": "volley",
+"snippet": "Με πρώτο σκόρερ τον Τζέικ Χέινς, ο οποίος σημείωσε 17 πόντους με 4 άσσους, και με υπεροχή σε σερβίς και μπλοκ, ο Ολυμπιακός ΟΝΕΧ νίκησε την Κηφισιά με 3-0…",
+"also": [],
+"id": "2430f86d186d"
 },
 {
 "title": "Super League - Βαθμολογία: Στο -4 από ΑΕΚ και Ολυμπιακό ο ΠΑΟΚ",
@@ -5055,30 +5079,6 @@
 "snippet": "Ο Παναθηναϊκός έκανε το πρώτο βήμα για την κατάκτηση του League Cup «Νίκος Σαμαράς», επικρατώντας με 3-1 σετ του Ολυμπιακού στο κατάμεστο Μετς. Οι «πράσινοι»…",
 "also": [],
 "id": "7a9b5a732257"
-},
-{
-"title": "Παναθηναϊκός – Ολυμπιακός 3-1: Έκαναν το πρώτο βήμα για το Λιγκ Καπ οι “πράσινοι” (highlights)",
-"url": "https://www.ertsports.gr/bolei/panathinaikos-olympiakos-3-1-ekanan-to-proto-vima-gia-to-ligk-kap-oi-prasinoi-highlights/",
-"source": "ertsports",
-"source_name": "ERT Sports",
-"official": false,
-"published": "2026-12-16T18:10+00:00",
-"sport": "general",
-"snippet": "Ο Παναθηναϊκός επικράτησε με 3-1 σετ του Ολυμπιακού στον πρώτο τελικό για το Λιγκ Καπ Νίκος Σαμαράς και πήρε έτσι το προβάδισμα για την κατάκτηση του τροπαίου…",
-"also": [],
-"id": "5b319afb3293"
-},
-{
-"title": "Αγωνία στον Ολυμπιακό με Ατανάσοφ",
-"url": "https://www.novasports.gr/sport/bolei/event/greece-volei-league-cup/article/15292838/agonia-ston-olympiako-me-atanasof/",
-"source": "novasports",
-"source_name": "Novasports",
-"official": false,
-"published": "2026-12-16T18:06+00:00",
-"sport": "general",
-"snippet": "Συναγερμός σήμανε στον Ολυμπιακό, κατά τη διάρκεια του τρίτου σετ του πρώτου τελικού για το Novibet League Cup «Νίκος Σαμαράς». Ο ακραίος των Πειραιωτών Μάρτιν…",
-"also": [],
-"id": "bf22b5f597ce"
 }
 ]
 }
