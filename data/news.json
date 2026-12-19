@@ -1,5 +1,5 @@
 {
-"generated_at": "2026-12-19T18:57:01+00:00",
+"generated_at": "2026-12-19T19:12:12+00:00",
 "count": 400,
 "items": [
 {
@@ -35,7 +35,15 @@
 "published": "2026-12-19T18:29+00:00",
 "sport": "football",
 "snippet": "Οι οπαδοί του Ολυμπιακού ετοιμάζονται για ένα ακόμα sold out.",
-"also": [],
+"also": [
+{
+"source": "sportday",
+"source_name": "Sportday",
+"url": "https://sportday.gr/podosfairo/369120_olympiakos-pros-sold-out-to-mats-me-ton-panaitoliko.html",
+"title": "Ολυμπιακός: Προς sold out το ματς με τον Παναιτωλικό",
+"published": "2026-12-19T19:04+00:00"
+}
+],
 "id": "20e16efdc276"
 },
 {
