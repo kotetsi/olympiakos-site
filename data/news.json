@@ -1,7 +1,19 @@
 {
-"generated_at": "2026-12-19T17:25:38+00:00",
+"generated_at": "2026-12-19T17:40:50+00:00",
 "count": 400,
 "items": [
+{
+"title": "Παναθηναϊκός - Ολυμπιακός: Δύσκολα στο ντέρμπι ο Γιαμπουσέλε",
+"url": "https://www.gazzetta.gr/basketball/basket-league/2596627/panathinaikos-olympiakos-dyskola-sto-ntermpi-o-giampoysele",
+"source": "gazzetta",
+"source_name": "Gazzetta",
+"official": false,
+"published": "2026-12-19T17:38+00:00",
+"sport": "basket",
+"snippet": "Η διάγνωση του τραυματισμού του Γκερσόν Γιαμπουσέλε καθιστά τη συμμετοχή του αμφίβολη για το ντέρμπι με τον Ολυμπιακό.",
+"also": [],
+"id": "6455350f9300"
+},
 {
 "title": "Ολυμπιακός - Μαρκόπουλο 3-0: Άνετη νίκη οι «ερυθρόλευκες»",
 "url": "https://www.gazzetta.gr/volleyball/volley-league-gynaikon/2596621/olympiakos-markopoylo-3-0-aneti-niki-oi-erythroleykes",
@@ -13,6 +25,18 @@
 "snippet": "Με τον Μπράνκο Κοβάτσεβιτς να ξεκουράζει την Μπάνιστερ και η Ανδρικοπούλου να είναι πρώτη σκόρερ, ο Ολυμπιακός δεν είχε πρόβλημα να επικρατήσει με 3-0 του…",
 "also": [],
 "id": "ad9bc600b8e6"
+},
+{
+"title": "Ολυμπιακός: Στο κάδρο της Χάποελ ο Τάιλερ Ντόρσεϊ - Τι αλλάζει για τον ΠΑΟΚ",
+"url": "https://sportime.gr/basket/olimpiakos-sto-kadro-tis-chapoel-o-tailer-ntorsei-ti-allazi-gia-ton-paok?utm_source=rss&utm_medium=feed&utm_campaign=feed_all",
+"source": "sportime",
+"source_name": "Sportime",
+"official": false,
+"published": "2026-12-19T17:20+00:00",
+"sport": "basket",
+"snippet": "Το περιβάλλον του Τάιλερ Ντόρσεϊ προωθεί την προοπτική της Χάποελ Τελ Αβίβ, δημιουργώντας νέα μεταγραφικά δεδομένα για τον Ολυμπιακό και τον ΠΑΟΚ.",
+"also": [],
+"id": "3ef88a4ae027"
 },
 {
 "title": "Live Streaming: Ολυμπιακός – Κηφισιά",
@@ -5055,30 +5079,6 @@
 "snippet": "Μακριά από τις τέσσερις γραμμές του γηπέδου, τέσσερις ποδοσφαιριστές του Ολυμπιακού μοίρασαν χαμόγελα στους μικρούς ασθενείς του Ιατρικού Κέντρου...",
 "also": [],
 "id": "ee359907dead"
-},
-{
-"title": "Ολυμπιακός: Ο Γιαζίτσι επιστρέφει και ο Αλγκουαθίλ τον περιμένει!",
-"url": "https://www.gazzetta.gr/football/superleague/2595531/olympiakos-o-giazitsi-epistrefei-kai-o-algkoyathil-ton-perimenei",
-"source": "gazzetta",
-"source_name": "Gazzetta",
-"official": false,
-"published": "2026-12-16T15:17+00:00",
-"sport": "football",
-"snippet": "Ο Αλέξης Βιρβίλης εξηγεί στο blog του στο gazzetta.gr όλα όσα σηματοδοτεί η επιστροφή του Γιουσούφ Γιαζίτσι στις προπονήσεις.",
-"also": [],
-"id": "03b163180003"
-},
-{
-"title": "Ολυμπιακός: Σφήνα της Λα Κορούνια και πρόσκληση στον Αντρέ Λουίζ",
-"url": "https://www.sdna.gr/podosfairo/1497342_olympiakos-sfina-tis-la-koroynia-kai-prosklisi-ston-antre-loyiz",
-"source": "sdna",
-"source_name": "SDNA",
-"official": false,
-"published": "2026-12-16T15:03+00:00",
-"sport": "football",
-"snippet": "Η ισπανική ομάδα μπαίνει δυναμικά στη διεκδίκηση του 20χρονου χαφ της Κορίνθιανς, την ώρα που η Νάπολι εντείνει τις προσπάθειες για την απόκτησή του....",
-"also": [],
-"id": "108af486560e"
 }
 ]
 }
