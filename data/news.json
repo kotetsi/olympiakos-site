@@ -1,7 +1,19 @@
 {
-"generated_at": "2026-12-19T21:59:33+00:00",
+"generated_at": "2026-12-19T22:14:56+00:00",
 "count": 400,
 "items": [
+{
+"title": "Ολυμπιακός: Έχει και κάτι να περιμένει",
+"url": "https://sportday.gr/basket/369136_olympiakos-echei-kai-kati-na-perimenei.html",
+"source": "sportday",
+"source_name": "Sportday",
+"official": false,
+"published": "2026-12-19T22:00+00:00",
+"sport": "basket",
+"snippet": "Ο Ζαν Μοντέρο λείπει, ο Νίκολα Μιλουτίνοφ απέχει... καμιά 20ρια παίκτες από τον κορυφαίο σέντερ της διοργάνωσης, οι υπόλοιποι ψηλοί δεν έχουν ξεφύγει από τη…",
+"also": [],
+"id": "0c934a300a43"
+},
 {
 "title": "Πώς ο Κώστας Μανωλάς θα φέρει 20 εκατομμύρια στον Ολυμπιακό",
 "url": "https://www.sdna.gr/monimes-stiles/paraskinia/1498476_pos-o-kostas-manolas-tha-ferei-20-ekatommyria-ston-olympiako",
@@ -5067,18 +5079,6 @@
 "snippet": "Ο Παναθηναϊκός επικράτησε με 3-1 σετ του Ολυμπιακού στον πρώτο τελικό για το Λιγκ Καπ Νίκος Σαμαράς και πήρε έτσι το προβάδισμα για την κατάκτηση του τροπαίου…",
 "also": [],
 "id": "8231c996eab6"
-},
-{
-"title": "Παναθηναϊκός – Ολυμπιακός 3-1 σετ: Πράσινη κυριαρχία και ραντεβού τίτλου στου Ρέντη (videos)",
-"url": "https://www.novasports.gr/sport/bolei/event/greece-volei-league-cup/article/15292837/panathinaikos-olympiakos-3-1-set-prasini-kyriarxia-kai-rantevou-titlou-stou-renti-videos/",
-"source": "novasports",
-"source_name": "Novasports",
-"official": false,
-"published": "2026-12-16T18:10+00:00",
-"sport": "football",
-"snippet": "Ο Παναθηναϊκός έκανε το πρώτο βήμα για την κατάκτηση του League Cup «Νίκος Σαμαράς», επικρατώντας με 3-1 σετ του Ολυμπιακού στο κατάμεστο Μετς. Οι «πράσινοι»…",
-"also": [],
-"id": "7a9b5a732257"
 }
 ]
 }
