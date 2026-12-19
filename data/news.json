@@ -1,7 +1,31 @@
 {
-"generated_at": "2026-12-19T08:18:05+00:00",
+"generated_at": "2026-12-19T08:33:16+00:00",
 "count": 400,
 "items": [
+{
+"title": "Πρωινός Τύπος (19/12): «Επέστρεψε για τα καλά στο ευρωπαϊκό προσκήνιο - Η σκληράδα έδωσε τη νίκη στον Ολυμπιακό»",
+"url": "https://www.sdna.gr/podosfairo/1498249_proinos-typos-19/12-epestrepse-gia-ta-kala-sto-eyropaiko-proskinio-i-sklirada",
+"source": "sdna",
+"source_name": "SDNA",
+"official": false,
+"published": "2026-12-19T08:26+00:00",
+"sport": "football",
+"snippet": "Ο ευρωπαϊκός χαρακτήρας που έδειξε ο Παναθηναϊκός αναλύεται από τον Τύπο, όπως και οι νίκες των «αιώνιων» χθες στη Euroleague.",
+"also": [],
+"id": "4b2f7f4bb6ea"
+},
+{
+"title": "Διαμαρτυρία της Παρτιζάν στην Ευρωλίγκα για τη διαιτησία με τον Ολυμπιακό",
+"url": "http://www.sport-fm.gr/article/5168660",
+"source": "sport-fm",
+"source_name": "Sport FM",
+"official": false,
+"published": "2026-12-19T08:17+00:00",
+"sport": "basket",
+"snippet": "Δυσαρέσκεια με επίσημο τρόπο από την Παρτιζάν για τη διαιτησία με τον Ολυμπιακό.",
+"also": [],
+"id": "0b6832eade41"
+},
 {
 "title": "Παρτιζάν: Διαμαρτυρίες στη EuroLeague για τη διαιτησία με τον Ολυμπιακό",
 "url": "https://sportday.gr/basket/369058_partizan-diamartyries-sti-euroleague-gia-ti-diaitisia-me-ton-olympiako.html",
@@ -5078,30 +5102,6 @@
 "snippet": "",
 "also": [],
 "id": "9e7bb334fe3e"
-},
-{
-"title": "Προπονητής Παρί: «Χάσαμε πολλά σουτ, ίσως φταίει και η κούραση...»",
-"url": "http://www.sport-fm.gr/article/5167882",
-"source": "sport-fm",
-"source_name": "Sport FM",
-"official": false,
-"published": "2026-12-15T22:34+00:00",
-"sport": "general",
-"snippet": "Τα αίτια της ήττας από τον Ολυμπιακό και τον τερματισμό του σερί των εννέα νικών προσπάθησε να βρει ο κόουτς της Παρί, Μαξίμ Λεφέβρ, μετά το ματς με τους…",
-"also": [],
-"id": "2e64b7be3916"
-},
-{
-"title": "Ολυμπιακός: Το update του Μπαρτζώκα για τον Βεζένκοφ – Πότε θα είναι έτοιμος",
-"url": "https://sportday.gr/basket/368728_olympiakos-to-update-tou-mpartzoka-gia-ton-vezenkof-pote-tha-einai-etoimos.html",
-"source": "sportday",
-"source_name": "Sportday",
-"official": false,
-"published": "2026-12-15T22:33+00:00",
-"sport": "basket",
-"snippet": "",
-"also": [],
-"id": "ac53c99c033c"
 }
 ]
 }
