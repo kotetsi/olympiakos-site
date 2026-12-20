@@ -1,7 +1,31 @@
 {
-"generated_at": "2026-12-20T11:41:59+00:00",
+"generated_at": "2026-12-20T11:57:12+00:00",
 "count": 400,
 "items": [
+{
+"title": "Εδώ και τώρα εκλογές: Ο Ολυμπιακός εκτέλεσε μια βολή στο πρώτο ημίχρονο με την ΑΕΚ!",
+"url": "https://www.sdna.gr/mpasket/1498611_edo-kai-tora-ekloges-o-olympiakos-ektelese-mia-boli-sto-proto-imihrono-me-tin-aek",
+"source": "sdna",
+"source_name": "SDNA",
+"official": false,
+"published": "2026-12-20T11:48+00:00",
+"sport": "basket",
+"snippet": "Ένα γεγονός από αυτά που δεν συμβαίνουν συχνά την τελευταία πενταετία καταγράφηκε στο ΑΕΚ-Ολυμπιακός, με τους ερυθρόλευκους να έχουν πάει μια φορά...",
+"also": [],
+"id": "e6ea6a6f432f"
+},
+{
+"title": "ΑΕΚ – Ολυμπιακός: Η πιο όμορφη φάση του πρώτου ημιχρόνου (vid)",
+"url": "https://www.novasports.gr/sport/mpasket/event/basket-league/article/15300321/aek-olympiakos-i-pio-omorfi-fasi-tou-protou-imixronou-vid/",
+"source": "novasports",
+"source_name": "Novasports",
+"official": false,
+"published": "2026-12-20T11:43+00:00",
+"sport": "basket",
+"snippet": "",
+"also": [],
+"id": "514aa41dcb9c"
+},
 {
 "title": "ΑΕΚ – Ολυμπιακός: Το πρώτο “ερυθρόλευκο” προβάδισμα (vid)",
 "url": "https://www.novasports.gr/mpasket/article/15300309/aek-olympiakos-to-proto-erythroleyko-provadisma-vid/",
@@ -5071,30 +5095,6 @@
 "snippet": "Μια πολύ σημαντική αναμέτρηση περιμένει την ομάδα βόλεϊ γυναικών του Ολυμπιακού, στο πλαίσιο της φάσης των \"16\" του Challenge Cup. Οι \"ερυθρόλευκες\"…",
 "also": [],
 "id": "3d0c17a60507"
-},
-{
-"title": "Ολυμπιακός: Το ντέρμπι με την ΑΕΚ κρίνει τις μεταγραφές - Στο προσκήνιο Νους, Αθανασίου και Ντομίνγκες",
-"url": "http://www.sport-fm.gr/article/5168141",
-"source": "sport-fm",
-"source_name": "Sport FM",
-"official": false,
-"published": "2026-12-17T05:57+00:00",
-"sport": "football",
-"snippet": "Ο Ολυμπιακός ετοιμάζει τις πρώτες κινήσεις του Ιανουαρίου, με Νους, Αθανασίου και Ντομίνγκες στο προσκήνιο.",
-"also": [],
-"id": "bc401323ee79"
-},
-{
-"title": "Ολυμπιακός: Ο Τζόουνς τον πλήγωσε στο ΣΕΦ, τον κράτησε πρώτο",
-"url": "https://sportime.gr/panathinaikos/olimpiakos-o-tzoouns-ton-pligose-sto-sef-ton-kratise-proto?utm_source=rss&utm_medium=feed&utm_campaign=feed_all",
-"source": "sportime",
-"source_name": "Sportime",
-"official": false,
-"published": "2026-12-17T05:36+00:00",
-"sport": "basket",
-"snippet": "Ο Κρις Τζόουνς με δύο καθοριστικά τρίποντα απέναντι στους αιωνίους άλλαξε τη μάχη της κορυφής και έδωσε νέο βάρος στη μεταγραφική συζήτηση του Ολυμπιακού.",
-"also": [],
-"id": "6b892ec776f5"
 }
 ]
 }
