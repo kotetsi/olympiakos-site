@@ -1,7 +1,31 @@
 {
-"generated_at": "2026-12-20T15:15:24+00:00",
+"generated_at": "2026-12-20T15:30:32+00:00",
 "count": 400,
 "items": [
+{
+"title": "Live: Ολυμπιακός – Παναιτωλικός & Παναθηναϊκός – Ηρακλής (audio)",
+"url": "https://www.ertsports.gr/super-league/live-olympiakos-panaitolikos-panathinaikos-iraklis-audio/",
+"source": "ertsports",
+"source_name": "ERT Sports",
+"official": false,
+"published": "2026-12-20T15:25+00:00",
+"sport": "football",
+"snippet": "Ο Ολυμπιακός υποδέχεται τον Παναιτωλικό και ο Παναθηναϊκός τον Ηρακλή για τη 15η αγωνιστική της Super League, με την ΕΡΑ ΣΠΟΡ να μεταδίδει και τις δύο…",
+"also": [],
+"id": "d1c4c49233a3"
+},
+{
+"title": "Ολυμπιακός-Παναιτωλικός: Δεν μέτρησε το γκολ του Γκονζάλες, μετά από έλεγχο του VAR (vid)",
+"url": "https://www.sdna.gr/podosfairo/1498672_olympiakos-panaitolikos-den-metrise-gkol-toy-gkonzales-meta-apo-elegho-toy-var",
+"source": "sdna",
+"source_name": "SDNA",
+"official": false,
+"published": "2026-12-20T15:18+00:00",
+"sport": "football",
+"snippet": "Ο Γκονσάλες ήταν πιο πίσω από την άμυνα του Παναιτωλικού, όπως διαπιστώθηκε από τον έλεγχο του VAR και έτσι δεν μέτρησε το γρήγορο τέρμα του...",
+"also": [],
+"id": "bc6c621fa1e0"
+},
 {
 "title": "Ολυμπιακός - Παναιτωλικός: Το γκολ του Αρμάντο Γκονζάλες που ακυρώθηκε",
 "url": "https://www.gazzetta.gr/football/superleague/2596836/olympiakos-panaitolikos-gkol-toy-armanto-gkonzales-poy-akyrothike",
@@ -5079,30 +5103,6 @@
 "snippet": "Την περίπτωση του Κίτον Γουάλας φέρεται να εξετάζει ο Ολυμπιακός, σύμφωνα με δημοσίευμα του ισραηλινού Sport5, στο πλαίσιο της αναζήτησης λύσεων για ...",
 "also": [],
 "id": "08553625807c"
-},
-{
-"title": "Ισραήλ: «Ο Ολυμπιακός θέλει τον Κίτον Γουάλας»",
-"url": "https://sportday.gr/podosfairo/368887_israil-o-olympiakos-thelei-ton-kiton-goualas.html",
-"source": "sportday",
-"source_name": "Sportday",
-"official": false,
-"published": "2026-12-17T12:29+00:00",
-"sport": "football",
-"snippet": "Δημοσίευμα στο Ισραήλ αναφέρεται σε ενδιαφέρον του Ολυμπιακού για τον Κίτον Γουάλας της Μακάμπι Τελ Αβίβ",
-"also": [],
-"id": "553af4c6a10a"
-},
-{
-"title": "Παναιτωλικός: Πήρε εισιτήρια για το ματς με τον Ολυμπιακό στο Φάληρο",
-"url": "https://www.gazzetta.gr/football/superleague/2595954/panaitolikos-pire-eisitiria-gia-mats-me-ton-olympiako-sto-faliro",
-"source": "gazzetta",
-"source_name": "Gazzetta",
-"official": false,
-"published": "2026-12-17T12:26+00:00",
-"sport": "football",
-"snippet": "Ο Παναιτωλικός εξασφάλισε εισιτήρια για την εκτός έδρας αναμέτρηση με τον Ολυμπιακό, στο τελευταίο ματς των Αγρινιωτών για το 2026.",
-"also": [],
-"id": "7d7a5d2526d1"
 }
 ]
 }
