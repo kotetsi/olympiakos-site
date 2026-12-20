@@ -1,7 +1,31 @@
 {
-"generated_at": "2026-12-20T11:57:12+00:00",
+"generated_at": "2026-12-20T12:12:36+00:00",
 "count": 400,
 "items": [
+{
+"title": "ΑΕΚ-Ολυμπιακός: Κράξιμο σε Μπαρτζώκα και απομάκρυνση οπαδού",
+"url": "https://www.metrosport.gr/aek-olympiakos-kraximo-se-mpartzoka-kai-apomakrynsi-opadoy-1337686",
+"source": "metrosport",
+"source_name": "Metrosport",
+"official": false,
+"published": "2026-12-20T12:05+00:00",
+"sport": "general",
+"snippet": "Ένταση επικράτησε, για λίγο, με πρωταγωνιστή τον Γιώργο Μπαρτζώκα στη SUNEL Arena στην αναμέτρηση της ΑΕΚ με τον Ολυμπιακό. Ο τεχνικός του Ολυμπιακού ...",
+"also": [],
+"id": "991c2d78235d"
+},
+{
+"title": "Παναθηναϊκός: Ο καλύτερος πάγκος της EuroLeague - Τελείως διαφορετική φιλοσοφία ο Ολυμπιακός",
+"url": "https://sportime.gr/basket/panathinaikos-o-kaliteros-pagkos-tis-euroleague-telios-diaforetiki-filosofia-o-olimpiakos?utm_source=rss&utm_medium=feed&utm_campaign=feed_all",
+"source": "sportime",
+"source_name": "Sportime",
+"official": false,
+"published": "2026-12-20T11:52+00:00",
+"sport": "basket",
+"snippet": "Ο Παναθηναϊκός έχει τον παραγωγικότερο πάγκο της EuroLeague με 48,7 πόντους ανά αγώνα, ενώ ο Ολυμπιακός πραγματοποιεί τις λιγότερες αλλαγές.",
+"also": [],
+"id": "48c14b4ead56"
+},
 {
 "title": "Εδώ και τώρα εκλογές: Ο Ολυμπιακός εκτέλεσε μια βολή στο πρώτο ημίχρονο με την ΑΕΚ!",
 "url": "https://www.sdna.gr/mpasket/1498611_edo-kai-tora-ekloges-o-olympiakos-ektelese-mia-boli-sto-proto-imihrono-me-tin-aek",
@@ -5071,30 +5095,6 @@
 "snippet": "Η Ιντερνασιονάλ δεν υποχρεώνεται να αγοράσει τον Αλεράντρο, σύμφωνα με το Globo. Τι αναφέρει η ΤΣΣΚΑ Μόσχας για τον δανεισμό και γιατί αφορά τον Ολυμπιακό.",
 "also": [],
 "id": "7221ec0a98e3"
-},
-{
-"title": "Ολυμπιακός: Στο προσκήνιο Νους και Αθανασίου ενόψει Ιανουαρίου",
-"url": "https://www.sdna.gr/podosfairo/1497549_olympiakos-sto-proskinio-noys-kai-athanasioy-enopsei-ianoyarioy",
-"source": "sdna",
-"source_name": "SDNA",
-"official": false,
-"published": "2026-12-17T07:04+00:00",
-"sport": "football",
-"snippet": "Οι «ερυθρόλευκοι» προετοιμάζουν τις πρώτες κινήσεις τους ενόψει του μεταγραφικού παραθύρου του Ιανουαρίου, με το ντέρμπι απέναντι στην ΑΕΚ να παίζει...",
-"also": [],
-"id": "dae0991078da"
-},
-{
-"title": "Πρώτη “μάχη” του Ολυμπιακού με τη Βίρτους Λε Κανέ",
-"url": "https://www.ertsports.gr/bolei/proti-maxi-tou-olympiakou-me-ti-virtous-le-kane/",
-"source": "ertsports",
-"source_name": "ERT Sports",
-"official": false,
-"published": "2026-12-17T07:02+00:00",
-"sport": "volley",
-"snippet": "Μια πολύ σημαντική αναμέτρηση περιμένει την ομάδα βόλεϊ γυναικών του Ολυμπιακού, στο πλαίσιο της φάσης των \"16\" του Challenge Cup. Οι \"ερυθρόλευκες\"…",
-"also": [],
-"id": "3d0c17a60507"
 }
 ]
 }
