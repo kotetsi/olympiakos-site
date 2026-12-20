@@ -1,5 +1,5 @@
 {
-"generated_at": "2026-12-20T08:24:25+00:00",
+"generated_at": "2026-12-20T08:39:38+00:00",
 "count": 400,
 "items": [
 {
@@ -143,7 +143,15 @@
 "published": "2026-12-20T06:02+00:00",
 "sport": "football",
 "snippet": "Η ώρα και το κανάλι μετάδοσης της σημερινής (20/12) αναμέτρησης του Ολυμπιακού με τον Παναιτωλικό για τη Superleague.",
-"also": [],
+"also": [
+{
+"source": "sportime",
+"source_name": "Sportime",
+"url": "https://sportime.gr/podosfairo/olimpiakos-panetolikos-i-ora-ke-to-kanali-tou-agona?utm_source=rss&utm_medium=feed&utm_campaign=feed_all",
+"title": "Ολυμπιακός – Παναιτωλικός: Η ώρα και το κανάλι του αγώνα",
+"published": "2026-12-20T08:30+00:00"
+}
+],
 "id": "4444a7004d0f"
 },
 {
