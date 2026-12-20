@@ -1,7 +1,19 @@
 {
-"generated_at": "2026-12-20T05:52:25+00:00",
+"generated_at": "2026-12-20T06:07:37+00:00",
 "count": 400,
 "items": [
+{
+"title": "Ολυμπιακός - Παναιτωλικός: Η ώρα και το κανάλι μετάδοσης του αγώνα",
+"url": "https://www.gazzetta.gr/football/superleague/2596275/olympiakos-panaitolikos-i-ora-kai-kanali-metadosis-toy-agona",
+"source": "gazzetta",
+"source_name": "Gazzetta",
+"official": false,
+"published": "2026-12-20T06:02+00:00",
+"sport": "football",
+"snippet": "Η ώρα και το κανάλι μετάδοσης της σημερινής (20/12) αναμέτρησης του Ολυμπιακού με τον Παναιτωλικό για τη Superleague.",
+"also": [],
+"id": "4444a7004d0f"
+},
 {
 "title": "Οι αθλητικές μεταδόσεις της ημέρας (20/12): Με Άρης-ΑΕΚ, Παναθηναϊκός-Ηρακλής, Ολυμπιακός-Παναιτωλικός και ντέρμπι στην GBL",
 "url": "https://www.sdna.gr/monimes-stiles/metadoseis-tv/1498546_oi-athlitikes-metadoseis-tis-imeras-20/12-me-aris-aek",
@@ -5067,18 +5079,6 @@
 "snippet": "Ο Παναθηναϊκός ήταν ο μεγάλος νικητής στον πρώτο τελικό του League Cup, επικρατώντας με 3-1 σετ του Ολυμπιακού και κάνοντας το πρώτο βήμα για την ...",
 "also": [],
 "id": "e69e35ac2824"
-},
-{
-"title": "Παναθηναϊκός - Ολυμπιακός 3-1",
-"url": "https://www.sdna.gr/bolei/1497381_panathinaikos-olympiakos-3-1",
-"source": "sdna",
-"source_name": "SDNA",
-"official": false,
-"published": "2026-12-16T18:11+00:00",
-"sport": "general",
-"snippet": "Ο Ολυμπιακός προηγήθηκε 1-0, αλλά ο Παναθηναϊκός αντέδρασε σαν πρωταθλητής. Νίκησε ξανά τους Πειραιώτες με 3-1, πήρε τον πρώτο τελικό του Novibet...",
-"also": [],
-"id": "0a301d73b279"
 }
 ]
 }
