@@ -1,7 +1,19 @@
 {
-"generated_at": "2026-12-20T08:39:38+00:00",
+"generated_at": "2026-12-20T08:54:49+00:00",
 "count": 400,
 "items": [
+{
+"title": "Ολυμπιακός: Για τη νίκη ψυχολογία πριν την ΑΕΚ",
+"url": "https://www.novasports.gr/sport/podosfairo/event/super-league-1/article/15300139/olympiakos-gia-ti-niki-psyxologia-prin-tin-aek/",
+"source": "novasports",
+"source_name": "Novasports",
+"official": false,
+"published": "2026-12-20T08:39+00:00",
+"sport": "football",
+"snippet": "Οι «ερυθρόλευκοι» θέλουν να ολοκληρώσουν τις υποχρεώσεις τους μέσα στο 2026 με νίκες και θέλουν το τρίποντο στο ματς της 15ης αγωνιστικής. Ο Ιμανόλ Αλγουαθίλ…",
+"also": [],
+"id": "39c39433c989"
+},
 {
 "title": "Σπίριτο στο SDNA: «Πρέπει να να κερδίσουμε στο Ρέντη, περιμένουμε όλη τη σεζόν για τέτοια ματς»",
 "url": "https://www.sdna.gr/bolei/1498528_spirito-sto-sdna-prepei-na-na-kerdisoyme-sto-renti-perimenoyme-oli-ti-sezon-gia",
@@ -5075,18 +5087,6 @@
 "snippet": "Ακόμα μία τεράστια επιτυχία για τον Θρύλο",
 "also": [],
 "id": "88683403c8ab"
-},
-{
-"title": "Super League: Πέρασε η ΑΕΚ τον Ολυμπιακό - Η βαθμολογία",
-"url": "https://sportime.gr/podosfairo/super-league-perase-i-aek-ton-olimpiako-i-vathmologia?utm_source=rss&utm_medium=feed&utm_campaign=feed_all",
-"source": "sportime",
-"source_name": "Sportime",
-"official": false,
-"published": "2026-12-16T19:01+00:00",
-"sport": "football",
-"snippet": "Η ΑΕΚ νίκησε με 3-0 τον Ατρόμητο, έφτασε τους 32 βαθμούς και ισοβαθμεί με τον Ολυμπιακό, στο -7 από τον πρωτοπόρο Παναθηναϊκό.",
-"also": [],
-"id": "6317c16db9d8"
 }
 ]
 }
