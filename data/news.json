@@ -1,5 +1,5 @@
 {
-"generated_at": "2026-12-20T23:18:10+00:00",
+"generated_at": "2026-12-20T23:33:23+00:00",
 "count": 400,
 "items": [
 {
@@ -25,6 +25,18 @@
 "snippet": "Τι αναφέρει η «ερυθρόλευκη» ΚΑΕ",
 "also": [],
 "id": "4d2746938477"
+},
+{
+"title": "ΚΑΕ Ολυμπιακός: «Συγχαρητήρια στον Παναγιώτη Φασούλα, με αξιοκρατία, διαφάνεια και ενότητα για το μέλλον του αθλήματος»",
+"url": "http://www.sport-fm.gr/article/5169053",
+"source": "sport-fm",
+"source_name": "Sport FM",
+"official": false,
+"published": "2026-12-20T22:41+00:00",
+"sport": "general",
+"snippet": "Η συγχαρητήρια ανακοίνωση της ΚΑΕ Ολυμπιακός για την εκλογή Φασούλα.",
+"also": [],
+"id": "0dac2151f1fd"
 },
 {
 "title": "ΚΑΕ Ολυμπιακός για εκλογές ΕΟΚ: «Τα μέλη του νέου Δ.Σ. να προχωρήσουν με αξιοκρατία για το μέλλον του αθλήματος»",
@@ -5033,26 +5045,6 @@
 "snippet": "Ακούστε το ρεπορτάζ του Νίκου Σταματέλου στον bwinΣΠΟΡ FM 94,6 για τον Ολυμπιακό.",
 "also": [],
 "id": "c984c17a49c9"
-},
-{
-"title": "Μπαρτσελονέτα, Ραντνίτσκι και Μαρσέιγ αντίπαλοι του Ολυμπιακού στους «8» του Champions League",
-"url": "https://www.sdna.gr/polo/1497950_mpartseloneta-rantnitski-kai-marseig-antipaloi-toy-olympiakoy-stoys-8-toy-champions",
-"source": "sdna",
-"source_name": "SDNA",
-"official": false,
-"published": "2026-12-18T09:31+00:00",
-"sport": "polo",
-"snippet": "Την πρωταθλήτρια Ευρώπης Μπαρτσελονέτα, τη Ραντίτσκι Κραγκούγεβατς του Αγγελου Βλαχόπουλου και τη Μαρσέιγ (που στον προηγούμενο γύρο αντιμετώπισε τον...",
-"also": [
-{
-"source": "ertsports",
-"source_name": "ERT Sports",
-"url": "https://www.ertsports.gr/alla-spor/polo/mpartseloneta-rantnitski-kai-marseig-antipaloi-tou-olympiakou-stous-8-tou-champions-league/",
-"title": "Μπαρτσελονέτα, Ραντνίτσκι και Μαρσέιγ αντίπαλοι του Ολυμπιακού στους «8» του Champions League",
-"published": "2026-12-18T10:40+00:00"
-}
-],
-"id": "d56555a64818"
 }
 ]
 }
