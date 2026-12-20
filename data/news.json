@@ -1,7 +1,19 @@
 {
-"generated_at": "2026-12-20T07:23:35+00:00",
+"generated_at": "2026-12-20T07:38:46+00:00",
 "count": 400,
 "items": [
+{
+"title": "Volley League Γυναικών: Κλείνει η αυλαία στη Νέα Σμύρνη",
+"url": "https://www.novasports.gr/sport/bolei/event/volleyleague/article/15300078/volley-league-gynaikon-kleinei-i-aylaia-sti-nea-smyrni-2/",
+"source": "novasports",
+"source_name": "Novasports",
+"official": false,
+"published": "2026-12-20T07:29+00:00",
+"sport": "volley",
+"snippet": "Οι γηπεδούχες βρίσκονται στην τρίτη θέση της βαθμολογίας με 18 βαθμούς και 8-2 νίκες, ενώ οι φιλοξενούμενες βρίσκονται στην όγδοη θέση με 14 βαθμούς και 4-6…",
+"also": [],
+"id": "3d01706e363c"
+},
 {
 "title": "Stoiximan Super League: Μάνου Γκαρθία, Κοϊτά και γκολ στο Άρης–ΑΕΚ, σκορ και θέαμα σε Καραϊσκάκη και ΟΑΚΑ",
 "url": "https://www.sdna.gr/stoihima/1498556_stoiximan-super-league-manoy-gkarthia-koita-kai-gkol-sto-aris-aek-skor-kai-theama",
@@ -5067,18 +5079,6 @@
 "snippet": "Με την ΑΕΚ να καθαρίζει εύκολα τον Ατρόμητο με 3-0, για την εξ αναβολής αναμέτρηση της 7ης αγωνιστικής, η Ένωση έφτασε τον Ολυμπιακό στην βαθμολογία και…",
 "also": [],
 "id": "18cb7ed19560"
-},
-{
-"title": "Πέρασε με τριάρα από το Περιστέρι η ΑΕΚ – Έπιασε τον Ολυμπιακό στη δεύτερη θέση",
-"url": "https://www.metrosport.gr/perase-me-triara-apo-to-peristeri-i-aek-epiase-ton-olympiako-sti-deyteri-thesi-1337309",
-"source": "metrosport",
-"source_name": "Metrosport",
-"official": false,
-"published": "2026-12-16T18:53+00:00",
-"sport": "general",
-"snippet": "Με εμφατικό τρόπο πέρασε η ΑΕΚ από το Περιστέρι, επικρατώντας με 3-0 του Ατρομήτου, σε εξ αναβολής αναμέτρηση για την έβδομη αγωνιστική της Stoiximan ...",
-"also": [],
-"id": "98df07264a95"
 }
 ]
 }
