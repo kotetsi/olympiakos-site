@@ -1,7 +1,31 @@
 {
-"generated_at": "2026-12-20T19:41:21+00:00",
+"generated_at": "2026-12-20T19:56:33+00:00",
 "count": 400,
 "items": [
+{
+"title": "Βαθμολογία GBL: Πώς διαμορφώνεται μετά τις νίκες Ολυμπιακού και Παναθηναϊκού",
+"url": "https://www.gazzetta.gr/basketball/basket-league/2596794/bathmologia-gbl-pos-diamorfonetai-meta-ti-niki-toy-olympiakoy-epi",
+"source": "gazzetta",
+"source_name": "Gazzetta",
+"official": false,
+"published": "2026-12-20T19:47+00:00",
+"sport": "basket",
+"snippet": "Δείτε πως έχει διαμορφωθεί η βαθμολογία της GBL μετά τη νίκη του Ολυμπιακού επί της ΑΕΚ και του Παναθηναϊκού επί της Δόξας Λευκάδας Elabet.",
+"also": [],
+"id": "9a5591d9ab2e"
+},
+{
+"title": "Τσακίρης: «Μεγάλη στραβή για την ΑΕΚ – Υποχρεωμένη ν’ ανταπεξέλθει κόντρα στον Ολυμπιακό»",
+"url": "http://www.sport-fm.gr/article/5169019",
+"source": "sport-fm",
+"source_name": "Sport FM",
+"official": false,
+"published": "2026-12-20T19:35+00:00",
+"sport": "general",
+"snippet": "Το σχόλιο του Γιώργου Τσακίρη στον bwinΣΠΟΡ FM 94,6 για το 0-0 της ΑΕΚ με τον Άρη στο «Κλ. Βικελίδης».",
+"also": [],
+"id": "55a02ba95143"
+},
 {
 "title": "Ολυμπιακός: Ο «Φόρτου» πήρε για τα καλά μπροστά και «παρασύρει» μαζί του όλη την ομάδα",
 "url": "https://www.gazzetta.gr/football/superleague/2596881/olympiakos-o-fortoy-pire-gia-ta-kala-mprosta-kai-parasyrei-mazi-toy",
@@ -770,18 +794,6 @@
 "id": "0f454303424b"
 },
 {
-"title": "Stoiximan GBL: Η βαθμολογία μετά το «διπλό» του Ολυμπιακού επί της ΑΕΚ – Αποτελέσματα και επόμενη αγωνιστική",
-"url": "https://www.novasports.gr/sport/mpasket/event/basket-league/article/15300476/stoiximan-gbl-i-vathmologia-meta-to-diplo-tou-olympiakou-epi-tis-aek-apotelesmata-kai-epomeni-agonistiki/",
-"source": "novasports",
-"source_name": "Novasports",
-"official": false,
-"published": "2026-12-20T14:24+00:00",
-"sport": "basket",
-"snippet": "Μια νέα ισορροπία στην κορυφή της Stoiximan GBL διαμορφώθηκε μετά τη νίκη του Ολυμπιακού επί της ΑΕΚ (75-67) στη SUNEL Arena. Οι «ερυθρόλευκοι» βελτίωσαν το…",
-"also": [],
-"id": "8ccef6be1976"
-},
-{
 "title": "Η ενδεκάδα του Ολυμπιακού απέναντι στον Παναιτωλικό",
 "url": "https://www.ertsports.gr/super-league/i-endekada-tou-olympiakou-apenanti-ston-panaitoliko/",
 "source": "ertsports",
@@ -1042,24 +1054,24 @@
 "id": "dd8b86c3f524"
 },
 {
-"title": "Βαθμολογία GBL: Πώς διαμορφώνεται μετά τη νίκη του Ολυμπιακού επί της ΑΕΚ",
-"url": "https://www.gazzetta.gr/basketball/basket-league/2596794/bathmologia-gbl-pos-diamorfonetai-meta-ti-niki-toy-olympiakoy-epi",
-"source": "gazzetta",
-"source_name": "Gazzetta",
-"official": false,
-"published": "2026-12-20T12:49+00:00",
-"sport": "basket",
-"snippet": "Δείτε πως έχει διαμορφωθεί η βαθμολογία της GBL μετά τη νίκη του Ολυμπιακού επί της ΑΕΚ.",
-"also": [
-{
+"title": "GBL: Η βαθμολογία μετά το διπλό του Ολυμπιακού επί της ΑΕΚ",
+"url": "https://sportime.gr/basket/gbl-i-vathmologia-meta-to-diplo-tou-olimpiakou-epi-tis-aek?utm_source=rss&utm_medium=feed&utm_campaign=feed_all",
 "source": "sportime",
 "source_name": "Sportime",
-"url": "https://sportime.gr/basket/gbl-i-vathmologia-meta-to-diplo-tou-olimpiakou-epi-tis-aek?utm_source=rss&utm_medium=feed&utm_campaign=feed_all",
-"title": "GBL: Η βαθμολογία μετά το διπλό του Ολυμπιακού επί της ΑΕΚ",
-"published": "2026-12-20T12:50+00:00"
+"official": false,
+"published": "2026-12-20T12:50+00:00",
+"sport": "basket",
+"snippet": "Δείτε τη βαθμολογία της GBL μετά τη νίκη του Ολυμπιακού με 74-65 επί της ΑΕΚ και πριν από την αναμέτρηση Παναθηναϊκός - Δόξα Λευκάδας.",
+"also": [
+{
+"source": "novasports",
+"source_name": "Novasports",
+"url": "https://www.novasports.gr/sport/mpasket/event/basket-league/article/15300476/stoiximan-gbl-i-vathmologia-meta-to-diplo-tou-olympiakou-epi-tis-aek-apotelesmata-kai-epomeni-agonistiki/",
+"title": "Stoiximan GBL: Η βαθμολογία μετά το «διπλό» του Ολυμπιακού επί της ΑΕΚ – Αποτελέσματα και επόμενη αγωνιστική",
+"published": "2026-12-20T14:24+00:00"
 }
 ],
-"id": "9a5591d9ab2e"
+"id": "8466e295d359"
 },
 {
 "title": "ΑΕΚ – Ολυμπιακός 67-75: Το καθάρισε ο Σάσα",
@@ -5062,26 +5074,6 @@
 "snippet": "Ο Ολυμπιακός υποδέχεται στη Sunel Arena την Παρτίζαν, για τη 18η αγωνιστική της Ευρωλίγκας και ψάχνοντας τη νίκη που θα τον διατηρήσει μόνο στην κορυφή της…",
 "also": [],
 "id": "0d74c386e42f"
-},
-{
-"title": "Οι αθλητικές μεταδόσεις της ημέρας (18/12): Πού θα δούμε το Ολυμπιακός-Παρτιζάν και το Μπάγερν-Παναθηναϊκός",
-"url": "https://www.sdna.gr/monimes-stiles/metadoseis-tv/1497889_oi-athlitikes-metadoseis-tis-imeras-18/12-poy-tha-doyme",
-"source": "sdna",
-"source_name": "SDNA",
-"official": false,
-"published": "2026-12-18T05:14+00:00",
-"sport": "general",
-"snippet": "Δείτε αναλυτικά το σημερινό πρόγραμμα των αθλητικών μεταδόσεων.",
-"also": [
-{
-"source": "sportday",
-"source_name": "Sportday",
-"url": "https://sportday.gr/epikairotita/368932_athlitikes-metadoseis-pou-tha-deite-to-olympiakos-partizan-kai-to-mpagern-panathinaikos-aktor.html",
-"title": "Αθλητικές μεταδόσεις: Που θα δείτε το Ολυμπιακός-Παρτιζάν και το Μπάγερν-Παναθηναϊκός AKTOR",
-"published": "2026-12-18T06:00+00:00"
-}
-],
-"id": "dfc521a5b2b8"
 }
 ]
 }
