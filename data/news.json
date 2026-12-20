@@ -1,7 +1,31 @@
 {
-"generated_at": "2026-12-20T06:37:59+00:00",
+"generated_at": "2026-12-20T06:53:13+00:00",
 "count": 400,
 "items": [
+{
+"title": "Stoiximan Super League: Μάνου Γκαρθία, Κοϊτά και γκολ στο Άρης–ΑΕΚ, σκορ και θέαμα σε Καραϊσκάκη και ΟΑΚΑ",
+"url": "https://www.sdna.gr/stoihima/1498556_stoiximan-super-league-manoy-gkarthia-koita-kai-gkol-sto-aris-aek-skor-kai-theama",
+"source": "sdna",
+"source_name": "SDNA",
+"official": false,
+"published": "2026-12-20T06:46+00:00",
+"sport": "football",
+"snippet": "Η αναμέτρηση Ολυμπιακός - Παναιτωλικός στο «Γεώργιος Καραϊσκάκης» (17:00), σηματοδοτεί την έναρξη της δράσης στο πρόγραμμα της Κυριακής (20/12) για...",
+"also": [],
+"id": "4c351010a0c1"
+},
+{
+"title": "Ολυμπιακός: Προτεραιότητα ο εξτρέμ, κινητικότητα και για Έλληνα τερματοφύλακα",
+"url": "http://www.sport-fm.gr/article/5168829",
+"source": "sport-fm",
+"source_name": "Sport FM",
+"official": false,
+"published": "2026-12-20T06:38+00:00",
+"sport": "football",
+"snippet": "Μετά τα παιχνίδια με Παναιτωλικό-ΑΕΚ αναμένονται εξελίξεις στα μεταγραφικά του Ολυμπιακού, με τον Ιμανόλ Αλγουαθίλ να δίνει προτεραιότητα στην απόκτηση εξτρέμ…",
+"also": [],
+"id": "cb0db989a632"
+},
 {
 "title": "Ολυμπιακός: Τα «καμπανάκια» Ιμανόλ για τον Παναιτωλικό και η πιθανή ενδεκάδα",
 "url": "https://sportday.gr/podosfairo/369149_olympiakos-ta-kampanakia-imanol-gia-ton-panaitoliko-kai-i-pithani-endekada.html",
@@ -5055,30 +5079,6 @@
 "snippet": "Η ΑΕΚ πέρασε νικήτρια από το Περιστέρι (0-3), στο... χρωστούμενο ματς για την 7η αγωνιστική της Superleague και πλέον με ένα παιχνίδι λιγότερο είναι στο -7 από…",
 "also": [],
 "id": "e1bfc592e877"
-},
-{
-"title": "Ολυμπιακός: Προχωρημένες επαφές για τον Φράνκο Ιμπάρα",
-"url": "https://sportime.gr/podosfairo/olimpiakos-prochorimenes-epafes-gia-ton-franko-impara?utm_source=rss&utm_medium=feed&utm_campaign=feed_all",
-"source": "sportime",
-"source_name": "Sportime",
-"official": false,
-"published": "2026-12-16T18:51+00:00",
-"sport": "football",
-"snippet": "Ο Ολυμπιακός έχει ξεκινήσει επαφές για τον Φράνκο Ιμπάρα της Ροζάριο Σεντράλ, με τον Αργεντινό μέσο ψηλά στη μεταγραφική λίστα των Πειραιωτών.",
-"also": [],
-"id": "39468545ee06"
-},
-{
-"title": "Παναθηναϊκός – Ολυμπιακός: Αποχώρησε υποβασταζόμενος ο Ατανάσοφ",
-"url": "https://www.gazzetta.gr/volleyball/league-cup/2595777/panathinaikos-olympiakos-apohorise-ypobastazomenos-o-atanasof",
-"source": "gazzetta",
-"source_name": "Gazzetta",
-"official": false,
-"published": "2026-12-16T18:36+00:00",
-"sport": "volley",
-"snippet": "Ατυχία για τον Ολυμπιακό με τον Μάρτιν Ατανάσοφ να αποχωρεί υποβασταζόμενος από το τάραφλεξ στο 6-9 του τρίτου σετ.",
-"also": [],
-"id": "f5a7fdd7b589"
 }
 ]
 }
