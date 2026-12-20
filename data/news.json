@@ -1,7 +1,51 @@
 {
-"generated_at": "2026-12-20T09:10:00+00:00",
+"generated_at": "2026-12-20T09:25:10+00:00",
 "count": 400,
 "items": [
+{
+"title": "Ολυμπιακός: Χωρίς Φουρνιέ και Τζόουνς κόντρα στην ΑΕΚ",
+"url": "https://www.sdna.gr/mpasket/1498580_olympiakos-horis-foyrnie-kai-tzooyns-kontra-stin-aek",
+"source": "sdna",
+"source_name": "SDNA",
+"official": false,
+"published": "2026-12-20T09:22+00:00",
+"sport": "basket",
+"snippet": "Χωρίς τους Εβάν Φουρνιέ και Ταϊρίκ Τζόουνς θα παραταχθεί ο Ολυμπιακός κόντρα στην ΑΕΚ για την 11η αγωνιστική της GBL.",
+"also": [],
+"id": "2c6e1bbaec3f"
+},
+{
+"title": "Η δωδεκάδα του Ολυμπιακού για το ματς με την ΑΕΚ",
+"url": "https://www.ertsports.gr/mpasket/gbl/i-dodekada-tou-olympiakou-gia-to-mats-me-tin-aek/",
+"source": "ertsports",
+"source_name": "ERT Sports",
+"official": false,
+"published": "2026-12-20T09:14+00:00",
+"sport": "basket",
+"snippet": "Ο Ολυμπιακός αντιμετωπίζει την ΑΕΚ στη SUNEL Arena (20/12, 13:00, ΕΡΑ ΣΠΟΡ), για την 11η αγωνιστική της GBL, με τους «κιτρινόμαυρους» γηπεδούχους, με τον…",
+"also": [],
+"id": "2437e483c5eb"
+},
+{
+"title": "Ολυμπιακός: Φουρνιέ και Τζόουνς εκτός με ΑΕΚ",
+"url": "http://www.sport-fm.gr/article/5168883",
+"source": "sport-fm",
+"source_name": "Sport FM",
+"official": false,
+"published": "2026-12-20T09:09+00:00",
+"sport": "general",
+"snippet": "Οι Φουρνιέ και Τζόουνς έμειναν εκτός εξάδας ξένων του Ολυμπιακού για το ματς με την ΑΕΚ (13:00, ΣΚΑΪ).",
+"also": [
+{
+"source": "eurohoops",
+"source_name": "Eurohoops",
+"url": "https://www.eurohoops.net/el/heba-el/2052655/fournie-ektos-me-aek-i-12ada-tou-olimpiakou/",
+"title": "Φουρνιέ: Εκτός με ΑΕΚ – Η 12άδα του Ολυμπιακού",
+"published": "2026-12-20T09:11+00:00"
+}
+],
+"id": "a72ff36f780a"
+},
 {
 "title": "ΑΕΚ - Ολυμπιακός: Η 12άδα των «ερυθρόλευκων»",
 "url": "https://www.gazzetta.gr/basketball/basket-league/2596758/aek-olympiakos-i-12ada-ton-erythroleykon",
@@ -5051,42 +5095,6 @@
 }
 ],
 "id": "a86e19363c32"
-},
-{
-"title": "Πρόκριση-θρίλερ και πρωτιά σε “νεκρό” χρόνο για τον Ολυμπιακό απέναντι στην Σαμπαντέλ",
-"url": "https://www.ertsports.gr/alla-spor/polo/prokrisi-thriler-kai-protia-se-nekro-xrono-gia-ton-olympiako-apenanti-stin-sampantel/",
-"source": "ertsports",
-"source_name": "ERT Sports",
-"official": false,
-"published": "2026-12-16T19:20+00:00",
-"sport": "polo",
-"snippet": "Ο Ολυμπιακός πήρε την πρόκριση στην επόμενη φάση μετά από ένα συγκλονιστικό παιχνίδι απέναντι στην Σαμπαντέλ, με τους \"ερυθρόλευκους\" να παίρνουν τη νίκη με…",
-"also": [],
-"id": "7e882582551b"
-},
-{
-"title": "Παναθηναϊκός – Ολυμπιακός 3-1: Τα highlights του αγώνα",
-"url": "https://www.gazzetta.gr/volleyball/league-cup/2595786/panathinaikos-olympiakos-3-1-ta-highlights-toy-agona",
-"source": "gazzetta",
-"source_name": "Gazzetta",
-"official": false,
-"published": "2026-12-16T19:13+00:00",
-"sport": "volley",
-"snippet": "Ο Παναθηναϊκός έκανε το πρώτο από τα δύο βήματα που χρειάζονται για κατάκτηση του Novibet League Cup επικρατώντας με 3-1 του Ολυμπιακού στο Μετς. Δείτε τις…",
-"also": [],
-"id": "64d8d36115dc"
-},
-{
-"title": "Ολυμπιακός: Ο ειδικός όρος στο συμβόλαιο του Σακίλ ΜακΚίσικ",
-"url": "https://sportime.gr/basket/olimpiakos-o-idikos-oros-sto-simvoleo-tou-sakil-makkisik?utm_source=rss&utm_medium=feed&utm_campaign=feed_all",
-"source": "sportime",
-"source_name": "Sportime",
-"official": false,
-"published": "2026-12-16T19:11+00:00",
-"sport": "basket",
-"snippet": "Ο Σακίλ ΜακΚίσικ επέστρεψε στον Ολυμπιακό με έναν ειδικό όρο στο συμβόλαιό του για την αυτόματη ανανέωση της συνεργασίας τους.",
-"also": [],
-"id": "eca324559dd9"
 }
 ]
 }
