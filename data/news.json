@@ -1,7 +1,43 @@
 {
-"generated_at": "2026-12-20T11:11:35+00:00",
+"generated_at": "2026-12-20T11:26:44+00:00",
 "count": 400,
 "items": [
+{
+"title": "ΑΕΚ – Ολυμπιακός: Λεκτική επίθεση στον Μπαρτζώκα",
+"url": "https://www.novasports.gr/sport/mpasket/event/basket-league/article/15300273/aek-olympiakos-lektiki-epithesi-ston-mpartzoka/",
+"source": "novasports",
+"source_name": "Novasports",
+"official": false,
+"published": "2026-12-20T11:24+00:00",
+"sport": "basket",
+"snippet": "",
+"also": [],
+"id": "30d9dc41581b"
+},
+{
+"title": "Ολυμπιακός: Σενάριο επιστροφής του Αλέξανδρου Πασχαλάκη",
+"url": "https://sportime.gr/podosfairo/olimpiakos-senario-epistrofis-tou-alexandrou-paschalaki?utm_source=rss&utm_medium=feed&utm_campaign=feed_all",
+"source": "sportime",
+"source_name": "Sportime",
+"official": false,
+"published": "2026-12-20T11:15+00:00",
+"sport": "football",
+"snippet": "Ο Ολυμπιακός εξετάζει την επιστροφή του Αλέξανδρου Πασχαλάκη, με τον Λευτέρη Χουτεσιώτη επίσης μεταξύ των επιλογών για τη θέση του τερματοφύλακα.",
+"also": [],
+"id": "cac9e2d21a90"
+},
+{
+"title": "ΑΕΚ – Ολυμπιακός: Η πρώτη φάση που άναψε τα… αίματα",
+"url": "https://www.novasports.gr/sport/mpasket/event/basket-league/article/15300257/aek-olympiakos-i-proti-fasi-pou-anapse-ta-aimata/",
+"source": "novasports",
+"source_name": "Novasports",
+"official": false,
+"published": "2026-12-20T11:14+00:00",
+"sport": "basket",
+"snippet": "",
+"also": [],
+"id": "f373da78cc96"
+},
 {
 "title": "Ολυμπιακός: Η Νάπολι απειλεί να τινάξει στον αέρα την υπόθεση του Αντρέ Λουίζ!",
 "url": "https://sportime.gr/podosfairo/olimpiakos-i-napoli-apili-na-tinaxi-ston-aera-tin-ipothesi-tou-antre-louiz?utm_source=rss&utm_medium=feed&utm_campaign=feed_all",
@@ -5059,42 +5095,6 @@
 "snippet": "Στην καλύτερη φετινή του εμφάνιση ο Κρις Τζόουνς ήταν αυτός που έκανε τη ζημιά στον Παναθηναϊκό, στη νίκη του Ερυθρού Αστέρα.",
 "also": [],
 "id": "d6ffb222ee1a"
-},
-{
-"title": "Ολυμπιακός: Ο Τζόουνς, ο Μοντέρο και η χημεία τους",
-"url": "https://sportime.gr/basket/olimpiakos-o-tzoouns-o-montero-ke-i-chimia-tous?utm_source=rss&utm_medium=feed&utm_campaign=feed_all",
-"source": "sportime",
-"source_name": "Sportime",
-"official": false,
-"published": "2026-12-16T22:13+00:00",
-"sport": "basket",
-"snippet": "Ο Ολυμπιακός εξετάζει τον Κρις Τζόουνς, με την προηγούμενη συνεργασία του με τον Ζαν Μοντέρο στη Βαλένθια να αποτελεί σημαντικό πλεονέκτημα.",
-"also": [],
-"id": "1a46d08e2fd8"
-},
-{
-"title": "Ερυθρός Αστέρας: 2/2 σε Ολυμπιακό & Παναθηναϊκό, 3/4 εκτός με τις ομάδες στην τετράδα",
-"url": "https://www.eurohoops.net/el/euroleague-el-2/2051110/erithros-asteras-2-2-se-olimpiako-panathinaiko-3-4-ektos-me-tis-omades-stin-tetrada/",
-"source": "eurohoops",
-"source_name": "Eurohoops",
-"official": false,
-"published": "2026-12-16T22:05+00:00",
-"sport": "basket",
-"snippet": "Περισσεύουν στον Ερυθρό Αστέρα τα μεγάλα \"διπλά\" στην Ευρωλίγκα. The post Ερυθρός Αστέρας: 2/2 σε Ολυμπιακό & Παναθηναϊκό, 3/4 εκτός με τις ομάδες στην τετράδα…",
-"also": [],
-"id": "c31e016b4ad5"
-},
-{
-"title": "Ολυμπιακός: Επιστρέφει ο Γιουσούφ Γιαζίτσι",
-"url": "https://sportime.gr/podosfairo/olimpiakos-epistrefi-o-giousouf-giazitsi?utm_source=rss&utm_medium=feed&utm_campaign=feed_all",
-"source": "sportime",
-"source_name": "Sportime",
-"official": false,
-"published": "2026-12-16T21:56+00:00",
-"sport": "football",
-"snippet": "Ο Γιουσούφ Γιαζίτσι επέστρεψε στις προπονήσεις του Ολυμπιακού μετά τη δεύτερη ρήξη χιαστού, με στόχο τη σταδιακή επάνοδο στην αγωνιστική δράση.",
-"also": [],
-"id": "1fe6c4685b31"
 }
 ]
 }
