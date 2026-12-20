@@ -1,5 +1,5 @@
 {
-"generated_at": "2026-12-20T21:46:48+00:00",
+"generated_at": "2026-12-20T22:02:18+00:00",
 "count": 400,
 "items": [
 {
@@ -13,6 +13,18 @@
 "snippet": "Ο Ολυμπιακός πήρε για πρώτη φορά πολλά πράγματα από τα άκρα του για να επιβληθεί του Παναιτωλικού, ενώ έδειξε πως έρχεται και ο Λίον Μπέιλι. Γράφει ο…",
 "also": [],
 "id": "0580a6ee5519"
+},
+{
+"title": "Νίκολιτς για μεταγραφές: «Θα συζητήσω αυτό το θέμα μετά τον Ολυμπιακό»",
+"url": "https://www.novasports.gr/sport/podosfairo/event/super-league-1/article/15301946/nikolits-gia-metagrafes-tha-syzitiso-ayto-to-thema-meta-ton-olympiako/",
+"source": "novasports",
+"source_name": "Novasports",
+"official": false,
+"published": "2026-12-20T21:45+00:00",
+"sport": "football",
+"snippet": "Μετά τη λήξη του αγώνα στη Θεσσαλονίκη μεταξύ της ΑΕΚ και του Άρη, ο Μάρκο Νίκολιτς τοποθετήθηκε στη συνέντευξη Τύπου για τις μεταγραφές της Ένωσης. Ο Σέρβος…",
+"also": [],
+"id": "7d40ad464aca"
 },
 {
 "title": "Βαθμολογία: Στο 9-0 ο Παναθηναϊκός, σταθερά δεύτερος ο Ολυμπιακός, ο ΠΑΟΚ ψάχνει σωσίβιο",
@@ -5062,18 +5074,6 @@
 }
 ],
 "id": "b397f77c765b"
-},
-{
-"title": "Σε ομάδα της G-League μετά τον Ολυμπιακό ο Μόντε Μόρις",
-"url": "http://www.sport-fm.gr/article/5168428",
-"source": "sport-fm",
-"source_name": "Sport FM",
-"official": false,
-"published": "2026-12-18T08:12+00:00",
-"sport": "general",
-"snippet": "Ο Μόντε Μόρις υπέγραψε στους Αϊόβα Γουλβς, τη θυγατρική των Τίμπεργουλβς στην G-League.",
-"also": [],
-"id": "b2039b3874a3"
 }
 ]
 }
