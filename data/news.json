@@ -1,7 +1,31 @@
 {
-"generated_at": "2026-12-20T10:41:10+00:00",
+"generated_at": "2026-12-20T10:56:22+00:00",
 "count": 400,
 "items": [
+{
+"title": "Live: AEK – Ολυμπιακός (audio)",
+"url": "https://www.ertsports.gr/xwris-katigoria/live-aek-olympiakos-audio/",
+"source": "ertsports",
+"source_name": "ERT Sports",
+"official": false,
+"published": "2026-12-20T10:50+00:00",
+"sport": "basket",
+"snippet": "Η ΑΕΚ φιλοξενεί τον Ολυμπιακό στο πλαίσιο της 11ης αγωνιστικής της GBL, στο ντέρμπι της αγωνιστικής του ελληνικού πρωταθλήματος. The post Live: AEK …",
+"also": [],
+"id": "cfbea0ff2bd7"
+},
+{
+"title": "Με Κατσίβελη η ΑΕΚ κόντρα στον Ολυμπιακό",
+"url": "https://www.sdna.gr/mpasket/1498599_me-katsibeli-i-aek-kontra-ston-olympiako",
+"source": "sdna",
+"source_name": "SDNA",
+"official": false,
+"published": "2026-12-20T10:49+00:00",
+"sport": "basket",
+"snippet": "Ο Δημήτρης Κατσίβελης συμπεριλήφθηκε τελικά στη δωδεκάδα της ΑΕΚ για το ματς με τον Ολυμπιακό στο πλαίσιο της 11ης αγωνιστικής της Stoiximan GBL...",
+"also": [],
+"id": "b27b09d5f3d8"
+},
 {
 "title": "Το Matchday Programme του αγώνα Ολυμπιακός – Παναιτωλικός",
 "url": "https://www.olympiacos.org/2026/12/20/to-matchday-programme-tou-agona-olympiakos-panaitolikos-2/",
@@ -5071,30 +5095,6 @@
 "snippet": "Το \"διπλό\" του Ερυθρού Αστέρα στο ΟΑΚΑ άφησε τον Ολυμπιακό ξανά μόνο στην κορυφή της Ευρωλίγκας κι έριξε τον Παναθηναϊκό σε τριπλή ισοβαθμία στη δεύτερη θέση…",
 "also": [],
 "id": "d02727c9ddd5"
-},
-{
-"title": "EuroLeague: Μόνος πρώτος ο Ολυμπιακός, τέταρτος ο Παναθηναϊκός",
-"url": "https://sportime.gr/basket/euroleague-monos-protos-o-olimpiakos-tetartos-o-panathinaikos?utm_source=rss&utm_medium=feed&utm_campaign=feed_all",
-"source": "sportime",
-"source_name": "Sportime",
-"official": false,
-"published": "2026-12-16T21:25+00:00",
-"sport": "basket",
-"snippet": "Ο Ολυμπιακός παραμένει μόνος πρώτος στη EuroLeague με 13-4 ενώ ο Παναθηναϊκός υποχώρησε στην τέταρτη θέση με 12-5. Δείτε όλη τη βαθμολογία.",
-"also": [],
-"id": "9b0abe058f49"
-},
-{
-"title": "Βαθμολογία EuroLeague: Οι θέσεις Παναθηναϊκού και Ολυμπιακού",
-"url": "https://www.novasports.gr/sport/mpasket/event/euroleague/article/15292814/vathmologia-euroleague-oi-theseis-panathinaikou-kai-olympiakou-2/",
-"source": "novasports",
-"source_name": "Novasports",
-"official": false,
-"published": "2026-12-16T21:24+00:00",
-"sport": "basket",
-"snippet": "Ο Παναθηναϊκός πλήρωσε την κακή αμυντική του λειτουργία και την αγωνιστική του καθίζηση στο δεύτερο ημίχρονο, γνωρίζοντας την ήττα με 103-91 από τον εξαιρετικό…",
-"also": [],
-"id": "8906f879d60f"
 }
 ]
 }
