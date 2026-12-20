@@ -1,7 +1,43 @@
 {
-"generated_at": "2026-12-20T12:12:36+00:00",
+"generated_at": "2026-12-20T12:28:04+00:00",
 "count": 400,
 "items": [
+{
+"title": "ΑΕΚ- Ολυμπιακός: Εκπληκτικό κάρφωμα του Τσέιβις στον αιφνιδιασμό",
+"url": "https://www.gazzetta.gr/basketball/basket-league/2596787/aek-olympiakos-ekpliktiko-karfoma-toy-tseibis-ston-aifnidiasmo",
+"source": "gazzetta",
+"source_name": "Gazzetta",
+"official": false,
+"published": "2026-12-20T12:23+00:00",
+"sport": "basket",
+"snippet": "Highlight κάρφωμα του Τσέιβις στο καλάθι του Ολυμπιακού μετά από αιφνιδιασμό της ΑΕΚ.",
+"also": [],
+"id": "2a713879b79a"
+},
+{
+"title": "Ολυμπιακός: Εκτός με ενοχλήσεις στη μέση ο Γουόρντ",
+"url": "http://www.sport-fm.gr/article/5168918",
+"source": "sport-fm",
+"source_name": "Sport FM",
+"official": false,
+"published": "2026-12-20T12:21+00:00",
+"sport": "general",
+"snippet": "Ο Τάισον Γουόρντ αποχώρησε με ενοχλήσεις στη μέση από το ματς του Ολυμπιακού με την ΑΕΚ.",
+"also": [],
+"id": "3a682124c4dc"
+},
+{
+"title": "ΑΕΚ – Ολυμπιακός: Φοβερό κάρφωμα του Τσέιβις στο come – back της Ένωσης (vid)",
+"url": "https://www.novasports.gr/sport/mpasket/event/basket-league/article/15300358/aek-olympiakos-fovero-karfoma-tou-tseivis-sto-come-back-tis-enosis-vid/",
+"source": "novasports",
+"source_name": "Novasports",
+"official": false,
+"published": "2026-12-20T12:16+00:00",
+"sport": "basket",
+"snippet": "",
+"also": [],
+"id": "7e362a8e1edc"
+},
 {
 "title": "ΑΕΚ-Ολυμπιακός: Κράξιμο σε Μπαρτζώκα και απομάκρυνση οπαδού",
 "url": "https://www.metrosport.gr/aek-olympiakos-kraximo-se-mpartzoka-kai-apomakrynsi-opadoy-1337686",
@@ -5059,42 +5095,6 @@
 "snippet": "Στη μάχη της φάσης των «16» του Challenge Cup Γυναικών ρίχνονται σήμερα (17/12) Ολυμπιακός και ΑΟ Θήρας, με τις δύο ελληνικές ομάδες να...",
 "also": [],
 "id": "ce1e995b2199"
-},
-{
-"title": "Οι διαιτητές στα Ολυμπιακός-Παρτίζαν και Μπάγερν-Παναθηναϊκός",
-"url": "http://www.sport-fm.gr/article/5168178",
-"source": "sport-fm",
-"source_name": "Sport FM",
-"official": false,
-"published": "2026-12-17T07:57+00:00",
-"sport": "general",
-"snippet": "Ποιοι διαιτητές ορίστηκαν στα Ολυμπιακός-Παρτίζαν και Μπάγερν-Παναθηναϊκός την Παρασκευή.",
-"also": [],
-"id": "260ca82f2416"
-},
-{
-"title": "Ολυμπιακός: Προχωράει ο μεταγραφικός σχεδιασμός",
-"url": "https://www.novasports.gr/sport/podosfairo/event/super-league-1/article/15293997/olympiakos-proxoraei-o-metagrafikos-sxediasmos-2/",
-"source": "novasports",
-"source_name": "Novasports",
-"official": false,
-"published": "2026-12-17T07:54+00:00",
-"sport": "football",
-"snippet": "Οι «ερυθρόλευκοι» έχουν αποφασίσει για το ποιες θέσεις της ενδεκάδας χρειάζονται ενίσχυση και φέρονται να έχουν ξεχωρίσει ήδη ορισμένες περιπτώσεις. Ο Ιμανόλ…",
-"also": [],
-"id": "eff277d83105"
-},
-{
-"title": "Ολυμπιακός: Η ρήτρα του Αλεράντρο που δεν ενεργοποιήθηκε",
-"url": "https://sportime.gr/olimpiakos/olimpiakos-i-ritra-tou-alerantro-pou-den-energopiithike?utm_source=rss&utm_medium=feed&utm_campaign=feed_all",
-"source": "sportime",
-"source_name": "Sportime",
-"official": false,
-"published": "2026-12-17T07:31+00:00",
-"sport": "general",
-"snippet": "Η Ιντερνασιονάλ δεν υποχρεώνεται να αγοράσει τον Αλεράντρο, σύμφωνα με το Globo. Τι αναφέρει η ΤΣΣΚΑ Μόσχας για τον δανεισμό και γιατί αφορά τον Ολυμπιακό.",
-"also": [],
-"id": "7221ec0a98e3"
 }
 ]
 }
