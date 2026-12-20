@@ -1,7 +1,31 @@
 {
-"generated_at": "2026-12-20T07:53:58+00:00",
+"generated_at": "2026-12-20T08:09:13+00:00",
 "count": 400,
 "items": [
+{
+"title": "Stoiximan GBL: Όλα τα βλέμματα στα Άνω Λιόσια",
+"url": "https://www.novasports.gr/sport/mpasket/event/basket-league/article/15300096/stoiximan-gbl-ola-ta-vlemmata-sta-ano-liosia/",
+"source": "novasports",
+"source_name": "Novasports",
+"official": false,
+"published": "2026-12-20T08:01+00:00",
+"sport": "basket",
+"snippet": "Οι γηπεδούχοι βρίσκονται στη 13η θέση με 13 βαθμούς και 3-7 νίκες, ενώ οι φιλοξενούμενοι βρίσκονται στην έκτη θέση με 17 βαθμούς και 9-1 νίκες. Οι…",
+"also": [],
+"id": "6a0e3205f24b"
+},
+{
+"title": "ΑΕΚ – Ολυμπιακός: Η ώρα και το κανάλι του αγώνα - Δες το ΜΑΤΣ ΕΔΩ",
+"url": "https://sportime.gr/basket/aek-olimpiakos-i-ora-ke-to-kanali-tou-agona-des-to-mats-edo?utm_source=rss&utm_medium=feed&utm_campaign=feed_all",
+"source": "sportime",
+"source_name": "Sportime",
+"official": false,
+"published": "2026-12-20T07:59+00:00",
+"sport": "basket",
+"snippet": "Η ΑΕΚ υποδέχεται τον Ολυμπιακό στη SUNEL Arena για την 11η αγωνιστική της GBL. Τα αγωνιστικά δεδομένα, η ώρα και το κανάλι του αγώνα.",
+"also": [],
+"id": "eca6c73ab331"
+},
 {
 "title": "Allwyn WBL: Δοκιμάζεται στα Ιωάννινα ο Ολυμπιακός",
 "url": "https://www.novasports.gr/sport/mpasket/event/ellada-basketball-a1-women/article/15300091/allwyn-wbl-dokimazetai-sta-ioannina-o-olympiakos/",
@@ -5055,30 +5079,6 @@
 "snippet": "",
 "also": [],
 "id": "e1188b049db2"
-},
-{
-"title": "Ο Ολυμπιακός στα προημιτελικά του Τσάμπιονς Λιγκ – Η κρίσιμη τελευταία επίθεση!",
-"url": "https://sportday.gr/video/368827_o-olympiakos-sta-proimitelika-tou-tsampions-ligk-i-krisimi-teleftaia-epithesi.html",
-"source": "sportday",
-"source_name": "Sportday",
-"official": false,
-"published": "2026-12-16T18:58+00:00",
-"sport": "polo",
-"snippet": "",
-"also": [],
-"id": "9fcc26b0ce59"
-},
-{
-"title": "Βαθμολογία Stoiximan Super League: Η ΑΕΚ έπιασε τον Ολυμπιακό και μείωσε στο -7 από την κορυφή",
-"url": "https://www.sdna.gr/podosfairo/1497384_bathmologia-stoiximan-super-league-i-aek-epiase-ton-olympiako-kai-meiose-sto-7",
-"source": "sdna",
-"source_name": "SDNA",
-"official": false,
-"published": "2026-12-16T18:54+00:00",
-"sport": "football",
-"snippet": "Η ΑΕΚ πέρασε νικηφόρα από το Περιστέρι, έπιασε τον Ολυμπιακό στους 32 βαθμούς και μείωσε τη διαφορά από το ρετιρέ, έχοντας και παιχνίδι λιγότερο.",
-"also": [],
-"id": "38e2d36297bc"
 }
 ]
 }
