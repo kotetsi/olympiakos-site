@@ -1,7 +1,31 @@
 {
-"generated_at": "2026-12-20T16:16:10+00:00",
+"generated_at": "2026-12-20T16:31:34+00:00",
 "count": 400,
 "items": [
+{
+"title": "Περίπατος για την Μπάγερν με +32 πριν από τον Ολυμπιακό",
+"url": "https://www.sdna.gr/mpasket/1498683_peripatos-gia-tin-mpagern-me-32-prin-apo-ton-olympiako",
+"source": "sdna",
+"source_name": "SDNA",
+"official": false,
+"published": "2026-12-20T16:20+00:00",
+"sport": "basket",
+"snippet": "Η Μπάγερν Μονάχου δεν συνάντησε ιδιαίτερες δυσκολίες απέναντι στην Γιένα, επικρατώντας εκτός έδρας με 97-65, λίγες ημέρες πριν από την αναμέτρηση με...",
+"also": [],
+"id": "c12378fc0494"
+},
+{
+"title": "Εμφατική νίκη με διαφορά 32 πόντων για την Μπάγερν πριν υποδεχθεί τον Ολυμπιακό",
+"url": "http://www.sport-fm.gr/article/5168966",
+"source": "sport-fm",
+"source_name": "Sport FM",
+"official": false,
+"published": "2026-12-20T16:15+00:00",
+"sport": "basket",
+"snippet": "Η Μπάγερν Μονάχου πήρε πολύ εύκολη νίκη 97-65 στην έδρα της Τζένα για το γερμανικό πρωτάθλημα, λίγες μέρες πριν τεθεί αντιμέτωπη με τον Ολυμπιακό για την…",
+"also": [],
+"id": "de07c4c23ed9"
+},
 {
 "title": "Παναθηναϊκός: Ο Γιαμπουσέλε αποκάλυψε όσα έζησε στο ντέρμπι με τον Ολυμπιακό!",
 "url": "https://www.novasports.gr/sport/mpasket/event/euroleague/article/15300733/panathinaikos-o-giampousele-apokalypse-osa-ezise-sto-ntermpi-me-ton-olympiako/",
@@ -5079,38 +5103,6 @@
 }
 ],
 "id": "5936b43b734b"
-},
-{
-"title": "Ολυμπιακός: Σοβαρότατες καταγγελίες σε UEFA για Γκαγκάτση και Λανουά!",
-"url": "https://sportday.gr/podosfairo/368901_olympiakos-katangelia-kolafos-se-uefa-gia-gkagkatsi-kai-lanoua.html",
-"source": "sportday",
-"source_name": "Sportday",
-"official": false,
-"published": "2026-12-17T14:28+00:00",
-"sport": "football",
-"snippet": "Ο Ολυμπιακός δεν κάθεται με σταυρωμένα τα χέρια για την κατάσταση που επικρατεί στο ελληνικό ποδόσφαιρο και προχωρά με αποφασιστικά βήματα.",
-"also": [
-{
-"source": "gazzetta",
-"source_name": "Gazzetta",
-"url": "https://www.gazzetta.gr/football/superleague/2595990/olympiakos-sobares-kataggelies-me-epistoli-stin-uefa-gia-lanoya",
-"title": "Ολυμπιακός: Σοβαρές καταγγελίες με επιστολή στην UEFA για Λανουά - Γκαγκάτση!",
-"published": "2026-12-17T14:30+00:00"
-}
-],
-"id": "7981d25fbfb8"
-},
-{
-"title": "Ολυμπιακός: Ο Σκελότο, το... βαρύ επώνυμο και οι «σειρήνες» από την Αργεντινή",
-"url": "https://www.sdna.gr/podosfairo/1497680_olympiakos-o-skeloto-bary-eponymo-kai-oi-seirines-apo-tin-argentini",
-"source": "sdna",
-"source_name": "SDNA",
-"official": false,
-"published": "2026-12-17T14:25+00:00",
-"sport": "football",
-"snippet": "Το SDNA παρουσιάζει τον 20χρονο χαφ της Χιμνάσια Λα Πλάτα που συνδέθηκε μεταγραφικά με την ομάδα του Πειραιά. Οι δύο μεγάλες ομάδες που τον έχουν...",
-"also": [],
-"id": "d841aeec4b33"
 }
 ]
 }
