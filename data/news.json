@@ -1,7 +1,67 @@
 {
-"generated_at": "2026-12-20T13:29:03+00:00",
+"generated_at": "2026-12-20T13:44:14+00:00",
 "count": 400,
 "items": [
+{
+"title": "Ολυμπιακός: Τελικά είναι «παγίδα» ή όχι το ματς με Παναιτωλικό;",
+"url": "https://www.gazzetta.gr/football/superleague/2596777/olympiakos-telika-einai-pagida-i-ohi-mats-me-panaitoliko",
+"source": "gazzetta",
+"source_name": "Gazzetta",
+"official": false,
+"published": "2026-12-20T13:38+00:00",
+"sport": "football",
+"snippet": "Ο Αλέξης Βιρβίλης εξηγεί στο blog του στο gazzetta.gr για ποιο λόγο ο Ολυμπιακός δεν θα πρέπει να εφησυχάσει λεπτό απέναντι στον Παναιτωλικό.",
+"also": [],
+"id": "e5330e58f174"
+},
+{
+"title": "Ξεκάθαρος Φουρνιέ: «Δεν θα υπάρξει άλλη ομάδα, θα τελειώσω την καριέρα μου στον Ολυμπιακό»!",
+"url": "http://www.sport-fm.gr/article/5168933",
+"source": "sport-fm",
+"source_name": "Sport FM",
+"official": false,
+"published": "2026-12-20T13:36+00:00",
+"sport": "general",
+"snippet": "Ο Εβάν Φουρνιέ κατέστησε σαφές, σε συνέντευξη που παραχώρησε στο γαλλικό RMC Sport, ότι θα ολοκληρώσει την καριέρα του στον Ολυμπιακό χωρίς όμως να έχει…",
+"also": [],
+"id": "9f28b1c24b0d"
+},
+{
+"title": "Στις εκλογές της ΕΟΚ ο… Λεπενιώτης ενώ δεν έχει δικαίωμα ψήφου η ΚΑΕ Ολυμπιακός: Τι υποστηρίζει ο ίδιος",
+"url": "https://www.sdna.gr/mpasket/1498645_stis-ekloges-tis-eok-o-lepeniotis-eno-den-ehei-dikaioma-psifoy-i-kae-olympiakos-ti",
+"source": "sdna",
+"source_name": "SDNA",
+"official": false,
+"published": "2026-12-20T13:32+00:00",
+"sport": "basket",
+"snippet": "Ο γενικός διευθυντής της ΚΑΕ Ολυμπιακός Νίκος Λεπενιώτης είναι ο μοναδικός από τις μεγάλες ομάδες της GBL που παρίσταται στις εκλογές της ΕΟΚ παρότι...",
+"also": [],
+"id": "aaeee41520f5"
+},
+{
+"title": "Μπαρτζώκας: «Πολύ σημαντικό ότι νικήσαμε - Ιδιαίτερα όλα τα ματς εδώ, λόγω της έντασης που δημιουργεί ο κόσμος»",
+"url": "http://www.sport-fm.gr/article/5168932",
+"source": "sport-fm",
+"source_name": "Sport FM",
+"official": false,
+"published": "2026-12-20T13:31+00:00",
+"sport": "general",
+"snippet": "Όσα δήλωσε ο προπονητής του Ολυμπιακού, Γιώργος Μπαρτζώκας, μετά από τη νίκη των «ερυθρόλευκων» κόντρα στην ΑΕΚ.",
+"also": [],
+"id": "501e75b2d233"
+},
+{
+"title": "Ολυμπιακός: Δύο-τρία χρόνια ακόμα ο Εβάν Φουρνιέ και τέλος",
+"url": "https://sportime.gr/basket/olimpiakos-dio-tria-chronia-akoma-o-evan-fournie-ke-telos?utm_source=rss&utm_medium=feed&utm_campaign=feed_all",
+"source": "sportime",
+"source_name": "Sportime",
+"official": false,
+"published": "2026-12-20T13:31+00:00",
+"sport": "basket",
+"snippet": "Ο Εβάν Φουρνιέ θέλει να ολοκληρώσει την καριέρα του στον Ολυμπιακό, τοποθετώντας χρονικά την αποχώρησή του στο 2028 ή το 2029.",
+"also": [],
+"id": "12a703b52988"
+},
 {
 "title": "Φουρνιέ: «Δεν θα υπάρξει άλλη ομάδα μετά τον Ολυμπιακό»! – Η αποκάλυψη για το τέλος της καριέρας του (vid)",
 "url": "https://www.sdna.gr/mpasket/1498635_foyrnie-den-tha-yparxei-alli-omada-meta-ton-olympiako-i-apokalypsi-gia-telos-tis",
@@ -87,7 +147,7 @@
 "id": "dd8b86c3f524"
 },
 {
-"title": "Βαθμολογία GBL: Πως διαμορφώνεται μετά τη νίκη του Ολυμπιακού επί της ΑΕΚ",
+"title": "Βαθμολογία GBL: Πώς διαμορφώνεται μετά τη νίκη του Ολυμπιακού επί της ΑΕΚ",
 "url": "https://www.gazzetta.gr/basketball/basket-league/2596794/bathmologia-gbl-pos-diamorfonetai-meta-ti-niki-toy-olympiakoy-epi",
 "source": "gazzetta",
 "source_name": "Gazzetta",
@@ -5036,66 +5096,6 @@
 "snippet": "Ενημέρωση της Διεύθυνσης Επικοινωνίας της ΠΑΕ Ολυμπιακός για την αναμέτρηση με τον ΠΑΟΚ Β'.",
 "also": [],
 "id": "f4143f972817"
-},
-{
-"title": "Ολυμπιακός: Τον Ραμόν τον πούλησαν, ακόμη χρωστούν",
-"url": "https://sportime.gr/olimpiakos/olimpiakos-ton-ramon-ton-poulisan-akomi-chrostoun?utm_source=rss&utm_medium=feed&utm_campaign=feed_all",
-"source": "sportime",
-"source_name": "Sportime",
-"official": false,
-"published": "2026-12-17T11:17+00:00",
-"sport": "general",
-"snippet": "Η Ιντερνασιονάλ πούλησε τον Ραμόν στη Βιτόρια, αλλά το Globo αναφέρει ότι παραμένει ενεργή η απαγόρευση για την οφειλή προς τον Ολυμπιακό.",
-"also": [],
-"id": "b497ca2e153f"
-},
-{
-"title": "Πρόστιμα στις ΠΑΕ ΑΕΚ, Ολυμπιακός, ΠΑΟΚ, Ατρόμητος και Καλαμάτα",
-"url": "https://www.ertsports.gr/super-league/prostima-stis-pae-aek-olympiakos-paok-atromitos-kai-kalamata/",
-"source": "ertsports",
-"source_name": "ERT Sports",
-"official": false,
-"published": "2026-12-17T11:00+00:00",
-"sport": "football",
-"snippet": "Ενώπιον του αθλητικού δικαστή βρέθηκαν σήμερα (17/12) πέντε ομάδες της Super League για παραβάσεις που καταγράφηκαν στα παιχνίδια τους, στο πλαίσιο της 14ης…",
-"also": [],
-"id": "98ca34b58938"
-},
-{
-"title": "Ολυμπιακός: Τι έκαναν Μαρίνοβιτς και Άλμαν στην Πόλη πριν από το ματς",
-"url": "https://sportime.gr/olimpiakos/olimpiakos-ti-ekanan-marinovits-ke-alman-stin-poli-prin-apo-to-mats?utm_source=rss&utm_medium=feed&utm_campaign=feed_all",
-"source": "sportime",
-"source_name": "Sportime",
-"official": false,
-"published": "2026-12-17T10:54+00:00",
-"sport": "general",
-"snippet": "Οι Μαρίνοβιτς και Άλμαν της Παρτίζαν είδαν από την εξέδρα το Μπεσίκτας – Μιλάνο στην ημέρα ξεκούρασής τους πριν από τον αγώνα με τον Ολυμπιακό.",
-"also": [],
-"id": "d5ed31d46e36"
-},
-{
-"title": "Παναθηναϊκός, Ολυμπιακός: Πρόστιμα από την Euroleague",
-"url": "https://www.gazzetta.gr/basketball/euroleague/2595929/panathinaikos-olympiakos-prostima-apo-tin-euroleague",
-"source": "gazzetta",
-"source_name": "Gazzetta",
-"official": false,
-"published": "2026-12-17T10:36+00:00",
-"sport": "basket",
-"snippet": "Η Euroleague ανακοίνωσε πως επέβαλλε πρόστιμα σε Παναθηναϊκό και Ολυμπιακό.",
-"also": [],
-"id": "b87a8f465e5b"
-},
-{
-"title": "Ολυμπιακός: Στο μεταγραφικό στόχαστρο ο Νικολάς Μπάρος Σκελότο (vid)",
-"url": "https://www.sdna.gr/podosfairo/1497602_olympiakos-sto-metagrafiko-stohastro-o-nikolas-mparos-skeloto-vid",
-"source": "sdna",
-"source_name": "SDNA",
-"official": false,
-"published": "2026-12-17T10:21+00:00",
-"sport": "football",
-"snippet": "Το όνομα του Νικολάς Μπάρος Σκελότο συνδέουν με τον Ολυμπιακό δημοσιεύματα από την Αργεντινή, ενόψει της χειμερινής μεταγραφικής περιόδου.",
-"also": [],
-"id": "559729a807df"
 }
 ]
 }
