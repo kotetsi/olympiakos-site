@@ -1,7 +1,67 @@
 {
-"generated_at": "2026-12-20T10:10:48+00:00",
+"generated_at": "2026-12-20T10:26:01+00:00",
 "count": 400,
 "items": [
+{
+"title": "Stoiximan GBL: Το ντέρμπι ΑΕΚ-Ολυμπιακός ξεχωρίζει στο φινάλε της 11ης αγωνιστικής",
+"url": "https://www.metrosport.gr/stoiximan-gbl-to-ntermpi-aek-olympiakos-xechorizei-sto-finale-tis-11is-agonistikis-1337670",
+"source": "metrosport",
+"source_name": "Metrosport",
+"official": false,
+"published": "2026-12-20T10:20+00:00",
+"sport": "basket",
+"snippet": "Με δύο αναμετρήσεις ολοκληρώνεται την Κυριακή (20/12) η 11η αγωνιστική της Stoiximan GBL, με το ενδιαφέρον να στρέφεται αρχικά στη «SUNEL Arena», όπου...",
+"also": [],
+"id": "439dafbe668a"
+},
+{
+"title": "Η δωδεκάδα της ΑΕΚ για το ματς με τον Ολυμπιακό",
+"url": "https://www.ertsports.gr/mpasket/gbl/i-dodekada-tis-aek-gia-to-mats-me-ton-olympiako/",
+"source": "ertsports",
+"source_name": "ERT Sports",
+"official": false,
+"published": "2026-12-20T10:19+00:00",
+"sport": "basket",
+"snippet": "Η ΑΕΚ αντιμετωπίζει τον Ολυμπιακό στην \"SUNEL Arena\", με τον Ντράγκαν Σάκοτα να έχει στην διάθεση του τον Δημήτρη Κατσίβελη, ενώ εκτός έμειναν Λαρεντζάκης και…",
+"also": [],
+"id": "460e033f13d9"
+},
+{
+"title": "Ολυμπιακός: Ψάχνει για Έλληνα τερματοφύλακα",
+"url": "https://www.novasports.gr/sport/podosfairo/event/super-league-1/article/15300160/olympiakos-psaxnei-gia-ellina-termatofylaka/",
+"source": "novasports",
+"source_name": "Novasports",
+"official": false,
+"published": "2026-12-20T10:16+00:00",
+"sport": "football",
+"snippet": "Οι Πειραιώτες προχωρούν τα μεταγραφικά τους θέματα, καθώς θέλουν να τελειώσουν με τις βασικές κινήσεις στις πρώτες ημέρες του Ιανουαρίου. Ο Ιμανόλ Αλγουαθίλ…",
+"also": [],
+"id": "b89a9b5c2c7c"
+},
+{
+"title": "Παναθηναϊκός & Ολυμπιακός τις περισσότερες άστοχες βολές στην Ευρωλίγκα",
+"url": "https://www.eurohoops.net/el/euroleague-el-2/2052689/panathinaikos-olimpiakos-tis-perissoteres-astoches-voles-stin-evroligka/",
+"source": "eurohoops",
+"source_name": "Eurohoops",
+"official": false,
+"published": "2026-12-20T10:16+00:00",
+"sport": "basket",
+"snippet": "Παναθηναϊκός & Ολυμπιακός είναι οι ομάδες με τις περισσότερες άστοχες ελεύθερες βολές στην Ευρωλίγκα. The post Παναθηναϊκός & Ολυμπιακός τις περισσότερες…",
+"also": [],
+"id": "2fdf4f9b4f7c"
+},
+{
+"title": "AEK - Ολυμπιακός: H 12άδα της Ένωσης, ποιοι είναι εκτός",
+"url": "https://www.gazzetta.gr/basketball/basket-league/2596764/aek-olympiakos-h-12ada-tis-enosis-poioi-einai-ektos",
+"source": "gazzetta",
+"source_name": "Gazzetta",
+"official": false,
+"published": "2026-12-20T10:13+00:00",
+"sport": "basket",
+"snippet": "Η ΑΕΚ υποδέχεται τον Ολυμπιακό στη SUNEL Arena (13:00, ΣΚΑΪ, live Gazzetta) για την GBL, με την Ένωση να έχει ορισμένες κομβικές απουσίες στην 12άδα της.",
+"also": [],
+"id": "05dc8798b019"
+},
 {
 "title": "Ολυμπιακός: Χωρίς Φουρνιέ και Τζόουνς κόντρα στην ΑΕΚ",
 "url": "https://www.sdna.gr/mpasket/1498580_olympiakos-horis-foyrnie-kai-tzooyns-kontra-stin-aek",
@@ -11,7 +71,15 @@
 "published": "2026-12-20T09:22+00:00",
 "sport": "basket",
 "snippet": "Χωρίς τους Εβάν Φουρνιέ και Ταϊρίκ Τζόουνς θα παραταχθεί ο Ολυμπιακός κόντρα στην ΑΕΚ για την 11η αγωνιστική της GBL.",
-"also": [],
+"also": [
+{
+"source": "novasports",
+"source_name": "Novasports",
+"url": "https://www.novasports.gr/sport/mpasket/event/basket-league/article/15300237/olympiakos-xoris-fournie-kai-tzoouns-kontra-stin-aek/",
+"title": "Ολυμπιακός: Χωρίς Φουρνιέ και Τζόουνς κόντρα στην ΑΕΚ",
+"published": "2026-12-20T10:25+00:00"
+}
+],
 "id": "2c6e1bbaec3f"
 },
 {
@@ -5027,74 +5095,6 @@
 "snippet": "Ο Μάρτιν Ατανάσοφ θα υποβληθεί την Πέμπτη σε μαγνητική προκειμένου να φανεί το μέγεθος του τραυματισμού του",
 "also": [],
 "id": "0a8afb8a4445"
-},
-{
-"title": "Επιτέλους ντέρμπι: Ο Παναθηναϊκός ήταν ο μεγάλος νικητής στο κατάμεστο Μετς κόντρα στον Ολυμπιακό (Highlights)",
-"url": "https://www.sdna.gr/bolei/1497408_epiteloys-ntermpi-o-panathinaikos-itan-o-megalos-nikitis-sto-katamesto-mets-kontra",
-"source": "sdna",
-"source_name": "SDNA",
-"official": false,
-"published": "2026-12-16T20:32+00:00",
-"sport": "general",
-"snippet": "Οι καλύτερες στιγμές του πρώτου τελικού του League Cup «Νίκος Σαμαράς»",
-"also": [],
-"id": "1deddb7fc680"
-},
-{
-"title": "Μετά το ματς με τον Ολυμπιακό: Ο Τρινκιέρι είπε την ατάκα της χρονιάς",
-"url": "https://www.sdna.gr/mpasket/1497370_meta-mats-me-ton-olympiako-o-trinkieri-eipe-tin-ataka-tis-hronias",
-"source": "sdna",
-"source_name": "SDNA",
-"official": false,
-"published": "2026-12-16T20:00+00:00",
-"sport": "basket",
-"snippet": "Η ήττα του ΠΑΟΚ από τον Ολυμπιακό για τη 10η αγωνιστική της Stoiximan GBL και η ατάκα του Αντρέα Τρινκιέρι αποτυπώνουν πλήρως την πραγματικότητα γύρω...",
-"also": [],
-"id": "d02d57802e17"
-},
-{
-"title": "Τζουλιάνι: «Είμαι αισιόδοξος για τη ρεβάνς»",
-"url": "https://www.novasports.gr/sport/bolei/event/greece-volei-league-cup/article/15293078/tzouliani-eimai-aisiodoksos-gia-ti-revans/",
-"source": "novasports",
-"source_name": "Novasports",
-"official": false,
-"published": "2026-12-16T19:37+00:00",
-"sport": "football",
-"snippet": "Στα προβλήματα τραυματισμών που αντιμετωπίζει ο Ολυμπιακός, αλλά και στο απαιτητικό πρόγραμμα των «ερυθρόλευκων» στάθηκε ο Αλμπέρτο Τζουλιάνι μετά την ήττα από…",
-"also": [],
-"id": "0326584257d6"
-},
-{
-"title": "Ολυμπιακός: Έχουν αρχίσει να… εκνευρίζονται στο Μεξικό",
-"url": "https://sportime.gr/podosfairo/olimpiakos-echoun-archisi-na-eknevrizonte-sto-mexiko?utm_source=rss&utm_medium=feed&utm_campaign=feed_all",
-"source": "sportime",
-"source_name": "Sportime",
-"official": false,
-"published": "2026-12-16T19:37+00:00",
-"sport": "football",
-"snippet": "Ο Ολυμπιακός βρίσκεται διαρκώς στο μεταγραφικό προσκήνιο της Τσίβας, με τις αναφορές για νέους στόχους να προκαλούν συζητήσεις στο Μεξικό.",
-"also": [],
-"id": "d87b0683dc04"
-},
-{
-"title": "Πρόκριση-θρίλερ και πρωτιά σε “νεκρό” χρόνο για τον Ολυμπιακό απέναντι στην Σαμπατέλ",
-"url": "https://www.ertsports.gr/alla-spor/polo/prokrisi-thriler-kai-protia-se-nekro-xrono-gia-ton-olympiako-apenanti-stin-sampatel/",
-"source": "ertsports",
-"source_name": "ERT Sports",
-"official": false,
-"published": "2026-12-16T19:20+00:00",
-"sport": "polo",
-"snippet": "Ο Ολυμπιακός πήρε την πρόκριση στην επόμενη φάση μετά από ένα συγκλονιστικό παιχνίδι απέναντι στην Σαμπατέλ, με τους \"ερυθρόλευκους\" να παίρνουν τη νίκη με…",
-"also": [
-{
-"source": "novasports",
-"source_name": "Novasports",
-"url": "https://www.novasports.gr/sport/alla-spor/event/europi-alla-spor/article/15293185/prokrisi-thriler-kai-protia-se-nekro-xrono-gia-ton-olympiako-15-14-ti-sampantel/",
-"title": "Πρόκριση-θρίλερ και πρωτιά σε “νεκρό” χρόνο για τον Ολυμπιακό, 15-14 τη Σαμπαντέλ!",
-"published": "2026-12-16T20:14+00:00"
-}
-],
-"id": "a86e19363c32"
 }
 ]
 }
