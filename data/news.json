@@ -1,7 +1,31 @@
 {
-"generated_at": "2026-12-20T15:30:32+00:00",
+"generated_at": "2026-12-20T15:45:45+00:00",
 "count": 400,
 "items": [
+{
+"title": "Βρήκε δίχτυα ξανά ο Αρμάντο Γκονζάλες, αυτήν τη φορά το γκολ μέτρησε και 1-0 ο Ολυμπιακός!",
+"url": "http://www.sport-fm.gr/article/5168953",
+"source": "sport-fm",
+"source_name": "Sport FM",
+"official": false,
+"published": "2026-12-20T15:42+00:00",
+"sport": "football",
+"snippet": "Λίγη ώρα μετά το δικό του ακυρωθέν γκολ για οφσάιντ, ο Αρμάντο Γκονζάλες σκόραρε ξανά και έγραψε το 1-0 του Ολυμπιακού κόντρα στον Παναιτωλικό.",
+"also": [],
+"id": "f952354f180e"
+},
+{
+"title": "Ολυμπιακός: Η «πρώτη» φορά του Γκονζάλες (video)",
+"url": "https://www.novasports.gr/sport/podosfairo/event/super-league-1/article/15300630/olympiakos-i-proti-fora-tou-gkonzales-video/",
+"source": "novasports",
+"source_name": "Novasports",
+"official": false,
+"published": "2026-12-20T15:31+00:00",
+"sport": "football",
+"snippet": "Ο Αρμάντο Γκονζάλες βρήκε ξανά δίχτυα με τη φανέλα του Ολυμπιακού, αυτή τη φορά απέναντι στον Παναιτωλικό, στο εντός έδρας παιχνίδι των Πειραιωτών για τη 15η…",
+"also": [],
+"id": "3a3437860d49"
+},
 {
 "title": "Live: Ολυμπιακός – Παναιτωλικός & Παναθηναϊκός – Ηρακλής (audio)",
 "url": "https://www.ertsports.gr/super-league/live-olympiakos-panaitolikos-panathinaikos-iraklis-audio/",
@@ -35,7 +59,15 @@
 "published": "2026-12-20T15:14+00:00",
 "sport": "football",
 "snippet": "Το γκολ του Αρμάντο Γκονζάλες στο 3' ακυρώθηκε για λίγα εκατοστά.",
-"also": [],
+"also": [
+{
+"source": "sportday",
+"source_name": "Sportday",
+"url": "https://sportday.gr/podosfairo/369205_olympiakos-panaitolikos-giati-akyrothike-to-gkol-tou-gkonzales.html",
+"title": "Ολυμπιακός – Παναιτωλικός: Γιατί ακυρώθηκε το γκολ του Γκονζάλες",
+"published": "2026-12-20T15:43+00:00"
+}
+],
 "id": "6f843bcbb3bb"
 },
 {
@@ -5079,30 +5111,6 @@
 "snippet": "Ο Μαυροβούνιος τεχνικός θα αντικαταστήσει τον Ρικάρντο Τριλίνι, ο οποίος απομακρύνθηκε από τον πάγκο της ομάδας. Η σχετική ανακοίνωση: «Ο Ολυμπιακός ΣΦΠ…",
 "also": [],
 "id": "ff18177e04c3"
-},
-{
-"title": "Οι πρώτες φωτογραφίες από την επιστροφή ΜακΚίσικ στις προπονήσεις του Ολυμπιακού",
-"url": "http://www.sport-fm.gr/article/5168244",
-"source": "sport-fm",
-"source_name": "Sport FM",
-"official": false,
-"published": "2026-12-17T12:40+00:00",
-"sport": "general",
-"snippet": "Ο Σακίλ ΜακΚίσικ φόρεσε τα ερυθρόλευκα ξανά και έπιασε δουλειά.",
-"also": [],
-"id": "57c2d3bdc076"
-},
-{
-"title": "Ο Ολυμπιακός εξετάζει την περίπτωση του Κίτον Γουάλας",
-"url": "https://www.metrosport.gr/o-olympiakos-exetazei-tin-periptosi-toy-kiton-goyalas-1337357",
-"source": "metrosport",
-"source_name": "Metrosport",
-"official": false,
-"published": "2026-12-17T12:35+00:00",
-"sport": "general",
-"snippet": "Την περίπτωση του Κίτον Γουάλας φέρεται να εξετάζει ο Ολυμπιακός, σύμφωνα με δημοσίευμα του ισραηλινού Sport5, στο πλαίσιο της αναζήτησης λύσεων για ...",
-"also": [],
-"id": "08553625807c"
 }
 ]
 }
