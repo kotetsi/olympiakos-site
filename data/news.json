@@ -1,7 +1,39 @@
 {
-"generated_at": "2026-12-20T14:45:01+00:00",
+"generated_at": "2026-12-20T15:00:12+00:00",
 "count": 400,
 "items": [
+{
+"title": "Ολυμπιακός Μεταγραφές: Αθανασίου ή Τσιμίκας",
+"url": "https://sportday.gr/podosfairo/369179_olympiakos-metagrafes-athanasiou-i-tsimikas.html",
+"source": "sportday",
+"source_name": "Sportday",
+"official": false,
+"published": "2026-12-20T14:49+00:00",
+"sport": "football",
+"snippet": "Ειλημμένη η απόφαση στον Ολυμπιακό για την απόκτηση ενός γηγενούς αριστερού μπακ τον προσεχή Γενάρη",
+"also": [],
+"id": "60e9bfc72373"
+},
+{
+"title": "Live: Ολυμπιακός - Παναιτωλικός",
+"url": "https://www.sdna.gr/podosfairo/1496777_live-olympiakos-panaitolikos",
+"source": "sdna",
+"source_name": "SDNA",
+"official": false,
+"published": "2026-12-20T14:45+00:00",
+"sport": "football",
+"snippet": "Ο ΟΦΗ με ανάρτηση στα social media αποχαιρέτησε τον σπουδαίο Ψαραντώνη.",
+"also": [
+{
+"source": "ertsports",
+"source_name": "ERT Sports",
+"url": "https://www.ertsports.gr/super-league/live-olympiakos-panaitolikos-audio/",
+"title": "Live: Ολυμπιακός – Παναιτωλικός (audio)",
+"published": "2026-12-20T14:50+00:00"
+}
+],
+"id": "0f454303424b"
+},
 {
 "title": "Stoiximan GBL: Η βαθμολογία μετά το «διπλό» του Ολυμπιακού επί της ΑΕΚ – Αποτελέσματα και επόμενη αγωνιστική",
 "url": "https://www.novasports.gr/sport/mpasket/event/basket-league/article/15300476/stoiximan-gbl-i-vathmologia-meta-to-diplo-tou-olympiakou-epi-tis-aek-apotelesmata-kai-epomeni-agonistiki/",
@@ -99,24 +131,24 @@
 "id": "0e74b3c85170"
 },
 {
-"title": "Φουρνιέ: “Θα αποσυρθώ στον Ολυμπιακό το 2028 ή το 2029, θα δούμε πότε”",
-"url": "https://www.eurohoops.net/el/euroleague-el-2/2052830/fournie-tha-aposirtho-ston-olimpiako-to-2028-i-to-2029-tha-doume-pote/",
-"source": "eurohoops",
-"source_name": "Eurohoops",
-"official": false,
-"published": "2026-12-20T13:44+00:00",
-"sport": "basket",
-"snippet": "Ο Εβάν Φουρνιέ επανέλαβε πως οι τίτλοι τέλους στην καριέρα του θα πέσουν ως παίκτης του Ολυμπιακού. The post Φουρνιέ: “Θα αποσυρθώ στον Ολυμπιακό το 2028 ή το…",
-"also": [
-{
+"title": "Φουρνιέ: «Θα αποσυρθώ στον Ολυμπιακό είτε το 2028 είτε το 2029»",
+"url": "https://www.gazzetta.gr/basketball/euroleague/2596805/foyrnie-tha-aposyrtho-ston-olympiako-eite-2028-eite-2029",
 "source": "gazzetta",
 "source_name": "Gazzetta",
-"url": "https://www.gazzetta.gr/basketball/euroleague/2596805/foyrnie-tha-aposyrtho-ston-olympiako-eite-2028-eite-2029",
-"title": "Φουρνιέ: «Θα αποσυρθώ στον Ολυμπιακό είτε το 2028 είτε το 2029»",
-"published": "2026-12-20T13:48+00:00"
+"official": false,
+"published": "2026-12-20T13:48+00:00",
+"sport": "basket",
+"snippet": "Ο Εβάν Φουρνιέ αποκάλυψε ότι θα αποσυρθεί με τη φανέλα του Ολυμπιακού και δεν πρόκειται να πάει σε άλλη ομάδα.",
+"also": [
+{
+"source": "eurohoops",
+"source_name": "Eurohoops",
+"url": "https://www.eurohoops.net/el/euroleague-el-2/2052830/fournie-tha-aposirtho-ston-olimpiako-to-2028-i-to-2029-tha-doume-pote/",
+"title": "Φουρνιέ: “Θα αποσυρθώ στον Ολυμπιακό το 2028 ή το 2029”",
+"published": "2026-12-20T13:51+00:00"
 }
 ],
-"id": "05df82bce82c"
+"id": "ea7097671f71"
 },
 {
 "title": "Ολυμπιακός: Τελικά είναι «παγίδα» ή όχι το ματς με Παναιτωλικό;",
@@ -5064,30 +5096,6 @@
 "snippet": "Τα όσα δήλωσε ο Κάρλικ Τζόουνς ενόψει της αυριανής (18/12) δοκιμασίας της Παρτίζαν με αντίπαλο τον Ολυμπιακό στη SUNEL Arena.",
 "also": [],
 "id": "e9d8d4b14f34"
-},
-{
-"title": "Τζόουνς: «Θέλω να γίνομαι καλύτερος, σε γεμίζει ο στόχος του back to back»",
-"url": "https://www.sdna.gr/mpasket/1497637_tzooyns-thelo-na-ginomai-kalyteros-se-gemizei-o-stohos-toy-back-back",
-"source": "sdna",
-"source_name": "SDNA",
-"official": false,
-"published": "2026-12-17T12:15+00:00",
-"sport": "basket",
-"snippet": "Ο Ταϊρίκ Τζόουνς στις δηλώσεις του ενόψει του ματς του Ολυμπιακού κόντρα στην Παρτιζάν στάθηκε στον στόχο των «ερυθρόλευκων».",
-"also": [],
-"id": "2cc67303d958"
-},
-{
-"title": "Πενιαρόγια: «Ο Ολυμπιακός δεν εξαρτάται από έναν παίκτη»",
-"url": "http://www.sport-fm.gr/article/5168237",
-"source": "sport-fm",
-"source_name": "Sport FM",
-"official": false,
-"published": "2026-12-17T12:14+00:00",
-"sport": "general",
-"snippet": "Ο Ζοάν Πενιαρόγια μίλησε για τη δυσκολία της αποστολής της Παρτίζαν απέναντι στον Ολυμπιακό την Παρασκευή στη SUNEL Arena.",
-"also": [],
-"id": "c53f391c291d"
 }
 ]
 }
