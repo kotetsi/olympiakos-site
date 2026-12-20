@@ -1,7 +1,43 @@
 {
-"generated_at": "2026-12-20T13:13:57+00:00",
+"generated_at": "2026-12-20T13:29:03+00:00",
 "count": 400,
 "items": [
+{
+"title": "Φουρνιέ: «Δεν θα υπάρξει άλλη ομάδα μετά τον Ολυμπιακό»! – Η αποκάλυψη για το τέλος της καριέρας του (vid)",
+"url": "https://www.sdna.gr/mpasket/1498635_foyrnie-den-tha-yparxei-alli-omada-meta-ton-olympiako-i-apokalypsi-gia-telos-tis",
+"source": "sdna",
+"source_name": "SDNA",
+"official": false,
+"published": "2026-12-20T13:16+00:00",
+"sport": "basket",
+"snippet": "Ο Εβάν Φουρνιέ παραχώρησε συνέντευξη στο γαλλικό RMC Sport και ξεκαθάρισε πως σκοπεύει να ολοκληρώσει την καριέρα του στον Ολυμπιακό, αφήνοντας...",
+"also": [],
+"id": "1280559fb97e"
+},
+{
+"title": "Τα highlights από το «διπλό» του Ολυμπιακού απέναντι στην ΑΕΚ (vid)",
+"url": "https://www.sdna.gr/mpasket/1498637_ta-highlights-apo-diplo-toy-olympiakoy-apenanti-stin-aek-vid",
+"source": "sdna",
+"source_name": "SDNA",
+"official": false,
+"published": "2026-12-20T13:15+00:00",
+"sport": "basket",
+"snippet": "Δείτε τις καλύτερες στιγμές από τη νίκη του Ολυμπιακού απέναντι στην ΑΕΚ στην «SUNEL Arena».",
+"also": [],
+"id": "19b7a7d5bb83"
+},
+{
+"title": "ΑΕΚ - Ολυμπιακός 67-75: Τα highlights του αγώνα",
+"url": "https://www.gazzetta.gr/basketball/basket-league/2596800/aek-olympiakos-67-75-ta-highlights-toy-agona",
+"source": "gazzetta",
+"source_name": "Gazzetta",
+"official": false,
+"published": "2026-12-20T13:14+00:00",
+"sport": "basket",
+"snippet": "Δείτε τις καλύτερες φάσεις από την αναμέτρηση ΑΕΚ - Ολυμπιακός για την 11η αγωνιστική της GBL.",
+"also": [],
+"id": "230f4636caca"
+},
 {
 "title": "Βεζένκοφ: «Στα τελευταία τρία παιχνίδια δεν παίζουμε καλά στην επίθεση»",
 "url": "https://www.sdna.gr/mpasket/1498630_bezenkof-sta-teleytaia-tria-paihnidia-den-paizoyme-kala-stin-epithesi",
@@ -5060,42 +5096,6 @@
 "snippet": "Το όνομα του Νικολάς Μπάρος Σκελότο συνδέουν με τον Ολυμπιακό δημοσιεύματα από την Αργεντινή, ενόψει της χειμερινής μεταγραφικής περιόδου.",
 "also": [],
 "id": "559729a807df"
-},
-{
-"title": "Ολυμπιακός – Ο Έσε στους υποψήφιους διαδόχους του Βέρα",
-"url": "https://sportime.gr/olimpiakos/olimpiakos-o-ese-stous-ipopsifious-diadochous-tou-vera?utm_source=rss&utm_medium=feed&utm_campaign=feed_all",
-"source": "sportime",
-"source_name": "Sportime",
-"official": false,
-"published": "2026-12-17T10:14+00:00",
-"sport": "football",
-"snippet": "Η Ρίβερ δεν σκοπεύει να χρησιμοποιήσει την οψιόν αγοράς του Φάουστο Βέρα. Τι αλλάζει για τον μεταγραφικό σχεδιασμό της και τον Σαντιάγο Έσε του Ολυμπιακού.",
-"also": [],
-"id": "a37f6183d207"
-},
-{
-"title": "Ολυμπιακός: Ψάχνει, αλλά δεν παίρνει...",
-"url": "https://www.gazzetta.gr/football/2595911/olympiakos-psahnei-alla-den-pairnei",
-"source": "gazzetta",
-"source_name": "Gazzetta",
-"official": false,
-"published": "2026-12-17T10:00+00:00",
-"sport": "football",
-"snippet": "Ο Κώστας Νικολακόπουλος γράφει στο blog του στο Gazzetta για μία αναζήτηση στον Ολυμπιακό, που δεν φέρνει αποτέλεσμα.",
-"also": [],
-"id": "3fe781aab156"
-},
-{
-"title": "Ολυμπιακός: Τράβηξε την προσοχή του ο Μπάρος-Σκελότο",
-"url": "https://www.novasports.gr/sport/podosfairo/event/super-league-1/article/15294098/olympiakos-travikse-tin-prosoxi-tou-o-mparos-skeloto/",
-"source": "novasports",
-"source_name": "Novasports",
-"official": false,
-"published": "2026-12-17T09:57+00:00",
-"sport": "football",
-"snippet": "Ο Αργεντινός παίκτης αγωνίζεται στις θέσεις «6» και «8» και ανήκει στη Χιμνάσια Λα Πλάτα. Ο 20χρονος παίκτης έχει συμβόλαιο έως τον Δεκέμβριο του 2027 και…",
-"also": [],
-"id": "9dd732fea314"
 }
 ]
 }
