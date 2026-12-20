@@ -1,7 +1,31 @@
 {
-"generated_at": "2026-12-20T22:47:45+00:00",
+"generated_at": "2026-12-20T23:02:59+00:00",
 "count": 400,
 "items": [
+{
+"title": "Ολυμπιακός: Δεν ξέχασε τον Μπέιλι ο Αντώνης Καρπετόπουλος!",
+"url": "https://sportime.gr/podosfairo/olimpiakos-den-xechase-ton-beili-o-antonis-karpetopoulos?utm_source=rss&utm_medium=feed&utm_campaign=feed_all",
+"source": "sportime",
+"source_name": "Sportime",
+"official": false,
+"published": "2026-12-20T22:54+00:00",
+"sport": "football",
+"snippet": "Ο Αντώνης Καρπετόπουλος αναφέρθηκε εκ νέου στον Λίον Μπέιλι, σχολιάζοντας τη νίκη του Ολυμπιακού επί του Παναιτωλικού και την αξία του Τζαμαϊκανού.",
+"also": [],
+"id": "ba563c98e1f8"
+},
+{
+"title": "Ολυμπιακός: Η ανακοίνωση για την εκλογή του Παναγιώτη Φασούλα",
+"url": "https://sportday.gr/basket/369282_olympiakos-i-anakoinosi-gia-tin-eklogi-tou-panagioti-fasoula.html",
+"source": "sportday",
+"source_name": "Sportday",
+"official": false,
+"published": "2026-12-20T22:51+00:00",
+"sport": "basket",
+"snippet": "Τι αναφέρει η «ερυθρόλευκη» ΚΑΕ",
+"also": [],
+"id": "4d2746938477"
+},
 {
 "title": "ΚΑΕ Ολυμπιακός για εκλογές ΕΟΚ: «Τα μέλη του νέου Δ.Σ. να προχωρήσουν με αξιοκρατία για το μέλλον του αθλήματος»",
 "url": "https://www.sdna.gr/mpasket/1498807_kae-olympiakos-gia-ekloges-eok-ta-meli-toy-neoy-ds-na-prohorisoyn-me-axiokratia-gia",
@@ -5029,30 +5053,6 @@
 }
 ],
 "id": "d56555a64818"
-},
-{
-"title": "Ολυμπιακός: Έμαθε αντιπάλους στα προημιτελικά του Champions League",
-"url": "https://www.gazzetta.gr/polo/len-champions-league/2596205/olympiakos-emathe-antipaloys-sta-proimitelika-toy-champions",
-"source": "gazzetta",
-"source_name": "Gazzetta",
-"official": false,
-"published": "2026-12-18T09:23+00:00",
-"sport": "polo",
-"snippet": "Ο Ολυμπιακός έμαθε τις ομάδες που θα αντιμετωπίσει στα προημιτελικά του Champions League και στο δρόμο για το Final 4 του Βελιγραδίου.",
-"also": [],
-"id": "083e567589a2"
-},
-{
-"title": "Ολυμπιακός – Ο Σπανούλης φύλαξε την Πόλη για τον Θανάση",
-"url": "https://sportime.gr/olimpiakos/olimpiakos-o-spanoulis-filaxe-tin-poli-gia-ton-thanasi?utm_source=rss&utm_medium=feed&utm_campaign=feed_all",
-"source": "sportime",
-"source_name": "Sportime",
-"official": false,
-"published": "2026-12-18T09:20+00:00",
-"sport": "general",
-"snippet": "Ο Θανάσης Σπανούλης προπονήθηκε με την πρώτη ομάδα του Ολυμπιακού. Η ιστορία του 2012 που διάλεξε γι’ αυτόν ο πατέρας του και ο Παπανικολάου.",
-"also": [],
-"id": "532b0a20cac1"
 }
 ]
 }
