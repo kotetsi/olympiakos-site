@@ -1,7 +1,19 @@
 {
-"generated_at": "2026-12-20T08:54:49+00:00",
+"generated_at": "2026-12-20T09:10:00+00:00",
 "count": 400,
 "items": [
+{
+"title": "ΑΕΚ - Ολυμπιακός: Η 12άδα των «ερυθρόλευκων»",
+"url": "https://www.gazzetta.gr/basketball/basket-league/2596758/aek-olympiakos-i-12ada-ton-erythroleykon",
+"source": "gazzetta",
+"source_name": "Gazzetta",
+"official": false,
+"published": "2026-12-20T09:07+00:00",
+"sport": "basket",
+"snippet": "Δείτε τη 12άδα του Ολυμπιακού για την αναμέτρηση με την ΑΕΚ στην 11η αγωνιστική της GBL.",
+"also": [],
+"id": "bb21e341286e"
+},
 {
 "title": "Ολυμπιακός: Για τη νίκη ψυχολογία πριν την ΑΕΚ",
 "url": "https://www.novasports.gr/sport/podosfairo/event/super-league-1/article/15300139/olympiakos-gia-ti-niki-psyxologia-prin-tin-aek/",
@@ -5075,18 +5087,6 @@
 "snippet": "Ο Σακίλ ΜακΚίσικ επέστρεψε στον Ολυμπιακό με έναν ειδικό όρο στο συμβόλαιό του για την αυτόματη ανανέωση της συνεργασίας τους.",
 "also": [],
 "id": "eca324559dd9"
-},
-{
-"title": "Champions League: Πρόκριση-θρίλερ και πρωτιά για τον Ολυμπιακό",
-"url": "https://sportday.gr/sports/polo/368826_champions-league-prokrisi-thriler-kai-protia-gia-ton-olympiako.html",
-"source": "sportday",
-"source_name": "Sportday",
-"official": false,
-"published": "2026-12-16T19:10+00:00",
-"sport": "polo",
-"snippet": "Ακόμα μία τεράστια επιτυχία για τον Θρύλο",
-"also": [],
-"id": "88683403c8ab"
 }
 ]
 }
