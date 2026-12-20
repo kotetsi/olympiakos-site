@@ -1,7 +1,31 @@
 {
-"generated_at": "2026-12-20T08:09:13+00:00",
+"generated_at": "2026-12-20T08:24:25+00:00",
 "count": 400,
 "items": [
+{
+"title": "Σπίριτο στο SDNA: «Πρέπει να να κερδίσουμε στο Ρέντη, περιμένουμε όλη τη σεζόν για τέτοια ματς»",
+"url": "https://www.sdna.gr/bolei/1498528_spirito-sto-sdna-prepei-na-na-kerdisoyme-sto-renti-perimenoyme-oli-ti-sezon-gia",
+"source": "sdna",
+"source_name": "SDNA",
+"official": false,
+"published": "2026-12-20T08:12+00:00",
+"sport": "football",
+"snippet": "Ο πασαδόρος του Παναθηναϊκού μίλησε στο SDNA για τη νίκη κόντρα στον Φοίνικα αλλά και για τον τελικό με τον Ολυμπιακό",
+"also": [],
+"id": "1a5501a4ba5b"
+},
+{
+"title": "Crash test για την ΑΕΚ στο Βικελίδης, εντός έδρας Παναθηναϊκός και Ολυμπιακός",
+"url": "https://www.sdna.gr/podosfairo/1498568_crash-test-gia-tin-aek-sto-bikelidis-entos-edras-panathinaikos-kai-olympiakos",
+"source": "sdna",
+"source_name": "SDNA",
+"official": false,
+"published": "2026-12-20T08:08+00:00",
+"sport": "football",
+"snippet": "Η αναμέτρηση του Άρη με την ΑΕΚ στη Θεσσαλονίκη δεσπόζει στο πρόγραμμα της 15ης αγωνιστικής του πρωταθλήματος της Super League. O Παναθηναϊκός...",
+"also": [],
+"id": "e146b7e526c0"
+},
 {
 "title": "Stoiximan GBL: Όλα τα βλέμματα στα Άνω Λιόσια",
 "url": "https://www.novasports.gr/sport/mpasket/event/basket-league/article/15300096/stoiximan-gbl-ola-ta-vlemmata-sta-ano-liosia/",
@@ -5055,30 +5079,6 @@
 "snippet": "Η ΑΕΚ νίκησε με 3-0 τον Ατρόμητο, έφτασε τους 32 βαθμούς και ισοβαθμεί με τον Ολυμπιακό, στο -7 από τον πρωτοπόρο Παναθηναϊκό.",
 "also": [],
 "id": "6317c16db9d8"
-},
-{
-"title": "Σαμπαντέλ - Ολυμπιακός 14-15: Mέσα από θρίλερ στα προημιτελικά του Champions League",
-"url": "https://www.gazzetta.gr/polo/len-champions-league/2595782/sampantel-olympiakos-14-15-mesa-apo-thriler-sta-proimitelika-toy",
-"source": "gazzetta",
-"source_name": "Gazzetta",
-"official": false,
-"published": "2026-12-16T19:00+00:00",
-"sport": "polo",
-"snippet": "O Ολυμπιακός άντεξε στο θρίλερ με τη Σαμπαντέλ και με buzzer beater από τον αρχηγό Ντίνο Γενηδουνιά νίκησε με 15-14 στην Ισπανία και προκρίθηκε από την 1η θέση…",
-"also": [],
-"id": "fe660397574b"
-},
-{
-"title": "Το γκολ που έστειλε τον Ολυμπιακό στα προημιτελικά του Τσάμπιονς Λιγκ!",
-"url": "https://sportday.gr/video/368828_to-gkol-pou-esteile-ton-olympiako-sta-proimitelika-tou-tsampions-ligk.html",
-"source": "sportday",
-"source_name": "Sportday",
-"official": false,
-"published": "2026-12-16T18:58+00:00",
-"sport": "polo",
-"snippet": "",
-"also": [],
-"id": "e1188b049db2"
 }
 ]
 }
