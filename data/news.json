@@ -1,7 +1,63 @@
 {
-"generated_at": "2026-12-20T13:44:14+00:00",
+"generated_at": "2026-12-20T13:59:31+00:00",
 "count": 400,
 "items": [
+{
+"title": "Ολυμπιακός: Οι 11 του Αλγκουαθίλ για το ματς με τον Παναιτωλικό",
+"url": "https://www.gazzetta.gr/football/superleague/2596334/olympiakos-oi-11-toy-algkoyathil-gia-mats-me-ton-panaitoliko",
+"source": "gazzetta",
+"source_name": "Gazzetta",
+"official": false,
+"published": "2026-12-20T13:58+00:00",
+"sport": "football",
+"snippet": "Ο Βάσκος τεχνικός πήρε τις αποφάσεις του για τη στελέχωση της βασικής 11άδας του Ολυμπιακού με αντίπαλο τον Παναιτωλικό.",
+"also": [],
+"id": "08fac04035c8"
+},
+{
+"title": "Ολυμπιακός: Αυτή είναι η ενδεκάδα για τον αγώνα με τον Παναιτωλικό",
+"url": "https://sportday.gr/podosfairo/369192_olympiakos-afti-einai-i-endekada-gia-ton-agona-me-ton-panaitoliko.html",
+"source": "sportday",
+"source_name": "Sportday",
+"official": false,
+"published": "2026-12-20T13:57+00:00",
+"sport": "football",
+"snippet": "Δείτε τις επιλογές του Ιμανόλ Αλγουαθίλ για την αναμέτρηση κόντρα στον Παναιτωλικό (17:00) στο γήπεδο Καραϊσκάκη.",
+"also": [],
+"id": "c23cf5bdc40f"
+},
+{
+"title": "Ολυμπιακός: Η ενδεκάδα κόντρα στον Παναιτωλικό (pic)",
+"url": "https://www.novasports.gr/sport/podosfairo/event/super-league-1/article/15300449/olympiakos-i-endekada-kontra-ston-panaitoliko-pic/",
+"source": "novasports",
+"source_name": "Novasports",
+"official": false,
+"published": "2026-12-20T13:54+00:00",
+"sport": "football",
+"snippet": "Οι Πειραιώτες θα ξεκινήσουν το ματς με τον Ορτέγκα στην εστία και τους Ρέτσο και Πιρόλα στο κέντρο της άμυνας. Οι Σάλιακας και Τικνιζιάν θα είναι οι δυο…",
+"also": [],
+"id": "66d09e5147ab"
+},
+{
+"title": "Φουρνιέ: «Θα αποσυρθώ στον Ολυμπιακό είτε το 2028 είτε το 2029»",
+"url": "https://www.gazzetta.gr/basketball/euroleague/2596805/foyrnie-tha-aposyrtho-ston-olympiako-eite-2028-eite-2029",
+"source": "gazzetta",
+"source_name": "Gazzetta",
+"official": false,
+"published": "2026-12-20T13:48+00:00",
+"sport": "basket",
+"snippet": "Ο Εβάν Φουρνιέ αποκάλυψε ότι θα αποσυρθεί με τη φανέλα του Ολυμπιακού και δεν πρόκειται να πάει σε άλλη ομάδα.",
+"also": [
+{
+"source": "eurohoops",
+"source_name": "Eurohoops",
+"url": "https://www.eurohoops.net/el/euroleague-el-2/2052830/fournie-tha-aposirtho-ston-olimpiako-to-2028-i-to-2029-tha-doume-pote/",
+"title": "Φουρνιέ: “Θα αποσυρθώ στον Ολυμπιακό το 2028 ή το 2029, θα δούμε πότε”",
+"published": "2026-12-20T13:51+00:00"
+}
+],
+"id": "ea7097671f71"
+},
 {
 "title": "Ολυμπιακός: Τελικά είναι «παγίδα» ή όχι το ματς με Παναιτωλικό;",
 "url": "https://www.gazzetta.gr/football/superleague/2596777/olympiakos-telika-einai-pagida-i-ohi-mats-me-panaitoliko",
@@ -25,6 +81,18 @@
 "snippet": "Ο Εβάν Φουρνιέ κατέστησε σαφές, σε συνέντευξη που παραχώρησε στο γαλλικό RMC Sport, ότι θα ολοκληρώσει την καριέρα του στον Ολυμπιακό χωρίς όμως να έχει…",
 "also": [],
 "id": "9f28b1c24b0d"
+},
+{
+"title": "Φουρνιέ: «Δεν θα υπάρξει άλλη ομάδα μετά τον Ολυμπιακό, εδώ θα σταματήσω» (video)",
+"url": "https://www.ertsports.gr/mpasket/fournie-den-tha-yparksei-alli-omada-meta-ton-olympiako-edo-tha-stamatiso-video/",
+"source": "ertsports",
+"source_name": "ERT Sports",
+"official": false,
+"published": "2026-12-20T13:34+00:00",
+"sport": "basket",
+"snippet": "Ξεκάθαρος αναφορικά με το μέλλον του στο μπάσκετ εμφανίστηκε ο Εβάν Φουρνιέ, αποκαλύπτοντας πως δεν σκοπεύει να φορέσει τη φανέλα κάποιας άλλης ομάδας μετά τον…",
+"also": [],
+"id": "c46e048bae9d"
 },
 {
 "title": "Στις εκλογές της ΕΟΚ ο… Λεπενιώτης ενώ δεν έχει δικαίωμα ψήφου η ΚΑΕ Ολυμπιακός: Τι υποστηρίζει ο ίδιος",
@@ -5028,74 +5096,6 @@
 "snippet": "Ο Ολυμπιακός έδεσε με επαγγελματικό συμβόλαιο τον βασικό τερματοφύλακα της Κ19, Βασίλη Μπράνη.",
 "also": [],
 "id": "c57cfd453c82"
-},
-{
-"title": "Ολυμπιακός: Με Βεζένκοβ κόντρα στην Παρτίζαν",
-"url": "https://www.gazzetta.gr/basketball/euroleague/2595942/olympiakos-me-bezenkob-kontra-stin-partizan",
-"source": "gazzetta",
-"source_name": "Gazzetta",
-"official": false,
-"published": "2026-12-17T11:40+00:00",
-"sport": "basket",
-"snippet": "Ο Σάσα Βεζένκοβ αναμένεται να είναι κανονικά στην αποστολή του Ολυμπιακού κόντρα στην Παρτίζαν.",
-"also": [],
-"id": "c1600ffcdbd5"
-},
-{
-"title": "Το γλυκό που πρότεινε στους φίλους του Ολυμπιακού ο Φουρνιέ (pic)",
-"url": "http://www.sport-fm.gr/article/5168228",
-"source": "sport-fm",
-"source_name": "Sport FM",
-"official": false,
-"published": "2026-12-17T11:38+00:00",
-"sport": "general",
-"snippet": "Αντί να ζητήσει ο ίδιος ιδέες (όπως το συνηθίζει) αυτή τη φορά ο Γάλλος σταρ έκανε τη δική του γευστική πρόταση.",
-"also": [],
-"id": "57364792c512"
-},
-{
-"title": "Ολυμπιακός: Χωρίς Παπανικολάου με Παρτιζάν, μέσα ο Βεζένκοφ – Τι ισχύει για ΜακΚίσικ",
-"url": "https://www.eurohoops.net/el/euroleague-el-2/2051311/olimpiakos-choris-papanikolaou-me-partizan-mesa-o-vezenkof-ti-ischii-me-makkisik/",
-"source": "eurohoops",
-"source_name": "Eurohoops",
-"official": false,
-"published": "2026-12-17T11:36+00:00",
-"sport": "basket",
-"snippet": "Ο Κώστας Παπανικολάου δεν θα αγωνιστεί αύριο κατά της Παρτιζάν στη Sunel Arena (18/12, 20:30, Novasports 4). The post Ολυμπιακός: Χωρίς Παπανικολάου με…",
-"also": [],
-"id": "95e68498d963"
-},
-{
-"title": "Παπανικολάου: Χωρίς τον αρχηγό του ο Ολυμπιακός κόντρα στην Παρτίζαν",
-"url": "https://www.gazzetta.gr/basketball/euroleague/2595938/papanikolaoy-horis-ton-arhigo-toy-o-olympiakos-kontra-stin-partizan",
-"source": "gazzetta",
-"source_name": "Gazzetta",
-"official": false,
-"published": "2026-12-17T11:33+00:00",
-"sport": "basket",
-"snippet": "Ο Κώστας Παπανικολάου δεν θα παίξει κόντρα στην Παρτίζαν. Τι είπε ο Γιώργος Μπαρτζώκας για τον αρχηγό του Ολυμπιακού.",
-"also": [
-{
-"source": "metrosport",
-"source_name": "Metrosport",
-"url": "https://www.metrosport.gr/olympiakos-choris-papanikolaoy-kontra-stin-partizan-epistrefei-o-vezenkof-1337373",
-"title": "Ολυμπιακός: Χωρίς Παπανικολάου κόντρα στην Παρτιζάν, επιστρέφει ο Βεζένκοφ",
-"published": "2026-12-17T12:05+00:00"
-}
-],
-"id": "c7a730ccea2f"
-},
-{
-"title": "Διαπιστεύσεις ΜΜΕ για τον αγώνα του Ολυμπιακού Κ23 με τον ΠΑΟΚ Β’",
-"url": "https://www.olympiacos.org/2026/12/17/diapisteyseis-mme-gia-ton-agona-tou-olympiakou-k23-me-ton-paok-v/",
-"source": "olympiacos-org",
-"source_name": "Olympiacos.org",
-"official": true,
-"published": "2026-12-17T11:24+00:00",
-"sport": "general",
-"snippet": "Ενημέρωση της Διεύθυνσης Επικοινωνίας της ΠΑΕ Ολυμπιακός για την αναμέτρηση με τον ΠΑΟΚ Β'.",
-"also": [],
-"id": "f4143f972817"
 }
 ]
 }
