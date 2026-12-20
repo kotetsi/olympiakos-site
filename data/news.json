@@ -1,7 +1,19 @@
 {
-"generated_at": "2026-12-20T05:37:15+00:00",
+"generated_at": "2026-12-20T05:52:25+00:00",
 "count": 400,
 "items": [
+{
+"title": "Οι αθλητικές μεταδόσεις της ημέρας (20/12): Με Άρης-ΑΕΚ, Παναθηναϊκός-Ηρακλής, Ολυμπιακός-Παναιτωλικός και ντέρμπι στην GBL",
+"url": "https://www.sdna.gr/monimes-stiles/metadoseis-tv/1498546_oi-athlitikes-metadoseis-tis-imeras-20/12-me-aris-aek",
+"source": "sdna",
+"source_name": "SDNA",
+"official": false,
+"published": "2026-12-20T05:34+00:00",
+"sport": "basket",
+"snippet": "Οι αναμετρήσεις της 15ης αγωνιστικής της Super League, τα παιχνίδια της Greek Basketball League και τα ματς από τα κορυφαία πρωταθλήματα ποδοσφαίρου...",
+"also": [],
+"id": "35eada46197c"
+},
 {
 "title": "Εκτός τέσσερις στον Παναιτωλικό για «Καραϊσκάκης»",
 "url": "http://www.sport-fm.gr/article/5168806",
@@ -5067,18 +5079,6 @@
 "snippet": "Ο Ολυμπιακός προηγήθηκε 1-0, αλλά ο Παναθηναϊκός αντέδρασε σαν πρωταθλητής. Νίκησε ξανά τους Πειραιώτες με 3-1, πήρε τον πρώτο τελικό του Novibet...",
 "also": [],
 "id": "0a301d73b279"
-},
-{
-"title": "Παναθηναϊκός – Ολυμπιακός 3-1: «Πράσινη» κυριαρχία και πρώτο βήμα για το Novibet League Cup",
-"url": "https://www.gazzetta.gr/volleyball/league-cup/2595776/panathinaikos-olympiakos-3-1-prasini-kyriarhia-kai-proto-bima-gia",
-"source": "gazzetta",
-"source_name": "Gazzetta",
-"official": false,
-"published": "2026-12-16T18:10+00:00",
-"sport": "volley",
-"snippet": "Σε μια ακόμα σπουδαία ματσάρα ανάμεσα στις δύο ομάδες, ο Παναθηναϊκός νίκησε τον Ολυμπιακό με 3-1 και έκανε το πρώτο βήμα για κατάκτηση του Novibet League Cup…",
-"also": [],
-"id": "f431e0a04cc3"
 }
 ]
 }
