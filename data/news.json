@@ -1,7 +1,19 @@
 {
-"generated_at": "2026-12-20T07:38:46+00:00",
+"generated_at": "2026-12-20T07:53:58+00:00",
 "count": 400,
 "items": [
+{
+"title": "Allwyn WBL: Δοκιμάζεται στα Ιωάννινα ο Ολυμπιακός",
+"url": "https://www.novasports.gr/sport/mpasket/event/ellada-basketball-a1-women/article/15300091/allwyn-wbl-dokimazetai-sta-ioannina-o-olympiakos/",
+"source": "novasports",
+"source_name": "Novasports",
+"official": false,
+"published": "2026-12-20T07:50+00:00",
+"sport": "basket",
+"snippet": "Οι γηπεδούχες βρίσκονται στην πέμπτη θέση με 16 βαθμούς και 6-4 νίκες, ενώ οι φιλοξενούμενες βρίσκονται στην τρίτη θέση με 19 βαθμούς και 9-1 νίκες. Τα…",
+"also": [],
+"id": "d3a3b411747a"
+},
 {
 "title": "Volley League Γυναικών: Κλείνει η αυλαία στη Νέα Σμύρνη",
 "url": "https://www.novasports.gr/sport/bolei/event/volleyleague/article/15300078/volley-league-gynaikon-kleinei-i-aylaia-sti-nea-smyrni-2/",
@@ -5067,18 +5079,6 @@
 "snippet": "Η ΑΕΚ πέρασε νικηφόρα από το Περιστέρι, έπιασε τον Ολυμπιακό στους 32 βαθμούς και μείωσε τη διαφορά από το ρετιρέ, έχοντας και παιχνίδι λιγότερο.",
 "also": [],
 "id": "38e2d36297bc"
-},
-{
-"title": "Stoiximan Super League: ΑΕΚ και Ολυμπιακός ισοβαθμούν στη δεύτερη θέση, στο -7 από τον πρωτοπόρο Παναθηναϊκό",
-"url": "http://www.sport-fm.gr/article/5168058",
-"source": "sport-fm",
-"source_name": "Sport FM",
-"official": false,
-"published": "2026-12-16T18:54+00:00",
-"sport": "football",
-"snippet": "Με την ΑΕΚ να καθαρίζει εύκολα τον Ατρόμητο με 3-0, για την εξ αναβολής αναμέτρηση της 7ης αγωνιστικής, η Ένωση έφτασε τον Ολυμπιακό στην βαθμολογία και…",
-"also": [],
-"id": "18cb7ed19560"
 }
 ]
 }
