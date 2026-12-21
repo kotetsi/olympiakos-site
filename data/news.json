@@ -1,7 +1,31 @@
 {
-"generated_at": "2026-12-21T22:50:41+00:00",
+"generated_at": "2026-12-21T23:05:52+00:00",
 "count": 400,
 "items": [
+{
+"title": "Αποχώρησε από τον Ολυμπιακό, υπέγραψε στην ΑΕΚ!",
+"url": "https://www.novasports.gr/sport/bolei/event/volleyleague/article/15303044/apoxorise-apo-ton-olympiako-ypegrapse-stin-aek/",
+"source": "novasports",
+"source_name": "Novasports",
+"official": false,
+"published": "2026-12-21T22:59+00:00",
+"sport": "volley",
+"snippet": "Δυνατή μεταγραφή για την ΑΕΚ, η οποία ανακοίνωσε τον Ανέστη Δαλακούρα. Πρόκειται για 33χρονο αθλητή του βόλεϊ με πλούσιο βιογραφικό. Ο Δαλακούρας άφησε τον…",
+"also": [],
+"id": "1376de3f38a0"
+},
+{
+"title": "Ολυμπιακός: Η απαίτηση του Αλγουαθίλ ενόψει ΑΕΚ",
+"url": "https://sportime.gr/podosfairo/olimpiakos-i-apetisi-tou-algouathil-enopsi-aek?utm_source=rss&utm_medium=feed&utm_campaign=feed_all",
+"source": "sportime",
+"source_name": "Sportime",
+"official": false,
+"published": "2026-12-21T22:44+00:00",
+"sport": "football",
+"snippet": "Ο Ιμανόλ Αλγουαθίλ εντόπισε κάτι που πρέπει να βελτιώσει ο Ολυμπιακός παρά το 4-0 επί του Παναιτωλικού και ενόψει του ντέρμπι με την ΑΕΚ.",
+"also": [],
+"id": "23c37c7d9dc3"
+},
 {
 "title": "O άθλος του Παναθηναϊκού, η μεταγραφική ευστοχία και το Ολυμπιακός - ΑΕΚ",
 "url": "https://www.gazzetta.gr/football/superleague/2597240/o-athlos-toy-panathinaikoy-i-metagrafiki-eystohia-kai-olympiakos-aek",
@@ -4983,38 +5007,6 @@
 "snippet": "Ο Εβάν Φουρνιέ στάθηκε στη σκληράδα της Παρτιζάν μετά τη νίκη του Ολυμπιακού με 80-71, ενώ αναφέρθηκε στο απαιτητικό πρόγραμμα των «ερυθρόλευκων» και...",
 "also": [],
 "id": "f6be4c3e8bcc"
-},
-{
-"title": "Ολυμπιακός: Ζήτησε από τον Ντόρσεϊ να φύγει από το γήπεδο",
-"url": "https://www.gazzetta.gr/basketball/euroleague/2596415/olympiakos-zitise-apo-ton-ntorsei-na-fygei-apo-gipedo",
-"source": "gazzetta",
-"source_name": "Gazzetta",
-"official": false,
-"published": "2026-12-18T20:50+00:00",
-"sport": "basket",
-"snippet": "Ο Ολυμπιακός ζήτησε από τον Τάιλερ Ντόρσεϊ να μην επιστρέψει στο γήπεδο μετά τα σκηνικά στο πρώτο μέρος και τις αντιδράσεις των φιλάθλων προς το πρόσωπό του.",
-"also": [
-{
-"source": "eurohoops",
-"source_name": "Eurohoops",
-"url": "https://www.eurohoops.net/el/euroleague-el-2/2052016/olimpiakos-zitise-apo-ton-ntorsei-na-figi-apo-to-gipedo/",
-"title": "Ολυμπιακός: Ζήτησε από τον Ντόρσεϊ να φύγει από το γήπεδο",
-"published": "2026-12-18T20:57+00:00"
-}
-],
-"id": "4c15c556b653"
-},
-{
-"title": "Φουρνιέ: «Δεν νομίζω ότι θα μπορούσαμε να έχουμε ένα εύκολο παιχνίδι»",
-"url": "https://www.novasports.gr/sport/mpasket/event/euroleague/article/15297046/fournie-den-nomizo-oti-tha-mporousame-na-exoume-ena-eykolo-paixnidi/",
-"source": "novasports",
-"source_name": "Novasports",
-"official": false,
-"published": "2026-12-18T20:49+00:00",
-"sport": "basket",
-"snippet": "Στις δηλώσεις του μετά τη νίκη του Ολυμπιακού επί της Παρτιζάν με 80-71, ο Εβάν Φουρνιέ στάθηκε στο πόσο σημαντικό είναι που οι Ερυθρόλευκοι έβγαλαν με νίκες…",
-"also": [],
-"id": "9ee492b71c43"
 }
 ]
 }
