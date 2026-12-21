@@ -1,7 +1,31 @@
 {
-"generated_at": "2026-12-21T14:13:18+00:00",
+"generated_at": "2026-12-21T14:28:29+00:00",
 "count": 400,
 "items": [
+{
+"title": "Ολυμπιακός: Βελτιωμένος, γιορτινός και με πρωταγωνιστές",
+"url": "https://sportday.gr/podosfairo/369287_olympiakos-veltiomenos-giortinos-kai-me-protagonistes.html",
+"source": "sportday",
+"source_name": "Sportday",
+"official": false,
+"published": "2026-12-21T14:14+00:00",
+"sport": "football",
+"snippet": "Ο Ολυμπιακός μετέτρεψε το παιχνίδι με τον Παναιτωλικό σε χριστουγεννιάτικο ιβέντ υπό την ηγεσία του good old Κώστα Φορτούνη.",
+"also": [],
+"id": "39a0f8fad170"
+},
+{
+"title": "Ολυμπιακός: Ιμανόλ και Φορτούνης οδηγούν την αντεπίθεση για τον τίτλο",
+"url": "https://www.sdna.gr/podosfairo/1499009_olympiakos-imanol-kai-fortoynis-odigoyn-tin-antepithesi-gia-ton-titlo",
+"source": "sdna",
+"source_name": "SDNA",
+"official": false,
+"published": "2026-12-21T14:13+00:00",
+"sport": "football",
+"snippet": "Με τη δουλειά του Ιμανόλ Αλγκουαθίλ να αποδίδει καρπούς και τον Κώστα Φορτούνη σε εξαιρετική κατάσταση, ο Ολυμπιακός υποδέχεται την ΑΕΚ με στόχο να...",
+"also": [],
+"id": "ce95342333e3"
+},
 {
 "title": "«Δικαιολογημένα διαμαρτύρεται η Παρτιζάν για δύο κρίσιμες αποφάσεις απέναντι στον Ολυμπιακό»",
 "url": "https://www.sdna.gr/mpasket/1498999_dikaiologimena-diamartyretai-i-partizan-gia-dyo-krisimes-apofaseis-apenanti-ston",
@@ -4983,30 +5007,6 @@
 "snippet": "Ο Ολυμπιακός φιλοξενεί την Παρτίζαν στην \"SUNEL Arena\", με στόχο να παραμείνει στην κορυφή της βαθμολογίας και να κάνει το 2/2 στην διπλή εβδομάδα. The post…",
 "also": [],
 "id": "252f0cb79c8f"
-},
-{
-"title": "Σα: «Μπορώ να αποδώσω πολύ καλύτερα στον Ολυμπιακό»",
-"url": "https://www.novasports.gr/sport/podosfairo/event/super-league-1/article/15296565/sa-mporo-na-apodoso-poly-kalytera-ston-olympiako/",
-"source": "novasports",
-"source_name": "Novasports",
-"official": false,
-"published": "2026-12-18T18:11+00:00",
-"sport": "football",
-"snippet": "Τις δυσκολίες που περιμένει να αντιμετωπίσει ο Ολυμπιακός απέναντι στον Παναιτωλικό, αλλά και την προσωπική του αγωνιστική κατάσταση, σχολίασε ο Γκουστάβο Σα…",
-"also": [],
-"id": "e94d8084c94f"
-},
-{
-"title": "Ολυμπιακός: Με ΜακΚίσικ η 12άδα των «ερυθρολεύκων» κόντρα στην Παρτίζαν",
-"url": "https://sportday.gr/basket/369022_olympiakos-me-makkisik-i-12ada-ton-erythrolefkon-kontra-stin-partizan.html",
-"source": "sportday",
-"source_name": "Sportday",
-"official": false,
-"published": "2026-12-18T18:06+00:00",
-"sport": "basket",
-"snippet": "Ο Σακίλ ΜακΚίσικ επέστρεψε και εντάχθηκε κατευθείαν στη δωδεκάδα των «ερυθρολεύκων» για το ματς με την Παρτίζαν (18/12, 20:30), για τη 18η αγωνιστική της…",
-"also": [],
-"id": "041dfb24e9d3"
 }
 ]
 }
