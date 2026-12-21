@@ -1,7 +1,19 @@
 {
-"generated_at": "2026-12-21T21:19:07+00:00",
+"generated_at": "2026-12-21T21:34:17+00:00",
 "count": 400,
 "items": [
+{
+"title": "Έξαλλος με τη διαιτησία ο Μπέριτς: «Απαγορεύεται να κερδίσει κάποιος τον Ολυμπιακό στο γήπεδό του;»",
+"url": "https://www.novasports.gr/sport/mpasket/event/euroleague/article/15303517/eksallos-me-ti-diaitisia-o-mperits-apagoreyetai-na-kerdisei-kapoios-ton-olympiako-sto-gipedo-tou/",
+"source": "novasports",
+"source_name": "Novasports",
+"official": false,
+"published": "2026-12-21T21:31+00:00",
+"sport": "basket",
+"snippet": "Έξαλλος ήταν ο Μίροσλαβ Μπέριτς με τις διαιτητικές αποφάσεις στο φινάλε της αναμέτρησης Ολυμπιακός – Παρτίζαν, όπως σχολίασε μέσα από το podcast «Pick and…",
+"also": [],
+"id": "9c2474f4f94d"
+},
 {
 "title": "Βιρβίλης στο Gazzetta Magazino: «Ο Ολυμπιακός τον Γενάρη θα κάνει τουλάχιστον τρεις με πέντε μεταγραφές»",
 "url": "https://www.gazzetta.gr/football/superleague/2597234/birbilis-sto-gazzetta-magazino-o-olympiakos-ton-genari-tha-kanei",
@@ -463,7 +475,15 @@
 "published": "2026-12-21T15:32+00:00",
 "sport": "basket",
 "snippet": "Η Μπάγερν Μονάχου ετοιμάζεται να υποδεχθεί τον Ολυμπιακό στο κατάμεστο SAP Garden, στο πλαίσιο της 19ης αγωνιστικής της EuroLeague, με τον Άντον...",
-"also": [],
+"also": [
+{
+"source": "sportday",
+"source_name": "Sportday",
+"url": "https://sportday.gr/basket/369345_gkavel-tha-einai-megali-dokimasia-gia-emas-ameiliktos-stin-epithesi-o-olympiakos.html",
+"title": "Γκαβέλ: «Θα είναι μεγάλη δοκιμασία για εμάς, αμείλικτος στην επίθεση ο Ολυμπιακός»",
+"published": "2026-12-21T21:21+00:00"
+}
+],
 "id": "2bb6b5e41b42"
 },
 {
@@ -4995,18 +5015,6 @@
 "snippet": "Η Παρτίζαν έβαλε δύσκολα στον Ολυμπιακό στη Sunel Arena, όμως ο Ολυμπιακός με μπροστάρηδες τους… συνήθεις υπόπτους Φορυνιέ και Βεζένκοφ πήρε τη νίκη...",
 "also": [],
 "id": "aa2b6d43f96f"
-},
-{
-"title": "Ολυμπιακός-Παρτιζάν 80-71: Αλύγιστος και στο κακό του βράδυ!",
-"url": "https://sportday.gr/basket/369032_olympiakos-partizan-80-71-alygistos-kai-sto-kako-tou-vrady.html",
-"source": "sportday",
-"source_name": "Sportday",
-"official": false,
-"published": "2026-12-18T20:32+00:00",
-"sport": "basket",
-"snippet": "Ο Ολυμπιακός κερδίζει ακόμα και όταν όλα δείχνουν το αντίθετο, λυγίζοντας τη σκληροτράχηλη Παρτιζάν με μπροστάρη τον Φουρνιέ.",
-"also": [],
-"id": "38986919cb1f"
 }
 ]
 }
