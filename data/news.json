@@ -1,5 +1,5 @@
 {
-"generated_at": "2026-12-21T10:40:01+00:00",
+"generated_at": "2026-12-21T10:55:32+00:00",
 "count": 400,
 "items": [
 {
@@ -8,14 +8,14 @@
 "source": "sdna",
 "source_name": "SDNA",
 "official": false,
-"published": "2026-12-21T10:35+00:00",
+"published": "2026-12-21T10:40+00:00",
 "sport": "football",
 "snippet": "Στην αναμέτρηση της Τετάρτης (23/12, 20:00) με την ΑΕΚ στο «Γ. Καραϊσκάκης» έχει στραφεί η προσοχή του Ολυμπιακού, μετά την εμφατική νίκη με 4-0 επί...",
 "also": [],
 "id": "f42efb842433"
 },
 {
-"title": "Ολυμπιακός: Ποιους εννοούσε ο Ιμανόλ;…",
+"title": "Ολυμπιακός: Ποιους εννοούσε ο Ιμανόλ;",
 "url": "https://www.gazzetta.gr/football/superleague/2597016/olympiakos-poioys-ennooyse-o-imanol",
 "source": "gazzetta",
 "source_name": "Gazzetta",
@@ -87,7 +87,7 @@
 "id": "7de292e7a74e"
 },
 {
-"title": "Ολυμπιακός – ΑΕΚ: Ο elite Γερμανός διαιτητής που επιστρέφει στο Καραϊσκάκη και η προϊστορία",
+"title": "Ολυμπιακός-ΑΕΚ: Ο elite Γερμανός διαιτητής που επιστρέφει στο Καραϊσκάκη και η προϊστορία",
 "url": "https://www.metrosport.gr/olympiakos-aek-o-elite-germanos-diaititis-poy-epistrefei-sto-karaiskaki-kai-i-proistoria-1337774",
 "source": "metrosport",
 "source_name": "Metrosport",
@@ -453,6 +453,18 @@
 "snippet": "Ο Κώστας Φορτούνης έφτασε τα 100 γκολ της καριέρας του στα επαγγελματικά πρωταθλήματα, ενώ πλησιάζει σε νέα ιστορικά ορόσημα με τη φανέλα του Ολυμπιακού.",
 "also": [],
 "id": "aa878ff9a568"
+},
+{
+"title": "Ολυμπιακός: Συγχαρητήρια στον Παναγιώτη Φασούλα",
+"url": "https://www.ertsports.gr/omades/olympiakos/olympiakos-sygxaritiria-ston-panagioti-fasoula/",
+"source": "ertsports",
+"source_name": "ERT Sports",
+"official": false,
+"published": "2026-12-20T23:00+00:00",
+"sport": "basket",
+"snippet": "Τα συγχαρητήριά της στον Παναγιώτη Φασούλα για την εκλογή του στην προεδρία της Ελληνικής Ομοσπονδίας Καλαθοσφαίρισης έστειλε η ΚΑΕ Ολυμπιακός. The post…",
+"also": [],
+"id": "6cdce4d336c0"
 },
 {
 "title": "Ολυμπιακός: Δεν ξέχασε τον Μπέιλι ο Αντώνης Καρπετόπουλος!",
@@ -4995,18 +5007,6 @@
 "snippet": "Η Β ομάδα του ΠΑΟΚ ολοκλήρωσε την προετοιμασία της για το ντέρμπι απέναντι στον Ολυμπιακό Β (19/12, 14:45), για την 16η αγωνιστική της Superbet ...",
 "also": [],
 "id": "b2d9f314d3e5"
-},
-{
-"title": "Ολυμπιακός - Παρτίζαν: Η ώρα και το κανάλι του αγώνα",
-"url": "https://sportime.gr/basket/olimpiakos-partizan-i-ora-ke-to-kanali-tou-agona?utm_source=rss&utm_medium=feed&utm_campaign=feed_all",
-"source": "sportime",
-"source_name": "Sportime",
-"official": false,
-"published": "2026-12-18T16:18+00:00",
-"sport": "basket",
-"snippet": "Ολυμπιακός - Παρτίζαν για τη 18η αγωνιστική της EuroLeague. Η ώρα έναρξης, το κανάλι της τηλεοπτικής μετάδοσης και τα δεδομένα του αγώνα.",
-"also": [],
-"id": "7f8e11d0a411"
 }
 ]
 }
