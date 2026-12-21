@@ -1,6 +1,6 @@
 {
  "season": "2026-27",
- "updated": "2026-12-20T22:17:52+00:00",
+ "updated": "2026-12-21T04:19:11+00:00",
  "source": "football-data.co.uk",
  "table": [
   {
@@ -258,13 +258,6 @@
  ],
  "upcoming": [
   {
-   "date": "2026-12-20",
-   "time": "17:00",
-   "venue": "Εντός",
-   "opponent": "Παναιτωλικός",
-   "round": "Regular Season - 15"
-  },
-  {
    "date": "2027-01-09",
    "time": "19:30",
    "venue": "Εκτός",
@@ -291,6 +284,13 @@
    "venue": "Εκτός",
    "opponent": "Παναθηναϊκός",
    "round": "Regular Season - 19"
+  },
+  {
+   "date": "2027-02-06",
+   "time": "",
+   "venue": "Εντός",
+   "opponent": "Αστέρας Τρίπολης",
+   "round": "Regular Season - 20"
   }
  ],
  "played": 97,
