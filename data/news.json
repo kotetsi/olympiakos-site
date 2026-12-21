@@ -1,7 +1,19 @@
 {
-"generated_at": "2026-12-21T06:20:34+00:00",
+"generated_at": "2026-12-21T06:35:44+00:00",
 "count": 400,
 "items": [
+{
+"title": "Ολυμπιακός: Τα ρεκόρ του Κώστα Φορτούνη – Έπιασε… κατοστάρα και συνεχίζει!",
+"url": "https://sportday.gr/podosfairo/369284_olympiakos-ta-rekor-tou-kosta-fortouni.html",
+"source": "sportday",
+"source_name": "Sportday",
+"official": false,
+"published": "2026-12-21T06:30+00:00",
+"sport": "football",
+"snippet": "Συνεχίζει να γράφει ιστορία ο Κώστας Φορτούνης μετά τις επιδόσεις του και στο ματς κόντρα στον Παναιτωλικό.",
+"also": [],
+"id": "e910555ae50d"
+},
 {
 "title": "Ολυμπιακός: Το πλάνο του Ιμανόλ για την ΑΕΚ, ο Σάλιακας και οι εξελίξεις για τον γκολκίπερ",
 "url": "http://www.sport-fm.gr/article/5169072",
@@ -5033,18 +5045,6 @@
 "snippet": "Ο Κώστας Νικολακόπουλος γράφει στο blog του στο gazzetta για να έναν άσο του Ολυμπιακού που ποτέ δεν είναι αργά για να βγάλει αυτό που κρύβει μέσα του…",
 "also": [],
 "id": "e8a05757b62b"
-},
-{
-"title": "«Ο Ολυμπιακός είχε αποφασίσει να “σηκώσει” το θέμα της διαιτησίας» (audio)",
-"url": "https://www.ertsports.gr/omades/olympiakos/o-olympiakos-eixe-apofasisei-na-sikosei-to-thema-tis-diaitisias-audio/",
-"source": "ertsports",
-"source_name": "ERT Sports",
-"official": false,
-"published": "2026-12-18T10:14+00:00",
-"sport": "football",
-"snippet": "Ο Μπάμπης Παπάζογλου αναφέρθηκε στην καταγγελία του Ολυμπιακού στην UEFA βάζοντας στο στόχαστρο τον πρόεδρο της ΕΠΟ, Μάκη Γκαγκάτση, και τον επικεφαλής της…",
-"also": [],
-"id": "6259c8cf59d8"
 }
 ]
 }
