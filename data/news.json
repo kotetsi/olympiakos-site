@@ -1,7 +1,31 @@
 {
-"generated_at": "2026-12-21T09:23:46+00:00",
+"generated_at": "2026-12-21T09:38:57+00:00",
 "count": 400,
 "items": [
+{
+"title": "Ολυμπιακός: Η προσοχή στρέφεται στην ΑΕΚ",
+"url": "https://www.novasports.gr/sport/podosfairo/event/super-league-1/article/15302537/olympiakos-i-prosoxi-strefetai-stin-aek/",
+"source": "novasports",
+"source_name": "Novasports",
+"official": false,
+"published": "2026-12-21T09:35+00:00",
+"sport": "football",
+"snippet": "Οι Πειραιώτες προέρχονται από τη νίκη 4-0 επί του Παναιτωλικού και θέλει το τρίποντο στο συγκεκριμένο ματς, προκειμένου να μειώσει τη διαφορά του από την…",
+"also": [],
+"id": "cd7228e6d7f6"
+},
+{
+"title": "Ολυμπιακός: Υπάρχει εξήγηση που ο Ιμανόλ δεν έμεινε ικανοποιημένος",
+"url": "https://sportday.gr/podosfairo/369270_olympiakos-yparchei-eksigisi-pou-o-imanol-den-emeine-ikanopoiimenos.html",
+"source": "sportday",
+"source_name": "Sportday",
+"official": false,
+"published": "2026-12-21T09:30+00:00",
+"sport": "football",
+"snippet": "Νίκη με 4-0 και γίνεται ο προπονητής να έχει παράπονα; Ναι, ο Ιμανόλ Αλγουαθίλ ήθελε κι άλλα γκολ κόντρα στον Παναιτωλικό και υπάρχει εξήγηση γι'αυτό.",
+"also": [],
+"id": "4e6b692751ba"
+},
 {
 "title": "Ολυμπιακός: Έπιασε τα εκατό ο Φορτούνης",
 "url": "https://www.novasports.gr/sport/podosfairo/event/super-league-1/article/15302517/olympiakos-epiase-ta-ekato-o-fortounis/",
@@ -4983,38 +5007,6 @@
 "snippet": "Ο Νίκολα Μιλουτίνοφ παραχώρησε εκτενή συνέντευξη στη σερβική ιστοσελίδα «Meridian Sport» αποκαλύπτοντας μεταξύ άλλων τη διάρκεια του συμβολαίου του με τον…",
 "also": [],
 "id": "021eaa19ae65"
-},
-{
-"title": "Οι διαιτητές της 11ης αγωνιστικής: Ο Πουρσανίδης στο ΑΕΚ - Ολυμπιακός",
-"url": "https://www.sdna.gr/mpasket/1498021_oi-diaitites-tis-11is-agonistikis-o-poyrsanidis-sto-aek-olympiakos",
-"source": "sdna",
-"source_name": "SDNA",
-"official": false,
-"published": "2026-12-18T15:16+00:00",
-"sport": "basket",
-"snippet": "Γνωστά έγιναν τα ονόματα των διαιτητών για την 11η αγωνιστική του ελληνικού πρωταθλήματος με την τριάδα Πουρσανίδη - Μαρινάκη - Παπαϊώαννου να...",
-"also": [],
-"id": "7a49618c2124"
-},
-{
-"title": "Μιλουτίνοφ: «Πιστεύω ότι η οψιόν θα ενεργοποιηθεί, οπότε σίγουρα θα είμαι στον Ολυμπιακό την επόμενη σεζόν»",
-"url": "https://www.ertsports.gr/mpasket/euroleague/miloutinof-pisteyo-oti-i-opsion-tha-energopoiithei-opote-sigoura-tha-eimai-ston-olympiako-tin-epomeni-sezon/",
-"source": "ertsports",
-"source_name": "ERT Sports",
-"official": false,
-"published": "2026-12-18T15:12+00:00",
-"sport": "basket",
-"snippet": "Για το μέλλον του στον Ολυμπιακό, το ενδιαφέρον που είχε εκδηλώσει στο παρελθόν η Παρτίζαν, αλλά και τους προσωπικούς του στόχους για τα επόμενα χρόνια, μίλησε…",
-"also": [
-{
-"source": "eurohoops",
-"source_name": "Eurohoops",
-"url": "https://www.eurohoops.net/el/euroleague-el-2/2051823/miloutinof-pistevo-oti-i-opsion-tha-energopiithi-tha-ime-ston-olimpiako-tin-epomeni-sezon/",
-"title": "Μιλουτίνοφ: “Πιστεύω ότι η οψιόν θα ενεργοποιηθεί, θα είμαι στον Ολυμπιακό την επόμενη σεζόν”",
-"published": "2026-12-18T15:26+00:00"
-}
-],
-"id": "2b2ba9249152"
 }
 ]
 }
