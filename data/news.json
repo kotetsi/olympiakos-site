@@ -1,7 +1,19 @@
 {
-"generated_at": "2026-12-21T17:00:24+00:00",
+"generated_at": "2026-12-21T17:15:37+00:00",
 "count": 400,
 "items": [
+{
+"title": "Δε γίνεσαι έτσι εύκολα Παναθηναϊκός και Ολυμπιακός…",
+"url": "https://www.sdna.gr/mpasket/1499068_de-ginesai-etsi-eykola-panathinaikos-kai-olympiakos",
+"source": "sdna",
+"source_name": "SDNA",
+"official": false,
+"published": "2026-12-21T17:04+00:00",
+"sport": "basket",
+"snippet": "ΠΑΟΚ και Άρης ξεκίνησαν με τεράστιες φιλοδοξίες την σεζόν, έκαναν αμφότεροι μεγάλες νίκες και άρχισαν να ονειρεύονται πως μπορούν ν’ αγγίξουν τ’...",
+"also": [],
+"id": "3593002ef121"
+},
 {
 "title": "Γκαβέλ ενόψει Ολυμπιακού: «Αμείλικτοι στην επίθεση, άλλη μια μεγάλη δοκιμασία»",
 "url": "https://www.novasports.gr/sport/mpasket/event/euroleague/article/15303061/gkavel-enopsei-olympiakou-ameiliktoi-stin-epithesi-alli-mia-megali-dokimasia/",
@@ -13,6 +25,18 @@
 "snippet": "Σε ένα σερί εξαιρετικά δύσκολων αναμετρήσεων καλείται να ανταποκριθεί η Μπάγερν Μονάχου, καθώς μετά τον Παναθηναϊκό AKTOR υποδέχεται τον πρώτο της βαθμολογίας…",
 "also": [],
 "id": "7e9b6c3d6ee9"
+},
+{
+"title": "Γκαβέλ: «Ομάδα που λειτουργεί αμείλικτα στην επίθεση ο Ολυμπιακός»",
+"url": "http://www.sport-fm.gr/article/5169236",
+"source": "sport-fm",
+"source_name": "Sport FM",
+"official": false,
+"published": "2026-12-21T16:49+00:00",
+"sport": "basket",
+"snippet": "Οι δηλώσεις του κόουτς της Μπάγερν Μονάχου, Άντον Γκαβέλ, ενόψει του ματς με τον Ολυμπιακό για τη 19η αγωνιστική της Euroleague (22/12, 21:00).",
+"also": [],
+"id": "6110360b0b6e"
 },
 {
 "title": "Μοσχοβίτης στο QnA ΠΑΟΚ by Interwetten: «Ο Ντόρσεϊ πέρσι κουβάλησε τον Ολυμπιακό όλη τη χρονιά»",
@@ -4991,30 +5015,6 @@
 "snippet": "Ο Σακίλ ΜακΚίσικ γνώρισε καθολική αποθέωση από τους φίλους του Ολυμπιακού κατά την είσοδό του στο παρκέ κατά τη διάρκεια του αγώνα με την Παρτίζαν!",
 "also": [],
 "id": "4d0acf0da1fe"
-},
-{
-"title": "Παναθηναϊκός: Ο πρώην παίκτης του, Γουίνστον, δήλωσε ένοχος για κλεμμένες επιταγές και απειλείται με 30 χρόνια φυλάκιση!",
-"url": "https://www.gazzetta.gr/basketball/basket-league/2596387/panathinaikos-o-proin-paiktis-toy-goyinston-dilose-enohos-gia",
-"source": "gazzetta",
-"source_name": "Gazzetta",
-"official": false,
-"published": "2026-12-18T18:58+00:00",
-"sport": "basket",
-"snippet": "Ο Κένεντι Γουίνστον, που κατέκτησε το νταμπλ με τον Παναθηναϊκό τη σεζόν 2007-08 και έμεινε αξέχαστος για τα επτά τρίποντά του στο ντέρμπι με τον Ολυμπιακό στο…",
-"also": [],
-"id": "533207647759"
-},
-{
-"title": "Ολυμπιακός: Οι «ερυθρόλευκοι» επιβραβεύουν τους κατόχους της Συλλεκτικής Κάρτας Φιλάθλου με πλούσια δώρα",
-"url": "https://sportday.gr/sports/369016_olympiakos-oi-erythrolefkoi-epivravevoun-tous-katochous-tis-syllektikis-kartas-filathlou-me-plousia-dora.html",
-"source": "sportday",
-"source_name": "Sportday",
-"official": false,
-"published": "2026-12-18T18:55+00:00",
-"sport": "general",
-"snippet": "Ο Ολυμπιακός επιβραβεύει τον κόσμο του για την στήριξη του προς τον σύλλογο με πλούσια δώρα.",
-"also": [],
-"id": "ac96a60aa334"
 }
 ]
 }
