@@ -1,7 +1,19 @@
 {
-"generated_at": "2026-12-21T19:32:29+00:00",
+"generated_at": "2026-12-21T19:47:39+00:00",
 "count": 400,
 "items": [
+{
+"title": "Ολυμπιακός: Τι ισχύει για Πουέρτα και Σάλιακα ενόψει ΑΕΚ",
+"url": "https://sportday.gr/podosfairo/369344_olympiakos-ti-ischyei-gia-pouerta-kai-saliaka-enopsei-aek.html",
+"source": "sportday",
+"source_name": "Sportday",
+"official": false,
+"published": "2026-12-21T19:43+00:00",
+"sport": "football",
+"snippet": "Ο Ολυμπιακός προετοιμάζεται για το ντέρμπι με την ΑΕΚ (23/12, 20:00) και το ενδιαφέρον πέφτει στο αγωνιστικό κομμάτι.",
+"also": [],
+"id": "fc5e198fbed4"
+},
 {
 "title": "Ολυμπιακός: Πάνω από 600 οπαδοί επισκέφτηκαν τους Πρωταθλητές Ευρώπης στο Μόναχο",
 "url": "https://www.gazzetta.gr/basketball/euroleague/2597219/olympiakos-pano-apo-600-opadoi-episkeftikan-toys-protathlites-eyropis",
@@ -4995,18 +5007,6 @@
 "snippet": "Ο πρωταθλητής Ευρώπης Ολυμπιακός, έκανε την ανατροπή επί της Παρτίζαν σε μία «καυτή» Sunel Arena και πήρε τη μεγάλη νίκη με 80-71.",
 "also": [],
 "id": "d84129a90fc5"
-},
-{
-"title": "Ένας... Die-hard Ολυμπιακός, νίκησε και την Παρτίζαν και κρατά σφιχτά την κορυφή!",
-"url": "http://www.sport-fm.gr/article/5168563",
-"source": "sport-fm",
-"source_name": "Sport FM",
-"official": false,
-"published": "2026-12-18T20:30+00:00",
-"sport": "basket",
-"snippet": "Ο Ολυμπιακός δυσκολεύτηκε πολύ κόντρα στη μαχητική Παρτίζαν, όμως τελικά κατάφερε να βρει τις λύσεις και να πάρει τη νίκη 80-71, παραμένοντας μόνος στην κορυφή…",
-"also": [],
-"id": "dc671083db3c"
 }
 ]
 }
