@@ -1,7 +1,19 @@
 {
-"generated_at": "2026-12-21T19:02:07+00:00",
+"generated_at": "2026-12-21T19:17:17+00:00",
 "count": 400,
 "items": [
+{
+"title": "Ολυμπιακός: Χειρουργήθηκε με επιτυχία ο Ατανάσοφ, τότε επιστρέφει στα τάραφλεξ",
+"url": "https://www.sdna.gr/bolei/1499103_olympiakos-heiroyrgithike-me-epityhia-o-atanasof-tote-epistrefei-sta-taraflex",
+"source": "sdna",
+"source_name": "SDNA",
+"official": false,
+"published": "2026-12-21T19:10+00:00",
+"sport": "general",
+"snippet": "Ο Βούλγαρος ακραίος υποβλήθηκε σε αρθροσκοπική επέμβαση στον έσω μηνίσκο του δεξιού γονάτου και ξεκινά άμεσα το πρόγραμμα αποκατάστασής.",
+"also": [],
+"id": "e7cd6f175629"
+},
 {
 "title": "Ολυμπιακός: Ποια ομάδα μπήκε… σφήνα για τον Τζόσεφ",
 "url": "https://sportday.gr/basket/369353_olympiakos-poia-omada-mpike-sfina-gia-ton-tzosef.html",
@@ -37,6 +49,18 @@
 "snippet": "Αποστολή στο Μόναχο: Γρηγόρης Παπαβασιλείου Το Μόναχο ντύθηκε στα «ερυθρόλευκα» λίγες ώρες πριν από το τζάμπολ της αναμέτρησης με τη Μπάγερν Μονάχου (22/12…",
 "also": [],
 "id": "3062884962e8"
+},
+{
+"title": "Ολυμπιακός: Μία μοναδική εμπειρία για τους ομογενείς “Πειραιώτες” στο Μόναχο! (video)",
+"url": "https://www.novasports.gr/sport/mpasket/event/euroleague/article/15303197/olympiakos-mia-monadiki-empeiria-gia-tous-omogeneis-peiraiotes-sto-monaxo-video/",
+"source": "novasports",
+"source_name": "Novasports",
+"official": false,
+"published": "2026-12-21T18:41+00:00",
+"sport": "basket",
+"snippet": "Αποστολή στο Μόναχο: Γρηγόρης Παπαβασιλείου Το Μόναχο ντύθηκε στα «ερυθρόλευκα» λίγες ώρες πριν από το τζάμπολ της αναμέτρησης με τη Μπάγερν Μονάχου (22/12…",
+"also": [],
+"id": "05984b7699e5"
 },
 {
 "title": "Ολυμπιακός: Επαναφέρουν οι Μεξικανοί το ενδιαφέρον για τον Ντιέγκο Καμπίγιο",
@@ -4991,30 +5015,6 @@
 "snippet": "Ο Ζοάν Πεναρόγια βγήκε εκτός εαυτού στην τέταρτη περίοδο, αντίκρισε δύο διαδοχικές τεχνικές ποινές και αποβλήθηκε από την αναμέτρηση του Ολυμπιακού με την…",
 "also": [],
 "id": "ce15b504de06"
-},
-{
-"title": "Παπαπέτρου για Ντόρσεϊ στο Gazz Floor: «Θα μπορούσε να διαχειριστεί αλλιώς το θέμα ο Ολυμπιακός»",
-"url": "https://www.gazzetta.gr/basketball/euroleague/2596405/papapetroy-gia-ntorsei-tha-mporoyse-na-diaheiristei-allios-thema-o",
-"source": "gazzetta",
-"source_name": "Gazzetta",
-"official": false,
-"published": "2026-12-18T20:28+00:00",
-"sport": "basket",
-"snippet": "Ο Ιωάννης Παπαπέτρου μίλησε στο Gazz Floor για την περίπτωση του Τάιλερ Ντόρσεϊ και τον τρόπο που διαχειρίστηκαν την κατάσταση οι Πειραιώτες.",
-"also": [],
-"id": "3dbadadac802"
-},
-{
-"title": "Ολυμπιακός: Σαφές μήνυμα της Θύρας 7 εναντίον Ντόρσεϊ",
-"url": "https://www.gazzetta.gr/basketball/euroleague/2596403/olympiakos-safes-minyma-tis-thyras-7-enantion-ntorsei",
-"source": "gazzetta",
-"source_name": "Gazzetta",
-"official": false,
-"published": "2026-12-18T20:25+00:00",
-"sport": "basket",
-"snippet": "Η Θύρα 7 πήρε θέση εναντίον του Τάιλερ Ντόρσεϊ στέλνοντας ξεκάθαρο μήνυμα για την κατάστασή του στον Ολυμπιακό.",
-"also": [],
-"id": "f0d027fae7a5"
 }
 ]
 }
