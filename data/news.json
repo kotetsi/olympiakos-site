@@ -1,7 +1,19 @@
 {
-"generated_at": "2026-12-21T16:45:12+00:00",
+"generated_at": "2026-12-21T17:00:24+00:00",
 "count": 400,
 "items": [
+{
+"title": "Γκαβέλ ενόψει Ολυμπιακού: «Αμείλικτοι στην επίθεση, άλλη μια μεγάλη δοκιμασία»",
+"url": "https://www.novasports.gr/sport/mpasket/event/euroleague/article/15303061/gkavel-enopsei-olympiakou-ameiliktoi-stin-epithesi-alli-mia-megali-dokimasia/",
+"source": "novasports",
+"source_name": "Novasports",
+"official": false,
+"published": "2026-12-21T16:52+00:00",
+"sport": "basket",
+"snippet": "Σε ένα σερί εξαιρετικά δύσκολων αναμετρήσεων καλείται να ανταποκριθεί η Μπάγερν Μονάχου, καθώς μετά τον Παναθηναϊκό AKTOR υποδέχεται τον πρώτο της βαθμολογίας…",
+"also": [],
+"id": "7e9b6c3d6ee9"
+},
 {
 "title": "Μοσχοβίτης στο QnA ΠΑΟΚ by Interwetten: «Ο Ντόρσεϊ πέρσι κουβάλησε τον Ολυμπιακό όλη τη χρονιά»",
 "url": "https://www.gazzetta.gr/basketball/basket-league/2597156/moshobitis-sto-qna-paok-interwetten-o-ntorsei-persi-koybalise-ton",
@@ -5003,18 +5015,6 @@
 "snippet": "Ο Ολυμπιακός επιβραβεύει τον κόσμο του για την στήριξη του προς τον σύλλογο με πλούσια δώρα.",
 "also": [],
 "id": "ac96a60aa334"
-},
-{
-"title": "Live: Ολυμπιακός – Παρτίζαν | Μπάγερν – Παναθηναϊκός (audio)",
-"url": "https://www.ertsports.gr/mpasket/euroleague/live-olympiakos-partizan-mpagern-panathinaikos-audio/",
-"source": "ertsports",
-"source_name": "ERT Sports",
-"official": false,
-"published": "2026-12-18T18:55+00:00",
-"sport": "basket",
-"snippet": "Ολυμπιακός και Παναθηναϊκός ρίχνονται στην μάχη της 18ης αγωνιστικής της EuroLeague, με την ΕΡΑ ΣΠΟΡ να μεταδίδει ζωντανά τις αναμετρήσεις τους. The post Live…",
-"also": [],
-"id": "508e0112b9b6"
 }
 ]
 }
