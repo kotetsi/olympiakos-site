@@ -1,7 +1,31 @@
 {
-"generated_at": "2026-12-21T05:19:33+00:00",
+"generated_at": "2026-12-21T05:34:59+00:00",
 "count": 400,
 "items": [
+{
+"title": "Ολυμπιακός: Τρέχει με... 100 ο Φορτούνης",
+"url": "https://www.sdna.gr/podosfairo/1498870_olympiakos-trehei-me-100-o-fortoynis",
+"source": "sdna",
+"source_name": "SDNA",
+"official": false,
+"published": "2026-12-21T05:28+00:00",
+"sport": "football",
+"snippet": "Τα 100 γκολ στα επαγγελματικά πρωταθλήματα έφτασε χθες ο Κώστας Φορτούνης.",
+"also": [],
+"id": "75f2ecb05dcf"
+},
+{
+"title": "Ο Φορτούνης «κατοστάρησε» και συνεχίζει να γράφει ιστορία με τον Ολυμπιακό!",
+"url": "http://www.sport-fm.gr/article/5169067",
+"source": "sport-fm",
+"source_name": "Sport FM",
+"official": false,
+"published": "2026-12-21T05:17+00:00",
+"sport": "football",
+"snippet": "Ο Κώστας Φορτούνης έφτασε τα 100 γκολ της καριέρας του στα επαγγελματικά πρωταθλήματα, ενώ πλησιάζει σε νέα ιστορικά ορόσημα με τη φανέλα του Ολυμπιακού.",
+"also": [],
+"id": "aa878ff9a568"
+},
 {
 "title": "Ολυμπιακός: Δεν ξέχασε τον Μπέιλι ο Αντώνης Καρπετόπουλος!",
 "url": "https://sportime.gr/podosfairo/olimpiakos-den-xechase-ton-beili-o-antonis-karpetopoulos?utm_source=rss&utm_medium=feed&utm_campaign=feed_all",
@@ -5021,30 +5045,6 @@
 "snippet": "Ενημέρωση της ΠΑΕ Ολυμπιακός για τις θέσεις ΑμεΑ της αναμέτρησης στο «Γ. Καραϊσκάκης».",
 "also": [],
 "id": "a16456347e78"
-},
-{
-"title": "Ολυμπιακός – ΑΕΚ: Έκοψαν τον Μάγερ, τώρα ποιος τον κόβει;",
-"url": "https://sportime.gr/aek/olimpiakos-aek-ekopsan-ton-mager-tora-pios-ton-kovi?utm_source=rss&utm_medium=feed&utm_campaign=feed_all",
-"source": "sportime",
-"source_name": "Sportime",
-"official": false,
-"published": "2026-12-18T10:05+00:00",
-"sport": "general",
-"snippet": "Ο Μάγερ είπε πού βολεύεται στην ΑΕΚ. Στην ίδια πλευρά ο Φορτούνης έβγαλε τον Μπρούνο στην περιοχή του Ατρομήτου. Το ρίσκο για τον Νίκολιτς.",
-"also": [],
-"id": "225d38ce74fd"
-},
-{
-"title": "Σταματέλος: «Το βλέμμα στον Μπέιλι, μέρα με τη μέρα για Πουέρτα στον Ολυμπιακό κόντρα στην ΑΕΚ»",
-"url": "http://www.sport-fm.gr/article/5168443",
-"source": "sport-fm",
-"source_name": "Sport FM",
-"official": false,
-"published": "2026-12-18T09:35+00:00",
-"sport": "general",
-"snippet": "Ακούστε το ρεπορτάζ του Νίκου Σταματέλου στον bwinΣΠΟΡ FM 94,6 για τον Ολυμπιακό.",
-"also": [],
-"id": "c984c17a49c9"
 }
 ]
 }
