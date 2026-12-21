@@ -1,7 +1,43 @@
 {
-"generated_at": "2026-12-21T12:42:03+00:00",
+"generated_at": "2026-12-21T12:57:15+00:00",
 "count": 400,
 "items": [
+{
+"title": "Ολυμπιακός: Με Ουόρντ στο Μόναχο",
+"url": "https://www.sdna.gr/mpasket/1498980_olympiakos-me-oyornt-sto-monaho",
+"source": "sdna",
+"source_name": "SDNA",
+"official": false,
+"published": "2026-12-21T12:46+00:00",
+"sport": "basket",
+"snippet": "Ο Ολυμπιακός θα ταξιδέψει με 13 παίκτες στο Μόναχο, με τον Τάισον Ουόρντ να ακολουθεί κανονικά την αποστολή.",
+"also": [],
+"id": "eb24fa4fb097"
+},
+{
+"title": "ΜακΙντάιρ: «Απέχουμε πολύ από το επίπεδο που θέλουμε, στόχος τα 40 λεπτά μπάσκετ Ολυμπιακού»",
+"url": "https://www.sdna.gr/mpasket/1498979_makintair-apehoyme-poly-apo-epipedo-poy-theloyme-stohos-ta-40-lepta-mpasket",
+"source": "sdna",
+"source_name": "SDNA",
+"official": false,
+"published": "2026-12-21T12:45+00:00",
+"sport": "basket",
+"snippet": "Ο Κόντι Μίλερ-ΜακΙντάιρ μίλησε κατά την αναχώρηση του Ολυμπιακού για τη Γερμανία ενόψει της αναμέτρησης με την Μπάγερν, τονίζοντας πως οι...",
+"also": [],
+"id": "7b2d52af27d2"
+},
+{
+"title": "Ολυμπιακός: Με Γουόρντ στο Μόναχο ο Ολυμπιακός",
+"url": "https://www.gazzetta.gr/basketball/euroleague/2597059/olympiakos-me-13-paiktes-sto-monaho-gia-mats-me-tin-mpagern",
+"source": "gazzetta",
+"source_name": "Gazzetta",
+"official": false,
+"published": "2026-12-21T12:41+00:00",
+"sport": "basket",
+"snippet": "Ο Ολυμπιακός θα ταξιδέψει με 13 παίκτες στο Μόναχο για το παιχνίδι με την Μπάγερν.",
+"also": [],
+"id": "af0581a96cc0"
+},
 {
 "title": "Ολυμπιακός: Με 13 παίκτες στο Μόναχο",
 "url": "https://www.ertsports.gr/mpasket/euroleague/olympiakos-me-13-paiktes-sto-monaxo/",
@@ -13,6 +49,18 @@
 "snippet": "Ο Ολυμπιακός με σχεδόν ίδια σύνθεση θα παραταχθεί απέναντι στην Μπάγερν Μονάχου (22/12, 21:30, ΕΡΑ ΣΠΟΡ) για τη 19η αγωνιστική της EuroLeague. The post…",
 "also": [],
 "id": "18536a88b2c1"
+},
+{
+"title": "Ολυμπιακός: Με Γουόρντ αλλά 13 παίκτες στο Μόναχο",
+"url": "http://www.sport-fm.gr/article/5169188",
+"source": "sport-fm",
+"source_name": "Sport FM",
+"official": false,
+"published": "2026-12-21T12:38+00:00",
+"sport": "general",
+"snippet": "Ο Γουόρντ βρίσκεται στην αποστολή του Ολυμπιακού για το ματς με την Μπάγερν, αλλά ο Γιώργος Μπαρτζώκας πήρε για... ασφάλεια 13 παίκτες στην αποστολή.",
+"also": [],
+"id": "0a2bf8847034"
 },
 {
 "title": "Ολυμπιακός: Με Ουόρντ αλλά χωρίς Παπανικολάου στο Μόναχο",
@@ -4951,62 +4999,6 @@
 "snippet": "Η ΚΑΕ Ολυμπιακός ενημέρωσε ότι η δίκη του Δημήτρη Γιαννακόπουλου αναβλήθηκε για τον Σεπτέμβριο του 2027.",
 "also": [],
 "id": "63ad1bdae4ca"
-},
-{
-"title": "Ολυμπιακός: Με ΜακΚίσικ η δωδεκάδα κόντρα στην Παρτίζαν",
-"url": "https://www.gazzetta.gr/basketball/euroleague/2596316/olympiakos-me-makkisik-i-dodekada-kontra-stin-partizan",
-"source": "gazzetta",
-"source_name": "Gazzetta",
-"official": false,
-"published": "2026-12-18T17:42+00:00",
-"sport": "basket",
-"snippet": "Γνωστή έγινε η δωδεκάδα του Ολυμπιακού κόντρα στην Παρτίζαν, με τον Σακίλ ΜακΚίσικ να είναι διαθέσιμος.",
-"also": [],
-"id": "22ae8a5a2900"
-},
-{
-"title": "Ολυμπιακός για Γιαννακόπουλο: “Αναβλήθηκε για Σεπτέμβριο 2027 η δίκη για παράβαση του αθλητικού νόμου”",
-"url": "https://www.eurohoops.net/el/heba-el/2051867/olimpiakos-gia-giannakopoulo-anavlithike-gia-septemvrio-2027-i-diki-gia-paravasi-tou-athlitikou-nomou/",
-"source": "eurohoops",
-"source_name": "Eurohoops",
-"official": false,
-"published": "2026-12-18T17:36+00:00",
-"sport": "basket",
-"snippet": "Η ΚΑΕ Ολυμπιακός ανακοίνωσε λεπτομέρειες για τη δίκη του ιδιοκτήτη της ΚΑΕ Παναθηναϊκός, Δημήτρη Γιαννακόπουλου, για τα γεγονότα της 1ης Ιουνίου 2025. The post…",
-"also": [],
-"id": "13fd36b0a4e4"
-},
-{
-"title": "Ολυμπιακός: «Ακόμη μια φορά απών ο Γιαννακόπουλος – Αναβολή γιατί αρρώστησε ξαφνικά η δικηγόρος του κατηγορουμένου»",
-"url": "https://www.novasports.gr/sport/mpasket/event/euroleague/article/15296354/olympiakos-akomi-mia-fora-apon-o-giannakopoulos-anavoli-giati-arrostise-ksafnika-i-dikigoros-tou-katigoroumenou/",
-"source": "novasports",
-"source_name": "Novasports",
-"official": false,
-"published": "2026-12-18T17:33+00:00",
-"sport": "basket",
-"snippet": "Αναβολή για τον Σεπτέμβριο του 2027 πήρε ακόμη μία ποινική υπόθεση που αφορά τον Δημήτρη Γιαννακόπουλο, σύμφωνα με ανακοίνωση της ΚΑΕ Ολυμπιακός. Αναλυτικά…",
-"also": [],
-"id": "8fde81345193"
-},
-{
-"title": "ΚΑΕ Ολυμπιακός: «Αναβλήθηκε η δίκη για την υπόθεση του Δημήτρη Γιαννακόπουλου»",
-"url": "https://www.sdna.gr/mpasket/1498071_kae-olympiakos-anablithike-i-diki-gia-tin-ypothesi-toy-dimitri-giannakopoyloy",
-"source": "sdna",
-"source_name": "SDNA",
-"official": false,
-"published": "2026-12-18T17:33+00:00",
-"sport": "basket",
-"snippet": "Η ΚΑΕ Ολυμπιακός με ανακοίνωση της ενημέρωσε πως αναβλήθηκε η δίκη για την υπόθεση του Δημήτρη Γιαννακόπουλου για όσα συνέβησαν στον περσινό δεύτερο...",
-"also": [
-{
-"source": "ertsports",
-"source_name": "ERT Sports",
-"url": "https://www.ertsports.gr/mpasket/olympiakos-i-diki-tou-dimitri-giannakopoulou-anavlithike/",
-"title": "Ολυμπιακός: «Η δίκη του Δημήτρη Γιαννακόπουλου αναβλήθηκε»",
-"published": "2026-12-18T17:34+00:00"
-}
-],
-"id": "fc0bb6b57a1e"
 }
 ]
 }
