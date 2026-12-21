@@ -1,7 +1,43 @@
 {
-"generated_at": "2026-12-21T15:44:27+00:00",
+"generated_at": "2026-12-21T15:59:37+00:00",
 "count": 400,
 "items": [
+{
+"title": "Ντα Σίλβα: «Απογοητευτικό το πρώτο μισό, τρομερή ποιότητα ο Ολυμπιακός»",
+"url": "https://www.novasports.gr/sport/mpasket/event/euroleague/article/15302968/nta-silva-apogoiteytiko-to-proto-miso-tromeri-poiotita-o-olympiakos/",
+"source": "novasports",
+"source_name": "Novasports",
+"official": false,
+"published": "2026-12-21T15:54+00:00",
+"sport": "basket",
+"snippet": "Με λόγια αυτοκριτικής για την πορεία της Μπάγερν Μονάχου στο πρώτο μισό της EuroLeague, αλλά και σεβασμού για την ποιότητα του Ολυμπιακού, μίλησε ο Όσκαρ Ντα…",
+"also": [],
+"id": "4d15650f4c42"
+},
+{
+"title": "Απέναντι στην ΑΕΚ ο Ολυμπιακός μπορεί να κάνει στον εαυτό του το καλύτερο δώρο για τη νέα χρονιά",
+"url": "https://www.sdna.gr/podosfairo/1498771_apenanti-stin-aek-o-olympiakos-mporei-na-kanei-ston-eayto-toy-kalytero-doro-gia",
+"source": "sdna",
+"source_name": "SDNA",
+"official": false,
+"published": "2026-12-21T15:52+00:00",
+"sport": "football",
+"snippet": "Ο Ολυμπιακός ξαναβρίσκει την αγωνιστική του ταυτότητα την κατάλληλη στιγμή και έχει μπροστά του ένα ντέρμπι που μπορεί να αλλάξει τις ισορροπίες στη...",
+"also": [],
+"id": "ac2ac8fdb10b"
+},
+{
+"title": "Γκαβέλ ενόψει Ολυμπιακού: «Μετά τον Παναθηναϊκό και τη Ρεάλ Μαδρίτης, έχουμε απέναντί μας ακόμη μία εξαιρετική και σκληρή άμυνα»",
+"url": "https://www.gazzetta.gr/basketball/euroleague/2597132/gkabel-enopsei-olympiakoy-meta-ton-panathinaiko-kai-ti-real-madritis",
+"source": "gazzetta",
+"source_name": "Gazzetta",
+"official": false,
+"published": "2026-12-21T15:46+00:00",
+"sport": "basket",
+"snippet": "Ο προπονητής της Μπάγερν Μονάχου, Άντον Γκαβέλ πραγματοποίησε δηλώσεις ενόψει της αναμέτρησης κόντρα στον Ολυμπιακό.",
+"also": [],
+"id": "2affc2024c11"
+},
 {
 "title": "Όσκαρ Ντα Σίλβα: «Πραγματικό τεστ ο Ολυμπιακός, θέλουμε να ανταποδώσουμε στον κόσμο μας»",
 "url": "https://www.sdna.gr/mpasket/1499052_oskar-nta-silba-pragmatiko-test-o-olympiakos-theloyme-na-antapodosoyme-ston-kosmo",
@@ -23,7 +59,15 @@
 "published": "2026-12-21T15:34+00:00",
 "sport": "football",
 "snippet": "Την αποφασιστικότητα του Ολυμπιακού να κλείσει με νίκη τις αγωνιστικές του υποχρεώσεις για το 2026 εξέφρασε ο Ζότα Σίλβα, ενόψει του ντέρμπι με την ΑΕΚ την…",
-"also": [],
+"also": [
+{
+"source": "sdna",
+"source_name": "SDNA",
+"url": "https://www.sdna.gr/podosfairo/1499054_zota-silba-prepei-oposdipote-na-kerdisoyme-ntermpi-me-tin-aek",
+"title": "Ζότα Σίλβα: «Πρέπει οπωσδήποτε να κερδίσουμε το ντέρμπι με την ΑΕΚ»",
+"published": "2026-12-21T15:48+00:00"
+}
+],
 "id": "6bc14187b259"
 },
 {
@@ -4971,42 +5015,6 @@
 "snippet": "Ο Νόα Καντιού της Λοριάν συγκεντρώνει χαρακτηριστικά που αναζητά ο Ολυμπιακός στον άξονα, με τις απαιτήσεις να φτάνουν τα 9 εκατ. ευρώ.",
 "also": [],
 "id": "4bc66f8b7c52"
-},
-{
-"title": "Ολυμπιακός: Ένταση με Ντόρσεϊ – Οι αποδοκιμασίες και η ειρωνική αντίδραση",
-"url": "https://www.novasports.gr/sport/mpasket/event/euroleague/article/15296627/olympiakos-entasi-me-ntorsei-oi-apodokimasies-kai-i-eironiki-antidrasi/",
-"source": "novasports",
-"source_name": "Novasports",
-"official": false,
-"published": "2026-12-18T18:37+00:00",
-"sport": "basket",
-"snippet": "Ένταση σημειώθηκε στη Sunel Arena ανάμεσα στους φίλους του Ολυμπιακού και τον Τάιλερ Ντόρσεϊ, πριν από την αναμέτρηση με την Παρτίζαν για τη 18η αγωνιστική της…",
-"also": [],
-"id": "3535743fb41e"
-},
-{
-"title": "«Ξέφυγε» η κατάσταση: Επίθεση οπαδών του Ολυμπιακού στον Ντόρσεϊ - «Δεν σας ακούω!» η απάντησή του (vid)",
-"url": "https://www.sdna.gr/mpasket/1498095_xefyge-i-katastasi-epithesi-opadon-toy-olympiakoy-ston-ntorsei-den-sas-akoyo-i",
-"source": "sdna",
-"source_name": "SDNA",
-"official": false,
-"published": "2026-12-18T18:36+00:00",
-"sport": "basket",
-"snippet": "Οι φίλοι του Ολυμπιακού που βρίσκονται πίσω από τον πάγκο των «ερυθρολεύκων» επιτέθηκαν φραστικά στον Τάιλερ Ντόρσεϊ, με τον Γιώργο Μπαρτζώκα να...",
-"also": [],
-"id": "f31afd4fa40f"
-},
-{
-"title": "Επεισόδιο Ντόρσεϊ με οπαδούς του Ολυμπιακού, παρενέβη ο Μπαρτζώκας!",
-"url": "http://www.sport-fm.gr/article/5168557",
-"source": "sport-fm",
-"source_name": "Sport FM",
-"official": false,
-"published": "2026-12-18T18:34+00:00",
-"sport": "general",
-"snippet": "Ο Γιώργος Μπαρτζώκας ενήργησε ως «πυροσβέστης» σε μικρή ένταση που σημειώθηκε ανάμεσα στον Τάιλερ Ντόρσεϊ και τους οπαδούς του Ολυμπιακού!",
-"also": [],
-"id": "bd3db210a5e4"
 }
 ]
 }
