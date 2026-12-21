@@ -1,7 +1,31 @@
 {
-"generated_at": "2026-12-21T14:43:40+00:00",
+"generated_at": "2026-12-21T14:58:53+00:00",
 "count": 400,
 "items": [
+{
+"title": "Ολυμπιακός: Μέσα ο Γουόρντ με την Μπάγερν – Η αποστολή",
+"url": "https://sportday.gr/basket/369319_olympiakos-mesa-o-gouornt-me-tin-mpagern-i-apostoli.html",
+"source": "sportday",
+"source_name": "Sportday",
+"official": false,
+"published": "2026-12-21T14:44+00:00",
+"sport": "basket",
+"snippet": "Ο Τάισον Γουόρντ ταξιδεύει με την ομάδα και θα δώσει το παρών στο Μπάγερν - Ολυμπιακός (22/12, 21:00), στη 19η αγωνιστική της Euroleague.",
+"also": [],
+"id": "3003123b052e"
+},
+{
+"title": "Ολυμπιακός – Χολ ή Τζόουνς στο ντέρμπι μετά την ΑΕΚ;",
+"url": "https://sportime.gr/olimpiakos/aek-olimpiakos-o-makintair-dini-provadisma-ston-chol?utm_source=rss&utm_medium=feed&utm_campaign=feed_all",
+"source": "sportime",
+"source_name": "Sportime",
+"official": false,
+"published": "2026-12-21T14:43+00:00",
+"sport": "general",
+"snippet": "Ο Ντόντα Χολ έπαιξε όλη την τέταρτη περίοδο με την ΑΕΚ. Πώς η συνεργασία με τον ΜακΙντάιρ τού δίνει προβάδισμα απέναντι στον Τζόουνς για το ΟΑΚΑ.",
+"also": [],
+"id": "8dbd975d4b52"
+},
 {
 "title": "Ολυμπιακός: Βελτιωμένος, γιορτινός και με πρωταγωνιστές",
 "url": "https://sportday.gr/podosfairo/369287_olympiakos-veltiomenos-giortinos-kai-me-protagonistes.html",
@@ -4983,30 +5007,6 @@
 "snippet": "Ο Ιμανόλ Αλγουαθίλ μίλησε στη Magenta TV εν όψει της αναμέτρησης του Ολυμπιακού με τον Παναιτωλικό (20/12, 17:00), αναφέρθηκε στην κατάσταση των τραυματιών και…",
 "also": [],
 "id": "daabf38829af"
-},
-{
-"title": "Αιχμές του Ολυμπιακού για την απουσία Γιαννακόπουλου και τη νέα αναβολή στο δικαστήριο",
-"url": "https://www.metrosport.gr/aichmes-toy-olympiakoy-gia-tin-apoysia-giannakopoyloy-kai-ti-nea-anavoli-sto-dikastirio-1337548",
-"source": "metrosport",
-"source_name": "Metrosport",
-"official": false,
-"published": "2026-12-18T18:25+00:00",
-"sport": "general",
-"snippet": "Ενημέρωση σχετικά με την εξέλιξη ποινικής υπόθεσης που αφορά τον ιδιοκτήτη της ΚΑΕ Παναθηναϊκός, Δημήτρη Γιαννακόπουλο, εξέδωσε η ΚΑΕ Ολυμπιακός. Η ...",
-"also": [],
-"id": "e3d87c547ef9"
-},
-{
-"title": "Live: Ολυμπιακός – Παρτίζαν (audio)",
-"url": "https://www.ertsports.gr/mpasket/euroleague/live-olympiakos-partizan-audio/",
-"source": "ertsports",
-"source_name": "ERT Sports",
-"official": false,
-"published": "2026-12-18T18:15+00:00",
-"sport": "basket",
-"snippet": "Ο Ολυμπιακός φιλοξενεί την Παρτίζαν στην \"SUNEL Arena\", με στόχο να παραμείνει στην κορυφή της βαθμολογίας και να κάνει το 2/2 στην διπλή εβδομάδα. The post…",
-"also": [],
-"id": "252f0cb79c8f"
 }
 ]
 }
