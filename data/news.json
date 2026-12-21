@@ -1,7 +1,19 @@
 {
-"generated_at": "2026-12-21T22:04:40+00:00",
+"generated_at": "2026-12-21T22:20:01+00:00",
 "count": 400,
 "items": [
+{
+"title": "O άθλος του Παναθηναϊκού, η μεταγραφική ευστοχία και το Ολυμπιακός - ΑΕΚ",
+"url": "https://www.gazzetta.gr/football/superleague/2597240/o-athlos-toy-panathinaikoy-i-metagrafiki-eystohia-kai-olympiakos-aek",
+"source": "gazzetta",
+"source_name": "Gazzetta",
+"official": false,
+"published": "2026-12-21T22:07+00:00",
+"sport": "football",
+"snippet": "Ο Γιάννης Σερέτης γράφει για τα εμπόδια που ήδη έχει περάσει ο Παναθηναϊκός, για τα μεταγραφικά ζητούμενα, αλλά και για το τι θα... ήθελε ως αποτέλεσμα στο…",
+"also": [],
+"id": "8c72c12d45dc"
+},
 {
 "title": "Μεταγραφές: Τι γίνεται με Ολυμπιακό και Πασχαλάκη",
 "url": "https://sportday.gr/podosfairo/369365_metagrafes-ti-ginetai-me-olympiako-kai-paschalaki.html",
@@ -10,7 +22,7 @@
 "official": false,
 "published": "2026-12-21T21:59+00:00",
 "sport": "football",
-"snippet": "Η ενίσχυση του ελληνικού στοιχείου τον Γενάρη, οι περιπτώσεις Χριστογεώργου και Σιαμπάνη και η επιστροφή που «παίζει» δυνατά.",
+"snippet": "Η ενίσχυση του ελληνικού στοιχείου, οι περιπτώσεις Χριστογεώργου, Χουτεσιώτη και Σιαμπάνη και η επιστροφή που «παίζει» δυνατά.",
 "also": [],
 "id": "136a8ec11cf2"
 },
@@ -51,7 +63,7 @@
 "id": "9c2474f4f94d"
 },
 {
-"title": "Βιρβίλης στο Gazzetta Magazino: «Ο Ολυμπιακός τον Γενάρη θα κάνει τουλάχιστον τρεις με πέντε μεταγραφές»",
+"title": "Βιρβίλης στο Gazzetta Magazino: «Ο Ολυμπιακός τον Γενάρη θα κάνει τρεις με πέντε μεταγραφές»",
 "url": "https://www.gazzetta.gr/football/superleague/2597234/birbilis-sto-gazzetta-magazino-o-olympiakos-ton-genari-tha-kanei",
 "source": "gazzetta",
 "source_name": "Gazzetta",
@@ -5003,18 +5015,6 @@
 "snippet": "Στις δηλώσεις του μετά τη νίκη του Ολυμπιακού επί της Παρτιζάν με 80-71, ο Εβάν Φουρνιέ στάθηκε στο πόσο σημαντικό είναι που οι Ερυθρόλευκοι έβγαλαν με νίκες…",
 "also": [],
 "id": "9ee492b71c43"
-},
-{
-"title": "Ολυμπιακός: C' est la vie, αλλά... μέχρι πότε;",
-"url": "https://www.gazzetta.gr/basketball/euroleague/2596413/c-est-la-vie-alla-mehri-pote",
-"source": "gazzetta",
-"source_name": "Gazzetta",
-"official": false,
-"published": "2026-12-18T20:47+00:00",
-"sport": "basket",
-"snippet": "Ο Νίκος Παπαδογιάννης σχολιάζει την επαγγελματική νίκη του Ολυμπιακού επί της Παρτίζαν και αναρωτιέται μέχρι πότε θα φτάσουν τα καύσιμα.",
-"also": [],
-"id": "36d4500e19ee"
 }
 ]
 }
