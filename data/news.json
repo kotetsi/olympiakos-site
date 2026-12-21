@@ -1,7 +1,31 @@
 {
-"generated_at": "2026-12-21T21:03:56+00:00",
+"generated_at": "2026-12-21T21:19:07+00:00",
 "count": 400,
 "items": [
+{
+"title": "Βιρβίλης στο Gazzetta Magazino: «Ο Ολυμπιακός τον Γενάρη θα κάνει τουλάχιστον τρεις με πέντε μεταγραφές»",
+"url": "https://www.gazzetta.gr/football/superleague/2597234/birbilis-sto-gazzetta-magazino-o-olympiakos-ton-genari-tha-kanei",
+"source": "gazzetta",
+"source_name": "Gazzetta",
+"official": false,
+"published": "2026-12-21T21:07+00:00",
+"sport": "football",
+"snippet": "Ο Αλέξης Βιρβίλης αποκάλυψε στο Gazzetta Magazino by Elabet τις θέσεις για τις οποίες ο Ολυμπιακός ψάχνει παίκτες ενόψει του μεταγραφικού παζαριού του…",
+"also": [],
+"id": "611b9b87bfe5"
+},
+{
+"title": "Τρεις εκλογικές διαδικασίες, τρεις φορές ο Ολυμπιακός απέναντι στον Φασούλα",
+"url": "https://www.sdna.gr/mpasket/1499116_treis-eklogikes-diadikasies-treis-fores-o-olympiakos-apenanti-ston-fasoyla",
+"source": "sdna",
+"source_name": "SDNA",
+"official": false,
+"published": "2026-12-21T21:05+00:00",
+"sport": "basket",
+"snippet": "Πανηγύρια για τον Λιόλιο, υπεράσπιση του Λιόλιου, συγχαρητήρια στον Λιόλιο, στήριξη σε Δελημπαλταδάκη, πάντα με την πλευρά του συστήματος ο...",
+"also": [],
+"id": "511a702679db"
+},
 {
 "title": "Ολυμπιακός: Η απίθανη αντίδραση του Διονύση Βερβελέ στην ασίστ του Μπέιλι!",
 "url": "https://sportime.gr/podosfairo/olimpiakos-i-apithani-antidrasi-tou-dionisi-vervele-stin-asist-tou-beili?utm_source=rss&utm_medium=feed&utm_campaign=feed_all",
@@ -15,7 +39,7 @@
 "id": "d2a1673521e5"
 },
 {
-"title": "Τσακίρης στους Galacticos: «Δεν εμφανίστηκε στο Βικελίδης η ΑΕΚ, ο Παναθηναϊκός δεν έξιζε 14 νίκες σε 15 ματς»",
+"title": "Τσακίρης στους Galacticos: «Δεν εμφανίστηκε στο Βικελίδης η ΑΕΚ, ο Παναθηναϊκός δεν άξιζε 14 νίκες σε 15 ματς»",
 "url": "https://www.gazzetta.gr/football/superleague/2597052/tsakiris-stoys-galacticos-den-emfanistike-sto-bikelidis-i-aek-o",
 "source": "gazzetta",
 "source_name": "Gazzetta",
@@ -4983,30 +5007,6 @@
 "snippet": "Ο Ολυμπιακός κερδίζει ακόμα και όταν όλα δείχνουν το αντίθετο, λυγίζοντας τη σκληροτράχηλη Παρτιζάν με μπροστάρη τον Φουρνιέ.",
 "also": [],
 "id": "38986919cb1f"
-},
-{
-"title": "ΜακΚίσικ: Τι έκανε στην επιστροφή του στον Ολυμπιακό",
-"url": "https://www.gazzetta.gr/basketball/euroleague/2596410/makkisik-ti-ekane-stin-epistrofi-toy-ston-olympiako",
-"source": "gazzetta",
-"source_name": "Gazzetta",
-"official": false,
-"published": "2026-12-18T20:31+00:00",
-"sport": "basket",
-"snippet": "Δείτε όλα όσα έκανε ο Σακίλ ΜακΚίσικ στο πρώτο του παιχνίδι με τα «ερυθρόλευκα», μετά την επιστροφή του στον Ολυμπιακό.",
-"also": [],
-"id": "573f88773135"
-},
-{
-"title": "Βαθμολογία EuroLeague: Πρώτος ο Ολυμπιακός!",
-"url": "https://www.novasports.gr/sport/mpasket/event/euroleague/article/15296934/vathmologia-euroleague-protos-o-olympiakos/",
-"source": "novasports",
-"source_name": "Novasports",
-"official": false,
-"published": "2026-12-18T20:31+00:00",
-"sport": "basket",
-"snippet": "Τα αποτελέσματα Η βαθμολογία",
-"also": [],
-"id": "26d1d6b9e628"
 }
 ]
 }
