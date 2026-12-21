@@ -1,5 +1,5 @@
 {
-"generated_at": "2026-12-21T16:30:02+00:00",
+"generated_at": "2026-12-21T16:45:12+00:00",
 "count": 400,
 "items": [
 {
@@ -13,6 +13,18 @@
 "snippet": "Ο Νίκος Μοσχοβίτης μίλησε στο QnA του ΠΑΟΚ by Interwetten για τον Τάιλερ Ντόρσεϊ και την συμβολή του στην περσινή επιτυχημένη πορεία του Ολυμπιακού σε Ελλάδα…",
 "also": [],
 "id": "b6f55988fa7e"
+},
+{
+"title": "Γκαβέλ: «Ο Ολυμπιακός λειτουργεί αμείλικτα στην επίθεση και βρίσκει πάντα τα κενά»",
+"url": "https://www.ertsports.gr/omades/mpagern/gkavel-o-olympiakos-leitourgei-ameilikta-stin-epithesi-kai-vriskei-panta-ta-kena/",
+"source": "ertsports",
+"source_name": "ERT Sports",
+"official": false,
+"published": "2026-12-21T16:25+00:00",
+"sport": "basket",
+"snippet": "Λίγες ημέρες μετά την εντός έδρας ήττα της από τον Παναθηναϊκό στο Μόναχο, η Μπάγερν υποδέχεται τον Ολυμπιακό, (22/12, 21:00, ΕΡΑ ΣΠΟΡ), για την 19η αγωνιστική…",
+"also": [],
+"id": "98ec54dfee08"
 },
 {
 "title": "Ολυμπιακός και Stoiximan στέλνουν μήνυμα συμπερίληψης: «Όλοι ίσοι, όλοι μοναδικοί!»",
@@ -5003,18 +5015,6 @@
 "snippet": "Ολυμπιακός και Παναθηναϊκός ρίχνονται στην μάχη της 18ης αγωνιστικής της EuroLeague, με την ΕΡΑ ΣΠΟΡ να μεταδίδει ζωντανά τις αναμετρήσεις τους. The post Live…",
 "also": [],
 "id": "508e0112b9b6"
-},
-{
-"title": "Ολυμπιακός: Αποδοκιμάστηκε ο Ντόρσεϊ και έβαλε το χέρι στο αυτί!",
-"url": "https://sportime.gr/basket/olimpiakos-apodokimastike-o-ntorsei-ke-evale-to-cheri-sto-afti?utm_source=rss&utm_medium=feed&utm_campaign=feed_all",
-"source": "sportime",
-"source_name": "Sportime",
-"official": false,
-"published": "2026-12-18T18:54+00:00",
-"sport": "basket",
-"snippet": "Ο Τάιλερ Ντόρσεϊ δέχθηκε αποδοκιμασίες από οπαδούς του Ολυμπιακού και αντέδρασε με μια χαρακτηριστική χειρονομία προς την εξέδρα των οπαδών.",
-"also": [],
-"id": "242478a19877"
 }
 ]
 }
