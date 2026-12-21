@@ -1,7 +1,27 @@
 {
-"generated_at": "2026-12-21T12:57:15+00:00",
+"generated_at": "2026-12-21T13:12:25+00:00",
 "count": 400,
 "items": [
+{
+"title": "ΜακΙντάιρ: «Ο στόχος είναι να παίξουμε 40 γεμάτα λεπτά μπάσκετ Ολυμπιακού»",
+"url": "https://www.gazzetta.gr/basketball/euroleague/2597066/makintair-o-stohos-einai-na-paixoyme-40-gemata-lepta-mpasket",
+"source": "gazzetta",
+"source_name": "Gazzetta",
+"official": false,
+"published": "2026-12-21T12:58+00:00",
+"sport": "basket",
+"snippet": "Ο Κόντι Μίλερ-ΜακΙντάιρ, μίλησε ενόψει του αγώνα του Ολυμπιακού κόντρα στην Μπάγερν στο Μόναχο.",
+"also": [
+{
+"source": "sport-fm",
+"source_name": "Sport FM",
+"url": "http://www.sport-fm.gr/article/5169191",
+"title": "ΜακΙντάιρ: «Στόχος πλέον να παίξουμε 40 γεμάτα λεπτά μπάσκετ Ολυμπιακού»",
+"published": "2026-12-21T12:58+00:00"
+}
+],
+"id": "4f360f3bb812"
+},
 {
 "title": "Ολυμπιακός: Με Ουόρντ στο Μόναχο",
 "url": "https://www.sdna.gr/mpasket/1498980_olympiakos-me-oyornt-sto-monaho",
@@ -4987,18 +5007,6 @@
 "snippet": "Όταν λέμε «υπερπαραγωγή», αυτό ακριβώς εννοούμε.",
 "also": [],
 "id": "4b0f48314913"
-},
-{
-"title": "ΚΑΕ Ολυμπιακός: «Ο Δημήτρης Γιαννακόπουλος ήταν για ακόμη μία φορά απών – Η δίκη του αναβλήθηκε γιατί αρρώστησε ξαφνικά η δικηγόρος του»",
-"url": "https://sportday.gr/basket/369019_kae-olympiakos-o-dimitris-giannakopoulos-itan-gia-akomi-mia-fora-apon-i-diki-tou-anavlithike-giati-arrostise-ksafnika-i-dikigoros-tou.html",
-"source": "sportday",
-"source_name": "Sportday",
-"official": false,
-"published": "2026-12-18T17:50+00:00",
-"sport": "basket",
-"snippet": "Η ΚΑΕ Ολυμπιακός ενημέρωσε ότι η δίκη του Δημήτρη Γιαννακόπουλου αναβλήθηκε για τον Σεπτέμβριο του 2027.",
-"also": [],
-"id": "63ad1bdae4ca"
 }
 ]
 }
