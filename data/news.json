@@ -1,7 +1,19 @@
 {
-"generated_at": "2026-12-22T15:35:40+00:00",
+"generated_at": "2026-12-22T15:50:51+00:00",
 "count": 400,
 "items": [
+{
+"title": "Νέα αντιπαράθεση Παναθηναϊκού-Ολυμπιακού με φόντο το ΑΣΕΑΔ: «Οι δικαστές δεν φοβούνται, δεν απειλούνται, δεν εκβιάζονται»",
+"url": "https://www.metrosport.gr/nea-antiparathesi-panathinaikoy-olympiakoy-me-fonto-to-asead-oi-dikastes-den-fovoyntai-den-apeiloyntai-den-ekviazontai-1337921",
+"source": "metrosport",
+"source_name": "Metrosport",
+"official": false,
+"published": "2026-12-22T15:35+00:00",
+"sport": "general",
+"snippet": "Ανακοίνωση με σαφείς αιχμές κατά της ΚΑΕ Ολυμπιακός εξέδωσε τη Δευτέρα (22/12) η ΚΑΕ Παναθηναϊκός, κατηγορώντας τους «ερυθρόλευκους» ότι στρέφονται ...",
+"also": [],
+"id": "664eba8fdec1"
+},
 {
 "title": "Ο Ολυμπιακός πάει περίφημα στο παρκέ, αλλά…",
 "url": "https://www.sdna.gr/mpasket/1499315_o-olympiakos-paei-perifima-sto-parke-alla",
@@ -4979,18 +4991,6 @@
 "snippet": "Δείτε την «ερυθρόλευκη» παρακάμερα από τη νίκη του Ολυμπιακού απέναντι στην Παρτιζάν.",
 "also": [],
 "id": "8a21f8a4136d"
-},
-{
-"title": "Ολυμπιακός Β - ΠΑΟΚ Β",
-"url": "https://www.sdna.gr/podosfairo/1497929_olympiakos-b-paok-b",
-"source": "sdna",
-"source_name": "SDNA",
-"official": false,
-"published": "2026-12-19T12:40+00:00",
-"sport": "football",
-"snippet": "Ορισμένοι έχουν ήδη εξασφαλίσει τις υπηρεσίες ειδικών διαπραγματευτών για την περίπτωση που πέσουν θύματα εκβιασμού από χάκερ. Αλλοι ζητούν από τους...",
-"also": [],
-"id": "8d696914f0fa"
 }
 ]
 }
