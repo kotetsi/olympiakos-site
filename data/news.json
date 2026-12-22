@@ -1,7 +1,19 @@
 {
-"generated_at": "2026-12-22T17:22:12+00:00",
+"generated_at": "2026-12-22T17:37:24+00:00",
 "count": 400,
 "items": [
+{
+"title": "Μπακάκης στο Gazzetta Magazino: «Δύσκολα να κάνει η ΑΕΚ διπλό στο Καραϊσκάκης, αλλά ένα Χ μπορεί να το φέρει»",
+"url": "https://www.gazzetta.gr/football/superleague/2597462/mpakakis-sto-gazzetta-magazino-dyskola-na-kanei-i-aek-diplo-sto",
+"source": "gazzetta",
+"source_name": "Gazzetta",
+"official": false,
+"published": "2026-12-22T17:22+00:00",
+"sport": "football",
+"snippet": "Ο Μιχάλης Μπακάκης τοποθετήθηκε Gazzetta Magazino by Elabet για τις πιθανότητες της ΑΕΚ κόντρα στον Ολυμπιακό την Τετάρτη στο ντέρμπι του «Καραϊσκάκης».",
+"also": [],
+"id": "15cc22e3fa65"
+},
 {
 "title": "ΓΓΑ: Η απάντηση στην ανακοίνωση του Ολυμπιακού για τον ορισμό των μελών του ΑΣΕΑΔ",
 "url": "https://sportday.gr/basket/369448_nga-i-apantisi-stin-anakoinosi-tou-olympiakou-gia-ton-orismo-ton-melon-tou-asead.html",
@@ -4987,18 +4999,6 @@
 "snippet": "Ο Νίκος Ζουγλής με όμορφη ατομική προσπάθεια στο 21ο λεπτό έκανε το 1-0 για τον Ολυμπιακό Β’ απέναντι στον ΠΑΟΚ Β’ στη Super League 2.",
 "also": [],
 "id": "7a9f2b598ad7"
-},
-{
-"title": "Ολυμπιακός Β - ΠΑΟΚ Β 1-0",
-"url": "https://www.sdna.gr/podosfairo/1498365_olympiakos-b-paok-b-1-0",
-"source": "sdna",
-"source_name": "SDNA",
-"official": false,
-"published": "2026-12-19T14:36+00:00",
-"sport": "football",
-"snippet": "Ο Ολυμπιακός Β εκμεταλλεύτηκε την αποτελεσματικότητά του και πήρε το ντέρμπι με τον ΠΑΟΚ Β (1-0) - Παραμένει χαμηλά ο Δικέφαλος, χαρακτήρα «τελικού»...",
-"also": [],
-"id": "24064c147a1d"
 }
 ]
 }
