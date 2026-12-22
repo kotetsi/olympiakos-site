@@ -1,7 +1,31 @@
 {
-"generated_at": "2026-12-22T21:55:43+00:00",
+"generated_at": "2026-12-22T22:10:55+00:00",
 "count": 400,
 "items": [
+{
+"title": "Η εκτόξευση του Ολυμπιακού: Από το 12-7, στο ρετιρέ του 15-4!",
+"url": "https://www.novasports.gr/sport/mpasket/event/euroleague/article/15305123/i-ektokseysi-tou-olympiakou-apo-to-12-7-sto-retire-tou-15-4/",
+"source": "novasports",
+"source_name": "Novasports",
+"official": false,
+"published": "2026-12-22T22:05+00:00",
+"sport": "basket",
+"snippet": "Ο Ολυμπιακός δεν ολοκλήρωσε απλώς με θετικό πρόσημο τον πρώτο γύρο στη EuroLeague 2026-27, αλλά επιβεβαίωσε ότι βρίσκεται σε εντελώς διαφορετικό επίπεδο…",
+"also": [],
+"id": "c51abcf84922"
+},
+{
+"title": "Ολυμπιακός: Τα highlights της επιβλητικής νίκης επί της Μπάγερν",
+"url": "https://sportday.gr/video/369496_olympiakos-ta-highlights-tis-epivlitikis-nikis-epi-tis-mpagern.html",
+"source": "sportday",
+"source_name": "Sportday",
+"official": false,
+"published": "2026-12-22T22:00+00:00",
+"sport": "basket",
+"snippet": "",
+"also": [],
+"id": "35afa9b1541c"
+},
 {
 "title": "Το πανόραμα της Euroleague: Κορυφή για Ολυμπιακό, «μπαμ» από την Βίρτους, χαμογέλασε ξανά η Χάποελ",
 "url": "https://www.sdna.gr/mpasket/1499420_panorama-tis-euroleague-koryfi-gia-olympiako-mpam-apo-tin-birtoys-hamogelase-xana-i",
@@ -4959,30 +4983,6 @@
 "snippet": "",
 "also": [],
 "id": "30d9dc41581b"
-},
-{
-"title": "ΑΕΚ – Ολυμπιακός: Λεκτική επίθεση στον Μπαρτζώκα (vid)",
-"url": "https://www.novasports.gr/sport/mpasket/event/basket-league/article/15300273/aek-olympiakos-lektiki-epithesi-ston-mpartzoka-vid/",
-"source": "novasports",
-"source_name": "Novasports",
-"official": false,
-"published": "2026-12-20T11:24+00:00",
-"sport": "basket",
-"snippet": "",
-"also": [],
-"id": "165a7544b0df"
-},
-{
-"title": "Ολυμπιακός: Σενάριο επιστροφής του Αλέξανδρου Πασχαλάκη",
-"url": "https://sportime.gr/podosfairo/olimpiakos-senario-epistrofis-tou-alexandrou-paschalaki?utm_source=rss&utm_medium=feed&utm_campaign=feed_all",
-"source": "sportime",
-"source_name": "Sportime",
-"official": false,
-"published": "2026-12-20T11:15+00:00",
-"sport": "football",
-"snippet": "Ο Ολυμπιακός εξετάζει την επιστροφή του Αλέξανδρου Πασχαλάκη, με τον Λευτέρη Χουτεσιώτη επίσης μεταξύ των επιλογών για τη θέση του τερματοφύλακα.",
-"also": [],
-"id": "cac9e2d21a90"
 }
 ]
 }
