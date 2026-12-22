@@ -1,7 +1,19 @@
 {
-"generated_at": "2026-12-22T07:13:07+00:00",
+"generated_at": "2026-12-22T07:28:22+00:00",
 "count": 400,
 "items": [
+{
+"title": "Ολυμπιακός: Στόχος το διπλό στο Μόναχο για να διατηρηθεί στο ρετιρέ της βαθμολογίας",
+"url": "https://www.ertsports.gr/mpasket/euroleague/olympiakos-stoxos-to-diplo-sto-monaxo-gia-na-diatirithei-sto-retire-tis-vathmologias/",
+"source": "ertsports",
+"source_name": "ERT Sports",
+"official": false,
+"published": "2026-12-22T07:12+00:00",
+"sport": "basket",
+"snippet": "Στη Γερμανία δοκιμάζεται ο Ολυμπιακός, ο οποίος αντιμετωπίζει την Μπάγερν Μονάχου στο SAP Garden (22/12, 21:00 ΕΡΑ ΣΠΟΡ), στο πλαίσιο της 19ης αγωνιστικής της…",
+"also": [],
+"id": "9237103384fb"
+},
 {
 "title": "Μπάγερν – Ολυμπιακός: Μάχη στο Μόναχο για την κορυφή!",
 "url": "https://www.novasports.gr/sport/mpasket/event/euroleague/article/15303991/mpagern-olympiakos-maxi-sto-monaxo-gia-tin-koryfi/",
@@ -49,6 +61,18 @@
 "snippet": "Στο ντέρμπι της Τετάρτης (23/12, 20:00) με την ΑΕΚ στο «Γ. Καραϊσκάκης» έχει στραφεί η προσοχή του Ολυμπιακού, με τους Πειραιώτες να επιδιώκουν να...",
 "also": [],
 "id": "f685598fca41"
+},
+{
+"title": "Ολυμπιακός: Τα πλάνα Αλγκουαθίλ για την ΑΕΚ",
+"url": "https://www.sdna.gr/podosfairo/1499212_olympiakos-ta-plana-algkoyathil-gia-tin-aek",
+"source": "sdna",
+"source_name": "SDNA",
+"official": false,
+"published": "2026-12-22T06:55+00:00",
+"sport": "football",
+"snippet": "Στο ντέρμπι της Τετάρτης (23/12, 20:00) με την ΑΕΚ στο «Γ. Καραϊσκάκης» έχει στραφεί η προσοχή του Ολυμπιακού, με τους Πειραιώτες να επιδιώκουν να...",
+"also": [],
+"id": "32c5746b4389"
 },
 {
 "title": "Ολυμπιακός: Με την Μπάγερν στο Μόναχο για την… μοναχική παραμονή στην κορυφή",
@@ -4952,38 +4976,6 @@
 "snippet": "Σε οριστική ρήξη οδηγούνται οι σχέσεις του Τάιλερ Ντόρσεϊ με τον Ολυμπιακό, έπειτα από τα όσα εκτυλίχθηκαν στην αναμέτρηση της 18ης αγωνιστικής της ...",
 "also": [],
 "id": "f2a4a03ded91"
-},
-{
-"title": "Μπαρτζώκας: «Ο εφησυχασμός είναι ο εχθρός του Ολυμπιακού»",
-"url": "https://www.ertsports.gr/omades/olympiakos/mpartzokas-o-efisyxasmos-einai-o-exthros-tou-olympiakou/",
-"source": "ertsports",
-"source_name": "ERT Sports",
-"official": false,
-"published": "2026-12-18T21:19+00:00",
-"sport": "basket",
-"snippet": "Ο Γιώργος Μπαρτζώκας στις δηλώσεις του στην συνέντευξη Τύπου της αναμέτρησης απέναντι στην Παρτίζαν τόνισε πως ο εφησυχασμός είναι ο μεγαλύτερος εχθρός της…",
-"also": [
-{
-"source": "novasports",
-"source_name": "Novasports",
-"url": "https://www.novasports.gr/sport/mpasket/event/euroleague/article/15297257/mpartzokas-o-efisyxasmos-einai-exthros-tou-olympiakou/",
-"title": "Μπαρτζώκας: «Ο εφησυχασμός είναι εχθρός του Ολυμπιακού»",
-"published": "2026-12-18T21:31+00:00"
-}
-],
-"id": "b8af866fdda7"
-},
-{
-"title": "«Αφυπνίστηκε από την άμυνα, μαεστρική καθοδήγηση από τον Τζόσεφ»: Το σχόλιο Ζέρβα για τον Ολυμπιακό",
-"url": "http://www.sport-fm.gr/article/5168582",
-"source": "sport-fm",
-"source_name": "Sport FM",
-"official": false,
-"published": "2026-12-18T21:15+00:00",
-"sport": "general",
-"snippet": "Ο Νίκος Ζέρβας σχολιάζει στον bwinΣΠΟΡ FM 94,6 τη νίκη του Ολυμπιακού επί της Παρτίζαν, τους πρωταγωνιστές του παιχνιδιού και το… μελανό σημείο με τον Ντόρσεϊ.",
-"also": [],
-"id": "4cadad00a03a"
 }
 ]
 }
