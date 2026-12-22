@@ -1,7 +1,19 @@
 {
-"generated_at": "2026-12-22T14:19:43+00:00",
+"generated_at": "2026-12-22T14:34:54+00:00",
 "count": 400,
 "items": [
+{
+"title": "ΚΑΕ Παναθηναϊκός απαντά στην ΚΑΕ Ολυμπιακός: «Προσφεύγουμε άμεσα στη Δικαιοσύνη και τις Ενώσεις»",
+"url": "https://www.novasports.gr/sport/mpasket/event/basket-league/article/15304317/kae-panathinaikos-apanta-stin-kae-olympiakos-prosfeygoume-amesa-sti-dikaiosyni-kai-tis-enoseis/",
+"source": "novasports",
+"source_name": "Novasports",
+"official": false,
+"published": "2026-12-22T14:26+00:00",
+"sport": "basket",
+"snippet": "Σε νέο επίπεδο έντασης μεταφέρεται η θεσμική και επικοινωνιακή σύγκρουση μεταξύ των δύο «αιωνίων», καθώς η ΚΑΕ Παναθηναϊκός παρενέβη το μεσημέρι της Τρίτης…",
+"also": [],
+"id": "cb4c42c0fd2f"
+},
 {
 "title": "Ολυμπιακός: Οι αποφάσεις του Ιμανόλ για το ντέρμπι και το δίλημμα στη μεσαία γραμμή",
 "url": "https://www.sdna.gr/podosfairo/1499324_olympiakos-oi-apofaseis-toy-imanol-gia-ntermpi-kai-dilimma-sti-mesaia-grammi",
@@ -13,6 +25,18 @@
 "snippet": "Με τους Έσε και Μπέιλι διαθέσιμους, ο Ολυμπιακός ολοκλήρωσε την προετοιμασία του για το ντέρμπι με την ΑΕΚ, με τη σύνθεση της μεσαίας γραμμής και τη...",
 "also": [],
 "id": "668cb2477fa8"
+},
+{
+"title": "ΚΑΕ Παναθηναϊκός: «Τα βάζει με τους δικαστές η ΚΑΕ Ολυμπιακός όταν δεν αρέσουν οι αποφάσεις τους - Τέλος στον κατήφορο»",
+"url": "http://www.sport-fm.gr/article/5169431",
+"source": "sport-fm",
+"source_name": "Sport FM",
+"official": false,
+"published": "2026-12-22T14:06+00:00",
+"sport": "general",
+"snippet": "Ανακοίνωση με την οποία επισημαίνει ότι η ΚΑΕ Ολυμπιακός στοχοποιεί την Δικαιοσύνη όταν δεν συμφωνεί με τις αποφάσεις της, εξέδωσε η ΚΑΕ Παναθηναϊκός AKTOR…",
+"also": [],
+"id": "7e429954b539"
 },
 {
 "title": "ΚΑΕ Παναθηναϊκός: «Οι διαιτητές των τελικών απαγορεύεται ποινικά να ασχολούνται με το μπάσκετ και ο Ολυμπιακός πετάει λάσπη στη Δικαιοσύνη»",
@@ -4967,30 +4991,6 @@
 "snippet": "Ο Ολυμπιακός Β' φιλοξενεί τον ΠΑΟΚ Β', στο πλαίσιο της 16ης αγωνιστικής της Super League 2, στην αναμέτρηση που ανοίγει το πρόγραμμα της μέρας. The post Live…",
 "also": [],
 "id": "09a8097b2851"
-},
-{
-"title": "Live Streaming: Ολυμπιακός Β’ – ΠΑΟΚ Β’ 1-0",
-"url": "https://www.ertsports.gr/podosfairo/super-league-2/live-streaming-olympiakos-v-paok-v-1-0/",
-"source": "ertsports",
-"source_name": "ERT Sports",
-"official": false,
-"published": "2026-12-19T12:30+00:00",
-"sport": "football",
-"snippet": "Ο Ολυμπιακός Β' φιλοξενεί τον ΠΑΟΚ Β', στο πλαίσιο της 16ης αγωνιστικής της Super League 2, στην αναμέτρηση που ανοίγει το πρόγραμμα της μέρας. The post Live…",
-"also": [],
-"id": "ef2370b8d1d5"
-},
-{
-"title": "Ολυμπιακός: Ούτε στην αποστολή πλέον ο Κλέιτον",
-"url": "https://sportime.gr/podosfairo/olimpiakos-oute-stin-apostoli-pleon-o-kleiton?utm_source=rss&utm_medium=feed&utm_campaign=feed_all",
-"source": "sportime",
-"source_name": "Sportime",
-"official": false,
-"published": "2026-12-19T12:17+00:00",
-"sport": "football",
-"snippet": "Ο Κλέιτον έμεινε ξανά εκτός αποστολής του Ολυμπιακού, αυτή τη φορά για την αναμέτρηση με τον Παναιτωλικό, ενόψει της χειμερινής μεταγραφικής περιόδου.",
-"also": [],
-"id": "f71a96189818"
 }
 ]
 }
