@@ -1,7 +1,19 @@
 {
-"generated_at": "2026-12-22T20:24:31+00:00",
+"generated_at": "2026-12-22T20:39:41+00:00",
 "count": 400,
 "items": [
+{
+"title": "Οι σημαντικότερες στιγμές του Ολυμπιακός – Παναθηναϊκός (videos)",
+"url": "https://www.ertsports.gr/bolei/oi-simantikoteres-stigmes-tou-olympiakos-panathinaikos-videos-2/",
+"source": "ertsports",
+"source_name": "ERT Sports",
+"official": false,
+"published": "2026-12-22T20:32+00:00",
+"sport": "general",
+"snippet": "Επιβλητική εμφάνιση στο «Μελίνα Μερκούρη» για τον Παναθηναϊκό που κατέκτησε το League Cup \"Νίκος Σαμαράς\" επικρατώντας 3-1 του Ολυμπιακού στον δεύτερο τελικό…",
+"also": [],
+"id": "1e116beb6fca"
+},
 {
 "title": "Ολυμπιακός – ΑΕΚ: Η ιδιαίτερη ιστορία του Τομπίας Στίλερ και το αντίο στη διεθνή διαιτησία",
 "url": "https://www.sdna.gr/podosfairo/1499416_olympiakos-aek-i-idiaiteri-istoria-toy-tompias-stiler-kai-antio-sti-diethni",
@@ -13,6 +25,18 @@
 "snippet": "Μια ιδιαίτερη σύμπτωση συνδέει τον Τομπίας Στίλερ με τον Ολυμπιακό, λίγες ημέρες πριν από την αποχώρηση του Γερμανού διαιτητή από τη λίστα της FIFA.",
 "also": [],
 "id": "ec085da7d339"
+},
+{
+"title": "Ολυμπιακός: Ακόμα χτίζει την ομάδα του ο Ιμανόλ Αλγουαθίλ, όμως δεν… υπάρχει χρόνος",
+"url": "https://sportime.gr/podosfairo/olimpiakos-akoma-chtizi-tin-omada-tou-o-imanol-algouathil-omos-den-iparchi-chronos?utm_source=rss&utm_medium=feed&utm_campaign=feed_all",
+"source": "sportime",
+"source_name": "Sportime",
+"official": false,
+"published": "2026-12-22T20:19+00:00",
+"sport": "football",
+"snippet": "Ο Ιμανόλ Αλγουαθίλ επιχειρεί να μεταφέρει τη φιλοσοφία της Ρεάλ Σοσιεδάδ στον Ολυμπιακό, χωρίς την πολυτέλεια του χρόνου και των απωλειών.",
+"also": [],
+"id": "45f25d4d916d"
 },
 {
 "title": "Ολυμπιακός: Το πρόγραμμα των «ερυθρολεύκων» μέχρι το τέλος της κανονικής διάρκειας της Stoiximan Super League",
@@ -4967,30 +4991,6 @@
 "snippet": "Οι αναμετρήσεις της 15ης αγωνιστικής της Super League, τα παιχνίδια της Greek Basketball League και τα ματς από τα κορυφαία πρωταθλήματα ποδοσφαίρου...",
 "also": [],
 "id": "35eada46197c"
-},
-{
-"title": "Εκτός τέσσερις στον Παναιτωλικό για «Καραϊσκάκης»",
-"url": "http://www.sport-fm.gr/article/5168806",
-"source": "sport-fm",
-"source_name": "Sport FM",
-"official": false,
-"published": "2026-12-19T22:38+00:00",
-"sport": "football",
-"snippet": "Με τέσσερις απουσίες θα αγωνιστεί κόντρα στον Ολυμπιακός στο «Γεώργιος Καραϊσκάκης» την Κυριακή ο Παναιτωλικός για τη 15η αγωνιστική της Stoiximan Super League.",
-"also": [],
-"id": "ad93f807b3a2"
-},
-{
-"title": "Ολυμπιακός: Το παράθυρο ευκαιρίας για τον Χισάμ Μπουνταουί - Βίντεο",
-"url": "https://sportime.gr/podosfairo/olimpiakos-to-parathiro-efkerias-gia-ton-chisam-bountaoui-vinteo?utm_source=rss&utm_medium=feed&utm_campaign=feed_all",
-"source": "sportime",
-"source_name": "Sportime",
-"official": false,
-"published": "2026-12-19T22:14+00:00",
-"sport": "football",
-"snippet": "Ο Ολυμπιακός εξετάζει τον Χισάμ Μπουνταουί της Νις, με το συμβόλαιό του να λήγει το 2027 και τις απαιτήσεις των Γάλλων στα 5 εκατ. ευρώ.",
-"also": [],
-"id": "3525fef1a110"
 }
 ]
 }
