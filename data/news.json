@@ -1,7 +1,43 @@
 {
-"generated_at": "2026-12-22T08:14:14+00:00",
+"generated_at": "2026-12-22T08:29:26+00:00",
 "count": 400,
 "items": [
+{
+"title": "Τα πάντα πριν το ΟΣΦΠ-ΑΕΚ, η αλλαγή ΚΕΔ που ζητάει ο ΠΑΟΚ & Τσερνικόφ για ΠΑΟ | Galacticos by Elabet",
+"url": "https://www.gazzetta.gr/football/superleague/2597290/ta-panta-prin-osfp-aek-i-allagi-ked-poy-zitaei-o-paok-tsernikof-gia",
+"source": "gazzetta",
+"source_name": "Gazzetta",
+"official": false,
+"published": "2026-12-22T08:25+00:00",
+"sport": "football",
+"snippet": "Συντονιστείτε στις 13:30 στους Galacticos by Elabet για όλο το ρεπορτάζ πριν από το ντέρμπι του Ολυμπιακού με την ΑΕΚ στο Καραϊσκάκης.",
+"also": [],
+"id": "d2c95a8bdcb1"
+},
+{
+"title": "Τα μοναδικά livery που ανέδειξαν τη Ford σε θρύλο των αγώνων",
+"url": "https://www.sdna.gr/auto-moto/1499230_ta-monadika-livery-poy-anedeixan-ti-ford-se-thrylo-ton-agonon",
+"source": "sdna",
+"source_name": "SDNA",
+"official": false,
+"published": "2026-12-22T08:21+00:00",
+"sport": "general",
+"snippet": "Ορισμένα από τα πιο εμβληματικά αυτοκίνητα στους αγώνες αντοχής έχουν μείνει στην ιστορία για τα επιτεύγματά τους στην πίστα, ενώ άλλα για τα χρώματά...",
+"also": [],
+"id": "637377576454"
+},
+{
+"title": "Με Μπάγερν Μονάχου – Ολυμπιακός, Άρης – Ροστόκ και Αντβέρπ – ΑΕΚ οι μεταδόσεις της ημέρας",
+"url": "https://www.novasports.gr/sport/mpasket/event/euroleague/article/15303192/me-mpagern-monaxou-olympiakos-aris-rostok-kai-antverp-aek-oi-metadoseis-tis-imeras/",
+"source": "novasports",
+"source_name": "Novasports",
+"official": false,
+"published": "2026-12-22T08:21+00:00",
+"sport": "basket",
+"snippet": "Αναλυτικά: Οι αθλητικές μεταδόσεις",
+"also": [],
+"id": "3c54c0565f0b"
+},
 {
 "title": "Πριν τα Χριστούγεννα έχει EuroLeague: Στο Μόναχο ο Ολυμπιακός, στο Ντουμπάι ο Παναθηναϊκός",
 "url": "https://www.sdna.gr/monimes-stiles/media/1499157_prin-ta-hristoygenna-ehei-euroleague-sto-monaho-o-olympiakos-sto",
@@ -4948,42 +4984,6 @@
 "snippet": "Δείτε τα καλύτερα στιγμιότυπα από τη δύσκολη εντός έδρας νίκη του Ολυμπιακού επί της Παρτίζαν για τη 18η αγωνιστική της Ευρωλίγκας.",
 "also": [],
 "id": "babb05c895a8"
-},
-{
-"title": "Ολυμπιακός - Παρτίζαν 80-71: Τα highlights της αναμέτρησης",
-"url": "https://www.gazzetta.gr/basketball/euroleague/2596430/olympiakos-partizan-80-71-ta-highlights-tis-anametrisis",
-"source": "gazzetta",
-"source_name": "Gazzetta",
-"official": false,
-"published": "2026-12-18T21:43+00:00",
-"sport": "basket",
-"snippet": "Δείτε τα highlights από τη νίκη του Ολυμπιακού κόντρα στην Παρτίζαν για την 18η αγωνιστική της EuroLeague.",
-"also": [],
-"id": "9babb60d4c68"
-},
-{
-"title": "«Συναγερμός» στον Ολυμπιακό - Προχωρημένες πλέον οι συζητήσεις με Ιμπάρα",
-"url": "https://www.sdna.gr/podosfairo/1498132_synagermos-ston-olympiako-prohorimenes-pleon-oi-syzitiseis-me-impara",
-"source": "sdna",
-"source_name": "SDNA",
-"official": false,
-"published": "2026-12-18T21:35+00:00",
-"sport": "football",
-"snippet": "Προχωρά η υπόθεση του Φράνκο Ιμπάρα, ο οποίος απασχολεί τις τελευταίες εβδομάδες τον Ολυμπιακό...",
-"also": [],
-"id": "3c0d0a4a3abd"
-},
-{
-"title": "Ολυμπιακός: Τα καλύτερα στιγμιότυπα της νίκης επί της Παρτιζάν",
-"url": "https://sportday.gr/video/369046_olympiakos-ta-kalytera-stigmiotypa-tis-nikis-epi-tis-partizan.html",
-"source": "sportday",
-"source_name": "Sportday",
-"official": false,
-"published": "2026-12-18T21:35+00:00",
-"sport": "basket",
-"snippet": "",
-"also": [],
-"id": "ec5600727715"
 }
 ]
 }
