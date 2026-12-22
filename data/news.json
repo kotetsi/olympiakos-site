@@ -1,7 +1,75 @@
 {
-"generated_at": "2026-12-22T16:06:02+00:00",
+"generated_at": "2026-12-22T16:21:16+00:00",
 "count": 400,
 "items": [
+{
+"title": "Live: Ολυμπιακός - Παναθηναϊκός",
+"url": "https://www.sdna.gr/bolei/1499164_live-olympiakos-panathinaikos",
+"source": "sdna",
+"source_name": "SDNA",
+"official": false,
+"published": "2026-12-22T16:15+00:00",
+"sport": "general",
+"snippet": "",
+"also": [
+{
+"source": "ertsports",
+"source_name": "ERT Sports",
+"url": "https://www.ertsports.gr/bolei/live-streaming-olympiakos-panathinaikos/",
+"title": "Live Streaming: Ολυμπιακός – Παναθηναϊκός",
+"published": "2026-12-22T16:15+00:00"
+}
+],
+"id": "60debaaa6d47"
+},
+{
+"title": "Παρτίζαν: Έκκληση στη EuroLeague για διαφάνεια μετά τη διαιτησία με τον Ολυμπιακό!",
+"url": "https://www.novasports.gr/sport/mpasket/event/euroleague/article/15304468/partizan-ekklisi-sti-euroleague-gia-diafaneia-meta-ti-diaitisia-me-ton-olympiako/",
+"source": "novasports",
+"source_name": "Novasports",
+"official": false,
+"published": "2026-12-22T16:14+00:00",
+"sport": "basket",
+"snippet": "Σε μια παρέμβαση που ξεπερνά τα όρια μιας απλής διαμαρτυρίας προχώρησε η Παρτίζαν, φέρνοντας στο προσκήνιο το ζήτημα της διαφάνειας στη EuroLeague με αφορμή…",
+"also": [],
+"id": "2a655435512d"
+},
+{
+"title": "Παρτίζαν: Ανακοίνωση για τη διαιτησία στο παιχνίδι με τον Ολυμπιακό",
+"url": "https://www.gazzetta.gr/basketball/euroleague/2597442/partizan-anakoinosi-gia-ti-diaitisia-sto-paihnidi-me-ton-olympiako",
+"source": "gazzetta",
+"source_name": "Gazzetta",
+"official": false,
+"published": "2026-12-22T16:12+00:00",
+"sport": "basket",
+"snippet": "Η Παρτίζαν εξέδωσε ανακοίνωση προς τη EuroLeague, σχετικά με τη διαιτησία στον αγώνα με τον Ολυμπιακό.",
+"also": [],
+"id": "04b9d04df615"
+},
+{
+"title": "Ολυμπιακός: Το ντέρμπι με την ΑΕΚ θα επηρεάσει τις μεταγραφές;",
+"url": "https://www.novasports.gr/category/the-experts/article/15304444/olympiakos-to-ntermpi-me-tin-aek-tha-epireasei-tis-metagrafes/",
+"source": "novasports",
+"source_name": "Novasports",
+"official": false,
+"published": "2026-12-22T16:06+00:00",
+"sport": "football",
+"snippet": "Το ντέρμπι με την ΑΕΚ (23/12, 20.00, MC LIVE Novasports.gr), με το οποίο ο Ολυμπιακός ολοκληρώνει τις αγωνιστικές του υποχρεώσεις για το 2026, ενδέχεται να…",
+"also": [],
+"id": "b622d3ee0e82"
+},
+{
+"title": "Ανακοίνωση της Παρτίζαν για το ματς με Ολυμπιακό: «Αδικηθήκαμε, θέλουμε μεγαλύτερη διαφάνεια»",
+"url": "http://www.sport-fm.gr/article/5169448",
+"source": "sport-fm",
+"source_name": "Sport FM",
+"official": false,
+"published": "2026-12-22T16:02+00:00",
+"sport": "general",
+"snippet": "",
+"also": [],
+"id": "fece7cf5be27"
+},
 {
 "title": "Νίκολιτς: «Να δείξουμε προσωπικότητα με Ολυμπιακό - Όποιος δεν πιστεύει στο πρωτάθλημα, μπορεί να πάει σπίτι του»",
 "url": "http://www.sport-fm.gr/article/5169447",
@@ -4931,66 +4999,6 @@
 "snippet": "Τον Γενάρη ο Ολυμπιακός θα κινηθεί για την απόκτηση και Ελλήνων παικτών και ήδη έχουν στοχεύσει σε συγκεκριμένα ονόματα.",
 "also": [],
 "id": "cac6ecca2d13"
-},
-{
-"title": "Έκλεισαν με νίκη το 2026 οι Παίδες",
-"url": "https://www.olympiacos.org/2026/12/19/ekleisan-me-niki-to-2026-oi-paides/",
-"source": "olympiacos-org",
-"source_name": "Olympiacos.org",
-"official": true,
-"published": "2026-12-19T13:52+00:00",
-"sport": "general",
-"snippet": "Η Κ15 του Ολυμπιακού νίκησε με 2-0 την Κηφισιά εντός έδρας.",
-"also": [],
-"id": "644db6b600ed"
-},
-{
-"title": "Ολυμπιακός Κ19 - ΠΑΟΚ Κ19 1-2",
-"url": "https://www.sdna.gr/podosfairo/1498351_olympiakos-k19-paok-k19-1-2",
-"source": "sdna",
-"source_name": "SDNA",
-"official": false,
-"published": "2026-12-19T13:47+00:00",
-"sport": "football",
-"snippet": "Ακόμα και αν αγωνίστηκε με παίκτη λιγότερο για 45 λεπτά, η Κ19 του ΠΑΟΚ έμεινε «όρθια» στο Ρέντη, κέρδισε τον Ολυμπιακό (1-2) και έβαλε... φωτιά στη...",
-"also": [],
-"id": "6baf65472c87"
-},
-{
-"title": "Σάκοτα ενόψει Ολυμπιακού: «Αντιμετωπίζουμε την καλύτερη ομάδα της Ευρώπης»",
-"url": "https://www.sdna.gr/mpasket/1498347_sakota-enopsei-olympiakoy-antimetopizoyme-tin-kalyteri-omada-tis-eyropis",
-"source": "sdna",
-"source_name": "SDNA",
-"official": false,
-"published": "2026-12-19T13:34+00:00",
-"sport": "basket",
-"snippet": "Ο Ντράγκαν Σάκοτα ενόψει του ματς με τον Ολυμπιακό τόνισε πως η ΑΕΚ θα αντιμετωπίσει την καλύτερη ομάδα της Ευρώπης.",
-"also": [],
-"id": "74e7a53fad52"
-},
-{
-"title": "Ολυμπιακός: Η νίκη επί της Παρτιζάν (video)",
-"url": "https://www.novasports.gr/sport/mpasket/event/euroleague/article/15298220/olympiakos-i-niki-epi-tis-partizan-video/",
-"source": "novasports",
-"source_name": "Novasports",
-"official": false,
-"published": "2026-12-19T13:32+00:00",
-"sport": "basket",
-"snippet": "Οι «ερυθρόλευκοι» επικράτησαν 80-71 της σερβικής ομάδας στα Άνω Λιόσια και έφτασαν τις 14 νίκες σε 18 ματς στη φετινή κανονική περίοδο της Euroleague. Δείτε τα…",
-"also": [],
-"id": "da3639085a22"
-},
-{
-"title": "Σάκοτα: «Να δείξουμε τον καλύτερό μας εαυτό με τον Ολυμπιακό»",
-"url": "https://www.gazzetta.gr/basketball/basket-league/2596540/sakota-na-deixoyme-ton-kalytero-mas-eayto-me-ton-olympiako",
-"source": "gazzetta",
-"source_name": "Gazzetta",
-"official": false,
-"published": "2026-12-19T13:31+00:00",
-"sport": "basket",
-"snippet": "Ο Ντράγκαν Σάκοτα, στις δηλώσεις του πριν από το παιχνίδι με τον Ολυμπιακό, αναφέρθηκε στο δύσκολο πρόγραμμα που έχει μπροστά της η ΑΕΚ.",
-"also": [],
-"id": "020a737515e0"
 }
 ]
 }
