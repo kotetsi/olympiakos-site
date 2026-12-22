@@ -1,7 +1,19 @@
 {
-"generated_at": "2026-12-22T10:15:49+00:00",
+"generated_at": "2026-12-22T10:31:16+00:00",
 "count": 400,
 "items": [
+{
+"title": "Ολυμπιακός – Η υπόσχεση της Φιορεντίνα στον Ντοντό",
+"url": "https://sportime.gr/olimpiakos/olimpiakos-i-iposchesi-tis-fiorentina-ston-ntonto?utm_source=rss&utm_medium=feed&utm_campaign=feed_all",
+"source": "sportime",
+"source_name": "Sportime",
+"official": false,
+"published": "2026-12-22T10:11+00:00",
+"sport": "general",
+"snippet": "Οι Ιταλοί γράφουν ότι η Φιορεντίνα υποσχέθηκε να αφήσει τον Ντοντό να φύγει αν έρθει πρόταση τον Γενάρη. Τι συζητούν για το συμβόλαιο του μπακ.",
+"also": [],
+"id": "b26d2f3d1d98"
+},
 {
 "title": "Ολυμπιακός : Ο Σα στέλνει τον Φορτούνη σε θέση φορ",
 "url": "https://sportime.gr/olimpiakos/olimpiakos-o-sa-stelni-ton-fortouni-se-thesi-for?utm_source=rss&utm_medium=feed&utm_campaign=feed_all",
@@ -133,6 +145,18 @@
 "snippet": "Οι \"ερυθρόλευκοι\" ετοιμάζονται πυρετωδώς για το εξ' αναβολής ντέρμπι με ΑΕΚ για τη 13η αγωνιστική της Super League (23/12, 20:00, ΕΡΑ ΣΠΟΡ), όπου στόχος είναι…",
 "also": [],
 "id": "df0e0edfc3fd"
+},
+{
+"title": "Σούπερ pre Game του ντέρμπι Ολυμπιακός - ΑΕΚ από Γκαλίτσιο - Μπακάκη | Gazzetta Magazino by Elabet",
+"url": "https://www.gazzetta.gr/football/superleague/2597294/pre-game-gia-mpagern-osfp-mpasimo-sto-ntermpi-me-treles-istories",
+"source": "gazzetta",
+"source_name": "Gazzetta",
+"official": false,
+"published": "2026-12-22T08:30+00:00",
+"sport": "football",
+"snippet": "Ο Πέτρος Μαυρογιαννίδης, ο Αντώνης Πετρόπουλος, ο Μιχάλης Μπακάκης και ο Γιώργος Γκαλίτσιος συναντιούνται στο YouTube του Gazzetta για μια εκπομπή με χαβαλέ…",
+"also": [],
+"id": "b251fe0cc504"
 },
 {
 "title": "ΟΣΦΠ-ΑΕΚ, δυνατά για Τσερνικόφ ο ΠΑΟ, ΠΑΟΚ για αλλαγή σε ΚΕΔ και μεταγραφικά | Galacticos by Elabet",
@@ -4967,30 +4991,6 @@
 "snippet": "Η Παρτιζάν εξέφρασε επίσημα στη EuroLeague τα παράπονά της για τη διαιτησία στην ήττα από τον Ολυμπιακό με 80-70 και αναμένει την αξιολόγηση των επίμαχων…",
 "also": [],
 "id": "deeaa486212c"
-},
-{
-"title": "Ολυμπιακός: Η ιεραρχία των εξτρέμ και η έξτρα προσδοκία",
-"url": "https://www.gazzetta.gr/football/superleague/2596377/olympiakos-i-ierarhia-ton-extrem-kai-i-extra-prosdokia",
-"source": "gazzetta",
-"source_name": "Gazzetta",
-"official": false,
-"published": "2026-12-19T06:54+00:00",
-"sport": "football",
-"snippet": "Ο Ολυμπιακός βρίσκεται σε μία περίοδο που αναζητά περισσότερα γκολ από τους επιθετικογενείς παίκτες του και ενώ έχει μπροστά του τα ματς με Παναιτωλικό και ΑΕΚ…",
-"also": [],
-"id": "2a6059c950d0"
-},
-{
-"title": "Ολυμπιακός: Στροφή στη Νότια Αμερική για μεταγραφές, τα δεδομένα για Έσε και η προτεραιότητα στα εξτρέμ",
-"url": "http://www.sport-fm.gr/article/5168626",
-"source": "sport-fm",
-"source_name": "Sport FM",
-"official": false,
-"published": "2026-12-19T06:47+00:00",
-"sport": "football",
-"snippet": "Ο Ολυμπιακός προετοιμάζεται για Παναιτωλικό και ΑΕΚ, με τις μεταγραφικές επαφές να κορυφώνονται στη συνέχεια. Η αναζήτηση στη Νότια Αμερική, η υπόθεση Έσε και…",
-"also": [],
-"id": "af1028305f97"
 }
 ]
 }
