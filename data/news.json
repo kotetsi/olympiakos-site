@@ -1,7 +1,31 @@
 {
-"generated_at": "2026-12-22T16:21:16+00:00",
+"generated_at": "2026-12-22T16:36:36+00:00",
 "count": 400,
 "items": [
+{
+"title": "Νίκολιτς: «Όποιος πιστεύει ότι όλα έχουν τελειώσει, μπορεί να πάει σπίτι του»",
+"url": "https://sportday.gr/podosfairo/369450_nikolits-opoios-pistevei-oti-ola-echoun-teleiosei-mporei-na-paei-spiti-tou.html",
+"source": "sportday",
+"source_name": "Sportday",
+"official": false,
+"published": "2026-12-22T16:32+00:00",
+"sport": "football",
+"snippet": "Ο Σέρβος τεχνικός έστειλε μήνυμα ενόψει του ντέρμπι με τον Ολυμπιακό, ξεκαθαρίζοντας πως η διαφορά των εννέα βαθμών από την κορυφή δεν αλλάζει τους στόχους της…",
+"also": [],
+"id": "d927ae634c76"
+},
+{
+"title": "Παρτιζάν για τη διαιτησία στο ματς με τον Ολυμπιακό: “Έκκληση για μεγαλύτερη διαφάνεια εντός της διοργάνωσης”",
+"url": "https://www.eurohoops.net/el/euroleague-el-2/2053805/partizan-gia-ti-dietisia-sto-mats-me-ton-olimpiako-ekklisi-gia-megaliteri-diafania-entos-tis-diorganosis/",
+"source": "eurohoops",
+"source_name": "Eurohoops",
+"official": false,
+"published": "2026-12-22T16:30+00:00",
+"sport": "basket",
+"snippet": "Ανακοίνωση διαμαρτυρίας για τη διαιτησία εξέδωσε η Παρτιζάν. The post Παρτιζάν για τη διαιτησία στο ματς με τον Ολυμπιακό: “Έκκληση για μεγαλύτερη διαφάνεια…",
+"also": [],
+"id": "53dedbedfb5d"
+},
 {
 "title": "Live: Ολυμπιακός - Παναθηναϊκός",
 "url": "https://www.sdna.gr/bolei/1499164_live-olympiakos-panathinaikos",
@@ -10,7 +34,7 @@
 "official": false,
 "published": "2026-12-22T16:15+00:00",
 "sport": "general",
-"snippet": "",
+"snippet": "Ο Δικέφαλος ανακοίνωσε και επίσημα την απόκτηση του Σεβέρι Σαβονσάλμι προσθέτοντας ύψος και ποιότητα στο φιλέ.",
 "also": [
 {
 "source": "ertsports",
@@ -4975,30 +4999,6 @@
 "snippet": "Με σημαντικά αγωνιστικά προβλήματα θα υποδεχθεί η ΑΕΚ τον Ολυμπιακό την Κυριακή (20/12, 13:00, ΕΡΑ ΣΠΟΡ), στη SUNEL Arena, στο πλαίσιο της 11ης αγωνιστικής της…",
 "also": [],
 "id": "dc68e6e68f8f"
-},
-{
-"title": "Ολυμπιακός: Στο Μεξικό διαψεύδουν την πρόταση για τον Ντιέγκο Καμπίγιο",
-"url": "https://sportime.gr/podosfairo/olimpiakos-sto-mexiko-diapsevdoun-tin-protasi-gia-ton-ntiegko-kampigio?utm_source=rss&utm_medium=feed&utm_campaign=feed_all",
-"source": "sportime",
-"source_name": "Sportime",
-"official": false,
-"published": "2026-12-19T13:57+00:00",
-"sport": "football",
-"snippet": "Στο Μεξικό διαψεύδουν τις πληροφορίες για προτάσεις του Ολυμπιακού και της Μπεσίκτας για τον Ντιέγκο Καμπίγιο. Ενδιαφέρον από την Κρουζ Αζούλ.",
-"also": [],
-"id": "0a7119417fdf"
-},
-{
-"title": "Ολυμπιακός: Ο μεταγραφικός Ιανουάριος και οι Έλληνες",
-"url": "https://sportday.gr/podosfairo/369075_olympiakos-o-metagrafikos-ianouarios-kai-oi-ellines.html",
-"source": "sportday",
-"source_name": "Sportday",
-"official": false,
-"published": "2026-12-19T13:56+00:00",
-"sport": "football",
-"snippet": "Τον Γενάρη ο Ολυμπιακός θα κινηθεί για την απόκτηση και Ελλήνων παικτών και ήδη έχουν στοχεύσει σε συγκεκριμένα ονόματα.",
-"also": [],
-"id": "cac6ecca2d13"
 }
 ]
 }
