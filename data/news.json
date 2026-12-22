@@ -1,7 +1,19 @@
 {
-"generated_at": "2026-12-22T10:31:16+00:00",
+"generated_at": "2026-12-22T10:46:26+00:00",
 "count": 400,
 "items": [
+{
+"title": "Ολυμπιακός - Μπάσκετ: Το ρίσκο του Μπαρτζώκα όταν βγάζει τον Βεζένκοφ",
+"url": "https://sportime.gr/olimpiakos/olimpiakos-basket-to-risko-tou-bartzoka-otan-vgazi-ton-vezenkof?utm_source=rss&utm_medium=feed&utm_campaign=feed_all",
+"source": "sportime",
+"source_name": "Sportime",
+"official": false,
+"published": "2026-12-22T10:27+00:00",
+"sport": "basket",
+"snippet": "Ο Γιώργος Μπαρτζώκας έβγαλε τρεις φορές τον Βεζένκοφ στις βολές του Ολυμπιακού με την Παρτίζαν. Πότε συμφέρει να το ξανακάνει με την Μπάγερν",
+"also": [],
+"id": "5dcf6e62c35d"
+},
 {
 "title": "Ολυμπιακός – Η υπόσχεση της Φιορεντίνα στον Ντοντό",
 "url": "https://sportime.gr/olimpiakos/olimpiakos-i-iposchesi-tis-fiorentina-ston-ntonto?utm_source=rss&utm_medium=feed&utm_campaign=feed_all",
@@ -4979,18 +4991,6 @@
 "snippet": "Δυσαρέσκεια με επίσημο τρόπο από την Παρτιζάν για τη διαιτησία με τον Ολυμπιακό.",
 "also": [],
 "id": "0b6832eade41"
-},
-{
-"title": "Παρτιζάν: Διαμαρτυρίες στη EuroLeague για τη διαιτησία με τον Ολυμπιακό",
-"url": "https://sportday.gr/basket/369058_partizan-diamartyries-sti-euroleague-gia-ti-diaitisia-me-ton-olympiako.html",
-"source": "sportday",
-"source_name": "Sportday",
-"official": false,
-"published": "2026-12-19T08:12+00:00",
-"sport": "basket",
-"snippet": "Η Παρτιζάν εξέφρασε επίσημα στη EuroLeague τα παράπονά της για τη διαιτησία στην ήττα από τον Ολυμπιακό με 80-70 και αναμένει την αξιολόγηση των επίμαχων…",
-"also": [],
-"id": "deeaa486212c"
 }
 ]
 }
