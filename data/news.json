@@ -1,7 +1,19 @@
 {
-"generated_at": "2026-12-22T16:51:47+00:00",
+"generated_at": "2026-12-22T17:06:59+00:00",
 "count": 400,
 "items": [
+{
+"title": "Παρτιζάν: Εξέδωσε ανακοίνωση για τη διαιτησία με τον Ολυμπιακό με αφορμή… ένα σφύριγμα",
+"url": "https://sportday.gr/basket/369452_partizan-eksedose-anakoinosi-gia-ti-diaitisia-me-ton-olympiako-me-aformi-ena-sfyrigma.html",
+"source": "sportday",
+"source_name": "Sportday",
+"official": false,
+"published": "2026-12-22T17:02+00:00",
+"sport": "basket",
+"snippet": "Έντονα παράπονα της Παρτιζάν για τη διαιτησία του αγώνα με τον Ολυμπιακό...",
+"also": [],
+"id": "aa4d7207a1d0"
+},
 {
 "title": "Βάργκα: «Βρισκόμαστε ακόμη περίπου στα μισά της σεζόν, τίποτα δεν έχει κριθεί»",
 "url": "https://www.ertsports.gr/omades/aek/vargka-vriskomaste-akomi-peripou-sta-misa-tis-sezon-tipota-den-exei-krithei/",
@@ -25,6 +37,18 @@
 "snippet": "Μακροσκελή ανακοίνωση κατά της διαιτησίας στον πρόσφατο αγώνα με τον Ολυμπιακό στη Sunel Arena εξέδωσε η Παρτιζάν, κάνοντας λόγο για αδικία και...",
 "also": [],
 "id": "8048a4d23436"
+},
+{
+"title": "Ανακοίνωση της Παρτιζάν: «Η Ευρωλίγκα αξιολόγησε ότι αδικηθήκαμε με τον Ολυμπιακό»",
+"url": "https://www.sdna.gr/mpasket/1499369_anakoinosi-tis-partizan-i-eyroligka-axiologise-oti-adikithikame-me-ton-olympiako",
+"source": "sdna",
+"source_name": "SDNA",
+"official": false,
+"published": "2026-12-22T16:35+00:00",
+"sport": "basket",
+"snippet": "Το… χειρουργείο που πέρασαν την Παρτιζάν οι Λάτισεβς, Αλιάγκα, Μπάκι αξιολογήθηκε επίσημα από την Ευρωλίγκα που έδωσε δίκιο στην Παρτιζάν όπως...",
+"also": [],
+"id": "b721818e97d1"
 },
 {
 "title": "Διαψεύδει τους ισχυρισμούς της ΚΑΕ Ολυμπιακός η ΓΓΑ: «Οι δικαστές ορίζονται από το δικαστικό συμβούλιο κι όχι από τον υπουργό»",
@@ -4975,30 +4999,6 @@
 "snippet": "Το απαιτητικό πρόγραμμα που περιμένει την ΑΕΚ τις επόμενες ημέρες σχολίασε ο Ντράγκαν Σάκοτα, ενόψει της αναμέτρησης με τον Ολυμπιακό (20/12, 13:00, ΕΡΑ ΣΠΟΡ)…",
 "also": [],
 "id": "a6bbc20b8c53"
-},
-{
-"title": "Ολυμπιακός: Οι σκέψεις του Ιμανόλ για Παναιτωλικό με το βλέμμα στην ΑΕΚ",
-"url": "https://www.sdna.gr/podosfairo/1498360_olympiakos-oi-skepseis-toy-imanol-gia-panaitoliko-me-blemma-stin-aek",
-"source": "sdna",
-"source_name": "SDNA",
-"official": false,
-"published": "2026-12-19T14:27+00:00",
-"sport": "football",
-"snippet": "Το δίλημμα για τη θέση του Γκουστάβο Σα, οι πιθανές αλλαγές στη μεσαία γραμμή και την επίθεση, η διαχείριση του Μπέιλι και οι μεταγραφικές...",
-"also": [],
-"id": "46affee993d3"
-},
-{
-"title": "ΑΕΚ: Πρόβλημα και με Κατσίβελη πριν από τον Ολυμπιακό",
-"url": "https://www.eurohoops.net/el/heba-el/2052470/aek-provlima-ke-me-katsiveli-prin-apo-ton-olimpiako/",
-"source": "eurohoops",
-"source_name": "Eurohoops",
-"official": false,
-"published": "2026-12-19T14:27+00:00",
-"sport": "basket",
-"snippet": "Πολλά τα προβλήματα στην ΑΕΚ ενόψει του αγώνα με αντίπαλο τον Ολυμπιακό στη \"SUNEL Arena\" (20/12, 13:00) για τη Stoiximan GBL. The post ΑΕΚ: Πρόβλημα και με…",
-"also": [],
-"id": "5065d154c25e"
 }
 ]
 }
