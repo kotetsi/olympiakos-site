@@ -1,7 +1,19 @@
 {
-"generated_at": "2026-12-22T08:44:36+00:00",
+"generated_at": "2026-12-22T08:59:49+00:00",
 "count": 400,
 "items": [
+{
+"title": "Ολυμπιακός - Παναθηναϊκός: Τι αποτέλεσμα θέλουν για την κατάκτηση του Novibet League Cup",
+"url": "https://www.gazzetta.gr/volleyball/league-cup/2597300/olympiakos-panathinaikos-ti-apotelesma-theloyn-gia-tin-kataktisi-toy",
+"source": "gazzetta",
+"source_name": "Gazzetta",
+"official": false,
+"published": "2026-12-22T08:48+00:00",
+"sport": "volley",
+"snippet": "Τι αποτέλεσμα χρειάζονται Ολυμπιακός και Παναθηναϊκός για να κατακτήσουν απόψε (22/12, 18:30) το Novibet League Cup.",
+"also": [],
+"id": "e665847aa844"
+},
 {
 "title": "Ολυμπιακός – Παναθηναϊκός: Μάχη τίτλου στο Ρέντη για το League Cup",
 "url": "https://sportday.gr/sports/volei/369380_olympiakos-panathinaikos-machi-titlou-sto-renti-gia-to-league-cup.html",
@@ -25,6 +37,18 @@
 "snippet": "Συντονιστείτε στις 23:00 στο Gazz Floor by Novibet για όλο το ρεπορτάζ από τη μάχη του Ολυμπιακού στη Γερμανία κόντρα στη Μπάγερν Μονάχου.",
 "also": [],
 "id": "3ee47c0f7a15"
+},
+{
+"title": "Ολυμπιακός: «Αναντικατάστατος ο Φορτούνης, θα προτιμηθεί ο Γκονζάλες στην κορυφή της επίθεσης» (audio)",
+"url": "https://www.ertsports.gr/era-spor/olympiakos-anantikatastatos-o-fortounis-tha-protimithei-o-gkonzales-stin-koryfi-tis-epithesis-audio/",
+"source": "ertsports",
+"source_name": "ERT Sports",
+"official": false,
+"published": "2026-12-22T08:30+00:00",
+"sport": "football",
+"snippet": "Οι \"ερυθρόλευκοι\" ετοιμάζονται πυρετωδώς για το εξ' αναβολής ντέρμπι με ΑΕΚ για τη 13η αγωνιστική της Super League (23/12, 20:00, ΕΡΑ ΣΠΟΡ), όπου στόχος είναι…",
+"also": [],
+"id": "df0e0edfc3fd"
 },
 {
 "title": "Τα πάντα πριν το ΟΣΦΠ-ΑΕΚ, η αλλαγή ΚΕΔ που ζητάει ο ΠΑΟΚ & Τσερνικόφ για ΠΑΟ | Galacticos by Elabet",
@@ -4967,30 +4991,6 @@
 "snippet": "Όσα δήλωσε ο Γιώργος Μπαρτζώκας στη συνέντευξη Τύπου μετά τη νίκη του Ολυμπιακού επί της Παρτίζαν.",
 "also": [],
 "id": "3c7bd483732e"
-},
-{
-"title": "«Οι διαιτητές φρέναραν την Παρτιζάν με τον Ολυμπιακό στην Αθήνα» γράφουν στη Σερβία",
-"url": "https://www.sdna.gr/mpasket/1498138_oi-diaitites-frenaran-tin-partizan-me-ton-olympiako-stin-athina-grafoyn-sti-serbia",
-"source": "sdna",
-"source_name": "SDNA",
-"official": false,
-"published": "2026-12-18T21:58+00:00",
-"sport": "basket",
-"snippet": "Έντονη κριτική στη διαιτησία του αγώνα της Sunel Arena, που βρήκε νικητή τον Ολυμπιακό κόντρα στην Παρτιζάν, ασκούν στη Σερβία.",
-"also": [],
-"id": "fbe3c6eb1af2"
-},
-{
-"title": "Τα σχόλια στον bwinΣΠΟΡ FM 94,6 για τις νίκες Ολυμπιακού και Παναθηναϊκού στην Ευρωλίγκα",
-"url": "http://www.sport-fm.gr/article/5168592",
-"source": "sport-fm",
-"source_name": "Sport FM",
-"official": false,
-"published": "2026-12-18T21:48+00:00",
-"sport": "basket",
-"snippet": "Ακούστε πώς σχολίασαν οι παραγωγοί του bwinΣΠΟΡ FM 94,6 τις μεγάλες νίκες του Ολυμπιακού και Παναθηναϊκού κόντρα σε Παρτίζαν και Μπάγερν Μονάχου αντίστοιχα για…",
-"also": [],
-"id": "28dec1b7dafc"
 }
 ]
 }
