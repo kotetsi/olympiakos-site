@@ -1,7 +1,19 @@
 {
-"generated_at": "2026-12-22T15:20:28+00:00",
+"generated_at": "2026-12-22T15:35:40+00:00",
 "count": 400,
 "items": [
+{
+"title": "Ο Ολυμπιακός πάει περίφημα στο παρκέ, αλλά…",
+"url": "https://www.sdna.gr/mpasket/1499315_o-olympiakos-paei-perifima-sto-parke-alla",
+"source": "sdna",
+"source_name": "SDNA",
+"official": false,
+"published": "2026-12-22T15:30+00:00",
+"sport": "basket",
+"snippet": "Αν έλεγε κανείς στον Γιώργο Μπαρτζώκα το περασμένο καλοκαίρι πως στα μέσα Δεκεμβρίου θα είχε χάσει για το μεγαλύτερο μέρος της σεζόν τον Γιαν...",
+"also": [],
+"id": "eaad9001412d"
+},
 {
 "title": "ΚΑΕ Παναθηναϊκός απαντά στην ΚΑΕ Ολυμπιακός: «Προσφεύγουμε άμεσα στη Δικαιοσύνη και τις Ενώσεις»",
 "url": "https://www.novasports.gr/sport/mpasket/event/basket-league/article/15304317/kae-panathinaikos-apanta-stin-kae-olympiakos-prosfeygoume-amesa-sti-dikaiosyni-kai-tis-enoseis/",
@@ -4979,18 +4991,6 @@
 "snippet": "Ορισμένοι έχουν ήδη εξασφαλίσει τις υπηρεσίες ειδικών διαπραγματευτών για την περίπτωση που πέσουν θύματα εκβιασμού από χάκερ. Αλλοι ζητούν από τους...",
 "also": [],
 "id": "8d696914f0fa"
-},
-{
-"title": "Live Streaming: Ολυμπιακός Β’ – ΠΑΟΚ Β’",
-"url": "https://www.ertsports.gr/podosfairo/super-league-2/live-streaming-olympiakos-v-paok-v/",
-"source": "ertsports",
-"source_name": "ERT Sports",
-"official": false,
-"published": "2026-12-19T12:30+00:00",
-"sport": "football",
-"snippet": "Ο Ολυμπιακός Β' φιλοξενεί τον ΠΑΟΚ Β', στο πλαίσιο της 16ης αγωνιστικής της Super League 2, στην αναμέτρηση που ανοίγει το πρόγραμμα της μέρας. The post Live…",
-"also": [],
-"id": "09a8097b2851"
 }
 ]
 }
