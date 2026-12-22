@@ -1,7 +1,19 @@
 {
-"generated_at": "2026-12-22T12:48:11+00:00",
+"generated_at": "2026-12-22T13:03:21+00:00",
 "count": 400,
 "items": [
+{
+"title": "Ολυμπιακός: Η ξεχωριστή πρωτιά που κυνηγάει ο Γκονζάλες στο ντέρμπι με την ΑΕΚ",
+"url": "https://www.sdna.gr/podosfairo/1499298_olympiakos-i-xehoristi-protia-poy-kynigaei-o-gkonzales-sto-ntermpi-me-tin-aek",
+"source": "sdna",
+"source_name": "SDNA",
+"official": false,
+"published": "2026-12-22T12:57+00:00",
+"sport": "football",
+"snippet": "Έναν επιπλέον προσωπικό λόγο έχει ο Αρμάντο Γκονζάλες να στείλει την μπάλα στα δίχτυα της Ένωσης στο «Καραϊσκάκη». Η ιδιαίτερη κόντρα με τον...",
+"also": [],
+"id": "08a2d78c37a3"
+},
 {
 "title": "Νικολακόπουλος στoυς Galacticos by Elabet: «Όσο περνάνε οι μέρες βλέπω να έρχονται εκπλήξεις στα μεταγραφικά του Ολυμπιακού»",
 "url": "https://www.gazzetta.gr/football/superleague/2597364/nikolakopoylos-stoys-galacticos-elabet-oso-pernane-oi-meres-blepo-na",
@@ -83,7 +95,15 @@
 "published": "2026-12-22T12:24+00:00",
 "sport": "basket",
 "snippet": "Για ακόμη μια φορά, ο κόσμος του Ολυμπιακού απέδειξε πως η αγάπη του για την ομάδα δεν γνωρίζει σύνορα. Περισσότεροι από 600 φίλοι των «ερυθρολεύκων»…",
-"also": [],
+"also": [
+{
+"source": "novasports",
+"source_name": "Novasports",
+"url": "https://www.novasports.gr/sport/mpasket/event/euroleague/article/15304239/olympiakos-i-ypodoxi-ton-protathliton-eyropis-kai-elladas-sto-monaxo-video/",
+"title": "Ολυμπιακός: Η υποδοχή των Πρωταθλητών Ευρώπης και Ελλάδας στο Μόναχο (video)",
+"published": "2026-12-22T12:50+00:00"
+}
+],
 "id": "e5b820ef9c52"
 },
 {
@@ -4971,18 +4991,6 @@
 "snippet": "Ο Αντώνης Καλκαβούρας εμβαθύνει στο νέο επεισόδιο στο σίριαλ του Ντόρσεϊ, που κακώς μας απασχολεί εδώ και περισσότερο από δύο μήνες και σχολιάζει το κλείσιμο…",
 "also": [],
 "id": "3d0793bf3efa"
-},
-{
-"title": "Ολυμπιακός: Με Μπέιλι και Ρόκα κόντρα στον Παναιτωλικό",
-"url": "https://www.gazzetta.gr/football/superleague/2596510/olympiakos-me-mpeili-kai-roka-kontra-ston-panaitoliko",
-"source": "gazzetta",
-"source_name": "Gazzetta",
-"official": false,
-"published": "2026-12-19T10:45+00:00",
-"sport": "football",
-"snippet": "Ο Ολυμπιακός φιλοξενεί τον Παναιτωλικό και ο Ιμανόλ Αλγκουαθίλ έχει ξανά στη διάθεση του τόσο τον Λίον Μπέιλι όσο και τον Γιόελ Ρόκα.",
-"also": [],
-"id": "e4853e2f94bf"
 }
 ]
 }
