@@ -1,7 +1,79 @@
 {
-"generated_at": "2026-12-22T19:08:32+00:00",
+"generated_at": "2026-12-22T19:23:45+00:00",
 "count": 400,
 "items": [
+{
+"title": "Τα highlights του διπλού του Παναθηναϊκού κόντρα στον Ολυμπιακό (vid)",
+"url": "https://www.sdna.gr/bolei/1499409_ta-highlights-toy-diploy-toy-panathinaikoy-kontra-ston-olympiako-vid",
+"source": "sdna",
+"source_name": "SDNA",
+"official": false,
+"published": "2026-12-22T19:23+00:00",
+"sport": "general",
+"snippet": "Τα στιγμιότυπα από τη νίκη του Παναθηναϊκού με 3-1 σετ στην έδρα του Ολυμπιακού, που του χάρισε τον τίτλο του Novibet League Cup «Νίκος Σαμαράς».",
+"also": [],
+"id": "6b33f422c1d0"
+},
+{
+"title": "Ολυμπιακός - Παναθηναϊκός 1-3: Τα highlights του αγώνα",
+"url": "https://www.gazzetta.gr/volleyball/league-cup/2597505/olympiakos-panathinaikos-1-3-ta-highlights-toy-agona",
+"source": "gazzetta",
+"source_name": "Gazzetta",
+"official": false,
+"published": "2026-12-22T19:21+00:00",
+"sport": "volley",
+"snippet": "Ο Παναθηναϊκός επικράτησε και στο Ρέντη του Ολυμπιακού με 3-1 και κατέκτησε το Novibet League Cup. Στο βίντεο που ακολουθεί δείτε τις καλύτερες στιγμές του…",
+"also": [],
+"id": "1c98202cf800"
+},
+{
+"title": "Μπάγερν Μονάχου - Ολυμπιακός: Το εντυπωσιακό κορεό από τους οπαδούς των «ερυθρόλευκων»",
+"url": "https://www.gazzetta.gr/basketball/euroleague/2597503/mpagern-monahoy-olympiakos-entyposiako-koreo-apo-toys-opadoys-ton",
+"source": "gazzetta",
+"source_name": "Gazzetta",
+"official": false,
+"published": "2026-12-22T19:16+00:00",
+"sport": "basket",
+"snippet": "Πριν το τζάμπολ της αναμέτρησης της Μπάγερν Μονάχου κόντρα στον Ολυμπιακό, οι οπαδοί των «ερυθρόλευκων» ετοίμασαν εντυπωσιακό κορεό.",
+"also": [],
+"id": "b456c8f77a21"
+},
+{
+"title": "Ολυμπιακός: Διαθέσιμοι Σάλιακας και Γιάρεμτσουκ για την ΑΕΚ",
+"url": "https://sportime.gr/podosfairo/olimpiakos-diathesimi-saliakas-ke-giaremtsouk-gia-tin-aek?utm_source=rss&utm_medium=feed&utm_campaign=feed_all",
+"source": "sportime",
+"source_name": "Sportime",
+"official": false,
+"published": "2026-12-22T19:08+00:00",
+"sport": "football",
+"snippet": "Μανώλης Σάλιακας και Ρόμαν Γιάρεμτσουκ υπολογίζονται για το ντέρμπι του Ολυμπιακού με την ΑΕΚ, με τον Γκονσάλες να έχει προβάδισμα για βασικός.",
+"also": [],
+"id": "4cb0088d5acc"
+},
+{
+"title": "Ολυμπιακός - Παναθηναϊκός 1-3: Πράσινη η πρώτη κούπα της σεζόν",
+"url": "https://sportime.gr/volei/olimpiakos-panathinaikos-1-3-prasini-i-proti-koupa-tis-sezon?utm_source=rss&utm_medium=feed&utm_campaign=feed_all",
+"source": "sportime",
+"source_name": "Sportime",
+"official": false,
+"published": "2026-12-22T19:05+00:00",
+"sport": "volley",
+"snippet": "Ο Παναθηναϊκός νίκησε με 3-1 σετ τον Ολυμπιακό και στον Ρέντη, κατακτώντας το League Cup «Νίκος Σαμαράς» και το πρώτο τρόπαιο της σεζόν.",
+"also": [],
+"id": "e20f79ea1e5e"
+},
+{
+"title": "Ολυμπιακός: Το μεταγραφικό εμπόδιο για τον Μάρκους Πέντερσεν",
+"url": "https://sportime.gr/podosfairo/olimpiakos-to-metagrafiko-empodio-gia-ton-markous-pentersen?utm_source=rss&utm_medium=feed&utm_campaign=feed_all",
+"source": "sportime",
+"source_name": "Sportime",
+"official": false,
+"published": "2026-12-22T19:05+00:00",
+"sport": "football",
+"snippet": "Οι κανονισμοί της FIFA περιορίζουν τις επιλογές του Μάρκους Πέντερσεν για ενδεχόμενη αποχώρηση από τον Ολυμπιακό στη χειμερινή μεταγραφική περίοδο.",
+"also": [],
+"id": "a42fa411f851"
+},
 {
 "title": "Κυρίαρχος ο Παναθηναϊκός στο Ρέντη: «Πράσινη» κούπα με 3-1 επί του Ολυμπιακού",
 "url": "https://www.metrosport.gr/kyriarchos-o-panathinaikos-sto-renti-prasini-koypa-me-3-1-epi-toy-olympiakoy-1337953",
@@ -4919,86 +4991,6 @@
 "snippet": "Με πρώτο σκόρερ τον Τζέικ Χέινς, ο οποίος σημείωσε 17 πόντους με 4 άσσους, και με υπεροχή σε σερβίς και μπλοκ, ο Ολυμπιακός ΟΝΕΧ νίκησε την Κηφισιά με 3-0…",
 "also": [],
 "id": "4ba3518ce433"
-},
-{
-"title": "Ο Ολυμπιακός “καθάρισε” την Κηφισιά πριν τη ρεβάνς των τελικών του League Cup με τον Παναθηναϊκό (highlights)",
-"url": "https://www.ertsports.gr/bolei/volley-league/o-olympiakos-katharise-tin-kifisia-prin-ti-revans-ton-telikon-tou-league-cup-me-ton-panathinaiko-highlights/",
-"source": "ertsports",
-"source_name": "ERT Sports",
-"official": false,
-"published": "2026-12-19T19:44+00:00",
-"sport": "volley",
-"snippet": "Με πρώτο σκόρερ τον Τζέικ Χέινς, ο οποίος σημείωσε 17 πόντους με 4 άσσους, και με υπεροχή σε σερβίς και μπλοκ, ο Ολυμπιακός ΟΝΕΧ νίκησε την Κηφισιά με 3-0…",
-"also": [],
-"id": "2430f86d186d"
-},
-{
-"title": "Super League - Βαθμολογία: Στο -4 από ΑΕΚ και Ολυμπιακό ο ΠΑΟΚ",
-"url": "https://sportime.gr/podosfairo/super-league-vathmologia-sto-4-apo-aek-ke-olimpiako-o-paok?utm_source=rss&utm_medium=feed&utm_campaign=feed_all",
-"source": "sportime",
-"source_name": "Sportime",
-"official": false,
-"published": "2026-12-19T19:27+00:00",
-"sport": "football",
-"snippet": "Ο ΠΑΟΚ έφτασε τους 28 βαθμούς μετά τη νίκη στην Τρίπολη και πλησίασε στους τέσσερις βαθμούς την ΑΕΚ και τον Ολυμπιακό στη Super League.",
-"also": [],
-"id": "bcc7fbdbaf6d"
-},
-{
-"title": "Παπαθεοδώρου: «Όλα εξαρτώνται από το πώς θα συμπεριφερθούν ο Παναθηναϊκός και ο Ολυμπιακός, αυτοί καθορίζουν τη μοίρα του ελληνικού μπάσκετ»",
-"url": "https://www.ertsports.gr/mpasket/papatheodorou-ola-eksartontai-apo-to-pos-tha-symperiferthoun-o-panathinaikos-kai-o-olympiakos-aytoi-kathorizoun-ti-moira-tou-ellinikou-mpasket/",
-"source": "ertsports",
-"source_name": "ERT Sports",
-"official": false,
-"published": "2026-12-19T19:13+00:00",
-"sport": "basket",
-"snippet": "Ο Ηλίας Παπαθεοδώρου εξέφρασε την άποψή του για τις εκλογές της ΕΟΚ και για το μέλλον του ελληνικού μπάσκετ, το οποίο, όπως υποστήριξε, εξαρτάται από τη στάση…",
-"also": [],
-"id": "29387c1ba962"
-},
-{
-"title": "Παρτίζαν: Γι' αυτό έχασε από τον Ολυμπιακό...",
-"url": "https://www.sdna.gr/mpasket/1498434_partizan-gi-ayto-ehase-apo-ton-olympiako",
-"source": "sdna",
-"source_name": "SDNA",
-"official": false,
-"published": "2026-12-19T18:46+00:00",
-"sport": "basket",
-"snippet": "Οι αλλαγές του Πεναρόγια στην τρίτη περίοδο, οι αμυντικές προσαρμογές του Ολυμπιακού και η αδυναμία της Παρτίζαν να ελέγξει τα ριμπάουντ αποδείχθηκαν...",
-"also": [],
-"id": "79c16ff87d4e"
-},
-{
-"title": "Γεμίζει το «Γ.Καραϊσκάκης», ολοταχώς για sold-out το Ολυμπιακός - Παναιτωλικός",
-"url": "http://www.sport-fm.gr/article/5168761",
-"source": "sport-fm",
-"source_name": "Sport FM",
-"official": false,
-"published": "2026-12-19T18:32+00:00",
-"sport": "football",
-"snippet": "Ο κόσμος του Ολυμπιακού γεμίζει το «Γ.Καραϊσκάκης» για το ματς με τον Παναιτωλικό, αφού απομένουν ελάχιστα εισιτήρια για την αναμέτρηση της Κυριακής στη 15η…",
-"also": [],
-"id": "68dae7f98fa0"
-},
-{
-"title": "Ολυμπιακός: Πλησιάζει το sold out με τον Παναιτωλικό",
-"url": "https://www.gazzetta.gr/football/superleague/2596646/olympiakos-plisiazei-sold-out-me-ton-panaitoliko",
-"source": "gazzetta",
-"source_name": "Gazzetta",
-"official": false,
-"published": "2026-12-19T18:29+00:00",
-"sport": "football",
-"snippet": "Οι οπαδοί του Ολυμπιακού ετοιμάζονται για ένα ακόμα sold out.",
-"also": [
-{
-"source": "sportday",
-"source_name": "Sportday",
-"url": "https://sportday.gr/podosfairo/369120_olympiakos-pros-sold-out-to-mats-me-ton-panaitoliko.html",
-"title": "Ολυμπιακός: Προς sold out το ματς με τον Παναιτωλικό",
-"published": "2026-12-19T19:04+00:00"
-}
-],
-"id": "20e16efdc276"
 }
 ]
 }
