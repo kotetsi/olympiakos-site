@@ -1,7 +1,31 @@
 {
-"generated_at": "2026-12-22T06:27:28+00:00",
+"generated_at": "2026-12-22T06:42:43+00:00",
 "count": 400,
 "items": [
+{
+"title": "Δοκιμασία στο Μόναχο κόντρα στην Μπάγερν για τον Ολυμπιακό",
+"url": "https://www.sdna.gr/mpasket/1499072_dokimasia-sto-monaho-kontra-stin-mpagern-gia-ton-olympiako",
+"source": "sdna",
+"source_name": "SDNA",
+"official": false,
+"published": "2026-12-22T06:30+00:00",
+"sport": "basket",
+"snippet": "Ο Ολυμπιακός αντιμετωπίζει στο Sap Garden (21:00, Novasports Prime) την Μπάγερν για την 19η αγωνιστική της Euroleague, με τους «ερυθρόλευκους» να...",
+"also": [],
+"id": "2643df5947c3"
+},
+{
+"title": "Ολυμπιακός: Ποιος θα παίξει φορ με την ΑΕΚ; – Η αδικία για τον Γιάρεμτσουκ και η ψυχολογία του Γκονζάλες",
+"url": "https://sportday.gr/podosfairo/369370_olympiakos-poios-tha-paiksei-for-me-tin-aek-i-adikia-gia-ton-giaremtsouk-kai-i-psychologia-tou-gkonzales.html",
+"source": "sportday",
+"source_name": "Sportday",
+"official": false,
+"published": "2026-12-22T06:27+00:00",
+"sport": "football",
+"snippet": "Ο Ιμανόλ έχει ένα δύσκολο δίλημμα: τον προερχόμενο από ματσάρα, Αρμάντο Γκονζάλες, ή τον... μετρ των ντέρμπι, Ρόμαν Γιάρεμτσουκ;",
+"also": [],
+"id": "87d36a733f2c"
+},
 {
 "title": "Δεύτερη και καθοριστική “μάχη” Ολυμπιακού και Παναθηναϊκού για τον τίτλο του League Cup",
 "url": "https://www.ertsports.gr/bolei/deyteri-kai-kathoristiki-maxi-olympiakou-kai-panathinaikou-gia-ton-titlo-tou-league-cup/",
@@ -4975,30 +4999,6 @@
 "snippet": "Ο Ολυμπιακός έθεσε εκτός ομάδας επ' αόριστον τον Τάιλερ Ντόρσεϊ, ο οποίος θα κληθεί σε απολογία. The post Ντόρσεϊ: Εκτός Ολυμπιακού επ’ αόριστον και κλήση σε…",
 "also": [],
 "id": "d64fe64fa7f7"
-},
-{
-"title": "Ολυμπιακός: Η Θύρα 7 στέλνει τον Ντόρσεϊ στην έξοδο - «Αχάριστε, γύρνα εκεί απ’ όπου ήρθες»",
-"url": "https://sportime.gr/basket/olimpiakos-i-thira-7-stelni-ton-ntorsei-stin-exodo-achariste-girna-eki-ap-opou-irthes?utm_source=rss&utm_medium=feed&utm_campaign=feed_all",
-"source": "sportime",
-"source_name": "Sportime",
-"official": false,
-"published": "2026-12-18T21:09+00:00",
-"sport": "basket",
-"snippet": "Η Θύρα 7 ζητά την αποχώρηση του Τάιλερ Ντόρσεϊ από τον Ολυμπιακό μετά τις αποδοκιμασίες και τη χειρονομία του στη Sunel Arena.",
-"also": [],
-"id": "8211706014b8"
-},
-{
-"title": "Ολυμπιακός για Ντόρσεϊ: «Εκτός ομάδας επ' αόριστον, καλείται άμεσα σε απολογία»",
-"url": "https://www.gazzetta.gr/basketball/euroleague/2596417/mpafes-gia-ntorsei-ektos-ep-aoriston-kaleitai-amesa-se-apologia",
-"source": "gazzetta",
-"source_name": "Gazzetta",
-"official": false,
-"published": "2026-12-18T21:08+00:00",
-"sport": "basket",
-"snippet": "Ο Sports Director της ΚΑΕ Ολυμπιακός, Χρήστος Μπαφές, τοποθετήθηκε για την κατάσταση με τον Τάιλερ Ντόρσεϊ αναφέροντας πως θα κληθεί σε απολογία.",
-"also": [],
-"id": "d192ec1be6e1"
 }
 ]
 }
