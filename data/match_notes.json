@@ -672,8 +672,8 @@
    "absences": [
     "Ολυμπιακός: εκτός ομάδας ο Τάιλερ Ντόρσεϊ, που τέθηκε ξανά σε τιμωρία από τον σύλλογο μετά το ματς με την Παρτίζαν (18/12).",
     "Ολυμπιακός: εκτός ο Ζαν Μοντέρο (μηνίσκος στο αριστερό γόνατο), με εκτιμώμενη επιστροφή στα τέλη Απριλίου.",
-    "Ολυμπιακός: αμφίβολος ο Τάισον Γουόρντ, που ένιωσε ενόχληση στη μέση στο ματς με την ΑΕΚ (20/12).",
-    "Ολυμπιακός: αμφίβολος ο Κώστας Παπανικολάου λόγω ασθένειας· έχασε το ματς με την ΑΕΚ (20/12).",
+    "Ολυμπιακός: αμφίβολος ο Τάισον Γουόρντ (ενόχληση στη μέση από το ματς με την ΑΕΚ), που πάντως ταξίδεψε με την αποστολή των 13 στο Μόναχο.",
+    "Ολυμπιακός: εκτός ο Κώστας Παπανικολάου, που έμεινε στην Αθήνα λόγω ίωσης (κορωνοϊός).",
     "Μπάγερν: εκτός μέχρι νεωτέρας ο Μάρτζον Μπόσαμπ, μετά από χειρουργείο στον αντίχειρα.",
     "Μπάγερν: αμφίβολοι ο Τζάστους Χόλατς (ασθένεια) και ο Ντουέιν Ουάσινγκτον, που δεν αγωνίστηκαν στο πρωτάθλημα την Κυριακή (20/12)."
    ],
@@ -693,14 +693,22 @@
     {
      "name": "BasketNews (EuroLeague injury report)",
      "url": "https://basketnews.com/leagues/25-euroleague/injured.html"
+    },
+    {
+     "name": "Fosonline",
+     "url": "https://www.fosonline.gr/basket/euroleague/article/399418/olympiakos-me-goyornt-alla-xoris-papanikolaoy-sto-monaxo-me-13-paiktes-sti-germania"
+    },
+    {
+     "name": "Novasports",
+     "url": "https://www.novasports.gr/sport/mpasket/event/euroleague/article/15303991/mpagern-olympiakos-maxi-sto-monaxo-gia-tin-koryfi/"
     }
    ],
-   "updated": "2026-12-21"
+   "updated": "2026-12-22"
   },
   "2026-12-22-olympiakos-panathinaikos": {
    "stakes": "Δεύτερος και τελευταίος τελικός του Novibet League Cup «Νίκος Σαμαράς» ανδρών, στο «Μελίνα Μερκούρη». Ο Παναθηναϊκός κέρδισε 3-1 τον πρώτο στο Μετς και του αρκεί μία νίκη για να πάρει τον τίτλο· ο Ολυμπιακός πρέπει να επικρατήσει με οποιοδήποτε σκορ για να στείλει την κούπα σε χρυσό σετ στους 15 πόντους.",
    "absences": [
-    "Ολυμπιακός: αμφίβολος ο Μάρτιν Ατανάσοφ, που χτύπησε στο γόνατο στον πρώτο τελικό (16/12) και υποβλήθηκε σε εξετάσεις για να φανεί η έκταση του τραυματισμού."
+    "Ολυμπιακός: εκτός ο Μάρτιν Ατανάσοφ, που υποβλήθηκε σε αρθροσκόπηση στον δεξί μηνίσκο μετά τον τραυματισμό του στον πρώτο τελικό· η επιστροφή του υπολογίζεται σε περίπου έναν μήνα."
    ],
    "sources": [
     {
@@ -714,9 +722,17 @@
     {
      "name": "Gazzetta",
      "url": "https://www.gazzetta.gr/volleyball/league-cup/2595813/panathinaikos-olympiakos-tin-pempti-tha-kanei-magnitiki-o-atanasof"
+    },
+    {
+     "name": "Sport24",
+     "url": "https://www.sport24.gr/volley/olimpiakos-xeirourgithike-o-martin-atanasof-to-diastima-pou-tha-meinei-ektos/"
+    },
+    {
+     "name": "ΕΡΤ Sports",
+     "url": "https://www.ertsports.gr/bolei/deyteri-kai-kathoristiki-maxi-olympiakou-kai-panathinaikou-gia-ton-titlo-tou-league-cup/"
     }
    ],
-   "updated": "2026-12-19"
+   "updated": "2026-12-22"
   }
  }
 }
