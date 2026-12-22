@@ -1,7 +1,31 @@
 {
-"generated_at": "2026-12-22T06:42:43+00:00",
+"generated_at": "2026-12-22T06:57:55+00:00",
 "count": 400,
 "items": [
+{
+"title": "Ολυμπιακός: Τα πλάνα Ιμανόλ Αλγκουαθίλ για την ΑΕΚ",
+"url": "https://www.sdna.gr/podosfairo/1499212_olympiakos-ta-plana-imanol-algkoyathil-gia-tin-aek",
+"source": "sdna",
+"source_name": "SDNA",
+"official": false,
+"published": "2026-12-22T06:55+00:00",
+"sport": "football",
+"snippet": "Στο ντέρμπι της Τετάρτης (23/12, 20:00) με την ΑΕΚ στο «Γ. Καραϊσκάκης» έχει στραφεί η προσοχή του Ολυμπιακού, με τους Πειραιώτες να επιδιώκουν να...",
+"also": [],
+"id": "f685598fca41"
+},
+{
+"title": "Ολυμπιακός: Με την Μπάγερν στο Μόναχο για την… μοναχική παραμονή στην κορυφή",
+"url": "https://www.eurohoops.net/el/euroleague-el-2/2053555/olimpiakos-me-tin-bagern-sto-monacho-gia-tin-monachiki-paramoni-stin-korifi/",
+"source": "eurohoops",
+"source_name": "Eurohoops",
+"official": false,
+"published": "2026-12-22T06:39+00:00",
+"sport": "basket",
+"snippet": "Ο Ολυμπιακός αντιμετωπίζει την Μπάγερν απόψε στη SAP Garden του Μονάχου (22/12, 21:00, Novasports Prime), το οποίο από... πράσινο την προηγούμενη εβδομάδα…",
+"also": [],
+"id": "c4129dbc7ed0"
+},
 {
 "title": "Δοκιμασία στο Μόναχο κόντρα στην Μπάγερν για τον Ολυμπιακό",
 "url": "https://www.sdna.gr/mpasket/1499072_dokimasia-sto-monaho-kontra-stin-mpagern-gia-ton-olympiako",
@@ -4975,30 +4999,6 @@
 "snippet": "Ο Χρήστος Μπαφές τοποθετήθηκε για την υπόθεση του Τάιλερ Ντόρσεϊ, μετά τη νίκη του Ολυμπιακού επί της Παρτίζαν με 80-71, στο πλαίσιο της 18ης αγωνιστικής της…",
 "also": [],
 "id": "45026810f9f9"
-},
-{
-"title": "Ολυμπιακός: Πήρε θέση για Ντόρσεϊ ο Μπαφές! (video)",
-"url": "https://www.novasports.gr/sport/mpasket/event/euroleague/article/15297194/olympiakos-pire-thesi-gia-ntorsei-o-mpafes-video/",
-"source": "novasports",
-"source_name": "Novasports",
-"official": false,
-"published": "2026-12-18T21:12+00:00",
-"sport": "basket",
-"snippet": "Ο Χρήστος Μπαφές τοποθετήθηκε για την υπόθεση του Τάιλερ Ντόρσεϊ, μετά τη νίκη του Ολυμπιακού επί της Παρτίζαν με 80-71, στο πλαίσιο της 18ης αγωνιστικής της…",
-"also": [],
-"id": "dec672ffb1ed"
-},
-{
-"title": "Ντόρσεϊ: Εκτός Ολυμπιακού επ’ αόριστον και κλήση σε απολογία",
-"url": "https://www.eurohoops.net/el/euroleague-el-2/2052054/olimpiakos-ektos-omadas-ep-aoriston-o-ntorsei-klithike-se-apologia/",
-"source": "eurohoops",
-"source_name": "Eurohoops",
-"official": false,
-"published": "2026-12-18T21:10+00:00",
-"sport": "basket",
-"snippet": "Ο Ολυμπιακός έθεσε εκτός ομάδας επ' αόριστον τον Τάιλερ Ντόρσεϊ, ο οποίος θα κληθεί σε απολογία. The post Ντόρσεϊ: Εκτός Ολυμπιακού επ’ αόριστον και κλήση σε…",
-"also": [],
-"id": "d64fe64fa7f7"
 }
 ]
 }
