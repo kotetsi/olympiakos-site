@@ -1,7 +1,19 @@
 {
-"generated_at": "2026-12-22T07:59:01+00:00",
+"generated_at": "2026-12-22T08:14:14+00:00",
 "count": 400,
 "items": [
+{
+"title": "Πριν τα Χριστούγεννα έχει EuroLeague: Στο Μόναχο ο Ολυμπιακός, στο Ντουμπάι ο Παναθηναϊκός",
+"url": "https://www.sdna.gr/monimes-stiles/media/1499157_prin-ta-hristoygenna-ehei-euroleague-sto-monaho-o-olympiakos-sto",
+"source": "sdna",
+"source_name": "SDNA",
+"official": false,
+"published": "2026-12-22T08:00+00:00",
+"sport": "basket",
+"snippet": "Το πλήρες τηλεοπτικό πρόγραμμα των δέκα αναμετρήσεων στις 22 και 23 Δεκεμβρίου και οι σπίκερ",
+"also": [],
+"id": "187c3c5d443e"
+},
 {
 "title": "Το ντέρμπι Ολυμπιακός-ΑΕΚ με ενισχυμένες αποδόσεις από το ΠΑΜΕ ΣΤΟΙΧΗΜΑ στα καταστήματα Allwyn",
 "url": "https://www.sdna.gr/stoihima/1499220_ntermpi-olympiakos-aek-me-enishymenes-apodoseis-apo-pame-stoihima-sta-katastimata",
@@ -11,7 +23,15 @@
 "published": "2026-12-22T07:18+00:00",
 "sport": "general",
 "snippet": "Αμέτρητες αγορές για τα playoffs του Κυπέλλου Ελλάδας και το Σούπερ Καπ της Ιταλίας.",
-"also": [],
+"also": [
+{
+"source": "novasports",
+"source_name": "Novasports",
+"url": "https://www.novasports.gr/category/every-day-bet/article/15303247/to-ntermpi-olympiakos-aek-me-enisxymenes-apodoseis-apo-to-pame-stoixima-sta-katastimata-allwyn/",
+"title": "Το ντέρμπι Ολυμπιακός-ΑΕΚ με ενισχυμένες αποδόσεις από το ΠΑΜΕ ΣΤΟΙΧΗΜΑ στα καταστήματα Allwyn",
+"published": "2026-12-22T08:00+00:00"
+}
+],
 "id": "a72643970f2a"
 },
 {
@@ -4964,18 +4984,6 @@
 "snippet": "",
 "also": [],
 "id": "ec5600727715"
-},
-{
-"title": "Σκληρή επίθεση Θύρας 7 στον Ντόρσεϊ: «Γύρνα εκεί από όπου ήρθες, αχάριστε!»",
-"url": "https://www.metrosport.gr/skliri-epithesi-thyras-7-ston-ntorsei-gyrna-apo-ekei-opoy-irthes-achariste-1337561",
-"source": "metrosport",
-"source_name": "Metrosport",
-"official": false,
-"published": "2026-12-18T21:30+00:00",
-"sport": "general",
-"snippet": "Στα άκρα οδηγούνται οι σχέσεις του Τάιλερ Ντόρσεϊ με τον Ολυμπιακό μετά από όλα όσα διαδραματίστηκαν στο περιθώριο του αγώνα των «ερυθρόλευκων» με την...",
-"also": [],
-"id": "8908865bcf8c"
 }
 ]
 }
