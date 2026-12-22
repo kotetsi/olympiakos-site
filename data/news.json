@@ -1,7 +1,31 @@
 {
-"generated_at": "2026-12-22T12:02:29+00:00",
+"generated_at": "2026-12-22T12:17:41+00:00",
 "count": 400,
 "items": [
+{
+"title": "Ολυμπιακός: Με Μπέιλι η αποστολή ενόψει του ντέρμπι με την ΑΕΚ",
+"url": "https://www.gazzetta.gr/football/superleague/2597353/olympiakos-me-mpeili-i-apostoli-enopsei-toy-ntermpi-me-tin-aek",
+"source": "gazzetta",
+"source_name": "Gazzetta",
+"official": false,
+"published": "2026-12-22T12:11+00:00",
+"sport": "football",
+"snippet": "Ο Ιμανόλ Αλγκουαθίλ έκανε γνωστή την αποστολή για το ντέρμπι του Ολυμπιακού κόντρα στην ΑΕΚ.",
+"also": [],
+"id": "1a53896276aa"
+},
+{
+"title": "Ολυμπιακός: Πρώτη φορά με τέτοια χαφ!",
+"url": "https://www.gazzetta.gr/football/superleague/2597344/olympiakos-proti-fora-me-tetoia-haf",
+"source": "gazzetta",
+"source_name": "Gazzetta",
+"official": false,
+"published": "2026-12-22T12:07+00:00",
+"sport": "football",
+"snippet": "Ο Κ. Νικολακόπουλος σχολιάζει στο blog του στο gazzetta περί Ολυμπιακού με αφορμή το ντέρμπι με την ΑΕΚ.",
+"also": [],
+"id": "20fabe7921ad"
+},
 {
 "title": "Ολυμπιακός – ΑΕΚ: Το ντέρμπι τίτλου στο Πάμε Στοίχημα",
 "url": "https://sportime.gr/sportime-bet/to-ntermpi-olimpiakos-aek-me-enischimenes-apodosis-apo-to-pame-stichima-sta-katastimata-allwyn?utm_source=rss&utm_medium=feed&utm_campaign=feed_all",
@@ -4967,30 +4991,6 @@
 "snippet": "Όλα όσα έχουν γίνει με τον Τάιλερ Ντόρσεϊ και πως φτάσαμε στο σημείο να μείνει εκτός Ολυμπιακού επ' αόριστον.",
 "also": [],
 "id": "69384466fb9a"
-},
-{
-"title": "Ολυμπιακός – Ντόρσεϊ, Παπανικολάου και η ρήτρα εχεμύθειας της EuroLeague",
-"url": "https://sportime.gr/olympiakos-bc/olimpiakos-ntorsei-papanikolaou-ke-i-ritra-echemithias-tis-euroleague?utm_source=rss&utm_medium=feed&utm_campaign=feed_all",
-"source": "sportime",
-"source_name": "Sportime",
-"official": false,
-"published": "2026-12-19T08:59+00:00",
-"sport": "basket",
-"snippet": "Ο Παπανικολάου μίλησε με τον Τάιλερ Ντόρσεϊ. Τι προβλέπει το πρότυπο συμβόλαιο της EuroLeague για όσα λέγονται εμπιστευτικά στα αποδυτήρια του Ολυμπιακού.",
-"also": [],
-"id": "73179cc796b5"
-},
-{
-"title": "Ολυμπιακός: Προχωρούν οι επαφές στα μεταγραφικά",
-"url": "https://www.novasports.gr/sport/podosfairo/event/super-league-1/article/15297937/olympiakos-proxoroun-oi-epafes-sta-metagrafika/",
-"source": "novasports",
-"source_name": "Novasports",
-"official": false,
-"published": "2026-12-19T08:46+00:00",
-"sport": "football",
-"snippet": "Οι Πειραιώτες έχουν στρέψει την προσοχή του στην απόκτηση ενός παίκτη για τον άξονα της μεσαία γραμμής, καθώς εκεί θεωρεί πως χρειάζεται ενίσχυση η ομάδα του ο…",
-"also": [],
-"id": "1caf473f2d30"
 }
 ]
 }
