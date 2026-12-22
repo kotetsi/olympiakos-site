@@ -1,7 +1,19 @@
 {
-"generated_at": "2026-12-22T05:11:24+00:00",
+"generated_at": "2026-12-22T05:26:35+00:00",
 "count": 400,
 "items": [
+{
+"title": "Οι αθλητικές μεταδόσεις της ημέρας (22/12): Πού θα δούμε το Μπάγερν-Ολυμπιακός και το Άρης-Ροστόκ",
+"url": "https://www.sdna.gr/monimes-stiles/metadoseis-tv/1499203_oi-athlitikes-metadoseis-tis-imeras-22/12-poy-tha-doyme",
+"source": "sdna",
+"source_name": "SDNA",
+"official": false,
+"published": "2026-12-22T05:14+00:00",
+"sport": "general",
+"snippet": "Δείτε αναλυτικά το σημερινό πρόγραμμα των αθλητικών μεταδόσεων.",
+"also": [],
+"id": "59bb90cccd27"
+},
 {
 "title": "Αποχώρησε από τον Ολυμπιακό, υπέγραψε στην ΑΕΚ!",
 "url": "https://www.novasports.gr/sport/bolei/event/volleyleague/article/15303044/apoxorise-apo-ton-olympiako-ypegrapse-stin-aek/",
@@ -4995,18 +5007,6 @@
 "snippet": "Τα αποτελέσματα Η βαθμολογία",
 "also": [],
 "id": "c0d66c98ef20"
-},
-{
-"title": "Φουρνιέ: «Το πρόγραμμα είναι ίδιο για όλους, δεν αποτελεί δικαιολογία για κανέναν»",
-"url": "https://www.sdna.gr/mpasket/1498116_foyrnie-programma-einai-idio-gia-oloys-den-apotelei-dikaiologia-gia-kanenan",
-"source": "sdna",
-"source_name": "SDNA",
-"official": false,
-"published": "2026-12-18T20:50+00:00",
-"sport": "basket",
-"snippet": "Ο Εβάν Φουρνιέ στάθηκε στη σκληράδα της Παρτιζάν μετά τη νίκη του Ολυμπιακού με 80-71, ενώ αναφέρθηκε στο απαιτητικό πρόγραμμα των «ερυθρόλευκων» και...",
-"also": [],
-"id": "f6be4c3e8bcc"
 }
 ]
 }
