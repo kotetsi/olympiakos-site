@@ -1,7 +1,19 @@
 {
-"generated_at": "2026-12-23T09:35:15+00:00",
+"generated_at": "2026-12-23T09:50:24+00:00",
 "count": 400,
 "items": [
+{
+"title": "Ολυμπιακός blog: Πού να ‘ταν και πλήρης …",
+"url": "https://www.eurohoops.net/el/editors-blogs/2054238/olimpiakos-blog-pou-na-tan-ke-pliris/",
+"source": "eurohoops",
+"source_name": "Eurohoops",
+"official": false,
+"published": "2026-12-23T09:40+00:00",
+"sport": "basket",
+"snippet": "Ο Ολυμπιακός ολοκλήρωσε τον πρώτο γύρο της Ευρωλίγκας μόνος πρώτος στην κορυφή με ρεκόρ 15-4! The post Ολυμπιακός blog: Πού να ‘ταν και πλήρης … appeared first…",
+"also": [],
+"id": "c7aa9063513c"
+},
 {
 "title": "Μαρτίνεθ: «O Ολυμπιακός είναι μεγάλος σύλλογος, όπως η Ρεάλ Μαδρίτης στην Ισπανία»",
 "url": "https://www.gazzetta.gr/football/2597608/martineth-o-olympiakos-einai-megalos-syllogos-opos-einai-i-real-madritis-stin",
@@ -47,7 +59,15 @@
 "published": "2026-12-23T09:05+00:00",
 "sport": "football",
 "snippet": "Δύο ημέρες πριν από τα Χριστούγεννα, ο Ολυμπιακός και η ΑΕΚ έχουν τη δική τους λίστα επιθυμιών με ένα κοινό «δώρο»...",
-"also": [],
+"also": [
+{
+"source": "novasports",
+"source_name": "Novasports",
+"url": "https://www.novasports.gr/category/every-day-bet/article/15305796/xristougenniatiko-ntermpi-sto-karaiskaki-me-diplo-super-boost-sto-3-45-kai-3-70/",
+"title": "Χριστουγεννιάτικο ντέρμπι στο Καραϊσκάκη με διπλό SUPER BOOST στο 3.45 και 3.70*!",
+"published": "2026-12-23T09:38+00:00"
+}
+],
 "id": "5a5c5d8c8f44"
 },
 {
@@ -4971,18 +4991,6 @@
 "snippet": "Οι Πειραιώτες θα ξεκινήσουν το ματς με τον Ορτέγκα στην εστία και τους Ρέτσο και Πιρόλα στο κέντρο της άμυνας. Οι Σάλιακας και Τικνιζιάν θα είναι οι δυο…",
 "also": [],
 "id": "66d09e5147ab"
-},
-{
-"title": "Με Έσε η ενδεκάδα του Ολυμπιακού κόντρα στον Παναιτωλικό - Στον πάγκο οι Φρόιλερ και Ζότα!",
-"url": "http://www.sport-fm.gr/article/5168937",
-"source": "sport-fm",
-"source_name": "Sport FM",
-"official": false,
-"published": "2026-12-20T13:54+00:00",
-"sport": "football",
-"snippet": "Γνωστή έγινε η ενδεκάδα του Ολυμπιακού για το παιχνίδι με τον Παναιτωλικό (17:00) στο «Γ. Καραϊσκάκης».",
-"also": [],
-"id": "0e74b3c85170"
 }
 ]
 }
