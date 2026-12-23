@@ -1,7 +1,19 @@
 {
-"generated_at": "2026-12-23T22:16:24+00:00",
+"generated_at": "2026-12-23T22:31:38+00:00",
 "count": 400,
 "items": [
+{
+"title": "Ολυμπιακός: Μυϊκός ο τραυματισμός του Κώστα Φορτούνη",
+"url": "https://www.sdna.gr/podosfairo/1499801_olympiakos-myikos-o-traymatismos-toy-kosta-fortoyni",
+"source": "sdna",
+"source_name": "SDNA",
+"official": false,
+"published": "2026-12-23T22:30+00:00",
+"sport": "football",
+"snippet": "Ο Κώστας Φορτούνης αποχώρησε με πρόβλημα τραυματισμού από το ντέρμπι του Ολυμπιακού με την ΑΕΚ, αντιμετωπίζοντας μυϊκό τραυματισμό στον οπίσθιο...",
+"also": [],
+"id": "7e253cfead77"
+},
 {
 "title": "Ολυμπιακός: Έξαλλος ο Αμανατίδης με Μπρούνο και Ιμανόλ",
 "url": "https://sportime.gr/podosfairo/olimpiakos-exallos-o-amanatidis-me-brouno-ke-imanol?utm_source=rss&utm_medium=feed&utm_campaign=feed_all",
@@ -123,14 +135,14 @@
 "id": "d439741d877c"
 },
 {
-"title": "Οι ευχές Παναθηναϊκού και Ολυμπιακού στον Μπολμαρό μετά τον σοκαριστικό τραυματισμό",
+"title": "Οι ευχές Παναθηναϊκού και Ολυμπιακού στον Μπολμάρο μετά τον σοκαριστικό τραυματισμό",
 "url": "https://www.sdna.gr/mpasket/1499777_oi-eyhes-panathinaikoy-kai-olympiakoy-ston-mpolmaro-meta-ton-sokaristiko",
 "source": "sdna",
 "source_name": "SDNA",
 "official": false,
 "published": "2026-12-23T21:17+00:00",
 "sport": "basket",
-"snippet": "Παναθηναϊκός AKTOR και Ολυμπιακός ευχήθηκαν ταχεία ανάρρωση στον Λεάντρο Μπολμπαρό μετά τον σοκαριστικό τραυματισμό του.",
+"snippet": "Παναθηναϊκός AKTOR και Ολυμπιακός ευχήθηκαν ταχεία ανάρρωση στον Λεάντρο Μπολμάρο μετά τον σοκαριστικό τραυματισμό του.",
 "also": [
 {
 "source": "novasports",
@@ -5094,18 +5106,6 @@
 "snippet": "Ο Ολυμπιακός μετέτρεψε το παιχνίδι με τον Παναιτωλικό σε χριστουγεννιάτικο ιβέντ υπό την ηγεσία του good old Κώστα Φορτούνη.",
 "also": [],
 "id": "39a0f8fad170"
-},
-{
-"title": "Ολυμπιακός: Ιμανόλ και Φορτούνης οδηγούν την αντεπίθεση για τον τίτλο",
-"url": "https://www.sdna.gr/podosfairo/1499009_olympiakos-imanol-kai-fortoynis-odigoyn-tin-antepithesi-gia-ton-titlo",
-"source": "sdna",
-"source_name": "SDNA",
-"official": false,
-"published": "2026-12-21T14:13+00:00",
-"sport": "football",
-"snippet": "Με τη δουλειά του Ιμανόλ Αλγκουαθίλ να αποδίδει καρπούς και τον Κώστα Φορτούνη σε εξαιρετική κατάσταση, ο Ολυμπιακός υποδέχεται την ΑΕΚ με στόχο να...",
-"also": [],
-"id": "ce95342333e3"
 }
 ]
 }
