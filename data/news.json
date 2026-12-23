@@ -1,7 +1,19 @@
 {
-"generated_at": "2026-12-23T13:23:21+00:00",
+"generated_at": "2026-12-23T13:38:35+00:00",
 "count": 400,
 "items": [
+{
+"title": "Ολυμπιακός: Η σημασία του +5 από την ΑΕΚ",
+"url": "https://sportday.gr/podosfairo/369531_olympiakos-i-simasia-tou-5-apo-tin-aek.html",
+"source": "sportday",
+"source_name": "Sportday",
+"official": false,
+"published": "2026-12-23T13:38+00:00",
+"sport": "football",
+"snippet": "Ο Ολυμπιακός έχει την ευκαιρία του στο εξ αναβολής ντέρμπι με την ΑΕΚ να στείλει το πρώτο ηχηρό μήνυμα για την κούρσα του τίτλου",
+"also": [],
+"id": "a09eeb75abc9"
+},
 {
 "title": "Παναθηναϊκός: Στην κυκλοφορία τα εισιτήρια για το ντέρμπι με Ολυμπιακό στη Stoiximan GBL",
 "url": "https://www.eurohoops.net/el/heba-el/2054331/panathinaikos-stin-kikloforia-ta-isitiria-gia-to-ntermpi-me-olimpiako-sti-stoiximan-gbl/",
@@ -37,6 +49,18 @@
 "snippet": "Η ΑΕΚ θα δώσει απόψε (20:00) το κομβικό ντέρμπι με τον Ολυμπιακό και ο Μάρκο Νίκολιτς είναι απόλυτα έτοιμος για την ενδεκάδα",
 "also": [],
 "id": "770f700c4a3d"
+},
+{
+"title": "«Μαζί δημιουργούμε την καλύτερη ατμόσφαιρα στην Ευρώπη»: Κυκλοφόρησαν τα εισιτήρια του Παναθηναϊκός – Ολυμπιακός",
+"url": "http://www.sport-fm.gr/article/5169643",
+"source": "sport-fm",
+"source_name": "Sport FM",
+"official": false,
+"published": "2026-12-23T13:10+00:00",
+"sport": "general",
+"snippet": "Η ΚΑΕ Παναθηναϊκός ενημέρωσε τους οπαδούς της ομάδας για την έναρξη της προπώλησης των μεμονωμένων εισιτηρίων για το «αιώνιο» ντέρμπι της 3ης Ιανουαρίου.",
+"also": [],
+"id": "5abc2d59ad18"
 },
 {
 "title": "Παναθηναϊκός: Κυκλοφόρησαν και… εξαφανίζονται τα εισιτήρια με Ολυμπιακό!",
@@ -4997,30 +5021,6 @@
 "snippet": "Ο Ολυμπιακός νίκησε 4-0 τον Παναιτωλικό παίζοντας όμορφο ποδόσφαιρο, βρίσκοντας δύο γκολ από τον Γκονζάλες και άλλο ένα από τον σούπερ Φορτούνη!",
 "also": [],
 "id": "95db75ae34af"
-},
-{
-"title": "Ολυμπιακός - Παναιτωλικός 4-0: Με υπογραφή Γκονσάλες και Φορτούνη",
-"url": "https://sportime.gr/podosfairo/olimpiakos-panetolikos-4-0-me-ipografi-gkonsales-ke-fortouni?utm_source=rss&utm_medium=feed&utm_campaign=feed_all",
-"source": "sportime",
-"source_name": "Sportime",
-"official": false,
-"published": "2026-12-20T16:51+00:00",
-"sport": "football",
-"snippet": "Ο Ολυμπιακός με πρωταγωνιστές τους Αρμάντο Γκονσάλες και Κώστα Φορτούνη απέναντι στον Παναιτωλικό για τη 15η αγωνιστική της Super League.",
-"also": [],
-"id": "bd87cbf4216a"
-},
-{
-"title": "Ολυμπιακός – Παναιτωλικός 4-0: Τεσσάρα χωρίς να κοπιάσει...",
-"url": "https://www.gazzetta.gr/football/superleague/2596858/olympiakos-panaitolikos-4-0-tessara-horis-na-kopiasei",
-"source": "gazzetta",
-"source_name": "Gazzetta",
-"official": false,
-"published": "2026-12-20T16:50+00:00",
-"sport": "football",
-"snippet": "Εύκολο απόγευμα για τον Ολυμπιακό στο Φάληρο, καθώς επικράτησε με 4-0 του Παναιτωλικού, έχοντας ευκαιρίες και για μεγαλύτερο σκορ. Δύο γκολ ο Γκονζάλες, βρήκε…",
-"also": [],
-"id": "47e8f8a3ed57"
 }
 ]
 }
