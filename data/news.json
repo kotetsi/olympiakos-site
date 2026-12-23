@@ -1,7 +1,19 @@
 {
-"generated_at": "2026-12-23T10:36:00+00:00",
+"generated_at": "2026-12-23T10:51:14+00:00",
 "count": 400,
 "items": [
+{
+"title": "ELABET: Απίστευτη απόδοση στο Ολυμπιακός - ΑΕΚ!",
+"url": "https://www.sdna.gr/stoihima/1499565_elabet-apisteyti-apodosi-sto-olympiakos-aek",
+"source": "sdna",
+"source_name": "SDNA",
+"official": false,
+"published": "2026-12-23T10:37+00:00",
+"sport": "general",
+"snippet": "Αυτό το Welcome Boost από την...",
+"also": [],
+"id": "48e2aeb7254a"
+},
 {
 "title": "Ολυμπιακός: Την ΑΕΚ έτσι την κέρδισαν κι ο ΠΑΟ κι ο ΠΑΟΚ…",
 "url": "https://www.gazzetta.gr/football/superleague/2597616/olympiakos-tin-aek-etsi-tin-kerdisan-ki-o-pao-ki-o-paok",
@@ -4987,18 +4999,6 @@
 }
 ],
 "id": "0f454303424b"
-},
-{
-"title": "Η ενδεκάδα του Ολυμπιακού απέναντι στον Παναιτωλικό",
-"url": "https://www.ertsports.gr/super-league/i-endekada-tou-olympiakou-apenanti-ston-panaitoliko/",
-"source": "ertsports",
-"source_name": "ERT Sports",
-"official": false,
-"published": "2026-12-20T14:09+00:00",
-"sport": "football",
-"snippet": "Γνωστές έγιναν οι επιλογές του Ιμανόλ Αλγουαθίλ για την αρχική σύνθεση του Ολυμπιακού στην εντός έδρας αναμέτρηση με τον Παναιτωλικό (17:00, ΕΡΑ ΣΠΟΡ) για την…",
-"also": [],
-"id": "2e357f0a5d36"
 }
 ]
 }
