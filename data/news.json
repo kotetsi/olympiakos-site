@@ -1,5 +1,5 @@
 {
-"generated_at": "2026-12-23T13:38:35+00:00",
+"generated_at": "2026-12-23T13:53:45+00:00",
 "count": 400,
 "items": [
 {
@@ -15,18 +15,6 @@
 "id": "a09eeb75abc9"
 },
 {
-"title": "Παναθηναϊκός: Στην κυκλοφορία τα εισιτήρια για το ντέρμπι με Ολυμπιακό στη Stoiximan GBL",
-"url": "https://www.eurohoops.net/el/heba-el/2054331/panathinaikos-stin-kikloforia-ta-isitiria-gia-to-ntermpi-me-olimpiako-sti-stoiximan-gbl/",
-"source": "eurohoops",
-"source_name": "Eurohoops",
-"official": false,
-"published": "2026-12-23T13:17+00:00",
-"sport": "basket",
-"snippet": "Ο Παναθηναϊκός ανακοίνωσε ότι τέθηκαν στην κυκλοφορία τα εισιτήρια του μεγάλου ντέρμπι με τον Ολυμπιακό για τη Stoiximan GBL... The post Παναθηναϊκός: Στην…",
-"also": [],
-"id": "61faef88c2e8"
-},
-{
 "title": "Ολυμπιακός: Στο στόχαστρό του ο Λούκα Ρεγιάρδο",
 "url": "https://www.metrosport.gr/olympiakos-sto-stochastro-toy-o-loyka-regiardo-1338002",
 "source": "metrosport",
@@ -37,6 +25,26 @@
 "snippet": "Σύμφωνα με ρεπορτάζ από τη Λατινική Αμερική, ο Ολυμπιακός έχει ξεκινήσει συζητήσεις για την απόκτηση του Λούκα Ρεγιάρδο. Ο 20χρονος ...",
 "also": [],
 "id": "ecf149463f43"
+},
+{
+"title": "Παναθηναϊκός: Σε κυκλοφορία τα εισιτήρια για το ντέρμπι με τον Ολυμπιακό",
+"url": "https://www.ertsports.gr/mpasket/gbl/panathinaikos-se-kykloforia-ta-eisitiria-gia-to-ntermpi-me-ton-olympiako/",
+"source": "ertsports",
+"source_name": "ERT Sports",
+"official": false,
+"published": "2026-12-23T13:15+00:00",
+"sport": "basket",
+"snippet": "Στη διάθεση των φιλάθλων βρίσκονται τα εισιτήρια για το μεγάλο εντός έδρας ντέρμπι του Παναθηναϊκού με τον Ολυμπιακό, το οποίο θα διεξαχθεί την Κυριακή 3…",
+"also": [
+{
+"source": "eurohoops",
+"source_name": "Eurohoops",
+"url": "https://www.eurohoops.net/el/heba-el/2054331/panathinaikos-stin-kikloforia-ta-isitiria-gia-to-ntermpi-me-olimpiako-sti-stoiximan-gbl/",
+"title": "Παναθηναϊκός: Στην κυκλοφορία τα εισιτήρια για το ντέρμπι με Ολυμπιακό στη Stoiximan GBL",
+"published": "2026-12-23T13:17+00:00"
+}
+],
+"id": "c8e9bf97b0c4"
 },
 {
 "title": "ΑΕΚ: Το πλάνο ενδεκάδας του Νίκολιτς για Ολυμπιακό",
