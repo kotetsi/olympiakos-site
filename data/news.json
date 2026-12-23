@@ -1,7 +1,31 @@
 {
-"generated_at": "2026-12-23T12:07:14+00:00",
+"generated_at": "2026-12-23T12:22:31+00:00",
 "count": 400,
 "items": [
+{
+"title": "Τσακίρης: «Έντονο, αλλά σωστό το μήνυμα Νίκολιτς - Το πλάνο 11άδας της ΑΕΚ με Ολυμπιακό»",
+"url": "http://www.sport-fm.gr/article/5169629",
+"source": "sport-fm",
+"source_name": "Sport FM",
+"official": false,
+"published": "2026-12-23T12:10+00:00",
+"sport": "general",
+"snippet": "Για τις δηλώσεις του Μάρκο Νίκολιτς πριν το ντέρμπι με τον Ολυμπιακό και την τακτική προσέγγιση του Σέρβου τεχνικού μίλησε στον bwinΣΠΟΡ FM ο Γιώργος Τσακίρης.",
+"also": [],
+"id": "e1625aabbd8a"
+},
+{
+"title": "Ολυμπιακός – Ο τενίστας που ήθελε τον Ρετζιάρντο",
+"url": "https://sportime.gr/olimpiakos/olimpiakos-o-tenistas-pou-ithele-ton-retziarnto?utm_source=rss&utm_medium=feed&utm_campaign=feed_all",
+"source": "sportime",
+"source_name": "Sportime",
+"official": false,
+"published": "2026-12-23T12:05+00:00",
+"sport": "general",
+"snippet": "Ο Γκαστόν Γκαούδιο ήθελε τον Λούκα Ρετζιάρντο στην Ιντεπεντιέντε. Τι άλλαξε στην Αργεντινή πριν γίνουν γνωστές οι επαφές του Ολυμπιακού με τη Νιούελς.",
+"also": [],
+"id": "fd7d8930bfda"
+},
 {
 "title": "Το Matchday Programme του αγώνα Ολυμπιακός – ΑΕΚ",
 "url": "https://www.olympiacos.org/2026/12/23/to-matchday-programme-tou-agona-olympiakos-aek-3/",
@@ -4989,30 +5013,6 @@
 "snippet": "Ο Γκέρσον Γιαμπουσέλε έδωσε στη δημοσιότητα πλάνα από το νικηφόρο ντέρμπι του Παναθηναϊκού απέναντι στον Ολυμπιακό, έχοντας στο πλευρό του τον Ματίας...",
 "also": [],
 "id": "3aa24301cb28"
-},
-{
-"title": "Τζένα - Μπάγερν 65-97: Άνετη νίκη πριν τον Ολυμπιακό",
-"url": "https://www.gazzetta.gr/basketball/mpasket-germania/2596845/tzena-mpagern-65-97-aneti-niki-prin-ton-olympiako",
-"source": "gazzetta",
-"source_name": "Gazzetta",
-"official": false,
-"published": "2026-12-20T15:50+00:00",
-"sport": "basket",
-"snippet": "Η Μπάγερν είχε πολύ εύκολο απόγευμα κόντρα στην Τζένα και πήρε την εκτός έδρας νίκη με",
-"also": [],
-"id": "a7cdca56c8e9"
-},
-{
-"title": "Μπάγερν: Ξέσπασε με 30άρα και 16 τρίποντα πριν υποδεχθεί τον Ολυμπιακό",
-"url": "https://www.eurohoops.net/el/bbl-el/2052892/bagern-xespase-me-30ara-ke-16-triponta-prin-ipodechthi-ton-olimpiako/",
-"source": "eurohoops",
-"source_name": "Eurohoops",
-"official": false,
-"published": "2026-12-20T15:44+00:00",
-"sport": "basket",
-"snippet": "Η Μπάγερν Μονάχου είχε 16/28 τρίποντα και διέλυσε την Γιένα (65-97) για την Μπουντεσλίγκα, πριν φιλοξενήσει τον Ολυμπιακό (22/12, 21:00) για την Ευρωλίγκα. The…",
-"also": [],
-"id": "cb4dc5d5a221"
 }
 ]
 }
