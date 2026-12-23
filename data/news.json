@@ -1,7 +1,31 @@
 {
-"generated_at": "2026-12-23T06:02:13+00:00",
+"generated_at": "2026-12-23T06:17:24+00:00",
 "count": 400,
 "items": [
+{
+"title": "Ολυμπιακός - ΑΕΚ: Πού θα δείτε το παιχνίδι",
+"url": "https://www.gazzetta.gr/football/superleague/2597267/olympiakos-aek-poy-tha-deite-paihnidi",
+"source": "gazzetta",
+"source_name": "Gazzetta",
+"official": false,
+"published": "2026-12-23T06:08+00:00",
+"sport": "football",
+"snippet": "Η ώρα και το κανάλι μετάδοσης του εξ' αναβολής ντέρμπι του Ολυμπιακού με την ΑΕΚ για τη Superleague.",
+"also": [],
+"id": "96e45ed083b1"
+},
+{
+"title": "Ολυμπιακός-ΑΕΚ: Ντέρμπι… επιβίωσης για τον τίτλο",
+"url": "http://www.sport-fm.gr/article/5169452",
+"source": "sport-fm",
+"source_name": "Sport FM",
+"official": false,
+"published": "2026-12-23T06:06+00:00",
+"sport": "football",
+"snippet": "Ο Ολυμπιακός υποδέχεται την ΑΕΚ σε εξ αναβολής ντέρμπι για τη Stoiximan Super League.",
+"also": [],
+"id": "756fca2568fe"
+},
 {
 "title": "Αθλητικές μεταδόσεις: Που θα δείτε το Ολυμπιακός – ΑΕΚ, τα ματς του κυπέλλου Ελλάδος και το Ντουμπάι – Παναθηναϊκός ΑΚΤΟR",
 "url": "https://sportday.gr/epikairotita/369507_athlitikes-metadoseis-pou-tha-deite-to-olympiakos-aek-ta-mats-tou-kypellou-ellados-kai-to-ntoumpai-panathinaikos-aktor.html",
@@ -4967,30 +4991,6 @@
 "snippet": "Ο Παναθηναϊκός έχει τον παραγωγικότερο πάγκο της EuroLeague με 48,7 πόντους ανά αγώνα, ενώ ο Ολυμπιακός πραγματοποιεί τις λιγότερες αλλαγές.",
 "also": [],
 "id": "48c14b4ead56"
-},
-{
-"title": "Εδώ και τώρα εκλογές: Ο Ολυμπιακός εκτέλεσε μια βολή στο πρώτο ημίχρονο με την ΑΕΚ!",
-"url": "https://www.sdna.gr/mpasket/1498611_edo-kai-tora-ekloges-o-olympiakos-ektelese-mia-boli-sto-proto-imihrono-me-tin-aek",
-"source": "sdna",
-"source_name": "SDNA",
-"official": false,
-"published": "2026-12-20T11:48+00:00",
-"sport": "basket",
-"snippet": "Ένα γεγονός από αυτά που δεν συμβαίνουν συχνά την τελευταία πενταετία καταγράφηκε στο ΑΕΚ-Ολυμπιακός, με τους ερυθρόλευκους να έχουν πάει μια φορά...",
-"also": [],
-"id": "e6ea6a6f432f"
-},
-{
-"title": "ΑΕΚ – Ολυμπιακός: Η πιο όμορφη φάση του πρώτου ημιχρόνου (vid)",
-"url": "https://www.novasports.gr/sport/mpasket/event/basket-league/article/15300321/aek-olympiakos-i-pio-omorfi-fasi-tou-protou-imixronou-vid/",
-"source": "novasports",
-"source_name": "Novasports",
-"official": false,
-"published": "2026-12-20T11:43+00:00",
-"sport": "basket",
-"snippet": "",
-"also": [],
-"id": "514aa41dcb9c"
 }
 ]
 }
