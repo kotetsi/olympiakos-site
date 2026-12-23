@@ -1,7 +1,19 @@
 {
-"generated_at": "2026-12-23T11:52:03+00:00",
+"generated_at": "2026-12-23T12:07:14+00:00",
 "count": 400,
 "items": [
+{
+"title": "Το Matchday Programme του αγώνα Ολυμπιακός – ΑΕΚ",
+"url": "https://www.olympiacos.org/2026/12/23/to-matchday-programme-tou-agona-olympiakos-aek-3/",
+"source": "olympiacos-org",
+"source_name": "Olympiacos.org",
+"official": true,
+"published": "2026-12-23T11:57+00:00",
+"sport": "football",
+"snippet": "Διαβάστε το Matchday Programme της αναμέτρησης Ολυμπιακός – ΑΕΚ, της εξ αναβολής 13ης αγωνιστικής του πρωταθλήματος της Stoiximan Super League.",
+"also": [],
+"id": "74f8668066cd"
+},
 {
 "title": "Ολυμπιακός - ΑΕΚ: Γιατί το σημερινό ντέρμπι είναι οιωνός... τίτλου, 64 χρόνια αργότερα",
 "url": "https://www.sdna.gr/monimes-stiles/paraskinia/1499584_olympiakos-aek-giati-simerino-ntermpi-einai-oionos-titloy-64",
@@ -44,11 +56,25 @@
 "published": "2026-12-23T11:43+00:00"
 },
 {
+"source": "sport-fm",
+"source_name": "Sport FM",
+"url": "http://www.sport-fm.gr/article/5169626",
+"title": "Ολυμπιακός: Ανακοίνωσε sold out με ΑΕΚ",
+"published": "2026-12-23T11:45+00:00"
+},
+{
 "source": "novasports",
 "source_name": "Novasports",
 "url": "https://www.novasports.gr/sport/podosfairo/event/super-league-1/article/15305898/sold-out-to-olympiakos-aek/",
 "title": "Sold out το Ολυμπιακός – ΑΕΚ",
 "published": "2026-12-23T11:49+00:00"
+},
+{
+"source": "ertsports",
+"source_name": "ERT Sports",
+"url": "https://www.ertsports.gr/super-league/sold-out-to-olympiakos-aek-2/",
+"title": "Sold Out το Ολυμπιακός – ΑΕΚ",
+"published": "2026-12-23T11:55+00:00"
 }
 ],
 "id": "c39a37e690c0"
@@ -4987,18 +5013,6 @@
 "snippet": "Η Μπάγερν Μονάχου είχε 16/28 τρίποντα και διέλυσε την Γιένα (65-97) για την Μπουντεσλίγκα, πριν φιλοξενήσει τον Ολυμπιακό (22/12, 21:00) για την Ευρωλίγκα. The…",
 "also": [],
 "id": "cb4dc5d5a221"
-},
-{
-"title": "Ο Γκονζάλες πήρε το αίμα του πίσω και έβαλε μπροστά τον Ολυμπιακό!",
-"url": "http://www.sport-fm.gr/article/5168953",
-"source": "sport-fm",
-"source_name": "Sport FM",
-"official": false,
-"published": "2026-12-20T15:42+00:00",
-"sport": "football",
-"snippet": "Λίγη ώρα μετά το δικό του ακυρωθέν γκολ για οφσάιντ, ο Αρμάντο Γκονζάλες σκόραρε ξανά και έγραψε το 1-0 του Ολυμπιακού κόντρα στον Παναιτωλικό.",
-"also": [],
-"id": "f952354f180e"
 }
 ]
 }
