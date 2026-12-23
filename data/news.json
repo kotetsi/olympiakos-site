@@ -1,7 +1,31 @@
 {
-"generated_at": "2026-12-23T09:19:50+00:00",
+"generated_at": "2026-12-23T09:35:15+00:00",
 "count": 400,
 "items": [
+{
+"title": "Μαρτίνεθ: «O Ολυμπιακός είναι μεγάλος σύλλογος, όπως η Ρεάλ Μαδρίτης στην Ισπανία»",
+"url": "https://www.gazzetta.gr/football/2597608/martineth-o-olympiakos-einai-megalos-syllogos-opos-einai-i-real-madritis-stin",
+"source": "gazzetta",
+"source_name": "Gazzetta",
+"official": false,
+"published": "2026-12-23T09:24+00:00",
+"sport": "football",
+"snippet": "Ο πρώην προπονητής του Ολυμπιακού σε συνέντευξη που έδωσε μίλησε για το πως είναι να προπονείς έναν μεγάλο συλλόγο όπως είναι οι ερυθρόλευκοι.",
+"also": [],
+"id": "1c2d2ab2f47e"
+},
+{
+"title": "Ζέρβας: «Ο Ολυμπιακός θα το παλέψει μέχρι τέλους για παίκτη από τη Euroleague»",
+"url": "http://www.sport-fm.gr/article/5169602",
+"source": "sport-fm",
+"source_name": "Sport FM",
+"official": false,
+"published": "2026-12-23T09:17+00:00",
+"sport": "basket",
+"snippet": "Ο Νίκος Ζέρβας σχολίασε την εμφατική νίκη του Ολυμπιακού επί της Μπάγερν και ανέλυσε τα δεδομένα για τη μεταγραφική ενίσχυση, την περίπτωση Τζόουνς και την…",
+"also": [],
+"id": "0de4832c3fa1"
+},
 {
 "title": "Ολυμπιακός: Πρωταθλητής… χειμώνα στην Ευρωλίγκα με μοναδικές επιδόσεις!",
 "url": "https://www.eurohoops.net/el/euroleague-el-2/2054170/olimpiakos-protathlitis-chimona-stin-evroligka-me-monadikes-epidosis/",
@@ -4959,38 +4983,6 @@
 "snippet": "Γνωστή έγινε η ενδεκάδα του Ολυμπιακού για το παιχνίδι με τον Παναιτωλικό (17:00) στο «Γ. Καραϊσκάκης».",
 "also": [],
 "id": "0e74b3c85170"
-},
-{
-"title": "Φουρνιέ: “Θα αποσυρθώ στον Ολυμπιακό το 2028 ή το 2029”",
-"url": "https://www.eurohoops.net/el/euroleague-el-2/2052830/fournie-tha-aposirtho-ston-olimpiako-to-2028-i-to-2029-tha-doume-pote/",
-"source": "eurohoops",
-"source_name": "Eurohoops",
-"official": false,
-"published": "2026-12-20T13:44+00:00",
-"sport": "basket",
-"snippet": "Ο Εβάν Φουρνιέ επανέλαβε πως οι τίτλοι τέλους στην καριέρα του θα πέσουν ως παίκτης του Ολυμπιακού. The post Φουρνιέ: “Θα αποσυρθώ στον Ολυμπιακό το 2028 ή το…",
-"also": [
-{
-"source": "gazzetta",
-"source_name": "Gazzetta",
-"url": "https://www.gazzetta.gr/basketball/euroleague/2596805/foyrnie-tha-aposyrtho-ston-olympiako-eite-2028-eite-2029",
-"title": "Φουρνιέ: «Θα αποσυρθώ στον Ολυμπιακό είτε το 2028 είτε το 2029»",
-"published": "2026-12-20T13:48+00:00"
-}
-],
-"id": "05df82bce82c"
-},
-{
-"title": "Ολυμπιακός: Τελικά είναι «παγίδα» ή όχι το ματς με Παναιτωλικό;",
-"url": "https://www.gazzetta.gr/football/superleague/2596777/olympiakos-telika-einai-pagida-i-ohi-mats-me-panaitoliko",
-"source": "gazzetta",
-"source_name": "Gazzetta",
-"official": false,
-"published": "2026-12-20T13:38+00:00",
-"sport": "football",
-"snippet": "Ο Αλέξης Βιρβίλης εξηγεί στο blog του στο gazzetta.gr για ποιο λόγο ο Ολυμπιακός δεν θα πρέπει να εφησυχάσει λεπτό απέναντι στον Παναιτωλικό.",
-"also": [],
-"id": "e5330e58f174"
 }
 ]
 }
