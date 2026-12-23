@@ -1,7 +1,19 @@
 {
-"generated_at": "2026-12-23T05:01:21+00:00",
+"generated_at": "2026-12-23T05:16:34+00:00",
 "count": 400,
 "items": [
+{
+"title": "Οι αθλητικές μεταδόσεις της ημέρας (23/12): Πού θα δούμε το Ολυμπιακός-ΑΕΚ και το Ντουμπάι-Παναθηναϊκός",
+"url": "https://www.sdna.gr/monimes-stiles/metadoseis-tv/1499500_oi-athlitikes-metadoseis-tis-imeras-23/12-poy-tha-doyme",
+"source": "sdna",
+"source_name": "SDNA",
+"official": false,
+"published": "2026-12-23T05:14+00:00",
+"sport": "general",
+"snippet": "Δείτε αναλυτικά το σημερινό πρόγραμμα των αθλητικών μεταδόσεων.",
+"also": [],
+"id": "dfb2ad8b0bb2"
+},
 {
 "title": "Ολυμπιακός: Ο Σακ, ο σάκος του Αϊ Βασίλη και αυτός του μποξ",
 "url": "https://sportday.gr/blogs/depollas/369504_olympiakos-o-sak-o-sakos-tou-ai-vasili-kai-aftos-tou-mpoks.html",
@@ -4979,18 +4991,6 @@
 "snippet": "Μικρή ένταση σημειώθηκε στη SUNEL Arena πίσω από τον πάγκο του Ολυμπιακού κοντά στο τέλος της πρώτης περιόδου.",
 "also": [],
 "id": "cfbabf345403"
-},
-{
-"title": "ΑΕΚ – Ολυμπιακός: Ο Τσέιβις μπήκε πολύ ζεστός στο ματς (vid)",
-"url": "https://www.novasports.gr/sport/mpasket/event/basket-league/article/15300299/aek-olympiakos-o-tseivis-mpike-poly-zestos-sto-mats-vid/",
-"source": "novasports",
-"source_name": "Novasports",
-"official": false,
-"published": "2026-12-20T11:33+00:00",
-"sport": "basket",
-"snippet": "",
-"also": [],
-"id": "4989857087b2"
 }
 ]
 }
