@@ -569,5 +569,20 @@
   "b_team": false,
   "comp": "EuroLeague 2026/27",
   "round": ""
+ },
+ "2026-12-30-vilermpan-olympiakos": {
+  "title": "Βιλερμπάν - Ολυμπιακός",
+  "home": "Βιλερμπάν",
+  "away": "Ολυμπιακός",
+  "opp": "Βιλερμπάν",
+  "oly_home": false,
+  "start": "2026-12-30T19:00+00:00",
+  "channels": [
+   "Novasports Prime"
+  ],
+  "sport": "basket",
+  "b_team": false,
+  "comp": "EuroLeague 2026/27",
+  "round": ""
  }
 }
