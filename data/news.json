@@ -1,7 +1,43 @@
 {
-"generated_at": "2026-12-23T08:18:57+00:00",
+"generated_at": "2026-12-23T08:34:09+00:00",
 "count": 400,
 "items": [
+{
+"title": "Πρωινός Τύπος (23/12): «Θα κερδίσει όποιος βάλει δύο γκολ και πάνω - Αφεντικό από νωρίς ο Ολυμπιακός»",
+"url": "https://www.sdna.gr/podosfairo/1499527_proinos-typos-23/12-tha-kerdisei-opoios-balei-dyo-gkol-kai-pano-afentiko-apo",
+"source": "sdna",
+"source_name": "SDNA",
+"official": false,
+"published": "2026-12-23T08:30+00:00",
+"sport": "football",
+"snippet": "Το αποψινό ντέρμπι ανάμεσα σε Ολυμπιακό και ΑΕΚ απασχολεί τον Τύπο, ενώ δεν λείπουν οι αναφορές στη νίκη των Πειραιωτών στο Μόναχο και την κατάκτηση...",
+"also": [],
+"id": "f469a53ed394"
+},
+{
+"title": "Μαρτίνεθ: «Ο Ολυμπιακός είναι για την Ελλάδα ό,τι η Ρεάλ Μαδρίτης για την Ισπανία» (vid)",
+"url": "https://www.sdna.gr/podosfairo/1499531_martineth-o-olympiakos-einai-gia-tin-ellada-oti-i-real-madritis-gia-tin-ispania",
+"source": "sdna",
+"source_name": "SDNA",
+"official": false,
+"published": "2026-12-23T08:30+00:00",
+"sport": "football",
+"snippet": "Στη θητεία του στον πάγκο του Ολυμπιακού αναφέρθηκε ο Ντιέγκο Μαρτίνεθ, αποκαλύπτοντας το παρασκήνιο της αποχώρησής του από τους Πειραιώτες και...",
+"also": [],
+"id": "b6fe5ac7a5b7"
+},
+{
+"title": "Οι αριθμοί του Ολυμπιακός – ΑΕΚ",
+"url": "https://www.novasports.gr/sport/podosfairo/event/super-league-1/article/15305704/oi-arithmoi-tou-olympiakos-aek-2/",
+"source": "novasports",
+"source_name": "Novasports",
+"official": false,
+"published": "2026-12-23T08:20+00:00",
+"sport": "football",
+"snippet": "Αναλυτικά: Αήττητη στα τρία τελευταία της παιχνίδια με τον Ολυμπιακό είναι η ΑΕΚ σε όλες τις διοργανώσεις. Το 1-1 της 1ης Φεβρουαρίου 2026 στη Νέα Φιλαδέλφεια…",
+"also": [],
+"id": "58e649418a23"
+},
 {
 "title": "Ολυμπιακός-ΑΕΚ: ΌΛΑ όσα γίνουν στο Φάληρο & τα πάντα από το Κύπελλο! | Gazzetta Magazino by Elabet",
 "url": "https://www.gazzetta.gr/football/superleague/2597600/olympiakos-aek-ola-osa-ginoyn-sto-faliro-ta-panta-apo-kypello-gazzetta",
@@ -4947,42 +4983,6 @@
 "snippet": "Δείτε τις καλύτερες στιγμές από τη νίκη του Ολυμπιακού απέναντι στην ΑΕΚ στην «SUNEL Arena».",
 "also": [],
 "id": "19b7a7d5bb83"
-},
-{
-"title": "ΑΕΚ - Ολυμπιακός 67-75: Τα highlights του αγώνα",
-"url": "https://www.gazzetta.gr/basketball/basket-league/2596800/aek-olympiakos-67-75-ta-highlights-toy-agona",
-"source": "gazzetta",
-"source_name": "Gazzetta",
-"official": false,
-"published": "2026-12-20T13:14+00:00",
-"sport": "basket",
-"snippet": "Δείτε τις καλύτερες φάσεις από την αναμέτρηση ΑΕΚ - Ολυμπιακός για την 11η αγωνιστική της GBL.",
-"also": [],
-"id": "230f4636caca"
-},
-{
-"title": "Βεζένκοφ: «Στα τελευταία τρία παιχνίδια δεν παίζουμε καλά στην επίθεση»",
-"url": "https://www.sdna.gr/mpasket/1498630_bezenkof-sta-teleytaia-tria-paihnidia-den-paizoyme-kala-stin-epithesi",
-"source": "sdna",
-"source_name": "SDNA",
-"official": false,
-"published": "2026-12-20T13:01+00:00",
-"sport": "basket",
-"snippet": "Μετά τη νίκη του Ολυμπιακού απέναντι στην ΑΕΚ, ο Σάσα Βεζένκοφ τόνισε ότι οι «ερυθρόλευκοι» πρέπει να βελτιωθούν επιθετικά.",
-"also": [],
-"id": "e594505548e3"
-},
-{
-"title": "ΑΕΚ-Ολυμπιακός 67-75: Τα highlights της νίκης των «ερυθρολεύκων»",
-"url": "https://sportday.gr/video/369183_aek-olympiakos-67-75-ta-highlights-tis-nikis-ton-erythrolefkon.html",
-"source": "sportday",
-"source_name": "Sportday",
-"official": false,
-"published": "2026-12-20T13:01+00:00",
-"sport": "basket",
-"snippet": "",
-"also": [],
-"id": "1420963f52ba"
 }
 ]
 }
