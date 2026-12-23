@@ -1,7 +1,19 @@
 {
-"generated_at": "2026-12-23T17:42:37+00:00",
+"generated_at": "2026-12-23T17:57:48+00:00",
 "count": 400,
 "items": [
+{
+"title": "Ολυμπιακός: Στο Καραϊσκάκη ο Γιουσούφ Γιαζίτζι",
+"url": "https://www.gazzetta.gr/football/superleague/2597774/olympiakos-aek-sto-karaiskaki-o-gioysoyf-giazitzi",
+"source": "gazzetta",
+"source_name": "Gazzetta",
+"official": false,
+"published": "2026-12-23T17:48+00:00",
+"sport": "football",
+"snippet": "Ο Γιουσούφ Γιαζίτζι βρέθηκε στο φαληρικό γήπεδο για να παρακολουθήσει το ντέρμπι ανάμεσα στον Ολυμπιακό και την ΑΕΚ.",
+"also": [],
+"id": "2dc43fd10c36"
+},
 {
 "title": "Χριστοφιλέας: «Οι πιθανότητες μας με τον Ολυμπιακό είναι πολύ μικρές αλλά υπάρχουν...»",
 "url": "https://www.sdna.gr/podosfairo/1499693_hristofileas-oi-pithanotites-mas-me-ton-olympiako-einai-poly-mikres-alla",
@@ -23,7 +35,15 @@
 "published": "2026-12-23T17:30+00:00",
 "sport": "football",
 "snippet": "Παρακολουθήστε ζωντανά στο SDNA την εξέλιξη του εξ αναβολής ντέρμπι ανάμεσα στον Ολυμπιακό και την ΑΕΚ στο Καραϊσκάκη.",
-"also": [],
+"also": [
+{
+"source": "ertsports",
+"source_name": "ERT Sports",
+"url": "https://www.ertsports.gr/super-league/live-olympiakos-aek-0-0-audio/",
+"title": "Live: Ολυμπιακός – ΑΕΚ 0-0 (audio)",
+"published": "2026-12-23T17:45+00:00"
+}
+],
 "id": "20a7cf3588f0"
 },
 {
@@ -5017,18 +5037,6 @@
 "snippet": "Ο Ιμανόλ Αλγουαθίλ έχει στα πλάνα του τους Μπρούνο, Φρόιλερ, Έσε και Ζότα Σίλβα για το ντέρμπι του Ολυμπιακού με την ΑΕΚ στο Φάληρο.",
 "also": [],
 "id": "2c0e632823e3"
-},
-{
-"title": "Βαθμολογία GBL: Πώς διαμορφώνεται μετά τις νίκες Ολυμπιακού και Παναθηναϊκού",
-"url": "https://www.gazzetta.gr/basketball/basket-league/2596794/bathmologia-gbl-pos-diamorfonetai-meta-ti-niki-toy-olympiakoy-epi",
-"source": "gazzetta",
-"source_name": "Gazzetta",
-"official": false,
-"published": "2026-12-20T19:47+00:00",
-"sport": "basket",
-"snippet": "Δείτε πως έχει διαμορφωθεί η βαθμολογία της GBL μετά τη νίκη του Ολυμπιακού επί της ΑΕΚ και του Παναθηναϊκού επί της Δόξας Λευκάδας Elabet.",
-"also": [],
-"id": "9a5591d9ab2e"
 }
 ]
 }
