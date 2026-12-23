@@ -1,5 +1,5 @@
 {
- "checked_at": "2026-12-23T02:14:08+00:00",
+ "checked_at": "2026-12-23T02:29:18+00:00",
  "sources": {
   "olympiacos-org": {
    "name": "Olympiacos.org",
@@ -21,13 +21,13 @@
    "feeds": [
     "https://www.sdna.gr/latest.xml"
    ],
-   "items": 1,
+   "items": 0,
    "errors": [],
    "diag": [
     {
      "feed": "https://www.sdna.gr/latest.xml",
      "raw": 20,
-     "newest": "2026-12-23T02:04"
+     "newest": "2026-12-23T02:24"
     }
    ]
   },
@@ -171,7 +171,7 @@
     {
      "feed": "https://www.eurohoops.net/el/feed/",
      "raw": 20,
-     "newest": "2026-12-22T22:43"
+     "newest": "2026-12-22T23:02"
     }
    ]
   }
