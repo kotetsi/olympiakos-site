@@ -1,7 +1,43 @@
 {
-"generated_at": "2026-12-23T07:48:32+00:00",
+"generated_at": "2026-12-23T08:03:46+00:00",
 "count": 400,
 "items": [
+{
+"title": "Με Ντουμπάι BC – Παναθηναϊκός, Ολυμπιακός – ΑΕΚ, Ουλμ – ΠΑΟΚ και Κύπελλο Ελλάδας οι μεταδόσεις της ημέρας",
+"url": "https://www.novasports.gr/category/epikairotita/article/15305041/me-ntoumpai-bc-panathinaikos-olympiakos-aek-oulm-paok-kai-kypello-elladas-oi-metadoseis-tis-imeras/",
+"source": "novasports",
+"source_name": "Novasports",
+"official": false,
+"published": "2026-12-23T08:00+00:00",
+"sport": "general",
+"snippet": "Αναλυτικά: Οι αθλητικές μεταδόσεις",
+"also": [],
+"id": "54a424b4a1bf"
+},
+{
+"title": "Στο σημερινό Center Fox, ΟΣΦΠ vs AEK, πρασινίζει ο Ρώσος, περίπατος για τον Θρύλο στο Μόναχο, μάχη στο Ντουμπάι για ΠΑΟ",
+"url": "https://www.sdna.gr/genikes-eidiseis/1499523_sto-simerino-center-fox-osfp-vs-aek-prasinizei-o-rosos-peripatos-gia-ton",
+"source": "sdna",
+"source_name": "SDNA",
+"official": false,
+"published": "2026-12-23T07:55+00:00",
+"sport": "general",
+"snippet": "Στη σημερινή εκπομπή με τον Βασίλη Βέργη και τον Γιάννη Σερέτη θα αναλυθεί το αποψινό ντέρμπι στο Φάληρο ανάμεσα σε Ολυμπιακό και ΑΕΚ, η περίπτωση...",
+"also": [],
+"id": "4d206ecabd2b"
+},
+{
+"title": "Ολυμπιακός Μεταγραφές: Στο στόχαστρο ο Λούκα Ρετζιάρντο",
+"url": "https://sportday.gr/podosfairo/369514_olympiakos-metagrafes-sto-stochastro-o-louka-retziarnto.html",
+"source": "sportday",
+"source_name": "Sportday",
+"official": false,
+"published": "2026-12-23T07:50+00:00",
+"sport": "football",
+"snippet": "Ο Ολυμπιακός φέρεται να έχει στοχεύσει στην Αργεντινή και στον μέσο της Νιούελς, Λούκα Ρετζιάρντο",
+"also": [],
+"id": "7b7018d3977d"
+},
 {
 "title": "Ολυμπιακός - ΑΕΚ: Το φαβορί του ντέρμπι από το Football Meets Data",
 "url": "https://www.gazzetta.gr/football/superleague/2597360/olympiakos-aek-fabori-toy-ntermpi-apo-football-meets-data",
@@ -4955,42 +4991,6 @@
 }
 ],
 "id": "8466e295d359"
-},
-{
-"title": "ΑΕΚ – Ολυμπιακός 67-75: Το καθάρισε ο Σάσα",
-"url": "https://www.novasports.gr/sport/mpasket/event/basket-league/article/15300384/aek-olympiakos-67-75-to-katharise-o-sasa/",
-"source": "novasports",
-"source_name": "Novasports",
-"official": false,
-"published": "2026-12-20T12:49+00:00",
-"sport": "basket",
-"snippet": "Ο Ολυμπιακός πέρασε νικηφόρα από την έδρα της ΑΕΚ, επικρατώντας με 75-67, στο πλαίσιο της 11ης αγωνιστικής του ελληνικού πρωταθλήματος. Η ομάδα του Γιώργου…",
-"also": [],
-"id": "7902b26dd9ca"
-},
-{
-"title": "ΑΕΚ – Ολυμπιακός 67-75: Το καθάρισε ο Σάσα (HL)",
-"url": "https://www.novasports.gr/sport/mpasket/event/basket-league/article/15300384/aek-olympiakos-67-75-to-katharise-o-sasa-hl/",
-"source": "novasports",
-"source_name": "Novasports",
-"official": false,
-"published": "2026-12-20T12:49+00:00",
-"sport": "basket",
-"snippet": "Ο Ολυμπιακός πέρασε νικηφόρα από την έδρα της ΑΕΚ, επικρατώντας με 75-67, στο πλαίσιο της 11ης αγωνιστικής του ελληνικού πρωταθλήματος. Η ομάδα του Γιώργου…",
-"also": [],
-"id": "84635bd58d18"
-},
-{
-"title": "Ολυμπιακός: Πρόβλημα στη μέση ο Γουόρντ",
-"url": "https://sportday.gr/basket/369180_olympiakos-provlima-sti-mesi-o-gouornt.html",
-"source": "sportday",
-"source_name": "Sportday",
-"official": false,
-"published": "2026-12-20T12:48+00:00",
-"sport": "basket",
-"snippet": "Ο Τάισον Γουόρντ αποχώρησε λίγο πριν από το τέλος του τρίτου δεκαλέπτου του αγώνα με την ΑΕΚ",
-"also": [],
-"id": "668cc2f98fcc"
 }
 ]
 }
