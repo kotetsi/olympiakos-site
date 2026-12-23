@@ -1,7 +1,31 @@
 {
-"generated_at": "2026-12-23T17:27:08+00:00",
+"generated_at": "2026-12-23T17:42:37+00:00",
 "count": 400,
 "items": [
+{
+"title": "Χριστοφιλέας: «Οι πιθανότητες μας με τον Ολυμπιακό είναι πολύ μικρές αλλά υπάρχουν...»",
+"url": "https://www.sdna.gr/podosfairo/1499693_hristofileas-oi-pithanotites-mas-me-ton-olympiako-einai-poly-mikres-alla",
+"source": "sdna",
+"source_name": "SDNA",
+"official": false,
+"published": "2026-12-23T17:39+00:00",
+"sport": "football",
+"snippet": "Ο τεχνικός της Καλαμάτας έκανε δηλώσεις κρατώντας μια φανέλα του Γάλλου άσου των Μεσσήνιων Άλεξ Γκεσάν.",
+"also": [],
+"id": "1706cfb3b0aa"
+},
+{
+"title": "Live: Ολυμπιακός - ΑΕΚ",
+"url": "https://www.sdna.gr/podosfairo/1497784_live-olympiakos-aek",
+"source": "sdna",
+"source_name": "SDNA",
+"official": false,
+"published": "2026-12-23T17:30+00:00",
+"sport": "football",
+"snippet": "Παρακολουθήστε ζωντανά στο SDNA την εξέλιξη του εξ αναβολής ντέρμπι ανάμεσα στον Ολυμπιακό και την ΑΕΚ στο Καραϊσκάκη.",
+"also": [],
+"id": "20a7cf3588f0"
+},
 {
 "title": "Εύκολα τον Αμύντα ο Ολυμπιακός, σφράγισε την παρουσία του στο Final-4 του Κυπέλλου",
 "url": "https://www.sdna.gr/mpasket/1499685_eykola-ton-amynta-o-olympiakos-sfragise-tin-paroysia-toy-sto-final-4-toy-kypelloy",
@@ -25,6 +49,26 @@
 "snippet": "Η Καλαμάτα επικράτησε με 1-0 της Κηφισιάς στη Λεωφόρο με πέναλτι στην τελευταία φάση και θα αντιμετωπίσει τον Ολυμπιακό στο Κύπελλο Ελλάδας.",
 "also": [],
 "id": "c16ed5d5fdd8"
+},
+{
+"title": "Συμπλήρωσε το καρέ του Final 4 Κυπέλλου Γυναικών ο Ολυμπιακός",
+"url": "http://www.sport-fm.gr/article/5169694",
+"source": "sport-fm",
+"source_name": "Sport FM",
+"official": false,
+"published": "2026-12-23T17:13+00:00",
+"sport": "basket",
+"snippet": "Μετά τον Παναθηναϊκό, τον Αθηναϊκό και τον Πρωτέα Βούλας, ο Ολυμπιακός έγινε η τέταρτη ομάδα του Final 4 του Κυπέλλου μπάσκετ Γυναικών.",
+"also": [
+{
+"source": "ertsports",
+"source_name": "ERT Sports",
+"url": "https://www.ertsports.gr/mpasket/o-olympiakos-symplirose-tin-tetrada-sto-final-4-tou-kypellou-gynaikon/",
+"title": "Ο Ολυμπιακός συμπλήρωσε την τετράδα στο Final 4 του Κυπέλλου Γυναικών",
+"published": "2026-12-23T17:28+00:00"
+}
+],
+"id": "a473cd0e8a12"
 },
 {
 "title": "ΑΕΚ: Γιατί ο Μάνταλος έμεινε εκτός αποστολής στο ντέρμπι με τον Ολυμπιακό",
@@ -4985,42 +5029,6 @@
 "snippet": "Δείτε πως έχει διαμορφωθεί η βαθμολογία της GBL μετά τη νίκη του Ολυμπιακού επί της ΑΕΚ και του Παναθηναϊκού επί της Δόξας Λευκάδας Elabet.",
 "also": [],
 "id": "9a5591d9ab2e"
-},
-{
-"title": "Τσακίρης: «Μεγάλη στραβή για την ΑΕΚ, έγινε… τελικός πρωταθλήματος το ντέρμπι με τον Ολυμπιακό»!",
-"url": "http://www.sport-fm.gr/article/5169019",
-"source": "sport-fm",
-"source_name": "Sport FM",
-"official": false,
-"published": "2026-12-20T19:35+00:00",
-"sport": "general",
-"snippet": "Το σχόλιο του Γιώργου Τσακίρη στον bwinΣΠΟΡ FM 94,6 για το 0-0 της ΑΕΚ με τον Άρη στο «Κλ. Βικελίδης».",
-"also": [],
-"id": "55a02ba95143"
-},
-{
-"title": "Ολυμπιακός: Ο «Φόρτου» πήρε για τα καλά μπροστά και «παρασύρει» μαζί του όλη την ομάδα",
-"url": "https://www.gazzetta.gr/football/superleague/2596881/olympiakos-o-fortoy-pire-gia-ta-kala-mprosta-kai-parasyrei-mazi-toy",
-"source": "gazzetta",
-"source_name": "Gazzetta",
-"official": false,
-"published": "2026-12-20T19:34+00:00",
-"sport": "football",
-"snippet": "Ο Δημήτρης Τομαράς γράφει στο blog του στο Gazzetta για έναν φανταστικό Ολυμπιακό που έχει έναν συγκεκριμένο κινητήριο μοχλό στο τελευταίο διάστημα και αυτό…",
-"also": [],
-"id": "39d58c0deabc"
-},
-{
-"title": "Βαθμολογία Stoiximan Super League: Απώλεια για ΑΕΚ, μόνος δεύτερος ο Ολυμπιακός!",
-"url": "https://www.sdna.gr/podosfairo/1498697_bathmologia-stoiximan-super-league-apoleia-gia-aek-monos-deyteros-o-olympiakos",
-"source": "sdna",
-"source_name": "SDNA",
-"official": false,
-"published": "2026-12-20T19:28+00:00",
-"sport": "football",
-"snippet": "Η Ένωση στραβοπάτησε στο Κλεάνθης Βικελίδης με τον Άρη (0-0) και ο Ολυμπιακός που είχε εύκολο έργο με τον Παναιτωλικό (4-0), έμεινε μόνος δεύτερος,...",
-"also": [],
-"id": "5c0383ed4d3b"
 }
 ]
 }
