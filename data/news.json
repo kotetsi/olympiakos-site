@@ -1,7 +1,31 @@
 {
-"generated_at": "2026-12-23T18:43:21+00:00",
+"generated_at": "2026-12-23T18:58:33+00:00",
 "count": 400,
 "items": [
+{
+"title": "Προημιτελικά Κυπέλλου: Παναθηναϊκός - ΠΑΟΚ και στο βάθος Ολυμπιακός",
+"url": "https://www.gazzetta.gr/football/kypello-elladas/2597795/proimitelika-kypelloy-panathinaikos-paok-kai-sto-bathos-olympiakos",
+"source": "gazzetta",
+"source_name": "Gazzetta",
+"official": false,
+"published": "2026-12-23T18:55+00:00",
+"sport": "football",
+"snippet": "Ο ΠΑΟΚ θα αντιμετωπίσει στα προημιτελικά του Κυπέλλου τον Παναθηναϊκό κι ο νικητής στα ημιτελικά τον Ολυμπιακό ή την Καλαμάτα. Οι ημερομηνίες των παιχνιδιών.",
+"also": [],
+"id": "deb20e116df3"
+},
+{
+"title": "Ο Γουόκαπ θυμήθηκε τον… Ολυμπιακό στο παιχνίδι με τον Παναθηναϊκό!",
+"url": "https://sportime.gr/basket/o-gouokap-thimithike-ton-olimpiako-sto-pechnidi-me-ton-panathinaiko?utm_source=rss&utm_medium=feed&utm_campaign=feed_all",
+"source": "sportime",
+"source_name": "Sportime",
+"official": false,
+"published": "2026-12-23T18:37+00:00",
+"sport": "basket",
+"snippet": "Ο Τόμας Γουόκαπ πραγματοποίησε την καλύτερη φετινή του εμφάνιση με την Ντουμπάι απέναντι στον Παναθηναϊκό, θυμίζοντας τις ημέρες του στον Ολυμπιακό.",
+"also": [],
+"id": "87477f8600db"
+},
 {
 "title": "Ολυμπιακός-ΑΕΚ: Παρών στο ντέρμπι ο Γιαζίτσι",
 "url": "https://sportday.gr/articles/369576_olympiakos-aek-paron-sto-ntermpi-o-giazitsi.html",
@@ -5044,30 +5068,6 @@
 "snippet": "Η ΚΑΕ Ολυμπιακός με μια λιτή ανακοίνωσε, συνεχάρη τον Παναγιώτη Φασούλα για την εκλογή του στην προεδρία της ΕΟΚ.",
 "also": [],
 "id": "9994df94ff7e"
-},
-{
-"title": "Ολυμπιακός: «Ευχή μας προς τα μέλη του νέου Δ.Σ. είναι να προχωρήσουν με αξιοκρατία»",
-"url": "https://www.gazzetta.gr/basketball/2596939/olympiakos-eyhi-mas-pros-ta-meli-toy-neoy-ds-einai-na-prohorisoyn-me-axiokratia",
-"source": "gazzetta",
-"source_name": "Gazzetta",
-"official": false,
-"published": "2026-12-20T22:34+00:00",
-"sport": "basket",
-"snippet": "Η τοποθέτηση της ΚΑΕ Ολυμπιακός για την εκλογή του Παναγιώτη Φασούλα ως πρόεδρο της ΕΟΚ.",
-"also": [],
-"id": "8111c67b8f23"
-},
-{
-"title": "Ολυμπιακός: Ο Φουρνιέ «αγαπά» τον Μίλερ-ΜακΙντάιρ και ο Αμερικανός θέλει follow!",
-"url": "https://www.novasports.gr/sport/mpasket/event/euroleague/article/15302079/olympiakos-o-fournie-agapa-ton-miler-makintair-kai-o-amerikanos-thelei-follow/",
-"source": "novasports",
-"source_name": "Novasports",
-"official": false,
-"published": "2026-12-20T22:32+00:00",
-"sport": "basket",
-"snippet": "Ως την καλύτερη περίοδο του χρόνου χαρακτήρισε τα Χριστούγεννα ο Κόντι Μίλερ-ΜακΙντάιρ, καλώντας τον κόσμο να αφιερώσει χρόνο στους αγαπημένους του και να τους…",
-"also": [],
-"id": "8b66c3ddbfaa"
 }
 ]
 }
