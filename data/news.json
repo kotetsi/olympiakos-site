@@ -1,7 +1,43 @@
 {
-"generated_at": "2026-12-23T19:28:59+00:00",
+"generated_at": "2026-12-23T19:44:23+00:00",
 "count": 400,
 "items": [
+{
+"title": "«Άγγιξε» το 1-1 ο Ρότα, έσωσε τον Ολυμπιακό ο Πιρόλα (vid)",
+"url": "https://www.sdna.gr/podosfairo/1499740_aggixe-1-1-o-rota-esose-ton-olympiako-o-pirola-vid",
+"source": "sdna",
+"source_name": "SDNA",
+"official": false,
+"published": "2026-12-23T19:38+00:00",
+"sport": "football",
+"snippet": "Ο Λάζαρος Ρότα είναι αυτός που σπατάλησε την μεγαλύτερη ευκαιρία της ΑΕΚ στο Καραϊσκάκη, με τον Πιρόλα να διατηρεί το «ερυθρόλευκο» προβάδισμα.",
+"also": [],
+"id": "2b0dbf28e7fb"
+},
+{
+"title": "Ολυμπιακός - ΑΕΚ: Η τεράστια ευκαιρία του Ρότα",
+"url": "https://www.gazzetta.gr/football/superleague/2597811/olympiakos-aek-i-terastia-eykairia-toy-rota",
+"source": "gazzetta",
+"source_name": "Gazzetta",
+"official": false,
+"published": "2026-12-23T19:38+00:00",
+"sport": "football",
+"snippet": "Στο 69' η ΑΕΚ έχασε μοναδική ευκαιρία με τον Ρότα, αλλά ο Πιρόλα απομάκρυνε λίγο πιο μπροστά από τη γραμμή.",
+"also": [],
+"id": "22128d431298"
+},
+{
+"title": "Ουόκαπ: «Μου λείπει η Ελλάδα» - Τι είπε για τον κόσμο του Ολυμπιακού",
+"url": "https://www.sdna.gr/mpasket/1499738_oyokap-moy-leipei-i-ellada-ti-eipe-gia-ton-kosmo-toy-olympiakoy",
+"source": "sdna",
+"source_name": "SDNA",
+"official": false,
+"published": "2026-12-23T19:34+00:00",
+"sport": "basket",
+"snippet": "Ο Τόμας Ουόκαπ μίλησε για τον τρόπο που έφυγε από τον Ολυμπιακό για την Ντουμπάι, μετά τη νίκη της ομάδας του επί του Παναθηναϊκού.",
+"also": [],
+"id": "28ed8c619f5f"
+},
 {
 "title": "Γουόκαπ: «Είμαι περήφανος που μπορώ να αποκαλώ τον εαυτό μου Έλληνα» - Τι είπε για τον φετινό Ολυμπιακό",
 "url": "http://www.sport-fm.gr/article/5169730",
@@ -5032,42 +5068,6 @@
 "snippet": "Ο Ολυμπιακός στρέφει την προσοχή του στο ντέρμπι με την ΑΕΚ, με τον Ιμανόλ Αλγουαθίλ να έχει καταλήξει σε μεγάλο βαθμό στην ενδεκάδα. Η κατάσταση του Σάλιακα…",
 "also": [],
 "id": "4130bdcfe459"
-},
-{
-"title": "Ολυμπιακός: Τρέχει με... 100 ο Φορτούνης",
-"url": "https://www.sdna.gr/podosfairo/1498870_olympiakos-trehei-me-100-o-fortoynis",
-"source": "sdna",
-"source_name": "SDNA",
-"official": false,
-"published": "2026-12-21T05:28+00:00",
-"sport": "football",
-"snippet": "Τα 100 γκολ στα επαγγελματικά πρωταθλήματα έφτασε χθες ο Κώστας Φορτούνης.",
-"also": [],
-"id": "75f2ecb05dcf"
-},
-{
-"title": "Ο Φορτούνης «κατοστάρησε» και συνεχίζει να γράφει ιστορία με τον Ολυμπιακό!",
-"url": "http://www.sport-fm.gr/article/5169067",
-"source": "sport-fm",
-"source_name": "Sport FM",
-"official": false,
-"published": "2026-12-21T05:17+00:00",
-"sport": "football",
-"snippet": "Ο Κώστας Φορτούνης έφτασε τα 100 γκολ της καριέρας του στα επαγγελματικά πρωταθλήματα, ενώ πλησιάζει σε νέα ιστορικά ορόσημα με τη φανέλα του Ολυμπιακού.",
-"also": [],
-"id": "aa878ff9a568"
-},
-{
-"title": "Ολυμπιακός: Συγχαρητήρια στον Παναγιώτη Φασούλα",
-"url": "https://www.ertsports.gr/omades/olympiakos/olympiakos-sygxaritiria-ston-panagioti-fasoula/",
-"source": "ertsports",
-"source_name": "ERT Sports",
-"official": false,
-"published": "2026-12-20T23:00+00:00",
-"sport": "basket",
-"snippet": "Τα συγχαρητήριά της στον Παναγιώτη Φασούλα για την εκλογή του στην προεδρία της Ελληνικής Ομοσπονδίας Καλαθοσφαίρισης έστειλε η ΚΑΕ Ολυμπιακός. The post…",
-"also": [],
-"id": "6cdce4d336c0"
 }
 ]
 }
