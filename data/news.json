@@ -1,7 +1,31 @@
 {
-"generated_at": "2026-12-23T14:39:31+00:00",
+"generated_at": "2026-12-23T14:54:45+00:00",
 "count": 400,
 "items": [
+{
+"title": "Ολυμπιακός: Το αήττητο σερί του Ιμανόλ Αλγκουαθίλ στα ελληνικά ντέρμπι",
+"url": "https://www.sdna.gr/podosfairo/1499622_olympiakos-aittito-seri-toy-imanol-algkoyathil-sta-ellinika-ntermpi",
+"source": "sdna",
+"source_name": "SDNA",
+"official": false,
+"published": "2026-12-23T14:40+00:00",
+"sport": "football",
+"snippet": "Τρεις νίκες, μία ισοπαλία και μόλις ένα γκολ παθητικό είναι ο απολογισμός του Ιμανόλ Αλγκουαθίλ στα ντέρμπι, με την ΑΕΚ να αποτελεί την τελευταία...",
+"also": [],
+"id": "510b8fa56eda"
+},
+{
+"title": "Ολυμπιακός – Το προσκλητήριο του Αστέρα με τον Τζόουνς",
+"url": "https://sportime.gr/olimpiakos/o-asteras-poulai-isitiria-me-ton-tzoouns?utm_source=rss&utm_medium=feed&utm_campaign=feed_all",
+"source": "sportime",
+"source_name": "Sportime",
+"official": false,
+"published": "2026-12-23T14:37+00:00",
+"sport": "general",
+"snippet": "Ο Ερυθρός Αστέρας καλεί με τον Κρις Τζόουνς τον κόσμο του στην Αρένα. Πού μπερδεύτηκε με το πρόγραμμα και τι σημαίνει αυτό για τον Ολυμπιακό.",
+"also": [],
+"id": "b0b7dbc2b532"
+},
 {
 "title": "Ολυμπιακός: Ο Φορτούνης ισοφαρίζει τον Γιώργο Σιδέρη με μία συμμετοχή απέναντι στην ΑΕΚ",
 "url": "https://www.sdna.gr/podosfairo/1499620_olympiakos-o-fortoynis-isofarizei-ton-giorgo-sideri-me-mia-symmetohi-apenanti",
@@ -4997,30 +5021,6 @@
 "snippet": "Με τέσσερα γκολ, δύο από τον Γκονσάλες, ένα του Φορτούνη και ένα του Μάριους, ο Ολυμπιακός επικράτησε 4-0 του Παναιτωλικού. Δείτε τα γκολ και τις καλύτερες…",
 "also": [],
 "id": "a0d0c2f06607"
-},
-{
-"title": "Εύκολη νίκη για τον Ολυμπιακό, 4-0 τον Παναιτωλικό",
-"url": "https://www.metrosport.gr/eykoli-niki-gia-ton-olympiako-4-0-ton-panaitoliko-1337711",
-"source": "metrosport",
-"source_name": "Metrosport",
-"official": false,
-"published": "2026-12-20T16:57+00:00",
-"sport": "general",
-"snippet": "Με μεγάλο πρωταγωνιστή τον Αρμάντο Γκονζάλες, ο οποίος βρήκε δύο φορές τον δρόμο προς τα δίχτυα, ο Ολυμπιακός επικράτησε με το εμφατικό 4-0 του ...",
-"also": [],
-"id": "b0ca21e8ee6e"
-},
-{
-"title": "Ολυμπιακός – Παναιτωλικός 4-0: Γκονζάλες και Φορτούνης έφεραν το “ερυθρόλευκο” ξέσπασμα",
-"url": "https://www.ertsports.gr/super-league/olympiakos-panaitolikos-4-0-gkonzales-kai-fortounis-eferan-to-erythroleyko-ksespasma/",
-"source": "ertsports",
-"source_name": "ERT Sports",
-"official": false,
-"published": "2026-12-20T16:52+00:00",
-"sport": "football",
-"snippet": "Έκανε το καθήκον του ο Ολυμπιακός πριν από το ντέρμπι με την ΑΕΚ, αφού επικράτησε με 4-0 του Παναιτωλικού στο \"Γεώργιος Καραϊσκάκης\" για την 15η αγωνιστική της…",
-"also": [],
-"id": "6341e15ef100"
 }
 ]
 }
