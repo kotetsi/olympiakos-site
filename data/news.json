@@ -1,7 +1,43 @@
 {
-"generated_at": "2026-12-23T08:34:09+00:00",
+"generated_at": "2026-12-23T08:49:21+00:00",
 "count": 400,
 "items": [
+{
+"title": "Δύο σούπερ προσφορές* από το Pamestoixima.gr για Super League και Euroleague",
+"url": "https://www.novasports.gr/category/every-day-bet/article/15305731/dyo-souper-prosfores-apo-to-pamestoixima-gr-gia-super-league-kai-euroleague/",
+"source": "novasports",
+"source_name": "Novasports",
+"official": false,
+"published": "2026-12-23T08:48+00:00",
+"sport": "football",
+"snippet": "Το ντέρμπι της Super League Ολυμπιακός-ΑΕΚ και το παιχνίδι της Euroleague Ντουμπάι-Παναθηναϊκός ξεχωρίζουν στο σημερινό πρόγραμμα, σε ποδόσφαιρο και μπάσκετ…",
+"also": [],
+"id": "7cd93d3954ed"
+},
+{
+"title": "«Σε συζητήσεις με τον Ρεγκιάρδο ο Ολυμπιακός»",
+"url": "https://www.ertsports.gr/super-league/se-syzitiseis-me-ton-regkiardo-o-olympiakos/",
+"source": "ertsports",
+"source_name": "ERT Sports",
+"official": false,
+"published": "2026-12-23T08:43+00:00",
+"sport": "football",
+"snippet": "Ο Ολυμπιακός σύμφωνα με όσα αναφέρει ο Χερμάν Γκαρσία Γκρόβα βρίσκεται σε διαπραγματεύσεις με την Νιούελς Όλντ Μπόις για την απόκτηση του Λούκα Ρεγκιάρδο. The…",
+"also": [],
+"id": "47cdf871be97"
+},
+{
+"title": "Ολυμπιακός: Όταν την έχει «πατήσει» ήδη μία φορά με τον ΠΑΟΚ...",
+"url": "https://www.gazzetta.gr/football/superleague/2597607/olympiakos-otan-tin-ehei-patisei-idi-mia-fora-me-ton-paok",
+"source": "gazzetta",
+"source_name": "Gazzetta",
+"official": false,
+"published": "2026-12-23T08:42+00:00",
+"sport": "football",
+"snippet": "Ο Αλέξης Βιρβίλης εξηγεί στο blog του στο gazzetta.gr για ποιο λόγο δεν θα πρέπει στον Ρέντη να δώσουν καμία απολύτως σημασία στην εκτός έδρας εικόνα που…",
+"also": [],
+"id": "72c40eca4c27"
+},
 {
 "title": "Πρωινός Τύπος (23/12): «Θα κερδίσει όποιος βάλει δύο γκολ και πάνω - Αφεντικό από νωρίς ο Ολυμπιακός»",
 "url": "https://www.sdna.gr/podosfairo/1499527_proinos-typos-23/12-tha-kerdisei-opoios-balei-dyo-gkol-kai-pano-afentiko-apo",
@@ -20,7 +56,7 @@
 "source": "sdna",
 "source_name": "SDNA",
 "official": false,
-"published": "2026-12-23T08:30+00:00",
+"published": "2026-12-23T08:27+00:00",
 "sport": "football",
 "snippet": "Στη θητεία του στον πάγκο του Ολυμπιακού αναφέρθηκε ο Ντιέγκο Μαρτίνεθ, αποκαλύπτοντας το παρασκήνιο της αποχώρησής του από τους Πειραιώτες και...",
 "also": [],
@@ -179,7 +215,15 @@
 "published": "2026-12-23T07:03+00:00",
 "sport": "football",
 "snippet": "Στο στόχαστρο του Ολυμπιακού φέρεται να βρίσκεται ο Λούκα Ρεγκιάρντο, ο μέσος και αρχηγός της Νιούελς Ολντ Μπόις.",
-"also": [],
+"also": [
+{
+"source": "novasports",
+"source_name": "Novasports",
+"url": "https://www.novasports.gr/sport/podosfairo/event/super-league-1/article/15305726/olympiakos-epafes-me-tin-niouels-olnt-mpois-gia-ton-arxigo-tis/",
+"title": "Ολυμπιακός: Επαφές με την Νιούελς Ολντ Μπόις για τον αρχηγό της!",
+"published": "2026-12-23T08:29+00:00"
+}
+],
 "id": "957c1868d425"
 },
 {
@@ -4947,42 +4991,6 @@
 "snippet": "Όσα δήλωσε ο προπονητής του Ολυμπιακού, Γιώργος Μπαρτζώκας, μετά από τη νίκη των «ερυθρόλευκων» κόντρα στην ΑΕΚ.",
 "also": [],
 "id": "501e75b2d233"
-},
-{
-"title": "Ολυμπιακός: Δύο-τρία χρόνια ακόμα ο Εβάν Φουρνιέ και τέλος",
-"url": "https://sportime.gr/basket/olimpiakos-dio-tria-chronia-akoma-o-evan-fournie-ke-telos?utm_source=rss&utm_medium=feed&utm_campaign=feed_all",
-"source": "sportime",
-"source_name": "Sportime",
-"official": false,
-"published": "2026-12-20T13:31+00:00",
-"sport": "basket",
-"snippet": "Ο Εβάν Φουρνιέ θέλει να ολοκληρώσει την καριέρα του στον Ολυμπιακό, τοποθετώντας χρονικά την αποχώρησή του στο 2028 ή το 2029.",
-"also": [],
-"id": "12a703b52988"
-},
-{
-"title": "Φουρνιέ: «Δεν θα υπάρξει άλλη ομάδα μετά τον Ολυμπιακό»! – Η αποκάλυψη για το τέλος της καριέρας του (vid)",
-"url": "https://www.sdna.gr/mpasket/1498635_foyrnie-den-tha-yparxei-alli-omada-meta-ton-olympiako-i-apokalypsi-gia-telos-tis",
-"source": "sdna",
-"source_name": "SDNA",
-"official": false,
-"published": "2026-12-20T13:16+00:00",
-"sport": "basket",
-"snippet": "Ο Εβάν Φουρνιέ παραχώρησε συνέντευξη στο γαλλικό RMC Sport και ξεκαθάρισε πως σκοπεύει να ολοκληρώσει την καριέρα του στον Ολυμπιακό, αφήνοντας...",
-"also": [],
-"id": "1280559fb97e"
-},
-{
-"title": "Τα highlights από το «διπλό» του Ολυμπιακού απέναντι στην ΑΕΚ (vid)",
-"url": "https://www.sdna.gr/mpasket/1498637_ta-highlights-apo-diplo-toy-olympiakoy-apenanti-stin-aek-vid",
-"source": "sdna",
-"source_name": "SDNA",
-"official": false,
-"published": "2026-12-20T13:15+00:00",
-"sport": "basket",
-"snippet": "Δείτε τις καλύτερες στιγμές από τη νίκη του Ολυμπιακού απέναντι στην ΑΕΚ στην «SUNEL Arena».",
-"also": [],
-"id": "19b7a7d5bb83"
 }
 ]
 }
