@@ -1,7 +1,19 @@
 {
-"generated_at": "2026-12-23T10:51:14+00:00",
+"generated_at": "2026-12-23T11:06:28+00:00",
 "count": 400,
 "items": [
+{
+"title": "Ολυμπιακός: Μέχρι πότε μπορεί να πάρει παίκτη από ομάδα της EuroLeague",
+"url": "https://www.gazzetta.gr/basketball/euroleague/2597632/olympiakos-mehri-pote-mporei-na-parei-paikti-apo-omada-tis-euroleague",
+"source": "gazzetta",
+"source_name": "Gazzetta",
+"official": false,
+"published": "2026-12-23T11:00+00:00",
+"sport": "basket",
+"snippet": "Ο Ολυμπιακός συνεχίζει την αναζήτηση του παίκτη που θα καλύψει τις ανάγκες του στη θέση του πόιντ γκαρντ, ωστόσο υπάρχει η προθεσμία για τις μετακινήσεις…",
+"also": [],
+"id": "f1b7f0387373"
+},
 {
 "title": "ELABET: Απίστευτη απόδοση στο Ολυμπιακός - ΑΕΚ!",
 "url": "https://www.sdna.gr/stoihima/1499565_elabet-apisteyti-apodosi-sto-olympiakos-aek",
@@ -11,7 +23,15 @@
 "published": "2026-12-23T10:37+00:00",
 "sport": "general",
 "snippet": "Αυτό το Welcome Boost από την...",
-"also": [],
+"also": [
+{
+"source": "gazzetta",
+"source_name": "Gazzetta",
+"url": "https://www.gazzetta.gr/football/superleague/2597631/apisteyti-apodosi-sto-olympiakos-aek",
+"title": "ΑΠΙΣΤΕΥΤΗ απόδοση στο Ολυμπιακός - ΑΕΚ!",
+"published": "2026-12-23T10:51+00:00"
+}
+],
 "id": "48e2aeb7254a"
 },
 {
@@ -4972,33 +4992,6 @@
 "snippet": "Ειλημμένη η απόφαση στον Ολυμπιακό για την απόκτηση ενός γηγενούς αριστερού μπακ τον προσεχή Γενάρη",
 "also": [],
 "id": "60e9bfc72373"
-},
-{
-"title": "Live: Ολυμπιακός - Παναιτωλικός",
-"url": "https://www.sdna.gr/podosfairo/1496777_live-olympiakos-panaitolikos",
-"source": "sdna",
-"source_name": "SDNA",
-"official": false,
-"published": "2026-12-20T14:45+00:00",
-"sport": "football",
-"snippet": "Ο ΟΦΗ με ανάρτηση στα social media αποχαιρέτησε τον σπουδαίο Ψαραντώνη.",
-"also": [
-{
-"source": "ertsports",
-"source_name": "ERT Sports",
-"url": "https://www.ertsports.gr/super-league/live-olympiakos-panaitolikos-audio/",
-"title": "Live: Ολυμπιακός – Παναιτωλικός (audio)",
-"published": "2026-12-20T14:50+00:00"
-},
-{
-"source": "ertsports",
-"source_name": "ERT Sports",
-"url": "https://www.ertsports.gr/super-league/live-olympiakos-panaitolikos-0-0-audio/",
-"title": "Live: Ολυμπιακός – Παναιτωλικός 0-0 (audio)",
-"published": "2026-12-20T14:50+00:00"
-}
-],
-"id": "0f454303424b"
 }
 ]
 }
