@@ -1,9 +1,33 @@
 {
-"generated_at": "2026-12-23T21:46:01+00:00",
+"generated_at": "2026-12-23T22:01:12+00:00",
 "count": 400,
 "items": [
 {
-"title": "Ολυμπιακός: Η πρώτη εκτίμηση για τον τραυμτισμό του Φορτούνη",
+"title": "Ολυμπιακός: Το ροκ που ήθελε και τον Φορτούνη",
+"url": "https://sportday.gr/blogs/christakos/369603_olympiakos-to-rok-pou-ithele-kai-ton-fortouni.html",
+"source": "sportday",
+"source_name": "Sportday",
+"official": false,
+"published": "2026-12-23T21:55+00:00",
+"sport": "football",
+"snippet": "Ο Ολυμπιακός πλήρωσε στο φινάλε του ντέρμπι με την ΑΕΚ την απροσεξία του, το γεγονός πως δεν έβαλε δεύτερο γκολ, αλλά και το σοκ της πρόωρης αποχώρησης του…",
+"also": [],
+"id": "f65cc98f67e9"
+},
+{
+"title": "Ολυμπιακός: Η ατάκα Ιμανόλ για παίκτη που δεν πρέπει να νιώθει περήφανος και τι είπε για μεταγραφές",
+"url": "https://www.gazzetta.gr/football/superleague/2597880/olympiakos-i-ataka-imanol-gia-paikti-poy-den-prepei-na-niothei",
+"source": "gazzetta",
+"source_name": "Gazzetta",
+"official": false,
+"published": "2026-12-23T21:52+00:00",
+"sport": "football",
+"snippet": "Ο Ισπανός τεχνικός έπειτα από ερώτηση έδειξε να στεκεται σε έναν παίκτη από τον οποίο δεν έμεινε ευχαριστημένος μετά το Ολυμπιακός - ΑΕΚ. Τι είπε για τα…",
+"also": [],
+"id": "66fe494dd492"
+},
+{
+"title": "Ολυμπιακός: Η πρώτη εκτίμηση για τον τραυματισμό του Φορτούνη",
 "url": "https://www.novasports.gr/sport/podosfairo/event/super-league-1/article/15307384/olympiakos-i-proti-ektimisi-gia-ton-traymtismo-tou-fortouni/",
 "source": "novasports",
 "source_name": "Novasports",
@@ -13,6 +37,18 @@
 "snippet": "Άδοξο τέλος είχε η συμμετοχή του Κώστα Φορτούνη στο εξ’ αναβολής ντέρμπι του Ολυμπιακού με την ΑΕΚ, για τη 13η αγωνιστική της Stoiximan Super League, καθώς στο…",
 "also": [],
 "id": "88bcabd91eb8"
+},
+{
+"title": "Βαθμολογία Ευρωλίγκας: Έκλεισε τον 1ο γύρο όντας μόνος πρώτος ο Ολυμπιακός, 2 νίκες μακριά του ο Παναθηναϊκός",
+"url": "http://www.sport-fm.gr/article/5169751",
+"source": "sport-fm",
+"source_name": "Sport FM",
+"official": false,
+"published": "2026-12-23T21:42+00:00",
+"sport": "basket",
+"snippet": "Δείτε πώς διαμορφώθηκε η βαθμολογία της Ευρωλίγκας, μετά από την ολοκλήρωση της 19ης αγωνιστικής και του πρώτου γύρου της regular season.",
+"also": [],
+"id": "6074e94f5fcd"
 },
 {
 "title": "Έχασε τη νίκη στο τέλος",
@@ -83,7 +119,15 @@
 "published": "2026-12-23T21:17+00:00",
 "sport": "basket",
 "snippet": "Παναθηναϊκός AKTOR και Ολυμπιακός ευχήθηκαν ταχεία ανάρρωση στον Λεάντρο Μπολμπαρό μετά τον σοκαριστικό τραυματισμό του.",
-"also": [],
+"also": [
+{
+"source": "novasports",
+"source_name": "Novasports",
+"url": "https://www.novasports.gr/sport/mpasket/event/euroleague/article/15307392/euroleague-oi-eyxes-olympiakou-kai-panathinaikou-ston-mpolmaro-meta-ton-traymatismo/",
+"title": "EuroLeague: Οι ευχές Ολυμπιακού και Παναθηναϊκού στον Μπολμάρο μετά τον τραυματισμό",
+"published": "2026-12-23T21:54+00:00"
+}
+],
 "id": "7612d51bdd82"
 },
 {
@@ -5062,50 +5106,6 @@
 "snippet": "Ο αναλυτής διαιτησίας του BasketNews, Τοντ Ουόρνικ, δικαιώνει την Παρτιζάν για τις διαμαρτυρίες της μετά την ήττα από τον Ολυμπιακό, εντοπίζοντας δύο...",
 "also": [],
 "id": "19aa32ee3fa3"
-},
-{
-"title": "Μίλερ-ΜακΙντάιρ για Ολυμπιακό: “Ειλικρινά, νομίζω ότι βρισκόμαστε μακριά από αυτό που θέλουμε”",
-"url": "https://www.eurohoops.net/el/euroleague-el-2/2053381/miler-makintair-gia-olimpiako-ilikrina-nomizo-oti-imaste-makria-apo-afto-pou-theloume/",
-"source": "eurohoops",
-"source_name": "Eurohoops",
-"official": false,
-"published": "2026-12-21T13:12+00:00",
-"sport": "basket",
-"snippet": "Ο Κόντι Μίλερ-ΜακΙντάιρ εκπροσώπησε τους παίκτες του Ολυμπιακού, μιλώντας για τον αυριανόαγώνα του με την Μπάγερν στο Μόναχο (22/12, 21:00, Novasports Prime)…",
-"also": [],
-"id": "3edfef490a28"
-},
-{
-"title": "ΜακΙντάιρ: «Ο στόχος είναι να παίξουμε 40 γεμάτα λεπτά μπάσκετ Ολυμπιακού»",
-"url": "https://www.gazzetta.gr/basketball/euroleague/2597066/makintair-o-stohos-einai-na-paixoyme-40-gemata-lepta-mpasket",
-"source": "gazzetta",
-"source_name": "Gazzetta",
-"official": false,
-"published": "2026-12-21T12:58+00:00",
-"sport": "basket",
-"snippet": "Ο Κόντι Μίλερ-ΜακΙντάιρ, μίλησε ενόψει του αγώνα του Ολυμπιακού κόντρα στην Μπάγερν στο Μόναχο.",
-"also": [
-{
-"source": "sport-fm",
-"source_name": "Sport FM",
-"url": "http://www.sport-fm.gr/article/5169191",
-"title": "ΜακΙντάιρ: «Στόχος πλέον να παίξουμε 40 γεμάτα λεπτά μπάσκετ Ολυμπιακού»",
-"published": "2026-12-21T12:58+00:00"
-}
-],
-"id": "4f360f3bb812"
-},
-{
-"title": "Ολυμπιακός: Με Ουόρντ στο Μόναχο",
-"url": "https://www.sdna.gr/mpasket/1498980_olympiakos-me-oyornt-sto-monaho",
-"source": "sdna",
-"source_name": "SDNA",
-"official": false,
-"published": "2026-12-21T12:46+00:00",
-"sport": "basket",
-"snippet": "Ο Ολυμπιακός θα ταξιδέψει με 13 παίκτες στο Μόναχο, με τον Τάισον Ουόρντ να ακολουθεί κανονικά την αποστολή.",
-"also": [],
-"id": "eb24fa4fb097"
 }
 ]
 }
