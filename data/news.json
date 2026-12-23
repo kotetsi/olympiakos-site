@@ -1,7 +1,43 @@
 {
-"generated_at": "2026-12-23T20:14:47+00:00",
+"generated_at": "2026-12-23T20:29:59+00:00",
 "count": 400,
 "items": [
+{
+"title": "Αντύπας: «Αυτοκτονία για Ολυμπιακό, ανεπίτρεπτο να δέχεται δύο φάσεις στις καθυστερήσεις»",
+"url": "http://www.sport-fm.gr/article/5169744",
+"source": "sport-fm",
+"source_name": "Sport FM",
+"official": false,
+"published": "2026-12-23T20:23+00:00",
+"sport": "general",
+"snippet": "Το σχόλιο του Ηρακλή Αντύπα μετά το 1-1 του Ολυμπιακού με την ΑΕΚ.",
+"also": [],
+"id": "4145048a17d6"
+},
+{
+"title": "Ολυμπιακός - ΑΕΚ: Η αγκαλιά του Μάριου Ηλιόπουλου στον λυτρωτή Ρότα",
+"url": "https://www.gazzetta.gr/football/superleague/2597830/olympiakos-aek-i-agkalia-toy-marioy-iliopoyloy-ston-lytroti-rota",
+"source": "gazzetta",
+"source_name": "Gazzetta",
+"official": false,
+"published": "2026-12-23T20:21+00:00",
+"sport": "football",
+"snippet": "Ο Μάριος Ηλιόπουλος βγήκε στον αγωνιστικό χώρο του «Γεώργιος Καραϊσκάκης» μετά την ισοπαλία της ΑΕΚ με τον Ολυμπιακό και μεταξύ άλλων αγκάλιασε τον σκόρερ της…",
+"also": [],
+"id": "2f9eb6fd4995"
+},
+{
+"title": "Ολυμπιακός – ΑΕΚ 1-1: Ο Ρότα κράτησε ζωντανή την Ένωση και έκανε δώρο στον Παναθηναϊκό!",
+"url": "https://sportime.gr/podosfairo/olimpiakos-aek-1-1-o-rota-kratise-zontani-tin-enosi-ke-ekane-doro-ston-panathinaiko?utm_source=rss&utm_medium=feed&utm_campaign=feed_all",
+"source": "sportime",
+"source_name": "Sportime",
+"official": false,
+"published": "2026-12-23T20:15+00:00",
+"sport": "football",
+"snippet": "Ο Ολυμπιακός κρατούσε τη νίκη μέχρι το 97', αλλά ο Λάζαρος Ρότα ισοφάρισε για την ΑΕΚ, με τον Παναθηναϊκό να ξεφεύγει στο +6 από την κορυφή του ανταγωνισμού.",
+"also": [],
+"id": "0aed41407e6f"
+},
 {
 "title": "Ολυμπιακός – ΑΕΚ 1-1: Ο Ρότα στο 90' + 8' υπέγραψε το φινάλε – θρίλερ!",
 "url": "https://www.gazzetta.gr/football/superleague/2597824/olympiakos-aek-1-1-o-rota-sto-90-8-ypegrapse-finale-thriler",
@@ -10,9 +46,21 @@
 "official": false,
 "published": "2026-12-23T20:13+00:00",
 "sport": "football",
-"snippet": "Τρομερό φινάλε στο “Γ. Καραϊσκάκης», καθώς στο 90' +8' ο Λάζαρος Ρότα ισοφάρισε το γκολ του Ρόκα στο 20' και η ΑΕΚ έφυγε με ισοπαλία από το Φάληρο, μένοντας…",
+"snippet": "Τρομερό φινάλε στο «Γ. Καραϊσκάκης», καθώς στο 90' +8' ο Λάζαρος Ρότα ισοφάρισε το γκολ του Ρόκα στο 20' και η ΑΕΚ έφυγε με ισοπαλία από το Φάληρο, μένοντας…",
 "also": [],
 "id": "91a2c769aede"
+},
+{
+"title": "Ολυμπιακός – ΑΕΚ 1-1: Κορυφαίος ο Γκουστάβο Σα, ξεχώρισαν Ρόκα, Ρέτσος και Πιρόλα",
+"url": "https://www.sdna.gr/podosfairo/1499749_olympiakos-aek-1-1-koryfaios-o-gkoystabo-sa-xehorisan-roka-retsos-kai-pirola",
+"source": "sdna",
+"source_name": "SDNA",
+"official": false,
+"published": "2026-12-23T20:13+00:00",
+"sport": "football",
+"snippet": "Ο Γκουστάβο Σα ήταν ο κορυφαίος του Ολυμπιακού στο ντέρμπι με την ΑΕΚ, με τους Ζοέλ Ρόκα, Παναγιώτη Ρέτσο και Λορέντσο Πιρόλα να ακολουθούν σε...",
+"also": [],
+"id": "32c0536a9628"
 },
 {
 "title": "Ολυμπιακός - ΑΕΚ: Ο Ρότα ισοφάρισε σε «νεκρό» χρόνο, έβγαλε τη φανέλα κι έδειξε τον Δικέφαλο",
@@ -46,7 +94,7 @@
 "official": false,
 "published": "2026-12-23T20:07+00:00",
 "sport": "football",
-"snippet": "Μεγάλη ένταση επικράτησε στο «Γ. Καραϊσκάκης» αμέσως μετά την ισοφάριση της ΑΕΚ του Ρότα, που έβγαλε φανέλα, έδειξε το σήμα της Ένωσης στους οπαδούς του…",
+"snippet": "Μεγάλη ένταση επικράτησε στο «Γ. Καραϊσκάκης» αμέσως μετά την ισοφάριση του Ρότα, που έβγαλε φανέλα, έδειξε το σήμα της ΑΕΚ στους οπαδούς του Ολυμπιακού και…",
 "also": [],
 "id": "5780b756bb98"
 },
@@ -138,7 +186,7 @@
 "official": false,
 "published": "2026-12-23T20:01+00:00",
 "sport": "football",
-"snippet": "Ο Ολυμπιακός παρά το γεγονός πως ήταν μπροστά στο σκορ μέχρι και το 90+3' στο ντέρμπι με την ΑΕΚ δεν κατάφερε να πάρει τη νίκη αφού ο Λάζαρος Ρότα στην…",
+"snippet": "Ο Ολυμπιακός, παρά το γεγονός πως ήταν μπροστά στο σκορ μέχρι και το 90+3' στο ντέρμπι με την ΑΕΚ, δεν κατάφερε να πάρει τη νίκη, αφού ο Λάζαρος Ρότα στην…",
 "also": [],
 "id": "f06b03fbda98"
 },
@@ -174,8 +222,23 @@
 "official": false,
 "published": "2026-12-23T20:00+00:00",
 "sport": "football",
-"snippet": "Μετά τις γιορτές",
-"also": [],
+"snippet": "Ολυμπιακός και ΑΕΚ ήρθαν ισόπαλοι 1-1. Σκόρερ ο Ρόκα για τους Πειραιώτες (25′) και ο Ρότα για την “Ένωση” στην εκπνοή! Πλέον, η ομάδα του Αλγουαθίλ απέχει έξι…",
+"also": [
+{
+"source": "sportime",
+"source_name": "Sportime",
+"url": "https://sportime.gr/podosfairo/super-league-i-vathmologia-meta-to-1-1-sto-olimpiakos-aek-ke-o-megalos-kerdismenos?utm_source=rss&utm_medium=feed&utm_campaign=feed_all",
+"title": "Super League: Η βαθμολογία μετά το 1-1 στο Ολυμπιακός – ΑΕΚ και ο μεγάλος κερδισμένος!",
+"published": "2026-12-23T20:09+00:00"
+},
+{
+"source": "sportday",
+"source_name": "Sportday",
+"url": "https://sportday.gr/podosfairo/369597_vathmologia-super-league-sto-6-o-panathinaikos-apo-ton-olympiako.html",
+"title": "Βαθμολογία Super League: Στο +6 ο Παναθηναϊκός από τον Ολυμπιακό",
+"published": "2026-12-23T20:14+00:00"
+}
+],
 "id": "51da9b7e7c1b"
 },
 {
@@ -407,7 +470,7 @@
 "id": "446ee15430db"
 },
 {
-"title": "Ολυμπιακός – ΑΕΚ: Μπήκε αλλαγή και σκόραρε ο Ρόκα! (video)",
+"title": "Ολυμπιακός – ΑΕΚ 1-0: Μπήκε αλλαγή και σκόραρε ο Ρόκα! (video)",
 "url": "https://www.novasports.gr/sport/podosfairo/event/super-league-1/article/15306762/olympiakos-aek-mpike-allagi-kai-skorare-o-roka-video/",
 "source": "novasports",
 "source_name": "Novasports",
@@ -5027,54 +5090,6 @@
 "snippet": "Νίκη με 4-0 και γίνεται ο προπονητής να έχει παράπονα; Ναι, ο Ιμανόλ Αλγουαθίλ ήθελε κι άλλα γκολ κόντρα στον Παναιτωλικό και υπάρχει εξήγηση γι'αυτό.",
 "also": [],
 "id": "4e6b692751ba"
-},
-{
-"title": "Μπάγερν-Ολυμπιακός: Οι διαιτητές του αγώνα",
-"url": "http://www.sport-fm.gr/article/5169135",
-"source": "sport-fm",
-"source_name": "Sport FM",
-"official": false,
-"published": "2026-12-21T09:21+00:00",
-"sport": "basket",
-"snippet": "Δείτε ποιοι διαιτητές ορίστηκαν στο αυριανό Μπάγερν-Ολυμπιακός για την EuroLeague.",
-"also": [],
-"id": "ea4ab6a3ffa4"
-},
-{
-"title": "Ολυμπιακός: Έπιασε τα εκατό ο Φορτούνης",
-"url": "https://www.novasports.gr/sport/podosfairo/event/super-league-1/article/15302517/olympiakos-epiase-ta-ekato-o-fortounis/",
-"source": "novasports",
-"source_name": "Novasports",
-"official": false,
-"published": "2026-12-21T09:04+00:00",
-"sport": "football",
-"snippet": "Ο έμπειρος ποδοσφαιριστής σκόραρε στο 61ο λεπτό της αναμέτρησης με τους Αγρινιώτες και έφτασε τα εκατό γκολ στα επαγγελματικά πρωταθλήματα. Ο 34χρονος παίκτης…",
-"also": [],
-"id": "b2babf8c61c8"
-},
-{
-"title": "Κετσετζόγλου: «Δεν θυμάμαι σε άλλο ματς την ΑΕΚ χωρίς μεγάλη ευκαιρία - Ίσως ξεκινήσει ο Βάργκα στο Καραϊσκάκη»",
-"url": "http://www.sport-fm.gr/article/5169131",
-"source": "sport-fm",
-"source_name": "Sport FM",
-"official": false,
-"published": "2026-12-21T08:56+00:00",
-"sport": "football",
-"snippet": "Ο Κώστας Κετσετζόγλου μετέφερε στον bwinΣΠΟΡ FM 94,6 τα τελευταία νέα της ΑΕΚ μετά την ισοπαλία με τον Άρη και ενόψει του ντέρμπι στο «Γ. Καραϊσκάκης» με τον…",
-"also": [],
-"id": "136eb19cb28f"
-},
-{
-"title": "Ολυμπιακός – Πώς χωράει ο Νετζήπογλου αν λείψει ο Γουόρντ",
-"url": "https://sportime.gr/olimpiakos/olimpiakos-pos-chorai-o-netzipoglou-an-lipsi-o-gouornt?utm_source=rss&utm_medium=feed&utm_campaign=feed_all",
-"source": "sportime",
-"source_name": "Sportime",
-"official": false,
-"published": "2026-12-21T08:47+00:00",
-"sport": "general",
-"snippet": "Ο Νετζήπογλου ξεκίνησε στη θέση του Φουρνιέ στα Λιόσια. Η επιστροφή του Γάλλου στο Μόναχο δεν τον στέλνει υποχρεωτικά στον πάγκο.",
-"also": [],
-"id": "10b4d247f833"
 }
 ]
 }
