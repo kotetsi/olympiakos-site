@@ -1,7 +1,55 @@
 {
-"generated_at": "2026-12-23T18:28:10+00:00",
+"generated_at": "2026-12-23T18:43:21+00:00",
 "count": 400,
 "items": [
+{
+"title": "Ολυμπιακός-ΑΕΚ: Παρών στο ντέρμπι ο Γιαζίτσι",
+"url": "https://sportday.gr/articles/369576_olympiakos-aek-paron-sto-ntermpi-o-giazitsi.html",
+"source": "sportday",
+"source_name": "Sportday",
+"official": false,
+"published": "2026-12-23T18:32+00:00",
+"sport": "football",
+"snippet": "Ο Γιουσούφ Γιαζίτσι βρίσκεται στο «Γ. Καραϊσκάκης» για να παρακολουθήσει το Ολυμπιακός - ΑΕΚ και να στηρίξει τους συμπαίκτες του.",
+"also": [],
+"id": "58510d02a165"
+},
+{
+"title": "Ολυμπιακός – ΑΕΚ: Ο Ρόκα με σκαστή κεφαλιά το 1-0 στο 20’ (vid)",
+"url": "https://www.sdna.gr/podosfairo/1499714_olympiakos-aek-o-roka-me-skasti-kefalia-1-0-sto-20-vid",
+"source": "sdna",
+"source_name": "SDNA",
+"official": false,
+"published": "2026-12-23T18:30+00:00",
+"sport": "football",
+"snippet": "Ο Ζοέλ Ρόκα άνοιξε το σκορ για τον Ολυμπιακό στο ντέρμπι με την ΑΕΚ, μόλις εννέα λεπτά μετά την είσοδό του στον αγωνιστικό χώρο.",
+"also": [],
+"id": "826c23bc8e52"
+},
+{
+"title": "Έρχεται καυτός Ιανουάριος για το Big 4: Πόσες μεταγραφές θα κάνουν Ολυμπιακός, Παναθηναϊκός, ΑΕΚ και ΠΑΟΚ",
+"url": "https://www.sdna.gr/monimes-stiles/paraskinia/1499670_erhetai-kaytos-ianoyarios-gia-big-4-poses-metagrafes-tha-kanoyn",
+"source": "sdna",
+"source_name": "SDNA",
+"official": false,
+"published": "2026-12-23T18:30+00:00",
+"sport": "football",
+"snippet": "Τρελές αποδόσεις για τις κινήσεις του ελληνικού Big 4!",
+"also": [],
+"id": "286376b8eb3e"
+},
+{
+"title": "Ολυμπιακός - ΑΕΚ: «Χρυσή» αλλαγή ο Ρόκα, έκανε το 1-0 με κεφαλιά (vid)",
+"url": "https://www.gazzetta.gr/football/superleague/2597787/olympiakos-aek-hrysi-allagi-o-roka-ekane-1-0-me-kefalia-vid",
+"source": "gazzetta",
+"source_name": "Gazzetta",
+"official": false,
+"published": "2026-12-23T18:30+00:00",
+"sport": "football",
+"snippet": "Σε «χρυσή» αλλαγή εξελίχθηκε ο Γιοέλ Ρόκα, αφού με κεφαλιά άνοιξε το σκορ για τον Ολυμπιακό απέναντι στην ΑΕΚ.",
+"also": [],
+"id": "22a68648a4ac"
+},
 {
 "title": "Ολυμπιακός – ΑΕΚ: Μπήκε αλλαγή και σκόραρε ο Ρόκα!",
 "url": "https://www.novasports.gr/sport/podosfairo/event/super-league-1/article/15306762/olympiakos-aek-mpike-allagi-kai-skorare-o-roka/",
@@ -13,6 +61,18 @@
 "snippet": "Προβάδισμα για τον Ολυμπιακό έδωσε στο 20′ ο Ζοέλ Ρόκα, στο εξ αναβολής ντέρμπι με την ΑΕΚ για τη 13η αγωνιστική της Stoiximan Super League. Ο Ισπανός άσος…",
 "also": [],
 "id": "446ee15430db"
+},
+{
+"title": "Ολυμπιακός – ΑΕΚ: Μπήκε αλλαγή και σκόραρε ο Ρόκα! (video)",
+"url": "https://www.novasports.gr/sport/podosfairo/event/super-league-1/article/15306762/olympiakos-aek-mpike-allagi-kai-skorare-o-roka-video/",
+"source": "novasports",
+"source_name": "Novasports",
+"official": false,
+"published": "2026-12-23T18:23+00:00",
+"sport": "football",
+"snippet": "Προβάδισμα για τον Ολυμπιακό έδωσε στο 20′ ο Ζοέλ Ρόκα, στο εξ αναβολής ντέρμπι με την ΑΕΚ για τη 13η αγωνιστική της Stoiximan Super League. Ο Ισπανός άσος…",
+"also": [],
+"id": "7f4a0da0c5ad"
 },
 {
 "title": "Ολυμπιακός - ΑΕΚ: Αναγκαστική αλλαγή ο Φορτούνης, στη θέση του ο Ρόκα",
@@ -155,7 +215,15 @@
 "published": "2026-12-23T17:39+00:00",
 "sport": "football",
 "snippet": "Ο τεχνικός της Καλαμάτας έκανε δηλώσεις κρατώντας μια φανέλα του Γάλλου άσου των Μεσσήνιων Άλεξ Γκεσάν.",
-"also": [],
+"also": [
+{
+"source": "ertsports",
+"source_name": "ERT Sports",
+"url": "https://www.ertsports.gr/omades/kalamata/xristofileas-oi-pithanotites-mas-me-ton-olympiako-einai-poly-mikres-alla-yparxoun/",
+"title": "Χριστοφιλέας: «Οι πιθανότητές μας με τον Ολυμπιακό είναι πολύ μικρές, αλλά υπάρχουν»",
+"published": "2026-12-23T18:23+00:00"
+}
+],
 "id": "1706cfb3b0aa"
 },
 {
@@ -5000,74 +5068,6 @@
 "snippet": "Ως την καλύτερη περίοδο του χρόνου χαρακτήρισε τα Χριστούγεννα ο Κόντι Μίλερ-ΜακΙντάιρ, καλώντας τον κόσμο να αφιερώσει χρόνο στους αγαπημένους του και να τους…",
 "also": [],
 "id": "8b66c3ddbfaa"
-},
-{
-"title": "Ολυμπιακός για εκλογή Φασούλα: «Ευχή μας είναι να προχωρήσουν με αξιοκρατία, διαφάνεια και ενωμένοι»",
-"url": "https://www.novasports.gr/sport/mpasket/event/basket-league/article/15302096/olympiakos-gia-eklogi-fasoula-eyxi-mas-einai-na-proxorisoun-me-aksiokratia-diafaneia-kai-enomenoi/",
-"source": "novasports",
-"source_name": "Novasports",
-"official": false,
-"published": "2026-12-20T22:30+00:00",
-"sport": "basket",
-"snippet": "Η ΚΑΕ Ολυμπιακός συνεχάρη τον Παναγιώτη Φασούλα για την εκλογή του στην προεδρία της Ελληνικής Ομοσπονδίας Καλαθοσφαίρισης, στέλνοντας παράλληλα μήνυμα για την…",
-"also": [
-{
-"source": "eurohoops",
-"source_name": "Eurohoops",
-"url": "https://www.eurohoops.net/el/heba-el/2053102/olimpiakos-gia-tin-eklogi-fasoula-efchi-mas-pros-ta-meli-tou-neou-d-s-ine-na-prochorisoun-me-axiokratia-diafania-ke-enomeni-gia-to-mellon-tou-athlimatos/",
-"title": "Ολυμπιακός μετά την εκλογή Φασούλα: “Tα μέλη του νέου ΔΣ να προχωρήσουν με αξιοκρατία, διαφάνεια και ενωμένοι”",
-"published": "2026-12-20T22:34+00:00"
-}
-],
-"id": "4ccf0c3f4f9e"
-},
-{
-"title": "Ολυμπιακός: Καρέ των άκρων και του Μπέιλι!",
-"url": "https://sportday.gr/blogs/christakos/369259_olympiakos-kare-ton-akron-kai-tou-mpeili.html",
-"source": "sportday",
-"source_name": "Sportday",
-"official": false,
-"published": "2026-12-20T21:45+00:00",
-"sport": "football",
-"snippet": "Ο Ολυμπιακός πήρε για πρώτη φορά πολλά πράγματα από τα άκρα του για να επιβληθεί του Παναιτωλικού, ενώ έδειξε πως έρχεται και ο Λίον Μπέιλι. Γράφει ο…",
-"also": [],
-"id": "0580a6ee5519"
-},
-{
-"title": "Νίκολιτς για μεταγραφές: «Θα συζητήσω αυτό το θέμα μετά τον Ολυμπιακό»",
-"url": "https://www.novasports.gr/sport/podosfairo/event/super-league-1/article/15301946/nikolits-gia-metagrafes-tha-syzitiso-ayto-to-thema-meta-ton-olympiako/",
-"source": "novasports",
-"source_name": "Novasports",
-"official": false,
-"published": "2026-12-20T21:45+00:00",
-"sport": "football",
-"snippet": "Μετά τη λήξη του αγώνα στη Θεσσαλονίκη μεταξύ της ΑΕΚ και του Άρη, ο Μάρκο Νίκολιτς τοποθετήθηκε στη συνέντευξη Τύπου για τις μεταγραφές της Ένωσης. Ο Σέρβος…",
-"also": [],
-"id": "7d40ad464aca"
-},
-{
-"title": "Βαθμολογία: Στο 9-0 ο Παναθηναϊκός, σταθερά δεύτερος ο Ολυμπιακός, ο ΠΑΟΚ ψάχνει σωσίβιο",
-"url": "https://www.sdna.gr/bolei/1498777_bathmologia-sto-9-0-o-panathinaikos-stathera-deyteros-o-olympiakos-o-paok-psahnei",
-"source": "sdna",
-"source_name": "SDNA",
-"official": false,
-"published": "2026-12-20T21:29+00:00",
-"sport": "general",
-"snippet": "Ολοταχώς για πρωταθλητής χειμώνα το τριφύλλι, ο Ολυμπιακός καλύπτει το χαμένο έδαφος και ο Πανιώνιος με τον Φλοίσβο από κοντά.",
-"also": [],
-"id": "484b1179fa85"
-},
-{
-"title": "Ίπσουιτς: Δύο πρώην προπονητές του Ολυμπιακού στη λίστα",
-"url": "https://www.gazzetta.gr/football/premier-league/2596927/ipsoyits-dyo-proin-proponites-toy-olympiakoy-sti-lista",
-"source": "gazzetta",
-"source_name": "Gazzetta",
-"official": false,
-"published": "2026-12-20T21:29+00:00",
-"sport": "football",
-"snippet": "Σύμφωνα με τον Guardian, δύο πρώην προπονητές του Ολυμπιακού είναι στη λίστα των πιθανών αντικαταστατών τον Γκάρι Ο'Νιλ στον πάγκο της Ίπσουιτς.",
-"also": [],
-"id": "ad5f1a641604"
 }
 ]
 }
