@@ -1,7 +1,31 @@
 {
-"generated_at": "2026-12-23T15:25:11+00:00",
+"generated_at": "2026-12-23T15:40:24+00:00",
 "count": 400,
 "items": [
+{
+"title": "Σενάρια για Σατοράνσκι και Ολυμπιακό!",
+"url": "https://www.novasports.gr/sport/mpasket/event/euroleague/article/15306249/senaria-gia-satoranski-kai-olympiako/",
+"source": "novasports",
+"source_name": "Novasports",
+"official": false,
+"published": "2026-12-23T15:34+00:00",
+"sport": "basket",
+"snippet": "Νέα δεδομένα προκύπτουν γύρω από το μέλλον του Τόμας Σατοράνσκι, καθώς ο Τσέχος γκαρντ φέρεται να βρίσκεται κοντά στην αποχώρησή του από τη Χάποελ Τελ Αβίβ…",
+"also": [],
+"id": "db68ea2ddb7f"
+},
+{
+"title": "Σατοράνσκι: Οι Ισπανοί τον συνδέουν με τον Ολυμπιακό",
+"url": "https://www.gazzetta.gr/basketball/euroleague/2597724/satoranski-oi-ispanoi-ton-syndeoyn-me-ton-olympiako",
+"source": "gazzetta",
+"source_name": "Gazzetta",
+"official": false,
+"published": "2026-12-23T15:28+00:00",
+"sport": "basket",
+"snippet": "Ο Ολυμπιακός θα μπορούσε να είναι ο νέος σταθμός στην καριέρα του Τόμας Σατοράνσκι, σύμφωνα με ισπανικό δημοσίευμα.",
+"also": [],
+"id": "72f5efbca09a"
+},
 {
 "title": "Water Polo League: O Πανιώνιος λύγισε τη Βουλιαγμένη, εύκολες νίκες για Ολυμπιακό και Παναθηναϊκό",
 "url": "https://www.ertsports.gr/alla-spor/polo/water-polo-league/water-polo-league-o-panionios-lygise-ti-vouliagmeni-eykoles-nikes-gia-olympiako-kai-panathinaiko/",
@@ -223,7 +247,15 @@
 "published": "2026-12-23T13:02+00:00",
 "sport": "basket",
 "snippet": "Ο Παναθηναϊκός AKTOR ανακοίνωσε πως ξεκίνησε η προπώληση των μεμονωμένων εισιτηρίων για το «αιώνιο« ντέρμπι με τον Ολυμπιακό στην Stoiximan GBL στις...",
-"also": [],
+"also": [
+{
+"source": "sportday",
+"source_name": "Sportday",
+"url": "https://sportday.gr/basket/369545_panathinaikos-archise-i-propolisi-ton-eisitirion-gia-to-ntermpi-me-ton-olympiako.html",
+"title": "Παναθηναϊκός: Άρχισε η προπώληση των εισιτηρίων για το ντέρμπι με τον Ολυμπιακό",
+"published": "2026-12-23T15:29+00:00"
+}
+],
 "id": "95304fdc54bb"
 },
 {
@@ -4997,30 +5029,6 @@
 "snippet": "Δύο απαιτητικές εκτός έδρας αποστολές και το ντέρμπι με τον Ολυμπιακό περιλαμβάνει το πρόγραμμα του Παναθηναϊκού στη Super League τον Ιανουάριο του 2027.",
 "also": [],
 "id": "218cae2b08bb"
-},
-{
-"title": "Πετράκης: «Φάνηκε και η ατομική ποιότητα του Ολυμπιακού - Εκτεθήκαμε από τα αβίαστα λάθη μας»",
-"url": "http://www.sport-fm.gr/article/5168980",
-"source": "sport-fm",
-"source_name": "Sport FM",
-"official": false,
-"published": "2026-12-20T17:11+00:00",
-"sport": "general",
-"snippet": "Όσα δήλωσε ο προπονητής του Παναιτωλικού, Γιώργος Πετράκης, μετά από την ήττα της ομάδας του στην έδρα του Ολυμπιακού.",
-"also": [],
-"id": "2c7f3a8d9aa4"
-},
-{
-"title": "Το τέταρτο γκολ του Ολυμπιακού απέναντι στον Παναιτωλικό (vid)",
-"url": "https://www.sdna.gr/podosfairo/1498705_tetarto-gkol-toy-olympiakoy-apenanti-ston-panaitoliko-vid",
-"source": "sdna",
-"source_name": "SDNA",
-"official": false,
-"published": "2026-12-20T17:03+00:00",
-"sport": "football",
-"snippet": "Έπειτα από ωραία κίνηση του Μπέιλι από τα δεξιά και γύρισμα για τον Μάριους, ο τελευταίος σκόραρε το 4ο τέρμα του Ολυμπιακού απέναντι στον...",
-"also": [],
-"id": "a88ef654b99b"
 }
 ]
 }
