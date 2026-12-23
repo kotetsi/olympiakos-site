@@ -1,7 +1,127 @@
 {
-"generated_at": "2026-12-23T18:13:00+00:00",
+"generated_at": "2026-12-23T18:28:10+00:00",
 "count": 400,
 "items": [
+{
+"title": "Ολυμπιακός – ΑΕΚ: Μπήκε αλλαγή και σκόραρε ο Ρόκα!",
+"url": "https://www.novasports.gr/sport/podosfairo/event/super-league-1/article/15306762/olympiakos-aek-mpike-allagi-kai-skorare-o-roka/",
+"source": "novasports",
+"source_name": "Novasports",
+"official": false,
+"published": "2026-12-23T18:23+00:00",
+"sport": "football",
+"snippet": "Προβάδισμα για τον Ολυμπιακό έδωσε στο 20′ ο Ζοέλ Ρόκα, στο εξ αναβολής ντέρμπι με την ΑΕΚ για τη 13η αγωνιστική της Stoiximan Super League. Ο Ισπανός άσος…",
+"also": [],
+"id": "446ee15430db"
+},
+{
+"title": "Ολυμπιακός - ΑΕΚ: Αναγκαστική αλλαγή ο Φορτούνης, στη θέση του ο Ρόκα",
+"url": "https://www.gazzetta.gr/football/superleague/2597781/olympiakos-aek-anagkastiki-allagi-o-fortoynis-sti-thesi-toy-o-roka",
+"source": "gazzetta",
+"source_name": "Gazzetta",
+"official": false,
+"published": "2026-12-23T18:17+00:00",
+"sport": "football",
+"snippet": "Αναγκαστική αλλαγή έγινε ο Κώστας Φορτούνης στα πρώτα λεπτά του ντέρμπι Ολυμπιακός - ΑΕΚ.",
+"also": [
+{
+"source": "sdna",
+"source_name": "SDNA",
+"url": "https://www.sdna.gr/podosfairo/1499711_olympiakos-aek-anagkastiki-allagi-o-fortoynis-sto-11-vid",
+"title": "Ολυμπιακός – ΑΕΚ: Αναγκαστική αλλαγή ο Φορτούνης στο 11’ (vid)",
+"published": "2026-12-23T18:23+00:00"
+}
+],
+"id": "7d9e931b2065"
+},
+{
+"title": "Ανησυχία στον Ολυμπιακό: Αναγκαστική αλλαγή ο Φορτούνης μόλις στο 11ο λεπτό του ντέρμπι",
+"url": "http://www.sport-fm.gr/article/5169709",
+"source": "sport-fm",
+"source_name": "Sport FM",
+"official": false,
+"published": "2026-12-23T18:17+00:00",
+"sport": "general",
+"snippet": "Πλήγμα για τον Ολυμπιακό από νωρίς στο ντέρμπι, καθώς ο Κώστας Φορτούνης αποχώρησε τραυματίας μετά από σύγκρουση με τον Κοϊτά, με τον Ρόκα να περνά στη θέση…",
+"also": [],
+"id": "0a5510faebb0"
+},
+{
+"title": "Και δεύτερη ελληνική ομάδα μετά τον Ολυμπιακό για Ρετζιάρδο",
+"url": "https://www.sdna.gr/monimes-stiles/paraskinia/1499701_kai-deyteri-elliniki-omada-meta-ton-olympiako-gia-retziardo",
+"source": "sdna",
+"source_name": "SDNA",
+"official": false,
+"published": "2026-12-23T18:15+00:00",
+"sport": "general",
+"snippet": "Σύμφωνα με πληροφορίες o Ολυμπιακός δεν είναι η μόνη ελληνική ομάδα που ενδιαφέρεται για την περίπτωση του Λούκα Ρετζιάρδο.",
+"also": [],
+"id": "dc79365be17c"
+},
+{
+"title": "Ολυμπιακός – ΑΕΚ: Τεράστια ευκαιρία με τον Ζότα Σίλβα στο 3’ (vid)",
+"url": "https://www.sdna.gr/podosfairo/1499703_olympiakos-aek-terastia-eykairia-me-ton-zota-silba-sto-3-vid",
+"source": "sdna",
+"source_name": "SDNA",
+"official": false,
+"published": "2026-12-23T18:14+00:00",
+"sport": "football",
+"snippet": "Ο Ολυμπιακός έφτασε πολύ κοντά στο να ανοίξει το σκορ απέναντι στην ΑΕΚ μόλις στο 3ο λεπτό της αναμέτρησης με τον Ζότα Σίλβα.",
+"also": [],
+"id": "8da623fafec5"
+},
+{
+"title": "Ολυμπιακός - ΑΕΚ: Οι μεγάλες ευκαιρίες με Ζότα και Ζίνι στο ξεκίνημα του ντέρμπι",
+"url": "https://www.gazzetta.gr/football/superleague/2597780/olympiakos-aek-oi-megales-eykairies-me-zota-kai-zini-sto-xekinima-toy",
+"source": "gazzetta",
+"source_name": "Gazzetta",
+"official": false,
+"published": "2026-12-23T18:14+00:00",
+"sport": "football",
+"snippet": "Τεράστιες ευκαιρίες για Ολυμπιακό και ΑΕΚ στα πρώτα λεπτά του ντέρμπι στο Φάληρο.",
+"also": [
+{
+"source": "sport-fm",
+"source_name": "Sport FM",
+"url": "http://www.sport-fm.gr/article/5169711",
+"title": "Mεγάλες ευκαιρίες από Ζότα και Ζίνι στο ξεκίνημα του Ολυμπιακός-ΑΕΚ",
+"published": "2026-12-23T18:24+00:00"
+}
+],
+"id": "706b3e262ecf"
+},
+{
+"title": "Ολυμπιακός – ΑΕΚ: Τραυματίστηκε και έγινε αναγκαστική αλλαγή ο Φορτούνης (video)",
+"url": "https://www.novasports.gr/sport/podosfairo/event/super-league-1/article/15306717/olympiakos-aek-traymatistike-kai-egine-anagkastiki-allagi-o-fortounis-video/",
+"source": "novasports",
+"source_name": "Novasports",
+"official": false,
+"published": "2026-12-23T18:13+00:00",
+"sport": "football",
+"snippet": "Μόλις 12 λεπτά πρόλαβε να αγωνιστεί στο εξ’ αναβολής ντέρμπι του Ολυμπιακού με την ΑΕΚ, για τη 13η αγωνιστική της Stoiximan Super League, ο Κώστας Φορτούνης. Ο…",
+"also": [
+{
+"source": "sportday",
+"source_name": "Sportday",
+"url": "https://sportday.gr/podosfairo/369577_olympiakos-aek-anagkastiki-allagi-o-fortounis.html",
+"title": "Ολυμπιακός-ΑΕΚ: Αναγκαστική αλλαγή ο Φορτούνης",
+"published": "2026-12-23T18:22+00:00"
+}
+],
+"id": "203717025ecd"
+},
+{
+"title": "Ολυμπιακός-ΑΕΚ: Ο λόγος που έμεινε εκτός ο Μάνταλος",
+"url": "https://sportday.gr/podosfairo/369571_olympiakos-aek-o-logos-pou-emeine-ektos-o-mantalos.html",
+"source": "sportday",
+"source_name": "Sportday",
+"official": false,
+"published": "2026-12-23T18:13+00:00",
+"sport": "football",
+"snippet": "Ο Πέτρος Μάνταλος θα απουσιάσει από το Ολυμπιακός - ΑΕΚ (23/12, 20:00), για τη 13η αγωνιστική της Stoiximan Super League. Γιατί έμεινε εκτός ο Έλληνας μέσος;",
+"also": [],
+"id": "ec955472165f"
+},
 {
 "title": "Χριστοφιλέας: «Οι πιθανότητες μας με τον Ολυμπιακό είναι πολύ λίγες αλλά υπάρχουν»-Το δώρο του Γκεσάν... on camera",
 "url": "http://www.sport-fm.gr/article/5169705",
@@ -53,6 +173,13 @@
 "source_name": "ERT Sports",
 "url": "https://www.ertsports.gr/super-league/live-olympiakos-aek-0-0-audio/",
 "title": "Live: Ολυμπιακός – ΑΕΚ 0-0 (audio)",
+"published": "2026-12-23T17:45+00:00"
+},
+{
+"source": "ertsports",
+"source_name": "ERT Sports",
+"url": "https://www.ertsports.gr/super-league/live-olympiakos-aek-1-0-audio/",
+"title": "Live: Ολυμπιακός – ΑΕΚ 1-0 (audio)",
 "published": "2026-12-23T17:45+00:00"
 }
 ],
@@ -147,7 +274,7 @@
 "id": "c71ed3f17a29"
 },
 {
-"title": "Ολυμπιακός – ΑΕΚ: Οι ενδεκάδες του ντέρμπι",
+"title": "Ολυμπιακός-ΑΕΚ: Οι ενδεκάδες του ντέρμπι",
 "url": "https://sportday.gr/podosfairo/369563_olympiakos-aek-oi-endekades-tou-ntermpi.html",
 "source": "sportday",
 "source_name": "Sportday",
@@ -4941,102 +5068,6 @@
 "snippet": "Σύμφωνα με τον Guardian, δύο πρώην προπονητές του Ολυμπιακού είναι στη λίστα των πιθανών αντικαταστατών τον Γκάρι Ο'Νιλ στον πάγκο της Ίπσουιτς.",
 "also": [],
 "id": "ad5f1a641604"
-},
-{
-"title": "Ρέλβας: «Δεν έχουμε την απαιτούμενη σταθερότητα – Έχουμε τη δύναμη απέναντι στον Ολυμπιακό!»",
-"url": "https://www.novasports.gr/sport/podosfairo/event/super-league-1/article/15301913/relvas-den-exoume-tin-apaitoumeni-statherotita-exoume-ti-dynami-apenanti-ston-olympiako/",
-"source": "novasports",
-"source_name": "Novasports",
-"official": false,
-"published": "2026-12-20T21:27+00:00",
-"sport": "football",
-"snippet": "Όλα όσα είπε ο Φελίπε Ρέλβας μετά τη λήξη του αγώνα στη Θεσσαλονίκη, αλλά και το επόμενο παιχνίδι με τον Ολυμπιακό (23/12, 20:00, MC Novasports.gr) στο Φάληρο…",
-"also": [],
-"id": "295348fbc7bb"
-},
-{
-"title": "Καλπάζει για τον τίτλο ο Παναθηναϊκός: Με υπερδιπλάσιες πιθανότητες τίτλου από τον Ολυμπιακό και πενταπλάσιες από την ΑΕΚ!",
-"url": "https://www.metrosport.gr/kalpazei-gia-ton-titlo-o-panathinaikos-me-yperdiplasies-pithanotites-titloy-apo-ton-olympiako-kai-pentaplasies-apo-tin-aek-1337744",
-"source": "metrosport",
-"source_name": "Metrosport",
-"official": false,
-"published": "2026-12-20T21:20+00:00",
-"sport": "football",
-"snippet": "Ο Παναθηναϊκός, μετά τη 14η νίκη του σε 15 αγωνιστικές, εδραιώνεται στην κορυφή της Stoiximan Super League και σύμφωνα με τον αλγόριθμο του ...",
-"also": [],
-"id": "2d32b98e4a7f"
-},
-{
-"title": "Ρέλβας: «Αφήνουμε πίσω το σημερινό παιχνίδι, τώρα έχουμε τον Ολυμπιακό»",
-"url": "https://www.sdna.gr/podosfairo/1498779_relbas-afinoyme-piso-simerino-paihnidi-tora-ehoyme-ton-olympiako",
-"source": "sdna",
-"source_name": "SDNA",
-"official": false,
-"published": "2026-12-20T20:59+00:00",
-"sport": "football",
-"snippet": "Στην ανάγκη της ΑΕΚ να αποκτήσει σταθερότητα στην απόδοσή της αναφέρθηκε ο Φελίπε Ρέλβας, στρέφοντας την προσοχή του στο ντέρμπι με τον Ολυμπιακό.",
-"also": [],
-"id": "d04dfe871291"
-},
-{
-"title": "Νίκολιτς: «Πείτε μου έναν επιθετικό μας που ήταν σε καλή μέρα, ήρωας ο Στρακόσα - Πρώτα Ολυμπιακός, μετά μεταγραφές»",
-"url": "http://www.sport-fm.gr/article/5169032",
-"source": "sport-fm",
-"source_name": "Sport FM",
-"official": false,
-"published": "2026-12-20T20:30+00:00",
-"sport": "football",
-"snippet": "Στην πολύ κακή επιθετική λειτουργία της ΑΕΚ στάθηκε ο Μάρκο Νίκολιτς στη συνέντευξη Τύπου μετά την ισοπαλία της Ένωσης με τον Άρη (0-0) μέσα στη Θεσσαλονίκη.",
-"also": [],
-"id": "79d0c6648f6f"
-},
-{
-"title": "Νίκολιτς: «Στο τελευταίο τρίτο οι αποφάσεις μας δεν ήταν σωστές - Πρώτα ο Ολυμπιακός, μετά οι μεταγραφές»",
-"url": "https://www.sdna.gr/podosfairo/1498760_nikolits-sto-teleytaio-trito-oi-apofaseis-mas-den-itan-sostes-prota-o-olympiakos",
-"source": "sdna",
-"source_name": "SDNA",
-"official": false,
-"published": "2026-12-20T20:15+00:00",
-"sport": "football",
-"snippet": "Ο Μάρκο Νίκολιτς μίλησε στη συνέντευξη Τύπου για το πρόβλημα που αντιμετώπισε η ΑΕΚ στο τελευταίο μισό του αντιπάλου, ενώ χαρακτήρισε ήρωα της...",
-"also": [],
-"id": "4375979f34b0"
-},
-{
-"title": "Φαβορί για τον τίτλο ο Παναθηναϊκός – Ανέβηκε ο Ολυμπιακός, έπεσε η ΑΕΚ!",
-"url": "https://www.novasports.gr/sport/podosfairo/event/super-league-1/article/15301724/favori-gia-ton-titlo-o-panathinaikos-anevike-o-olympiakos-epese-i-aek/",
-"source": "novasports",
-"source_name": "Novasports",
-"official": false,
-"published": "2026-12-20T20:06+00:00",
-"sport": "football",
-"snippet": "Η 15η αγωνιστική της Stoiximan Super League έφερε νέα δεδομένα στη μάχη για την πρώτη θέση, με τον Παναθηναϊκό να ενισχύει τη θέση του. Παναθηναϊκός – Ηρακλής…",
-"also": [],
-"id": "2acd01a69e61"
-},
-{
-"title": "Μάντσεστερ Γιουνάιτεντ: Ο απροσδόκητος... καημός θρύλου της Ρεάλ Μαδρίτης",
-"url": "https://www.gazzetta.gr/football/premier-league/2596909/mantsester-gioynaitent-o-aprosdokitos-kaimos-thryloy-tis-real",
-"source": "gazzetta",
-"source_name": "Gazzetta",
-"official": false,
-"published": "2026-12-20T20:04+00:00",
-"sport": "football",
-"snippet": "Η Μάντσεστερ Γιουνάιτεντ βιώνει μία από τις πιο δύσκολες περιόδους της ιστορίας της και η αγωνιστική της εικόνα έχει γίνει αντικείμενο συζήτησης σε ολόκληρο…",
-"also": [],
-"id": "f7bf1257acf0"
-},
-{
-"title": "Η ΑΕΚ έβαλε δύσκολα στον εαυτό της και την Τετάρτη μπορεί να είναι εκτός πρωταθλήματος!",
-"url": "https://sportime.gr/podosfairo/i-aek-evale-diskola-ston-eafto-tis-ke-tin-tetarti-bori-na-ine-ektos-protathlimatos?utm_source=rss&utm_medium=feed&utm_campaign=feed_all",
-"source": "sportime",
-"source_name": "Sportime",
-"official": false,
-"published": "2026-12-20T19:59+00:00",
-"sport": "football",
-"snippet": "Η ισοπαλία με τον Άρη έφερε την ΑΕΚ στο -9 από τον Παναθηναϊκό και μετέτρεψε το ντέρμπι με τον Ολυμπιακό στο Καραϊσκάκη σε παιχνίδι επιβίωσης.",
-"also": [],
-"id": "0b75f5e5e60d"
 }
 ]
 }
