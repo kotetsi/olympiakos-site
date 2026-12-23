@@ -1,5 +1,5 @@
 {
-"generated_at": "2026-12-23T09:50:24+00:00",
+"generated_at": "2026-12-23T10:05:37+00:00",
 "count": 400,
 "items": [
 {
@@ -151,7 +151,15 @@
 "published": "2026-12-23T08:27+00:00",
 "sport": "football",
 "snippet": "Στη θητεία του στον πάγκο του Ολυμπιακού αναφέρθηκε ο Ντιέγκο Μαρτίνεθ, αποκαλύπτοντας το παρασκήνιο της αποχώρησής του από τους Πειραιώτες και...",
-"also": [],
+"also": [
+{
+"source": "novasports",
+"source_name": "Novasports",
+"url": "https://www.novasports.gr/sport/mpasket/event/euroleague/article/15305814/martineth-o-olympiakos-einai-stin-ellada-o-ti-einai-i-real-madritis-stin-ispania/",
+"title": "Μαρτίνεθ: «Ο Ολυμπιακός είναι στην Ελλάδα ό,τι είναι η Ρεάλ Μαδρίτης στην Ισπανία!»",
+"published": "2026-12-23T10:01+00:00"
+}
+],
 "id": "b6fe5ac7a5b7"
 },
 {
