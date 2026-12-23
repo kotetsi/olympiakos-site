@@ -1,7 +1,87 @@
 {
-"generated_at": "2026-12-23T20:29:59+00:00",
+"generated_at": "2026-12-23T20:45:11+00:00",
 "count": 400,
 "items": [
+{
+"title": "Ρέτσος: «Έχουμε την ευθύνη, αλλά υπάρχει χρόνος…»",
+"url": "https://www.novasports.gr/sport/podosfairo/event/super-league-1/article/15307240/retsos-exoume-tin-eythyni-alla-yparxei-xronos/",
+"source": "novasports",
+"source_name": "Novasports",
+"official": false,
+"published": "2026-12-23T20:43+00:00",
+"sport": "football",
+"snippet": "Τόνισε πως ο Ολυμπιακός δεν έπρεπε να επιτρέψει στην ΑΕΚ να μπει στην περιοχή του στο φινάλε του ντέρμπι, μετά το 1-1 στο «Γ. Καραϊσκάκης». «Θα έπρεπε να…",
+"also": [],
+"id": "716be72e9956"
+},
+{
+"title": "Ολυμπιακός - ΑΕΚ 1-1: Οι δηλώσεις του Ρέτσου μετά το ντέρμπι",
+"url": "https://www.gazzetta.gr/football/superleague/2597835/olympiakos-aek-1-1-oi-diloseis-toy-retsoy-meta-ntermpi",
+"source": "gazzetta",
+"source_name": "Gazzetta",
+"official": false,
+"published": "2026-12-23T20:40+00:00",
+"sport": "football",
+"snippet": "Οι δηλώσεις του αρχηγού του Ολυμπιακού Παναγιώτη Ρέτσου μετά το 1-1 με την ΑΕΚ.",
+"also": [],
+"id": "0d42dafb045f"
+},
+{
+"title": "Αλγκουαθίλ: «Κάποιοι δεν στάθηκαν στο ύψος των περιστάσεων…»",
+"url": "https://www.novasports.gr/sport/podosfairo/event/super-league-1/article/15307204/algkouathil-kapoioi-den-stathikan-sto-ypsos-ton-peristaseon/",
+"source": "novasports",
+"source_name": "Novasports",
+"official": false,
+"published": "2026-12-23T20:35+00:00",
+"sport": "football",
+"snippet": "Οι δηλώσεις του Βάσκου τεχνικού των «ερυθρόλευκων» άφησαν πολλές αιχμές για το μέλλον κάποιων στον Ολυμπιακό.Αναλυτικά όσα δήλωσε: «Η αίσθηση που έχουμε είναι…",
+"also": [],
+"id": "b9497ed3f6bd"
+},
+{
+"title": "Το γκολ του Ρότα στο 98' που λύτρωσε την ΑΕΚ και πλήγωσε τον Ολυμπιακό",
+"url": "http://www.sport-fm.gr/article/5169742",
+"source": "sport-fm",
+"source_name": "Sport FM",
+"official": false,
+"published": "2026-12-23T20:31+00:00",
+"sport": "football",
+"snippet": "Τρομερό φινάλε στο ντέρμπι της ΑΕΚ με τον Ολυμπιακό, με την Ένωση να βρίσκει το γκολ της ισοφάρισης στο 90'+8' με τον Λάζαρο Ρότα.",
+"also": [],
+"id": "6ec577e54b47"
+},
+{
+"title": "Τα highlights από το συναρπαστικό ντέρμπι του Ολυμπιακού με την ΑΕΚ",
+"url": "http://www.sport-fm.gr/article/5169739",
+"source": "sport-fm",
+"source_name": "Sport FM",
+"official": false,
+"published": "2026-12-23T20:31+00:00",
+"sport": "general",
+"snippet": "Το βίντεο με τα καλύτερα στιγμιότυπα από το συναρπαστικό ντέρμπι του Ολυμπιακού με την ΑΕΚ!",
+"also": [
+{
+"source": "gazzetta",
+"source_name": "Gazzetta",
+"url": "https://www.gazzetta.gr/football/superleague/2597832/olympiakos-aek-1-1-ta-highlights-toy-sygklonistikoy-ntermpi",
+"title": "Ολυμπιακός - ΑΕΚ 1-1: Τα highlights του συγκλονιστικού ντέρμπι",
+"published": "2026-12-23T20:35+00:00"
+}
+],
+"id": "0b4b218cc202"
+},
+{
+"title": "Ολυμπιακός – ΑΕΚ: Η κίνηση του Ρότα προς την εξέδρα των «ερυθρόλευκων» μετά το 1-1!",
+"url": "https://sportime.gr/podosfairo/olimpiakos-aek-i-kinisi-tou-rota-pros-tin-exedra-ton-erithrolefkon-meta-to-1-1?utm_source=rss&utm_medium=feed&utm_campaign=feed_all",
+"source": "sportime",
+"source_name": "Sportime",
+"official": false,
+"published": "2026-12-23T20:29+00:00",
+"sport": "football",
+"snippet": "Ο Λάζαρος Ρότα ισοφάρισε για την ΑΕΚ στο 97' του ντέρμπι με τον Ολυμπιακό και πανηγύρισε δείχνοντας το σήμα της Ένωσης στους οπαδούς των Πειραιωτών.",
+"also": [],
+"id": "37f434e90f16"
+},
 {
 "title": "Αντύπας: «Αυτοκτονία για Ολυμπιακό, ανεπίτρεπτο να δέχεται δύο φάσεις στις καθυστερήσεις»",
 "url": "http://www.sport-fm.gr/article/5169744",
@@ -111,6 +191,18 @@
 "id": "d95d447c406a"
 },
 {
+"title": "Ολυμπιακός – ΑΕΚ 1-1: Ρόκα και Ρότα έκριναν το ντέρμπι! (highlights)",
+"url": "https://www.novasports.gr/sport/podosfairo/event/super-league-1/article/15306925/olympiakos-aek-1-1-roka-kai-rota-ekrinan-to-ntermpi-highlights/",
+"source": "novasports",
+"source_name": "Novasports",
+"official": false,
+"published": "2026-12-23T20:06+00:00",
+"sport": "football",
+"snippet": "Ολυμπιακός και ΑΕΚ μοιράστηκαν από έναν βαθμό στο εξ’ αναβολής ντέρμπι της 13ης αγωνιστικής της Stoiximan Super League. Ο Ολυμπιακός προηγήθηκε με τον Ρόκα στο…",
+"also": [],
+"id": "d7cd28f7b1c0"
+},
+{
 "title": "Χριστουγεννιάτικο δώρο από Ρότα σε Παναθηναϊκό: Στο -6 ο Ολυμπιακός, στο -8 η ΑΕΚ μετά το Χ στο Φάληρο",
 "url": "https://www.metrosport.gr/christoygenniatiko-doro-apo-rota-se-panathinaiko-sto-6-o-olympiakos-sto-8-i-aek-meta-to-ch-sto-faliro-1338096",
 "source": "metrosport",
@@ -191,6 +283,18 @@
 "id": "f06b03fbda98"
 },
 {
+"title": "Ολυμπιακός - ΑΕΚ 1-1",
+"url": "https://www.sdna.gr/podosfairo/1499747_olympiakos-aek-1-1",
+"source": "sdna",
+"source_name": "SDNA",
+"official": false,
+"published": "2026-12-23T20:01+00:00",
+"sport": "football",
+"snippet": "Η ΑΕΚ δεν άξιζε να χάσει στο Καραϊσκάκη και ο Ρότα απέδωσε δικαιοσύνη με μπάζερ μπίτερ! Το 1-1 αφήνει ζωντανή την Ένωση και στέλνει τον Παναθηναϊκό...",
+"also": [],
+"id": "3dcda3026bb0"
+},
+{
 "title": "Superleague, η βαθμολογία: Ο Ολυμπιακός στο -6 από την κορυφή, στο -8 η ΑΕΚ!",
 "url": "https://www.gazzetta.gr/football/superleague/2597817/superleague-i-bathmologia-o-olympiakos-sto-6-apo-tin-koryfi-sto-8-i",
 "source": "gazzetta",
@@ -211,7 +315,15 @@
 "published": "2026-12-23T20:00+00:00",
 "sport": "football",
 "snippet": "Με γκολ του Ρότα στο 90+8΄ η ΑΕΚ έφυγε με τον βαθμό από την έδρα του Ολυμπιακού, στο εξ αναβολής ντέρμπι της 13ης αγωνιστικής της Stoiximan Super League! O…",
-"also": [],
+"also": [
+{
+"source": "gazzetta",
+"source_name": "Gazzetta",
+"url": "https://www.gazzetta.gr/football/superleague/2597833/olympiakos-aek-i-entasi-ston-agonistiko-horo-meta-gkol-toy-rota",
+"title": "Ολυμπιακός - ΑΕΚ: Η ένταση στον αγωνιστικό χώρο μετά το γκολ του Ρότα",
+"published": "2026-12-23T20:40+00:00"
+}
+],
 "id": "26effc40ced7"
 },
 {
@@ -242,6 +354,18 @@
 "id": "51da9b7e7c1b"
 },
 {
+"title": "Ολυμπιακός – ΑΕΚ 1-1: Γκολ ο Ρότα – Ένταση στο «Γ. Καραϊσκάκης»! (video)",
+"url": "https://www.novasports.gr/sport/podosfairo/event/super-league-1/article/15307060/olympiakos-aek-1-1-gkol-o-rota-entasi-sto-g-karaiskakis-video/",
+"source": "novasports",
+"source_name": "Novasports",
+"official": false,
+"published": "2026-12-23T20:00+00:00",
+"sport": "football",
+"snippet": "Με γκολ του Ρότα στο 90+8΄ η ΑΕΚ έφυγε με τον βαθμό από την έδρα του Ολυμπιακού, στο εξ αναβολής ντέρμπι της 13ης αγωνιστικής της Stoiximan Super League! O…",
+"also": [],
+"id": "349b8cd73f61"
+},
+{
 "title": "Ολυμπιακός – ΑΕΚ: Ζήτησε πέναλτι η Ένωση, επιθετικό φάουλ η απόφαση Στίλερ μέσω VAR",
 "url": "https://www.novasports.gr/sport/podosfairo/event/super-league-1/article/15307048/olympiakos-aek-zitise-penalti-i-enosi-epithetiko-faoul-i-apofasi-stiler-meso-var/",
 "source": "novasports",
@@ -252,6 +376,18 @@
 "snippet": "Παράβαση πέναλτι ζήτησε η ΑΕΚ στις καθυστερήσεις του Ολυμπιακός – ΑΕΚ, για χέρι του Μπρούνο σε φάση μέσα στην περιοχή. Οι παίκτες της Ένωσης διαμαρτυρήθηκαν…",
 "also": [],
 "id": "e782f449a7b6"
+},
+{
+"title": "Ολυμπιακός – ΑΕΚ: Ζήτησε πέναλτι η Ένωση, επιθετικό φάουλ η απόφαση Στίλερ μέσω VAR (video)",
+"url": "https://www.novasports.gr/sport/podosfairo/event/super-league-1/article/15307048/olympiakos-aek-zitise-penalti-i-enosi-epithetiko-faoul-i-apofasi-stiler-meso-var-video/",
+"source": "novasports",
+"source_name": "Novasports",
+"official": false,
+"published": "2026-12-23T19:56+00:00",
+"sport": "football",
+"snippet": "Παράβαση πέναλτι ζήτησε η ΑΕΚ στις καθυστερήσεις του Ολυμπιακός – ΑΕΚ, για χέρι του Μπρούνο σε φάση μέσα στην περιοχή. Οι παίκτες της Ένωσης διαμαρτυρήθηκαν…",
+"also": [],
+"id": "9d5c383dbfdd"
 },
 {
 "title": "ΑΕΚ: Πότε και με ποιον παίζει ξανά μετά το ντέρμπι με τον Ολυμπιακό",
@@ -4970,126 +5106,6 @@
 "snippet": "Οι Αγγελόπουλοι είδαν στο ΣΕΦ τον Κρις και τον Κάρλικ Τζόουνς. Τι έδειξε η Παρτίζαν για τον γκαρντ που λείπει από τον Ολυμπιακό.",
 "also": [],
 "id": "e76881ecf0fc"
-},
-{
-"title": "Τζόζεφ: «Βρήκα κίνητρο στον Ολυμπιακό»",
-"url": "https://www.novasports.gr/sport/mpasket/event/basket-league/article/15302568/tzozef-vrika-kinitro-ston-olympiako/",
-"source": "novasports",
-"source_name": "Novasports",
-"official": false,
-"published": "2026-12-21T10:21+00:00",
-"sport": "basket",
-"snippet": "Ο 35χρονος παίκτης μίλησε στη «Meridian Sport» για τη νίκη των Πειραιωτών επί της Παρτιζάν, αλλά και για την παρουσία του στους πρωταθλητές Ευρώπης. Αναλυτικά…",
-"also": [],
-"id": "26e9588eb5b5"
-},
-{
-"title": "Κόρι Τζόσεφ για Ολυμπιακό: “Η ομάδα, οι συμπαίκτες και οι φίλαθλοι με βοήθησαν να βρω κίνητρο”",
-"url": "https://www.eurohoops.net/el/euroleague-el-2/2053252/kori-tzosef-gia-olimpiako-i-omada-i-simpektes-ke-i-filathli-me-voithisan-na-vro-kinitro/",
-"source": "eurohoops",
-"source_name": "Eurohoops",
-"official": false,
-"published": "2026-12-21T10:19+00:00",
-"sport": "basket",
-"snippet": "Ο Κόρι Τζόσεφ παραχώρησε συνέντευξη σε σερβική ιστοσελίδα και μίλησε για τον Ολυμπιακό και την πολύ μεστή σεζόν που πραγματοποιεί μετά την κατάκτηση της…",
-"also": [],
-"id": "5c5849531702"
-},
-{
-"title": "Ανακοίνωση θέσεων για άτομα με οπτική αναπηρία στον αγώνα με την ΑΕΚ",
-"url": "https://www.olympiacos.org/2026/12/21/anakoinosi-theseon-gia-atoma-me-optiki-anapiria-ston-agona-me-tin-aek-7/",
-"source": "olympiacos-org",
-"source_name": "Olympiacos.org",
-"official": true,
-"published": "2026-12-21T10:08+00:00",
-"sport": "football",
-"snippet": "Ενημέρωση για τις θέσεις ατόμων με οπτική αναπηρία στο ματς Ολυμπιακός – ΑΕΚ στο «Γ. Καραϊσκάκης».",
-"also": [],
-"id": "edc274036ae2"
-},
-{
-"title": "Η απόφαση του Ολυμπιακού για Ντόρσεϊ, το “ξυπνητήρι” του Παναθηναϊκού και ο Βαλαντσιούνας | PullUp",
-"url": "https://www.eurohoops.net/el/trademarks-el/2053278/i-apofasi-tou-olimpiakou-gia-ntorsei-to-xipnitiri-tou-panathinaikou-ke-o-valantsiounas-pullup/",
-"source": "eurohoops",
-"source_name": "Eurohoops",
-"official": false,
-"published": "2026-12-21T10:03+00:00",
-"sport": "basket",
-"snippet": "Στο 13ο επεισόδιο του PullUp, Χρήστος Καούρης και Φώτης Κατσικάρης αναλύουν την υπόθεση Ντόρσεϊ, τα ερχόμενα ματς Ολυμπιακού και Παναθηναϊκού και πολλά άλλα…",
-"also": [],
-"id": "7de292e7a74e"
-},
-{
-"title": "Ολυμπιακός-ΑΕΚ: Ο elite Γερμανός διαιτητής που επιστρέφει στο Καραϊσκάκη και η προϊστορία",
-"url": "https://www.metrosport.gr/olympiakos-aek-o-elite-germanos-diaititis-poy-epistrefei-sto-karaiskaki-kai-i-proistoria-1337774",
-"source": "metrosport",
-"source_name": "Metrosport",
-"official": false,
-"published": "2026-12-21T09:45+00:00",
-"sport": "football",
-"snippet": "Τον Τομπίας Στίλερ επέλεξε η ΚΕΔ για να διευθύνει το εξ αναβολής ντέρμπι ανάμεσα στον Ολυμπιακό και την ΑΕΚ, στο πλαίσιο της 13ης αγωνιστικής της ...",
-"also": [],
-"id": "90d07c708f1e"
-},
-{
-"title": "Ολυμπιακός: Οι διαιτητές του αγώνα στο Μόναχο",
-"url": "https://www.novasports.gr/sport/mpasket/event/euroleague/article/15302585/olympiakos-oi-diaitites-tou-agona-sto-monaxo/",
-"source": "novasports",
-"source_name": "Novasports",
-"official": false,
-"published": "2026-12-21T09:44+00:00",
-"sport": "basket",
-"snippet": "Την αναμέτρηση της Τρίτης θα σφυρίξουν οι Σάσα Πουκλ (Σλοβενία), Μιλιβόγε Γιόβτσιτς (Σερβία) και Σέρχιο Μανουέλ (Ισπανία). Οι Βαυαροί βρίσκονται στη 18η θέση…",
-"also": [],
-"id": "20dcc505989b"
-},
-{
-"title": "Γιατί η ΑΕΚ θέλει νίκη του Ολυμπιακού στα Λιόσια",
-"url": "https://sportime.gr/aek/tora-i-aek-theli-niki-tou-olimpiakou-sto-gipedo-tis?utm_source=rss&utm_medium=feed&utm_campaign=feed_all",
-"source": "sportime",
-"source_name": "Sportime",
-"official": false,
-"published": "2026-12-21T09:40+00:00",
-"sport": "general",
-"snippet": "Η ΑΕΚ έχει νικήσει τη Μύκονο και τον Ηρακλή, αλλά βρίσκεται πίσω τους. Πώς τη βοηθούν ο Ολυμπιακός και ο Βίκος αν νικήσει κι εκείνη στην Πάτρα.",
-"also": [],
-"id": "a7605a391777"
-},
-{
-"title": "Euroleague: Με Πουκλ το Μπάγερν Μονάχου-Ολυμπιακός",
-"url": "https://www.sdna.gr/mpasket/1498925_euroleague-me-poykl-mpagern-monahoy-olympiakos",
-"source": "sdna",
-"source_name": "SDNA",
-"official": false,
-"published": "2026-12-21T09:39+00:00",
-"sport": "basket",
-"snippet": "Γνωστοί έγιναν οι διαιτητές για το παιχνίδι της Μπάγερν Μονάχου με τον Ολυμπιακό, με τον Σάσα Πουκλ να ορίζεται στην αναμέτρηση.",
-"also": [],
-"id": "61369061ebae"
-},
-{
-"title": "Ολυμπιακός: Η προσοχή στρέφεται στην ΑΕΚ",
-"url": "https://www.novasports.gr/sport/podosfairo/event/super-league-1/article/15302537/olympiakos-i-prosoxi-strefetai-stin-aek/",
-"source": "novasports",
-"source_name": "Novasports",
-"official": false,
-"published": "2026-12-21T09:35+00:00",
-"sport": "football",
-"snippet": "Οι Πειραιώτες προέρχονται από τη νίκη 4-0 επί του Παναιτωλικού και θέλει το τρίποντο στο συγκεκριμένο ματς, προκειμένου να μειώσει τη διαφορά του από την…",
-"also": [],
-"id": "cd7228e6d7f6"
-},
-{
-"title": "Ολυμπιακός: Υπάρχει εξήγηση που ο Ιμανόλ δεν έμεινε ικανοποιημένος",
-"url": "https://sportday.gr/podosfairo/369270_olympiakos-yparchei-eksigisi-pou-o-imanol-den-emeine-ikanopoiimenos.html",
-"source": "sportday",
-"source_name": "Sportday",
-"official": false,
-"published": "2026-12-21T09:30+00:00",
-"sport": "football",
-"snippet": "Νίκη με 4-0 και γίνεται ο προπονητής να έχει παράπονα; Ναι, ο Ιμανόλ Αλγουαθίλ ήθελε κι άλλα γκολ κόντρα στον Παναιτωλικό και υπάρχει εξήγηση γι'αυτό.",
-"also": [],
-"id": "4e6b692751ba"
 }
 ]
 }
