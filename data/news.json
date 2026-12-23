@@ -1,7 +1,19 @@
 {
-"generated_at": "2026-12-23T14:24:21+00:00",
+"generated_at": "2026-12-23T14:39:31+00:00",
 "count": 400,
 "items": [
+{
+"title": "Ολυμπιακός: Ο Φορτούνης ισοφαρίζει τον Γιώργο Σιδέρη με μία συμμετοχή απέναντι στην ΑΕΚ",
+"url": "https://www.sdna.gr/podosfairo/1499620_olympiakos-o-fortoynis-isofarizei-ton-giorgo-sideri-me-mia-symmetohi-apenanti",
+"source": "sdna",
+"source_name": "SDNA",
+"official": false,
+"published": "2026-12-23T14:25+00:00",
+"sport": "football",
+"snippet": "Μία συμμετοχή χωρίζει τον Κώστα Φορτούνη από τον θρυλικό Γιώργο Σιδέρη και δύο γκολ από τον σπουδαίο Ζιοβάνι στην ιστορική κατάταξη του Ολυμπιακού.",
+"also": [],
+"id": "af5b59e6f1a4"
+},
 {
 "title": "Αλμπέρτο Πολέτι: Πέθανε ο παλαίμαχος τερματοφύλακας που είχε περάσει από τον Ολυμπιακό",
 "url": "https://sportday.gr/podosfairo/369535_almperto-poleti-pethane-o-palaimachos-termatofylakas-pou-eiche-perasei-apo-ton-olympiako.html",
@@ -5009,18 +5021,6 @@
 "snippet": "Έκανε το καθήκον του ο Ολυμπιακός πριν από το ντέρμπι με την ΑΕΚ, αφού επικράτησε με 4-0 του Παναιτωλικού στο \"Γεώργιος Καραϊσκάκης\" για την 15η αγωνιστική της…",
 "also": [],
 "id": "6341e15ef100"
-},
-{
-"title": "Ολυμπιακός - Παναιτωλικός 4-0",
-"url": "https://www.sdna.gr/podosfairo/1498699_olympiakos-panaitolikos-4-0",
-"source": "sdna",
-"source_name": "SDNA",
-"official": false,
-"published": "2026-12-20T16:51+00:00",
-"sport": "football",
-"snippet": "Εύκολη Κυριακή για τον Ολυμπιακό που με τον Αρμάντο Γκονζάλες σε κέφια (2 γκολ) νίκησε χαλαρά τον Παναιτωλικό με 4-0. Φορτούνης, Μάριους τα άλλα...",
-"also": [],
-"id": "2e46006a0110"
 }
 ]
 }
