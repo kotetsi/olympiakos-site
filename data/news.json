@@ -1,7 +1,31 @@
 {
-"generated_at": "2026-12-23T13:53:45+00:00",
+"generated_at": "2026-12-23T14:09:12+00:00",
 "count": 400,
 "items": [
+{
+"title": "Ολυμπιακός – ΑΕΚ: Τα δύο διλήμματα του Ιμανόλ για την ενδεκάδα και το sold out στο Καραϊσκάκη",
+"url": "https://www.sdna.gr/podosfairo/1499618_olympiakos-aek-ta-dyo-dilimmata-toy-imanol-gia-tin-endekada-kai-sold-out-sto",
+"source": "sdna",
+"source_name": "SDNA",
+"official": false,
+"published": "2026-12-23T14:03+00:00",
+"sport": "football",
+"snippet": "Ο Ολυμπιακός υποδέχεται την ΑΕΚ (23/12, 20:00) σε ένα κατάμεστο «Γ. Καραϊσκάκης», με τον Ιμανόλ Αλγκουαθίλ να έχει καταλήξει σε μεγάλο βαθμό στα...",
+"also": [],
+"id": "8096ad8882ff"
+},
+{
+"title": "Ολυμπιακός: Το βίντεο της ΚΑΕ για το «διπλό» στο Μόναχο!",
+"url": "https://www.novasports.gr/sport/mpasket/event/euroleague/article/15305983/olympiakos-to-vinteo-tis-kae-gia-to-diplo-sto-monaxo/",
+"source": "novasports",
+"source_name": "Novasports",
+"official": false,
+"published": "2026-12-23T13:40+00:00",
+"sport": "basket",
+"snippet": "Ο Ολυμπιακός επέστρεψε στην Αθήνα με τη νίκη επί της Μπάγερν Μονάχου για τη 19η Αγωνιστική της EuroLeague και παραμένει στο… ρετιρέ του βαθμολογικού πίνακα…",
+"also": [],
+"id": "405b1e88b7e9"
+},
 {
 "title": "Ολυμπιακός: Η σημασία του +5 από την ΑΕΚ",
 "url": "https://sportday.gr/podosfairo/369531_olympiakos-i-simasia-tou-5-apo-tin-aek.html",
@@ -5005,30 +5029,6 @@
 "snippet": "Ο Ολυμπιακός προσπέρασε με άνεση το εμπόδιο του Παναιτωλικού στο ματς της 15ης αγωνιστικής της Stoiximan Super League, επικρατώντας 4-0. Σκόρερ οι Γκονζάλες…",
 "also": [],
 "id": "c7bf296175d9"
-},
-{
-"title": "Ζέστανε τις μηχανές με τεσσάρα ο Ολυμπιακός και... μάρσαρε για την ΑΕΚ!",
-"url": "http://www.sport-fm.gr/article/5168961",
-"source": "sport-fm",
-"source_name": "Sport FM",
-"official": false,
-"published": "2026-12-20T16:51+00:00",
-"sport": "football",
-"snippet": "Με τον Γκονσάλες να δείχνει τον δρόμο με τα δύο γκολ του, ο Ολυμπιακός επικράτησε 4-0 του Παναιτωλικού στο Φάληρο και ζεστάθηκε για το ντέρμπι με την ΑΕΚ.",
-"also": [],
-"id": "f3d808233bf3"
-},
-{
-"title": "Ολυμπιακός – Παναιτωλικός 4-0: Μπήκε σε… Fortounis mode και καθαρίζει για πλάκα!",
-"url": "https://sportday.gr/podosfairo/369224_olympiakos-panaitolikos-4-0-mpike-se-fortounis-mode-kai-katharizei-gia-plaka.html",
-"source": "sportday",
-"source_name": "Sportday",
-"official": false,
-"published": "2026-12-20T16:51+00:00",
-"sport": "football",
-"snippet": "Ο Ολυμπιακός νίκησε 4-0 τον Παναιτωλικό παίζοντας όμορφο ποδόσφαιρο, βρίσκοντας δύο γκολ από τον Γκονζάλες και άλλο ένα από τον σούπερ Φορτούνη!",
-"also": [],
-"id": "95db75ae34af"
 }
 ]
 }
