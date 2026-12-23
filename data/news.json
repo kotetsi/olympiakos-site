@@ -1,7 +1,19 @@
 {
-"generated_at": "2026-12-23T06:32:36+00:00",
+"generated_at": "2026-12-23T06:47:47+00:00",
 "count": 400,
 "items": [
+{
+"title": "ΑΕΚ: Ο Γιόβιτς στα γενέθλιά του θέλει στο Φάληρο αυτό που του λείπει",
+"url": "https://www.gazzetta.gr/football/superleague/2597443/aek-o-giobits-sta-genethlia-toy-thelei-sto-faliro-ayto-poy-toy-leipei",
+"source": "gazzetta",
+"source_name": "Gazzetta",
+"official": false,
+"published": "2026-12-23T06:40+00:00",
+"sport": "football",
+"snippet": "Ο Λούκα Γιόβιτς κλείνει σήμερα τα 29 του και απόψε στο «Γ. Καραϊσκάκης» θέλει να σκοράρει και απέναντι στον Ολυμπιακό, κάτι που δεν είχε καταφέρει την περσινή…",
+"also": [],
+"id": "55bec964814f"
+},
 {
 "title": "Μπάγερν - Ολυμπιακός: Το +16 της βασικής πεντάδας των Πειραιωτών, το ξέσπασμα του Βεζένκοβ και η γεωμετρία στην “ερυθρόλευκη” επίθεση",
 "url": "https://www.gazzetta.gr/basketball/euroleague/2597555/mpagern-olympiakos-16-tis-basikis-pentadas-ton-peiraioton-xespasma",
@@ -83,7 +95,15 @@
 "published": "2026-12-23T06:06+00:00",
 "sport": "football",
 "snippet": "Ο Ολυμπιακός υποδέχεται την ΑΕΚ σε εξ αναβολής ντέρμπι για τη Stoiximan Super League.",
-"also": [],
+"also": [
+{
+"source": "novasports",
+"source_name": "Novasports",
+"url": "https://www.novasports.gr/sport/podosfairo/event/super-league-1/article/15305643/olympiakos-aek-ena-ntermpi-mia-maxi-epiviosis-gia-ton-titlo/",
+"title": "Ολυμπιακός – ΑΕΚ: Ένα ντέρμπι, μια μάχη επιβίωσης για τον τίτλο",
+"published": "2026-12-23T06:43+00:00"
+}
+],
 "id": "756fca2568fe"
 },
 {
@@ -4979,18 +4999,6 @@
 "snippet": "Δείτε τα παιχνίδια που απομένουν για την ΑΕΚ και τον Ολυμπιακό στο μπάσκετ μέχρι το τέλος του 2026, στο ελληνικό πρωτάθλημα και στην Ευρώπη.",
 "also": [],
 "id": "d560af290d2f"
-},
-{
-"title": "ΑΕΚ – Ολυμπιακός: Ασταμάτητος ο Τσέιβις στο τρίτο δεκάλεπτο (vid)",
-"url": "https://www.novasports.gr/sport/mpasket/event/basket-league/article/15300374/aek-olympiakos-astamatitos-o-tseivis-sto-trito-dekalepto-vid/",
-"source": "novasports",
-"source_name": "Novasports",
-"official": false,
-"published": "2026-12-20T12:31+00:00",
-"sport": "basket",
-"snippet": "",
-"also": [],
-"id": "0fbb26c386f5"
 }
 ]
 }
