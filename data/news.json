@@ -1,7 +1,31 @@
 {
-"generated_at": "2026-12-23T14:09:12+00:00",
+"generated_at": "2026-12-23T14:24:21+00:00",
 "count": 400,
 "items": [
+{
+"title": "Αλμπέρτο Πολέτι: Πέθανε ο παλαίμαχος τερματοφύλακας που είχε περάσει από τον Ολυμπιακό",
+"url": "https://sportday.gr/podosfairo/369535_almperto-poleti-pethane-o-palaimachos-termatofylakas-pou-eiche-perasei-apo-ton-olympiako.html",
+"source": "sportday",
+"source_name": "Sportday",
+"official": false,
+"published": "2026-12-23T14:17+00:00",
+"sport": "football",
+"snippet": "Την τελευταία του πνοή άφησε χθες (22/12/2026) σε ηλικία 80 ετών ο παλαίμαχος Αργεντινός τερματοφύλακας, ο οποίος είχε περάσει για ένα «φεγγάρι» και από τον…",
+"also": [],
+"id": "dac40741ca89"
+},
+{
+"title": "Ολυμπιακός: Η παρακάμερα του θριάμβου στο Μόναχο",
+"url": "https://www.ertsports.gr/omades/olympiakos/olympiakos-i-parakamera-tou-thriamvou-sto-monaxo/",
+"source": "ertsports",
+"source_name": "ERT Sports",
+"official": false,
+"published": "2026-12-23T14:11+00:00",
+"sport": "basket",
+"snippet": "Για ακόμα μία φορά, ο κόσμος του Ολυμπιακού απέδειξε γιατί αποτελεί τον «6ο παίκτη» της ομάδας, δίνοντας δυναμικό παρών στο Μόναχο για την εκτός έδρας…",
+"also": [],
+"id": "2d0b416e6e60"
+},
 {
 "title": "Ολυμπιακός – ΑΕΚ: Τα δύο διλήμματα του Ιμανόλ για την ενδεκάδα και το sold out στο Καραϊσκάκη",
 "url": "https://www.sdna.gr/podosfairo/1499618_olympiakos-aek-ta-dyo-dilimmata-toy-imanol-gia-tin-endekada-kai-sold-out-sto",
@@ -4997,38 +5021,6 @@
 "snippet": "Εύκολη Κυριακή για τον Ολυμπιακό που με τον Αρμάντο Γκονζάλες σε κέφια (2 γκολ) νίκησε χαλαρά τον Παναιτωλικό με 4-0. Φορτούνης, Μάριους τα άλλα...",
 "also": [],
 "id": "2e46006a0110"
-},
-{
-"title": "Βαθμόλογία Stoiximan Super League: Η θέση του Ολυμπιακού μετά τη νίκη επί του Παναιτωλικού",
-"url": "https://www.novasports.gr/sport/podosfairo/event/super-league-1/article/15300736/vathmologia-stoiximan-super-league-i-thesi-tou-olympiakou-meta-ti-niki-epi-tou-panaitolikou/",
-"source": "novasports",
-"source_name": "Novasports",
-"official": false,
-"published": "2026-12-20T16:51+00:00",
-"sport": "football",
-"snippet": "",
-"also": [
-{
-"source": "sportime",
-"source_name": "Sportime",
-"url": "https://sportime.gr/podosfairo/super-league-i-vathmologia-meta-ti-niki-tou-olimpiakou-epi-tou-panetolikou?utm_source=rss&utm_medium=feed&utm_campaign=feed_all",
-"title": "Super League: Η βαθμολογία μετά τη νίκη του Ολυμπιακού επί του Παναιτωλικού",
-"published": "2026-12-20T16:54+00:00"
-}
-],
-"id": "693f8cd349b6"
-},
-{
-"title": "Ολυμπιακός – Παναιτωλικός 4-0: Πήρε φόρα πριν την ΑΕΚ με “μυρμήγκι”, Φορτούνη και Μάριους!",
-"url": "https://www.novasports.gr/sport/podosfairo/event/super-league-1/article/15300786/olympiakos-panaitolikos-4-0-pire-fora-prin-tin-aek-me-myrmigki-fortouni-kai-marious/",
-"source": "novasports",
-"source_name": "Novasports",
-"official": false,
-"published": "2026-12-20T16:51+00:00",
-"sport": "football",
-"snippet": "Ο Ολυμπιακός προσπέρασε με άνεση το εμπόδιο του Παναιτωλικού στο ματς της 15ης αγωνιστικής της Stoiximan Super League, επικρατώντας 4-0. Σκόρερ οι Γκονζάλες…",
-"also": [],
-"id": "c7bf296175d9"
 }
 ]
 }
