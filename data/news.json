@@ -1,7 +1,19 @@
 {
-"generated_at": "2026-12-23T22:31:38+00:00",
+"generated_at": "2026-12-23T22:46:48+00:00",
 "count": 400,
 "items": [
+{
+"title": "Ολυμπιακός και Παναθηναϊκός στο πλευρό του Μπολμάρο μετά τον σοκαριστικό τραυματισμό του",
+"url": "http://www.sport-fm.gr/article/5169775",
+"source": "sport-fm",
+"source_name": "Sport FM",
+"official": false,
+"published": "2026-12-23T22:37+00:00",
+"sport": "general",
+"snippet": "Οι δύο «αιώνιοι» έστειλαν τις ευχές τους στον Αργεντινό γκαρντ της Αρμάνι Μιλάνο για ταχεία ανάρρωση, μετά την ανησυχητική πτώση του στο ματς με την Παρί.",
+"also": [],
+"id": "42cdeba739ed"
+},
 {
 "title": "Ολυμπιακός: Μυϊκός ο τραυματισμός του Κώστα Φορτούνη",
 "url": "https://www.sdna.gr/podosfairo/1499801_olympiakos-myikos-o-traymatismos-toy-kosta-fortoyni",
@@ -5094,18 +5106,6 @@
 "snippet": "Ο Ντόντα Χολ έπαιξε όλη την τέταρτη περίοδο με την ΑΕΚ. Πώς η συνεργασία με τον ΜακΙντάιρ τού δίνει προβάδισμα απέναντι στον Τζόουνς για το ΟΑΚΑ.",
 "also": [],
 "id": "8dbd975d4b52"
-},
-{
-"title": "Ολυμπιακός: Βελτιωμένος, γιορτινός και με πρωταγωνιστές",
-"url": "https://sportday.gr/podosfairo/369287_olympiakos-veltiomenos-giortinos-kai-me-protagonistes.html",
-"source": "sportday",
-"source_name": "Sportday",
-"official": false,
-"published": "2026-12-21T14:14+00:00",
-"sport": "football",
-"snippet": "Ο Ολυμπιακός μετέτρεψε το παιχνίδι με τον Παναιτωλικό σε χριστουγεννιάτικο ιβέντ υπό την ηγεσία του good old Κώστα Φορτούνη.",
-"also": [],
-"id": "39a0f8fad170"
 }
 ]
 }
