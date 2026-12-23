@@ -1,7 +1,43 @@
 {
-"generated_at": "2026-12-23T09:04:39+00:00",
+"generated_at": "2026-12-23T09:19:50+00:00",
 "count": 400,
 "items": [
+{
+"title": "Ολυμπιακός: Πρωταθλητής… χειμώνα στην Ευρωλίγκα με μοναδικές επιδόσεις!",
+"url": "https://www.eurohoops.net/el/euroleague-el-2/2054170/olimpiakos-protathlitis-chimona-stin-evroligka-me-monadikes-epidosis/",
+"source": "eurohoops",
+"source_name": "Eurohoops",
+"official": false,
+"published": "2026-12-23T09:10+00:00",
+"sport": "basket",
+"snippet": "Ο Ολυμπιακός τερμάτισε πρώτος στα... μισά του δρόμου στην Ευρωλίγκα και τα νούμερα μαρτυρούν πως αυτό μόνο τυχαίο δεν είναι. The post Ολυμπιακός: Πρωταθλητής……",
+"also": [],
+"id": "398867e26821"
+},
+{
+"title": "Χριστουγεννιάτικο ντέρμπι στο Καραϊσκάκη με διπλό SUPER BOOST στο 3.45 και 3.70*!",
+"url": "https://www.sdna.gr/stoihima/1499546_hristoygenniatiko-ntermpi-sto-karaiskaki-me-diplo-super-boost-sto-345-kai-370",
+"source": "sdna",
+"source_name": "SDNA",
+"official": false,
+"published": "2026-12-23T09:05+00:00",
+"sport": "football",
+"snippet": "Δύο ημέρες πριν από τα Χριστούγεννα, ο Ολυμπιακός και η ΑΕΚ έχουν τη δική τους λίστα επιθυμιών με ένα κοινό «δώρο»...",
+"also": [],
+"id": "5a5c5d8c8f44"
+},
+{
+"title": "Ολυμπιακός: Τι ισχύει με τον Τάιλερ Ντόρσεϊ",
+"url": "https://sportday.gr/basket/369522_olympiakos-ti-ischyei-me-ton-tailer-ntorsei-2.html",
+"source": "sportday",
+"source_name": "Sportday",
+"official": false,
+"published": "2026-12-23T09:02+00:00",
+"sport": "basket",
+"snippet": "Ο Ολυμπιακός θα ανακοινώσει τη νέα τιμωρία του Τάιλερ Ντόρσεϊ, ενώ αναμένεται και η απόφαση για την παραμονή του ή όχι στην ομάδα",
+"also": [],
+"id": "973afb7a9ce9"
+},
 {
 "title": "Δύο σούπερ προσφορές* από το Pamestoixima.gr για Super League και Euroleague",
 "url": "https://www.novasports.gr/category/every-day-bet/article/15305731/dyo-souper-prosfores-apo-to-pamestoixima-gr-gia-super-league-kai-euroleague/",
@@ -4955,42 +4991,6 @@
 "snippet": "Ο Αλέξης Βιρβίλης εξηγεί στο blog του στο gazzetta.gr για ποιο λόγο ο Ολυμπιακός δεν θα πρέπει να εφησυχάσει λεπτό απέναντι στον Παναιτωλικό.",
 "also": [],
 "id": "e5330e58f174"
-},
-{
-"title": "Ξεκάθαρος Φουρνιέ: «Δεν θα υπάρξει άλλη ομάδα, θα τελειώσω την καριέρα μου στον Ολυμπιακό»!",
-"url": "http://www.sport-fm.gr/article/5168933",
-"source": "sport-fm",
-"source_name": "Sport FM",
-"official": false,
-"published": "2026-12-20T13:36+00:00",
-"sport": "general",
-"snippet": "Ο Εβάν Φουρνιέ κατέστησε σαφές, σε συνέντευξη που παραχώρησε στο γαλλικό RMC Sport, ότι θα ολοκληρώσει την καριέρα του στον Ολυμπιακό χωρίς όμως να έχει…",
-"also": [],
-"id": "9f28b1c24b0d"
-},
-{
-"title": "Φουρνιέ: «Δεν θα υπάρξει άλλη ομάδα μετά τον Ολυμπιακό, εδώ θα σταματήσω» (video)",
-"url": "https://www.ertsports.gr/mpasket/fournie-den-tha-yparksei-alli-omada-meta-ton-olympiako-edo-tha-stamatiso-video/",
-"source": "ertsports",
-"source_name": "ERT Sports",
-"official": false,
-"published": "2026-12-20T13:34+00:00",
-"sport": "basket",
-"snippet": "Ξεκάθαρος αναφορικά με το μέλλον του στο μπάσκετ εμφανίστηκε ο Εβάν Φουρνιέ, αποκαλύπτοντας πως δεν σκοπεύει να φορέσει τη φανέλα κάποιας άλλης ομάδας μετά τον…",
-"also": [],
-"id": "c46e048bae9d"
-},
-{
-"title": "Στις εκλογές της ΕΟΚ ο… Λεπενιώτης ενώ δεν έχει δικαίωμα ψήφου η ΚΑΕ Ολυμπιακός: Τι υποστηρίζει ο ίδιος",
-"url": "https://www.sdna.gr/mpasket/1498645_stis-ekloges-tis-eok-o-lepeniotis-eno-den-ehei-dikaioma-psifoy-i-kae-olympiakos-ti",
-"source": "sdna",
-"source_name": "SDNA",
-"official": false,
-"published": "2026-12-20T13:32+00:00",
-"sport": "basket",
-"snippet": "Ο γενικός διευθυντής της ΚΑΕ Ολυμπιακός Νίκος Λεπενιώτης είναι ο μοναδικός από τις μεγάλες ομάδες της GBL που παρίσταται στις εκλογές της ΕΟΚ παρότι...",
-"also": [],
-"id": "aaeee41520f5"
 }
 ]
 }
