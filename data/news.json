@@ -1,7 +1,19 @@
 {
-"generated_at": "2026-12-23T05:16:34+00:00",
+"generated_at": "2026-12-23T05:31:45+00:00",
 "count": 400,
 "items": [
+{
+"title": "Ντέρμπι αποδείξεων ανάμεσα σε Ολυμπιακό και ΑΕΚ",
+"url": "https://www.sdna.gr/podosfairo/1499503_ntermpi-apodeixeon-anamesa-se-olympiako-kai-aek",
+"source": "sdna",
+"source_name": "SDNA",
+"official": false,
+"published": "2026-12-23T05:28+00:00",
+"sport": "football",
+"snippet": "Ολυμπιακός και ΑΕΚ κοντράρονται απόψε στο Καραϊσκάκη, στο εξ αναβολής παιχνίδι της 13ης αγωνιστικής της Stoiximan Super League.",
+"also": [],
+"id": "3729886b1e9d"
+},
 {
 "title": "Οι αθλητικές μεταδόσεις της ημέρας (23/12): Πού θα δούμε το Ολυμπιακός-ΑΕΚ και το Ντουμπάι-Παναθηναϊκός",
 "url": "https://www.sdna.gr/monimes-stiles/metadoseis-tv/1499500_oi-athlitikes-metadoseis-tis-imeras-23/12-poy-tha-doyme",
@@ -4979,18 +4991,6 @@
 "snippet": "",
 "also": [],
 "id": "7a7a24925bc9"
-},
-{
-"title": "ΑΕΚ- Ολυμπιακός: Μικροένταση πίσω από τον πάγκο των «ερυθρόλευκων»",
-"url": "https://www.gazzetta.gr/basketball/basket-league/2596779/aek-olympiakos-mikroentasi-piso-apo-ton-pagko-ton-erythroleyykon",
-"source": "gazzetta",
-"source_name": "Gazzetta",
-"official": false,
-"published": "2026-12-20T11:34+00:00",
-"sport": "basket",
-"snippet": "Μικρή ένταση σημειώθηκε στη SUNEL Arena πίσω από τον πάγκο του Ολυμπιακού κοντά στο τέλος της πρώτης περιόδου.",
-"also": [],
-"id": "cfbabf345403"
 }
 ]
 }
