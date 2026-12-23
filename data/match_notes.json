@@ -730,9 +730,23 @@
     {
      "name": "ΕΡΤ Sports",
      "url": "https://www.ertsports.gr/bolei/deyteri-kai-kathoristiki-maxi-olympiakou-kai-panathinaikou-gia-ton-titlo-tou-league-cup/"
+    },
+    {
+     "name": "Gazzetta",
+     "url": "https://www.gazzetta.gr/volleyball/league-cup/2597495/olympiakos-panathinaikos-1-3-tromaktikoi-prasinoi-dielysan-toys"
+    },
+    {
+     "name": "Τα Νέα",
+     "url": "https://www.tanea.gr/2026/12/22/sports/olympiakos-panathinaikos-1-3-set-katektisan-to-league-cup-oi-prasinoi-me-deyteri-niki/"
     }
    ],
-   "updated": "2026-12-22"
+   "updated": "2026-12-23",
+   "result": {
+    "home": 1,
+    "away": 3,
+    "scorers": "Ολυμπιακός: Χέινς 20, Ρερς 17, Ράπτης 8 · Παναθηναϊκός: Νίλσεν 19, Γιάντσουκ 17, Καρλ 13, Κόλεφ 12",
+    "summary": "Ο Παναθηναϊκός κέρδισε στις λεπτομέρειες τα δύο πρώτα σετ, ο Ολυμπιακός μείωσε με 25-17 στο τρίτο, αλλά στο τέταρτο οι «πράσινοι» επικράτησαν 25-9 και, με δύο νίκες στους δύο τελικούς, πήραν το League Cup (σετ: 24-26, 23-25, 25-17, 9-25)."
+   }
   }
  }
 }
