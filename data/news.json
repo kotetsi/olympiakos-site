@@ -1,7 +1,19 @@
 {
-"generated_at": "2026-12-24T12:30:20+00:00",
+"generated_at": "2026-12-24T12:45:50+00:00",
 "count": 400,
 "items": [
+{
+"title": "Ολυμπιακός – Πώς χωράει ο Ρόκα μαζί με τον Φορτούνη",
+"url": "https://sportime.gr/olimpiakos/olimpiakos-to-lathos-tha-itan-na-dialexi-fortouni-i-roka?utm_source=rss&utm_medium=feed&utm_campaign=feed_all",
+"source": "sportime",
+"source_name": "Sportime",
+"official": false,
+"published": "2026-12-24T12:35+00:00",
+"sport": "general",
+"snippet": "Ο Τζοέλ Ρόκα άλλαξε ρόλο στις σέντρες του Σάλιακα. Η φάση με τον Άρη και η κεφαλιά με την ΑΕΚ δείχνουν πώς χωράει δίπλα στον Φορτούνη.",
+"also": [],
+"id": "c164a81a0f00"
+},
 {
 "title": "ΑΕΚ: Το βίντεο της φάσης του Βάργκα που ζήτησε πέναλτι στο ντέρμπι με τον Ολυμπιακό",
 "url": "https://www.gazzetta.gr/football/superleague/2597977/aek-binteo-tis-fasis-toy-bargka-poy-zitise-penalti-sto-ntermpi-me-ton",
@@ -83,7 +95,15 @@
 "published": "2026-12-24T11:18+00:00",
 "sport": "football",
 "snippet": "Ο Ολυμπιακός κλήθηκε σε απολογία από τη Superleague για τα όσα έγιναν στο ντέρμπι κόντρα στην ΑΕΚ.",
-"also": [],
+"also": [
+{
+"source": "ertsports",
+"source_name": "ERT Sports",
+"url": "https://www.ertsports.gr/super-league/olympiakos-klithike-se-apologia-gia-osa-synevisan-sto-mats-me-tin-aek/",
+"title": "Ολυμπιακός: Κλήθηκε σε απολογία για όσα συνέβησαν στο ματς με την ΑΕΚ",
+"published": "2026-12-24T12:35+00:00"
+}
+],
 "id": "2c0e1ea06994"
 },
 {
@@ -5086,18 +5106,6 @@
 "snippet": "Οριστικοποιήθηκαν ο τόπος διεξαγωγής και τα ωράρια για τις προσεχείς αγωνιστικές της Α1 εθνικής κατηγορίας ανδρών, που θα σηματοδοτήσουν και την...",
 "also": [],
 "id": "c42087067a57"
-},
-{
-"title": "Τα μέλη του Ολυμπιακού μοίρασαν αυτόγραφα και έβγαλαν φωτογραφίες με φίλους της ομάδας στο Μόναχο (video)",
-"url": "https://www.ertsports.gr/mpasket/ta-meli-tou-olympiakou-moirasan-aytografa-kai-evgalan-fotografies-me-filous-tis-omadas-sto-monaxo-video/",
-"source": "ertsports",
-"source_name": "ERT Sports",
-"official": false,
-"published": "2026-12-21T20:03+00:00",
-"sport": "basket",
-"snippet": "Οι παίκτες του Ολυμπιακού και ο Γιώργος Μπαρτζώκας συνάντησαν οπαδούς της ομάδας σε πολύ ευχάριστο κλίμα και μοίρασαν χαμόγελα. The post Τα μέλη του Ολυμπιακού…",
-"also": [],
-"id": "bd764bc95f11"
 }
 ]
 }
