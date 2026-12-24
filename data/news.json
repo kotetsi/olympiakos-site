@@ -1,7 +1,19 @@
 {
-"generated_at": "2026-12-24T09:11:38+00:00",
+"generated_at": "2026-12-24T09:26:47+00:00",
 "count": 400,
 "items": [
+{
+"title": "Σταματέλος: «Οπισθοχώρησε και το έκανε λάθος ο Ολυμπιακός-Μάλλον εννοούσε τον Μπρούνο ο Ιμανόλ»",
+"url": "http://www.sport-fm.gr/article/5169830",
+"source": "sport-fm",
+"source_name": "Sport FM",
+"official": false,
+"published": "2026-12-24T09:15+00:00",
+"sport": "general",
+"snippet": "Ο Νίκος Σταματέλος μίλησε για λανθασμένη οπισθοχώρηση του Ολυμπιακού στο φινάλε του αγώνα με την ΑΕΚ και αναφέρθηκε στον Μπρούνο.",
+"also": [],
+"id": "a6696d8e3b84"
+},
 {
 "title": "Ολυμπιακός: Στο πνεύμα των Χριστουγέννων ΜακΚίσικ, Ντάνστον, Νετζήπογλου, πλάθουν κουλουράκια",
 "url": "https://www.gazzetta.gr/basketball/euroleague/2597946/olympiakos-sto-pneyma-ton-hristoygennon-makkisik-ntanston-netzipogloy",
@@ -5078,18 +5090,6 @@
 "snippet": "Το έξτρα κίνητρο των παικτών του Ολυμπιακού ενόψει ΑΕΚ, η σχέση Ιμανόλ με Φορτούνη, η πίστη στον Γιάρεμτσουκ και οι νέες κομπίνες στο Ρέντη.",
 "also": [],
 "id": "fa2a686e8e7b"
-},
-{
-"title": "Στις 3 Ιανουαρίου το ντέρμπι των πρωτοπόρων Ολυμπιακού - Παναθηναϊκού στην Α1 ανδρών",
-"url": "https://www.gazzetta.gr/pingk-pongk/2597188/stis-3-ianoyarioy-ntermpi-ton-protoporon-olympiakoy-panathinaikoy-stin-a1",
-"source": "gazzetta",
-"source_name": "Gazzetta",
-"official": false,
-"published": "2026-12-21T17:20+00:00",
-"sport": "general",
-"snippet": "Για την πρώτη Κυριακή της νέας χρονιάς ορίστηκε το ντέρμπι «αιωνίων» ανάμεσα στον Ολυμπιακό και τον Παναθηναϊκό, που οδηγούν την κούρσα του πρωταθλήματος στην…",
-"also": [],
-"id": "d4410ce95a61"
 }
 ]
 }
