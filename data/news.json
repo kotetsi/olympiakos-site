@@ -1,7 +1,19 @@
 {
-"generated_at": "2026-12-24T10:59:01+00:00",
+"generated_at": "2026-12-24T11:14:10+00:00",
 "count": 400,
 "items": [
+{
+"title": "Ολυμπιακός – ΑΕΚ: Η αντίδραση του Βερβελέ στο 1-1 – «Πού δείχνεις τη φανέλα ρε Ρότα;»",
+"url": "https://sportime.gr/podosfairo/olimpiakos-aek-i-antidrasi-tou-vervele-sto-1-1-pou-dichnis-ti-fanela-re-rota?utm_source=rss&utm_medium=feed&utm_campaign=feed_all",
+"source": "sportime",
+"source_name": "Sportime",
+"official": false,
+"published": "2026-12-24T10:59+00:00",
+"sport": "football",
+"snippet": "Ο Διονύσης Βερβελές σχολίασε την αντίδραση του Ολυμπιακού στο φινάλε του ντέρμπι με την ΑΕΚ και τον έξαλλο πανηγυρισμό του Λάζαρου Ρότα.",
+"also": [],
+"id": "57ceec1b313a"
+},
 {
 "title": "Κλήθηκε σε απολογία ο Ολυμπιακός μετά το ντέρμπι με την ΑΕΚ",
 "url": "http://www.sport-fm.gr/article/5169848",
@@ -11,7 +23,15 @@
 "published": "2026-12-24T10:51+00:00",
 "sport": "football",
 "snippet": "Η Stoiximan Super League γνωστοποίησε πως η ΠΑΕ Ολυμπιακός καλείται σε απολογία έπειτα απ' όσα αναφέρθηκαν στο φύλλο αγώνα, στο εξ αναβολής ντέρμπι του…",
-"also": [],
+"also": [
+{
+"source": "sdna",
+"source_name": "SDNA",
+"url": "https://www.sdna.gr/podosfairo/1499941_se-apologia-gia-ex-anabolis-ntermpi-me-tin-aek-o-olympiakos",
+"title": "Σε απολογία για το εξ αναβολής ντέρμπι με την ΑΕΚ ο Ολυμπιακός",
+"published": "2026-12-24T11:12+00:00"
+}
+],
 "id": "43b664ada9f8"
 },
 {
@@ -5078,18 +5098,6 @@
 "snippet": "Ο Ντιέγκο Καμπίγιο βρίσκεται ξανά στο μεταγραφικό προσκήνιο του Ολυμπιακού, με τους Μεξικανούς να βάζουν στο παιχνίδι και την Μπεσίκτας.",
 "also": [],
 "id": "a203e5ffc4ed"
-},
-{
-"title": "Ολυμπιακός: Μία μοναδική εμπειρία για τους ομογενείς “Πειραιώτες” στο Μόναχο!",
-"url": "https://www.novasports.gr/sport/mpasket/event/euroleague/article/15303197/olympiakos-mia-monadiki-empeiria-gia-tous-omogeneis-peiraiotes-sto-monaxo/",
-"source": "novasports",
-"source_name": "Novasports",
-"official": false,
-"published": "2026-12-21T18:41+00:00",
-"sport": "basket",
-"snippet": "Αποστολή στο Μόναχο: Γρηγόρης Παπαβασιλείου Το Μόναχο ντύθηκε στα «ερυθρόλευκα» λίγες ώρες πριν από το τζάμπολ της αναμέτρησης με τη Μπάγερν Μονάχου (22/12…",
-"also": [],
-"id": "3062884962e8"
 }
 ]
 }
