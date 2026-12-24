@@ -1,7 +1,31 @@
 {
-"generated_at": "2026-12-24T21:23:24+00:00",
+"generated_at": "2026-12-24T21:38:35+00:00",
 "count": 400,
 "items": [
+{
+"title": "AEK: Έγινε «100άρης» κόντρα στον Ολυμπιακό ο Πήλιος",
+"url": "https://www.metrosport.gr/aek-egine-100aris-kontra-ston-olympiako-o-pilios-1338137",
+"source": "metrosport",
+"source_name": "Metrosport",
+"official": false,
+"published": "2026-12-24T21:29+00:00",
+"sport": "football",
+"snippet": "Ιδιαίτερος ήταν ο αγώνας της ΑΕΚ με τον Ολυμπιακό το βράδυ της Τετάρτης (23/12) στο «Γεώργιος Καραϊσκάκης» για τον ποδοσφαιριστή της Ένωσης, Σταύρο ...",
+"also": [],
+"id": "2b4c28826f31"
+},
+{
+"title": "Ολυμπιακός: Μπορούσε να κάνει κάτι διαφορετικό στις αλλαγές ο Ιμανόλ;",
+"url": "https://www.gazzetta.gr/football/superleague/2598046/olympiakos-mporoyse-na-kanei-kati-diaforetiko-stis-allages-o-imanol",
+"source": "gazzetta",
+"source_name": "Gazzetta",
+"official": false,
+"published": "2026-12-24T21:22+00:00",
+"sport": "football",
+"snippet": "Αμέσως μετά τη λήξη του ντέρμπι στο Καραϊσκάκη έγινε μεγάλη κουβέντα για τις αλλαγές του Ιμανόλ. Το Gazzetta αναλύει τι θα μπορούσε να είχε γίνει αλλιώς για…",
+"also": [],
+"id": "47876df1481c"
+},
 {
 "title": "Λόιντ-Ολυμπιακός: Οι λεπτομέρειες της (επικείμενης) συμφωνίας",
 "url": "https://www.novasports.gr/sport/mpasket/event/euroleague/article/15308724/loint-olympiakos-oi-leptomereies-tis-epikeimenis-symfonias/",
@@ -5066,30 +5090,6 @@
 "snippet": "Ο Κώστας Νικολακόπουλος αποκάλυψε στους Galacticos by Elabet τα μεταγραφικά σχέδια του Ολυμπιακού ενόψει του Ιανουαρίου.",
 "also": [],
 "id": "50490804d1bb"
-},
-{
-"title": "Ολυμπιακός: Η αποστολή των «ερυθρόλευκων» για το ντέρμπι με την ΑΕΚ",
-"url": "https://www.sdna.gr/podosfairo/1499290_olympiakos-i-apostoli-ton-erythroleykon-gia-ntermpi-me-tin-aek",
-"source": "sdna",
-"source_name": "SDNA",
-"official": false,
-"published": "2026-12-22T12:35+00:00",
-"sport": "football",
-"snippet": "Γνωστή έγινε η αποστολή του Ολυμπιακού για το μεγάλο ντέρμπι με την ΑΕΚ στο «Γεώργιος Καραϊσκάκης», στο πλαίσιο της Stoiximan Super League.",
-"also": [],
-"id": "2fff2a31bec4"
-},
-{
-"title": "Ολυμπιακός : Το δικαίωμα του Ντόρσεϊ αν τιμωρηθεί",
-"url": "https://sportime.gr/olimpiakos/olimpiakos-to-dikeoma-tou-ntorsei-an-timorithi?utm_source=rss&utm_medium=feed&utm_campaign=feed_all",
-"source": "sportime",
-"source_name": "Sportime",
-"official": false,
-"published": "2026-12-22T12:34+00:00",
-"sport": "general",
-"snippet": "Ο Τάιλερ Ντόρσεϊ έχει δικαίωμα να προσβάλει πειθαρχική ποινή του Ολυμπιακού. Πότε αρχίζει η προθεσμία και τι πρέπει να γράφει ο κανονισμός της ΚΑΕ.",
-"also": [],
-"id": "9e5e6cbe77fc"
 }
 ]
 }
