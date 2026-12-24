@@ -1,7 +1,67 @@
 {
-"generated_at": "2026-12-24T17:04:42+00:00",
+"generated_at": "2026-12-24T17:20:05+00:00",
 "count": 400,
 "items": [
+{
+"title": "Κοντά στην απόκτηση του Λόιντ ο Ολυμπιακός",
+"url": "https://www.metrosport.gr/konta-stin-apoktisi-toy-loint-o-olympiakos-1338199",
+"source": "metrosport",
+"source_name": "Metrosport",
+"official": false,
+"published": "2026-12-24T17:15+00:00",
+"sport": "general",
+"snippet": "Τον εκλεκτό του για την ενίσχυση της περιφερειακής του γραμμής φαίνεται πως βρήκε ο Ολυμπιακός, ο οποίος βρίσκεται κοντά στην απόκτηση του Τζόρνταν ...",
+"also": [],
+"id": "57bd342f3d17"
+},
+{
+"title": "Ολυμπιακός: Παίζει δυνατά του Τζόρνταν Λόιντ",
+"url": "https://sportday.gr/basket/369671_olympiakos-paizei-dynata-tou-tzontan-loint.html",
+"source": "sportday",
+"source_name": "Sportday",
+"official": false,
+"published": "2026-12-24T17:14+00:00",
+"sport": "basket",
+"snippet": "Ο Ολυμπιακός έχει ξεχωρίσει τον Τζόρνταν Λόιντ στο... σαφάρι του για γκαρντ.",
+"also": [],
+"id": "c6b8dccd0455"
+},
+{
+"title": "Ίπσουιτς: Φαβορί για τον πάγκο της πρώην προπονητής του Ολυμπιακού",
+"url": "https://www.novasports.gr/sport/podosfairo/event/premier-league/article/15308502/ipsouits-favori-gia-ton-pagko-tis-proin-proponitis-tou-olympiakou/",
+"source": "novasports",
+"source_name": "Novasports",
+"official": false,
+"published": "2026-12-24T17:08+00:00",
+"sport": "football",
+"snippet": "Ο πρώην προπονητής του Ολυμπιακού, της Γουέστ Μπρομ και της Βαλένθια, Κάρλος Κορμπεράν, είναι πλέον το πρώτο φαβορί στις στοιχηματικές εταιρείες για να…",
+"also": [],
+"id": "b12c94136c3c"
+},
+{
+"title": "Δυνατά για Λόιντ ο Ολυμπιακός",
+"url": "https://www.ertsports.gr/mpasket/euroleague/dynata-gia-loint-o-olympiakos/",
+"source": "ertsports",
+"source_name": "ERT Sports",
+"official": false,
+"published": "2026-12-24T17:05+00:00",
+"sport": "basket",
+"snippet": "Ο Τζόρνταν Λόιντ είναι ο εκλεκτός του Ολυμπιακού για την ενίσχυση της περιφερειακής του γραμμής, με τους \"ερυθρόλευκους\" να βρίσκονται σε συζητήσεις με την…",
+"also": [],
+"id": "af284bbb8dde"
+},
+{
+"title": "Παναθηναϊκός: Τον πάει… τρένο και η μπάλα για το πρωτάθλημα",
+"url": "https://sportime.gr/podosfairo/panathinaikos-ton-pai-treno-ke-i-bala-gia-to-protathlima?utm_source=rss&utm_medium=feed&utm_campaign=feed_all",
+"source": "sportime",
+"source_name": "Sportime",
+"official": false,
+"published": "2026-12-24T16:59+00:00",
+"sport": "football",
+"snippet": "Η ισοπαλία του Ολυμπιακού με την ΑΕΚ στο Καραϊσκάκης ευνοεί τον Παναθηναϊκό που διατηρεί σημαντικό προβάδισμα στη μάχη για το πρωτάθλημα.",
+"also": [],
+"id": "8b058a2de8d1"
+},
 {
 "title": "Ολυμπιακός: Πάει για το μεγάλο κόλπο με τον Τζόρνταν Λόιντ",
 "url": "https://www.gazzetta.gr/basketball/euroleague/2598025/olympiakos-paei-gia-megalo-kolpo-me-ton-tzorntan-loint",
@@ -5046,66 +5106,6 @@
 "snippet": "Δίχως προβλήματα και με την ψυχολογία στα ύψη μετά την ευρεία νίκη (4-0) επί του Παναιτωλικού, ο Ολυμπιακός ετοιμάζεται για το μεγάλο ντέρμπι απέναντι...",
 "also": [],
 "id": "6f6927c9fd76"
-},
-{
-"title": "Ολυμπιακός - Παναθηναϊκός: Τι αποτέλεσμα θέλουν για την κατάκτηση του Novibet League Cup",
-"url": "https://www.gazzetta.gr/volleyball/league-cup/2597300/olympiakos-panathinaikos-ti-apotelesma-theloyn-gia-tin-kataktisi-toy",
-"source": "gazzetta",
-"source_name": "Gazzetta",
-"official": false,
-"published": "2026-12-22T08:48+00:00",
-"sport": "volley",
-"snippet": "Τι αποτέλεσμα χρειάζονται Ολυμπιακός και Παναθηναϊκός για να κατακτήσουν απόψε (22/12, 18:30) το Novibet League Cup.",
-"also": [],
-"id": "e665847aa844"
-},
-{
-"title": "Ολυμπιακός – Παναθηναϊκός: Μάχη τίτλου στο Ρέντη για το League Cup",
-"url": "https://sportday.gr/sports/volei/369380_olympiakos-panathinaikos-machi-titlou-sto-renti-gia-to-league-cup.html",
-"source": "sportday",
-"source_name": "Sportday",
-"official": false,
-"published": "2026-12-22T08:36+00:00",
-"sport": "volley",
-"snippet": "Ολυμπιακός και Παναθηναϊκός διεκδικούν το League Cup «Νίκος Σαμαράς». Η ώρα, το κανάλι μετάδοσης, τα σενάρια κατάκτησης και η παράδοση των τελικών.",
-"also": [],
-"id": "dddf6529f179"
-},
-{
-"title": "Super Post Game για τη δύσκολη αποστολή του Ολυμπιακού στο Μόναχο! | Gazz Floor by Novibet",
-"url": "https://www.gazzetta.gr/basketball/euroleague/2597295/super-post-game-gia-ti-dyskoli-apostoli-toy-olympiakoy-sto-monaho",
-"source": "gazzetta",
-"source_name": "Gazzetta",
-"official": false,
-"published": "2026-12-22T08:33+00:00",
-"sport": "basket",
-"snippet": "Συντονιστείτε στις 23:00 στο Gazz Floor by Novibet για όλο το ρεπορτάζ από τη μάχη του Ολυμπιακού στη Γερμανία κόντρα στη Μπάγερν Μονάχου.",
-"also": [],
-"id": "3ee47c0f7a15"
-},
-{
-"title": "Ολυμπιακός: «Αναντικατάστατος ο Φορτούνης, θα προτιμηθεί ο Γκονζάλες στην κορυφή της επίθεσης» (audio)",
-"url": "https://www.ertsports.gr/era-spor/olympiakos-anantikatastatos-o-fortounis-tha-protimithei-o-gkonzales-stin-koryfi-tis-epithesis-audio/",
-"source": "ertsports",
-"source_name": "ERT Sports",
-"official": false,
-"published": "2026-12-22T08:30+00:00",
-"sport": "football",
-"snippet": "Οι \"ερυθρόλευκοι\" ετοιμάζονται πυρετωδώς για το εξ' αναβολής ντέρμπι με ΑΕΚ για τη 13η αγωνιστική της Super League (23/12, 20:00, ΕΡΑ ΣΠΟΡ), όπου στόχος είναι…",
-"also": [],
-"id": "df0e0edfc3fd"
-},
-{
-"title": "Σούπερ pre Game του ντέρμπι Ολυμπιακός - ΑΕΚ από Γκαλίτσιο - Μπακάκη | Gazzetta Magazino by Elabet",
-"url": "https://www.gazzetta.gr/football/superleague/2597294/pre-game-gia-mpagern-osfp-mpasimo-sto-ntermpi-me-treles-istories",
-"source": "gazzetta",
-"source_name": "Gazzetta",
-"official": false,
-"published": "2026-12-22T08:30+00:00",
-"sport": "football",
-"snippet": "Ο Πέτρος Μαυρογιαννίδης, ο Αντώνης Πετρόπουλος, ο Μιχάλης Μπακάκης και ο Γιώργος Γκαλίτσιος συναντιούνται στο YouTube του Gazzetta για μια εκπομπή με χαβαλέ…",
-"also": [],
-"id": "b251fe0cc504"
 }
 ]
 }
