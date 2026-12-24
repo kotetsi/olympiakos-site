@@ -1,7 +1,31 @@
 {
-"generated_at": "2026-12-24T16:19:06+00:00",
+"generated_at": "2026-12-24T16:34:19+00:00",
 "count": 400,
 "items": [
+{
+"title": "Ο Μπράιαντ αποθέωσε τον Ολυμπιακό: «Έχουν αναπτύξει μία κουλτούρα για να βρίσκονται πάντα με συνέπεια στην κορυφή» (vid)",
+"url": "https://www.sdna.gr/mpasket/1500005_o-mpraiant-apotheose-ton-olympiako-ehoyn-anaptyxei-mia-koyltoyra-gia-na-briskontai",
+"source": "sdna",
+"source_name": "SDNA",
+"official": false,
+"published": "2026-12-24T16:23+00:00",
+"sport": "basket",
+"snippet": "Ο Ελάιζα Μπράιαντ μίλησε με τα καλύτερα λόγια για τον Ολυμπιακό, τόνισε την κουλτούρα που έχουν διαμορφώσει οι ερυθρόλευκοι, αλλά και το πώς η...",
+"also": [],
+"id": "318d7a2f2ecf"
+},
+{
+"title": "Ολυμπιακός: Τέσσερα σερί παιχνίδια χωρίς νίκη επί της ΑΕΚ και δεν φταίει ο Μπρούνο γι αυτό",
+"url": "https://sportime.gr/podosfairo/olimpiakos-tessera-seri-pechnidia-choris-niki-epi-tis-aek-ke-den-ftei-o-brouno-gi-afto?utm_source=rss&utm_medium=feed&utm_campaign=feed_all",
+"source": "sportime",
+"source_name": "Sportime",
+"official": false,
+"published": "2026-12-24T16:19+00:00",
+"sport": "football",
+"snippet": "Ο Ολυμπιακός συμπλήρωσε τέσσερα σερί παιχνίδια χωρίς νίκη απέναντι στην ΑΕΚ, με τρεις ισοπαλίες και μία ήττα στα τελευταία τέσσερα ντέρμπι.",
+"also": [],
+"id": "3f3a29e9a867"
+},
 {
 "title": "Στο προσκήνιο για τον Ολυμπιακό ο Τζόρνταν Λόιντ!",
 "url": "https://www.sdna.gr/mpasket/1500016_sto-proskinio-gia-ton-olympiako-o-tzorntan-loint",
@@ -10,7 +34,7 @@
 "official": false,
 "published": "2026-12-24T16:12+00:00",
 "sport": "basket",
-"snippet": "Σύμφωνα με πληροφορίες του SDNA, οι Πειραιώτες έχουν στο μυαλό τους τον έμπειρο γκαρντ της Εφές.",
+"snippet": "Σύμφωνα με πληροφορίες του SDNA, οι Πειραιώτες έχουν στο μυαλό τους τον έμπειρο γκαρντ της Εφές, Τζόρνταν Λόιντ, προκειμένου να ενισχύσουν την...",
 "also": [],
 "id": "19ef27768433"
 },
@@ -5097,30 +5121,6 @@
 "snippet": "Επόμενος αντίπαλος για τον Ολυμπιακό η Μπάγερν Μονάχου, οι Πειραιώτες φιλοξενούνται στη Γερμανία για τη 19η Αγωνιστική της EuroLeague. Η αναμέτρηση είναι…",
 "also": [],
 "id": "d6c2cc6fecfb"
-},
-{
-"title": "Ρεβάνς... στέψης στο Ρέντη, Ολυμπιακός και Παναθηναϊκός για την κούπα",
-"url": "https://www.sdna.gr/bolei/1499215_rebans-stepsis-sto-renti-olympiakos-kai-panathinaikos-gia-tin-koypa",
-"source": "sdna",
-"source_name": "SDNA",
-"official": false,
-"published": "2026-12-22T07:03+00:00",
-"sport": "football",
-"snippet": "Το τρόπαιο του Novibet League Cup Νίκος Σαμαράς διεκδικούν οι δύο \"αιώνιοι\", με τον Παναθηναϊκό να ψάχνει το ντουμπλάρισμα των νικών του και τον...",
-"also": [],
-"id": "67c72dd89fcb"
-},
-{
-"title": "Πινγκ Πονγκ: Στο Β.Α.Κ. το ντέρμπι των πρωτοπόρων Ολυμπιακού – Παναθηναϊκού στην Α1 ανδρών",
-"url": "https://www.novasports.gr/sport/alla-spor/event/ellada/article/15303979/pingk-pongk-sto-v-a-k-to-ntermpi-ton-protoporon-olympiakou-panathinaikou-stin-a1-andron/",
-"source": "novasports",
-"source_name": "Novasports",
-"official": false,
-"published": "2026-12-22T07:00+00:00",
-"sport": "general",
-"snippet": "Η ομοσπονδία ενημέρωσε τα σωματεία ότι οι αγωνιστικές από την 7η έως και τη 10η, που είχαν οριστεί για την Κυριακή 3 και τη Δευτέρα 4 Ιανουαρίου, θα γίνουν στο…",
-"also": [],
-"id": "72e831442823"
 }
 ]
 }
