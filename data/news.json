@@ -1,7 +1,19 @@
 {
-"generated_at": "2026-12-24T15:03:05+00:00",
+"generated_at": "2026-12-24T15:18:17+00:00",
 "count": 400,
 "items": [
+{
+"title": "Ελάιζα Μπράιαντ: «Γι' αυτό ο Ολυμπιακός είναι τόσο ξεχωριστή ομάδα...»",
+"url": "https://www.gazzetta.gr/basketball/euroleague/2597998/elaiza-mpraiant-gi-ayto-o-olympiakos-einai-toso-xehoristi-omada",
+"source": "gazzetta",
+"source_name": "Gazzetta",
+"official": false,
+"published": "2026-12-24T15:04+00:00",
+"sport": "basket",
+"snippet": "Ο σταρ της Χάποελ Τελ Αβίβ, Ελάιζα Μπράιαντ, τοποθετήθηκε για το ποια είναι τα χαρακτηριστικά του Ολυμπιακού που τον κάνουν να ξεχωρίζει ως ομάδα.",
+"also": [],
+"id": "ba0122028823"
+},
 {
 "title": "Πόσα χρήματα θα μπουν στα ταμεία Ολυμπιακού και Παναθηναϊκού από τα τηλεοπτικά της EuroLeague",
 "url": "https://www.metrosport.gr/posa-chrimata-tha-mpoyn-sta-tameia-olympiakoy-kai-panathinaikoy-apo-ta-tileoptika-tis-euroleague-1338174",
@@ -83,7 +95,15 @@
 "published": "2026-12-24T13:47+00:00",
 "sport": "general",
 "snippet": "Απόψε, παραμονή Χριστουγέννων, θα προβληθεί το ντοκιμαντέρ του Ολυμπιακού «13 Years Later» από τη συνδρομητική τηλεόραση.",
-"also": [],
+"also": [
+{
+"source": "sdna",
+"source_name": "SDNA",
+"url": "https://www.sdna.gr/mpasket/1499987_olympiakos-simera-i-premiera-toy-ntokimanter-13-years-later",
+"title": "Ολυμπιακός: Σήμερα η πρεμιέρα του ντοκιμαντέρ «13 Years Later»",
+"published": "2026-12-24T15:06+00:00"
+}
+],
 "id": "a3ddee824b3d"
 },
 {
@@ -5101,18 +5121,6 @@
 "snippet": "Ξεχωρίζουν σήμερα Τρίτη (22/12) ο αγώνας Μπάγερν Μονάχου - Ολυμπιακός για τη Euroleague και ο τελικός - ρεβάνς στο League Cup βόλεϊ ανδρών, Ολυμπιακός …",
 "also": [],
 "id": "a908f412aed4"
-},
-{
-"title": "Ολυμπιακός: Πρώτα το ντέρμπι με την ΑΕΚ και μετά οι μεταγραφές",
-"url": "http://www.sport-fm.gr/article/5169301",
-"source": "sport-fm",
-"source_name": "Sport FM",
-"official": false,
-"published": "2026-12-22T05:27+00:00",
-"sport": "football",
-"snippet": "Ο Ολυμπιακός επικεντρώνεται στο ντέρμπι με την ΑΕΚ στο Καραϊσκάκη, με τον Ιμανόλ να καταστρώνει τα πλάνα του και τους Πειραιώτες να εξετάζουν έως πέντε…",
-"also": [],
-"id": "58e7b180ec33"
 }
 ]
 }
