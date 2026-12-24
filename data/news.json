@@ -1,7 +1,31 @@
 {
-"generated_at": "2026-12-24T12:45:50+00:00",
+"generated_at": "2026-12-24T13:01:18+00:00",
 "count": 400,
 "items": [
+{
+"title": "Ρεάλ Μαδρίτης: Πρόβλημα με Καμπάτσο, δεν παίζει με Ολυμπιακό!",
+"url": "https://www.gazzetta.gr/basketball/euroleague/2597983/real-madritis-problima-me-kampatso-den-paizei-me-olympiako",
+"source": "gazzetta",
+"source_name": "Gazzetta",
+"official": false,
+"published": "2026-12-24T12:59+00:00",
+"sport": "basket",
+"snippet": "Πρόβλημα προέκυψε στην Ρεάλ με τον Φακούντο Καμπάτσο ο οποίος θα μείνει εκτός δράσης για έναν μήνα και θα χάσει το παιχνίδι με τον Ολυμπιακό στις 7 Ιανουαρίου.",
+"also": [],
+"id": "73522cc661dd"
+},
+{
+"title": "Nέο σοκ στη Ρεάλ: Εκτός για ένα μήνα ο Καμπάτσο - Δεν παίζει με τον Ολυμπιακό!",
+"url": "https://www.sdna.gr/mpasket/1499965_neo-sok-sti-real-ektos-gia-ena-mina-o-kampatso-den-paizei-me-ton-olympiako",
+"source": "sdna",
+"source_name": "SDNA",
+"official": false,
+"published": "2026-12-24T12:40+00:00",
+"sport": "basket",
+"snippet": "Νέο σοκ στη Ρεάλ, που θα χάσει για ένα μήνα τον Φακούντο Καμπάτσο. Δεν παίζει κόντρα στον Ολυμπιακό.",
+"also": [],
+"id": "d60dc4291cc4"
+},
 {
 "title": "Ολυμπιακός – Πώς χωράει ο Ρόκα μαζί με τον Φορτούνη",
 "url": "https://sportime.gr/olimpiakos/olimpiakos-to-lathos-tha-itan-na-dialexi-fortouni-i-roka?utm_source=rss&utm_medium=feed&utm_campaign=feed_all",
@@ -5082,30 +5106,6 @@
 "snippet": "Τα τελευταία νέα του Ολυμπιακού από τον Νίκο Ζέρβα στον bwinΣΠΟΡ FM 94,6.",
 "also": [],
 "id": "f368720c710a"
-},
-{
-"title": "Τσανάκας: «Τέλειο boost για τον Ολυμπιακό πριν τον “τελικό” με την ΑΕΚ - Οι αλλαγές που ετοιμάζει ο Αλγουαθίλ»",
-"url": "http://www.sport-fm.gr/article/5169260",
-"source": "sport-fm",
-"source_name": "Sport FM",
-"official": false,
-"published": "2026-12-21T20:16+00:00",
-"sport": "general",
-"snippet": "Ακούστε το ρεπορτάζ του Γιώργου Τσανάκα στον bwinΣΠΟΡ FM 94,6 για τον Ολυμπιακό.",
-"also": [],
-"id": "88d65c286e3f"
-},
-{
-"title": "Παναθηναϊκός: Πότε είναι το ντέρμπι των αιωνίων απέναντι στον Ολυμπιακό",
-"url": "https://www.sdna.gr/pingk-pongk/1499089_panathinaikos-pote-einai-ntermpi-ton-aionion-apenanti-ston-olympiako",
-"source": "sdna",
-"source_name": "SDNA",
-"official": false,
-"published": "2026-12-21T20:12+00:00",
-"sport": "general",
-"snippet": "Οριστικοποιήθηκαν ο τόπος διεξαγωγής και τα ωράρια για τις προσεχείς αγωνιστικές της Α1 εθνικής κατηγορίας ανδρών, που θα σηματοδοτήσουν και την...",
-"also": [],
-"id": "c42087067a57"
 }
 ]
 }
