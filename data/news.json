@@ -1,7 +1,19 @@
 {
-"generated_at": "2026-12-24T13:01:18+00:00",
+"generated_at": "2026-12-24T13:16:26+00:00",
 "count": 400,
 "items": [
+{
+"title": "ΑΕΚ: Απαλλαγή για το περιστατικό με Μπαρτζώκα στο ματς με τον Ολυμπιακό",
+"url": "https://www.gazzetta.gr/basketball/2597985/aek-apallagi-gia-peristatiko-me-mpartzoka-sto-mats-me-ton-olympiako",
+"source": "gazzetta",
+"source_name": "Gazzetta",
+"official": false,
+"published": "2026-12-24T13:08+00:00",
+"sport": "basket",
+"snippet": "Απαλλαγή από τον αθλητικό δικαστή του ΕΣΑΚΕ για την ΑΕΚ, σε σχέση με παράβαση πρόκλησης επεισοδίων από οπαδούς της.",
+"also": [],
+"id": "2a05ca8b3524"
+},
 {
 "title": "Ρεάλ Μαδρίτης: Πρόβλημα με Καμπάτσο, δεν παίζει με Ολυμπιακό!",
 "url": "https://www.gazzetta.gr/basketball/euroleague/2597983/real-madritis-problima-me-kampatso-den-paizei-me-olympiako",
@@ -13,6 +25,18 @@
 "snippet": "Πρόβλημα προέκυψε στην Ρεάλ με τον Φακούντο Καμπάτσο ο οποίος θα μείνει εκτός δράσης για έναν μήνα και θα χάσει το παιχνίδι με τον Ολυμπιακό στις 7 Ιανουαρίου.",
 "also": [],
 "id": "73522cc661dd"
+},
+{
+"title": "Διαιτησία Ολυμπιακός – ΑΕΚ: Υπερβολικές οι φωνές για τις καθυστερήσεις, παράλογες για το «πέναλτι» του Βάργκα",
+"url": "https://sportime.gr/epo-diaitisia/dietisia-olimpiakos-aek-ipervolikes-i-fones-gia-tis-kathisterisis-paraloges-gia-to-penalti-tou-vargka?utm_source=rss&utm_medium=feed&utm_campaign=feed_all",
+"source": "sportime",
+"source_name": "Sportime",
+"official": false,
+"published": "2026-12-24T12:55+00:00",
+"sport": "general",
+"snippet": "Οι διαμαρτυρίες Ολυμπιακού και ΑΕΚ για τις καθυστερήσεις, το «πέναλτι» του Βάργκα, το χέρι του Μπρούνο και οι αποφάσεις του Στίλερ στο ντέρμπι.",
+"also": [],
+"id": "980cb359353a"
 },
 {
 "title": "Nέο σοκ στη Ρεάλ: Εκτός για ένα μήνα ο Καμπάτσο - Δεν παίζει με τον Ολυμπιακό!",
@@ -5082,30 +5106,6 @@
 "snippet": "Ο Διονύσης Βερβελές παρασύρθηκε από την εντυπωσιακή ενέργεια του Λίον Μπέιλι στο γκολ του Μάριους απέναντι στον Παναιτωλικό.",
 "also": [],
 "id": "d2a1673521e5"
-},
-{
-"title": "Τσακίρης στους Galacticos: «Δεν εμφανίστηκε στο Βικελίδης η ΑΕΚ, ο Παναθηναϊκός δεν άξιζε 14 νίκες σε 15 ματς»",
-"url": "https://www.gazzetta.gr/football/superleague/2597052/tsakiris-stoys-galacticos-den-emfanistike-sto-bikelidis-i-aek-o",
-"source": "gazzetta",
-"source_name": "Gazzetta",
-"official": false,
-"published": "2026-12-21T20:35+00:00",
-"sport": "football",
-"snippet": "Ο Γιώργος Τσακίρης, στους Galacticos, στο αρχικό του σχόλιο αναέφθηκε στην ΑΕΚ κατάφερε να μην εμφανιστεί στο Βικελίδης και πηγαίνει για τελικό πρωταθλήματος…",
-"also": [],
-"id": "8f14e4f29fa6"
-},
-{
-"title": "Ζέρβας: «Στο Μόναχο για να μείνει κορυφή ο Ολυμπιακός - Μέχρι Τετάρτη απολογείται ο Ντόρσεϊ»",
-"url": "http://www.sport-fm.gr/article/5169262",
-"source": "sport-fm",
-"source_name": "Sport FM",
-"official": false,
-"published": "2026-12-21T20:26+00:00",
-"sport": "general",
-"snippet": "Τα τελευταία νέα του Ολυμπιακού από τον Νίκο Ζέρβα στον bwinΣΠΟΡ FM 94,6.",
-"also": [],
-"id": "f368720c710a"
 }
 ]
 }
