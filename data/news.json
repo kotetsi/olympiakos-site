@@ -1,7 +1,19 @@
 {
-"generated_at": "2026-12-24T11:29:21+00:00",
+"generated_at": "2026-12-24T11:44:34+00:00",
 "count": 400,
 "items": [
+{
+"title": "Ολυμπιακός: To 1-0 είναι γλυκό, αλλά δεν είναι κι εύκολο…",
+"url": "https://www.gazzetta.gr/football/superleague/2597957/olympiakos-1-0-einai-glyko-alla-den-einai-ki-eykolo",
+"source": "gazzetta",
+"source_name": "Gazzetta",
+"official": false,
+"published": "2026-12-24T11:30+00:00",
+"sport": "football",
+"snippet": "Ο Κώστας Νικολακόπουλος σχολιάζει στο blog του στο Gazzetta κάποια πράγματα για τον Ολυμπιακό με αφορμή το χθεσινό ντέρμπι με την ΑΕΚ.",
+"also": [],
+"id": "ef49e6cd9d19"
+},
 {
 "title": "Ολυμπιακός: Σε απολογία για τα όσα έγιναν στο ματς με την ΑΕΚ",
 "url": "https://www.gazzetta.gr/football/superleague/2597969/olympiakos-se-apologia-gia-ta-osa-eginan-sto-mats-me-tin-aek",
@@ -5086,18 +5098,6 @@
 "snippet": "Περισσότεροι από 600 φίλοι του Ολυμπιακού είδαν από κοντά σε κατάστημα αθλητικών ειδών στο Μόναχο, τους Γιώργο Μπαρτζώκα, Σάσα Βεζένκοφ, Εβάν Φουρνιέ και…",
 "also": [],
 "id": "457edb689316"
-},
-{
-"title": "Ολυμπιακός: Έκανε αρθροσκόπηση ο Ατανάσοφ θα μείνει εκτός για έναν μήνα",
-"url": "https://www.gazzetta.gr/volleyball/volley-league/2597218/olympiakos-ekane-arthroskopisi-o-atanasof-tha-meinei-ektos-gia",
-"source": "gazzetta",
-"source_name": "Gazzetta",
-"official": false,
-"published": "2026-12-21T19:24+00:00",
-"sport": "volley",
-"snippet": "Ο τραυματισμός του Μάρτιν Ατανάσοφ δεν ήταν τόσο σοβαρός. Ο Βούλγαρος ακραίος του Ολυμπιακού υποβλήθηκε σε αρθροσκόπηση και θα μείνει εκτός για έναν μήνα.",
-"also": [],
-"id": "658744703b89"
 }
 ]
 }
