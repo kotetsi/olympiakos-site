@@ -1,7 +1,43 @@
 {
-"generated_at": "2026-12-24T08:10:31+00:00",
+"generated_at": "2026-12-24T08:25:43+00:00",
 "count": 400,
 "items": [
+{
+"title": "Ενημέρωση για τη λειτουργία του Μουσείου και του Stadium Tour",
+"url": "https://www.olympiacos.org/2026/12/24/enimerosi-gia-ti-leitourgia-tou-mouseiou-kai-tou-stadium-tour/",
+"source": "olympiacos-org",
+"source_name": "Olympiacos.org",
+"official": true,
+"published": "2026-12-24T08:19+00:00",
+"sport": "general",
+"snippet": "Ενημέρωση της ΠΑΕ Ολυμπιακός αναφορικά με τις ημέρες και τις ώρες λειτουργίας για τις ημέρες των εορτών των Χριστουγέννων.",
+"also": [],
+"id": "7ed600e20648"
+},
+{
+"title": "Ο πράσινος Άγιος Βασίλης και το ροντέο στο Ολυμπιακός-ΑΕΚ! Galacticos by Elabet",
+"url": "https://www.gazzetta.gr/football/superleague/2597940/o-prasinos-agios-basilis-kai-ronteo-sto-olympiakos-aek-galacticos",
+"source": "gazzetta",
+"source_name": "Gazzetta",
+"official": false,
+"published": "2026-12-24T08:16+00:00",
+"sport": "football",
+"snippet": "Συντονιστείτε στις 13:30 στους Galacticos by Elabet για όλο το ρεπορτάζ από το ντέρμπι στο Καραϊσκάκης, μεταξύ του Ολυμπιακού και της ΑΕΚ.",
+"also": [],
+"id": "453386989031"
+},
+{
+"title": "Ολυμπιακός : Πότε θα ψάξει τον Ντόρσεϊ απέναντι στον Παναθηναϊκό",
+"url": "https://sportime.gr/olimpiakos/olimpiakos-pote-tha-psaxi-ton-ntorsei-apenanti-ston-panathinaiko?utm_source=rss&utm_medium=feed&utm_campaign=feed_all",
+"source": "sportime",
+"source_name": "Sportime",
+"official": false,
+"published": "2026-12-24T08:10+00:00",
+"sport": "general",
+"snippet": "Ο Τάιλερ Ντόρσεϊ αποβλήθηκε και στα δύο ντέρμπι του Μαρτίου με τον Παναθηναϊκό. Τι είχε ήδη προλάβει να κάνει για τον Ολυμπιακό πριν βγει από το παρκέ.",
+"also": [],
+"id": "c9ee966ed2b9"
+},
 {
 "title": "Για την εικόνα του Ολυμπιακού δεν φταίει ένας παίκτης",
 "url": "https://www.novasports.gr/category/the-experts/article/15307953/gia-tin-eikona-tou-olympiakou-den-ftaiei-enas-paiktis/",
@@ -13,6 +49,18 @@
 "snippet": "Η πιο επιτυχημένη αλλαγή του Ιμανόλ Αλγκουαθίλ στο ντέρμπι με την ΑΕΚ ήταν αυτή που δεν είχε σχεδιάσει. Ο Ζοέλ Ρόκα αντικατέστησε τον τραυματία Κώστα Φορτούνη…",
 "also": [],
 "id": "f87c62292b55"
+},
+{
+"title": "Ολυμπιακός: «Σε κακό βράδυ ο Αλγκουαθίλ, δεν υπήρχαν τρεξίματα στο β’ ημίχρονο, πάει για θλάση ο Φορτούνης» (audio)",
+"url": "https://www.ertsports.gr/era-spor/olympiakos-se-kako-vrady-o-algkouathil-den-ypirxan-treksimata-sto-v-imixrono-paei-gia-thlasi-o-fortounis-audio/",
+"source": "ertsports",
+"source_name": "ERT Sports",
+"official": false,
+"published": "2026-12-24T07:47+00:00",
+"sport": "football",
+"snippet": "Οι Πειραιώτες δεν κατόρθωσαν να πάρουν τη νίκη απέναντι στην ΑΕΚ (1-1) και σίγουρα υπάρχει απογοήτευση, αφού ο Ολυμπιακός δέχτηκε το γκολ στην τελευταία φάση…",
+"also": [],
+"id": "9a1c0abc152b"
 },
 {
 "title": "Ολυμπιακός: Ο απολογισμός του Αλγκουαθίλ στις έξι χειμερινές περιόδους που είχε στη Σοσιεδάδ",
@@ -5042,54 +5090,6 @@
 "snippet": "Ο Νίκος Μοσχοβίτης μίλησε στο QnA του ΠΑΟΚ by Interwetten για τον Τάιλερ Ντόρσεϊ και την συμβολή του στην περσινή επιτυχημένη πορεία του Ολυμπιακού σε Ελλάδα…",
 "also": [],
 "id": "b6f55988fa7e"
-},
-{
-"title": "Γκαβέλ: «Ο Ολυμπιακός λειτουργεί αμείλικτα στην επίθεση και βρίσκει πάντα τα κενά»",
-"url": "https://www.ertsports.gr/omades/mpagern/gkavel-o-olympiakos-leitourgei-ameilikta-stin-epithesi-kai-vriskei-panta-ta-kena/",
-"source": "ertsports",
-"source_name": "ERT Sports",
-"official": false,
-"published": "2026-12-21T16:25+00:00",
-"sport": "basket",
-"snippet": "Λίγες ημέρες μετά την εντός έδρας ήττα της από τον Παναθηναϊκό στο Μόναχο, η Μπάγερν υποδέχεται τον Ολυμπιακό, (22/12, 21:00, ΕΡΑ ΣΠΟΡ), για την 19η αγωνιστική…",
-"also": [],
-"id": "98ec54dfee08"
-},
-{
-"title": "Ολυμπιακός και Stoiximan στέλνουν μήνυμα συμπερίληψης: «Όλοι ίσοι, όλοι μοναδικοί!»",
-"url": "https://www.olympiacos.org/2026/12/21/olympiakos-kai-stoiximan-stelnoun-minyma-symperilipsis-oloi-isoi-oloi-monadikoi/",
-"source": "olympiacos-org",
-"source_name": "Olympiacos.org",
-"official": true,
-"published": "2026-12-21T16:24+00:00",
-"sport": "football",
-"snippet": "Το «Γ. Καραϊσκάκης» έγινε ξανά ένας χώρος χαράς, αποδοχής και συμπερίληψης.",
-"also": [],
-"id": "dbb236ad79de"
-},
-{
-"title": "Ολυμπιακός - ΑΕΚ: Τα γενέθλια του Γιόβιτς και το γκολ με τη Ρεάλ κόντρα στον Ιμανόλ! (vid)",
-"url": "https://www.sdna.gr/podosfairo/1499060_olympiakos-aek-ta-genethlia-toy-giobits-kai-gkol-me-ti-real-kontra-ston-imanol",
-"source": "sdna",
-"source_name": "SDNA",
-"official": false,
-"published": "2026-12-21T16:18+00:00",
-"sport": "football",
-"snippet": "Ανήμερα των γενεθλίων του, ο Σέρβος φορ της Ένωσης θα βρει απέναντί του τον προπονητή του Ολυμπιακού, κόντρα στον οποίο έβαλε τέλος σε «αφλογιστία»...",
-"also": [],
-"id": "3698802ec515"
-},
-{
-"title": "Γκαβέλ για Ολυμπιακό: “Μιλάμε για τους πρωταθλητές Ευρώπης, είναι αμείλικτοι στην επίθεση”",
-"url": "https://www.eurohoops.net/el/euroleague-el-2/2053429/gkavel-gia-olimpiako-milame-gia-tous-protathlites-evropis-ine-amilikti-stin-epithesi/",
-"source": "eurohoops",
-"source_name": "Eurohoops",
-"official": false,
-"published": "2026-12-21T16:06+00:00",
-"sport": "basket",
-"snippet": "Διαβάστε τις δηλώσεις των Άντον Γκαβέλ και Όσκαρ ντα Σίλβα ενόψει του ματς της Μπάγερν με τον Ολυμπιακό στο Μόναχο (22/12, 21:00) για την Ευρωλίγκα. The post…",
-"also": [],
-"id": "1355c38edaf2"
 }
 ]
 }
