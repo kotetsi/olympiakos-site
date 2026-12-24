@@ -1,7 +1,31 @@
 {
-"generated_at": "2026-12-24T17:50:27+00:00",
+"generated_at": "2026-12-24T18:05:38+00:00",
 "count": 400,
 "items": [
+{
+"title": "ΑΕΚ: Σε άδεια οι παίκτες της «Ένωσης»",
+"url": "https://www.novasports.gr/sport/podosfairo/event/super-league-1/article/15308564/aek-se-adeia-oi-paiktes-tis-enosis/",
+"source": "novasports",
+"source_name": "Novasports",
+"official": false,
+"published": "2026-12-24T18:01+00:00",
+"sport": "football",
+"snippet": "Η ΑΕΚ ολοκλήρωσε τις αγωνιστικές της υποχρεώσεις για την σεζόν 2026, με τον βαθμό που πήρε εκτός έδρας κόντρα στον Ολυμπιακό, στο «Γ. Καραϊσκάκης». Ο Μάρκο…",
+"also": [],
+"id": "d89a276f6223"
+},
+{
+"title": "Τζόρνταν Λόιντ: Το συμβόλαιο με την Εφές, τα 500.000 ευρώ της αποζημίωσης και η συμφωνία με τον Ολυμπιακό",
+"url": "https://www.gazzetta.gr/basketball/euroleague/2598038/tzorntan-loint-symbolaio-me-tin-efes-ta-500000-eyro-tis-apozimiosis",
+"source": "gazzetta",
+"source_name": "Gazzetta",
+"official": false,
+"published": "2026-12-24T17:55+00:00",
+"sport": "basket",
+"snippet": "Ο Τζόρνταν Λόιντ που είναι κοντά σε συμφωνία με τον Ολυμπιακό είχε υπογράψει συμβόλαιο για 1+1 χρόνο με την Αναντολού Εφές. Τι ισχύει με την αποζημίωση της…",
+"also": [],
+"id": "8d67c7b3a0c0"
+},
 {
 "title": "Τα πεπραγμένα του Τζόρνταν Λόιντ με την φανέλα της Εφές την φετινή σεζόν",
 "url": "https://www.sdna.gr/mpasket/1500029_ta-pepragmena-toy-tzorntan-loint-me-tin-fanela-tis-efes-tin-fetini-sezon",
@@ -5082,30 +5106,6 @@
 "snippet": "Οι Ιταλοί γράφουν ότι η Φιορεντίνα υποσχέθηκε να αφήσει τον Ντοντό να φύγει αν έρθει πρόταση τον Γενάρη. Τι συζητούν για το συμβόλαιο του μπακ.",
 "also": [],
 "id": "b26d2f3d1d98"
-},
-{
-"title": "Ολυμπιακός : Ο Σα στέλνει τον Φορτούνη σε θέση φορ",
-"url": "https://sportime.gr/olimpiakos/olimpiakos-o-sa-stelni-ton-fortouni-se-thesi-for?utm_source=rss&utm_medium=feed&utm_campaign=feed_all",
-"source": "sportime",
-"source_name": "Sportime",
-"official": false,
-"published": "2026-12-22T09:20+00:00",
-"sport": "football",
-"snippet": "Ο Γκουστάβο Σα έχει βρει διαφορετικούς τρόπους για να φτάνει η μπάλα στον Κώστα Φορτούνη μέσα στην περιοχή. Πού κινδυνεύει η ΑΕΚ στο Καραϊσκάκη.",
-"also": [],
-"id": "0e0f0f75c549"
-},
-{
-"title": "Σταματέλος: «Τα διλήμματα του Ιμανόλ για την ενδεκάδα του Ολυμπιακού στο ντέρμπι με την ΑΕΚ»",
-"url": "http://www.sport-fm.gr/article/5169374",
-"source": "sport-fm",
-"source_name": "Sport FM",
-"official": false,
-"published": "2026-12-22T09:18+00:00",
-"sport": "general",
-"snippet": "Ο Νίκος Σταματέλος μετέφερε τα τελευταία νέα του Ολυμπιακού ενόψει ΑΕΚ, αναλύοντας τα διλήμματα του Ιμανόλ για τα άκρα της άμυνας και την κορυφή της επίθεσης.",
-"also": [],
-"id": "4dfb10ebd6d5"
 }
 ]
 }
