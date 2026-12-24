@@ -1,7 +1,19 @@
 {
-"generated_at": "2026-12-24T06:08:31+00:00",
+"generated_at": "2026-12-24T06:23:44+00:00",
 "count": 400,
 "items": [
+{
+"title": "Superleague: Οι πιθανότητες τίτλου μετά το ισόπαλο Ολυμπιακός - ΑΕΚ",
+"url": "https://www.gazzetta.gr/football/superleague/2597914/superleague-oi-pithanotites-titloy-meta-isopalo-olympiakos-aek",
+"source": "gazzetta",
+"source_name": "Gazzetta",
+"official": false,
+"published": "2026-12-24T06:09+00:00",
+"sport": "football",
+"snippet": "Δείτε πως άλλαξαν οι πιθανότητες του Football Meets Data για τον νικητή της Superleague, μετά το 1-1 ανάμεσα σε Ολυμπιακό και ΑΕΚ.",
+"also": [],
+"id": "1c6478adfdd0"
+},
 {
 "title": "Ολυμπιακός: Οι τραυματισμοί των Φορτούνη, Σάλιακα και Τικνιζάν και η «κατσάδα» Ιμανόλ",
 "url": "https://www.gazzetta.gr/football/superleague/2597884/olympiakos-oi-traymatismoi-ton-fortoyni-saliaka-kai-tiknizan-kai-i",
@@ -5078,26 +5090,6 @@
 "snippet": "Στην ποιότητα του Ολυμπιακού και στις απαιτήσεις της αναμέτρησης με τους «ερυθρόλευκους» στάθηκε ο Όσκαρ Ντα Σίλβα, ενόψει της αναμέτρησης της...",
 "also": [],
 "id": "cb30bae72881"
-},
-{
-"title": "Ζότα Σίλβα: «Πρέπει οπωσδήποτε να κερδίσουμε την ΑΕΚ»",
-"url": "https://www.novasports.gr/sport/podosfairo/event/super-league-1/article/15302934/zota-silva-prepei-oposdipote-na-kerdisoume-tin-aek/",
-"source": "novasports",
-"source_name": "Novasports",
-"official": false,
-"published": "2026-12-21T15:34+00:00",
-"sport": "football",
-"snippet": "Την αποφασιστικότητα του Ολυμπιακού να κλείσει με νίκη τις αγωνιστικές του υποχρεώσεις για το 2026 εξέφρασε ο Ζότα Σίλβα, ενόψει του ντέρμπι με την ΑΕΚ την…",
-"also": [
-{
-"source": "sdna",
-"source_name": "SDNA",
-"url": "https://www.sdna.gr/podosfairo/1499054_zota-silba-prepei-oposdipote-na-kerdisoyme-ntermpi-me-tin-aek",
-"title": "Ζότα Σίλβα: «Πρέπει οπωσδήποτε να κερδίσουμε το ντέρμπι με την ΑΕΚ»",
-"published": "2026-12-21T15:48+00:00"
-}
-],
-"id": "6bc14187b259"
 }
 ]
 }
