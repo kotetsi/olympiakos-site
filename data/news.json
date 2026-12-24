@@ -1,7 +1,31 @@
 {
-"generated_at": "2026-12-24T20:07:21+00:00",
+"generated_at": "2026-12-24T20:22:34+00:00",
 "count": 400,
 "items": [
+{
+"title": "Ελάιτζα Μπράιαντ: «Μία καλοκουρδισμένη μηχανή με κουλτούρα κορυφής ο Ολυμπιακός»",
+"url": "https://www.ertsports.gr/mpasket/elaitza-mpraiant-mia-kalokourdismeni-mixani-me-koultoura-koryfis-o-olympiakos/",
+"source": "ertsports",
+"source_name": "ERT Sports",
+"official": false,
+"published": "2026-12-24T20:16+00:00",
+"sport": "basket",
+"snippet": "Με τα καλύτερα λόγια μίλησε για τον Ολυμπιακό ο Ελάιτζα Μπράιντ, χαρακτηρίζοντας τους \"ερυθρόλευκους\" ως μια καλοκουρδισμένη μηχανή με κουλτούρα κορυφής. The…",
+"also": [],
+"id": "c5b99dd848f3"
+},
+{
+"title": "Ολυμπιακός: Δικός του ο Τζόρνταν Λόιντ",
+"url": "https://sportime.gr/basket/olimpiakos-dikos-tou-o-tzorntan-loint?utm_source=rss&utm_medium=feed&utm_campaign=feed_all",
+"source": "sportime",
+"source_name": "Sportime",
+"official": false,
+"published": "2026-12-24T20:01+00:00",
+"sport": "basket",
+"snippet": "Ο Τζόρνταν Λόιντ έρχεται στην Ελλάδα για τον Ολυμπιακό μετά τη συμφωνία με την Αναντολού Εφές, με νέο συμβόλαιο μέχρι το καλοκαίρι του 2028.",
+"also": [],
+"id": "887613223ba5"
+},
 {
 "title": "Κι αν ο Ολυμπιακός βρήκε τη λύση με τον Φουρνιέ;",
 "url": "https://www.sdna.gr/podosfairo/1500008_ki-o-olympiakos-brike-ti-lysi-me-ton-foyrnie",
@@ -5074,30 +5098,6 @@
 "snippet": "Ο Ιμανόλ Αλγουαθίλ ανακοίνωσε την αποστολή για το κομβικό ντέρμπι του Ολυμπιακού κόντρα στην ΑΕΚ, έχοντας δουλέψει στην προπόνηση πολλά κομμάτια τακτικής",
 "also": [],
 "id": "1f03a6ee28e7"
-},
-{
-"title": "Με όλους τους διαθέσιμους η αποστολή του Ολυμπιακού για ΑΕΚ",
-"url": "http://www.sport-fm.gr/article/5169411",
-"source": "sport-fm",
-"source_name": "Sport FM",
-"official": false,
-"published": "2026-12-22T12:16+00:00",
-"sport": "general",
-"snippet": "Δείτε ποιους παίκτες επέλεξε ο Ιμανόλ Αλγουαθίλ στην αποστολή του Ολυμπιακού για το αυριανό εξ αναβολής ντέρμπι με την ΑΕΚ.",
-"also": [],
-"id": "c3da57cb3d1d"
-},
-{
-"title": "Ολυμπιακός: Με Μπέιλι η αποστολή ενόψει του ντέρμπι με την ΑΕΚ",
-"url": "https://www.gazzetta.gr/football/superleague/2597353/olympiakos-me-mpeili-i-apostoli-enopsei-toy-ntermpi-me-tin-aek",
-"source": "gazzetta",
-"source_name": "Gazzetta",
-"official": false,
-"published": "2026-12-22T12:11+00:00",
-"sport": "football",
-"snippet": "Ο Ιμανόλ Αλγκουαθίλ έκανε γνωστή την αποστολή για το ντέρμπι του Ολυμπιακού κόντρα στην ΑΕΚ.",
-"also": [],
-"id": "1a53896276aa"
 }
 ]
 }
