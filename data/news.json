@@ -1,7 +1,19 @@
 {
-"generated_at": "2026-12-24T18:51:10+00:00",
+"generated_at": "2026-12-24T19:06:22+00:00",
 "count": 400,
 "items": [
+{
+"title": "Πλησιάζει σε Λόιντ ο Ολυμπιακός",
+"url": "https://www.ertsports.gr/mpasket/euroleague/plisiazei-se-loint-o-olympiakos/",
+"source": "ertsports",
+"source_name": "ERT Sports",
+"official": false,
+"published": "2026-12-24T19:04+00:00",
+"sport": "basket",
+"snippet": "Ο Ολυμπιακός είναι πολύ κοντά στο να ντύσει στα \"ερυθρόλευκα\" τον Τζόρνταν Λόιντ με λεπτομέρειες να απομένουν για την οριστική συμφωνία με την Αναντολού Εφές…",
+"also": [],
+"id": "a33226f6f3c9"
+},
 {
 "title": "Ψηλά στη λίστα ομάδας του Big-4 δυο παίκτες που ήθελε ο Ολυμπιακός",
 "url": "https://www.sdna.gr/monimes-stiles/paraskinia/1500000_psila-sti-lista-omadas-toy-big-4-dyo-paiktes-poy-ithele-o",
@@ -5094,18 +5106,6 @@
 }
 ],
 "id": "6530c17ec3cc"
-},
-{
-"title": "Περήφανη η Παρτίζαν για την είσοδο Ομπράντοβιτς στο Hall of Fame: «Θρύλος του συλλόγου μας»",
-"url": "http://www.sport-fm.gr/article/5169397",
-"source": "sport-fm",
-"source_name": "Sport FM",
-"official": false,
-"published": "2026-12-22T11:00+00:00",
-"sport": "general",
-"snippet": "Η Παρτίζαν αποθέωσε τον Ζέλικο Ομπράντοβιτς για την επικείμενη είσοδό του στο Hall of Fame της FIBA.",
-"also": [],
-"id": "7318fea86f74"
 }
 ]
 }
