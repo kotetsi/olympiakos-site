@@ -1,7 +1,19 @@
 {
-"generated_at": "2026-12-24T21:08:11+00:00",
+"generated_at": "2026-12-24T21:23:24+00:00",
 "count": 400,
 "items": [
+{
+"title": "Λόιντ-Ολυμπιακός: Οι λεπτομέρειες της (επικείμενης) συμφωνίας",
+"url": "https://www.novasports.gr/sport/mpasket/event/euroleague/article/15308724/loint-olympiakos-oi-leptomereies-tis-epikeimenis-symfonias/",
+"source": "novasports",
+"source_name": "Novasports",
+"official": false,
+"published": "2026-12-24T21:19+00:00",
+"sport": "basket",
+"snippet": "Ο άσος της Εφές μπήκε στο στόχαστρο του Ολυμπιακού, έχοντας καταθέσει τα τελευταία χρόνια τα διαπιστευτήρια του στο τοπ επίπεδο του ευρωπαϊκού μπάσκετ. Ο…",
+"also": [],
+"id": "e4c654cd258e"
+},
 {
 "title": "Λόιντ: Τα αγωνιστικά του χαρακτηριστικά και πώς θα μπορέσει να προσαρμοστεί στον Ολυμπιακό του Μπαρτζώκα",
 "url": "https://www.gazzetta.gr/basketball/euroleague/2598054/loint-ta-agonistika-toy-haraktiristika-kai-pos-tha-mporesei-na",
@@ -5078,18 +5090,6 @@
 "snippet": "Ο Τάιλερ Ντόρσεϊ έχει δικαίωμα να προσβάλει πειθαρχική ποινή του Ολυμπιακού. Πότε αρχίζει η προθεσμία και τι πρέπει να γράφει ο κανονισμός της ΚΑΕ.",
 "also": [],
 "id": "9e5e6cbe77fc"
-},
-{
-"title": "Η αποστολή του Ολυμπιακού για το εξ αναβολής ντέρμπι με την ΑΕΚ στο Φάληρο",
-"url": "https://www.ertsports.gr/super-league/i-apostoli-tou-olympiakou-gia-to-eks-anavolis-ntermpi-me-tin-aek-sto-faliro/",
-"source": "ertsports",
-"source_name": "ERT Sports",
-"official": false,
-"published": "2026-12-22T12:30+00:00",
-"sport": "football",
-"snippet": "Ο Ολυμπιακός ανακοίνωσε την αποστολή του για το αυριανό (23/12, 20:00, ΕΡΑ ΣΠΟΡ) ντέρμπι με την ΑΕΚ στο \"Γεώργιος Καραϊσκάκης\", σε μία αναμέτρηση με τεράστιο…",
-"also": [],
-"id": "dc51a630fe30"
 }
 ]
 }
