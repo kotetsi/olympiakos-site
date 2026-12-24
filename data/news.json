@@ -1,9 +1,33 @@
 {
-"generated_at": "2026-12-24T15:33:30+00:00",
+"generated_at": "2026-12-24T15:48:43+00:00",
 "count": 400,
 "items": [
 {
-"title": "Αποθέωση Μπράιαντ για Ολυμπιακό: “Μία καλοδουλεμένη μηχανή – Πραγματικά τρελοί οι φίλαθλοί του”",
+"title": "Ολυμπιακός: Ο Γκονσάλες έχει περισσότερα γκολ από τους άλλους δύο φορ μαζί",
+"url": "https://sportime.gr/podosfairo/olimpiakos-o-gkonsales-echi-perissotera-gkol-apo-tous-allous-dio-for-mazi?utm_source=rss&utm_medium=feed&utm_campaign=feed_all",
+"source": "sportime",
+"source_name": "Sportime",
+"official": false,
+"published": "2026-12-24T15:39+00:00",
+"sport": "football",
+"snippet": "Ο Αρμάντο Γκονσάλες ξεχωρίζει στο σκοράρισμα και αναδεικνύει το πρόβλημα παραγωγικότητας των υπόλοιπων κεντρικών επιθετικών του Ολυμπιακού.",
+"also": [],
+"id": "90d8c934b985"
+},
+{
+"title": "Μπράιαντ: «Καλοκουρδισμένη μηχανή ο Ολυμπιακός» - Η ιδιαίτερη αναφορά στον Βεζένκοφ",
+"url": "http://www.sport-fm.gr/article/5169879",
+"source": "sport-fm",
+"source_name": "Sport FM",
+"official": false,
+"published": "2026-12-24T15:32+00:00",
+"sport": "general",
+"snippet": "Ο Ελάιζα Μπράιαντ υποκλίθηκε στην αγωνιστική φιλοσοφία του Ολυμπιακού, εξηγώντας τι κάνει τους «ερυθρόλευκους» να ξεχωρίζουν και αναδεικνύοντας την εκτελεστική…",
+"also": [],
+"id": "f755abd5c405"
+},
+{
+"title": "Αποθέωση Μπράιαντ για Ολυμπιακό: “Μία καλοκουρδισμένη μηχανή – Πραγματικά τρελοί οι φίλαθλοί του”",
 "url": "https://www.eurohoops.net/el/euroleague-el-2/2055047/apotheosi-braiant-gia-olimpiako-mia-kalodoulemeni-michani-pragmatika-treli-i-filathli-tou/",
 "source": "eurohoops",
 "source_name": "Eurohoops",
@@ -5097,30 +5121,6 @@
 "snippet": "Ο Ολυμπιακός αντιμετωπίζει στο Sap Garden (21:00, Novasports Prime) την Μπάγερν για την 19η αγωνιστική της Euroleague, με τους «ερυθρόλευκους» να...",
 "also": [],
 "id": "2643df5947c3"
-},
-{
-"title": "Ολυμπιακός: Ποιος θα παίξει φορ με την ΑΕΚ; – Η αδικία για τον Γιάρεμτσουκ και η ψυχολογία του Γκονζάλες",
-"url": "https://sportday.gr/podosfairo/369370_olympiakos-poios-tha-paiksei-for-me-tin-aek-i-adikia-gia-ton-giaremtsouk-kai-i-psychologia-tou-gkonzales.html",
-"source": "sportday",
-"source_name": "Sportday",
-"official": false,
-"published": "2026-12-22T06:27+00:00",
-"sport": "football",
-"snippet": "Ο Ιμανόλ έχει ένα δύσκολο δίλημμα: τον προερχόμενο από ματσάρα, Αρμάντο Γκονζάλες, ή τον... μετρ των ντέρμπι, Ρόμαν Γιάρεμτσουκ;",
-"also": [],
-"id": "87d36a733f2c"
-},
-{
-"title": "Δεύτερη και καθοριστική “μάχη” Ολυμπιακού και Παναθηναϊκού για τον τίτλο του League Cup",
-"url": "https://www.ertsports.gr/bolei/deyteri-kai-kathoristiki-maxi-olympiakou-kai-panathinaikou-gia-ton-titlo-tou-league-cup/",
-"source": "ertsports",
-"source_name": "ERT Sports",
-"official": false,
-"published": "2026-12-22T06:19+00:00",
-"sport": "football",
-"snippet": "Η ώρα της στέψης για τον 16ο τίτλο του Novibet Λιγκ Καπ Νίκος Σαμαράς έφτασε. Το απόγευμα της Τρίτης 22 Δεκεμβρίου 2026 στις 18:30 (ΕΡΤ-2 Σπορ - Διαιτητές…",
-"also": [],
-"id": "4c2acdcbd946"
 }
 ]
 }
