@@ -1,7 +1,19 @@
 {
-"generated_at": "2026-12-24T14:47:55+00:00",
+"generated_at": "2026-12-24T15:03:05+00:00",
 "count": 400,
 "items": [
+{
+"title": "Πόσα χρήματα θα μπουν στα ταμεία Ολυμπιακού και Παναθηναϊκού από τα τηλεοπτικά της EuroLeague",
+"url": "https://www.metrosport.gr/posa-chrimata-tha-mpoyn-sta-tameia-olympiakoy-kai-panathinaikoy-apo-ta-tileoptika-tis-euroleague-1338174",
+"source": "metrosport",
+"source_name": "Metrosport",
+"official": false,
+"published": "2026-12-24T14:45+00:00",
+"sport": "basket",
+"snippet": "Σε μια συμφωνία που αλλάζει τα οικονομικά δεδομένα του ευρωπαϊκού μπάσκετ προχώρησε η EuroLeague, ανακοινώνοντας τη συνεργασία της με τον ΣΚΑΪ για την...",
+"also": [],
+"id": "b8baa93202f9"
+},
 {
 "title": "Ολυμπιακός – Ο ρόλος του ΜακΚίσικ δίπλα στους δημιουργούς",
 "url": "https://sportime.gr/olimpiakos/olimpiakos-sterepsan-i-asist-anelave-o-makkisik?utm_source=rss&utm_medium=feed&utm_campaign=feed_all",
@@ -270,6 +282,13 @@
 "url": "https://www.ertsports.gr/super-league/olympiakos-klithike-se-apologia-gia-osa-synevisan-sto-mats-me-tin-aek/",
 "title": "Ολυμπιακός: Κλήθηκε σε απολογία για όσα συνέβησαν στο ματς με την ΑΕΚ",
 "published": "2026-12-24T12:35+00:00"
+},
+{
+"source": "sportday",
+"source_name": "Sportday",
+"url": "https://sportday.gr/podosfairo/369660_olympiakos-se-apologia-gia-ta-osa-eginan-sto-mats-me-tin-aek.html",
+"title": "Ολυμπιακός: Σε απολογία για όσα έγιναν στο ματς με την ΑΕΚ",
+"published": "2026-12-24T14:58+00:00"
 }
 ],
 "id": "2c0e1ea06994"
@@ -5094,18 +5113,6 @@
 "snippet": "Ο Ολυμπιακός επικεντρώνεται στο ντέρμπι με την ΑΕΚ στο Καραϊσκάκη, με τον Ιμανόλ να καταστρώνει τα πλάνα του και τους Πειραιώτες να εξετάζουν έως πέντε…",
 "also": [],
 "id": "58e7b180ec33"
-},
-{
-"title": "Οι αθλητικές μεταδόσεις της ημέρας (22/12): Πού θα δούμε το Μπάγερν-Ολυμπιακός και το Άρης-Ροστόκ",
-"url": "https://www.sdna.gr/monimes-stiles/metadoseis-tv/1499203_oi-athlitikes-metadoseis-tis-imeras-22/12-poy-tha-doyme",
-"source": "sdna",
-"source_name": "SDNA",
-"official": false,
-"published": "2026-12-22T05:14+00:00",
-"sport": "general",
-"snippet": "Δείτε αναλυτικά το σημερινό πρόγραμμα των αθλητικών μεταδόσεων.",
-"also": [],
-"id": "59bb90cccd27"
 }
 ]
 }
