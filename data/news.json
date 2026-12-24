@@ -1,7 +1,31 @@
 {
-"generated_at": "2026-12-24T20:37:47+00:00",
+"generated_at": "2026-12-24T20:52:59+00:00",
 "count": 400,
 "items": [
+{
+"title": "Λόιντ: Τα αγωνιστικά του χαρακτηριστικά και πώς θα μπορέσει να προσαρμοστεί στον Ολυμπιακό του Μπαρτζώκα",
+"url": "https://www.gazzetta.gr/basketball/euroleague/2598054/loint-ta-agonistika-toy-haraktiristika-kai-pos-tha-mporesei-na",
+"source": "gazzetta",
+"source_name": "Gazzetta",
+"official": false,
+"published": "2026-12-24T20:45+00:00",
+"sport": "basket",
+"snippet": "Το Gazzetta αναλύει το αγωνιστικό προφίλ του Τζόρνταν Λόιντ και πως αυτό θα μπορέσει να «δέσει» αρμονικά με τη φιλοσοφία του Γιώργου Μπαρτζώκα στον Ολυμπιακό.",
+"also": [],
+"id": "71747941435d"
+},
+{
+"title": "Μεγάλο «φάουλ» από τον Αλγκουαθίλ στο Ολυμπιακός - ΑΕΚ",
+"url": "https://www.sdna.gr/monimes-stiles/paraskinia/1500052_megalo-faoyl-apo-ton-algkoyathil-sto-olympiakos-aek",
+"source": "sdna",
+"source_name": "SDNA",
+"official": false,
+"published": "2026-12-24T20:35+00:00",
+"sport": "general",
+"snippet": "Το λάθος του Ιμανόλ Αλγουαθίλ στο ντέρμπι με την ΑΕΚ, τι διαφορετικό θα μπορούσε να είχε κάνει και οι εξηγήσεις για τους Σάλιακα και Τικνιζιάν....",
+"also": [],
+"id": "191dee3ddd09"
+},
 {
 "title": "Πλήγμα στη Ρεάλ: Κάταγμα στα πλευρά ο Καμπάτσο - Αμφίβολος με Ολυμπιακό",
 "url": "https://www.metrosport.gr/pligma-sti-real-katagma-sta-pleyra-o-kampatso-amfivolos-me-olympiako-1338181",
@@ -5066,30 +5090,6 @@
 "snippet": "Ο Ολυμπιακός ανακοίνωσε την αποστολή του για το αυριανό (23/12, 20:00, ΕΡΑ ΣΠΟΡ) ντέρμπι με την ΑΕΚ στο \"Γεώργιος Καραϊσκάκης\", σε μία αναμέτρηση με τεράστιο…",
 "also": [],
 "id": "dc51a630fe30"
-},
-{
-"title": "Ολυμπιακός: Η αποστολή για ΑΕΚ!",
-"url": "https://www.novasports.gr/sport/podosfairo/event/super-league-1/article/15304235/olympiakos-i-apostoli-gia-aek-2/",
-"source": "novasports",
-"source_name": "Novasports",
-"official": false,
-"published": "2026-12-22T12:29+00:00",
-"sport": "football",
-"snippet": "Χωρίς εκπλήξεις η αποστολή του Ολυμπιακού, αλλά και του Ιμανόλ Αλγκουαθίλ για την εξ αναβολής 13η αναμέτρηση της Stoiximan Super League κόντρα στην ΑΕΚ στο…",
-"also": [],
-"id": "520b396371ec"
-},
-{
-"title": "Η αποθέωση του Ολυμπιακού στο Μόναχο-Τι δήλωσαν Μπαρτζώκας και Βεζένκοφ",
-"url": "http://www.sport-fm.gr/article/5169413",
-"source": "sport-fm",
-"source_name": "Sport FM",
-"official": false,
-"published": "2026-12-22T12:25+00:00",
-"sport": "general",
-"snippet": "Πάνω από 600 φίλοι του Ολυμπιακού κατέκλυσαν κατάστημα στο κέντρο του Μονάχου για να δουν από κοντά τους πρωταθλητές Ελλάδας και Ευρώπης.",
-"also": [],
-"id": "bbd2b98cc837"
 }
 ]
 }
