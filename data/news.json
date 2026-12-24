@@ -1,7 +1,31 @@
 {
-"generated_at": "2026-12-24T08:40:55+00:00",
+"generated_at": "2026-12-24T08:56:07+00:00",
 "count": 400,
 "items": [
+{
+"title": "Ολυμπιακός: Στο πνεύμα των Χριστουγέννων ΜακΚίσικ, Ντάνστον, Νετζήπογλου, πλάθουν κουλουράκια",
+"url": "https://www.gazzetta.gr/basketball/euroleague/2597946/olympiakos-sto-pneyma-ton-hristoygennon-makkisik-ntanston-netzipogloy",
+"source": "gazzetta",
+"source_name": "Gazzetta",
+"official": false,
+"published": "2026-12-24T08:54+00:00",
+"sport": "basket",
+"snippet": "Σε Χριστουγεννιάτικο mood έχουν μπει και οι παίκτες του Ολυμπιακού, ξεδιπλώνοντας και τις... ζαχαροπλαστικές τους ικανότητες.",
+"also": [],
+"id": "c78596acde6f"
+},
+{
+"title": "Ολυμπιακός: Οι κερδισμένοι και οι «ηττημένοι» του ντέρμπι",
+"url": "https://www.gazzetta.gr/football/superleague/2597885/olympiakos-oi-kerdismenoi-kai-oi-ittimenoi-toy-ntermpi",
+"source": "gazzetta",
+"source_name": "Gazzetta",
+"official": false,
+"published": "2026-12-24T08:45+00:00",
+"sport": "football",
+"snippet": "Το Gazzetta στέκεται στο 1-1 του Ολυμπιακού με την ΑΕΚ το βράδυ της Τετάρτης αναδεικύοντας τους κερδισμένους και σε αυτούς που «έχασαν» αγωνιστικά πάντα από…",
+"also": [],
+"id": "ac06c83866ed"
+},
 {
 "title": "Πρωινός Τύπος (24/12): «Η ΑΕΚ έκανε κατάθεση ψυχής - Ο Ολυμπιακός έβγαλε με τα χέρια του τα μάτια του»",
 "url": "https://www.sdna.gr/podosfairo/1499899_proinos-typos-24/12-i-aek-ekane-katathesi-psyhis-o-olympiakos-ebgale-me-ta-heria",
@@ -5066,30 +5090,6 @@
 "snippet": "ΠΑΟΚ και Άρης ξεκίνησαν με τεράστιες φιλοδοξίες την σεζόν, έκαναν αμφότεροι μεγάλες νίκες και άρχισαν να ονειρεύονται πως μπορούν ν’ αγγίξουν τ’...",
 "also": [],
 "id": "3593002ef121"
-},
-{
-"title": "Γκαβέλ ενόψει Ολυμπιακού: «Αμείλικτοι στην επίθεση, άλλη μια μεγάλη δοκιμασία»",
-"url": "https://www.novasports.gr/sport/mpasket/event/euroleague/article/15303061/gkavel-enopsei-olympiakou-ameiliktoi-stin-epithesi-alli-mia-megali-dokimasia/",
-"source": "novasports",
-"source_name": "Novasports",
-"official": false,
-"published": "2026-12-21T16:52+00:00",
-"sport": "basket",
-"snippet": "Σε ένα σερί εξαιρετικά δύσκολων αναμετρήσεων καλείται να ανταποκριθεί η Μπάγερν Μονάχου, καθώς μετά τον Παναθηναϊκό AKTOR υποδέχεται τον πρώτο της βαθμολογίας…",
-"also": [],
-"id": "7e9b6c3d6ee9"
-},
-{
-"title": "Γκαβέλ: «Ομάδα που λειτουργεί αμείλικτα στην επίθεση ο Ολυμπιακός»",
-"url": "http://www.sport-fm.gr/article/5169236",
-"source": "sport-fm",
-"source_name": "Sport FM",
-"official": false,
-"published": "2026-12-21T16:49+00:00",
-"sport": "basket",
-"snippet": "Οι δηλώσεις του κόουτς της Μπάγερν Μονάχου, Άντον Γκαβέλ, ενόψει του ματς με τον Ολυμπιακό για τη 19η αγωνιστική της Euroleague (22/12, 21:00).",
-"also": [],
-"id": "6110360b0b6e"
 }
 ]
 }
