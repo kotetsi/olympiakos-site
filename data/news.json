@@ -1,7 +1,31 @@
 {
-"generated_at": "2026-12-24T14:32:41+00:00",
+"generated_at": "2026-12-24T14:47:55+00:00",
 "count": 400,
 "items": [
+{
+"title": "Ολυμπιακός – Ο ρόλος του ΜακΚίσικ δίπλα στους δημιουργούς",
+"url": "https://sportime.gr/olimpiakos/olimpiakos-sterepsan-i-asist-anelave-o-makkisik?utm_source=rss&utm_medium=feed&utm_campaign=feed_all",
+"source": "sportime",
+"source_name": "Sportime",
+"official": false,
+"published": "2026-12-24T14:27+00:00",
+"sport": "general",
+"snippet": "Ο Γιώργος Μπαρτζώκας είδε στο Μόναχο τι δίνει ο Σακίλ ΜακΚίσικ όταν στερεύουν οι ασίστ. Το δύσκολο κομμάτι της βραδιάς πριν ξεσπάσει ο Βεζένκοφ.",
+"also": [],
+"id": "a127fd269634"
+},
+{
+"title": "Ρεάλ: Κάταγμα ο Καμπάτσο, χάνει (και) Ολυμπιακό",
+"url": "https://www.eurohoops.net/el/euroleague-el-2/2055034/real-katagma-o-kampatso-chani-ke-olimpiako/",
+"source": "eurohoops",
+"source_name": "Eurohoops",
+"official": false,
+"published": "2026-12-24T14:26+00:00",
+"sport": "basket",
+"snippet": "Ο Φακούντο Καμπάτσο υπέστη κάταγμα στο πλευρό και δεν θα προλάβει και το ματς της Ρεάλ κόντρα στον Ολυμπιακό στη Μαδρίτη (7/1) για την Ευρωλίγκα. The post…",
+"also": [],
+"id": "d0f3b80d5479"
+},
 {
 "title": "Ολυμπιακός – ΑΕΚ: Διαφωνία Αμανατίδη και Νικολακόπουλου για τον Γιάρεμτσουκ!",
 "url": "https://sportime.gr/podosfairo/olimpiakos-aek-diafonia-amanatidi-ke-nikolakopoulou-gia-ton-giaremtsouk?utm_source=rss&utm_medium=feed&utm_campaign=feed_all",
@@ -5082,30 +5106,6 @@
 "snippet": "Δείτε αναλυτικά το σημερινό πρόγραμμα των αθλητικών μεταδόσεων.",
 "also": [],
 "id": "59bb90cccd27"
-},
-{
-"title": "Αποχώρησε από τον Ολυμπιακό, υπέγραψε στην ΑΕΚ!",
-"url": "https://www.novasports.gr/sport/bolei/event/volleyleague/article/15303044/apoxorise-apo-ton-olympiako-ypegrapse-stin-aek/",
-"source": "novasports",
-"source_name": "Novasports",
-"official": false,
-"published": "2026-12-21T22:59+00:00",
-"sport": "volley",
-"snippet": "Δυνατή μεταγραφή για την ΑΕΚ, η οποία ανακοίνωσε τον Ανέστη Δαλακούρα. Πρόκειται για 33χρονο αθλητή του βόλεϊ με πλούσιο βιογραφικό. Ο Δαλακούρας άφησε τον…",
-"also": [],
-"id": "1376de3f38a0"
-},
-{
-"title": "Ολυμπιακός: Η απαίτηση του Αλγουαθίλ ενόψει ΑΕΚ",
-"url": "https://sportime.gr/podosfairo/olimpiakos-i-apetisi-tou-algouathil-enopsi-aek?utm_source=rss&utm_medium=feed&utm_campaign=feed_all",
-"source": "sportime",
-"source_name": "Sportime",
-"official": false,
-"published": "2026-12-21T22:44+00:00",
-"sport": "football",
-"snippet": "Ο Ιμανόλ Αλγουαθίλ εντόπισε κάτι που πρέπει να βελτιώσει ο Ολυμπιακός παρά το 4-0 επί του Παναιτωλικού και ενόψει του ντέρμπι με την ΑΕΚ.",
-"also": [],
-"id": "23c37c7d9dc3"
 }
 ]
 }
