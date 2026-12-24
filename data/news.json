@@ -1,7 +1,19 @@
 {
-"generated_at": "2026-12-24T00:48:41+00:00",
+"generated_at": "2026-12-24T01:03:56+00:00",
 "count": 400,
 "items": [
+{
+"title": "Ολυμπιακός: Οι τραυματισμοί των Φορτούνη, Σάλιακα και Τικνιζάν και η «κατσάδα» Ιμανόλ",
+"url": "https://www.gazzetta.gr/football/superleague/2597884/olympiakos-oi-traymatismoi-ton-fortoyni-saliaka-kai-tiknizan-kai-i",
+"source": "gazzetta",
+"source_name": "Gazzetta",
+"official": false,
+"published": "2026-12-24T00:51+00:00",
+"sport": "football",
+"snippet": "Ο Ολυμπιακός αποκόμισε 3 τραυματισμούς από το ντέρμπι με τον Βάσκο τεχνικό του να μην είναι καθόλου ευχαριστημένος μετά το 1-1 του Φαλήρου.",
+"also": [],
+"id": "f1b8e328191f"
+},
 {
 "title": "FMD: Στο 64% οι πιθανότητες τίτλου για τον Παναθηναϊκό μετά το Χ στο Ολυμπιακός-ΑΕΚ",
 "url": "https://www.sdna.gr/podosfairo/1499810_fmd-sto-64-oi-pithanotites-titloy-gia-ton-panathinaiko-meta-h-sto-olympiakos-aek",
@@ -5086,26 +5098,6 @@
 }
 ],
 "id": "6bc14187b259"
-},
-{
-"title": "Άντον Γκαβέλ: «Ο Ολυμπιακός παίζει αμείλικτα στην επίθεση, μεγάλη δοκιμασία για εμάς»",
-"url": "https://www.sdna.gr/mpasket/1499051_anton-gkabel-o-olympiakos-paizei-ameilikta-stin-epithesi-megali-dokimasia-gia-emas",
-"source": "sdna",
-"source_name": "SDNA",
-"official": false,
-"published": "2026-12-21T15:32+00:00",
-"sport": "basket",
-"snippet": "Η Μπάγερν Μονάχου ετοιμάζεται να υποδεχθεί τον Ολυμπιακό στο κατάμεστο SAP Garden, στο πλαίσιο της 19ης αγωνιστικής της EuroLeague, με τον Άντον...",
-"also": [
-{
-"source": "sportday",
-"source_name": "Sportday",
-"url": "https://sportday.gr/basket/369345_gkavel-tha-einai-megali-dokimasia-gia-emas-ameiliktos-stin-epithesi-o-olympiakos.html",
-"title": "Γκαβέλ: «Θα είναι μεγάλη δοκιμασία για εμάς, αμείλικτος στην επίθεση ο Ολυμπιακός»",
-"published": "2026-12-21T21:21+00:00"
-}
-],
-"id": "2bb6b5e41b42"
 }
 ]
 }

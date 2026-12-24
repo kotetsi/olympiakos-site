@@ -1,5 +1,5 @@
 {
- "checked_at": "2026-12-24T00:48:41+00:00",
+ "checked_at": "2026-12-24T01:03:56+00:00",
  "sources": {
   "olympiacos-org": {
    "name": "Olympiacos.org",
@@ -21,13 +21,13 @@
    "feeds": [
     "https://www.sdna.gr/latest.xml"
    ],
-   "items": 3,
+   "items": 1,
    "errors": [],
    "diag": [
     {
      "feed": "https://www.sdna.gr/latest.xml",
      "raw": 20,
-     "newest": "2026-12-24T00:43"
+     "newest": "2026-12-24T00:59"
     }
    ]
   },
@@ -36,13 +36,13 @@
    "feeds": [
     "https://www.gazzetta.gr/rss"
    ],
-   "items": 11,
+   "items": 12,
    "errors": [],
    "diag": [
     {
      "feed": "https://www.gazzetta.gr/rss",
      "raw": 50,
-     "newest": "2026-12-23T23:30"
+     "newest": "2026-12-24T00:51"
     }
    ]
   },
