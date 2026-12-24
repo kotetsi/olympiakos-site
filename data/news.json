@@ -1,7 +1,19 @@
 {
-"generated_at": "2026-12-24T08:25:43+00:00",
+"generated_at": "2026-12-24T08:40:55+00:00",
 "count": 400,
 "items": [
+{
+"title": "Πρωινός Τύπος (24/12): «Η ΑΕΚ έκανε κατάθεση ψυχής - Ο Ολυμπιακός έβγαλε με τα χέρια του τα μάτια του»",
+"url": "https://www.sdna.gr/podosfairo/1499899_proinos-typos-24/12-i-aek-ekane-katathesi-psyhis-o-olympiakos-ebgale-me-ta-heria",
+"source": "sdna",
+"source_name": "SDNA",
+"official": false,
+"published": "2026-12-24T08:25+00:00",
+"sport": "football",
+"snippet": "Το ντέρμπι του Ολυμπιακού με την ΑΕΚ έληξε ισόπαλο και ο Τύπος αναλύει όλα όσα έγιναν στο Φάληρο.",
+"also": [],
+"id": "296db7f268de"
+},
 {
 "title": "Ενημέρωση για τη λειτουργία του Μουσείου και του Stadium Tour",
 "url": "https://www.olympiacos.org/2026/12/24/enimerosi-gia-ti-leitourgia-tou-mouseiou-kai-tou-stadium-tour/",
@@ -10,7 +22,7 @@
 "official": true,
 "published": "2026-12-24T08:19+00:00",
 "sport": "general",
-"snippet": "Ενημέρωση της ΠΑΕ Ολυμπιακός αναφορικά με τις ημέρες και τις ώρες λειτουργίας για τις ημέρες των εορτών των Χριστουγέννων.",
+"snippet": "Ενημέρωση της ΠΑΕ Ολυμπιακός αναφορικά με τις ημέρες και τις ώρες λειτουργίας στις γιορτές των Χριστουγέννων.",
 "also": [],
 "id": "7ed600e20648"
 },
@@ -5078,18 +5090,6 @@
 "snippet": "Οι δηλώσεις του κόουτς της Μπάγερν Μονάχου, Άντον Γκαβέλ, ενόψει του ματς με τον Ολυμπιακό για τη 19η αγωνιστική της Euroleague (22/12, 21:00).",
 "also": [],
 "id": "6110360b0b6e"
-},
-{
-"title": "Μοσχοβίτης στο QnA ΠΑΟΚ by Interwetten: «Ο Ντόρσεϊ πέρσι κουβάλησε τον Ολυμπιακό όλη τη χρονιά»",
-"url": "https://www.gazzetta.gr/basketball/basket-league/2597156/moshobitis-sto-qna-paok-interwetten-o-ntorsei-persi-koybalise-ton",
-"source": "gazzetta",
-"source_name": "Gazzetta",
-"official": false,
-"published": "2026-12-21T16:27+00:00",
-"sport": "basket",
-"snippet": "Ο Νίκος Μοσχοβίτης μίλησε στο QnA του ΠΑΟΚ by Interwetten για τον Τάιλερ Ντόρσεϊ και την συμβολή του στην περσινή επιτυχημένη πορεία του Ολυμπιακού σε Ελλάδα…",
-"also": [],
-"id": "b6f55988fa7e"
 }
 ]
 }
