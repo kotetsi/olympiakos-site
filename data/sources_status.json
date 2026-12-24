@@ -1,5 +1,5 @@
 {
- "checked_at": "2026-12-24T00:33:27+00:00",
+ "checked_at": "2026-12-24T00:48:41+00:00",
  "sources": {
   "olympiacos-org": {
    "name": "Olympiacos.org",
@@ -27,7 +27,7 @@
     {
      "feed": "https://www.sdna.gr/latest.xml",
      "raw": 20,
-     "newest": "2026-12-24T00:29"
+     "newest": "2026-12-24T00:43"
     }
    ]
   },
@@ -79,7 +79,7 @@
     {
      "feed": "https://www.sport-fm.gr/list/2.feed",
      "raw": 20,
-     "newest": "2026-12-23T22:37"
+     "newest": "2026-12-24T00:24"
     },
     {
      "feed": "https://www.sport-fm.gr/list/3.feed",
