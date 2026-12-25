@@ -1,7 +1,31 @@
 {
-"generated_at": "2026-12-25T17:25:43+00:00",
+"generated_at": "2026-12-25T17:40:52+00:00",
 "count": 400,
 "items": [
+{
+"title": "Basketball Intelligence: «Πρώτο φαβορί ο Ολυμπιακός για τον τίτλο της EuroLeague, τρίτο ο Παναθηναϊκός»",
+"url": "https://www.metrosport.gr/basketball-intelligence-proto-favori-o-olympiakos-gia-ton-titlo-tis-euroleague-trito-o-panathinaikos-1338235",
+"source": "metrosport",
+"source_name": "Metrosport",
+"official": false,
+"published": "2026-12-25T17:30+00:00",
+"sport": "basket",
+"snippet": "Ο πρώτος γύρος της EuroLeague ολοκληρώθηκε, με τον Ολυμπιακό να βρίσκεται στην κορυφή της βαθμολογίας, με τον Παναθηναϊκό να βρίσκεται στην τρίτη ...",
+"also": [],
+"id": "0a9a42c080b6"
+},
+{
+"title": "Ολυμπιακός: Η Σανγκάη Πορτ θέλει να αγοράσει τον Κλέιτον",
+"url": "https://sportime.gr/podosfairo/olimpiakos-i-sangkai-port-theli-na-agorasi-ton-kleiton?utm_source=rss&utm_medium=feed&utm_campaign=feed_all",
+"source": "sportime",
+"source_name": "Sportime",
+"official": false,
+"published": "2026-12-25T17:24+00:00",
+"sport": "football",
+"snippet": "Η Σανγκάη Πορτ βρίσκεται σε συζητήσεις με τον Κλέιτον και εξετάζει την αγορά του Βραζιλιάνου επιθετικού από τον Ολυμπιακό τον Ιανουάριο.",
+"also": [],
+"id": "50743ea7aff3"
+},
 {
 "title": "Γιουλ: «Έχω δει ένα εκατομμύριο φορές το νικητήριο σουτ απέναντι στον Ολυμπιακό» (video)",
 "url": "https://www.ertsports.gr/mpasket/euroleague/gioul-exo-dei-ena-ekatommyrio-fores-to-nikitirio-sout-apenanti-ston-olympiako-video/",
@@ -5058,30 +5082,6 @@
 "snippet": "Οι νταμπλούχοι Ελλάδος προσέθεσαν ακόμα ένα τρόπαιο στο πλούσιο παλμαρέ τους",
 "also": [],
 "id": "45a0ef419898"
-},
-{
-"title": "Ολυμπιακός – Παναθηναϊκός 1-3: «Πράσινο» το Λιγκ Καπ με δύο νίκες!",
-"url": "https://sportday.gr/sports/volei/369486_olympiakos-panathinaikos-1-3-prasino-to-ligk-kap-me-dyo-nikes.html",
-"source": "sportday",
-"source_name": "Sportday",
-"official": false,
-"published": "2026-12-22T18:48+00:00",
-"sport": "volley",
-"snippet": "Ο Παναθηναϊκός έπαιξε εξαιρετικό βόλεϊ στο Ρέντη και νίκησε 3-1 τον Ολυμπιακό για να κατακτήσει το Λιγκ Καπ!",
-"also": [],
-"id": "4ee8db429834"
-},
-{
-"title": "Η Χρυσή Βίβλος: Έφτασε τις 5 κατακτήσεις στο League Cup ο Παναθηναϊκός, πόσες έχει ο Ολυμπιακός",
-"url": "https://www.sdna.gr/bolei/1499396_i-hrysi-biblos-eftase-tis-5-kataktiseis-sto-league-cup-o-panathinaikos-poses-ehei-o",
-"source": "sdna",
-"source_name": "SDNA",
-"official": false,
-"published": "2026-12-22T18:48+00:00",
-"sport": "general",
-"snippet": "Οι νταμπλούχοι Ελλάδος προσέθεσαν ακόμα ένα τρόπαιο στο πλούσιο παλμαρέ τους",
-"also": [],
-"id": "3fddbeca5df2"
 }
 ]
 }
