@@ -1,7 +1,19 @@
 {
-"generated_at": "2026-12-25T18:26:52+00:00",
+"generated_at": "2026-12-25T18:42:02+00:00",
 "count": 400,
 "items": [
+{
+"title": "Ο Ολυμπιακός ετοιμάζει το «μπαμ» με εξτρέμ",
+"url": "https://www.sdna.gr/monimes-stiles/paraskinia/1500212_o-olympiakos-etoimazei-mpam-me-extrem",
+"source": "sdna",
+"source_name": "SDNA",
+"official": false,
+"published": "2026-12-25T18:30+00:00",
+"sport": "general",
+"snippet": "Έρχεται εξτρέμ στον Ολυμπιακό και φουλάρουν για τη μεγάλη κίνηση.",
+"also": [],
+"id": "8559268e755c"
+},
 {
 "title": "Ολυμπιακός: Τέλος ο Μπρούνο Ονιεμαέτσι μετά την ΑΕΚ",
 "url": "https://sportime.gr/podosfairo/olimpiakos-telos-o-brouno-oniemaetsi-meta-tin-aek?utm_source=rss&utm_medium=feed&utm_campaign=feed_all",
@@ -143,7 +155,15 @@
 "published": "2026-12-25T15:32+00:00",
 "sport": "basket",
 "snippet": "Ο εμβληματικός αρχηγός της Ρεάλ Μαδρίτης, Σέρχιο Γιουλ, άνοιξε την καρδιά του στην κάμερα της EuroLeague και θυμήθηκε μεταξύ άλλων το μεγάλο του...",
-"also": [],
+"also": [
+{
+"source": "novasports",
+"source_name": "Novasports",
+"url": "https://www.novasports.gr/sport/mpasket/event/euroleague/article/15309559/gioul-exo-dei-to-sout-me-ton-olympiako-ena-ekatommyrio-fores-ti-stigmi-ekeini-ti-thymamai-mesa-se-apolyti-siopi/",
+"title": "Γιουλ: «Έχω δει το σουτ με τον Ολυμπιακό ένα εκατομμύριο φορές, τη στιγμή εκείνη τη θυμάμαι μέσα σε απόλυτη σιωπή»",
+"published": "2026-12-25T18:26+00:00"
+}
+],
 "id": "f8a6ec4ee86d"
 },
 {
@@ -5070,18 +5090,6 @@
 "snippet": "Ο Ολυμπιακός αντιμετωπίζει στο Μόναχο την Μπάγερν, στο πλαίσιο της 19ης αγωνιστικής της EuroLeague (22/12, 21:00, ΕΡΑ ΣΠΟΡ). The post Live: Μπάγερν Μονάχου …",
 "also": [],
 "id": "94140a085046"
-},
-{
-"title": "Ολυμπιακός - Παναθηναϊκός 1-3: Οι καλύτερες στιγμές του τελικού (Highlights)",
-"url": "https://www.sdna.gr/bolei/1499402_olympiakos-panathinaikos-1-3-oi-kalyteres-stigmes-toy-telikoy-highlights",
-"source": "sdna",
-"source_name": "SDNA",
-"official": false,
-"published": "2026-12-22T18:50+00:00",
-"sport": "general",
-"snippet": "Ο Παναθηναϊκός έφτασε δίκαια στην κατάκτηση του τίτλου, αφού κατάφερε να κερδίσει τον Ολυμπιακό με το ίδιο σκορ τόσο στο Μετς όσο και στο κλειστό του...",
-"also": [],
-"id": "7f356e13abce"
 }
 ]
 }
