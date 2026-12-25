@@ -1,7 +1,19 @@
 {
-"generated_at": "2026-12-25T12:06:11+00:00",
+"generated_at": "2026-12-25T12:21:24+00:00",
 "count": 400,
 "items": [
+{
+"title": "Νίκολα Μόρο: Τι είπε για τις φήμες που τον συνδέουν με ΑΕΚ, Ολυμπιακό και Παναθηναϊκό",
+"url": "https://www.metrosport.gr/nikola-moro-ti-eipe-gia-tis-fimes-poy-ton-syndeoyn-me-aek-olympiako-kai-panathinaiko-1338222",
+"source": "metrosport",
+"source_name": "Metrosport",
+"official": false,
+"published": "2026-12-25T12:10+00:00",
+"sport": "general",
+"snippet": "Τη δική του τοποθέτηση για όσα ακούγονται γύρω από το αγωνιστικό του μέλλον έκανε ο Νίκολα Μόρο σε μέσο της Κροατίας, ξεκαθαρίζοντας πως αυτή τη ...",
+"also": [],
+"id": "4ed7cae80323"
+},
 {
 "title": "Ολυμπιακός: Ο «ερυθρόλευκος» απολογισμός του πρώτου γύρου της EuroLeague",
 "url": "https://www.gazzetta.gr/basketball/euroleague/2598075/olympiakos-o-erythroleykos-apologismos-toy-protoy-gyroy-tis",
@@ -5062,18 +5074,6 @@
 "snippet": "Ο Τάισον Γουόρντ είναι έτοιμος για να αγωνιστεί στην εκτός έδρας αναμέτρηση του Ολυμπιακού με την Μπάγερν Μονάχου, για τη 19η αγωνιστική της Ευρωλίγκας.",
 "also": [],
 "id": "7a301f9b4464"
-},
-{
-"title": "Ολυμπιακός: Το πρόγραμμα ως το τέλος της κανονικής διάρκειας του Πρωταθλήματος",
-"url": "https://www.gazzetta.gr/football/superleague/2597470/olympiakos-programma-os-telos-tis-kanonikis-diarkeias-toy",
-"source": "gazzetta",
-"source_name": "Gazzetta",
-"official": false,
-"published": "2026-12-22T17:43+00:00",
-"sport": "football",
-"snippet": "Δείτε το τι πρόγραμμα θα έχει ο Ολυμπιακός από την 17η αγωνιστική και μετά και έως το τέλος της κανονικής διάρκειας της Λίγκας.",
-"also": [],
-"id": "a7fe839d45ff"
 }
 ]
 }
