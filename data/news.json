@@ -1,7 +1,19 @@
 {
-"generated_at": "2026-12-25T08:02:26+00:00",
+"generated_at": "2026-12-25T08:17:39+00:00",
 "count": 400,
 "items": [
+{
+"title": "Ολυμπιακός: Μετά τον Ιμανόλ τελείωσαν κι αυτοί τον Μπρούνο!",
+"url": "https://sportime.gr/podosfairo/olimpiakos-meta-ton-imanol-teliosan-ki-afti-ton-brouno?utm_source=rss&utm_medium=feed&utm_campaign=feed_all",
+"source": "sportime",
+"source_name": "Sportime",
+"official": false,
+"published": "2026-12-25T08:09+00:00",
+"sport": "football",
+"snippet": "Τα πρωτοσέλιδα της SportDay και του Φωτός για τον Μπρούνο είναι ενδεικτικά του κλίματος που έχει διαμορφωθεί στον Ολυμπιακό για τον Νιγηριανό.",
+"also": [],
+"id": "8e33b3b64764"
+},
 {
 "title": "Ολυμπιακός: Κινεζικό ενδιαφέρον για τον Κλέιτον (pic)",
 "url": "https://www.novasports.gr/sport/podosfairo/event/super-league-1/article/15309161/olympiakos-kineziko-endiaferon-gia-ton-kleiton-pic/",
@@ -5062,18 +5074,6 @@
 "snippet": "Αν έλεγε κανείς στον Γιώργο Μπαρτζώκα το περασμένο καλοκαίρι πως στα μέσα Δεκεμβρίου θα είχε χάσει για το μεγαλύτερο μέρος της σεζόν τον Γιαν...",
 "also": [],
 "id": "eaad9001412d"
-},
-{
-"title": "ΚΑΕ Παναθηναϊκός απαντά στην ΚΑΕ Ολυμπιακός: «Προσφεύγουμε άμεσα στη Δικαιοσύνη και τις Ενώσεις»",
-"url": "https://www.novasports.gr/sport/mpasket/event/basket-league/article/15304317/kae-panathinaikos-apanta-stin-kae-olympiakos-prosfeygoume-amesa-sti-dikaiosyni-kai-tis-enoseis/",
-"source": "novasports",
-"source_name": "Novasports",
-"official": false,
-"published": "2026-12-22T14:26+00:00",
-"sport": "basket",
-"snippet": "Σε νέο επίπεδο έντασης μεταφέρεται η θεσμική και επικοινωνιακή σύγκρουση μεταξύ των δύο «αιωνίων», καθώς η ΚΑΕ Παναθηναϊκός παρενέβη το μεσημέρι της Τρίτης…",
-"also": [],
-"id": "cb4c42c0fd2f"
 }
 ]
 }
