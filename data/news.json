@@ -1,7 +1,19 @@
 {
-"generated_at": "2026-12-25T21:44:50+00:00",
+"generated_at": "2026-12-25T22:00:02+00:00",
 "count": 400,
 "items": [
+{
+"title": "ΑΕΚ: Έτσι «κατάπιαν» την επίθεση του Ολυμπιακού Μουκουντί και Ρέλβας!",
+"url": "https://www.sdna.gr/podosfairo/1500159_aek-etsi-katapian-tin-epithesi-toy-olympiakoy-moykoynti-kai-relbas",
+"source": "sdna",
+"source_name": "SDNA",
+"official": false,
+"published": "2026-12-25T21:56+00:00",
+"sport": "football",
+"snippet": "Αρολντ Μουκουντί και Φιλίπε Ρέλβας πραγματοποίησαν μια εμφάνιση πολύ υψηλού επιπέδου στο Γ. Καραϊσκάκης και ήταν κυρίαρχοι στο κέντρο της άμυνας.",
+"also": [],
+"id": "0d20d671099d"
+},
 {
 "title": "Ολυμπιακός: Η 28η Δεκεμβρίου και η σκέψη να κρεμάσουν το δελτίο του Ντόρσεϊ",
 "url": "https://sportime.gr/basket/olimpiakos-i-28i-dekemvriou-ke-i-skepsi-na-kremasoun-to-deltio-tou-ntorsei?utm_source=rss&utm_medium=feed&utm_campaign=feed_all",
@@ -5085,18 +5097,6 @@
 "snippet": "Η ακριβότερη ενδεκάδα του Ολυμπιακού βάσει Transfermarkt, με τον Πιρόλα αριστερό μπακ και τους δέκα παίκτες γηπέδου στα 118 εκατ. ευρώ.",
 "also": [],
 "id": "b0b3d895cac5"
-},
-{
-"title": "Παναθηναϊκός: Στο 12-0 το σερί απέναντι στον Ολυμπιακό στο βόλεϊ",
-"url": "https://sportime.gr/volei/panathinaikos-sto-12-0-to-seri-apenanti-ston-olimpiako-sto-volei?utm_source=rss&utm_medium=feed&utm_campaign=feed_all",
-"source": "sportime",
-"source_name": "Sportime",
-"official": false,
-"published": "2026-12-22T19:36+00:00",
-"sport": "volley",
-"snippet": "Ο Παναθηναϊκός έφτασε τις 12 διαδοχικές νίκες απέναντι στον Ολυμπιακό στο βόλεϊ ανδρών, κατακτώντας και το φετινό League Cup.",
-"also": [],
-"id": "5218b6cd2a23"
 }
 ]
 }
