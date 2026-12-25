@@ -1,5 +1,5 @@
 {
-"generated_at": "2026-12-25T09:33:48+00:00",
+"generated_at": "2026-12-25T09:48:58+00:00",
 "count": 400,
 "items": [
 {
@@ -11,7 +11,15 @@
 "published": "2026-12-25T09:30+00:00",
 "sport": "football",
 "snippet": "Στη Ρωσία αναφέρουν ότι ο Ολυμπιακός και ο Παναθηναϊκός ετοιμάζονται να μπουν στην κούρσα για την απόκτηση του Αλεξάντρ Τσερνίκοφ.",
-"also": [],
+"also": [
+{
+"source": "ertsports",
+"source_name": "ERT Sports",
+"url": "https://www.ertsports.gr/super-league/panathinaikos-kai-olympiakos-gia-tsernikof-symfona-me-tous-rosous/",
+"title": "Παναθηναϊκός και Ολυμπιακός για Τσερνίκοφ σύμφωνα με τους Ρώσους",
+"published": "2026-12-25T09:37+00:00"
+}
+],
 "id": "b31488c4dae2"
 },
 {
