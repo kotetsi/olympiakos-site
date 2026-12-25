@@ -1,7 +1,19 @@
 {
-"generated_at": "2026-12-25T06:00:24+00:00",
+"generated_at": "2026-12-25T06:15:38+00:00",
 "count": 400,
 "items": [
+{
+"title": "Ολυμπιακός: Λόιντ, ένας… πειθαρχημένος αντι-Ντόρσεϊ",
+"url": "https://sportday.gr/basket/369676_olympiakos-loint-enas-peitharchimenos-anti-ntorsei.html",
+"source": "sportday",
+"source_name": "Sportday",
+"official": false,
+"published": "2026-12-25T06:10+00:00",
+"sport": "basket",
+"snippet": "Δέκα ομοιότητες (στην καριέρα και το παιχνίδι) του Τζόρνταν Λόιντ με τον Τάιλερ και τα ιδιαίτερα χαρακτηριστικά του βετεράνου σούτινγκ γκαρντ που προβάρει τη…",
+"also": [],
+"id": "31abed88ccfd"
+},
 {
 "title": "ESPN Βραζιλίας: «Ενδιαφέρον από Κίνα για την αγορά του Κλέιτον από τον Ολυμπιακό»",
 "url": "https://www.sdna.gr/podosfairo/1500068_espn-brazilias-endiaferon-apo-kina-gia-tin-agora-toy-kleiton-apo-ton-olympiako",
@@ -5070,18 +5082,6 @@
 }
 ],
 "id": "647ba7338e4d"
-},
-{
-"title": "Ολυμπιακός: «Πληροφορηθήκαμε ότι ο υιός της Προέδρου του Α΄ Τμήματος του ΑΣΕΑΔ συνδέεται με την εταιρεία ΒΙΑΝΕΞ, συμφερόντων του Γιαννακόπουλου»",
-"url": "https://www.novasports.gr/sport/mpasket/event/euroleague/article/15304273/olympiakos-pliroforithikame-oti-o-yios-tis-proedrou-tou-a-tmimatos-tou-asead-syndeetai-me-tin-etaireia-vianeks-symferonton-tou-giannakopoulou/",
-"source": "novasports",
-"source_name": "Novasports",
-"official": false,
-"published": "2026-12-22T13:12+00:00",
-"sport": "basket",
-"snippet": "Ανακοίνωση εξέδωσε η ΚΑΕ Ολυμπιακός, με την οποία υποστηρίζει ότι ο γιος της προέδρου του Α’ Τμήματος του ΑΣΕΑΔ, κ. Ελπινίκης Θεοφίλη, συνδέεται με σχέση…",
-"also": [],
-"id": "99c79fc65857"
 }
 ]
 }
