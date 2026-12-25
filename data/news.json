@@ -1,7 +1,19 @@
 {
-"generated_at": "2026-12-25T19:58:02+00:00",
+"generated_at": "2026-12-25T20:13:30+00:00",
 "count": 400,
 "items": [
+{
+"title": "Ολυμπιακός: Γιατί είναι πλέον δύσκολο να σταθεί ο Μπρούνο στο ρόστερ",
+"url": "https://www.gazzetta.gr/football/superleague/2598164/olympiakos-giati-einai-pleon-dyskolo-na-stathei-o-mproyno-sto-roster",
+"source": "gazzetta",
+"source_name": "Gazzetta",
+"official": false,
+"published": "2026-12-25T20:00+00:00",
+"sport": "football",
+"snippet": "Η αγωνιστική του εικόνα στο ματς με την ΑΕΚ και η δημόσια κριτική του κόουτς Ιμανόλ ανοίγει την πόρτα της εξόδου στον Νιγηριανό αριστερό μπακ του Ολυμπιακού σε…",
+"also": [],
+"id": "d8964c430efd"
+},
 {
 "title": "Ολυμπιακός: Ο Φουρνιέ επέλεξε τα αγαπημένα του μελομακάρονα και προέρχονται από πρώην συμπαίκτη του!",
 "url": "https://www.gazzetta.gr/basketball/euroleague/2598192/olympiakos-o-foyrnie-epelexe-ta-agapimena-toy-melomakarona-kai",
@@ -198,6 +210,13 @@
 "url": "https://www.novasports.gr/sport/mpasket/event/euroleague/article/15309559/gioul-exo-dei-to-sout-me-ton-olympiako-ena-ekatommyrio-fores-ti-stigmi-ekeini-ti-thymamai-mesa-se-apolyti-siopi/",
 "title": "Γιουλ: «Έχω δει το σουτ με τον Ολυμπιακό ένα εκατομμύριο φορές, τη στιγμή εκείνη τη θυμάμαι μέσα σε απόλυτη σιωπή»",
 "published": "2026-12-25T18:26+00:00"
+},
+{
+"source": "gazzetta",
+"source_name": "Gazzetta",
+"url": "https://www.gazzetta.gr/basketball/euroleague/2598165/gioyl-gia-soyt-kontra-ston-olympiako-2023-eho-dei-binteo-ena",
+"title": "Γιουλ για το σουτ κόντρα στον Ολυμπιακό το 2023: «Έχω δει το βίντεο ένα εκατομμύριο φορές, η απόλυτη σιωπή»",
+"published": "2026-12-25T20:00+00:00"
 }
 ],
 "id": "f8a6ec4ee86d"
@@ -5078,18 +5097,6 @@
 "snippet": "Μανώλης Σάλιακας και Ρόμαν Γιάρεμτσουκ υπολογίζονται για το ντέρμπι του Ολυμπιακού με την ΑΕΚ, με τον Γκονσάλες να έχει προβάδισμα για βασικός.",
 "also": [],
 "id": "4cb0088d5acc"
-},
-{
-"title": "Ολυμπιακός - Παναθηναϊκός 1-3: Πράσινη η πρώτη κούπα της σεζόν",
-"url": "https://sportime.gr/volei/olimpiakos-panathinaikos-1-3-prasini-i-proti-koupa-tis-sezon?utm_source=rss&utm_medium=feed&utm_campaign=feed_all",
-"source": "sportime",
-"source_name": "Sportime",
-"official": false,
-"published": "2026-12-22T19:05+00:00",
-"sport": "volley",
-"snippet": "Ο Παναθηναϊκός νίκησε με 3-1 σετ τον Ολυμπιακό και στον Ρέντη, κατακτώντας το League Cup «Νίκος Σαμαράς» και το πρώτο τρόπαιο της σεζόν.",
-"also": [],
-"id": "e20f79ea1e5e"
 }
 ]
 }
