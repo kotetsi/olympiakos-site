@@ -1,7 +1,31 @@
 {
-"generated_at": "2026-12-25T20:28:40+00:00",
+"generated_at": "2026-12-25T20:43:52+00:00",
 "count": 400,
 "items": [
+{
+"title": "Λόιντ: Ο ρόλος του στον Ολυμπιακό - Παίρνει την σκυτάλη από τον Ντόρσεϊ και η αποφόρτιση του Φουρνιέ",
+"url": "https://www.gazzetta.gr/basketball/euroleague/2598159/loint-o-rolos-toy-ston-olympiako-pairnei-tin-skytali-apo-ton-ntorsei",
+"source": "gazzetta",
+"source_name": "Gazzetta",
+"official": false,
+"published": "2026-12-25T20:42+00:00",
+"sport": "basket",
+"snippet": "Ο Τζόρνταν Λόιντ αναμένεται στην Ελλάδα για να ολοκληρώσει τη μετακίνησή του στον Ολυμπιακό για να καλύψει ένα σημαντικό κομμάτι των αναγκών του Γιώργου…",
+"also": [],
+"id": "e60164a428ac"
+},
+{
+"title": "Τζόρνταν Λόιντ: Είχε μιλήσει για τον Ολυμπιακό από το 2023 – Η ατάκα που είχε πει στο sportday.gr",
+"url": "https://sportday.gr/basket/369732_tzorntan-loint-eiche-milisei-gia-ton-olympiako-apo-to-2023-i-ataka-pou-eiche-pei-sto-sportday-gr.html",
+"source": "sportday",
+"source_name": "Sportday",
+"official": false,
+"published": "2026-12-25T20:38+00:00",
+"sport": "basket",
+"snippet": "Το 2023 ο Τζόρνταν Λόιντ είχε παραχωρήσει συνέντευξη στο sportday.gr μιλώντας για τον Ολυμπιακό και τον Γιώργο Μπαρτζώκα.",
+"also": [],
+"id": "04cc7e0ab158"
+},
 {
 "title": "Ολυμπιακός: Γιατί είναι πλέον δύσκολο να σταθεί ο Μπρούνο στο ρόστερ",
 "url": "https://www.gazzetta.gr/football/superleague/2598164/olympiakos-giati-einai-pleon-dyskolo-na-stathei-o-mproyno-sto-roster",
@@ -5073,30 +5097,6 @@
 "snippet": "Το σενάριο τέταρτης ευρωπαϊκής διοργάνωσης της UEFA και η ξεχωριστή περίπτωση του Ολυμπιακού που κατέκτησε το Conference League.",
 "also": [],
 "id": "288ac6d6e30d"
-},
-{
-"title": "Μπάγερν Μονάχου - Ολυμπιακός: Το εντυπωσιακό κορεό από τους οπαδούς των «ερυθρόλευκων»",
-"url": "https://www.gazzetta.gr/basketball/euroleague/2597503/mpagern-monahoy-olympiakos-entyposiako-koreo-apo-toys-opadoys-ton",
-"source": "gazzetta",
-"source_name": "Gazzetta",
-"official": false,
-"published": "2026-12-22T19:16+00:00",
-"sport": "basket",
-"snippet": "Πριν το τζάμπολ της αναμέτρησης της Μπάγερν Μονάχου κόντρα στον Ολυμπιακό, οι οπαδοί των «ερυθρόλευκων» ετοίμασαν εντυπωσιακό κορεό.",
-"also": [],
-"id": "b456c8f77a21"
-},
-{
-"title": "Ολυμπιακός: Διαθέσιμοι Σάλιακας και Γιάρεμτσουκ για την ΑΕΚ",
-"url": "https://sportime.gr/podosfairo/olimpiakos-diathesimi-saliakas-ke-giaremtsouk-gia-tin-aek?utm_source=rss&utm_medium=feed&utm_campaign=feed_all",
-"source": "sportime",
-"source_name": "Sportime",
-"official": false,
-"published": "2026-12-22T19:08+00:00",
-"sport": "football",
-"snippet": "Μανώλης Σάλιακας και Ρόμαν Γιάρεμτσουκ υπολογίζονται για το ντέρμπι του Ολυμπιακού με την ΑΕΚ, με τον Γκονσάλες να έχει προβάδισμα για βασικός.",
-"also": [],
-"id": "4cb0088d5acc"
 }
 ]
 }
