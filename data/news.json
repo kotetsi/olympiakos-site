@@ -1,7 +1,43 @@
 {
-"generated_at": "2026-12-25T07:01:30+00:00",
+"generated_at": "2026-12-25T07:16:56+00:00",
 "count": 400,
 "items": [
+{
+"title": "Ολυμπιακός: Νέος μνηστήρας για τον Κλέιτον",
+"url": "https://sportday.gr/podosfairo/369686_olympiakos-neos-mnistiras-gia-ton-kleiton.html",
+"source": "sportday",
+"source_name": "Sportday",
+"official": false,
+"published": "2026-12-25T07:10+00:00",
+"sport": "football",
+"snippet": "Ο Ολυμπιακός έχει τον Κλέιτον στην λίστα με τους υπό παραχώρηση παίκτες και μια νέα ομάδα έκανε γνωστό το ενδιαφέρον της",
+"also": [],
+"id": "54ece7b849ef"
+},
+{
+"title": "Ολυμπιακός, Τζόρνταν Λόιντ: Αυτό είναι το προφίλ του Αμερικανού γκαρντ",
+"url": "https://www.gazzetta.gr/basketball/euroleague/2598073/olympiakos-tzorntan-loint-ayto-einai-profil-toy-amerikanoy-gkarnt",
+"source": "gazzetta",
+"source_name": "Gazzetta",
+"official": false,
+"published": "2026-12-25T07:02+00:00",
+"sport": "basket",
+"snippet": "Ο Στέφανος Μακρής αναλύει με τη βοήθεια του Hudl Instat το προφίλ του Τζόρνταν Λόιντ (33 χρονών, 1.94 μέτρα), ο οποίος βρίσκεται κοντά σε συμφωνία με τον…",
+"also": [],
+"id": "91d7cf9e4a5a"
+},
+{
+"title": "Αποθεώνουν Γκονζάλες οι Μεξικανοί: «Ο κορυφαίος σκόρερ του Ολυμπιακού παρότι δεν είναι ξεκάθαρα βασικός»",
+"url": "http://www.sport-fm.gr/article/5169924",
+"source": "sport-fm",
+"source_name": "Sport FM",
+"official": false,
+"published": "2026-12-25T06:58+00:00",
+"sport": "general",
+"snippet": "Ο Αρμάντο Γκονζάλες συνεχίζει να γνωρίζει την αποθέωση από τους συμπατριώτες του στο Μεξικό.",
+"also": [],
+"id": "a553f200a93b"
+},
 {
 "title": "Ολυμπιακός: «Τελειώνει» ο Ονιεμαέτσι μετά την ΑΕΚ, στο προσκήνιο ο Αθανασίου",
 "url": "https://www.sdna.gr/podosfairo/1500137_olympiakos-teleionei-o-oniemaetsi-meta-tin-aek-sto-proskinio-o-athanasioy",
@@ -5038,42 +5074,6 @@
 "snippet": "Ανακοίνωση με την οποία επισημαίνει ότι η ΚΑΕ Ολυμπιακός στοχοποιεί την Δικαιοσύνη όταν δεν συμφωνεί με τις αποφάσεις της, εξέδωσε η ΚΑΕ Παναθηναϊκός AKTOR…",
 "also": [],
 "id": "7e429954b539"
-},
-{
-"title": "ΚΑΕ Παναθηναϊκός: «Οι διαιτητές των τελικών απαγορεύεται ποινικά να ασχολούνται με το μπάσκετ και ο Ολυμπιακός πετάει λάσπη στη Δικαιοσύνη»",
-"url": "https://www.sdna.gr/mpasket/1499313_kae-panathinaikos-oi-diaitites-ton-telikon-apagoreyetai-poinika-na-asholoyntai-me",
-"source": "sdna",
-"source_name": "SDNA",
-"official": false,
-"published": "2026-12-22T14:05+00:00",
-"sport": "basket",
-"snippet": "Η ΚΑΕ Παναθηναϊκός με ανακοίνωση της στάθηκε στους διαιτητές που απαγορεύονται ποινικά να ασχολούνται με την διαιτησία, τονίζοντας ότι ο Ολυμπιακός...",
-"also": [],
-"id": "6b758b212de3"
-},
-{
-"title": "KAE Παναθηναϊκός: «Όσο οι διαιτητές των Τελικών απαγορεύεται να ασχολούνται με το μπάσκετ, η ΚΑΕ Ολυμπιακός συνεχίζει ακάθεκτη...»",
-"url": "https://www.gazzetta.gr/basketball/2597387/kae-panathinaikos-oso-oi-diaitites-ton-telikon-apagoreyetai-na-asholoyntai-me",
-"source": "gazzetta",
-"source_name": "Gazzetta",
-"official": false,
-"published": "2026-12-22T14:05+00:00",
-"sport": "basket",
-"snippet": "Η ΚΑΕ Παναθηναϊκός εξέδωσε ανακοίνωση με φόντο την ελληνική Δικαιοσύνη.",
-"also": [],
-"id": "4d78bc98fc8c"
-},
-{
-"title": "ΚΑΕ Ολυμπιακός: «Α’ Τμήμα ΑΣΕΑΔ: Όλα στο φως!»",
-"url": "https://www.ertsports.gr/mpasket/kae-olympiakos-a-tmima-asead-ola-sto-fos/",
-"source": "ertsports",
-"source_name": "ERT Sports",
-"official": false,
-"published": "2026-12-22T13:14+00:00",
-"sport": "basket",
-"snippet": "H KAE Oλυμπιακός εξέδωσε ανακοίνωση, καλώντας το ΑΣΕΑΔ και τον αναπληρωτή υπουργό αθλητισμού να προβούν άμεσα σε κάθε ενδεδειγμένη ενέργεια, καθώς παρουσίασε…",
-"also": [],
-"id": "72ac2953e198"
 }
 ]
 }
