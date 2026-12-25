@@ -1,7 +1,43 @@
 {
-"generated_at": "2026-12-25T15:24:07+00:00",
+"generated_at": "2026-12-25T15:39:17+00:00",
 "count": 400,
 "items": [
+{
+"title": "Γιουλ: «Έχω δει το σουτ μου κόντρα στον Ολυμπιακό ένα εκατομμύριο φορές, η απόλυτη σιωπή»",
+"url": "https://www.sdna.gr/mpasket/1500217_gioyl-eho-dei-soyt-moy-kontra-ston-olympiako-ena-ekatommyrio-fores-i-apolyti-siopi",
+"source": "sdna",
+"source_name": "SDNA",
+"official": false,
+"published": "2026-12-25T15:32+00:00",
+"sport": "basket",
+"snippet": "Ο εμβληματικός αρχηγός της Ρεάλ Μαδρίτης, Σέρχιο Γιουλ, άνοιξε την καρδιά του στην κάμερα της EuroLeague και θυμήθηκε μεταξύ άλλων το μεγάλο του...",
+"also": [],
+"id": "f8a6ec4ee86d"
+},
+{
+"title": "Ολυμπιακός: Επιστροφή κι αποκαλύψεις Πουέρτα!",
+"url": "https://www.gazzetta.gr/football/superleague/2598152/olympiakos-epistrofi-ki-apokalypseis-poyerta",
+"source": "gazzetta",
+"source_name": "Gazzetta",
+"official": false,
+"published": "2026-12-25T15:31+00:00",
+"sport": "football",
+"snippet": "Ο Κώστας Νικολακόπουλος γράφει στο blog του στο Gazzetta για την επιστροφή του Πουέρτα μέσα από το ντοκιμαντέρ του!",
+"also": [],
+"id": "cc4fd31063fe"
+},
+{
+"title": "Κι άλλον παίκτη του ΟΦΗ θέλει ο Ολυμπιακός - Όλο το παρασκήνιο",
+"url": "https://www.sdna.gr/monimes-stiles/paraskinia/1500211_ki-allon-paikti-toy-ofi-thelei-o-olympiakos-olo-paraskinio",
+"source": "sdna",
+"source_name": "SDNA",
+"official": false,
+"published": "2026-12-25T15:30+00:00",
+"sport": "general",
+"snippet": "Έχουμε μια υπόθεση που μπορεί να μας απασχολήσει αρκετά μέσα στον Ιανουάριο!",
+"also": [],
+"id": "5cb024e1dad3"
+},
 {
 "title": "«ΠΑΟΚ και Ολυμπιακός ενδιαφέρονται για τον Ανδρέου»",
 "url": "https://www.metrosport.gr/paok-kai-olympiakos-endiaferontai-gia-ton-andreoy-1338269",
@@ -5038,42 +5074,6 @@
 "snippet": "Γνωστό έγινε το πρόγραμμα του Ολυμπιακού μέχρι το φινάλε της κανονικής περιόδου, με τους «ερυθρόλευκους» να έχουν τρία μεγάλα ντέρμπι εκτός έδρας.",
 "also": [],
 "id": "1bdddd14dd33"
-},
-{
-"title": "Τσανάκας: «Κλειδί για τον Ολυμπιακό οι Σα, Φορτούνης και ο περιορισμός της ΑΕΚ»",
-"url": "http://www.sport-fm.gr/article/5169471",
-"source": "sport-fm",
-"source_name": "Sport FM",
-"official": false,
-"published": "2026-12-22T18:33+00:00",
-"sport": "general",
-"snippet": "Ακούστε το ρεπορτάζ του Γιώργου Τσανάκα στον bwinΣΠΟΡ FM 94,6 για τον Ολυμπιακό.",
-"also": [],
-"id": "86defae3bf56"
-},
-{
-"title": "Live: Μπάγερν Μονάχου - Ολυμπιακός (Euroleague 2026-27)",
-"url": "https://www.sdna.gr/mpasket/1499333_live-mpagern-monahoy-olympiakos-euroleague-2026-27",
-"source": "sdna",
-"source_name": "SDNA",
-"official": false,
-"published": "2026-12-22T18:30+00:00",
-"sport": "basket",
-"snippet": "",
-"also": [],
-"id": "b424c3496f4a"
-},
-{
-"title": "ΜΟΝΟΣ ΠΡΩΤΟΣ ο Ολυμπιακός στο φινάλε του πρώτου γύρου! | Extra Time",
-"url": "https://www.eurohoops.net/el/trademarks-el/2053812/extra-time-live-meta-tin-machi-tou-olimpiakou-sto-monacho/",
-"source": "eurohoops",
-"source_name": "Eurohoops",
-"official": false,
-"published": "2026-12-22T18:24+00:00",
-"sport": "basket",
-"snippet": "H «Extra Time » βγαίνει ζωντανά αμέσως μετά τη λήξη της αναμέτρησης του Ολυμπιακού με την Μπάγερν Μονάχου The post ΜΟΝΟΣ ΠΡΩΤΟΣ ο Ολυμπιακός στο φινάλε του…",
-"also": [],
-"id": "85495d497ce1"
 }
 ]
 }
