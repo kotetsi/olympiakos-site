@@ -1,7 +1,19 @@
 {
-"generated_at": "2026-12-25T07:32:03+00:00",
+"generated_at": "2026-12-25T07:47:14+00:00",
 "count": 400,
 "items": [
+{
+"title": "Ολυμπιακός: Ενδιαφέρον της Σανγκάη Πορτ για Κλέιτον, σύμφωνα με το ESPN Brasil",
+"url": "https://www.gazzetta.gr/football/superleague/2598088/olympiakos-endiaferon-tis-sangkai-port-gia-kleiton-symfona-me-espn",
+"source": "gazzetta",
+"source_name": "Gazzetta",
+"official": false,
+"published": "2026-12-25T07:33+00:00",
+"sport": "football",
+"snippet": "Σύμφωνα με δημοσιογράφο του ESPN της Βραζιλίας, η Σανγκάη Πορτ φέρεται να ενδιαφέρεται για την απόκτηση του Κλέιτον.",
+"also": [],
+"id": "5a51d272905a"
+},
 {
 "title": "Ολυμπιακός: Νέος μνηστήρας για τον Κλέιτον",
 "url": "https://sportday.gr/podosfairo/369686_olympiakos-neos-mnistiras-gia-ton-kleiton.html",
@@ -5062,18 +5074,6 @@
 "snippet": "Με τους Έσε και Μπέιλι διαθέσιμους, ο Ολυμπιακός ολοκλήρωσε την προετοιμασία του για το ντέρμπι με την ΑΕΚ, με τη σύνθεση της μεσαίας γραμμής και τη...",
 "also": [],
 "id": "668cb2477fa8"
-},
-{
-"title": "ΚΑΕ Παναθηναϊκός: «Τα βάζει με τους δικαστές η ΚΑΕ Ολυμπιακός όταν δεν αρέσουν οι αποφάσεις τους - Τέλος στον κατήφορο»",
-"url": "http://www.sport-fm.gr/article/5169431",
-"source": "sport-fm",
-"source_name": "Sport FM",
-"official": false,
-"published": "2026-12-22T14:06+00:00",
-"sport": "general",
-"snippet": "Ανακοίνωση με την οποία επισημαίνει ότι η ΚΑΕ Ολυμπιακός στοχοποιεί την Δικαιοσύνη όταν δεν συμφωνεί με τις αποφάσεις της, εξέδωσε η ΚΑΕ Παναθηναϊκός AKTOR…",
-"also": [],
-"id": "7e429954b539"
 }
 ]
 }
