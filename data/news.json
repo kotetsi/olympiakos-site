@@ -1,7 +1,19 @@
 {
-"generated_at": "2026-12-25T15:08:54+00:00",
+"generated_at": "2026-12-25T15:24:07+00:00",
 "count": 400,
 "items": [
+{
+"title": "«ΠΑΟΚ και Ολυμπιακός ενδιαφέρονται για τον Ανδρέου»",
+"url": "https://www.metrosport.gr/paok-kai-olympiakos-endiaferontai-gia-ton-andreoy-1338269",
+"source": "metrosport",
+"source_name": "Metrosport",
+"official": false,
+"published": "2026-12-25T15:10+00:00",
+"sport": "football",
+"snippet": "Από τον περασμένο Νοέμβριο είχε γίνει γνωστό πως ο Κώστας Μαλιούφας είχε ταξιδέψει στην Κύπρο για να δει από κοντά παίκτες που είναι στο μεταγραφικό ...",
+"also": [],
+"id": "4f0dc3b87b00"
+},
 {
 "title": "Ολυμπιακός Μεταγραφές: Αυτά είναι τα δεδομένα με τον Τιάγκο Νους",
 "url": "https://sportday.gr/podosfairo/369720_olympiakos-metagrafes-afta-einai-ta-dedomena-me-ton-tiagko-nous.html",
@@ -13,6 +25,18 @@
 "snippet": "Τι ακριβώς ισχύει με τη συμφωνία του Ολυμπιακού με τον ΟΦΗ για την απόκτηση του Αργεντινού μεσοεπιθετικού.",
 "also": [],
 "id": "cc42d2b0fb78"
+},
+{
+"title": "Ολυμπιακός: Στην Αθήνα το Σάββατο ο Λόιντ για την ολοκλήρωση της μεταγραφής",
+"url": "http://www.sport-fm.gr/article/5169984",
+"source": "sport-fm",
+"source_name": "Sport FM",
+"official": false,
+"published": "2026-12-25T14:54+00:00",
+"sport": "football",
+"snippet": "Το Σάββατο (26/12) αναμένεται στην Ελλάδα ο Αμερικανός γκαρντ, ο οποίος έχει συμφωνήσει με τους Πειραιώτες έως το 2028.",
+"also": [],
+"id": "d943dda84e4d"
 },
 {
 "title": "Ολυμπιακός: Μία “στραβή” κι ένα διπλό λαθός",
@@ -5050,30 +5074,6 @@
 "snippet": "H «Extra Time » βγαίνει ζωντανά αμέσως μετά τη λήξη της αναμέτρησης του Ολυμπιακού με την Μπάγερν Μονάχου The post ΜΟΝΟΣ ΠΡΩΤΟΣ ο Ολυμπιακός στο φινάλε του…",
 "also": [],
 "id": "85495d497ce1"
-},
-{
-"title": "ΑΕΚ: Ο αποφασισμένος Νίκολιτς και οι σκέψεις για την ενδεκάδα στο «Γ. Καραϊσκάκης»",
-"url": "https://www.gazzetta.gr/football/superleague/2597490/aek-o-apofasismenos-nikolits-kai-oi-skepseis-gia-tin-endekada-sto-g",
-"source": "gazzetta",
-"source_name": "Gazzetta",
-"official": false,
-"published": "2026-12-22T18:21+00:00",
-"sport": "football",
-"snippet": "Ο Μάρκο Νίκολιτς έστειλε μήνυμα παραμονές του ντέρμπι με τον Ολυμπιακό ενόψει συνέχειας ανεξαρτήτως αποτελέσματος στο «Γ. Καραϊσκάκης». Ποια τα πιθανά πλάνα…",
-"also": [],
-"id": "4c94e84ac98f"
-},
-{
-"title": "Ολυμπιακός - Παναθηναϊκός: Ο Χέινς «χτύπησε» από το σέρβις με τέσσερις συνεχόμενους άσσους!",
-"url": "https://www.gazzetta.gr/volleyball/league-cup/2597489/olympiakos-panathinaikos-o-heins-htypise-apo-serbis-me-tesseris",
-"source": "gazzetta",
-"source_name": "Gazzetta",
-"official": false,
-"published": "2026-12-22T18:18+00:00",
-"sport": "volley",
-"snippet": "Στο ξεκίνημα του τρίτου σετ του δεύτερου τελικού League Cup, ο διαγώνιος του Ολυμπιακού Τζέικ Χέινς κράτησε ένα απίστευτο σερί στο σέρβις σημειώνοντας 4 άσσους…",
-"also": [],
-"id": "561780585e28"
 }
 ]
 }
