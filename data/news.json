@@ -1,7 +1,31 @@
 {
-"generated_at": "2026-12-25T10:34:47+00:00",
+"generated_at": "2026-12-25T10:49:57+00:00",
 "count": 400,
 "items": [
+{
+"title": "Ολυμπιακός: Θα ενταχθεί στο ρόστερ και ο Νους",
+"url": "https://www.novasports.gr/sport/podosfairo/event/super-league-1/article/15309275/olympiakos-tha-entaxthei-sto-roster-kai-o-nous/",
+"source": "novasports",
+"source_name": "Novasports",
+"official": false,
+"published": "2026-12-25T10:39+00:00",
+"sport": "football",
+"snippet": "Ο Αργεντινός μεσοεπιθετικός έχει αποκτηθεί από τους Πειραιώτες, οι οποίοι συμφώνησαν με τον ΟΦΗ να παραμείνει ο παίκτης στην κρητική ομάδα έως το τέλος των…",
+"also": [],
+"id": "4fff4603baf0"
+},
+{
+"title": "Αποθέωση αλλά και… παράπονα στο Μεξικό για τον Γκονζάλες του Ολυμπιακού",
+"url": "https://www.metrosport.gr/apotheosi-alla-kai-parapona-sto-mexiko-gia-ton-gkonzales-toy-olympiakoy-1338232",
+"source": "metrosport",
+"source_name": "Metrosport",
+"official": false,
+"published": "2026-12-25T10:35+00:00",
+"sport": "general",
+"snippet": "Συζήτηση έχει ανοίξει στα μέσα ενημέρωσης του Μεξικού γύρω από την παρουσία του Αρμάντο Γκονζάλες στον Ολυμπιακό, με τους συμπατριώτες του να ...",
+"also": [],
+"id": "daf313c8c4f3"
+},
 {
 "title": "Ολυμπιακός: Δεδομένη η ενεργοποίησης της συμφωνίας με ΟΦΗ για τον Νους",
 "url": "https://www.gazzetta.gr/football/superleague/2598117/olympiakos-dedomeni-i-energopoiisis-tis-symfonias-me-ofi-gia-ton-noys",
@@ -5050,30 +5074,6 @@
 "snippet": "Ο Ολυμπιακός έχει την ευκαιρία με νίκη επί της ΑΕΚ να πλησιάσει τον Παναθηναϊκό και να δυσκολέψει σημαντικά την Ένωση στη διεκδίκηση του τίτλου.",
 "also": [],
 "id": "0bb121a63990"
-},
-{
-"title": "Βάργκα: «Βρισκόμαστε ακόμη περίπου στα μισά της σεζόν, τίποτα δεν έχει κριθεί»",
-"url": "https://www.ertsports.gr/omades/aek/vargka-vriskomaste-akomi-peripou-sta-misa-tis-sezon-tipota-den-exei-krithei/",
-"source": "ertsports",
-"source_name": "ERT Sports",
-"official": false,
-"published": "2026-12-22T16:46+00:00",
-"sport": "football",
-"snippet": "Το μήνυμα του Μπαρνάμπας Βάργκα ενόψει του μεγάλου ντέρμπι με τον Ολυμπιακό στο \"Γ. Καραϊσκάκης\" (23/12, 20:00, ΕΡΑ ΣΠΟΡ) ήταν ξεκάθαρο. Η ΑΕΚ χρειάζεται τη…",
-"also": [],
-"id": "f51cb0fc10be"
-},
-{
-"title": "Παρτιζάν κατά διαιτησίας: «Αδικηθήκαμε με τον Ολυμπιακό, λάθος το φάουλ στον Κάρλικ Τζόουνς»",
-"url": "https://www.sdna.gr/mpasket/1499369_partizan-kata-diaitisias-adikithikame-me-ton-olympiako-lathos-faoyl-ston-karlik",
-"source": "sdna",
-"source_name": "SDNA",
-"official": false,
-"published": "2026-12-22T16:35+00:00",
-"sport": "basket",
-"snippet": "Μακροσκελή ανακοίνωση κατά της διαιτησίας στον πρόσφατο αγώνα με τον Ολυμπιακό στη Sunel Arena εξέδωσε η Παρτιζάν, κάνοντας λόγο για αδικία και...",
-"also": [],
-"id": "8048a4d23436"
 }
 ]
 }
