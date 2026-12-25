@@ -1,7 +1,31 @@
 {
-"generated_at": "2026-12-25T10:49:57+00:00",
+"generated_at": "2026-12-25T11:05:08+00:00",
 "count": 400,
 "items": [
+{
+"title": "Ο Λόιντ και η… τέχνη του «κουμπώματος» στον Ολυμπιακό",
+"url": "https://www.sdna.gr/mpasket/1500149_o-loint-kai-i-tehni-toy-koympomatos-ston-olympiako",
+"source": "sdna",
+"source_name": "SDNA",
+"official": false,
+"published": "2026-12-25T10:56+00:00",
+"sport": "basket",
+"snippet": "Ο Γιώργος Ρουμελιώτης γράφει για την επικείμενη μεταγραφή… έκπληξη του Τζόρνταν Λόιντ στον Ολυμπιακό και την τέχνη του πως θα «κουμπώσει» στην ομάδα...",
+"also": [],
+"id": "cb5368172b8d"
+},
+{
+"title": "Μάχη αιωνίων για Τσερνίκοφ: Μπαίνει σφήνα στον Παναθηναϊκό ο Ολυμπιακός",
+"url": "https://www.metrosport.gr/machi-aionion-gia-tsernikof-mpainei-sfina-ston-panathinaiko-o-olympiakos-1338227",
+"source": "metrosport",
+"source_name": "Metrosport",
+"official": false,
+"published": "2026-12-25T10:50+00:00",
+"sport": "football",
+"snippet": "O Αλεξάντερ Τσερνίκοφ που βρίσκεται στη μεταγραφική επικαιρότητα του Παναθηναϊκού, συνδέθηκε και με τον Ολυμπιακό, όπως αποκάλυψαν στη Ρωσία. Σύμφωνα ...",
+"also": [],
+"id": "09b752d3fcc3"
+},
 {
 "title": "Ολυμπιακός: Θα ενταχθεί στο ρόστερ και ο Νους",
 "url": "https://www.novasports.gr/sport/podosfairo/event/super-league-1/article/15309275/olympiakos-tha-entaxthei-sto-roster-kai-o-nous/",
@@ -27,7 +51,7 @@
 "id": "daf313c8c4f3"
 },
 {
-"title": "Ολυμπιακός: Δεδομένη η ενεργοποίησης της συμφωνίας με ΟΦΗ για τον Νους",
+"title": "Ολυμπιακός: Δεδομένη η ενεργοποίηση της συμφωνίας με ΟΦΗ για τον Νους",
 "url": "https://www.gazzetta.gr/football/superleague/2598117/olympiakos-dedomeni-i-energopoiisis-tis-symfonias-me-ofi-gia-ton-noys",
 "source": "gazzetta",
 "source_name": "Gazzetta",
@@ -5050,30 +5074,6 @@
 "snippet": "Η Γενική Γραμματεία Αθλητισμού ξεκαθάρισε τον ρόλο του Γιάννη Βρούτση στη διαδικασία συγκρότησης του ΑΣΕΑΔ, τονίζοντας πως οι δικαστικοί λειτουργοί…",
 "also": [],
 "id": "acc40ed64ac7"
-},
-{
-"title": "Παρτιζάν: Εξέδωσε ανακοίνωση για τη διαιτησία με τον Ολυμπιακό με αφορμή… ένα σφύριγμα",
-"url": "https://sportday.gr/basket/369452_partizan-eksedose-anakoinosi-gia-ti-diaitisia-me-ton-olympiako-me-aformi-ena-sfyrigma.html",
-"source": "sportday",
-"source_name": "Sportday",
-"official": false,
-"published": "2026-12-22T17:02+00:00",
-"sport": "basket",
-"snippet": "Έντονα παράπονα της Παρτιζάν για τη διαιτησία του αγώνα με τον Ολυμπιακό...",
-"also": [],
-"id": "aa4d7207a1d0"
-},
-{
-"title": "Ολυμπιακός: Η μεγάλη ευκαιρία να βγάλει την ΑΕΚ από την εξίσωση του πρωταθλήματος!",
-"url": "https://sportime.gr/podosfairo/olimpiakos-i-megali-efkeria-na-vgali-tin-aek-apo-tin-exisosi-tou-protathlimatos?utm_source=rss&utm_medium=feed&utm_campaign=feed_all",
-"source": "sportime",
-"source_name": "Sportime",
-"official": false,
-"published": "2026-12-22T17:02+00:00",
-"sport": "football",
-"snippet": "Ο Ολυμπιακός έχει την ευκαιρία με νίκη επί της ΑΕΚ να πλησιάσει τον Παναθηναϊκό και να δυσκολέψει σημαντικά την Ένωση στη διεκδίκηση του τίτλου.",
-"also": [],
-"id": "0bb121a63990"
 }
 ]
 }
