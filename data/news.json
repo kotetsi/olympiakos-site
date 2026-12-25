@@ -1,7 +1,31 @@
 {
-"generated_at": "2026-12-25T13:07:17+00:00",
+"generated_at": "2026-12-25T13:22:28+00:00",
 "count": 400,
 "items": [
+{
+"title": "Η δύσκολη και μελαγχολική γιορτή και η αναμενόμενα ανώτερη ΑΕΚ του Ολυμπιακού!",
+"url": "https://www.gazzetta.gr/football/superleague/2598121/i-dyskoli-kai-melagholiki-giorti-kai-i-anamenomena-anoteri-aek-toy",
+"source": "gazzetta",
+"source_name": "Gazzetta",
+"official": false,
+"published": "2026-12-25T13:15+00:00",
+"sport": "football",
+"snippet": "Ο Γιώργος Τσακίρης γράφει για τα Χριστούγεννα και την ανάγκη να μη μείνει κανείς μόνος του και τη δικαιολογημένη ανωτερότητα της πρωταθλήτριας στο Φάληρο...",
+"also": [],
+"id": "7066d25bc651"
+},
+{
+"title": "Ολυμπιακός & Παναθηναϊκός: Ιστορικός πρώτος γύρος με επιδόσεις ΡΕΚΟΡ στην Ευρωλίγκα!",
+"url": "https://www.eurohoops.net/el/euroleague-el-2/2055307/olimpiakos-panathinaikos-istorikos-protos-giros-me-epidosis-rekor-stin-evroligka/",
+"source": "eurohoops",
+"source_name": "Eurohoops",
+"official": false,
+"published": "2026-12-25T13:14+00:00",
+"sport": "basket",
+"snippet": "Ολυμπιακός και Παναθηναϊκός στα καλύτερα τους, πραγματοποίησαν έναν ανεπανάληπτο πρώτο γύρο στην Ευρωλίγκα με το ισχύον φορμάτ! The post Ολυμπιακός &…",
+"also": [],
+"id": "18c08faf554e"
+},
 {
 "title": "Ολυμπιακός και Πασχαλάκης: Το θέμα δείχνει να έχει κλείσει…",
 "url": "https://sportime.gr/podosfairo/olimpiakos-ke-paschalakis-to-thema-dichni-na-echi-klisi?utm_source=rss&utm_medium=feed&utm_campaign=feed_all",
@@ -5050,30 +5074,6 @@
 "snippet": "Δείτε το πρόγραμμα Παναθηναϊκού, Ολυμπιακού, ΑΕΚ και ΠΑΟΚ μέχρι το τέλος της κανονικής διάρκειας του πρωταθλήματος.",
 "also": [],
 "id": "b8e852ae853f"
-},
-{
-"title": "ΑΕΚ: Ένα διπλό στο Καραϊσκάκη αλλάζει όλη την κουβέντα για το πρωτάθλημα!",
-"url": "https://sportime.gr/podosfairo/aek-ena-diplo-sto-karaiskaki-allazi-oli-tin-kouventa-gia-to-protathlima?utm_source=rss&utm_medium=feed&utm_campaign=feed_all",
-"source": "sportime",
-"source_name": "Sportime",
-"official": false,
-"published": "2026-12-22T17:51+00:00",
-"sport": "football",
-"snippet": "Η ΑΕΚ έχει την ευκαιρία με νίκη επί του Ολυμπιακού να μειώσει στους έξι βαθμούς την απόσταση από τον Παναθηναϊκό και να αλλάξει τα δεδομένα του τίτλου.",
-"also": [],
-"id": "46d0d68683f1"
-},
-{
-"title": "Ολυμπιακός: Με Ουόρντ η 12άδα απέναντι στην Μπάγερν",
-"url": "https://www.sdna.gr/mpasket/1499386_olympiakos-me-oyornt-i-12ada-apenanti-stin-mpagern",
-"source": "sdna",
-"source_name": "SDNA",
-"official": false,
-"published": "2026-12-22T17:49+00:00",
-"sport": "basket",
-"snippet": "Ο Ολυμπιακός θα παραταχθεί στον αγώνα απέναντι στην Μπάγερν Μονάχου με τον Τάισον Ουόρντ στην 12άδα.",
-"also": [],
-"id": "f7868e69388e"
 }
 ]
 }
