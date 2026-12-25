@@ -1,7 +1,31 @@
 {
-"generated_at": "2026-12-25T09:18:35+00:00",
+"generated_at": "2026-12-25T09:33:48+00:00",
 "count": 400,
 "items": [
+{
+"title": "Ολυμπιακός: Μπαίνει... σφήνα για τον Τσερνίκοφ σύμφωνα με τους Ρώσους",
+"url": "https://www.gazzetta.gr/football/superleague/2598110/olympiakos-mpainei-sfina-gia-ton-tsernikof-symfona-me-toys-rosoys",
+"source": "gazzetta",
+"source_name": "Gazzetta",
+"official": false,
+"published": "2026-12-25T09:30+00:00",
+"sport": "football",
+"snippet": "Στη Ρωσία αναφέρουν ότι ο Ολυμπιακός και ο Παναθηναϊκός ετοιμάζονται να μπουν στην κούρσα για την απόκτηση του Αλεξάντρ Τσερνίκοφ.",
+"also": [],
+"id": "b31488c4dae2"
+},
+{
+"title": "Ολυμπιακός: Οδεύει προς του Ρέντη ο Αθανασίου",
+"url": "https://www.novasports.gr/sport/podosfairo/event/super-league-1/article/15309189/olympiakos-odeyei-pros-tou-renti-o-athanasiou/",
+"source": "novasports",
+"source_name": "Novasports",
+"official": false,
+"published": "2026-12-25T09:24+00:00",
+"sport": "football",
+"snippet": "Ο Έλληνας παίκτης θα επιστρέψει στους Πειραιώτες από τον ΟΦΗ, καθώς αναμένεται να διακοπεί ο δανεισμός του. Ο Αθανασίου έχει τη φετινή σεζόν δυο γκολ και εννέα…",
+"also": [],
+"id": "c80cc428a83d"
+},
 {
 "title": "Τζόρνταν Λόιντ: Το καλύτερο παιχνίδι στην καριέρα του δεν ήταν με σύλλογο",
 "url": "https://www.gazzetta.gr/basketball/euroleague/2598105/tzorntan-loint-kalytero-paihnidi-stin-kariera-den-itan-me-syllogo",
@@ -5050,30 +5074,6 @@
 "snippet": "Σε μια παρέμβαση που ξεπερνά τα όρια μιας απλής διαμαρτυρίας προχώρησε η Παρτίζαν, φέρνοντας στο προσκήνιο το ζήτημα της διαφάνειας στη EuroLeague με αφορμή…",
 "also": [],
 "id": "2a655435512d"
-},
-{
-"title": "Παρτίζαν: Ανακοίνωση για τη διαιτησία στο παιχνίδι με τον Ολυμπιακό",
-"url": "https://www.gazzetta.gr/basketball/euroleague/2597442/partizan-anakoinosi-gia-ti-diaitisia-sto-paihnidi-me-ton-olympiako",
-"source": "gazzetta",
-"source_name": "Gazzetta",
-"official": false,
-"published": "2026-12-22T16:12+00:00",
-"sport": "basket",
-"snippet": "Η Παρτίζαν εξέδωσε ανακοίνωση προς τη EuroLeague, σχετικά με τη διαιτησία στον αγώνα με τον Ολυμπιακό.",
-"also": [],
-"id": "04b9d04df615"
-},
-{
-"title": "Ολυμπιακός: Το ντέρμπι με την ΑΕΚ θα επηρεάσει τις μεταγραφές;",
-"url": "https://www.novasports.gr/category/the-experts/article/15304444/olympiakos-to-ntermpi-me-tin-aek-tha-epireasei-tis-metagrafes/",
-"source": "novasports",
-"source_name": "Novasports",
-"official": false,
-"published": "2026-12-22T16:06+00:00",
-"sport": "football",
-"snippet": "Το ντέρμπι με την ΑΕΚ (23/12, 20.00, MC LIVE Novasports.gr), με το οποίο ο Ολυμπιακός ολοκληρώνει τις αγωνιστικές του υποχρεώσεις για το 2026, ενδέχεται να…",
-"also": [],
-"id": "b622d3ee0e82"
 }
 ]
 }
