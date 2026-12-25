@@ -1,7 +1,31 @@
 {
-"generated_at": "2026-12-25T09:48:58+00:00",
+"generated_at": "2026-12-25T10:04:12+00:00",
 "count": 400,
 "items": [
+{
+"title": "Ολυμπιακός: Η «έκρηξη» του Ιμανόλ και ο Μπρούνο",
+"url": "https://sportday.gr/podosfairo/369698_olympiakos-i-ekriksi-tou-imanol-kai-o-mprouno.html",
+"source": "sportday",
+"source_name": "Sportday",
+"official": false,
+"published": "2026-12-25T10:00+00:00",
+"sport": "football",
+"snippet": "Όσα έγιναν μετά το τέλος του ντέρμπι με την ΑΕΚ στα αποδυτήρια του Ολυμπιακού με τον Ιμανόλ, η κριτική στον Μπρούνο και η επόμενη μέρα",
+"also": [],
+"id": "bb096b133427"
+},
+{
+"title": "Ολυμπιακός: Ο Κλέιτον στο στόχαστρο της Σανγκάη Πορτ",
+"url": "https://www.metrosport.gr/olympiakos-o-kleiton-sto-stochastro-tis-sangkai-port-1338228",
+"source": "metrosport",
+"source_name": "Metrosport",
+"official": false,
+"published": "2026-12-25T10:00+00:00",
+"sport": "general",
+"snippet": "Ανοιχτός φαίνεται πως είναι ο δρόμος για την αποχώρηση του Κλέιτον από τον Ολυμπιακό τον Ιανουάριο, καθώς δημοσιεύματα από τη Βραζιλία τον φέρνουν στο...",
+"also": [],
+"id": "d8228f74275f"
+},
 {
 "title": "Ολυμπιακός: Μπαίνει... σφήνα για τον Τσερνίκοφ σύμφωνα με τους Ρώσους",
 "url": "https://www.gazzetta.gr/football/superleague/2598110/olympiakos-mpainei-sfina-gia-ton-tsernikof-symfona-me-toys-rosoys",
@@ -33,6 +57,18 @@
 "snippet": "Ο Έλληνας παίκτης θα επιστρέψει στους Πειραιώτες από τον ΟΦΗ, καθώς αναμένεται να διακοπεί ο δανεισμός του. Ο Αθανασίου έχει τη φετινή σεζόν δυο γκολ και εννέα…",
 "also": [],
 "id": "c80cc428a83d"
+},
+{
+"title": "Η έκπληξη με την επίθεση του Ολυμπιακού και την άμυνα του Παναθηναϊκού",
+"url": "http://www.sport-fm.gr/article/5169912",
+"source": "sport-fm",
+"source_name": "Sport FM",
+"official": false,
+"published": "2026-12-25T09:20+00:00",
+"sport": "basket",
+"snippet": "Η στατιστική εικόνα του πρώτου γύρου της EuroLeague δείχνει πως ο Ολυμπιακός διέπρεψε επιθετικά παρά τις απουσίες και ο Παναθηναϊκός αμυντικά αλλάζοντας το DNA…",
+"also": [],
+"id": "6e96a8ce735e"
 },
 {
 "title": "Τζόρνταν Λόιντ: Το καλύτερο παιχνίδι στην καριέρα του δεν ήταν με σύλλογο",
@@ -5038,50 +5074,6 @@
 "snippet": "Ο Σέρβος τεχνικός έστειλε μήνυμα ενόψει του ντέρμπι με τον Ολυμπιακό, ξεκαθαρίζοντας πως η διαφορά των εννέα βαθμών από την κορυφή δεν αλλάζει τους στόχους της…",
 "also": [],
 "id": "d927ae634c76"
-},
-{
-"title": "Παρτιζάν για τη διαιτησία στο ματς με τον Ολυμπιακό: “Έκκληση για μεγαλύτερη διαφάνεια εντός της διοργάνωσης”",
-"url": "https://www.eurohoops.net/el/euroleague-el-2/2053805/partizan-gia-ti-dietisia-sto-mats-me-ton-olimpiako-ekklisi-gia-megaliteri-diafania-entos-tis-diorganosis/",
-"source": "eurohoops",
-"source_name": "Eurohoops",
-"official": false,
-"published": "2026-12-22T16:30+00:00",
-"sport": "basket",
-"snippet": "Ανακοίνωση διαμαρτυρίας για τη διαιτησία εξέδωσε η Παρτιζάν. The post Παρτιζάν για τη διαιτησία στο ματς με τον Ολυμπιακό: “Έκκληση για μεγαλύτερη διαφάνεια…",
-"also": [],
-"id": "53dedbedfb5d"
-},
-{
-"title": "Live: Ολυμπιακός - Παναθηναϊκός",
-"url": "https://www.sdna.gr/bolei/1499164_live-olympiakos-panathinaikos",
-"source": "sdna",
-"source_name": "SDNA",
-"official": false,
-"published": "2026-12-22T16:15+00:00",
-"sport": "general",
-"snippet": "Ο Δικέφαλος ανακοίνωσε και επίσημα την απόκτηση του Σεβέρι Σαβονσάλμι προσθέτοντας ύψος και ποιότητα στο φιλέ.",
-"also": [
-{
-"source": "ertsports",
-"source_name": "ERT Sports",
-"url": "https://www.ertsports.gr/bolei/live-streaming-olympiakos-panathinaikos/",
-"title": "Live Streaming: Ολυμπιακός – Παναθηναϊκός",
-"published": "2026-12-22T16:15+00:00"
-}
-],
-"id": "60debaaa6d47"
-},
-{
-"title": "Παρτίζαν: Έκκληση στη EuroLeague για διαφάνεια μετά τη διαιτησία με τον Ολυμπιακό!",
-"url": "https://www.novasports.gr/sport/mpasket/event/euroleague/article/15304468/partizan-ekklisi-sti-euroleague-gia-diafaneia-meta-ti-diaitisia-me-ton-olympiako/",
-"source": "novasports",
-"source_name": "Novasports",
-"official": false,
-"published": "2026-12-22T16:14+00:00",
-"sport": "basket",
-"snippet": "Σε μια παρέμβαση που ξεπερνά τα όρια μιας απλής διαμαρτυρίας προχώρησε η Παρτίζαν, φέρνοντας στο προσκήνιο το ζήτημα της διαφάνειας στη EuroLeague με αφορμή…",
-"also": [],
-"id": "2a655435512d"
 }
 ]
 }
