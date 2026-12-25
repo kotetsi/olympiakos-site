@@ -1,7 +1,19 @@
 {
-"generated_at": "2026-12-25T10:04:12+00:00",
+"generated_at": "2026-12-25T10:19:24+00:00",
 "count": 400,
 "items": [
+{
+"title": "Κοστίνια στο Gazzetta: «Από τις καλύτερες αποφάσεις της καριέρας μου να πάω στον Ολυμπιακό»",
+"url": "https://www.gazzetta.gr/specials/2597287/kostinia-sto-gazzetta-tha-ithela-na-xana-ziso-protathlima-sta-100-hronia-toy",
+"source": "gazzetta",
+"source_name": "Gazzetta",
+"official": false,
+"published": "2026-12-25T10:12+00:00",
+"sport": "football",
+"snippet": "Στην πρώτη του συνέντευξη σε Ελληνικό μέσο, ο Κοστίνια μιλάει για όλα στο Gazzetta και έχει πολλά να πει για τα τρομερά αποδυτήριά του Ολυμπιακού αλλά και το…",
+"also": [],
+"id": "0baa9c58e223"
+},
 {
 "title": "Ολυμπιακός: Η «έκρηξη» του Ιμανόλ και ο Μπρούνο",
 "url": "https://sportday.gr/podosfairo/369698_olympiakos-i-ekriksi-tou-imanol-kai-o-mprouno.html",
@@ -5062,18 +5074,6 @@
 "snippet": "Κατηγορηματικά διαψεύδει την ΚΑΕ Ολυμπιακός η Γενική Γραμματεία Αθλητισμού σχετικά με τους δικαστές που ορίζονται στο ΑΣΕΑΔ.",
 "also": [],
 "id": "59e6f554ddbb"
-},
-{
-"title": "Νίκολιτς: «Όποιος πιστεύει ότι όλα έχουν τελειώσει, μπορεί να πάει σπίτι του»",
-"url": "https://sportday.gr/podosfairo/369450_nikolits-opoios-pistevei-oti-ola-echoun-teleiosei-mporei-na-paei-spiti-tou.html",
-"source": "sportday",
-"source_name": "Sportday",
-"official": false,
-"published": "2026-12-22T16:32+00:00",
-"sport": "football",
-"snippet": "Ο Σέρβος τεχνικός έστειλε μήνυμα ενόψει του ντέρμπι με τον Ολυμπιακό, ξεκαθαρίζοντας πως η διαφορά των εννέα βαθμών από την κορυφή δεν αλλάζει τους στόχους της…",
-"also": [],
-"id": "d927ae634c76"
 }
 ]
 }
