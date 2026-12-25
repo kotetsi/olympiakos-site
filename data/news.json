@@ -1,7 +1,31 @@
 {
-"generated_at": "2026-12-25T15:39:17+00:00",
+"generated_at": "2026-12-25T15:54:29+00:00",
 "count": 400,
 "items": [
+{
+"title": "Γιουλ για game winner με Ολυμπιακό: “Το έχω δει 1 εκατομμύριο φορές – Όταν σούταρα δεν είδα καν τον Φαλ” (video)",
+"url": "https://www.eurohoops.net/el/euroleague-el-2/2055357/gioul-gia-game-winner-me-olimpiako-to-echo-di-1-ekatommirio-fores-otan-soutara-den-ida-kan-ton-fal/",
+"source": "eurohoops",
+"source_name": "Eurohoops",
+"official": false,
+"published": "2026-12-25T15:41+00:00",
+"sport": "basket",
+"snippet": "Ο Σέρχιο Γιουλ μίλησε σε ντοκιμαντέρ από την Ευρωλίγκα για την καριέρα του και τοποθετήθηκε και για το νικητήριο καλάθι του, με τη Ρεάλ, στον τελικό του…",
+"also": [],
+"id": "33af6889de76"
+},
+{
+"title": "Αυτόν τον αριστερό μπακ θέλει ο Κορδόν στον Ολυμπιακό",
+"url": "https://sportime.gr/podosfairo/afton-ton-aristero-bak-theli-o-kordon-ston-olimpiako?utm_source=rss&utm_medium=feed&utm_campaign=feed_all",
+"source": "sportime",
+"source_name": "Sportime",
+"official": false,
+"published": "2026-12-25T15:36+00:00",
+"sport": "football",
+"snippet": "Ο Σέρχι Καρδόνα είναι ο αριστερός μπακ που θέλει ο Αντόνιο Κορδόν στον Ολυμπιακό, με την Ατλέτικο Μαδρίτης να αποτελεί σημαντικό εμπόδιο.",
+"also": [],
+"id": "711dfd9b7898"
+},
 {
 "title": "Γιουλ: «Έχω δει το σουτ μου κόντρα στον Ολυμπιακό ένα εκατομμύριο φορές, η απόλυτη σιωπή»",
 "url": "https://www.sdna.gr/mpasket/1500217_gioyl-eho-dei-soyt-moy-kontra-ston-olympiako-ena-ekatommyrio-fores-i-apolyti-siopi",
@@ -107,7 +131,15 @@
 "published": "2026-12-25T14:26+00:00",
 "sport": "basket",
 "snippet": "Ο Ολυμπιακός μετρά αντίστροφα για την ολοκλήρωση της μεταγραφής του Τζόρνταν Λόιντ, ο οποίος αναμένεται να πατήσει σε ελληνικό έδαφος το Σάββατο (26/12) το…",
-"also": [],
+"also": [
+{
+"source": "novasports",
+"source_name": "Novasports",
+"url": "https://www.novasports.gr/sport/mpasket/event/euroleague/article/15309484/tzorntan-loint-ayrio-26-12-stin-athina-gia-na-ypograpsei-me-ton-olympiako/",
+"title": "Τζόρνταν Λόιντ: Αύριο (26/12) στην Αθήνα για να υπογράψει με τον Ολυμπιακό",
+"published": "2026-12-25T15:52+00:00"
+}
+],
 "id": "b936d1d9c8a4"
 },
 {
@@ -5050,30 +5082,6 @@
 "snippet": "Ο Λίον Μπέιλι περίμενε να αγωνιστεί περισσότερο κόντρα στον Παναιτωλικό και ο Ιμανόλ Αλγουαθίλ σκοπεύει να του δώσει περισσότερο χρόνο απέναντι στην ΑΕΚ.",
 "also": [],
 "id": "fdfe48f72304"
-},
-{
-"title": "Ολυμπιακός-Παναθηναϊκός 1-3 σετ: Τίτλος League Cup με δεύτερη νίκη…",
-"url": "https://www.novasports.gr/roi-enimerosis/article/15304627/olympiakos-panathinaikos-1-3-set-titlos-league-cup-me-deyteri-niki/",
-"source": "novasports",
-"source_name": "Novasports",
-"official": false,
-"published": "2026-12-22T18:39+00:00",
-"sport": "football",
-"snippet": "Ο Παναθηναϊκός κατέκτησε το League Cup «Νίκος Σαμαράς» με δεύτερη νίκη επί του Ολυμπιακού στο Ρέντη με 3-1 σετ στη 16η διοργάνωση στην ιστορία του θεσμού, μετά…",
-"also": [],
-"id": "3e0e05bea753"
-},
-{
-"title": "Ολυμπιακός: Το πρόγραμμα των 11 αγωνιστικών της Super League μέχρι το τέλος της κανονικής περιόδου",
-"url": "https://www.sdna.gr/podosfairo/1499394_olympiakos-programma-ton-11-agonistikon-tis-super-league-mehri-telos-tis",
-"source": "sdna",
-"source_name": "SDNA",
-"official": false,
-"published": "2026-12-22T18:33+00:00",
-"sport": "football",
-"snippet": "Γνωστό έγινε το πρόγραμμα του Ολυμπιακού μέχρι το φινάλε της κανονικής περιόδου, με τους «ερυθρόλευκους» να έχουν τρία μεγάλα ντέρμπι εκτός έδρας.",
-"also": [],
-"id": "1bdddd14dd33"
 }
 ]
 }
