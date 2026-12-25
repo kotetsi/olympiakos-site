@@ -1,7 +1,31 @@
 {
-"generated_at": "2026-12-25T10:19:24+00:00",
+"generated_at": "2026-12-25T10:34:47+00:00",
 "count": 400,
 "items": [
+{
+"title": "Ολυμπιακός: Δεδομένη η ενεργοποίησης της συμφωνίας με ΟΦΗ για τον Νους",
+"url": "https://www.gazzetta.gr/football/superleague/2598117/olympiakos-dedomeni-i-energopoiisis-tis-symfonias-me-ofi-gia-ton-noys",
+"source": "gazzetta",
+"source_name": "Gazzetta",
+"official": false,
+"published": "2026-12-25T10:29+00:00",
+"sport": "football",
+"snippet": "Η συμφωνία του Ολυμπιακού με τον ΟΦΗ για την απόκτηση του Τιάγκο Νους έχει μπει σε φάση ενεργοποίησης.",
+"also": [],
+"id": "265fbb354d87"
+},
+{
+"title": "Ολυμπιακός: Πιάνει οριστικά λιμάνι ο Νους",
+"url": "https://www.sdna.gr/podosfairo/1500170_olympiakos-pianei-oristika-limani-o-noys",
+"source": "sdna",
+"source_name": "SDNA",
+"official": false,
+"published": "2026-12-25T10:22+00:00",
+"sport": "football",
+"snippet": "Ειλημμένη η απόφαση στον Ολυμπιακό να ενεργοποιηθεί η συμφωνία με τον Τιάγκο Νους και ο παίκτης να ντυθεί στα ερυθρόλευκα από τον Γενάρη.",
+"also": [],
+"id": "819e57e933a5"
+},
 {
 "title": "Κοστίνια στο Gazzetta: «Από τις καλύτερες αποφάσεις της καριέρας μου να πάω στον Ολυμπιακό»",
 "url": "https://www.gazzetta.gr/specials/2597287/kostinia-sto-gazzetta-tha-ithela-na-xana-ziso-protathlima-sta-100-hronia-toy",
@@ -5050,30 +5074,6 @@
 "snippet": "Μακροσκελή ανακοίνωση κατά της διαιτησίας στον πρόσφατο αγώνα με τον Ολυμπιακό στη Sunel Arena εξέδωσε η Παρτιζάν, κάνοντας λόγο για αδικία και...",
 "also": [],
 "id": "8048a4d23436"
-},
-{
-"title": "Ανακοίνωση της Παρτιζάν: «Η Ευρωλίγκα αξιολόγησε ότι αδικηθήκαμε με τον Ολυμπιακό»",
-"url": "https://www.sdna.gr/mpasket/1499369_anakoinosi-tis-partizan-i-eyroligka-axiologise-oti-adikithikame-me-ton-olympiako",
-"source": "sdna",
-"source_name": "SDNA",
-"official": false,
-"published": "2026-12-22T16:35+00:00",
-"sport": "basket",
-"snippet": "Το… χειρουργείο που πέρασαν την Παρτιζάν οι Λάτισεβς, Αλιάγκα, Μπάκι αξιολογήθηκε επίσημα από την Ευρωλίγκα που έδωσε δίκιο στην Παρτιζάν όπως...",
-"also": [],
-"id": "b721818e97d1"
-},
-{
-"title": "Διαψεύδει τους ισχυρισμούς της ΚΑΕ Ολυμπιακός η ΓΓΑ: «Οι δικαστές ορίζονται από το δικαστικό συμβούλιο κι όχι από τον υπουργό»",
-"url": "https://www.sdna.gr/mpasket/1499368_diapseydei-toys-ishyrismoys-tis-kae-olympiakos-i-gga-oi-dikastes-orizontai-apo",
-"source": "sdna",
-"source_name": "SDNA",
-"official": false,
-"published": "2026-12-22T16:34+00:00",
-"sport": "basket",
-"snippet": "Κατηγορηματικά διαψεύδει την ΚΑΕ Ολυμπιακός η Γενική Γραμματεία Αθλητισμού σχετικά με τους δικαστές που ορίζονται στο ΑΣΕΑΔ.",
-"also": [],
-"id": "59e6f554ddbb"
 }
 ]
 }
