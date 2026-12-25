@@ -1,7 +1,31 @@
 {
-"generated_at": "2026-12-25T18:42:02+00:00",
+"generated_at": "2026-12-25T18:57:14+00:00",
 "count": 400,
 "items": [
+{
+"title": "Ολυμπιακός: Tελειωμένο του Λόιντ, έρχεται Αθήνα",
+"url": "https://www.eurohoops.net/el/euroleague-el-2/2055417/olimpiakos-teliomeno-tou-loint-erchete-athina/",
+"source": "eurohoops",
+"source_name": "Eurohoops",
+"official": false,
+"published": "2026-12-25T18:48+00:00",
+"sport": "basket",
+"snippet": "Συμφωνία του Ολυμπιακού με την Εφές για τον Τζόρνταν Λόιντ, που αναμένεται στην Αθήνα το Σάββατο (25/12) για να περάσει από ιατρικά και να ανακοινωθεί. The…",
+"also": [],
+"id": "32eb03f0f745"
+},
+{
+"title": "Ολυμπιακός: Ο προβληματισμός για τον Λέον Μπέιλι ξεκινά από… ψηλά",
+"url": "https://sportime.gr/podosfairo/olimpiakos-o-provlimatismos-gia-ton-leon-beili-xekina-apo-psila?utm_source=rss&utm_medium=feed&utm_campaign=feed_all",
+"source": "sportime",
+"source_name": "Sportime",
+"official": false,
+"published": "2026-12-25T18:39+00:00",
+"sport": "football",
+"snippet": "Η εμφάνιση του Λέον Μπέιλι απέναντι στην ΑΕΚ ενίσχυσε τον προβληματισμό στα υψηλότερα διοικητικά κλιμάκια του Ολυμπιακού.",
+"also": [],
+"id": "163794403dec"
+},
 {
 "title": "Ο Ολυμπιακός ετοιμάζει το «μπαμ» με εξτρέμ",
 "url": "https://www.sdna.gr/monimes-stiles/paraskinia/1500212_o-olympiakos-etoimazei-mpam-me-extrem",
@@ -5066,30 +5090,6 @@
 "snippet": "Οι κανονισμοί της FIFA περιορίζουν τις επιλογές του Μάρκους Πέντερσεν για ενδεχόμενη αποχώρηση από τον Ολυμπιακό στη χειμερινή μεταγραφική περίοδο.",
 "also": [],
 "id": "a42fa411f851"
-},
-{
-"title": "Κυρίαρχος ο Παναθηναϊκός στο Ρέντη: «Πράσινη» κούπα με 3-1 επί του Ολυμπιακού",
-"url": "https://www.metrosport.gr/kyriarchos-o-panathinaikos-sto-renti-prasini-koypa-me-3-1-epi-toy-olympiakoy-1337953",
-"source": "metrosport",
-"source_name": "Metrosport",
-"official": false,
-"published": "2026-12-22T19:00+00:00",
-"sport": "football",
-"snippet": "Με εντυπωσιακό τρόπο ολοκλήρωσε ο Παναθηναϊκός την αποστολή του στο Ρέντη, επικρατώντας με 3-1 σετ (24-26, 23-25, 25-17, 9-25) του Ολυμπιακού και...",
-"also": [],
-"id": "96c0230538f3"
-},
-{
-"title": "Live: Μπάγερν Μονάχου – Ολυμπιακός (audio)",
-"url": "https://www.ertsports.gr/mpasket/euroleague/live-mpagern-monaxou-olympiakos-audio/",
-"source": "ertsports",
-"source_name": "ERT Sports",
-"official": false,
-"published": "2026-12-22T18:50+00:00",
-"sport": "basket",
-"snippet": "Ο Ολυμπιακός αντιμετωπίζει στο Μόναχο την Μπάγερν, στο πλαίσιο της 19ης αγωνιστικής της EuroLeague (22/12, 21:00, ΕΡΑ ΣΠΟΡ). The post Live: Μπάγερν Μονάχου …",
-"also": [],
-"id": "94140a085046"
 }
 ]
 }
