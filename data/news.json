@@ -1,18 +1,18 @@
 {
-"generated_at": "2026-12-25T19:42:50+00:00",
+"generated_at": "2026-12-25T19:58:02+00:00",
 "count": 400,
 "items": [
 {
-"title": "Ολυμπιακός: Tελειωμένο του Λόιντ, έρχεται Αθήνα",
-"url": "https://www.eurohoops.net/el/euroleague-el-2/2055417/olimpiakos-teliomeno-tou-loint-erchete-athina/",
-"source": "eurohoops",
-"source_name": "Eurohoops",
+"title": "Ολυμπιακός: Ο Φουρνιέ επέλεξε τα αγαπημένα του μελομακάρονα και προέρχονται από πρώην συμπαίκτη του!",
+"url": "https://www.gazzetta.gr/basketball/euroleague/2598192/olympiakos-o-foyrnie-epelexe-ta-agapimena-toy-melomakarona-kai",
+"source": "gazzetta",
+"source_name": "Gazzetta",
 "official": false,
-"published": "2026-12-25T18:48+00:00",
+"published": "2026-12-25T19:45+00:00",
 "sport": "basket",
-"snippet": "Συμφωνία του Ολυμπιακού με την Εφές για τον Τζόρνταν Λόιντ, που αναμένεται στην Αθήνα το Σάββατο (26/12) για να περάσει από ιατρικά και να ανακοινωθεί. The…",
+"snippet": "Ο Εβάν Φουρνιέ, γνωστός για την προτίμησή του στο ελληνικό φαγητό, διάλεξε ποια είναι τα αγαπημένα του μελομακάρονα.",
 "also": [],
-"id": "32eb03f0f745"
+"id": "4a14b2219ccb"
 },
 {
 "title": "Ολυμπιακός: Ο προβληματισμός για τον Λέον Μπέιλι ξεκινά από… ψηλά",
@@ -37,6 +37,18 @@
 "snippet": "Έρχεται εξτρέμ στον Ολυμπιακό και φουλάρουν για τη μεγάλη κίνηση.",
 "also": [],
 "id": "8559268e755c"
+},
+{
+"title": "Ολυμπιακός: Tελειωμένο του Λόιντ, έρχεται Αθήνα",
+"url": "https://www.eurohoops.net/el/euroleague-el-2/2055417/olimpiakos-teliomeno-tou-loint-erchete-athina/",
+"source": "eurohoops",
+"source_name": "Eurohoops",
+"official": false,
+"published": "2026-12-25T18:19+00:00",
+"sport": "basket",
+"snippet": "Συμφωνία του Ολυμπιακού με την Εφές για τον Τζόρνταν Λόιντ, που αναμένεται στην Αθήνα το Σάββατο (26/12) για να περάσει από ιατρικά και να ανακοινωθεί. The…",
+"also": [],
+"id": "32eb03f0f745"
 },
 {
 "title": "Ολυμπιακός: Τέλος ο Μπρούνο Ονιεμαέτσι μετά την ΑΕΚ",
@@ -5078,18 +5090,6 @@
 "snippet": "Ο Παναθηναϊκός νίκησε με 3-1 σετ τον Ολυμπιακό και στον Ρέντη, κατακτώντας το League Cup «Νίκος Σαμαράς» και το πρώτο τρόπαιο της σεζόν.",
 "also": [],
 "id": "e20f79ea1e5e"
-},
-{
-"title": "Ολυμπιακός: Το μεταγραφικό εμπόδιο για τον Μάρκους Πέντερσεν",
-"url": "https://sportime.gr/podosfairo/olimpiakos-to-metagrafiko-empodio-gia-ton-markous-pentersen?utm_source=rss&utm_medium=feed&utm_campaign=feed_all",
-"source": "sportime",
-"source_name": "Sportime",
-"official": false,
-"published": "2026-12-22T19:05+00:00",
-"sport": "football",
-"snippet": "Οι κανονισμοί της FIFA περιορίζουν τις επιλογές του Μάρκους Πέντερσεν για ενδεχόμενη αποχώρηση από τον Ολυμπιακό στη χειμερινή μεταγραφική περίοδο.",
-"also": [],
-"id": "a42fa411f851"
 }
 ]
 }
