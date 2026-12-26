@@ -1,7 +1,19 @@
 {
-"generated_at": "2026-12-26T20:19:03+00:00",
+"generated_at": "2026-12-26T20:34:15+00:00",
 "count": 400,
 "items": [
+{
+"title": "Ολυμπιακός, Παναθηναϊκός: Σε τροχιά “back to back” και ο «Ζοτς» που κρατάει χαμηλά τα… ντεσιμπέλ της κριτικής!",
+"url": "https://www.gazzetta.gr/basketball/euroleague/2598334/olympiakos-panathinaikos-se-trohia-back-back-kai-o-zots-poy-krataei",
+"source": "gazzetta",
+"source_name": "Gazzetta",
+"official": false,
+"published": "2026-12-26T20:30+00:00",
+"sport": "basket",
+"snippet": "Σαρανταοκτώ ώρες πριν την έναρξη του 2ου γύρου στην Euroleague, o Αντώνης Καλκαβούρας επιχειρεί τον απολογισμό του πρώτου μισού στην εφετινή σεζόν και…",
+"also": [],
+"id": "2f05caef298b"
+},
 {
 "title": "Ολυμπιακός: Ο μοναδικός ελληνικός σύλλογος στην ιστορική κατάταξη του Champions League!",
 "url": "https://sportday.gr/podosfairo/369787_olympiakos-o-monadikos-ellinikos-syllogos-stin-istoriki-katataksi-tou-champions-league.html",
@@ -5075,26 +5087,6 @@
 "snippet": "Η ώρα και το κανάλι μετάδοσης του εξ' αναβολής ντέρμπι του Ολυμπιακού με την ΑΕΚ για τη Superleague.",
 "also": [],
 "id": "96e45ed083b1"
-},
-{
-"title": "Ολυμπιακός-ΑΕΚ: Ντέρμπι… επιβίωσης για τον τίτλο",
-"url": "http://www.sport-fm.gr/article/5169452",
-"source": "sport-fm",
-"source_name": "Sport FM",
-"official": false,
-"published": "2026-12-23T06:06+00:00",
-"sport": "football",
-"snippet": "Ο Ολυμπιακός υποδέχεται την ΑΕΚ σε εξ αναβολής ντέρμπι για τη Stoiximan Super League.",
-"also": [
-{
-"source": "novasports",
-"source_name": "Novasports",
-"url": "https://www.novasports.gr/sport/podosfairo/event/super-league-1/article/15305643/olympiakos-aek-ena-ntermpi-mia-maxi-epiviosis-gia-ton-titlo/",
-"title": "Ολυμπιακός – ΑΕΚ: Ένα ντέρμπι, μια μάχη επιβίωσης για τον τίτλο",
-"published": "2026-12-23T06:43+00:00"
-}
-],
-"id": "756fca2568fe"
 }
 ]
 }
