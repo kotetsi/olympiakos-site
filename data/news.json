@@ -1,7 +1,31 @@
 {
-"generated_at": "2026-12-26T16:00:40+00:00",
+"generated_at": "2026-12-26T16:15:53+00:00",
 "count": 400,
 "items": [
+{
+"title": "Ολυμπιακός: «Στα υπόψη του ο Καρδόνα»",
+"url": "https://sportday.gr/podosfairo/369792_olympiakos-sta-ypopsi-tou-o-kardona.html",
+"source": "sportday",
+"source_name": "Sportday",
+"official": false,
+"published": "2026-12-26T16:14+00:00",
+"sport": "football",
+"snippet": "Στην Ισπανία συνδέουν τον Ολυμπιακό με τον αριστερό μπακ, Σέρζι Καρδόνα.",
+"also": [],
+"id": "b458d5a5c34d"
+},
+{
+"title": "Βατούτιν για τελικό με Ολυμπιακό το 2012: “Δε θα άλλαζα τίποτα!”",
+"url": "https://www.eurohoops.net/el/euroleague-el-2/2055692/vatoutin-gia-teliko-me-olimpiako-to-2012-de-tha-allaza-tipota/",
+"source": "eurohoops",
+"source_name": "Eurohoops",
+"official": false,
+"published": "2026-12-26T16:00+00:00",
+"sport": "basket",
+"snippet": "Ο πρόεδρος της ΤΣΣΚΑ Μόσχας, Αντρέι Βατούτιν, δεν έχει εμμονές με το παρελθόν. The post Βατούτιν για τελικό με Ολυμπιακό το 2012: “Δε θα άλλαζα τίποτα!”…",
+"also": [],
+"id": "1facce92e507"
+},
 {
 "title": "Ολυμπιακός: Πιο γρήγορα από το αναμενόμενο η αποθεραπεία του Ελ Κααμπί",
 "url": "https://sportime.gr/podosfairo/olimpiakos-pio-grigora-apo-to-anamenomeno-i-apotherapia-tou-el-kaampi?utm_source=rss&utm_medium=feed&utm_campaign=feed_all",
@@ -5056,38 +5080,6 @@
 "snippet": "Ο Νίκος Παπαδογιάννης μίλησε στο Gazz Floor by Novibet και στάθηκε στο... κούμπωμα του ΜακΚίσικ στην δεύτερη πεντάδα του Ολυμπιακού κόντρα στη Μπάγερν.",
 "also": [],
 "id": "1a5809e98163"
-},
-{
-"title": "«Εμφατική νίκη του Ολυμπιακού, με πολλούς πρωταγωνιστές και με εξαιρετικό ΜακΚίσικ»: Το σχόλιο Ζέρβα από το Μόναχο",
-"url": "http://www.sport-fm.gr/article/5169495",
-"source": "sport-fm",
-"source_name": "Sport FM",
-"official": false,
-"published": "2026-12-22T21:20+00:00",
-"sport": "basket",
-"snippet": "Το σχόλιο του Νίκου Ζέρβα από το Μόναχο, μετά από την επιβλητική νίκη του Ολυμπιακού κόντρα στην Μπάγερν, για τη 19η αγωνιστική της Ευρωλίγκας!",
-"also": [],
-"id": "f5d0763754db"
-},
-{
-"title": "ΜακΚίσικ: «Αν δεν πίστευα στο back-to-back, δεν θα είχα επιστρέψει στον Ολυμπιακό»",
-"url": "https://www.sdna.gr/mpasket/1499438_makkisik-den-pisteya-sto-back-back-den-tha-eiha-epistrepsei-ston-olympiako",
-"source": "sdna",
-"source_name": "SDNA",
-"official": false,
-"published": "2026-12-22T21:13+00:00",
-"sport": "basket",
-"snippet": "Ο Σακίλ ΜακΚίσικ μίλησε μετά την εμφατική νίκη του Ολυμπιακού επί της Μπάγερν Μονάχου (71-94) για την επιστροφή του στους «ερυθρόλευκους», τη δίψα...",
-"also": [
-{
-"source": "ertsports",
-"source_name": "ERT Sports",
-"url": "https://www.ertsports.gr/mpasket/euroleague/makkisik-an-den-pisteya-sto-back-to-back-den-tha-eixa-epistrepsei-ston-olympiako/",
-"title": "ΜακΚίσικ: «Αν δεν πίστευα στο back-to-back, δεν θα είχα επιστρέψει στον Ολυμπιακό»",
-"published": "2026-12-22T21:20+00:00"
-}
-],
-"id": "1aab237559e3"
 }
 ]
 }
