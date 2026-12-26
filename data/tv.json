@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-25T17:56:14+00:00",
+ "generated_at": "2026-12-26T00:02:09+00:00",
  "count": 1,
  "items": [
   {
@@ -14,7 +14,13 @@
   }
  ],
  "checked": {
-  "programs": 3270,
-  "errors": []
+  "programs": 3217,
+  "errors": [
+   "sport1hd 26/12: HTTP Error 504: Gateway Time-out",
+   "sport2hd 26/12: HTTP Error 504: Gateway Time-out",
+   "sportstarthd 26/12: HTTP Error 504: Gateway Time-out",
+   "novaextra1 26/12: HTTP Error 504: Gateway Time-out",
+   "novaextra2 26/12: HTTP Error 504: Gateway Time-out"
+  ]
  }
 }
