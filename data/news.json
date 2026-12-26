@@ -1,7 +1,31 @@
 {
-"generated_at": "2026-12-26T13:58:56+00:00",
+"generated_at": "2026-12-26T14:14:09+00:00",
 "count": 400,
 "items": [
+{
+"title": "Ολυμπιακός: Ο Πέταρ Στάνιτς αποκάλυψε γιατί χάλασε η μεταγραφή του",
+"url": "https://sportime.gr/podosfairo/olimpiakos-o-petar-stanits-apokalipse-giati-chalase-i-metagrafi-tou?utm_source=rss&utm_medium=feed&utm_campaign=feed_all",
+"source": "sportime",
+"source_name": "Sportime",
+"official": false,
+"published": "2026-12-26T14:03+00:00",
+"sport": "football",
+"snippet": "Ο Πέταρ Στάνιτς αποκάλυψε ότι η μεταγραφή του στον Ολυμπιακό χάλασε το καλοκαίρι λόγω διαφωνίας στους προσωπικούς όρους του συμβολαίου του.",
+"also": [],
+"id": "01c38afea514"
+},
+{
+"title": "Το μέλλον Τικνιζιάν, Μπρούνο και τι είπε ο Στάνιτς για τον Ολυμπιακό",
+"url": "https://www.gazzetta.gr/football/superleague/2598255/mellon-tiknizian-mproyno-kai-ti-eipe-o-stanits-gia-ton-olympiako",
+"source": "gazzetta",
+"source_name": "Gazzetta",
+"official": false,
+"published": "2026-12-26T14:01+00:00",
+"sport": "football",
+"snippet": "Ο Κώστας Νικολακόπουλος μεταφέρει στο blog του στο gazzetta τις τελευταίες πληροφορίες που αφορούν τους αριστερούς μπακ του Ολυμπιακού, κι όχι μόνο.",
+"also": [],
+"id": "cd0fb8646018"
+},
 {
 "title": "Παναθηναϊκός μεταγραφές: Πάει να πάρει παίκτη που ήθελε το καλοκαίρι ο Ολυμπιακός!",
 "url": "https://sportime.gr/podosfairo/panathinaikos-metagrafes-pai-na-pari-pekti-pou-ithele-to-kalokeri-o-olimpiakos?utm_source=rss&utm_medium=feed&utm_campaign=feed_all",
@@ -5072,30 +5096,6 @@
 "snippet": "Δείτε πως διαμορφώθηκε η βαθμολογία μετά την επιβλητική νίκη του Ολυμπιακού στο Μόναχο επί της Μπάγερν με σκορ 94-71.",
 "also": [],
 "id": "f2455815066f"
-},
-{
-"title": "Βαθμολογία Ευρωλίγκα: Πρωταθλητής Χειμώνα ο Ολυμπιακός!",
-"url": "https://www.eurohoops.net/el/euroleague-el-2/2053979/vathmologia-evroligka-ametakinitos-olimpiakos-apo-tin-korifi/",
-"source": "eurohoops",
-"source_name": "Eurohoops",
-"official": false,
-"published": "2026-12-22T20:50+00:00",
-"sport": "basket",
-"snippet": "Σταθερά μόνος πρώτος στην Ευρωλίγκα ο Ολυμπιακός. The post Βαθμολογία Ευρωλίγκα: Πρωταθλητής Χειμώνα ο Ολυμπιακός! appeared first on Eurohoops .",
-"also": [],
-"id": "8996d92accbb"
-},
-{
-"title": "Ολυμπιακός: Η ώρα, η μέρα και ο επόμενος αντίπαλός του στη EuroLeague",
-"url": "https://www.gazzetta.gr/basketball/euroleague/2597528/olympiakos-i-ora-i-mera-kai-o-epomenos-antipalos-toy-sti-euroleague",
-"source": "gazzetta",
-"source_name": "Gazzetta",
-"official": false,
-"published": "2026-12-22T20:49+00:00",
-"sport": "basket",
-"snippet": "Ο Ολυμπιακός για την 20η αγωνιστική της EuroLeague θα αντιμετωπίσει τη Βιλερμπάν.",
-"also": [],
-"id": "f238da4baa02"
 }
 ]
 }
