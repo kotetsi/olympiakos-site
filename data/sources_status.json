@@ -1,5 +1,5 @@
 {
- "checked_at": "2026-12-26T04:21:04+00:00",
+ "checked_at": "2026-12-26T04:36:18+00:00",
  "sources": {
   "olympiacos-org": {
    "name": "Olympiacos.org",
@@ -27,7 +27,7 @@
     {
      "feed": "https://www.sdna.gr/latest.xml",
      "raw": 20,
-     "newest": "2026-12-26T04:06"
+     "newest": "2026-12-26T04:26"
     }
    ]
   },
@@ -131,13 +131,10 @@
     "https://www.metrosport.gr/feed/atom"
    ],
    "items": 2,
-   "errors": [],
+   "errors": [
+    "https://www.metrosport.gr/feed: <urlopen error _ssl.c:994: The handshake operation timed out>"
+   ],
    "diag": [
-    {
-     "feed": "https://www.metrosport.gr/feed",
-     "raw": 50,
-     "newest": "2026-12-25T23:15"
-    },
     {
      "feed": "https://www.metrosport.gr/feed/atom",
      "raw": 50,
