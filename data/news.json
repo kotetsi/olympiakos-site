@@ -1,7 +1,19 @@
 {
-"generated_at": "2026-12-26T06:53:04+00:00",
+"generated_at": "2026-12-26T07:08:19+00:00",
 "count": 400,
 "items": [
+{
+"title": "Ολυμπιακός: Στον Ιμανόλ λέμε ακόμα «μπράβο»",
+"url": "https://sportday.gr/podosfairo/369743_olympiakos-ston-imanol-leme-akoma-mpravo.html",
+"source": "sportday",
+"source_name": "Sportday",
+"official": false,
+"published": "2026-12-26T07:00+00:00",
+"sport": "football",
+"snippet": "Η ισοπαλία με την ΑΕΚ και το -6 δεν αλλάζουν το γεγονός πως ο Ιμανόλ Αλγουαθίλ έχει κάνει μια καλή δουλειά στον πάγκο του Ολυμπιακού.",
+"also": [],
+"id": "2021533c2550"
+},
 {
 "title": "Ολυμπιακός: Στο προσκήνιο ξανά ο Έντσον Άλβαρες",
 "url": "https://sportime.gr/podosfairo/olimpiakos-sto-proskinio-xana-o-entson-alvares?utm_source=rss&utm_medium=feed&utm_campaign=feed_all",
@@ -5085,18 +5097,6 @@
 "snippet": "",
 "also": [],
 "id": "9e228200b1a7"
-},
-{
-"title": "Ολυμπιακός: Καταγγελία συμβολαίου, απώλεια αποδοχών και μεταγραφικό μπλόκο για τον Τάιλερ Ντόρσεϊ",
-"url": "https://sportime.gr/basket/olimpiakos-katangelia-simvoleou-apolia-apodochon-ke-metagrafiko-bloko-gia-ton-tailer-ntorsei?utm_source=rss&utm_medium=feed&utm_campaign=feed_all",
-"source": "sportime",
-"source_name": "Sportime",
-"official": false,
-"published": "2026-12-22T19:59+00:00",
-"sport": "basket",
-"snippet": "Ο Ολυμπιακός εξετάζει την καταγγελία του συμβολαίου του Τάιλερ Ντόρσεϊ, με πιθανή απώλεια αποδοχών και περιορισμούς στη μετακίνησή του.",
-"also": [],
-"id": "3efefb8f61e6"
 }
 ]
 }
