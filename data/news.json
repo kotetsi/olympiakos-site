@@ -1,7 +1,19 @@
 {
-"generated_at": "2026-12-26T13:28:31+00:00",
+"generated_at": "2026-12-26T13:43:45+00:00",
 "count": 400,
 "items": [
+{
+"title": "Παναθηναϊκός μεταγραφές: Πάει να πάρει παίκτη που ήθελε το καλοκαίρι ο Ολυμπιακός!",
+"url": "https://sportime.gr/podosfairo/panathinaikos-metagrafes-pai-na-pari-pekti-pou-ithele-to-kalokeri-o-olimpiakos?utm_source=rss&utm_medium=feed&utm_campaign=feed_all",
+"source": "sportime",
+"source_name": "Sportime",
+"official": false,
+"published": "2026-12-26T13:25+00:00",
+"sport": "football",
+"snippet": "Ο Παναθηναϊκός έχει βάλει στο στόχαστρό του τον Ζούρικο Νταβιτασβίλι, έναν ποδοσφαιριστή για τον οποίο είχε κινηθεί το καλοκαίρι ο Ολυμπιακός.",
+"also": [],
+"id": "6d36d0e588a7"
+},
 {
 "title": "Ολυμπιακός: Ο Αντρέ Λουίζ, οι εξετάσεις στη Ρώμη και το συμβόλαιο της Νάπολι",
 "url": "https://www.sdna.gr/podosfairo/1500372_olympiakos-o-antre-loyiz-oi-exetaseis-sti-romi-kai-symbolaio-tis-napoli",
@@ -5084,18 +5096,6 @@
 "snippet": "Ο Ολυμπιακός για την 20η αγωνιστική της EuroLeague θα αντιμετωπίσει τη Βιλερμπάν.",
 "also": [],
 "id": "f238da4baa02"
-},
-{
-"title": "Ολυμπιακός: Πέρασε από το Μόναχο κι έφτασε στο 15-4",
-"url": "https://www.sdna.gr/mpasket/1499417_olympiakos-perase-apo-monaho-ki-eftase-sto-15-4",
-"source": "sdna",
-"source_name": "SDNA",
-"official": false,
-"published": "2026-12-22T20:48+00:00",
-"sport": "basket",
-"snippet": "Ο Ολυμπιακός δεν είχε πρόβλημα απέναντι στην Μπάγερν και πέρασε άνετα από το Μόναχο, παραμένοντας πρώτος.",
-"also": [],
-"id": "6fa81a6dbfa4"
 }
 ]
 }
