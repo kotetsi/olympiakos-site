@@ -1,7 +1,31 @@
 {
-"generated_at": "2026-12-26T21:35:03+00:00",
+"generated_at": "2026-12-26T21:50:27+00:00",
 "count": 400,
 "items": [
+{
+"title": "Βιλερμπάν: Εντός έδρας ήττα με 77-86 από τη Ντιζόν για την προσεχή αντίπαλο του Ολυμπιακού",
+"url": "https://www.gazzetta.gr/basketball/2598344/bilermpan-entos-edras-itta-me-apo-ti-ntizon-gia-tin-prosehi-antipalo-toy",
+"source": "gazzetta",
+"source_name": "Gazzetta",
+"official": false,
+"published": "2026-12-26T21:39+00:00",
+"sport": "basket",
+"snippet": "Εντός έδρας απώλεια στο πρωτάθλημα Γαλλίας για τη Βιλερμπαν, που ηττήθηκε με 77-86 από την Ντιζόν.",
+"also": [],
+"id": "077ad6f727d0"
+},
+{
+"title": "Ολυμπιακός: Γιατί η EuroLeague είναι ανεπίσημα στο πλευρό του στην υπόθεση Ντόρσεϊ",
+"url": "https://sportime.gr/basket/olimpiakos-giati-i-euroleague-ine-anepisima-sto-plevro-tou-stin-ipothesi-ntorsei?utm_source=rss&utm_medium=feed&utm_campaign=feed_all",
+"source": "sportime",
+"source_name": "Sportime",
+"official": false,
+"published": "2026-12-26T21:36+00:00",
+"sport": "basket",
+"snippet": "Η υπόθεση του Τάιλερ Ντόρσεϊ στον Ολυμπιακό αφορά συνολικά τις ομάδες της EuroLeague και την προστασία των συμβολαίων των παικτών.",
+"also": [],
+"id": "91ea53dbef06"
+},
 {
 "title": "Νέο σενάριο για Ολυμπιακό και Καμπίγιο",
 "url": "https://www.novasports.gr/sport/podosfairo/event/super-league-1/article/15310975/neo-senario-gia-olympiako-kai-kampigio/",
@@ -5063,30 +5087,6 @@
 "snippet": "Δείτε την ώρα και το κανάλι μετάδοσης του εξ αναβολής ντέρμπι Ολυμπιακός - ΑΕΚ καθώς και των εκπομπών του Gazzetta",
 "also": [],
 "id": "9db46326af78"
-},
-{
-"title": "ΑΕΚ: Ο Γιόβιτς στα γενέθλιά του θέλει στο Φάληρο αυτό που του λείπει",
-"url": "https://www.gazzetta.gr/football/superleague/2597443/aek-o-giobits-sta-genethlia-toy-thelei-sto-faliro-ayto-poy-toy-leipei",
-"source": "gazzetta",
-"source_name": "Gazzetta",
-"official": false,
-"published": "2026-12-23T06:40+00:00",
-"sport": "football",
-"snippet": "Ο Λούκα Γιόβιτς κλείνει σήμερα τα 29 του και απόψε στο «Γ. Καραϊσκάκης» θέλει να σκοράρει και απέναντι στον Ολυμπιακό, κάτι που δεν είχε καταφέρει την περσινή…",
-"also": [],
-"id": "55bec964814f"
-},
-{
-"title": "Μπάγερν - Ολυμπιακός: Το +16 της βασικής πεντάδας των Πειραιωτών, το ξέσπασμα του Βεζένκοβ και η γεωμετρία στην “ερυθρόλευκη” επίθεση",
-"url": "https://www.gazzetta.gr/basketball/euroleague/2597555/mpagern-olympiakos-16-tis-basikis-pentadas-ton-peiraioton-xespasma",
-"source": "gazzetta",
-"source_name": "Gazzetta",
-"official": false,
-"published": "2026-12-23T06:30+00:00",
-"sport": "basket",
-"snippet": "Ο Στέφανος Μακρής αναλύει με την βοήθεια του Hudl Instat την νίκη του Ολυμπιακού επί της Μπάγερν. Η βασική πεντάδα που έθεσε τον τόνο, ο Βεζένκοβ που κλείδωσε…",
-"also": [],
-"id": "2baa1e494723"
 }
 ]
 }
