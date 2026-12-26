@@ -1,7 +1,31 @@
 {
-"generated_at": "2026-12-26T12:27:46+00:00",
+"generated_at": "2026-12-26T12:42:58+00:00",
 "count": 400,
 "items": [
+{
+"title": "Ολυμπιακός: Γλίτωσε τα χειρότερα ο Φορτούνης – Πόσο καιρό θα μείνει εκτός",
+"url": "https://sportday.gr/podosfairo/369766_olympiakos-glitose-ta-cheirotera-o-fortounis-poso-kairo-tha-meinei-ektos.html",
+"source": "sportday",
+"source_name": "Sportday",
+"official": false,
+"published": "2026-12-26T12:32+00:00",
+"sport": "football",
+"snippet": "Ο Κώστας Φορτούνης γλίτωσε τη θλάση και επιστρέφει άμεσα στη δράση για τον Ολυμπιακό",
+"also": [],
+"id": "2ae77f397ebd"
+},
+{
+"title": "Ολυμπιακός: Καλά νέα για τον Φορτούνη – Απέφυγε τη θλάση και επιστρέφει άμεσα",
+"url": "https://www.sdna.gr/podosfairo/1500364_olympiakos-kala-nea-gia-ton-fortoyni-apefyge-ti-thlasi-kai-epistrefei-amesa",
+"source": "sdna",
+"source_name": "SDNA",
+"official": false,
+"published": "2026-12-26T12:28+00:00",
+"sport": "football",
+"snippet": "Ανακούφιση επικρατεί στον Ολυμπιακό αναφορικά με την κατάσταση του Κώστα Φορτούνη, καθώς οι εξετάσεις του μετά τον τραυματισμό που υπέστη στο ντέρμπι...",
+"also": [],
+"id": "57ff111668d3"
+},
 {
 "title": "Ολυμπιακός: Ο Φορτούνης πρόλαβε το κακό για δεύτερη φορά!",
 "url": "https://sportime.gr/podosfairo/olimpiakos-o-fortounis-prolave-to-kako-gia-defteri-fora?utm_source=rss&utm_medium=feed&utm_campaign=feed_all",
@@ -5072,30 +5096,6 @@
 "snippet": "Με τον καλύτερο δυνατό τρόπο ολοκλήρωσε ο Ολυμπιακός τον πρώτο γύρο της κανονικής περιόδου της EuroLeague, επικρατώντας με το εντυπωσιακό 94-71 της ...",
 "also": [],
 "id": "28e8bd93df91"
-},
-{
-"title": "Η βαθμολογία της Euroleague: Μόνος πρώτος ο Ολυμπιακός στο κλείσιμο του α' γύρου",
-"url": "https://www.gazzetta.gr/basketball/euroleague/2597526/i-bathmologia-tis-euroleague-protos-kai-kalyteros-o-olympiakos-sto",
-"source": "gazzetta",
-"source_name": "Gazzetta",
-"official": false,
-"published": "2026-12-22T20:45+00:00",
-"sport": "basket",
-"snippet": "Ο Ολυμπιακός έκλεισε τον πρώτο γύρο της Euroleague όντας μόνος πρώτος στην κορυφή της βαθμολογίας μετά και την τελευταία αγωνιστική του α' γύρου.",
-"also": [],
-"id": "341c2a716c55"
-},
-{
-"title": "Μπάγερν - Ολυμπιακός 71-94: Πάρτι... Χριστουγέννων στο Μόναχο",
-"url": "https://www.gazzetta.gr/basketball/euroleague/2597525/mpagern-olympiakos-71-94-parti-hristoygennon-sto-monaho",
-"source": "gazzetta",
-"source_name": "Gazzetta",
-"official": false,
-"published": "2026-12-22T20:45+00:00",
-"sport": "basket",
-"snippet": "Φανταστικός ο Ολυμπιακός στο Μόναχο, δεν άφησε κανένα περιθώριο στην Μπάγερν και έχοντας τους Βεζένκοβ, Τζόσεφ και ΜακΚίσικ σε εξαιρετική βραδιά, πήρε άνετα το…",
-"also": [],
-"id": "a1d3d63cc763"
 }
 ]
 }
