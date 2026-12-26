@@ -1,7 +1,19 @@
 {
-"generated_at": "2026-12-26T18:32:38+00:00",
+"generated_at": "2026-12-26T18:47:49+00:00",
 "count": 400,
 "items": [
+{
+"title": "Ολυμπιακός: Ο Σάλιακας τραγουδά τα «Χριστούγεννα» της Βανδή, ο «Φόρτου» λέει «μόνος του» & ο Ρέτσος γελά (vid)",
+"url": "https://www.gazzetta.gr/football/superleague/2598320/olympiakos-o-saliakas-tragoyda-ta-hristoygenna-tis-bandi-o-fortoy-leei",
+"source": "gazzetta",
+"source_name": "Gazzetta",
+"official": false,
+"published": "2026-12-26T18:45+00:00",
+"sport": "football",
+"snippet": "Ένα διαφορετικού τύπου βίντεο με τους παίκτες του Ολυμπιακού να προσπαθούν να τραγουδήσουν χριστουγεννιάτικα τραγούδια ανέβασε η ΠΑΕ.",
+"also": [],
+"id": "bdcae5facf8c"
+},
 {
 "title": "Έφθασε στην Ελλάδα για λογαριασμό του Ολυμπιακού ο Τζόρνταν Λόιντ",
 "url": "https://www.ertsports.gr/mpasket/euroleague/efthase-stin-ellada-gia-logariasmo-tou-olympiakou-o-tzorntan-loint/",
@@ -59,7 +71,15 @@
 "published": "2026-12-26T17:57+00:00",
 "sport": "basket",
 "snippet": "O Tζόρνταν Λόιντ έφτασε στην Αθήνα για λογαριασμό του Ολυμπιακού.",
-"also": [],
+"also": [
+{
+"source": "gazzetta",
+"source_name": "Gazzetta",
+"url": "https://www.gazzetta.gr/basketball/euroleague/2598319/olympiakos-eftase-stin-athina-o-tzorntan-loint",
+"title": "Ολυμπιακός: Έφτασε στην Αθήνα ο Τζόρνταν Λόιντ",
+"published": "2026-12-26T18:36+00:00"
+}
+],
 "id": "7bdb3e36629c"
 },
 {
@@ -5068,18 +5088,6 @@
 "snippet": "Ο Ολυμπιακός εδραιώθηκε στην κορυφή της βαθμολογίας της Euroleague, μετά το άνετο πέρασμά του από το Μόναχο, σημαντικά διπλά τόσο για Φενέρμπαχτσε...",
 "also": [],
 "id": "e306cdd80f7a"
-},
-{
-"title": "Μπάγερν Μονάχου - Ολυμπιακός 71-94: Τα highlights της νίκης",
-"url": "https://www.gazzetta.gr/basketball/euroleague/2597543/mpagern-monahoy-olympiakos-71-94-ta-highlights-tis-nikis",
-"source": "gazzetta",
-"source_name": "Gazzetta",
-"official": false,
-"published": "2026-12-22T21:39+00:00",
-"sport": "basket",
-"snippet": "Δείτε τα καλύτερα στιγμιότυπα από τη νίκη του Ολυμπιακού επί της Μπάγερν Μονάχου με 94-71.",
-"also": [],
-"id": "a960a88b20a8"
 }
 ]
 }
