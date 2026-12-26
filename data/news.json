@@ -1,7 +1,19 @@
 {
-"generated_at": "2026-12-26T10:41:29+00:00",
+"generated_at": "2026-12-26T10:56:39+00:00",
 "count": 400,
 "items": [
+{
+"title": "Ολυμπιακός: Θετικά τα νέα για τον Φορτούνη",
+"url": "https://www.novasports.gr/sport/podosfairo/event/super-league-1/article/15310292/olympiakos-thetika-ta-nea-gia-ton-fortouni/",
+"source": "novasports",
+"source_name": "Novasports",
+"official": false,
+"published": "2026-12-26T10:41+00:00",
+"sport": "football",
+"snippet": "Αρχικά, το ιατρικό επιτελείο των Πειραιωτών είχε εκφράσει ανησυχία για θλάση του έμπειρου μεσοεπιθετικού στη συγκεκριμένη αναμέτρηση, όμως όλα δείχνουν πως…",
+"also": [],
+"id": "3318e5ff2c95"
+},
 {
 "title": "Ολυμπιακός μεταγραφές: Η Λίβερπουλ κλείνει το μάτι για τον Τσιμίκα!",
 "url": "https://sportime.gr/ellines-tou-eksoterikou/olimpiakos-metagrafes-i-liverpoul-klini-to-mati-gia-ton-tsimika?utm_source=rss&utm_medium=feed&utm_campaign=feed_all",
@@ -5084,18 +5096,6 @@
 "snippet": "Ο Ολυμπιακός κυριάρχησε καθ’ όλη τη διάρκεια της εκτός έδρας αναμέτρησής του με την Μπάγερν Μονάχου και πήρε την επιβλητική νίκη 71-94, παραμένοντας μόνος στην…",
 "also": [],
 "id": "f545ed850834"
-},
-{
-"title": "Μπάγερν Μονάχου – Ολυμπιακός 71-94: “Ερυθρόλευκη” βιτρίνα μπάσκετ Μπαρτζώκα στη Βαυαρία! (highlights)",
-"url": "https://www.novasports.gr/sport/mpasket/event/euroleague/article/15304705/mpagern-monaxou-olympiakos-71-94-erythroleyki-vitrina-mpasket-mpartzoka-sti-vayaria-highlights/",
-"source": "novasports",
-"source_name": "Novasports",
-"official": false,
-"published": "2026-12-22T20:45+00:00",
-"sport": "basket",
-"snippet": "Ο Ολυμπιακός ταξίδεψε στο Μόναχο κουβαλώντας την επιβάρυνση του έκτου αγώνα μέσα σε δώδεκα ημέρες —με τους 4.000 φίλους του να δίνουν τον τόνο με το κορεό τους…",
-"also": [],
-"id": "83cf09f4620d"
 }
 ]
 }
