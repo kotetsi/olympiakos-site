@@ -1,7 +1,19 @@
 {
-"generated_at": "2026-12-26T10:26:20+00:00",
+"generated_at": "2026-12-26T10:41:29+00:00",
 "count": 400,
 "items": [
+{
+"title": "Ολυμπιακός μεταγραφές: Η Λίβερπουλ κλείνει το μάτι για τον Τσιμίκα!",
+"url": "https://sportime.gr/ellines-tou-eksoterikou/olimpiakos-metagrafes-i-liverpoul-klini-to-mati-gia-ton-tsimika?utm_source=rss&utm_medium=feed&utm_campaign=feed_all",
+"source": "sportime",
+"source_name": "Sportime",
+"official": false,
+"published": "2026-12-26T10:35+00:00",
+"sport": "football",
+"snippet": "Η πρόθεση της Λίβερπουλ να παραχωρήσει τον Κώστα Τσιμίκα τον Ιανουάριο δημιουργεί μια σημαντική μεταγραφική ευκαιρία για τον Ολυμπιακό.",
+"also": [],
+"id": "9312e983df08"
+},
 {
 "title": "Ολυμπιακός: Αυτό είναι το depth chart μετά τη μεταγραφή του Τζόρνταν Λόιντ",
 "url": "https://www.metrosport.gr/olympiakos-ayto-einai-to-depth-chart-meta-ti-metagrafi-toy-tzorntan-loint-1338302",
@@ -5084,26 +5096,6 @@
 "snippet": "Ο Ολυμπιακός ταξίδεψε στο Μόναχο κουβαλώντας την επιβάρυνση του έκτου αγώνα μέσα σε δώδεκα ημέρες —με τους 4.000 φίλους του να δίνουν τον τόνο με το κορεό τους…",
 "also": [],
 "id": "83cf09f4620d"
-},
-{
-"title": "Βαθμολογία EuroLeague: Η θέση και το ρεκόρ του Ολυμπιακού μετά το «διπλό» στο Μόναχο",
-"url": "https://www.novasports.gr/sport/mpasket/event/euroleague/article/15304689/vathmologia-euroleague-i-thesi-kai-to-rekor-tou-olympiakou-meta-to-diplo-sto-monaxo/",
-"source": "novasports",
-"source_name": "Novasports",
-"official": false,
-"published": "2026-12-22T20:43+00:00",
-"sport": "basket",
-"snippet": "Τα αποτελέσματα: Η βαθμολογία: Η επόμενη αγωνιστική:",
-"also": [
-{
-"source": "sportime",
-"source_name": "Sportime",
-"url": "https://sportime.gr/basket/euroleague-i-vathmologia-meta-to-diplo-tou-olimpiakou-sto-monacho?utm_source=rss&utm_medium=feed&utm_campaign=feed_all",
-"title": "EuroLeague: Η βαθμολογία μετά το διπλό του Ολυμπιακού στο Μόναχο",
-"published": "2026-12-22T20:49+00:00"
-}
-],
-"id": "bc1f47f459b5"
 }
 ]
 }
