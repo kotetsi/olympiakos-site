@@ -1,7 +1,31 @@
 {
-"generated_at": "2026-12-26T21:19:51+00:00",
+"generated_at": "2026-12-26T21:35:03+00:00",
 "count": 400,
 "items": [
+{
+"title": "Νέο σενάριο για Ολυμπιακό και Καμπίγιο",
+"url": "https://www.novasports.gr/sport/podosfairo/event/super-league-1/article/15310975/neo-senario-gia-olympiako-kai-kampigio/",
+"source": "novasports",
+"source_name": "Novasports",
+"official": false,
+"published": "2026-12-26T21:34+00:00",
+"sport": "football",
+"snippet": "Σύμφωνα με τα ρεπορτάζ, τόσο οι «ερυθρόλευκοι» όσο και η Μπεσίκτας έχουν συλλέξει πληροφορίες και έχουν κάνει διερευνητικές επαφές με το περιβάλλον του…",
+"also": [],
+"id": "326425257f97"
+},
+{
+"title": "Δημοσκόπηση: Ποιοι παίκτες του δεν είναι επιπέδου Ολυμπιακού;",
+"url": "https://sportime.gr/podosfairo/dimoskopisi-pii-pektes-tou-den-ine-epipedou-olimpiakou?utm_source=rss&utm_medium=feed&utm_campaign=feed_all",
+"source": "sportime",
+"source_name": "Sportime",
+"official": false,
+"published": "2026-12-26T21:16+00:00",
+"sport": "football",
+"snippet": "Ποιοι παίκτες δεν είναι επιπέδου Ολυμπιακού και πρέπει να αντικατασταθούν τον Ιανουάριο; Ψηφίστε στη δημοσκόπηση του Sportime.",
+"also": [],
+"id": "22bbc10165bf"
+},
 {
 "title": "Ολυμπιακός: Ευχάριστα τα νέα για Ελ Καμπί!",
 "url": "https://sportday.gr/podosfairo/369795_olympiakos-efcharista-ta-nea-gia-el-kampi.html",
@@ -5063,30 +5087,6 @@
 "snippet": "Ο Στέφανος Μακρής αναλύει με την βοήθεια του Hudl Instat την νίκη του Ολυμπιακού επί της Μπάγερν. Η βασική πεντάδα που έθεσε τον τόνο, ο Βεζένκοβ που κλείδωσε…",
 "also": [],
 "id": "2baa1e494723"
-},
-{
-"title": "Ολυμπιακός: Πάνω από 9 χιλιάδες φίλαθλοι στο εξωτερικό μέσα σε μία εβδομάδα",
-"url": "https://www.gazzetta.gr/basketball/euroleague/2597553/olympiakos-pano-apo-9-hiliades-filathloi-sto-exoteriko-mesa-se-mia",
-"source": "gazzetta",
-"source_name": "Gazzetta",
-"official": false,
-"published": "2026-12-23T06:30+00:00",
-"sport": "basket",
-"snippet": "Οι φίλοι του Ολυμπιακού έχουν δώσει βροντερό παρών στα τελευταία δύο εκτός έδρας παιχνίδια της ομάδας στο εξωτερικό.",
-"also": [],
-"id": "ddb4e5d157ac"
-},
-{
-"title": "Κλιντ Ίστγουντ: Πέθανε ο θρύλος του Χόλιγουντ-Η σπουδαία καριέρα και τα τέσσερα Όσκαρ",
-"url": "https://www.metrosport.gr/klint-istgoynt-pethane-o-thrylos-toy-choligoynt-i-spoydaia-kariera-kai-ta-tessera-oskar-1337973",
-"source": "metrosport",
-"source_name": "Metrosport",
-"official": false,
-"published": "2026-12-23T06:25+00:00",
-"sport": "general",
-"snippet": "Την τελευταία του πνοή σε ηλικία 96 ετών άφησε ο Κλιντ Ίστγουντ, ένας από τους πιο εμβληματικούς ηθοποιούς και σκηνοθέτες στην ιστορία του παγκόσμιου ...",
-"also": [],
-"id": "0f7599c53af3"
 }
 ]
 }
