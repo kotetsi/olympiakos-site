@@ -1,5 +1,5 @@
 {
- "checked_at": "2026-12-26T07:23:31+00:00",
+ "checked_at": "2026-12-26T07:38:45+00:00",
  "channels": {
   "olympiacos-fc": {
    "name": "Olympiacos FC",
@@ -18,9 +18,9 @@
   "euroleague": {
    "name": "EuroLeague",
    "channel_id": "UCGr3nR_XH9r6E5b09ZJAT9w",
-   "ok": false,
+   "ok": true,
    "items": 0,
-   "error": "HTTP Error 503: Service Unavailable"
+   "error": ""
   },
   "superleague": {
    "name": "Super League",
@@ -37,9 +37,9 @@
   "novasports": {
    "name": "Novasports",
    "channel_id": "UCFuua6kISqtOetefT0fkqzA",
-   "ok": false,
+   "ok": true,
    "items": 0,
-   "error": "HTTP Error 503: Service Unavailable"
+   "error": ""
   }
  }
 }
