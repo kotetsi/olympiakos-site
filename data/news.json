@@ -1,7 +1,31 @@
 {
-"generated_at": "2026-12-26T08:24:17+00:00",
+"generated_at": "2026-12-26T08:39:32+00:00",
 "count": 400,
 "items": [
+{
+"title": "Ο ΟΦΗ βάζει φρένο στα σενάρια για άμεση επιστροφή του Αθανασίου στον Ολυμπιακό!",
+"url": "http://www.sport-fm.gr/article/5170032",
+"source": "sport-fm",
+"source_name": "Sport FM",
+"official": false,
+"published": "2026-12-26T08:31+00:00",
+"sport": "general",
+"snippet": "Από τον ΟΦΗ ξεκαθαρίζουν πως δεν υπάρχει κάτι σχετικά με τον Νίκο Αθανασίου και τα σενάρια της άμεσης επιστροφής του στον Ολυμπιακό.",
+"also": [],
+"id": "1146ab4ad0a7"
+},
+{
+"title": "ΟΦΗ: Τι κρύβεται πίσω από το «όχι» για Αθανασίου και Ολυμπιακό!",
+"url": "https://sportime.gr/podosfairo/ofi-ti-krivete-piso-apo-to-ochi-gia-athanasiou-ke-olimpiako?utm_source=rss&utm_medium=feed&utm_campaign=feed_all",
+"source": "sportime",
+"source_name": "Sportime",
+"official": false,
+"published": "2026-12-26T08:29+00:00",
+"sport": "football",
+"snippet": "Η θέση του ΟΦΗ για τον Νίκο Αθανασίου είναι απολύτως φυσιολογική, αλλά δεν αλλάζει τα δεδομένα για μια πιθανή επιστροφή του στον Ολυμπιακό.",
+"also": [],
+"id": "18127a0c8e00"
+},
 {
 "title": "Το... ξεκόβει ο ΟΦΗ για Αθανασίου και Ολυμπιακό!",
 "url": "https://www.sdna.gr/podosfairo/1500321_xekobei-o-ofi-gia-athanasioy-kai-olympiako",
@@ -5080,30 +5104,6 @@
 "snippet": "Ο Ιμανόλ Αλγουαθίλ επιχειρεί να μεταφέρει τη φιλοσοφία της Ρεάλ Σοσιεδάδ στον Ολυμπιακό, χωρίς την πολυτέλεια του χρόνου και των απωλειών.",
 "also": [],
 "id": "45f25d4d916d"
-},
-{
-"title": "Ολυμπιακός: Το πρόγραμμα των «ερυθρολεύκων» μέχρι το τέλος της κανονικής διάρκειας της Stoiximan Super League",
-"url": "https://sportday.gr/podosfairo/369470_olympiakos-to-programma-ton-erythrolefkon-mechri-to-telos-tis-kanonikis-diarkeias-tis-stoiximan-super-league.html",
-"source": "sportday",
-"source_name": "Sportday",
-"official": false,
-"published": "2026-12-22T20:15+00:00",
-"sport": "football",
-"snippet": "Ο Ολυμπιακός έμαθε το πρόγραμμα όλων των αναμετρήσεων της Stoiximan Super League, μέχρι και πριν τα Play Off.",
-"also": [],
-"id": "4ac9b4530834"
-},
-{
-"title": "Παναθηναϊκός: Αποθέωση για τους «πράσινους» και απονομή στην Λεωφόρο",
-"url": "https://www.gazzetta.gr/volleyball/league-cup/2597514/panathinaikos-apotheosi-gia-toys-prasinoys-kai-aponomi-stin-leoforo",
-"source": "gazzetta",
-"source_name": "Gazzetta",
-"official": false,
-"published": "2026-12-22T20:03+00:00",
-"sport": "volley",
-"snippet": "Ο Παναθηναϊκός κατέκτησε το Novibet League Cup με νίκη με 3-1 επί του Ολυμπιακού στο Ρέντη, με τον κόσμο του «τριφυλλιού» να αποθεώνει τους παίκτες του Δημήτρη…",
-"also": [],
-"id": "f0708fdd782a"
 }
 ]
 }
