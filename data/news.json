@@ -1,7 +1,43 @@
 {
-"generated_at": "2026-12-26T18:17:26+00:00",
+"generated_at": "2026-12-26T18:32:38+00:00",
 "count": 400,
 "items": [
+{
+"title": "Έφθασε στην Ελλάδα για λογαριασμό του Ολυμπιακού ο Τζόρνταν Λόιντ",
+"url": "https://www.ertsports.gr/mpasket/euroleague/efthase-stin-ellada-gia-logariasmo-tou-olympiakou-o-tzorntan-loint/",
+"source": "ertsports",
+"source_name": "ERT Sports",
+"official": false,
+"published": "2026-12-26T18:17+00:00",
+"sport": "basket",
+"snippet": "Ο Τζόρνταν Λόιντ πήρε πτήση από την Κωνσταντινούπολη κι έφθασε στην Αθήνα το βράδυ του Σαββάτου (26/12), προκειμένου να ολοκληρώσει το τυπικό σκέλος της…",
+"also": [],
+"id": "e28d19d948d7"
+},
+{
+"title": "Στην Αθήνα ο Λόιντ για τον Ολυμπιακό",
+"url": "https://www.novasports.gr/sport/mpasket/event/euroleague/article/15310770/stin-athina-o-loint-gia-ton-olympiako/",
+"source": "novasports",
+"source_name": "Novasports",
+"official": false,
+"published": "2026-12-26T18:16+00:00",
+"sport": "basket",
+"snippet": "Ο Αμερικανός γκαρντ αναμένεται να υποβληθεί στις απαραίτητες ιατρικές εξετάσεις και στη συνέχεια να υπογράψει συμβόλαιο συνεργασίας με τους «ερυθρόλευκους»…",
+"also": [],
+"id": "c04e9c54337f"
+},
+{
+"title": "Προσγειώθηκε στην Αθήνα ο Λόιντ για λογαριασμό του Ολυμπιακού",
+"url": "http://www.sport-fm.gr/article/5170108",
+"source": "sport-fm",
+"source_name": "Sport FM",
+"official": false,
+"published": "2026-12-26T18:14+00:00",
+"sport": "general",
+"snippet": "Ο Τζόρνταν Λόιντ έφτασε στην Αθήνα για λογαριασμό του Ολυμπιακού, με τον ίδιο να αναμένεται να περάσει τις επόμενες ημέρες τις απαραίτητες ιατρικές εξετάσεις…",
+"also": [],
+"id": "59fac609bffb"
+},
 {
 "title": "Ολυμπιακός: Το καλοκαίρι επιστρέφει ο Αντώνης Παπακανέλλος",
 "url": "https://sportime.gr/podosfairo/olimpiakos-to-kalokeri-epistrefi-o-antonis-papakanellos?utm_source=rss&utm_medium=feed&utm_campaign=feed_all",
@@ -5044,42 +5080,6 @@
 "snippet": "Δείτε τα καλύτερα στιγμιότυπα από τη νίκη του Ολυμπιακού επί της Μπάγερν Μονάχου με 94-71.",
 "also": [],
 "id": "a960a88b20a8"
-},
-{
-"title": "Η επίδειξη δύναμης στο Μόναχο και η πολλά υποσχόμενη εμφάνιση του ΜακΚίσικ: Τα highlights του Μπάγερν Μονάχου-Ολυμπιακός",
-"url": "http://www.sport-fm.gr/article/5169501",
-"source": "sport-fm",
-"source_name": "Sport FM",
-"official": false,
-"published": "2026-12-22T21:39+00:00",
-"sport": "basket",
-"snippet": "Δείτε τις καλύτερες στιγμές από την επιβλητική νίκη του Ολυμπιακού στο Μόναχο επί της Μπάγερν με σκορ 94-71 για τη 19η αγωνιστική της Ευρωλίγκας.",
-"also": [],
-"id": "7ee33aabb6f6"
-},
-{
-"title": "Τα σχόλια στον bwinΣΠΟΡ FM 94,6 για την άλωση του Μονάχου από τον Ολυμπιακό",
-"url": "http://www.sport-fm.gr/article/5169498",
-"source": "sport-fm",
-"source_name": "Sport FM",
-"official": false,
-"published": "2026-12-22T21:39+00:00",
-"sport": "general",
-"snippet": "Ακούστε τι σχολίασαν οι παραγωγοί του bwinΣΠΟΡ FM 94,6, για την επιβλητική νίκη του Ολυμπιακού επί της Μπάγερν Μονάχου.",
-"also": [],
-"id": "4179d736a293"
-},
-{
-"title": "Tο μεγαλύτερο κέρδος του Ολυμπιακού στη νίκη επί της Μπάγερν | Gazz Floor by Novibet",
-"url": "https://www.gazzetta.gr/basketball/euroleague/2597541/megalytero-kerdos-toy-olympiakoy-sti-niki-epi-tis-mpagern-gazz-floor",
-"source": "gazzetta",
-"source_name": "Gazzetta",
-"official": false,
-"published": "2026-12-22T21:28+00:00",
-"sport": "basket",
-"snippet": "Ο Ολυμπιακός επικράτησε εύκολα της Μπάγερν και στο Gazz Floor by Novibet αναλύθηκε το μεγαλύτερο κέρδος των Πειραιωτών από το ματς αυτό.",
-"also": [],
-"id": "02a3b204a07c"
 }
 ]
 }
