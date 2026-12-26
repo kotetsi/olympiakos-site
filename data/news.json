@@ -1,7 +1,31 @@
 {
-"generated_at": "2026-12-26T14:14:09+00:00",
+"generated_at": "2026-12-26T14:29:20+00:00",
 "count": 400,
 "items": [
+{
+"title": "Ολυμπιακός: «Στη λίστα της Βίτζεβ Λοτζ ο Κλέιτον»",
+"url": "https://www.novasports.gr/sport/podosfairo/event/super-league-1/article/15310434/olympiakos-sti-lista-tis-vitzev-lotz-o-kleiton/",
+"source": "novasports",
+"source_name": "Novasports",
+"official": false,
+"published": "2026-12-26T14:25+00:00",
+"sport": "football",
+"snippet": "Η πολωνική Βίτζεβ Λοτζ φέρεται να εξετάζει την περίπτωση του Κλέιτον, με τον Ολυμπιακό να είναι ανοιχτός σε προτάσεις αλλά τον ίδιο τον ποδοσφαιριστή να…",
+"also": [],
+"id": "ecdc02de6cd8"
+},
+{
+"title": "Ολυμπιακός: Στην Κύπρο στέλνουν τον Γκάμπριελ Μαϊόλι στον Πειραιά",
+"url": "https://sportime.gr/podosfairo/olimpiakos-stin-kipro-stelnoun-ton-gkampriel-maioli-ston-pirea?utm_source=rss&utm_medium=feed&utm_campaign=feed_all",
+"source": "sportime",
+"source_name": "Sportime",
+"official": false,
+"published": "2026-12-26T14:23+00:00",
+"sport": "football",
+"snippet": "Στην Κύπρο συνδέουν τον Γκάμπριελ Μαϊόλι του ΑΠΟΕΛ με τον Ολυμπιακό, κάνοντας λόγο για πιθανό δανεισμό του Βραζιλιάνου τον Ιανουάριο.",
+"also": [],
+"id": "a8ac4fcfb777"
+},
 {
 "title": "Ολυμπιακός: Ο Πέταρ Στάνιτς αποκάλυψε γιατί χάλασε η μεταγραφή του",
 "url": "https://sportime.gr/podosfairo/olimpiakos-o-petar-stanits-apokalipse-giati-chalase-i-metagrafi-tou?utm_source=rss&utm_medium=feed&utm_campaign=feed_all",
@@ -5072,30 +5096,6 @@
 }
 ],
 "id": "2bb8aa0a02ad"
-},
-{
-"title": "Μπαρτζώκας: «Οι 8 νίκες σε 10 εκτός έδρας παιχνίδια είναι μία από τις καλύτερες επιδόσεις που θυμάμαι»",
-"url": "http://www.sport-fm.gr/article/5169491",
-"source": "sport-fm",
-"source_name": "Sport FM",
-"official": false,
-"published": "2026-12-22T20:59+00:00",
-"sport": "general",
-"snippet": "Ο Γιώργος Μπαρτζώκας στάθηκε στα στοιχεία που έφεραν τη νίκη του Ολυμπιακού στο Μόναχο, αλλά και στην εντυπωσιακή εκτός έδρας συγκομιδή των «ερυθρόλευκων».",
-"also": [],
-"id": "425ae58b4de8"
-},
-{
-"title": "Βαθμολογία Ευρωλίγκας: Δεν πέφτει από την κορυφή ο Ολυμπιακός",
-"url": "http://www.sport-fm.gr/article/5169489",
-"source": "sport-fm",
-"source_name": "Sport FM",
-"official": false,
-"published": "2026-12-22T20:54+00:00",
-"sport": "basket",
-"snippet": "Δείτε πως διαμορφώθηκε η βαθμολογία μετά την επιβλητική νίκη του Ολυμπιακού στο Μόναχο επί της Μπάγερν με σκορ 94-71.",
-"also": [],
-"id": "f2455815066f"
 }
 ]
 }
