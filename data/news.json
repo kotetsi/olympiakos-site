@@ -1,7 +1,19 @@
 {
-"generated_at": "2026-12-26T14:29:20+00:00",
+"generated_at": "2026-12-26T14:44:31+00:00",
 "count": 400,
 "items": [
+{
+"title": "Ολυμπιακός: Φεύγει και ο Ναΐρ Τικνιζιάν;",
+"url": "https://sportime.gr/podosfairo/olimpiakos-fevgi-ke-o-nair-tiknizian?utm_source=rss&utm_medium=feed&utm_campaign=feed_all",
+"source": "sportime",
+"source_name": "Sportime",
+"official": false,
+"published": "2026-12-26T14:36+00:00",
+"sport": "football",
+"snippet": "Ο Ναΐρ Τικνιζιάν του Ολυμπιακού συνδέεται με ομάδες της Ρωσίας, μεταξύ των οποίων η Κράσνονταρ, με πιθανή επιστροφή στο ρωσικό πρωτάθλημα.",
+"also": [],
+"id": "e5274173d301"
+},
 {
 "title": "Ολυμπιακός: «Στη λίστα της Βίτζεβ Λοτζ ο Κλέιτον»",
 "url": "https://www.novasports.gr/sport/podosfairo/event/super-league-1/article/15310434/olympiakos-sti-lista-tis-vitzev-lotz-o-kleiton/",
@@ -5076,26 +5088,6 @@
 "snippet": "Ο Ολυμπιακός πέρασε επιβλητικά από το Μόναχο, επικρατώντας της Μπάγερν με 94-71, έχοντας 16/29 τρίποντα και 21 ασίστ. Βεζένκοφ και ΜακΚίσικ...",
 "also": [],
 "id": "faaa23afcd82"
-},
-{
-"title": "Γκαβέλ: «Δεν μπορέσαμε να σταματήσουμε τον Ολυμπιακό – Η δουλειά είχε γίνει από το πρώτο ημίχρονο»",
-"url": "https://www.novasports.gr/sport/mpasket/event/euroleague/article/15304979/gkavel-den-mporesame-na-stamatisoume-ton-olympiako-i-douleia-eixe-ginei-apo-to-proto-imixrono/",
-"source": "novasports",
-"source_name": "Novasports",
-"official": false,
-"published": "2026-12-22T21:03+00:00",
-"sport": "basket",
-"snippet": "Η Μπάγερν ηττήθηκε στο Μόναχο από τον Ολυμπιακό για τη 19η αγωνιστική της EuroLeague, με τον προπονητή της, Αντόν Γκαβέλ, να δηλώνει: «Συγχαρητήρια στον κόουτς…",
-"also": [
-{
-"source": "sport-fm",
-"source_name": "Sport FM",
-"url": "http://www.sport-fm.gr/article/5169518",
-"title": "Γκαβέλ: «Δεν μπορέσαμε να σταματήσουμε τον Ολυμπιακό, έκανε τη δουλειά από το πρώτο ημίχρονο»",
-"published": "2026-12-22T23:25+00:00"
-}
-],
-"id": "2bb8aa0a02ad"
 }
 ]
 }
