@@ -1,7 +1,43 @@
 {
-"generated_at": "2026-12-27T07:58:48+00:00",
+"generated_at": "2026-12-27T08:14:15+00:00",
 "count": 400,
 "items": [
+{
+"title": "Ολυμπιακός: Ανακοίνωσε την απόκτηση του Τζόρνταν Λόιντ έως το 2028",
+"url": "https://www.gazzetta.gr/basketball/euroleague/2598361/olympiakos-anakoinose-tin-apoktisi-toy-tzorntan-loint-eos-2028",
+"source": "gazzetta",
+"source_name": "Gazzetta",
+"official": false,
+"published": "2026-12-27T08:09+00:00",
+"sport": "basket",
+"snippet": "Ο Ολυμπιακός επισημοποίησε την απόκτηση του Τζόρνταν Λόιντ έως το καλοκαίρι του 2028.",
+"also": [],
+"id": "3c390d6ca22e"
+},
+{
+"title": "Αθλητικές μεταδόσεις σήμερα: Το Ολυμπιακός-Μύκονος, το ΠΑΟΚ-Παναθηναϊκός και οι σημαντικότερες αναμετρήσεις της ημέρας",
+"url": "https://www.gazzetta.gr/basketball/basket-league/2598360/athlitikes-metadoseis-simera-olympiakos-mykonos-paok-panathinaikos",
+"source": "gazzetta",
+"source_name": "Gazzetta",
+"official": false,
+"published": "2026-12-27T08:08+00:00",
+"sport": "basket",
+"snippet": "Δείτε την ώρα και το κανάλι μετάδοσης των σημαντικότερων αναμετρήσεων της ημέρας.",
+"also": [],
+"id": "02779e8c6559"
+},
+{
+"title": "Τζόρνταν Λόιντ: Επισήμως στον Ολυμπιακό",
+"url": "https://www.eurohoops.net/el/euroleague-el-2/2055826/tzorntan-loint-episimos-ston-olimpiako/",
+"source": "eurohoops",
+"source_name": "Eurohoops",
+"official": false,
+"published": "2026-12-27T08:07+00:00",
+"sport": "basket",
+"snippet": "Ο Ολυμπιακός ανακοίνωσε την απόκτηση του Τζόρνταν Λόιντ μέχρι το 2028. The post Τζόρνταν Λόιντ: Επισήμως στον Ολυμπιακό appeared first on Eurohoops .",
+"also": [],
+"id": "89cc7234627f"
+},
 {
 "title": "Ολυμπιακός: Συνεχίζει τις προσπάθειες για τον Λουίς Εντουάρντο",
 "url": "https://www.novasports.gr/sport/podosfairo/event/super-league-1/article/15311446/olympiakos-synexizei-tis-prospatheies-gia-ton-louis-entouarnto/",
@@ -5043,42 +5079,6 @@
 "snippet": "Συντονιστείτε στις 13:30 στους Galacticos by Elabet για όλο το ρεπορτάζ πριν από τη μεγάλη μάχη του Ολυμπιακού με την ΑΕΚ στο Καραϊσκάκης.",
 "also": [],
 "id": "c0ae1f9d0392"
-},
-{
-"title": "Με Ντουμπάι BC – Παναθηναϊκός, Ολυμπιακός – ΑΕΚ, Ουλμ – ΠΑΟΚ και Κύπελλο Ελλάδας οι μεταδόσεις της ημέρας",
-"url": "https://www.novasports.gr/category/epikairotita/article/15305041/me-ntoumpai-bc-panathinaikos-olympiakos-aek-oulm-paok-kai-kypello-elladas-oi-metadoseis-tis-imeras/",
-"source": "novasports",
-"source_name": "Novasports",
-"official": false,
-"published": "2026-12-23T08:00+00:00",
-"sport": "general",
-"snippet": "Αναλυτικά: Οι αθλητικές μεταδόσεις",
-"also": [],
-"id": "54a424b4a1bf"
-},
-{
-"title": "Στο σημερινό Center Fox, ΟΣΦΠ vs AEK, πρασινίζει ο Ρώσος, περίπατος για τον Θρύλο στο Μόναχο, μάχη στο Ντουμπάι για ΠΑΟ",
-"url": "https://www.sdna.gr/genikes-eidiseis/1499523_sto-simerino-center-fox-osfp-vs-aek-prasinizei-o-rosos-peripatos-gia-ton",
-"source": "sdna",
-"source_name": "SDNA",
-"official": false,
-"published": "2026-12-23T07:55+00:00",
-"sport": "general",
-"snippet": "Στη σημερινή εκπομπή με τον Βασίλη Βέργη και τον Γιάννη Σερέτη θα αναλυθεί το αποψινό ντέρμπι στο Φάληρο ανάμεσα σε Ολυμπιακό και ΑΕΚ, η περίπτωση...",
-"also": [],
-"id": "4d206ecabd2b"
-},
-{
-"title": "Ολυμπιακός Μεταγραφές: Στο στόχαστρο ο Λούκα Ρετζιάρντο",
-"url": "https://sportday.gr/podosfairo/369514_olympiakos-metagrafes-sto-stochastro-o-louka-retziarnto.html",
-"source": "sportday",
-"source_name": "Sportday",
-"official": false,
-"published": "2026-12-23T07:50+00:00",
-"sport": "football",
-"snippet": "Ο Ολυμπιακός φέρεται να έχει στοχεύσει στην Αργεντινή και στον μέσο της Νιούελς, Λούκα Ρετζιάρντο",
-"also": [],
-"id": "7b7018d3977d"
 }
 ]
 }
