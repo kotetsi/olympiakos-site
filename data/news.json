@@ -1,5 +1,5 @@
 {
-"generated_at": "2026-12-27T12:18:07+00:00",
+"generated_at": "2026-12-27T12:33:18+00:00",
 "count": 400,
 "items": [
 {
@@ -13,6 +13,18 @@
 "snippet": "Ο Ολυμπιακός έχει εντάξει στη μεταγραφική του λίστα τον Τζιγκί Κοϊτά, για τον οποίο αναμένεται να κινηθεί τις επόμενες ημέρες.",
 "also": [],
 "id": "acdb41457358"
+},
+{
+"title": "Ολυμπιακός: Εξετάζεται τον 16χρονο Κοϊτά που ξεχώρισε στο Παγκόσμιο του Κατάρ",
+"url": "https://www.sdna.gr/podosfairo/1500518_olympiakos-exetazetai-ton-16hrono-koita-poy-xehorise-sto-pagkosmio-toy-katar",
+"source": "sdna",
+"source_name": "SDNA",
+"official": false,
+"published": "2026-12-27T12:09+00:00",
+"sport": "football",
+"snippet": "Ο Ολυμπιακός έχει εντάξει στη μεταγραφική του λίστα τον Τζιγκί Κοϊτά, για τον οποίο αναμένεται να κινηθεί τις επόμενες ημέρες.",
+"also": [],
+"id": "6377b64bb256"
 },
 {
 "title": "Ολυμπιακός: Αρέσει στους Πειραιώτες ο Κοϊτά",
@@ -5060,26 +5072,6 @@
 "snippet": "Χριστούγεννα προσφοράς και αλληλεγγύης από τον Ολυμπιακό και τον Βαγγέλη Μαρινάκη.",
 "also": [],
 "id": "6044a6c65538"
-},
-{
-"title": "Ολυμπιακός: «Έφυγε» από τη ζωή ο Πολέτι",
-"url": "http://www.sport-fm.gr/article/5169633",
-"source": "sport-fm",
-"source_name": "Sport FM",
-"official": false,
-"published": "2026-12-23T12:26+00:00",
-"sport": "general",
-"snippet": "Ο Αλμπέρτο Χοσέ Πολέτι «έφυγε» από τη ζωή σε ηλικία 80 ετών.",
-"also": [
-{
-"source": "novasports",
-"source_name": "Novasports",
-"url": "https://www.novasports.gr/sport/podosfairo/event/super-league-1/article/15305972/olympiakos-efyge-apo-tin-zoi-o-poleti-pic/",
-"title": "Ολυμπιακός: Έφυγε από την ζωή ο Πολέτι (pic)",
-"published": "2026-12-23T13:12+00:00"
-}
-],
-"id": "f2b1ed52d673"
 }
 ]
 }
