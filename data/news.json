@@ -1,7 +1,19 @@
 {
-"generated_at": "2026-12-27T20:09:55+00:00",
+"generated_at": "2026-12-27T20:25:09+00:00",
 "count": 400,
 "items": [
+{
+"title": "Ολυμπιακός: Νέα πρόσωπα, άλλη ομάδα, ίδιοι αριθμοί, διαφορετική πραγματικότητα",
+"url": "https://www.sdna.gr/podosfairo/1500611_olympiakos-nea-prosopa-alli-omada-idioi-arithmoi-diaforetiki-pragmatikotita",
+"source": "sdna",
+"source_name": "SDNA",
+"official": false,
+"published": "2026-12-27T20:18+00:00",
+"sport": "football",
+"snippet": "Έναν χρόνο μετά, ο Ολυμπιακός έχει διαφορετικό προπονητή, ανανεωμένο ρόστερ, αλλά σχεδόν πανομοιότυπους αριθμούς στο πρωτάθλημα, με την απόσταση από...",
+"also": [],
+"id": "d7637a42729b"
+},
 {
 "title": "Ο Ολυμπιακός απέκτησε τον πιο διάσημο άγνωστο άντρα στην ιστορία του NBA!",
 "url": "https://www.sdna.gr/mpasket/1500515_o-olympiakos-apektise-ton-pio-diasimo-agnosto-antra-stin-istoria-toy-nba",
@@ -23,7 +35,15 @@
 "published": "2026-12-27T19:37+00:00",
 "sport": "football",
 "snippet": "Ο Ελβετός και πολύπειρος διεθνής χαφ θέλησε να απολαύσει το βουνό, τη φύση καθώς και τα χιόνια αλλά δεν ξέχασε τον Ολυμπιακό.",
-"also": [],
+"also": [
+{
+"source": "novasports",
+"source_name": "Novasports",
+"url": "https://www.novasports.gr/sport/podosfairo/event/super-league-1/article/15312488/olympiakos-o-remo-froiler-me-erythroleyko-aytokollito-stis-alpeis-photo/",
+"title": "Ολυμπιακός: Ο Ρέμο Φρόιλερ με «ερυθρόλευκο» αυτοκόλλητο στις Άλπεις (photo)",
+"published": "2026-12-27T20:14+00:00"
+}
+],
 "id": "c6159df58009"
 },
 {
@@ -5052,18 +5072,6 @@
 "snippet": "Οι επιλογές του Ιμανόλ Αλγουαθίλ για την ενδεκάδα του Ολυμπιακού απέναντι στην ΑΕΚ.",
 "also": [],
 "id": "ed20e205820d"
-},
-{
-"title": "Ολυμπιακός – ΑΕΚ: Με Γιάρεμτσουκ στην κορυφή και Έσε στα χαφ ο Ιμανόλ",
-"url": "https://www.sdna.gr/podosfairo/1499676_olympiakos-aek-me-giaremtsoyk-stin-koryfi-kai-ese-sta-haf-o-imanol",
-"source": "sdna",
-"source_name": "SDNA",
-"official": false,
-"published": "2026-12-23T16:51+00:00",
-"sport": "football",
-"snippet": "Ο Ιμανόλ Αλγκουαθίλ γνωστοποίησε την ενδεκάδα του Ολυμπιακού για το ντέρμπι με την ΑΕΚ, επιλέγοντας τον Ρόμαν Γιάρεμτσουκ στην κορυφή της επίθεσης.",
-"also": [],
-"id": "969f584cd87e"
 }
 ]
 }
