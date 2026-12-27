@@ -1,7 +1,19 @@
 {
-"generated_at": "2026-12-27T19:54:42+00:00",
+"generated_at": "2026-12-27T20:09:55+00:00",
 "count": 400,
 "items": [
+{
+"title": "Ο Ολυμπιακός απέκτησε τον πιο διάσημο άγνωστο άντρα στην ιστορία του NBA!",
+"url": "https://www.sdna.gr/mpasket/1500515_o-olympiakos-apektise-ton-pio-diasimo-agnosto-antra-stin-istoria-toy-nba",
+"source": "sdna",
+"source_name": "SDNA",
+"official": false,
+"published": "2026-12-27T20:00+00:00",
+"sport": "basket",
+"snippet": "Ο «random guy in a suit».",
+"also": [],
+"id": "f1dc644a81b4"
+},
 {
 "title": "Ολυμπιακός: Φοβερός Φρόιλερ με ερυθρόλευκο αυτοκόλλητο στις Άλπεις",
 "url": "https://www.gazzetta.gr/football/superleague/2598533/olympiakos-foberos-froiler-me-erythroleyko-aytokollito-stis-alpeis",
@@ -5052,18 +5064,6 @@
 "snippet": "Ο Ιμανόλ Αλγκουαθίλ γνωστοποίησε την ενδεκάδα του Ολυμπιακού για το ντέρμπι με την ΑΕΚ, επιλέγοντας τον Ρόμαν Γιάρεμτσουκ στην κορυφή της επίθεσης.",
 "also": [],
 "id": "969f584cd87e"
-},
-{
-"title": "Ολυμπιακός: Οι 11 του Αλγκουαθίλ για το ματς με την ΑΕΚ",
-"url": "https://www.gazzetta.gr/football/superleague/2597510/olympiakos-oi-11-toy-algkoyathil-gia-mats-me-tin-aek",
-"source": "gazzetta",
-"source_name": "Gazzetta",
-"official": false,
-"published": "2026-12-23T16:51+00:00",
-"sport": "football",
-"snippet": "Ο Βάσκος τεχνικός πήρε τις αποφάσεις του για τον καταρτισμό της βασικής 11άδας του Ολυμπιακού για το ντέρμπι με την ΑΕΚ.",
-"also": [],
-"id": "c3e735e36da8"
 }
 ]
 }
