@@ -1,7 +1,19 @@
 {
-"generated_at": "2026-12-27T11:02:02+00:00",
+"generated_at": "2026-12-27T11:17:13+00:00",
 "count": 400,
 "items": [
+{
+"title": "Πλήγμα στην Μακάμπι με Μπόλντγουιν: Εκτός για 6-8 εβδομάδες, χάνει Παναθηναϊκό και Ολυμπιακό",
+"url": "https://www.sdna.gr/mpasket/1500504_pligma-stin-makampi-me-mpolntgoyin-ektos-gia-6-8-ebdomades-hanei-panathinaiko-kai",
+"source": "sdna",
+"source_name": "SDNA",
+"official": false,
+"published": "2026-12-27T11:07+00:00",
+"sport": "basket",
+"snippet": "Ο Καμάρ Μπόλντγουιν θα μείνει στα πιτς για τις επόμενες 6-8 εβδομάδες και ως εκ τούτου θα χάσει τα ματς της Μακάμπι τόσο με Παναθηναϊκό, όσο και με...",
+"also": [],
+"id": "c76437731897"
+},
 {
 "title": "ΜΜΕ Βραζιλίας: «Ενδιαφέρον του Ολυμπιακού για Εντουάρντο»",
 "url": "https://www.sdna.gr/podosfairo/1500503_mme-brazilias-endiaferon-toy-olympiakoy-gia-entoyarnto",
@@ -5090,18 +5102,6 @@
 }
 ],
 "id": "c39a37e690c0"
-},
-{
-"title": "ΑΕΚ: Ο Κοϊτά ας δει τι έκανε ο Ζίβκοβιτς στο Καραϊσκάκη",
-"url": "https://sportime.gr/aek/aek-o-koita-as-di-ti-ekane-o-zivkovits-sto-karaiskaki?utm_source=rss&utm_medium=feed&utm_campaign=feed_all",
-"source": "sportime",
-"source_name": "Sportime",
-"official": false,
-"published": "2026-12-23T11:39+00:00",
-"sport": "football",
-"snippet": "Ο Αμπουμπακαρί Κοϊτά έχει σκοράρει με μακρινό σουτ κόντρα στον Ολυμπιακό. Πώς ο Ζίβκοβιτς βρήκε τον Ορτέγκα εκτεθειμένο και τι έπαθε η Μίλαν στο Φάληρο",
-"also": [],
-"id": "fc84efa67b31"
 }
 ]
 }
