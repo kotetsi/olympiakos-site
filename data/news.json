@@ -1,7 +1,31 @@
 {
-"generated_at": "2026-12-27T07:13:17+00:00",
+"generated_at": "2026-12-27T07:28:26+00:00",
 "count": 400,
 "items": [
+{
+"title": "Στο κόλπο για νεαρό Βραζιλιάνο στόπερ ο Ολυμπιακός και η Σαχτάρ!",
+"url": "http://www.sport-fm.gr/article/5170163",
+"source": "sport-fm",
+"source_name": "Sport FM",
+"official": false,
+"published": "2026-12-27T07:14+00:00",
+"sport": "general",
+"snippet": "Προσφορά για τον 18χρονο κεντρικό αμυντικό της Γκρέμιο, Λουίς Εντουάρντο, φέρεται να έχει κάνει ο Ολυμπιακός.",
+"also": [],
+"id": "c93fe05254ba"
+},
+{
+"title": "«Βόμβες» Μεντιλίμπαρ για Ολυμπιακό: «Μου άλλαξαν την ευρωπαϊκή λίστα, παίρναμε τις... πέμπτες επιλογές στις μεταγραφές»",
+"url": "https://www.sdna.gr/podosfairo/1500467_bombes-mentilimpar-gia-olympiako-moy-allaxan-tin-eyropaiki-lista-pairname-tis",
+"source": "sdna",
+"source_name": "SDNA",
+"official": false,
+"published": "2026-12-27T07:07+00:00",
+"sport": "football",
+"snippet": "Δηλώσεις που θα συζητηθούν από τον Χοσέ Λουίς Μεντιλίμπαρ για την θητεία του στον Ολυμπιακό.",
+"also": [],
+"id": "1de40e2f9060"
+},
 {
 "title": "Ολυμπιακός: Ο Ονιεμαέτσι ήδη ψάχνεται και τα 6 εκατομμύρια που δεν ήρθαν ποτέ!",
 "url": "https://www.gazzetta.gr/football/superleague/2598213/olympiakos-o-oniemaetsi-idi-psahnetai-kai-ta-6-ekatommyria-poy-den",
@@ -5055,30 +5079,6 @@
 "snippet": "Ο Γιάννης Σαντοριναίος ανέλυσε στην ΕΡΑ ΣΠΟΡ τα αγωνιστικά δεδομένα της ΑΕΚ ενόψει του ντέρμπι με τον Ολυμπιακό, τα διλήμματα του Μάρκο Νίκολιτς για την…",
 "also": [],
 "id": "d8531b8909dd"
-},
-{
-"title": "Ολυμπιακός: Ξεκίνησε διαπραγματεύσεις με τον αρχηγό της Νιούελ Όλντ Μπόις",
-"url": "https://www.gazzetta.gr/football/superleague/2597591/olympiakos-xekinise-diapragmateyseis-me-ton-arhigo-tis-nioyel-olnt",
-"source": "gazzetta",
-"source_name": "Gazzetta",
-"official": false,
-"published": "2026-12-23T07:38+00:00",
-"sport": "football",
-"snippet": "Ο Ολυμπιακός φαίνεται πως έχει μπει σε διαδικασία συζητήσεων με τον Λούκα Ρεγιάρδο, τον αρχηγό της Νιούελς Όλντ Μπόις.",
-"also": [],
-"id": "7fc37d8fa02e"
-},
-{
-"title": "«Άνοιξε συζητήσεις για τον Λούκα Ρεγιάρδο ο Ολυμπιακός»",
-"url": "http://www.sport-fm.gr/article/5169578",
-"source": "sport-fm",
-"source_name": "Sport FM",
-"official": false,
-"published": "2026-12-23T07:30+00:00",
-"sport": "general",
-"snippet": "Σύμφωνα με δημοσιεύματα από την Αργεντινή, ο Ολυμπιακός έχει ξεκινήσει συζητήσεις για την απόκτηση του 20χρονου Λούκα Ρεγιάρδο, αρχηγού της Νιούελς Ολντ Μπόις.",
-"also": [],
-"id": "9513c09b668a"
 }
 ]
 }
