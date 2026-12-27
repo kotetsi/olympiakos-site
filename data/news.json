@@ -1,7 +1,19 @@
 {
-"generated_at": "2026-12-27T06:42:51+00:00",
+"generated_at": "2026-12-27T06:58:01+00:00",
 "count": 400,
 "items": [
+{
+"title": "Μεντιλίμπαρ: «Μου άλλαξαν την ευρωπαϊκή λίστα στον Ολυμπιακό - Το καλοκαίρι ήμουν με το ένα πόδι εκτός ομάδας»",
+"url": "http://www.sport-fm.gr/article/5170158",
+"source": "sport-fm",
+"source_name": "Sport FM",
+"official": false,
+"published": "2026-12-27T06:46+00:00",
+"sport": "general",
+"snippet": "Ο Χοσέ Λουίς Μεντιλίμπαρ παρευρέθηκε σε εκδήλωση που διοργανώθηκε στο γήπεδο της Εϊμπάρ, μιλώντας για τον τρόπο διοίκησης των ομάδων και έφερε στην κουβέντα το…",
+"also": [],
+"id": "89de969825fa"
+},
 {
 "title": "Ολυμπιακός Μεταγραφές: Ο Μπρούνο που βρίσκεται στην έξοδο και τι γίνεται με τις άλλες περιπτώσεις",
 "url": "https://sportday.gr/podosfairo/369771_olympiakos-metagrafes-o-mprouno-pou-vrisketai-stin-eksodo-kai-ti-ginetai-me-tis-alles-periptoseis.html",
@@ -5067,26 +5079,6 @@
 "snippet": "Ο Βάσκος τεχνικός του Ολυμπιακού απέφυγε να δείξει ξεκάθαρα 11άδα αυτό το διήμερο για την ΑΕΚ, υπάρχει ωστόσο μία εκτίμηση για το αρχικό σχήμα των Πειραιωτών.",
 "also": [],
 "id": "4e9d8edc2c7b"
-},
-{
-"title": "«Επαφές με τη Νιούελς Ολντ Μπόις ο Ολυμπιακός για τον Ρεγκιάρντο»",
-"url": "https://www.sdna.gr/podosfairo/1499519_epafes-me-ti-nioyels-olnt-mpois-o-olympiakos-gia-ton-regkiarnto",
-"source": "sdna",
-"source_name": "SDNA",
-"official": false,
-"published": "2026-12-23T07:03+00:00",
-"sport": "football",
-"snippet": "Στο στόχαστρο του Ολυμπιακού φέρεται να βρίσκεται ο Λούκα Ρεγκιάρντο, ο μέσος και αρχηγός της Νιούελς Ολντ Μπόις.",
-"also": [
-{
-"source": "novasports",
-"source_name": "Novasports",
-"url": "https://www.novasports.gr/sport/podosfairo/event/super-league-1/article/15305726/olympiakos-epafes-me-tin-niouels-olnt-mpois-gia-ton-arxigo-tis/",
-"title": "Ολυμπιακός: Επαφές με την Νιούελς Ολντ Μπόις για τον αρχηγό της!",
-"published": "2026-12-23T08:29+00:00"
-}
-],
-"id": "957c1868d425"
 }
 ]
 }
