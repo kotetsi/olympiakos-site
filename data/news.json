@@ -1,7 +1,31 @@
 {
-"generated_at": "2026-12-27T08:29:28+00:00",
+"generated_at": "2026-12-27T08:44:40+00:00",
 "count": 400,
 "items": [
+{
+"title": "Ολυμπιακός: Στα Άνω Λιόσια ο Λόιντ",
+"url": "https://www.novasports.gr/sport/mpasket/event/basket-league/article/15311478/olympiakos-sta-ano-liosia-o-loint/",
+"source": "novasports",
+"source_name": "Novasports",
+"official": false,
+"published": "2026-12-27T08:34+00:00",
+"sport": "basket",
+"snippet": "Ο 33χρονος παίκτης θα έχει την ευκαιρία να δει από κοντά τη νέα του ομάδα, η οποία ανακοίνωσε την απόκτησή του το πρωί της Κυριακής. Ο Λόιντ θα έχει την…",
+"also": [],
+"id": "451c435437a5"
+},
+{
+"title": "Ολυμπιακός – Μύκονος: Το κανάλι και η ώρα του αγώνα – Δείτε LIVE το ματς",
+"url": "https://sportime.gr/basket/olimpiakos-mikonos-to-kanali-ke-i-ora-tou-agona-dite-live-to-mats?utm_source=rss&utm_medium=feed&utm_campaign=feed_all",
+"source": "sportime",
+"source_name": "Sportime",
+"official": false,
+"published": "2026-12-27T08:32+00:00",
+"sport": "basket",
+"snippet": "Ο Ολυμπιακός υποδέχεται τη Μύκονο σήμερα (27/12) για τη 12η αγωνιστική της GBL. Η ώρα έναρξης και το κανάλι της ζωντανής μετάδοσης του αγώνα.",
+"also": [],
+"id": "48c6d7c539b7"
+},
 {
 "title": "Ολυμπιακός: «Ερυθρόλευκος» και επίσημα ο Λόιντ (pic)",
 "url": "https://www.novasports.gr/sport/mpasket/event/basket-league/article/15311472/olympiakos-erythroleykos-kai-episima-o-loint-pic/",
@@ -25,6 +49,18 @@
 "snippet": "Με την προσθήκη του Τζόρνταν Λόιντ, ο Ολυμπιακός ενισχύει σημαντικά την περιφερειακή του γραμμή. Δείτε πώς διαμορφώθηκε το νέο depth chart των «ερυθρόλευκων».",
 "also": [],
 "id": "e412b54d5dc7"
+},
+{
+"title": "Πάει Sunel Arena ο Λόιντ, θα δει το Ολυμπιακός-Μύκονος",
+"url": "http://www.sport-fm.gr/article/5170172",
+"source": "sport-fm",
+"source_name": "Sport FM",
+"official": false,
+"published": "2026-12-27T08:25+00:00",
+"sport": "general",
+"snippet": "Ο Τζόρνταν Λόιντ θα έχει την πρώτη γνωριμία με τη νέα του ομάδα, αλλά και με τον κόσμο του Ολυμπιακού που θα βρεθεί στη Sunel Arena για το ματς με τη Μύκονο…",
+"also": [],
+"id": "cb5e58df498d"
 },
 {
 "title": "Ολυμπιακός: Ανακοίνωσε τον Τζόρνταν Λόιντ – Το κόστος της μεταγραφής",
@@ -94,7 +130,7 @@
 "official": false,
 "published": "2026-12-27T08:07+00:00",
 "sport": "basket",
-"snippet": "Ο Ολυμπιακός ανακοίνωσε την απόκτηση του Τζόρνταν Λόιντ μέχρι το 2028. The post Τζόρνταν Λόιντ: Επισήμως στον Ολυμπιακό appeared first on Eurohoops .",
+"snippet": "Ο Ολυμπιακός ανακοίνωσε τη μεταγραφή του Τζόρνταν Λόιντ από την Αναντολού Εφές. The post Τζόρνταν Λόιντ: Επισήμως στον Ολυμπιακό appeared first on Eurohoops .",
 "also": [
 {
 "source": "ertsports",
@@ -5051,42 +5087,6 @@
 "snippet": "Το ντέρμπι της Super League Ολυμπιακός-ΑΕΚ και το παιχνίδι της Euroleague Ντουμπάι-Παναθηναϊκός ξεχωρίζουν στο σημερινό πρόγραμμα, σε ποδόσφαιρο και μπάσκετ…",
 "also": [],
 "id": "7cd93d3954ed"
-},
-{
-"title": "Ολυμπιακός – ΑΕΚ: Το τελευταίο μεγάλο ραντεβού του 2026 – Πού θα δείτε το ντέρμπι",
-"url": "https://www.metrosport.gr/olympiakos-aek-to-teleytaio-megalo-rantevoy-toy-2026-poy-tha-deite-to-ntermpi-1337974",
-"source": "metrosport",
-"source_name": "Metrosport",
-"official": false,
-"published": "2026-12-23T08:45+00:00",
-"sport": "football",
-"snippet": "Η αυλαία των αγωνιστικών υποχρεώσεων για το 2026 στη Stoiximan Super League πέφτει με ένα ντέρμπι που συγκεντρώνει πάνω του όλα τα βλέμματα, καθώς ο ...",
-"also": [],
-"id": "596a2ca9fcf4"
-},
-{
-"title": "«Σε συζητήσεις με τον Ρεγκιάρδο ο Ολυμπιακός»",
-"url": "https://www.ertsports.gr/super-league/se-syzitiseis-me-ton-regkiardo-o-olympiakos/",
-"source": "ertsports",
-"source_name": "ERT Sports",
-"official": false,
-"published": "2026-12-23T08:43+00:00",
-"sport": "football",
-"snippet": "Ο Ολυμπιακός σύμφωνα με όσα αναφέρει ο Χερμάν Γκαρσία Γκρόβα βρίσκεται σε διαπραγματεύσεις με την Νιούελς Όλντ Μπόις για την απόκτηση του Λούκα Ρεγκιάρδο. The…",
-"also": [],
-"id": "47cdf871be97"
-},
-{
-"title": "Ολυμπιακός: Όταν την έχει «πατήσει» ήδη μία φορά με τον ΠΑΟΚ...",
-"url": "https://www.gazzetta.gr/football/superleague/2597607/olympiakos-otan-tin-ehei-patisei-idi-mia-fora-me-ton-paok",
-"source": "gazzetta",
-"source_name": "Gazzetta",
-"official": false,
-"published": "2026-12-23T08:42+00:00",
-"sport": "football",
-"snippet": "Ο Αλέξης Βιρβίλης εξηγεί στο blog του στο gazzetta.gr για ποιο λόγο δεν θα πρέπει στον Ρέντη να δώσουν καμία απολύτως σημασία στην εκτός έδρας εικόνα που…",
-"also": [],
-"id": "72c40eca4c27"
 }
 ]
 }
