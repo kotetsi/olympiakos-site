@@ -1,7 +1,19 @@
 {
-"generated_at": "2026-12-27T06:58:01+00:00",
+"generated_at": "2026-12-27T07:13:17+00:00",
 "count": 400,
 "items": [
+{
+"title": "Ολυμπιακός: Ο Ονιεμαέτσι ήδη ψάχνεται και τα 6 εκατομμύρια που δεν ήρθαν ποτέ!",
+"url": "https://www.gazzetta.gr/football/superleague/2598213/olympiakos-o-oniemaetsi-idi-psahnetai-kai-ta-6-ekatommyria-poy-den",
+"source": "gazzetta",
+"source_name": "Gazzetta",
+"official": false,
+"published": "2026-12-27T07:05+00:00",
+"sport": "football",
+"snippet": "Ο Αλέξης Βιρβίλης εξηγεί στο blog του στο gazzetta.gr τις εξελίξεις στο θέμα του Μπρούνο Ονιεμαέτσι.",
+"also": [],
+"id": "2f93ee248b51"
+},
 {
 "title": "Μεντιλίμπαρ: «Μου άλλαξαν την ευρωπαϊκή λίστα στον Ολυμπιακό - Το καλοκαίρι ήμουν με το ένα πόδι εκτός ομάδας»",
 "url": "http://www.sport-fm.gr/article/5170158",
@@ -5067,18 +5079,6 @@
 "snippet": "Σύμφωνα με δημοσιεύματα από την Αργεντινή, ο Ολυμπιακός έχει ξεκινήσει συζητήσεις για την απόκτηση του 20χρονου Λούκα Ρεγιάρδο, αρχηγού της Νιούελς Ολντ Μπόις.",
 "also": [],
 "id": "9513c09b668a"
-},
-{
-"title": "Ολυμπιακός: Το «κρυφτούλι» του Αλγκουαθίλ και η εκτίμηση 11άδας για την ΑΕΚ",
-"url": "https://www.gazzetta.gr/football/superleague/2597508/olympiakos-kryftoyli-toy-algkoyathil-kai-i-ektimisi-11adas-gia-tin-aek",
-"source": "gazzetta",
-"source_name": "Gazzetta",
-"official": false,
-"published": "2026-12-23T07:21+00:00",
-"sport": "football",
-"snippet": "Ο Βάσκος τεχνικός του Ολυμπιακού απέφυγε να δείξει ξεκάθαρα 11άδα αυτό το διήμερο για την ΑΕΚ, υπάρχει ωστόσο μία εκτίμηση για το αρχικό σχήμα των Πειραιωτών.",
-"also": [],
-"id": "4e9d8edc2c7b"
 }
 ]
 }
