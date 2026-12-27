@@ -1,7 +1,31 @@
 {
-"generated_at": "2026-12-27T10:46:51+00:00",
+"generated_at": "2026-12-27T11:02:02+00:00",
 "count": 400,
 "items": [
+{
+"title": "ΜΜΕ Βραζιλίας: «Ενδιαφέρον του Ολυμπιακού για Εντουάρντο»",
+"url": "https://www.sdna.gr/podosfairo/1500503_mme-brazilias-endiaferon-toy-olympiakoy-gia-entoyarnto",
+"source": "sdna",
+"source_name": "SDNA",
+"official": false,
+"published": "2026-12-27T11:00+00:00",
+"sport": "football",
+"snippet": "Μέσα της Βραζιλίας κάνουν λόγο για ενδιαφέρον του Ολυμπιακού για τον 18χρονο στόπερ της Γκρέμιο, Λούις Εντουάρντο.",
+"also": [],
+"id": "9f823f121eaa"
+},
+{
+"title": "Live: Ολυμπιακός – Μύκονος (audio)",
+"url": "https://www.ertsports.gr/mpasket/gbl/live-olympiakos-mykonos-audio/",
+"source": "ertsports",
+"source_name": "ERT Sports",
+"official": false,
+"published": "2026-12-27T10:50+00:00",
+"sport": "basket",
+"snippet": "Ο Ολυμπιακός φιλοξενεί την Μύκονο στην \"SUNEL Arena\", στο πλαίσιο της 12ης αγωνιστικής της GBL, με την ΕΡΑ ΣΠΟΡ να μεταδίδει την αναμέτρηση ζωντανά. The post…",
+"also": [],
+"id": "429f6263c1c0"
+},
 {
 "title": "Ο Ολυμπιακός για αστέρι από το Μουντιάλ στο Κατάρ!",
 "url": "https://www.gazzetta.gr/football/superleague/2598387/o-olympiakos-gia-asteri-apo-moyntial-sto-katar",
@@ -35,7 +59,15 @@
 "published": "2026-12-27T10:33+00:00",
 "sport": "basket",
 "snippet": "Τις πρώτες του δηλώσεις ως παίκτης του Ολυμπιακού, πραγματοποίησε ο Τζόρνταν Λόιντ.",
-"also": [],
+"also": [
+{
+"source": "sport-fm",
+"source_name": "Sport FM",
+"url": "http://www.sport-fm.gr/article/5170188",
+"title": "Λόιντ: «Ελπίζω να βοηθήσω τον Ολυμπιακό να κάνει το back-to-back»!",
+"published": "2026-12-27T10:44+00:00"
+}
+],
 "id": "30a01c78bef3"
 },
 {
@@ -5070,30 +5102,6 @@
 "snippet": "Ο Αμπουμπακαρί Κοϊτά έχει σκοράρει με μακρινό σουτ κόντρα στον Ολυμπιακό. Πώς ο Ζίβκοβιτς βρήκε τον Ορτέγκα εκτεθειμένο και τι έπαθε η Μίλαν στο Φάληρο",
 "also": [],
 "id": "fc84efa67b31"
-},
-{
-"title": "Ολυμπιακός: Κάλεσμα με Μύκονο – «Όλοι δίπλα στον Θρύλο!» (video)",
-"url": "https://www.novasports.gr/sport/mpasket/event/basket-league/article/15305893/olympiakos-kalesma-me-mykono-oloi-dipla-ston-thrylo-video/",
-"source": "novasports",
-"source_name": "Novasports",
-"official": false,
-"published": "2026-12-23T11:38+00:00",
-"sport": "basket",
-"snippet": "Τελευταίο εντός έδρας παιχνίδι για τον Ολυμπιακό του 2026 απέναντι στη Μύκονο (27/12, 13:00). H KAE κάλεσε τον κόσμο των Πρωταθλητών Ευρώπης και Ελλάδας στην…",
-"also": [],
-"id": "85326124ee12"
-},
-{
-"title": "Ολυμπιακός: Funday Family Games και χριστουγεννιάτικες δράσεις πριν το ματς με την Μύκονο Betsson",
-"url": "https://www.sdna.gr/mpasket/1499579_olympiakos-funday-family-games-kai-hristoygenniatikes-draseis-prin-mats-me-tin",
-"source": "sdna",
-"source_name": "SDNA",
-"official": false,
-"published": "2026-12-23T11:33+00:00",
-"sport": "basket",
-"snippet": "Ο Ολυμπιακός καλεί τους οπαδούς τους να δώσουν από νωρίς το «παρών» στην «SUNEL Arena» για το ματς με την Μύκονο Betsson για τα Funday Family Games.",
-"also": [],
-"id": "fe5742d83e43"
 }
 ]
 }
