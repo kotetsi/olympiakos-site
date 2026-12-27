@@ -1,7 +1,31 @@
 {
-"generated_at": "2026-12-27T07:43:47+00:00",
+"generated_at": "2026-12-27T07:58:48+00:00",
 "count": 400,
 "items": [
+{
+"title": "Ολυμπιακός: Συνεχίζει τις προσπάθειες για τον Λουίς Εντουάρντο",
+"url": "https://www.novasports.gr/sport/podosfairo/event/super-league-1/article/15311446/olympiakos-synexizei-tis-prospatheies-gia-ton-louis-entouarnto/",
+"source": "novasports",
+"source_name": "Novasports",
+"official": false,
+"published": "2026-12-27T07:50+00:00",
+"sport": "football",
+"snippet": "Η βραζιλιάνικη εφημερίδα «Globo», αναφέρει πως οι Πειραιώτες έχουν καταθέσει ήδη πρόταση για τον 18χρονο αμυντικό, για τον οποίο υπάρχει ενδιαφέρον και από την…",
+"also": [],
+"id": "368e4863492d"
+},
+{
+"title": "Ολυμπιακός μεταγραφές: Θέλει τον Νους από τον ΟΦΗ νωρίτερα…",
+"url": "https://sportime.gr/podosfairo/olimpiakos-metagrafes-theli-ton-nous-apo-ton-ofi-noritera?utm_source=rss&utm_medium=feed&utm_campaign=feed_all",
+"source": "sportime",
+"source_name": "Sportime",
+"official": false,
+"published": "2026-12-27T07:50+00:00",
+"sport": "football",
+"snippet": "Ο Ολυμπιακός θέλει να εντάξει άμεσα στο δυναμικό του τον Τιάγκο Νους, αλλά υπάρχει η συμφωνία με τον ΟΦΗ για την παραμονή του μέχρι τα τέλη Ιανουαρίου.",
+"also": [],
+"id": "d7daf5c6c63c"
+},
 {
 "title": "Στο κόλπο για νεαρό Βραζιλιάνο στόπερ ο Ολυμπιακός και η Σαχτάρ!",
 "url": "http://www.sport-fm.gr/article/5170163",
@@ -5055,30 +5079,6 @@
 "snippet": "Ο Ολυμπιακός φέρεται να έχει στοχεύσει στην Αργεντινή και στον μέσο της Νιούελς, Λούκα Ρετζιάρντο",
 "also": [],
 "id": "7b7018d3977d"
-},
-{
-"title": "Ολυμπιακός - ΑΕΚ: Το φαβορί του ντέρμπι από το Football Meets Data",
-"url": "https://www.gazzetta.gr/football/superleague/2597360/olympiakos-aek-fabori-toy-ntermpi-apo-football-meets-data",
-"source": "gazzetta",
-"source_name": "Gazzetta",
-"official": false,
-"published": "2026-12-23T07:45+00:00",
-"sport": "football",
-"snippet": "Το Football Meets Data παρουσιάζει τις πιθανότητες του αποτελέσματος για το κρίσιμο αποψινό ντέρμπι του Ολυμπιακού με την ΑΕΚ (23/12, 20:00).",
-"also": [],
-"id": "eae084a2dfd4"
-},
-{
-"title": "Τα διλήμματα του Νίκολιτς για το ντέρμπι στο Φάληρο (audio)",
-"url": "https://www.ertsports.gr/super-league/ta-dilimmata-tou-nikolits-gia-to-ntermpi-sto-faliro-audio/",
-"source": "ertsports",
-"source_name": "ERT Sports",
-"official": false,
-"published": "2026-12-23T07:43+00:00",
-"sport": "football",
-"snippet": "Ο Γιάννης Σαντοριναίος ανέλυσε στην ΕΡΑ ΣΠΟΡ τα αγωνιστικά δεδομένα της ΑΕΚ ενόψει του ντέρμπι με τον Ολυμπιακό, τα διλήμματα του Μάρκο Νίκολιτς για την…",
-"also": [],
-"id": "d8531b8909dd"
 }
 ]
 }
