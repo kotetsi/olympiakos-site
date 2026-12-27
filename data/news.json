@@ -1,7 +1,67 @@
 {
-"generated_at": "2026-12-27T08:14:15+00:00",
+"generated_at": "2026-12-27T08:29:28+00:00",
 "count": 400,
 "items": [
+{
+"title": "Ολυμπιακός: «Ερυθρόλευκος» και επίσημα ο Λόιντ (pic)",
+"url": "https://www.novasports.gr/sport/mpasket/event/basket-league/article/15311472/olympiakos-erythroleykos-kai-episima-o-loint-pic/",
+"source": "novasports",
+"source_name": "Novasports",
+"official": false,
+"published": "2026-12-27T08:28+00:00",
+"sport": "basket",
+"snippet": "Ο Αμερικανός παίκτης υπέγραψε το νέο του συμβόλαιο, το οποίο θα έχει χρονική διάρκεια έως το 2028. Ο Λόιντ είναι κάτοχος πολωνικού διαβατηρίου. Η ανακοίνωση…",
+"also": [],
+"id": "c9a942059159"
+},
+{
+"title": "Ολυμπιακός: Το depth chart των «ερυθρόλευκων» μετά την απόκτηση του Τζόρνταν Λόιντ",
+"url": "https://www.gazzetta.gr/basketball/euroleague/2598363/olympiakos-depth-chart-ton-erythroleykon-meta-tin-apoktisi-toy",
+"source": "gazzetta",
+"source_name": "Gazzetta",
+"official": false,
+"published": "2026-12-27T08:26+00:00",
+"sport": "basket",
+"snippet": "Με την προσθήκη του Τζόρνταν Λόιντ, ο Ολυμπιακός ενισχύει σημαντικά την περιφερειακή του γραμμή. Δείτε πώς διαμορφώθηκε το νέο depth chart των «ερυθρόλευκων».",
+"also": [],
+"id": "e412b54d5dc7"
+},
+{
+"title": "Ολυμπιακός: Ανακοίνωσε τον Τζόρνταν Λόιντ – Το κόστος της μεταγραφής",
+"url": "https://sportday.gr/basket/369822_olympiakos-anakoinose-ton-tzorntan-loint-to-kostos-tis-metagrafis.html",
+"source": "sportday",
+"source_name": "Sportday",
+"official": false,
+"published": "2026-12-27T08:21+00:00",
+"sport": "basket",
+"snippet": "Ο Ολυμπιακός επισημοποίησε την απόκτηση του Τζόρνταν Λόιντ με συμβόλαιο διάρκειας 1,5+1 έτους. Το ποσό της συμφωνίας με την Αναντολού Εφές.",
+"also": [],
+"id": "ef8a5b03acee"
+},
+{
+"title": "Επίσημα παίκτης του Ολυμπιακού ο Τζόρνταν Λόιντ",
+"url": "https://www.sdna.gr/mpasket/1500476_episima-paiktis-toy-olympiakoy-o-tzorntan-loint",
+"source": "sdna",
+"source_name": "SDNA",
+"official": false,
+"published": "2026-12-27T08:18+00:00",
+"sport": "basket",
+"snippet": "Ο Τζόρνταν Λόιντ, το όνομα του οποίου είχε αποκαλύψει το SDNA, ανακοινώθηκε με κάθε επισημότητα από τους ερυθρόλευκους.",
+"also": [],
+"id": "9f42fbd78854"
+},
+{
+"title": "Επίσημο: Παίκτης του Ολυμπιακού ως το 2028 ο Τζόρνταν Λόιντ!",
+"url": "http://www.sport-fm.gr/article/5170171",
+"source": "sport-fm",
+"source_name": "Sport FM",
+"official": false,
+"published": "2026-12-27T08:13+00:00",
+"sport": "general",
+"snippet": "Ο Ολυμπιακός ανακοίνωσε την απόκτηση του Αμερικανού γκαρντ, Τζόρνταν Λόιντ.",
+"also": [],
+"id": "820d169c63f8"
+},
 {
 "title": "Ολυμπιακός: Ανακοίνωσε την απόκτηση του Τζόρνταν Λόιντ έως το 2028",
 "url": "https://www.gazzetta.gr/basketball/euroleague/2598361/olympiakos-anakoinose-tin-apoktisi-toy-tzorntan-loint-eos-2028",
@@ -35,7 +95,15 @@
 "published": "2026-12-27T08:07+00:00",
 "sport": "basket",
 "snippet": "Ο Ολυμπιακός ανακοίνωσε την απόκτηση του Τζόρνταν Λόιντ μέχρι το 2028. The post Τζόρνταν Λόιντ: Επισήμως στον Ολυμπιακό appeared first on Eurohoops .",
-"also": [],
+"also": [
+{
+"source": "ertsports",
+"source_name": "ERT Sports",
+"url": "https://www.ertsports.gr/omades/olympiakos/o-tzorntan-loint-ston-olympiako/",
+"title": "Ο Τζόρνταν Λόιντ στον Ολυμπιακό",
+"published": "2026-12-27T08:17+00:00"
+}
+],
 "id": "89cc7234627f"
 },
 {
@@ -131,7 +199,15 @@
 "published": "2026-12-26T22:36+00:00",
 "sport": "football",
 "snippet": "Ο Χοσέ Λουίς Μεντιλίμπαρ αποκαλύπτει τις παρεμβάσεις στις αγωνιστικές αποφάσεις του στον Ολυμπιακό και τις αλλαγές στην ευρωπαϊκή λίστα.",
-"also": [],
+"also": [
+{
+"source": "gazzetta",
+"source_name": "Gazzetta",
+"url": "https://www.gazzetta.gr/football/superleague/2598362/aihmes-mentilimpar-gia-ti-thiteia-ston-olympiako-moy-allaxan-dyo",
+"title": "«Αιχμές» Μεντιλίμπαρ για τη θητεία στον Ολυμπιακό: «Μου άλλαξαν δύο παίκτες στην ευρωπαϊκή λίστα που είχα στείλει»",
+"published": "2026-12-27T08:15+00:00"
+}
+],
 "id": "8ad4ff3058cc"
 },
 {
@@ -5011,74 +5087,6 @@
 "snippet": "Ο Αλέξης Βιρβίλης εξηγεί στο blog του στο gazzetta.gr για ποιο λόγο δεν θα πρέπει στον Ρέντη να δώσουν καμία απολύτως σημασία στην εκτός έδρας εικόνα που…",
 "also": [],
 "id": "72c40eca4c27"
-},
-{
-"title": "Πρωινός Τύπος (23/12): «Θα κερδίσει όποιος βάλει δύο γκολ και πάνω - Αφεντικό από νωρίς ο Ολυμπιακός»",
-"url": "https://www.sdna.gr/podosfairo/1499527_proinos-typos-23/12-tha-kerdisei-opoios-balei-dyo-gkol-kai-pano-afentiko-apo",
-"source": "sdna",
-"source_name": "SDNA",
-"official": false,
-"published": "2026-12-23T08:30+00:00",
-"sport": "football",
-"snippet": "Το αποψινό ντέρμπι ανάμεσα σε Ολυμπιακό και ΑΕΚ απασχολεί τον Τύπο, ενώ δεν λείπουν οι αναφορές στη νίκη των Πειραιωτών στο Μόναχο και την κατάκτηση...",
-"also": [],
-"id": "f469a53ed394"
-},
-{
-"title": "Μαρτίνεθ: «Ο Ολυμπιακός είναι για την Ελλάδα ό,τι η Ρεάλ Μαδρίτης για την Ισπανία» (vid)",
-"url": "https://www.sdna.gr/podosfairo/1499531_martineth-o-olympiakos-einai-gia-tin-ellada-oti-i-real-madritis-gia-tin-ispania",
-"source": "sdna",
-"source_name": "SDNA",
-"official": false,
-"published": "2026-12-23T08:27+00:00",
-"sport": "football",
-"snippet": "Στη θητεία του στον πάγκο του Ολυμπιακού αναφέρθηκε ο Ντιέγκο Μαρτίνεθ, αποκαλύπτοντας το παρασκήνιο της αποχώρησής του από τους Πειραιώτες και...",
-"also": [
-{
-"source": "novasports",
-"source_name": "Novasports",
-"url": "https://www.novasports.gr/sport/mpasket/event/euroleague/article/15305814/martineth-o-olympiakos-einai-stin-ellada-o-ti-einai-i-real-madritis-stin-ispania/",
-"title": "Μαρτίνεθ: «Ο Ολυμπιακός είναι στην Ελλάδα ό,τι είναι η Ρεάλ Μαδρίτης στην Ισπανία!»",
-"published": "2026-12-23T10:01+00:00"
-}
-],
-"id": "b6fe5ac7a5b7"
-},
-{
-"title": "Οι αριθμοί του Ολυμπιακός – ΑΕΚ",
-"url": "https://www.novasports.gr/sport/podosfairo/event/super-league-1/article/15305704/oi-arithmoi-tou-olympiakos-aek-2/",
-"source": "novasports",
-"source_name": "Novasports",
-"official": false,
-"published": "2026-12-23T08:20+00:00",
-"sport": "football",
-"snippet": "Αναλυτικά: Αήττητη στα τρία τελευταία της παιχνίδια με τον Ολυμπιακό είναι η ΑΕΚ σε όλες τις διοργανώσεις. Το 1-1 της 1ης Φεβρουαρίου 2026 στη Νέα Φιλαδέλφεια…",
-"also": [],
-"id": "58e649418a23"
-},
-{
-"title": "Το ΑΠΟΛΥΤΟ PRE GAME που ΔΕΝ χάνεται για το ΑΠΟΛΥΤΟ ντέρμπι! | Ολυμπιακός & ΑΕΚ Q&A by Interwetten",
-"url": "https://www.gazzetta.gr/football/superleague/2597597/apolyto-pre-game-poy-den-hanetai-gia-apolyto-ntermpi-olympiakos-aek-qa",
-"source": "gazzetta",
-"source_name": "Gazzetta",
-"official": false,
-"published": "2026-12-23T08:10+00:00",
-"sport": "football",
-"snippet": "Συντονιστείτε στις 15:45 στο QnA Ολυμπιακού και ΑΕΚ, με τους Αλέξη Βιρβίλη, Παναγιώτη Ραμαντάνη, Βαγγέλη Αρναούτογλου και Νίκο Καρφή να απαντούν σε όλες τις…",
-"also": [],
-"id": "a0b0b0f9507e"
-},
-{
-"title": "Ολυμπιακός-ΑΕΚ: Και τώρα οι δυο τους, τα ντέρμπι της σεζόν & μηνύματα Μάτος | Galacticos by Elabet",
-"url": "https://www.gazzetta.gr/football/superleague/2597594/olympiakos-aek-kai-tora-oi-dyo-toys-ta-ntermpi-tis-sezon-minymata",
-"source": "gazzetta",
-"source_name": "Gazzetta",
-"official": false,
-"published": "2026-12-23T08:03+00:00",
-"sport": "football",
-"snippet": "Συντονιστείτε στις 13:30 στους Galacticos by Elabet για όλο το ρεπορτάζ πριν από τη μεγάλη μάχη του Ολυμπιακού με την ΑΕΚ στο Καραϊσκάκης.",
-"also": [],
-"id": "c0ae1f9d0392"
 }
 ]
 }
