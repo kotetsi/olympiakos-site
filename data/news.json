@@ -1,7 +1,19 @@
 {
-"generated_at": "2026-12-27T08:44:40+00:00",
+"generated_at": "2026-12-27T09:00:03+00:00",
 "count": 400,
 "items": [
+{
+"title": "Μεταγραφές: Πάλι ο Μόρο για Παναθηναϊκό, ΑΕΚ και Ολυμπιακό – Τι ισχύει…",
+"url": "https://sportime.gr/podosfairo/metagrafes-pali-o-moro-gia-panathinaiko-aek-ke-olimpiako-ti-ischii?utm_source=rss&utm_medium=feed&utm_campaign=feed_all",
+"source": "sportime",
+"source_name": "Sportime",
+"official": false,
+"published": "2026-12-27T08:53+00:00",
+"sport": "football",
+"snippet": "Ο Νίκολα Μόρο συνδέεται εκ νέου με Παναθηναϊκό, ΑΕΚ και Ολυμπιακό, αλλά τα μεταγραφικά δεδομένα για τις τρεις ελληνικές ομάδες έχουν αλλάξει.",
+"also": [],
+"id": "38259248b2ca"
+},
 {
 "title": "Ολυμπιακός: Στα Άνω Λιόσια ο Λόιντ",
 "url": "https://www.novasports.gr/sport/mpasket/event/basket-league/article/15311478/olympiakos-sta-ano-liosia-o-loint/",
@@ -59,7 +71,15 @@
 "published": "2026-12-27T08:25+00:00",
 "sport": "general",
 "snippet": "Ο Τζόρνταν Λόιντ θα έχει την πρώτη γνωριμία με τη νέα του ομάδα, αλλά και με τον κόσμο του Ολυμπιακού που θα βρεθεί στη Sunel Arena για το ματς με τη Μύκονο…",
-"also": [],
+"also": [
+{
+"source": "gazzetta",
+"source_name": "Gazzetta",
+"url": "https://www.gazzetta.gr/basketball/basket-league/2598366/loint-sti-sunel-arena-gia-olympiakos-mykonos",
+"title": "Λόιντ: Στη Sunel Arena για το Ολυμπιακός – Μύκονος",
+"published": "2026-12-27T08:51+00:00"
+}
+],
 "id": "cb5e58df498d"
 },
 {
@@ -5075,18 +5095,6 @@
 "snippet": "Ο Ολυμπιακός θα ανακοινώσει τη νέα τιμωρία του Τάιλερ Ντόρσεϊ, ενώ αναμένεται και η απόφαση για την παραμονή του ή όχι στην ομάδα",
 "also": [],
 "id": "973afb7a9ce9"
-},
-{
-"title": "Δύο σούπερ προσφορές* από το Pamestoixima.gr για Super League και Euroleague",
-"url": "https://www.novasports.gr/category/every-day-bet/article/15305731/dyo-souper-prosfores-apo-to-pamestoixima-gr-gia-super-league-kai-euroleague/",
-"source": "novasports",
-"source_name": "Novasports",
-"official": false,
-"published": "2026-12-23T08:48+00:00",
-"sport": "football",
-"snippet": "Το ντέρμπι της Super League Ολυμπιακός-ΑΕΚ και το παιχνίδι της Euroleague Ντουμπάι-Παναθηναϊκός ξεχωρίζουν στο σημερινό πρόγραμμα, σε ποδόσφαιρο και μπάσκετ…",
-"also": [],
-"id": "7cd93d3954ed"
 }
 ]
 }
