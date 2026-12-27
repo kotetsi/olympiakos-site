@@ -1,5 +1,5 @@
 {
-"generated_at": "2026-12-27T11:47:43+00:00",
+"generated_at": "2026-12-27T12:02:52+00:00",
 "count": 400,
 "items": [
 {
@@ -99,6 +99,18 @@
 "id": "429f6263c1c0"
 },
 {
+"title": "Live: Ολυμπιακός – Μύκονος | Περιστέρι – Άρης (audio)",
+"url": "https://www.ertsports.gr/mpasket/gbl/live-olympiakos-mykonos-peristeri-aris-audio/",
+"source": "ertsports",
+"source_name": "ERT Sports",
+"official": false,
+"published": "2026-12-27T10:50+00:00",
+"sport": "basket",
+"snippet": "Ο Ολυμπιακός φιλοξενεί την Μύκονο στην \"SUNEL Arena\" και το Περιστέρι τον Άρη στο \"Ανδρέας Παπανδρέου\", στο πλαίσιο της 12ης αγωνιστικής της GBL, με την ΕΡΑ…",
+"also": [],
+"id": "e92c215474a6"
+},
+{
 "title": "Ο Ολυμπιακός για αστέρι από το Μουντιάλ στο Κατάρ!",
 "url": "https://www.gazzetta.gr/football/superleague/2598387/o-olympiakos-gia-asteri-apo-moyntial-sto-katar",
 "source": "gazzetta",
@@ -138,6 +150,13 @@
 "url": "http://www.sport-fm.gr/article/5170188",
 "title": "Λόιντ: «Ελπίζω να βοηθήσω τον Ολυμπιακό να κάνει το back-to-back»!",
 "published": "2026-12-27T10:44+00:00"
+},
+{
+"source": "sdna",
+"source_name": "SDNA",
+"url": "https://www.sdna.gr/mpasket/1500501_proto-minyma-toy-loint-elpizo-na-boithiso-ton-olympiako-na-kanei-back-back",
+"title": "Το πρώτο μήνυμα του Λόιντ: «Ελπίζω να βοηθήσω τον Ολυμπιακό να κάνει το back-to-back»",
+"published": "2026-12-27T11:45+00:00"
 }
 ],
 "id": "30a01c78bef3"
@@ -5061,18 +5080,6 @@
 "snippet": "Ο Γιάρεμτσουκ επιστρέφει για το Ολυμπιακός – ΑΕΚ. Οι πάσες που πήγαν χαμένες με την Τσέλιε και η αντιστροφή των ρόλων με τον Ζότα στο Περιστέρι.",
 "also": [],
 "id": "8f05fc4edcb6"
-},
-{
-"title": "Τσακίρης: «Έντονο, αλλά σωστό το μήνυμα Νίκολιτς - Το πλάνο 11άδας της ΑΕΚ με Ολυμπιακό»",
-"url": "http://www.sport-fm.gr/article/5169629",
-"source": "sport-fm",
-"source_name": "Sport FM",
-"official": false,
-"published": "2026-12-23T12:10+00:00",
-"sport": "general",
-"snippet": "Για τις δηλώσεις του Μάρκο Νίκολιτς πριν το ντέρμπι με τον Ολυμπιακό και την τακτική προσέγγιση του Σέρβου τεχνικού μίλησε στον bwinΣΠΟΡ FM ο Γιώργος Τσακίρης.",
-"also": [],
-"id": "e1625aabbd8a"
 }
 ]
 }
