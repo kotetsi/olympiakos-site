@@ -1,7 +1,43 @@
 {
-"generated_at": "2026-12-27T10:31:23+00:00",
+"generated_at": "2026-12-27T10:46:51+00:00",
 "count": 400,
 "items": [
+{
+"title": "Ο Ολυμπιακός για αστέρι από το Μουντιάλ στο Κατάρ!",
+"url": "https://www.gazzetta.gr/football/superleague/2598387/o-olympiakos-gia-asteri-apo-moyntial-sto-katar",
+"source": "gazzetta",
+"source_name": "Gazzetta",
+"official": false,
+"published": "2026-12-27T10:43+00:00",
+"sport": "football",
+"snippet": "Ο Κώστας Νικολακόπουλος γράφει στο blog του στο gazzetta για ένα αστέρι από το Παγκόσμιο Κύπελλο στο Κατάρ που έχει βάλει στο μάτι ο Ολυμπιακός.",
+"also": [],
+"id": "25ac5e6d5e29"
+},
+{
+"title": "Live: Ολυμπιακός - Μύκονος Betsson (Stoiximan GBL 2026-27)",
+"url": "https://www.sdna.gr/mpasket/1500496_live-olympiakos-mykonos-betsson-stoiximan-gbl-2026-27",
+"source": "sdna",
+"source_name": "SDNA",
+"official": false,
+"published": "2026-12-27T10:40+00:00",
+"sport": "basket",
+"snippet": "",
+"also": [],
+"id": "4e0d3af45e6b"
+},
+{
+"title": "Λόιντ: «Να βοηθήσω τον Ολυμπιακό να κάνει το back to back»",
+"url": "https://www.gazzetta.gr/basketball/euroleague/2598384/loint-na-boithiso-ton-olympiako-na-kanei-back-back",
+"source": "gazzetta",
+"source_name": "Gazzetta",
+"official": false,
+"published": "2026-12-27T10:33+00:00",
+"sport": "basket",
+"snippet": "Τις πρώτες του δηλώσεις ως παίκτης του Ολυμπιακού, πραγματοποίησε ο Τζόρνταν Λόιντ.",
+"also": [],
+"id": "30a01c78bef3"
+},
 {
 "title": "Καμάρ Μπόλντγουϊν: Χάνει Παναθηναϊκό & Ολυμπιακό και 1,5-2 μήνες",
 "url": "https://www.eurohoops.net/el/euroleague-el-2/2055868/kamar-bolntgouin-chani-panathinaiko-olimpiako-ke-15-2-mines/",
@@ -5058,50 +5094,6 @@
 "snippet": "Ο Ολυμπιακός καλεί τους οπαδούς τους να δώσουν από νωρίς το «παρών» στην «SUNEL Arena» για το ματς με την Μύκονο Betsson για τα Funday Family Games.",
 "also": [],
 "id": "fe5742d83e43"
-},
-{
-"title": "Ολυμπιακός: Μέχρι πότε μπορεί να πάρει παίκτη από ομάδα της EuroLeague",
-"url": "https://www.gazzetta.gr/basketball/euroleague/2597632/olympiakos-mehri-pote-mporei-na-parei-paikti-apo-omada-tis-euroleague",
-"source": "gazzetta",
-"source_name": "Gazzetta",
-"official": false,
-"published": "2026-12-23T11:00+00:00",
-"sport": "basket",
-"snippet": "Ο Ολυμπιακός συνεχίζει την αναζήτηση του παίκτη που θα καλύψει τις ανάγκες του στη θέση του πόιντ γκαρντ, ωστόσο υπάρχει η προθεσμία για τις μετακινήσεις…",
-"also": [],
-"id": "f1b7f0387373"
-},
-{
-"title": "ELABET: Απίστευτη απόδοση στο Ολυμπιακός - ΑΕΚ!",
-"url": "https://www.sdna.gr/stoihima/1499565_elabet-apisteyti-apodosi-sto-olympiakos-aek",
-"source": "sdna",
-"source_name": "SDNA",
-"official": false,
-"published": "2026-12-23T10:37+00:00",
-"sport": "general",
-"snippet": "Αυτό το Welcome Boost από την...",
-"also": [
-{
-"source": "gazzetta",
-"source_name": "Gazzetta",
-"url": "https://www.gazzetta.gr/football/superleague/2597631/apisteyti-apodosi-sto-olympiakos-aek",
-"title": "ΑΠΙΣΤΕΥΤΗ απόδοση στο Ολυμπιακός - ΑΕΚ!",
-"published": "2026-12-23T10:51+00:00"
-}
-],
-"id": "48e2aeb7254a"
-},
-{
-"title": "Ολυμπιακός: Την ΑΕΚ έτσι την κέρδισαν κι ο ΠΑΟ κι ο ΠΑΟΚ…",
-"url": "https://www.gazzetta.gr/football/superleague/2597616/olympiakos-tin-aek-etsi-tin-kerdisan-ki-o-pao-ki-o-paok",
-"source": "gazzetta",
-"source_name": "Gazzetta",
-"official": false,
-"published": "2026-12-23T10:33+00:00",
-"sport": "football",
-"snippet": "Ο Κώστας Νικολακόπουλος αναλύει μέσα από το blog του στο Gazzetta την φετινή εκτός έδρας ΑΕΚ και βγάζει συμπέρασμα.",
-"also": [],
-"id": "08b0f0b71e96"
 }
 ]
 }
