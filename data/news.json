@@ -1,7 +1,19 @@
 {
-"generated_at": "2026-12-27T06:27:38+00:00",
+"generated_at": "2026-12-27T06:42:51+00:00",
 "count": 400,
 "items": [
+{
+"title": "Ολυμπιακός Μεταγραφές: Ο Μπρούνο που βρίσκεται στην έξοδο και τι γίνεται με τις άλλες περιπτώσεις",
+"url": "https://sportday.gr/podosfairo/369771_olympiakos-metagrafes-o-mprouno-pou-vrisketai-stin-eksodo-kai-ti-ginetai-me-tis-alles-periptoseis.html",
+"source": "sportday",
+"source_name": "Sportday",
+"official": false,
+"published": "2026-12-27T06:30+00:00",
+"sport": "football",
+"snippet": "Ο Νιγηριανός μπακ για μία ακόμη φορά έδειξε ότι δεν είναι παίκτης που μπορεί να στηριχτεί κάποιος πάνω του...",
+"also": [],
+"id": "e9b561b98640"
+},
 {
 "title": "Μεντιλίμπαρ για Ολυμπιακό: Μου άλλαξαν δύο παίκτες στην ευρωπαϊκή λίστα",
 "url": "https://sportime.gr/podosfairo/mentilimpar-gia-olimpiako-mou-allaxan-dio-pektes-stin-evropaiki-lista?utm_source=rss&utm_medium=feed&utm_campaign=feed_all",
@@ -5075,18 +5087,6 @@
 }
 ],
 "id": "957c1868d425"
-},
-{
-"title": "ΑΕΚ : Πώς ο Γιόβιτς νίκησε τον Ορτέγκα στη Γερμανία",
-"url": "https://sportime.gr/aek/aek-pos-o-giovits-nikise-ton-ortegka-sti-germania?utm_source=rss&utm_medium=feed&utm_campaign=feed_all",
-"source": "sportime",
-"source_name": "Sportime",
-"official": false,
-"published": "2026-12-23T07:03+00:00",
-"sport": "football",
-"snippet": "Στο ντέρμπι Ολυμπιακός – ΑΕΚ ο Γιόβιτς ξαναβρίσκει τον Ορτέγκα. Το γκολ στη Γερμανία και το γύρισμα που θα ήθελε ο Σέρβος και στο Καραϊσκάκη.",
-"also": [],
-"id": "46892ee5dd76"
 }
 ]
 }
