@@ -1,7 +1,19 @@
 {
-"generated_at": "2026-12-27T15:05:20+00:00",
+"generated_at": "2026-12-27T15:20:35+00:00",
 "count": 400,
 "items": [
+{
+"title": "Ολυμπιακός: Τι συνέβη τις δύο φορές που βρέθηκε στο -6 ή χαμηλότερα στο τέλος του έτους",
+"url": "https://www.sdna.gr/podosfairo/1500555_olympiakos-ti-synebi-tis-dyo-fores-poy-brethike-sto-6-i-hamilotera-sto-telos-toy",
+"source": "sdna",
+"source_name": "SDNA",
+"official": false,
+"published": "2026-12-27T15:10+00:00",
+"sport": "football",
+"snippet": "Ο Ολυμπιακός αποχαιρετά το 2026 στο -6 από την κορυφή και καλείται να πετύχει κάτι που δεν έχει καταφέρει ποτέ στον 21ο αιώνα: να κατακτήσει το...",
+"also": [],
+"id": "f9c87c4455ea"
+},
 {
 "title": "Ολυμπιακός: Στην κορυφή των Μεξικανών σκόρερ στην Ευρώπη ο Γκονσάλες – Ξεπέρασε Ραούλ και Σαντιάγο Χιμένες",
 "url": "https://www.novasports.gr/sport/podosfairo/event/super-league-1/article/15311900/olympiakos-stin-koryfi-ton-meksikanon-skorer-stin-eyropi-o-gkonsales-kseperase-raoul-kai-santiago-ximenes/",
@@ -5052,18 +5064,6 @@
 "snippet": "Με νίκες του Ολυμπιακού και του ΝΟ Χανίων συνεχίστηκε η 14η αγωνιστική της Waterpolo League ανδρών, με την οποία άνοιξε η αυλαία του δεύτερου γύρου...",
 "also": [],
 "id": "5432ec4f42d1"
-},
-{
-"title": "Σενάρια για Σατοράνσκι και Ολυμπιακό!",
-"url": "https://www.novasports.gr/sport/mpasket/event/euroleague/article/15306249/senaria-gia-satoranski-kai-olympiako/",
-"source": "novasports",
-"source_name": "Novasports",
-"official": false,
-"published": "2026-12-23T15:34+00:00",
-"sport": "basket",
-"snippet": "Νέα δεδομένα προκύπτουν γύρω από το μέλλον του Τόμας Σατοράνσκι, καθώς ο Τσέχος γκαρντ φέρεται να βρίσκεται κοντά στην αποχώρησή του από τη Χάποελ Τελ Αβίβ…",
-"also": [],
-"id": "db68ea2ddb7f"
 }
 ]
 }
