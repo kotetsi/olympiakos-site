@@ -1,7 +1,19 @@
 {
-"generated_at": "2026-12-27T12:02:52+00:00",
+"generated_at": "2026-12-27T12:18:07+00:00",
 "count": 400,
 "items": [
+{
+"title": "Ολυμπιακός: Εξετάζεται η περίπτωση του Κοϊτά",
+"url": "https://www.sdna.gr/podosfairo/1500518_olympiakos-exetazetai-i-periptosi-toy-koita",
+"source": "sdna",
+"source_name": "SDNA",
+"official": false,
+"published": "2026-12-27T12:09+00:00",
+"sport": "football",
+"snippet": "Ο Ολυμπιακός έχει εντάξει στη μεταγραφική του λίστα τον Τζιγκί Κοϊτά, για τον οποίο αναμένεται να κινηθεί τις επόμενες ημέρες.",
+"also": [],
+"id": "acdb41457358"
+},
 {
 "title": "Ολυμπιακός: Αρέσει στους Πειραιώτες ο Κοϊτά",
 "url": "https://www.novasports.gr/sport/podosfairo/event/super-league-1/article/15311638/olympiakos-aresei-stous-peiraiotes-o-koita/",
@@ -5068,18 +5080,6 @@
 }
 ],
 "id": "f2b1ed52d673"
-},
-{
-"title": "Ολυμπιακός : Ο Ζότα δίνει λόγο να παίξει ο Γιάρεμτσουκ",
-"url": "https://sportime.gr/olimpiakos/olimpiakos-o-zota-dini-logo-na-pexi-o-giaremtsouk?utm_source=rss&utm_medium=feed&utm_campaign=feed_all",
-"source": "sportime",
-"source_name": "Sportime",
-"official": false,
-"published": "2026-12-23T12:24+00:00",
-"sport": "general",
-"snippet": "Ο Γιάρεμτσουκ επιστρέφει για το Ολυμπιακός – ΑΕΚ. Οι πάσες που πήγαν χαμένες με την Τσέλιε και η αντιστροφή των ρόλων με τον Ζότα στο Περιστέρι.",
-"also": [],
-"id": "8f05fc4edcb6"
 }
 ]
 }
