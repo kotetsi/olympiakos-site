@@ -1,7 +1,19 @@
 {
-"generated_at": "2026-12-28T12:09:49+00:00",
+"generated_at": "2026-12-28T12:25:22+00:00",
 "count": 400,
 "items": [
+{
+"title": "Πρόσφεραν δώρα και χαμόγελα οι παίκτες του Ολυμπιακού",
+"url": "http://www.sport-fm.gr/article/5170381",
+"source": "sport-fm",
+"source_name": "Sport FM",
+"official": false,
+"published": "2026-12-28T12:12+00:00",
+"sport": "general",
+"snippet": "Επίσκεψη του Ολυμπιακού στο Ιατρικό Κέντρο Αθηνών, μοιράζοντας δώρα, χαμόγελα και ευχές στους μικρούς ασθενείς.",
+"also": [],
+"id": "fdb0bedd2f0b"
+},
 {
 "title": "Νικολακόπουλος: «Η τιμωρία του Τικνιζιάν και ο αριστερός μπακ που έρχεται στον Ολυμπιακό»",
 "url": "http://www.sport-fm.gr/article/5170376",
@@ -4990,18 +5002,6 @@
 "snippet": "Ο ΣΚΑΪ αποκτά τα τηλεοπτικά δικαιώματα της Euroleague για την πενταετία 2028-2033, με αστρονομικά έσοδα για Ολυμπιακό και Παναθηναϊκό.",
 "also": [],
 "id": "1652ace9cb8a"
-},
-{
-"title": "Παναθηναϊκός - Ολυμπιακός: Πιθανά τρία ντέρμπι αιωνίων σε 11-12 μέρες",
-"url": "https://www.gazzetta.gr/football/superleague/2597805/panathinaikos-olympiakos-pithana-tria-ntermpi-aionion-se-11-12-meres",
-"source": "gazzetta",
-"source_name": "Gazzetta",
-"official": false,
-"published": "2026-12-23T19:15+00:00",
-"sport": "football",
-"snippet": "Το διάστημα 31 Γενάρη - 12 Φεβρουαρίου είναι πιθανό να γίνουν τρία ντέρμπι Ολυμπιακός - Παναθηναϊκός.",
-"also": [],
-"id": "55ec0299ba87"
 }
 ]
 }
