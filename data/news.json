@@ -1,7 +1,19 @@
 {
-"generated_at": "2026-12-28T00:59:01+00:00",
+"generated_at": "2026-12-28T01:14:24+00:00",
 "count": 400,
 "items": [
+{
+"title": "Χάνει Παναθηναϊκό, Ολυμπιακό ο Μπάλντουιν για τη Μακάμπι",
+"url": "http://www.sport-fm.gr/article/5170279",
+"source": "sport-fm",
+"source_name": "Sport FM",
+"official": false,
+"published": "2026-12-28T00:53+00:00",
+"sport": "general",
+"snippet": "Απώλεια για τη Μακάμπι Τελ Αβίβ, η οποία θα αναγκαστεί να πορευτεί χωρίς τον Καμάρ Μπάλντουιν για τους επόμενους περίπου δύο μήνες.",
+"also": [],
+"id": "dd38b9c42bf6"
+},
 {
 "title": "Ολυμπιακός μεταγραφές: Θέλουν τον Πιρόλα στη Λάτσιο, αλλά με δανεισμό!",
 "url": "https://sportime.gr/podosfairo/olimpiakos-metagrafes-theloun-ton-pirola-sti-latsio-alla-me-danismo?utm_source=rss&utm_medium=feed&utm_campaign=feed_all",
@@ -5060,18 +5072,6 @@
 "snippet": "Ο Ιμανόλ Αλγουαθίλ έκανε γνωστές τις επιλογές του για την εξ αναβολής αναμέτρηση της 13ης αγωνιστικής στην Super League απέναντι στην ΑΕΚ (23/12, 20:00, ΕΡΑ…",
 "also": [],
 "id": "f733245b3f6b"
-},
-{
-"title": "Η ενδεκάδα της ΑΕΚ απέναντι στον Ολυμπιακό",
-"url": "https://www.ertsports.gr/super-league/i-endekada-tis-aek-apenanti-ston-olympiako-2/",
-"source": "ertsports",
-"source_name": "ERT Sports",
-"official": false,
-"published": "2026-12-23T16:55+00:00",
-"sport": "football",
-"snippet": "Ο Μάρκο Νίκολιτς έκανε γνωστές τις επιλογές του για το ντέρμπι της εξ αναβολής 13ης αγωνιστικής της Super League (23/12, 20:00, ΕΡΑ ΣΠΟΡ). The post Η ενδεκάδα…",
-"also": [],
-"id": "3dd295b7abd2"
 }
 ]
 }
