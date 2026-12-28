@@ -1,5 +1,5 @@
 {
- "checked_at": "2026-12-28T01:29:33+00:00",
+ "checked_at": "2026-12-28T01:44:44+00:00",
  "sources": {
   "olympiacos-org": {
    "name": "Olympiacos.org",
@@ -27,7 +27,7 @@
     {
      "feed": "https://www.sdna.gr/latest.xml",
      "raw": 20,
-     "newest": "2026-12-28T01:25"
+     "newest": "2026-12-28T01:43"
     }
    ]
   },
@@ -68,7 +68,7 @@
     "https://www.sport-fm.gr/list/2.feed",
     "https://www.sport-fm.gr/list/3.feed"
    ],
-   "items": 7,
+   "items": 8,
    "errors": [],
    "diag": [
     {
@@ -79,7 +79,7 @@
     {
      "feed": "https://www.sport-fm.gr/list/2.feed",
      "raw": 20,
-     "newest": "2026-12-27T23:15"
+     "newest": "2026-12-28T00:53"
     },
     {
      "feed": "https://www.sport-fm.gr/list/3.feed",
