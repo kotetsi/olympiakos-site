@@ -1,14 +1,38 @@
 {
-"generated_at": "2026-12-28T07:50:22+00:00",
+"generated_at": "2026-12-28T08:05:48+00:00",
 "count": 400,
 "items": [
+{
+"title": "«Χαλασμός» σε πέντε θέσεις τον Γενάρη - Τα στοιχεία που φέρνει ο Λόιντ | ΟΣΦΠ Q&A by Interwetten",
+"url": "https://www.gazzetta.gr/football/superleague/2598465/halasmos-se-pente-theseis-ton-genari-ta-stoiheia-poy-fernei-o-loint",
+"source": "gazzetta",
+"source_name": "Gazzetta",
+"official": false,
+"published": "2026-12-28T08:00+00:00",
+"sport": "football",
+"snippet": "Συντονιστείτε στις 15:45 στο QnA του Ολυμπιακού με τους Αλέξη Βιρβίλη και Παναγιώτη Ραμαντάνη να απαντούν σε όλες τις ερωτήσεις των φιλάθλων των «Ερυθρόλευκων».",
+"also": [],
+"id": "560f5d31a361"
+},
+{
+"title": "Στο σημερινό Center Fox ζωντανά ο Παναγιώτης Φασούλας, ο Παναθηναϊκός που άλωσε την Πυλαία & ο Ολυμπιακός που πήρε Λόιντ",
+"url": "https://www.sdna.gr/genikes-eidiseis/1500734_sto-simerino-center-fox-zontana-o-panagiotis-fasoylas-o-panathinaikos-poy",
+"source": "sdna",
+"source_name": "SDNA",
+"official": false,
+"published": "2026-12-28T07:55+00:00",
+"sport": "general",
+"snippet": "Δείτε στη σημερινή εκπομπή με τον Βασίλη Βέργη, ζωντανά για όλα ο νέος πρόεδρος της ΕΟΚ, Παναγιώτης Φασούλας, ο απόηχος της νίκης του Παναθηναϊκού...",
+"also": [],
+"id": "f174c7c4f1a0"
+},
 {
 "title": "«Δεν θα απαντήσει ο Ολυμπιακός στις δηλώσεις Μεντιλίμπαρ, αναμονή για τις μεταγραφικές κινήσεις» (audio)",
 "url": "https://www.ertsports.gr/era-spor/den-tha-apantisei-o-olympiakos-stis-diloseis-mentilimpar-anamoni-gia-tis-metagrafikes-kiniseis-audio/",
 "source": "ertsports",
 "source_name": "ERT Sports",
 "official": false,
-"published": "2026-12-28T07:30+00:00",
+"published": "2026-12-28T07:38+00:00",
 "sport": "football",
 "snippet": "O πρώην προπονητής του Ολυμπιακού Χοσέ Λουίς Μεντιλίμπαρ σε δηλώσεις του παραδέχτηκε πως οι Πειραιώτες του έκαναν παρεμβάσεις, όμως η διοίκηση δεν θα του…",
 "also": [],
@@ -5032,46 +5056,6 @@
 "snippet": "Η Καλαμάτα επικράτησε με 1-0 της Κηφισιάς στη Λεωφόρο με πέναλτι στην τελευταία φάση και θα αντιμετωπίσει τον Ολυμπιακό στο Κύπελλο Ελλάδας.",
 "also": [],
 "id": "c16ed5d5fdd8"
-},
-{
-"title": "Συμπλήρωσε το καρέ του Final 4 Κυπέλλου Γυναικών ο Ολυμπιακός",
-"url": "http://www.sport-fm.gr/article/5169694",
-"source": "sport-fm",
-"source_name": "Sport FM",
-"official": false,
-"published": "2026-12-23T17:13+00:00",
-"sport": "basket",
-"snippet": "Μετά τον Παναθηναϊκό, τον Αθηναϊκό και τον Πρωτέα Βούλας, ο Ολυμπιακός έγινε η τέταρτη ομάδα του Final 4 του Κυπέλλου μπάσκετ Γυναικών.",
-"also": [
-{
-"source": "ertsports",
-"source_name": "ERT Sports",
-"url": "https://www.ertsports.gr/mpasket/o-olympiakos-symplirose-tin-tetrada-sto-final-4-tou-kypellou-gynaikon/",
-"title": "Ο Ολυμπιακός συμπλήρωσε την τετράδα στο Final 4 του Κυπέλλου Γυναικών",
-"published": "2026-12-23T17:28+00:00"
-}
-],
-"id": "a473cd0e8a12"
-},
-{
-"title": "ΑΕΚ: Γιατί ο Μάνταλος έμεινε εκτός αποστολής στο ντέρμπι με τον Ολυμπιακό",
-"url": "https://www.gazzetta.gr/football/superleague/2597760/aek-giati-o-mantalos-emeine-ektos-apostolis-sto-ntermpi-me-ton",
-"source": "gazzetta",
-"source_name": "Gazzetta",
-"official": false,
-"published": "2026-12-23T17:08+00:00",
-"sport": "football",
-"snippet": "Για λόγους αδιαθεσίας, ο Πέτρος Μάνταλος αποκλείστηκε από την αποστολή της ΑΕΚ για το ντέρμπι με τον Ολυμπιακό στο Φάληρο.",
-"also": [
-{
-"source": "sport-fm",
-"source_name": "Sport FM",
-"url": "http://www.sport-fm.gr/article/5169696",
-"title": "ΑΕΚ: Εκτός αποστολής στο ντέρμπι ο Μάνταλος",
-"published": "2026-12-23T17:19+00:00"
-}
-],
-"id": "eb8a66d504b4"
 }
 ]
 }
