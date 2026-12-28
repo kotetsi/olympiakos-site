@@ -1,7 +1,19 @@
 {
-"generated_at": "2026-12-28T16:13:37+00:00",
+"generated_at": "2026-12-28T16:28:50+00:00",
 "count": 400,
 "items": [
+{
+"title": "Ολυμπιακός: Στο προσκήνιο ο Λούκα Πελεγκρίνι για το αριστερό άκρο της άμυνας",
+"url": "https://www.metrosport.gr/olympiakos-sto-proskinio-o-loyka-pelegkrini-gia-to-aristero-akro-tis-amynas-1338518",
+"source": "metrosport",
+"source_name": "Metrosport",
+"official": false,
+"published": "2026-12-28T16:10+00:00",
+"sport": "football",
+"snippet": "Στο μεταγραφικό στόχαστρο του Ολυμπιακού βρίσκεται ο Λούκα Πελεγκρίνι, με τους «ερυθρόλευκους» να εξετάζουν την προοπτική απόκτησης του 27χρονου ...",
+"also": [],
+"id": "690191f5a9ca"
+},
 {
 "title": "Ολυμπιακός: Οι χειμερινές μεταγραφές που άλλαξαν την ιστορία μιας σεζόν (vid)",
 "url": "https://www.sdna.gr/podosfairo/1500852_olympiakos-oi-heimerines-metagrafes-poy-allaxan-tin-istoria-mias-sezon-vid",
@@ -4959,18 +4971,6 @@
 "snippet": "Πριν την ισοφάριση του Ρότα, η ΑΕΚ ζήτησε πέναλτι για χέρι του Μπρούνο, με τον Στίλερ να πηγαίνει στο VAR και να καταλογίζει φάουλ για σπρώξιμο του Γιόβιτς.",
 "also": [],
 "id": "fa4392dd6941"
-},
-{
-"title": "Χαμός μετά το 1-1 του Ρότα: Έβγαλε τη φανέλα, έδειξε το σήμα στους οπαδούς και προκλήθηκε γενικευμένη σύρραξη",
-"url": "http://www.sport-fm.gr/article/5169740",
-"source": "sport-fm",
-"source_name": "Sport FM",
-"official": false,
-"published": "2026-12-23T20:07+00:00",
-"sport": "football",
-"snippet": "Μεγάλη ένταση επικράτησε στο «Γ. Καραϊσκάκης» αμέσως μετά την ισοφάριση του Ρότα, που έβγαλε φανέλα, έδειξε το σήμα της ΑΕΚ στους οπαδούς του Ολυμπιακού και…",
-"also": [],
-"id": "5780b756bb98"
 }
 ]
 }
