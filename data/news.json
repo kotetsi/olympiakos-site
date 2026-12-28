@@ -1,7 +1,19 @@
 {
-"generated_at": "2026-12-28T23:04:15+00:00",
+"generated_at": "2026-12-28T23:19:26+00:00",
 "count": 400,
 "items": [
+{
+"title": "Ο Λόιντ επέλεξε το νούμερο που θα φοράει στον Ολυμπιακό",
+"url": "https://www.sdna.gr/mpasket/1500941_o-loint-epelexe-noymero-poy-tha-foraei-ston-olympiako",
+"source": "sdna",
+"source_name": "SDNA",
+"official": false,
+"published": "2026-12-28T23:14+00:00",
+"sport": "basket",
+"snippet": "Ο Τζόρνταν Λόιντ αποτελεί το τελευταίο μεταγραφικό απόκτημα της ομάδας μπάσκετ του Ολυμπιακού, με τον Αμερικανό να επιλέγει τον αριθμό που θα φοράει...",
+"also": [],
+"id": "6d16cfd0baf0"
+},
 {
 "title": "Με το «10» στη φανέλα του ο Λόιντ στον Ολυμπιακό",
 "url": "http://www.sport-fm.gr/article/5170439",
@@ -4959,18 +4971,6 @@
 "snippet": "Ο Ιμανόλ Αλγουαθίλ στάθηκε στην απώλεια της νίκης στις καθυστερήσεις, αποκάλυψε πως τρεις αλλαγές έγιναν αναγκαστικά λόγω τραυματισμών και άφησε αιχμές για…",
 "also": [],
 "id": "31a7799304a7"
-},
-{
-"title": "Ολυμπιακός – ΑΕΚ: Μάλωσαν σαν τα κοκόρια Ρέτσος και Ρότα – Δεν είναι καινούργια ιστορία!",
-"url": "https://sportime.gr/podosfairo/olimpiakos-aek-malosan-san-ta-kokoria-retsos-ke-rota-den-ine-kenourgia-istoria?utm_source=rss&utm_medium=feed&utm_campaign=feed_all",
-"source": "sportime",
-"source_name": "Sportime",
-"official": false,
-"published": "2026-12-23T21:31+00:00",
-"sport": "football",
-"snippet": "Μεγάλη ένταση μεταξύ Παναγιώτη Ρέτσου και Λάζαρου Ρότα μετά τον πανηγυρισμό του μπακ της ΑΕΚ στο Καραϊσκάκης. Οι σχέσεις των δύο διεθνών.",
-"also": [],
-"id": "b9e23386231d"
 }
 ]
 }
