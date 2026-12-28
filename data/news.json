@@ -1,7 +1,19 @@
 {
-"generated_at": "2026-12-28T18:17:46+00:00",
+"generated_at": "2026-12-28T18:30:35+00:00",
 "count": 400,
 "items": [
+{
+"title": "Ντόρσεϊ: Παρέμεινε στη λίστα του Ολυμπιακού στη EuroLeague",
+"url": "https://www.gazzetta.gr/basketball/euroleague/2598713/ntorsei-paremeine-sti-lista-toy-olympiakoy-sti-euroleague",
+"source": "gazzetta",
+"source_name": "Gazzetta",
+"official": false,
+"published": "2026-12-28T18:20+00:00",
+"sport": "basket",
+"snippet": "Ο Τάιλερ Ντόρσεϊ παρέμεινε στο ρόστερ του Ολυμπιακού το οποίο είναι δηλωμένο στη EuroLeague.",
+"also": [],
+"id": "a33df87385d3"
+},
 {
 "title": "Η παρακάμερα της άνετης νίκης του Ολυμπιακού κόντρα στην Μύκονο (vid)",
 "url": "https://www.sdna.gr/mpasket/1500832_i-parakamera-tis-anetis-nikis-toy-olympiakoy-kontra-stin-mykono-vid",
@@ -4959,18 +4971,6 @@
 "snippet": "Ο Μάριος Ηλιόπουλος βγήκε στον αγωνιστικό χώρο του «Γεώργιος Καραϊσκάκης» μετά την ισοπαλία της ΑΕΚ με τον Ολυμπιακό και μεταξύ άλλων αγκάλιασε τον σκόρερ της…",
 "also": [],
 "id": "2f9eb6fd4995"
-},
-{
-"title": "Ολυμπιακός – ΑΕΚ 1-1: Ο Ρότα κράτησε ζωντανή την Ένωση και έκανε δώρο στον Παναθηναϊκό!",
-"url": "https://sportime.gr/podosfairo/olimpiakos-aek-1-1-o-rota-kratise-zontani-tin-enosi-ke-ekane-doro-ston-panathinaiko?utm_source=rss&utm_medium=feed&utm_campaign=feed_all",
-"source": "sportime",
-"source_name": "Sportime",
-"official": false,
-"published": "2026-12-23T20:15+00:00",
-"sport": "football",
-"snippet": "Ο Ολυμπιακός κρατούσε τη νίκη μέχρι το 97', αλλά ο Λάζαρος Ρότα ισοφάρισε για την ΑΕΚ, με τον Παναθηναϊκό να ξεφεύγει στο +6 από την κορυφή του ανταγωνισμού.",
-"also": [],
-"id": "0aed41407e6f"
 }
 ]
 }
