@@ -1,7 +1,43 @@
 {
-"generated_at": "2026-12-28T09:06:43+00:00",
+"generated_at": "2026-12-28T09:21:58+00:00",
 "count": 400,
 "items": [
+{
+"title": "«Ολυμπιακός και Άγιαξ ρώτησαν για τον Πελεγκρίνι της Λάτσιο»",
+"url": "http://www.sport-fm.gr/article/5170352",
+"source": "sport-fm",
+"source_name": "Sport FM",
+"official": false,
+"published": "2026-12-28T09:09+00:00",
+"sport": "general",
+"snippet": "Δημοσίευμα από την Ιταλία αναφέρει πως ο Ολυμπιακός εξετάζει την περίπτωση του Λούκα Πελεγκρίνι της Λάτσιο.",
+"also": [],
+"id": "be0ee03c4a95"
+},
+{
+"title": "ΑΕΚ: Ο Ολυμπιακός έχει πιο πολλές νίκες στα Λιόσια",
+"url": "https://sportime.gr/aek/aek-angelopoulos-liosia-eisitiria-olympiakos?utm_source=rss&utm_medium=feed&utm_campaign=feed_all",
+"source": "sportime",
+"source_name": "Sportime",
+"official": false,
+"published": "2026-12-28T09:02+00:00",
+"sport": "general",
+"snippet": "Ο Ολυμπιακός νίκησε ξανά στη SUNEL Arena. Τι αξίζει να κάνει η ΑΕΚ για όσους πλήρωσαν να τη δουν με τη Δόξα Λευκάδας και τον Κολοσσό στα Λιόσια.",
+"also": [],
+"id": "a6a4c1dc2bdc"
+},
+{
+"title": "Σταματέλος: «Κοιτά για εξτρέμ ο Ολυμπιακός, ψάχνονται οι εκπρόσωποι του Μπρούνο»",
+"url": "http://www.sport-fm.gr/article/5170349",
+"source": "sport-fm",
+"source_name": "Sport FM",
+"official": false,
+"published": "2026-12-28T09:00+00:00",
+"sport": "general",
+"snippet": "Το ρεπορτάζ του Ολυμπιακού από τον Νίκο Σταματέλο.",
+"also": [],
+"id": "647ab281129d"
+},
 {
 "title": "Ολυμπιακός: Τι σημαίνει για τον Λόιντ αν παίξει ο Τζόουνς",
 "url": "https://sportime.gr/olimpiakos/olympiakos-loynt-tzoouns-oktada-gbl?utm_source=rss&utm_medium=feed&utm_campaign=feed_all",
@@ -4982,50 +5018,6 @@
 }
 ],
 "id": "706b3e262ecf"
-},
-{
-"title": "Ολυμπιακός – ΑΕΚ: Τραυματίστηκε και έγινε αναγκαστική αλλαγή ο Φορτούνης (video)",
-"url": "https://www.novasports.gr/sport/podosfairo/event/super-league-1/article/15306717/olympiakos-aek-traymatistike-kai-egine-anagkastiki-allagi-o-fortounis-video/",
-"source": "novasports",
-"source_name": "Novasports",
-"official": false,
-"published": "2026-12-23T18:13+00:00",
-"sport": "football",
-"snippet": "Μόλις 12 λεπτά πρόλαβε να αγωνιστεί στο εξ’ αναβολής ντέρμπι του Ολυμπιακού με την ΑΕΚ, για τη 13η αγωνιστική της Stoiximan Super League, ο Κώστας Φορτούνης. Ο…",
-"also": [
-{
-"source": "sportday",
-"source_name": "Sportday",
-"url": "https://sportday.gr/podosfairo/369577_olympiakos-aek-anagkastiki-allagi-o-fortounis.html",
-"title": "Ολυμπιακός-ΑΕΚ: Αναγκαστική αλλαγή ο Φορτούνης",
-"published": "2026-12-23T18:22+00:00"
-}
-],
-"id": "203717025ecd"
-},
-{
-"title": "Ολυμπιακός-ΑΕΚ: Ο λόγος που έμεινε εκτός ο Μάνταλος",
-"url": "https://sportday.gr/podosfairo/369571_olympiakos-aek-o-logos-pou-emeine-ektos-o-mantalos.html",
-"source": "sportday",
-"source_name": "Sportday",
-"official": false,
-"published": "2026-12-23T18:13+00:00",
-"sport": "football",
-"snippet": "Ο Πέτρος Μάνταλος θα απουσιάσει από το Ολυμπιακός - ΑΕΚ (23/12, 20:00), για τη 13η αγωνιστική της Stoiximan Super League. Γιατί έμεινε εκτός ο Έλληνας μέσος;",
-"also": [],
-"id": "ec955472165f"
-},
-{
-"title": "Χριστοφιλέας: «Οι πιθανότητες μας με τον Ολυμπιακό είναι πολύ λίγες αλλά υπάρχουν»-Το δώρο του Γκεσάν... on camera",
-"url": "http://www.sport-fm.gr/article/5169705",
-"source": "sport-fm",
-"source_name": "Sport FM",
-"official": false,
-"published": "2026-12-23T17:56+00:00",
-"sport": "general",
-"snippet": "Οι δηλώσεις του προπονητή της Καλαμάτας στον ΣΠΟΡ FM TV μετά την πρόκριση στα προημιτελικά του Superbet Κυπέλλου Ελλάδος.",
-"also": [],
-"id": "403161fd6086"
 }
 ]
 }
