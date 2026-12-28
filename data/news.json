@@ -1,7 +1,31 @@
 {
-"generated_at": "2026-12-28T20:17:08+00:00",
+"generated_at": "2026-12-28T20:32:21+00:00",
 "count": 400,
 "items": [
+{
+"title": "Ολυμπιακός: Προσφέρει 4 εκατ. ευρώ για Ινόχο σύμφωνα με τους Ισπανούς",
+"url": "https://www.gazzetta.gr/football/superleague/2598735/olympiakos-prosferei-4-ekat-eyro-gia-inoho-symfona-me-toys-ispanoys",
+"source": "gazzetta",
+"source_name": "Gazzetta",
+"official": false,
+"published": "2026-12-28T20:31+00:00",
+"sport": "football",
+"snippet": "Νεότερες ισπανικές πηγές μεταφέρουν τα δεδομένα της υπόθεσης του Ισπανού αριστερού μπακ που θέλει να κλείσει ο Ολυμπιακός για τον Γενάρη.",
+"also": [],
+"id": "9ba5d649a9dc"
+},
+{
+"title": "Τσανάκας: «Έντονος μεταγραφικός Γενάρης για τον Ολυμπιακό»",
+"url": "http://www.sport-fm.gr/article/5170426",
+"source": "sport-fm",
+"source_name": "Sport FM",
+"official": false,
+"published": "2026-12-28T20:31+00:00",
+"sport": "football",
+"snippet": "Τα τελευταία νέα του Ολυμπιακού από τον Γιώργο Τσανάκα στον bwinΣΠΟΡ FM 94,6.",
+"also": [],
+"id": "9c8b223a0f7e"
+},
 {
 "title": "Κράξιμο για Ολυμπιακό-Βεζένκοφ στην Τουρκία: «Πρέπει να υπάρχει λίγη αθλητική ηθική στον άνθρωπο»",
 "url": "https://www.sdna.gr/mpasket/1500897_kraximo-gia-olympiako-bezenkof-stin-toyrkia-prepei-na-yparhei-ligi-athlitiki-ithiki",
@@ -4939,30 +4963,6 @@
 "snippet": "Η ισοπαλία στο «Γεώργιος Καραϊσκάκης» ανάμεσα στον Ολυμπιακό και την ΑΕΚ είχε ως ευνοημένο τον Παναθηναϊκό. Οι «πράσινοι» διατηρήθηκαν στην πρώτη θέση της…",
 "also": [],
 "id": "a3ba931e8e93"
-},
-{
-"title": "Ολυμπιακός: Ποιους παίκτες «φωτογράφισε» ο Αλγουαθίλ μετά το 1-1 με την ΑΕΚ!",
-"url": "https://sportime.gr/podosfairo/olimpiakos-pious-pektes-fotografise-o-algouathil-meta-to-1-1-me-tin-aek?utm_source=rss&utm_medium=feed&utm_campaign=feed_all",
-"source": "sportime",
-"source_name": "Sportime",
-"official": false,
-"published": "2026-12-23T20:47+00:00",
-"sport": "football",
-"snippet": "Ο Ιμανόλ Αλγουαθίλ άφησε αιχμές για συγκεκριμένους παίκτες του Ολυμπιακού μετά την ισοπαλία με την ΑΕΚ. Ποιους ενδεχομένως είχε στο μυαλό του.",
-"also": [],
-"id": "169df06d0cce"
-},
-{
-"title": "Η κριτική της ΑΕΚ: Από μοιραίος, πρωταγωνιστής ο Ρότα - Εξαιρετικοί Μουκουντί-Ρέλβας, κομβική η αλλαγή Βάργκα",
-"url": "https://www.sdna.gr/podosfairo/1499761_i-kritiki-tis-aek-apo-moiraios-protagonistis-o-rota-exairetikoi-moykoynti-relbas",
-"source": "sdna",
-"source_name": "SDNA",
-"official": false,
-"published": "2026-12-23T20:45+00:00",
-"sport": "football",
-"snippet": "Το SDNA αναλύει την απόδοση των παικτών της ΑΕΚ στο ντέρμπι με τον Ολυμπιακό στο Γ. Καραϊσκάκης.",
-"also": [],
-"id": "aa7a9202b18c"
 }
 ]
 }
