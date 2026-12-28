@@ -1,5 +1,5 @@
 {
-"generated_at": "2026-12-28T21:33:08+00:00",
+"generated_at": "2026-12-28T21:48:19+00:00",
 "count": 400,
 "items": [
 {
@@ -23,7 +23,15 @@
 "published": "2026-12-28T21:22+00:00",
 "sport": "basket",
 "snippet": "Δείτε το νούμερο που επέλεξε ο Τζόρνταν Λόιντ στον Ολυμπιακό και δεν είναι κανένα από τα... αγαπημένα του.",
-"also": [],
+"also": [
+{
+"source": "novasports",
+"source_name": "Novasports",
+"url": "https://www.novasports.gr/sport/mpasket/event/euroleague/article/15313858/olympiakos-to-noumero-pou-tha-fora-o-tzorntan-loint/",
+"title": "Ολυμπιακός: Το νούμερο που θα φορά ο Τζόρνταν Λόιντ",
+"published": "2026-12-28T21:38+00:00"
+}
+],
 "id": "ea48a85a3632"
 },
 {
