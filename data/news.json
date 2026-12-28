@@ -1,7 +1,19 @@
 {
-"generated_at": "2026-12-28T16:28:50+00:00",
+"generated_at": "2026-12-28T16:44:02+00:00",
 "count": 400,
 "items": [
+{
+"title": "Βιρβίλης στο QnA του Ολυμπιακού by Interwetten: «Ιδανική επιλογή για τον ΟΣΦΠ ο Βάργκας»",
+"url": "https://www.gazzetta.gr/football/superleague/2598692/birbilis-sto-qna-toy-olympiakoy-interwetten-idaniki-epilogi-gia-ton",
+"source": "gazzetta",
+"source_name": "Gazzetta",
+"official": false,
+"published": "2026-12-28T16:42+00:00",
+"sport": "football",
+"snippet": "Ο Αλέξης Βιρβίλης ανέλυσε στο QnA του Ολυμπιακού by Interwetten την ιδανική επιλογή για παίκτη στα εξτρέμ ενόψει Ιανουαρίου, ο οποίος δεν είναι άλλος από τον…",
+"also": [],
+"id": "6e648e712b27"
+},
 {
 "title": "Ολυμπιακός: Στο προσκήνιο ο Λούκα Πελεγκρίνι για το αριστερό άκρο της άμυνας",
 "url": "https://www.metrosport.gr/olympiakos-sto-proskinio-o-loyka-pelegkrini-gia-to-aristero-akro-tis-amynas-1338518",
@@ -4959,18 +4971,6 @@
 "snippet": "Ο Λάζαρος Ρότα ισοφάρισε στο 90+8' του ντέρμπι της ΑΕΚ με τον Ολυμπιακό, με τον VAR να πιστώνει το γκολ και τον διεθνή μπακ να πανηγυρίζει έξαλλα.",
 "also": [],
 "id": "49e6972d4c14"
-},
-{
-"title": "Ολυμπιακός - ΑΕΚ: Η Ένωση ζήτησε πέναλτι για χέρι του Μπρούνο, ο Στίλερ στο VAR έδωσε φάουλ για σπρώξιμο του Γιόβιτς",
-"url": "https://www.gazzetta.gr/football/superleague/2597821/olympiakos-aek-i-enosi-zitise-penalti-gia-heri-toy-mproyno-o-stiler",
-"source": "gazzetta",
-"source_name": "Gazzetta",
-"official": false,
-"published": "2026-12-23T20:11+00:00",
-"sport": "football",
-"snippet": "Πριν την ισοφάριση του Ρότα, η ΑΕΚ ζήτησε πέναλτι για χέρι του Μπρούνο, με τον Στίλερ να πηγαίνει στο VAR και να καταλογίζει φάουλ για σπρώξιμο του Γιόβιτς.",
-"also": [],
-"id": "fa4392dd6941"
 }
 ]
 }
