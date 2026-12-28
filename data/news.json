@@ -1,7 +1,31 @@
 {
-"generated_at": "2026-12-28T13:56:32+00:00",
+"generated_at": "2026-12-28T14:11:53+00:00",
 "count": 400,
 "items": [
+{
+"title": "Ολυμπιακός: Με ήττα στο ΟΑΚΑ χάνει τη δεύτερη θέση",
+"url": "https://sportime.gr/olimpiakos/olympiakos-bartzokas-oaka-defteri-thesi?utm_source=rss&utm_medium=feed&utm_campaign=feed_all",
+"source": "sportime",
+"source_name": "Sportime",
+"official": false,
+"published": "2026-12-28T13:57+00:00",
+"sport": "general",
+"snippet": "Ο Ολυμπιακός χάνει τη δεύτερη θέση αν ηττηθεί στο ΟΑΚΑ. Πότε ο Γιώργος Μπαρτζώκας πάει στην Πυλαία και πότε στο αήττητο στην έδρα του Περιστέρι.",
+"also": [],
+"id": "8544a29843b0"
+},
+{
+"title": "Το οικογενειακό κλίμα στη SUNEL Arena που συνοδεύτηκε με «ερυθρόλευκη» νίκη: Η παρακάμερα του αγώνα Ολυμπιακός-Μύκονος",
+"url": "http://www.sport-fm.gr/article/5170394",
+"source": "sport-fm",
+"source_name": "Sport FM",
+"official": false,
+"published": "2026-12-28T13:51+00:00",
+"sport": "general",
+"snippet": "Δείτε την παρακάμερα που ανήρτησε στο κανάλι της στο Youtube η ΚΑΕ Ολυμπιακός από τη νίκη των «ερυθρόλευκων» επί της Μυκόνου.",
+"also": [],
+"id": "a87a3f3d6829"
+},
 {
 "title": "KAE Oλυμπιακός: Οι “ερυθρόλευκοι” μοίρασαν δώρα και χαμόγελα στο Ιατρικό Κέντρο Αθηνών",
 "url": "https://www.ertsports.gr/mpasket/kae-olympiakos-oi-erythroleykoi-moirasan-dora-kai-xamogela-sto-iatriko-kentro-athinon/",
@@ -4955,38 +4979,6 @@
 "snippet": "Η ΑΕΚ δεν άξιζε να χάσει στο Καραϊσκάκη και ο Ρότα απέδωσε δικαιοσύνη με μπάζερ μπίτερ! Το 1-1 αφήνει ζωντανή την Ένωση και στέλνει τον Παναθηναϊκό...",
 "also": [],
 "id": "3dcda3026bb0"
-},
-{
-"title": "Superleague, η βαθμολογία: Ο Ολυμπιακός στο -6 από την κορυφή, στο -8 η ΑΕΚ!",
-"url": "https://www.gazzetta.gr/football/superleague/2597817/superleague-i-bathmologia-o-olympiakos-sto-6-apo-tin-koryfi-sto-8-i",
-"source": "gazzetta",
-"source_name": "Gazzetta",
-"official": false,
-"published": "2026-12-23T20:00+00:00",
-"sport": "football",
-"snippet": "Μετά την ισοπαλία θρίλερ στο Φάληρο και με όλες τις ομάδες πλέον να έχουν τα ίδια ματς, ο πρωτοπόρος Παναθηναϊκός είναι στο +6 από τους Πειραιώτες και στο +8…",
-"also": [],
-"id": "c8ca64bc1fc5"
-},
-{
-"title": "Ολυμπιακός – ΑΕΚ 1-1: Γκολ ο Ρότα – Ένταση στο «Γ. Καραϊσκάκης»!",
-"url": "https://www.novasports.gr/sport/podosfairo/event/super-league-1/article/15307060/olympiakos-aek-1-1-gkol-o-rota-entasi-sto-g-karaiskakis/",
-"source": "novasports",
-"source_name": "Novasports",
-"official": false,
-"published": "2026-12-23T20:00+00:00",
-"sport": "football",
-"snippet": "Με γκολ του Ρότα στο 90+8΄ η ΑΕΚ έφυγε με τον βαθμό από την έδρα του Ολυμπιακού, στο εξ αναβολής ντέρμπι της 13ης αγωνιστικής της Stoiximan Super League! O…",
-"also": [
-{
-"source": "gazzetta",
-"source_name": "Gazzetta",
-"url": "https://www.gazzetta.gr/football/superleague/2597833/olympiakos-aek-i-entasi-ston-agonistiko-horo-meta-gkol-toy-rota",
-"title": "Ολυμπιακός - ΑΕΚ: Η ένταση στον αγωνιστικό χώρο μετά το γκολ του Ρότα",
-"published": "2026-12-23T20:40+00:00"
-}
-],
-"id": "26effc40ced7"
 }
 ]
 }
