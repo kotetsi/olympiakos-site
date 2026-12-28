@@ -1,7 +1,19 @@
 {
-"generated_at": "2026-12-28T06:34:24+00:00",
+"generated_at": "2026-12-28T06:49:37+00:00",
 "count": 400,
 "items": [
+{
+"title": "Ολυμπιακός: Ο Νους και ο +1 εξτρέμ, τα δεδομένα για μπακ και χαφ",
+"url": "http://www.sport-fm.gr/article/5170309",
+"source": "sport-fm",
+"source_name": "Sport FM",
+"official": false,
+"published": "2026-12-28T06:39+00:00",
+"sport": "football",
+"snippet": "Ο Ολυμπιακός ξεκαθαρίζει τους μεταγραφικούς του στόχους και κινείται για τη χειμερινή του ενίσχυση.",
+"also": [],
+"id": "1047171e4b9a"
+},
 {
 "title": "Ολυμπιακός: Το πάγιο μεταγραφικό ρίσκο των «ερυθρόλευκων»",
 "url": "https://sportday.gr/podosfairo/369814_olympiakos-to-pagio-metagrafiko-risko-ton-erythrolefkon.html",
@@ -5060,18 +5072,6 @@
 "snippet": "Η Καλαμάτα απέκλεισε την Κηφισιά με γκολ στο φινάλε και θα αντιμετωπίσει τον Ολυμπιακό στα προημιτελικά του Κυπέλλου Ελλάδας.",
 "also": [],
 "id": "b7999c4e69fa"
-},
-{
-"title": "Κύπελλο Ελλάδας: Ολυμπιακός - Kαλαμάτα στους «8», Ατρόμητος ή Αστέρας AKTOR στο δρόμο ΑΕΚ ή Άρη",
-"url": "https://www.gazzetta.gr/football/kypello-elladas/2597755/kypello-elladas-i-kalamata-sto-dromo-toy-olympiakoy-atromitos",
-"source": "gazzetta",
-"source_name": "Gazzetta",
-"official": false,
-"published": "2026-12-23T16:57+00:00",
-"sport": "football",
-"snippet": "Ο Αστέρας AKTOR απέκλεισε τον Κυπελλούχο ΟΦΗ και θα ανετιμωπίσει στην επόμενη φάση της διοργάνωσης τον Ατρόμητο, ενώ η Καλαμάτα θα βρεθεί στο δρόμο του…",
-"also": [],
-"id": "4da4f42c70b8"
 }
 ]
 }
