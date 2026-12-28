@@ -1,7 +1,31 @@
 {
-"generated_at": "2026-12-28T10:07:31+00:00",
+"generated_at": "2026-12-28T10:22:59+00:00",
 "count": 400,
 "items": [
+{
+"title": "Ολυμπιακός: Ρώτησε για τον Πελεγκρίνι της Λάτσιο",
+"url": "https://www.gazzetta.gr/football/superleague/2598615/olympiakos-rotise-gia-ton-pelegkrini-tis-latsio",
+"source": "gazzetta",
+"source_name": "Gazzetta",
+"official": false,
+"published": "2026-12-28T10:15+00:00",
+"sport": "football",
+"snippet": "Ο Ολυμπιακός έχει κάνει κίνηση για τον Λούκα Πελεγκρίνι της Λάτσιο, ο οποίος βρίσκεται στην πόρτα της εξόδου από τους Ιταλούς.",
+"also": [],
+"id": "0debedc1542b"
+},
+{
+"title": "Ολυμπιακός: Ρώτησε για τον Πελεγκρίνι η διοίκηση (pic)",
+"url": "https://www.novasports.gr/sport/podosfairo/event/super-league-1/article/15313176/olympiakos-rotise-gia-ton-pelegkrini-i-dioikisi-pic/",
+"source": "novasports",
+"source_name": "Novasports",
+"official": false,
+"published": "2026-12-28T10:10+00:00",
+"sport": "football",
+"snippet": "Σύμφωνα με δημοσιεύματα, οι Πειραιώτες έχουν εντάξει στη μεταγραφική τους λίστα το όνομα του 27χρονου μπακ της ιταλικής ομάδας και δεν αποκλείεται να κινηθούν…",
+"also": [],
+"id": "e3032ab647ae"
+},
 {
 "title": "Ολυμπιακός: Ιταλικό δημοσίευμα φέρνει στο προσκήνιο τον Λούκα Πελεγκρίνι της Λάτσιο",
 "url": "https://sportday.gr/podosfairo/369906_olympiakos-italiko-dimosievma-fernei-sto-proskinio-ton-louka-pelegkrini-tis-latsio.html",
@@ -4978,30 +5002,6 @@
 "snippet": "Τρελές αποδόσεις για τις κινήσεις του ελληνικού Big 4!",
 "also": [],
 "id": "286376b8eb3e"
-},
-{
-"title": "Ολυμπιακός - ΑΕΚ: «Χρυσή» αλλαγή ο Ρόκα, έκανε το 1-0 με κεφαλιά (vid)",
-"url": "https://www.gazzetta.gr/football/superleague/2597787/olympiakos-aek-hrysi-allagi-o-roka-ekane-1-0-me-kefalia-vid",
-"source": "gazzetta",
-"source_name": "Gazzetta",
-"official": false,
-"published": "2026-12-23T18:30+00:00",
-"sport": "football",
-"snippet": "Σε «χρυσή» αλλαγή εξελίχθηκε ο Γιοέλ Ρόκα, αφού με κεφαλιά άνοιξε το σκορ για τον Ολυμπιακό απέναντι στην ΑΕΚ.",
-"also": [],
-"id": "22a68648a4ac"
-},
-{
-"title": "Ολυμπιακός – ΑΕΚ: Μπήκε αλλαγή και σκόραρε ο Ρόκα!",
-"url": "https://www.novasports.gr/sport/podosfairo/event/super-league-1/article/15306762/olympiakos-aek-mpike-allagi-kai-skorare-o-roka/",
-"source": "novasports",
-"source_name": "Novasports",
-"official": false,
-"published": "2026-12-23T18:23+00:00",
-"sport": "football",
-"snippet": "Προβάδισμα για τον Ολυμπιακό έδωσε στο 20′ ο Ζοέλ Ρόκα, στο εξ αναβολής ντέρμπι με την ΑΕΚ για τη 13η αγωνιστική της Stoiximan Super League. Ο Ισπανός άσος…",
-"also": [],
-"id": "446ee15430db"
 }
 ]
 }
