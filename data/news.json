@@ -1,7 +1,19 @@
 {
-"generated_at": "2026-12-28T11:39:23+00:00",
+"generated_at": "2026-12-28T11:54:35+00:00",
 "count": 400,
 "items": [
+{
+"title": "Νικολακόπουλος: «Η τιμωρία του Τικνιζιάν και ο αριστερός μπακ που έρχεται στον Ολυμπιακό»",
+"url": "http://www.sport-fm.gr/article/5170376",
+"source": "sport-fm",
+"source_name": "Sport FM",
+"official": false,
+"published": "2026-12-28T11:38+00:00",
+"sport": "general",
+"snippet": "Ο Κώστας Νικολακόπουλος στον bwinΣΠΟΡ FM 94,6 για την τιμωρία του Τικνιζιάν, την αναμενόμενη απόκτηση αριστερού μπακ από τον Ολυμπιακό και τις δηλώσεις του…",
+"also": [],
+"id": "e1da7a208093"
+},
 {
 "title": "Ολυμπιακός: Πήρε τον Νους, θέλει και άλλον εξτρέμ",
 "url": "https://www.metrosport.gr/olympiakos-pire-ton-noys-thelei-kai-allon-extrem-1338469",
@@ -4990,18 +5002,6 @@
 "snippet": "Το διάστημα 31 Γενάρη - 12 Φεβρουαρίου είναι πιθανό να γίνουν τρία ντέρμπι Ολυμπιακός - Παναθηναϊκός.",
 "also": [],
 "id": "55ec0299ba87"
-},
-{
-"title": "Προημιτελικά Κυπέλλου: Παναθηναϊκός - ΠΑΟΚ και στο βάθος Ολυμπιακός",
-"url": "https://www.gazzetta.gr/football/kypello-elladas/2597795/proimitelika-kypelloy-panathinaikos-paok-kai-sto-bathos-olympiakos",
-"source": "gazzetta",
-"source_name": "Gazzetta",
-"official": false,
-"published": "2026-12-23T18:55+00:00",
-"sport": "football",
-"snippet": "Ο ΠΑΟΚ θα αντιμετωπίσει στα προημιτελικά του Κυπέλλου τον Παναθηναϊκό κι ο νικητής στα ημιτελικά τον Ολυμπιακό ή την Καλαμάτα. Οι ημερομηνίες των παιχνιδιών.",
-"also": [],
-"id": "deb20e116df3"
 }
 ]
 }
