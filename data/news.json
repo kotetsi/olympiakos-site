@@ -1,7 +1,19 @@
 {
-"generated_at": "2026-12-28T06:19:12+00:00",
+"generated_at": "2026-12-28T06:34:24+00:00",
 "count": 400,
 "items": [
+{
+"title": "Ολυμπιακός: Το πάγιο μεταγραφικό ρίσκο των «ερυθρόλευκων»",
+"url": "https://sportday.gr/podosfairo/369814_olympiakos-to-pagio-metagrafiko-risko-ton-erythrolefkon.html",
+"source": "sportday",
+"source_name": "Sportday",
+"official": false,
+"published": "2026-12-28T06:30+00:00",
+"sport": "football",
+"snippet": "Ο Ολυμπιακός έχει αποφασίσει πως δε θα «ξεφορτώνεται». Οι περιπτώσεις των Μπρούνο και Κλέιτον...",
+"also": [],
+"id": "ca64f8ce6e99"
+},
 {
 "title": "Χάνει Παναθηναϊκό, Ολυμπιακό ο Μπάλντουιν για τη Μακάμπι",
 "url": "http://www.sport-fm.gr/article/5170279",
@@ -5060,18 +5072,6 @@
 "snippet": "Ο Αστέρας AKTOR απέκλεισε τον Κυπελλούχο ΟΦΗ και θα ανετιμωπίσει στην επόμενη φάση της διοργάνωσης τον Ατρόμητο, ενώ η Καλαμάτα θα βρεθεί στο δρόμο του…",
 "also": [],
 "id": "4da4f42c70b8"
-},
-{
-"title": "Η ενδεκάδα του Ολυμπιακού απέναντι στην ΑΕΚ",
-"url": "https://www.ertsports.gr/super-league/i-endekada-tou-olympiakou-apenanti-stin-aek-2/",
-"source": "ertsports",
-"source_name": "ERT Sports",
-"official": false,
-"published": "2026-12-23T16:57+00:00",
-"sport": "football",
-"snippet": "Ο Ιμανόλ Αλγουαθίλ έκανε γνωστές τις επιλογές του για την εξ αναβολής αναμέτρηση της 13ης αγωνιστικής στην Super League απέναντι στην ΑΕΚ (23/12, 20:00, ΕΡΑ…",
-"also": [],
-"id": "f733245b3f6b"
 }
 ]
 }
