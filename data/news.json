@@ -1,7 +1,31 @@
 {
-"generated_at": "2026-12-28T21:02:49+00:00",
+"generated_at": "2026-12-28T21:17:58+00:00",
 "count": 400,
 "items": [
+{
+"title": "Σαλόν-Βιλερμπάν 87-80: Ήττα στην παράταση πριν τον Ολυμπιακό",
+"url": "https://www.gazzetta.gr/basketball/mpasket-gallia/2598739/salon-bilermpan-87-80-itta-stin-paratasi-prin-ton-olympiako",
+"source": "gazzetta",
+"source_name": "Gazzetta",
+"official": false,
+"published": "2026-12-28T21:03+00:00",
+"sport": "basket",
+"snippet": "Στην παράταση γνώρισε την ήττα (87-80) η Βιλερμπάν εκτός έδρας από την Σαλόν για την 14η αγωνιστική του γαλλικού πρωταθλήματος πριν αναμετρηθεί με τον…",
+"also": [],
+"id": "31e67f8010cf"
+},
+{
+"title": "Η -μεταγραφική- σάμπα που έρχεται στον Ολυμπιακό",
+"url": "https://www.sdna.gr/podosfairo/1500905_i-metagrafiki-sampa-poy-erhetai-ston-olympiako",
+"source": "sdna",
+"source_name": "SDNA",
+"official": false,
+"published": "2026-12-28T20:59+00:00",
+"sport": "football",
+"snippet": "Ο Ολυμπιακός που έριξε τα δίχτυα του στην Βραζιλία, η περίπτωση του Λουΐς Εντουάρντο και ο μεγαλοατζέντης Κία Τζουραμπσιάν.",
+"also": [],
+"id": "badbe51eeeb0"
+},
 {
 "title": "Από το +18 στο καναβάτσο η Βιλερμπάν πριν τον Ολυμπιακό!",
 "url": "http://www.sport-fm.gr/article/5170430",
@@ -4939,30 +4963,6 @@
 "snippet": "Ολυμπιακός και ΑΕΚ αναδείχθηκαν ισόπαλοι 1-1 στο «Γ. Καραϊσκάκης», με την Ένωση να βρίσκει το γκολ της ισοφάρισης στο έβδομο λεπτό των καθυστερήσεων.",
 "also": [],
 "id": "a1c95d79fe42"
-},
-{
-"title": "Ολυμπιακός: Μόνος του έφτιαξε την τύχη του, μόνος του τα γκρέμισε όλα στο τέλος",
-"url": "https://www.gazzetta.gr/football/superleague/2597850/olympiakos-monos-toy-eftiaxe-tin-tyhi-toy-monos-toy-ta-gkremise-ola",
-"source": "gazzetta",
-"source_name": "Gazzetta",
-"official": false,
-"published": "2026-12-23T21:12+00:00",
-"sport": "football",
-"snippet": "Ο Δημήτρης Τομαράς προσπαθεί να βάλει σωστά τις σκέψεις του σε μία σειρά μετά από ένα ντέρμπι που ο Ολυμπιακός γκρέμισε μόνος του ότι καλό έχτισε το…",
-"also": [],
-"id": "6eb52653d9dc"
-},
-{
-"title": "Ολυμπιακός – ΑΕΚ: Δύο ντέρμπι, δύο καθοριστικές αποφάσεις του Στίλερ στο 90+7’ (vid)",
-"url": "https://www.sdna.gr/podosfairo/1499778_olympiakos-aek-dyo-ntermpi-dyo-kathoristikes-apofaseis-toy-stiler-sto-907-vid",
-"source": "sdna",
-"source_name": "SDNA",
-"official": false,
-"published": "2026-12-23T21:08+00:00",
-"sport": "football",
-"snippet": "Ο Τομπίας Στίλερ βρέθηκε για δεύτερο διαδοχικό ντέρμπι πρωταθλήματος μεταξύ Ολυμπιακού και ΑΕΚ στο Καραϊσκάκης, παίρνοντας καθοριστικές αποφάσεις στο...",
-"also": [],
-"id": "fb4df1b735b8"
 }
 ]
 }
