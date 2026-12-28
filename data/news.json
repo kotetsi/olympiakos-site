@@ -1,7 +1,31 @@
 {
-"generated_at": "2026-12-28T08:05:48+00:00",
+"generated_at": "2026-12-28T08:20:54+00:00",
 "count": 400,
 "items": [
+{
+"title": "Μεταγραφές: «Συνδέουν» τον Μούσα Αλ Τάμαρι με Ολυμπιακό και Παναθηναϊκό",
+"url": "https://sportday.gr/podosfairo/369901_metagrafes-syndeoun-ton-mousa-al-tamari-me-olympiako-kai-panathinaiko.html",
+"source": "sportday",
+"source_name": "Sportday",
+"official": false,
+"published": "2026-12-28T08:18+00:00",
+"sport": "football",
+"snippet": "Γαλλικά δημοσιεύματα συνδέουν Ολυμπιακό και Παναθηναϊκό με τον Μούσα Αλ Τάμαρι, ο οποίος εξετάζει την αποχώρησή του από τη Ρεν τον Ιανουάριο.",
+"also": [],
+"id": "b3069f055624"
+},
+{
+"title": "Ολυμπιακός: Τι να ζητήσει για τον Πιρόλα από τη Λάτσιο",
+"url": "https://sportime.gr/olimpiakos/olympiakos-pirola-deuteri-opsion-latsio?utm_source=rss&utm_medium=feed&utm_campaign=feed_all",
+"source": "sportime",
+"source_name": "Sportime",
+"official": false,
+"published": "2026-12-28T08:03+00:00",
+"sport": "general",
+"snippet": "Ο Ολυμπιακός ανανέωσε με τον Λορέντσο Πιρόλα έως το 2028. Πώς η οψιόν επέκτασης για άλλον έναν χρόνο αλλάζει τη συζήτηση για δανεισμό στη Λάτσιο.",
+"also": [],
+"id": "e7f8ba72e483"
+},
 {
 "title": "«Χαλασμός» σε πέντε θέσεις τον Γενάρη - Τα στοιχεία που φέρνει ο Λόιντ | ΟΣΦΠ Q&A by Interwetten",
 "url": "https://www.gazzetta.gr/football/superleague/2598465/halasmos-se-pente-theseis-ton-genari-ta-stoiheia-poy-fernei-o-loint",
@@ -5032,30 +5056,6 @@
 }
 ],
 "id": "20a7cf3588f0"
-},
-{
-"title": "Εύκολα τον Αμύντα ο Ολυμπιακός, σφράγισε την παρουσία του στο Final-4 του Κυπέλλου",
-"url": "https://www.sdna.gr/mpasket/1499685_eykola-ton-amynta-o-olympiakos-sfragise-tin-paroysia-toy-sto-final-4-toy-kypelloy",
-"source": "sdna",
-"source_name": "SDNA",
-"official": false,
-"published": "2026-12-23T17:20+00:00",
-"sport": "basket",
-"snippet": "Ο Ολυμπιακός επικράτησε εύκολα του Αμύντα με 77-59 κα σφράγισε το εισιτήριο για το Final-4 του Κυπέλλου Γυναικών.",
-"also": [],
-"id": "f150f73476bb"
-},
-{
-"title": "Κηφισιά – Καλαμάτα 0-1: Πρόκριση με Μπονέτο στις καθυστερήσεις και τώρα Ολυμπιακός!",
-"url": "https://sportime.gr/podosfairo/kifisia-kalamata-0-1-prokrisi-me-boneto-stis-kathisterisis-ke-tora-olimpiakos?utm_source=rss&utm_medium=feed&utm_campaign=feed_all",
-"source": "sportime",
-"source_name": "Sportime",
-"official": false,
-"published": "2026-12-23T17:13+00:00",
-"sport": "football",
-"snippet": "Η Καλαμάτα επικράτησε με 1-0 της Κηφισιάς στη Λεωφόρο με πέναλτι στην τελευταία φάση και θα αντιμετωπίσει τον Ολυμπιακό στο Κύπελλο Ελλάδας.",
-"also": [],
-"id": "c16ed5d5fdd8"
 }
 ]
 }
