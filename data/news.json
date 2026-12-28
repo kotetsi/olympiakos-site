@@ -1,7 +1,19 @@
 {
-"generated_at": "2026-12-28T13:41:20+00:00",
+"generated_at": "2026-12-28T13:56:32+00:00",
 "count": 400,
 "items": [
+{
+"title": "KAE Oλυμπιακός: Οι “ερυθρόλευκοι” μοίρασαν δώρα και χαμόγελα στο Ιατρικό Κέντρο Αθηνών",
+"url": "https://www.ertsports.gr/mpasket/kae-olympiakos-oi-erythroleykoi-moirasan-dora-kai-xamogela-sto-iatriko-kentro-athinon/",
+"source": "ertsports",
+"source_name": "ERT Sports",
+"official": false,
+"published": "2026-12-28T13:46+00:00",
+"sport": "basket",
+"snippet": "Το κοινωνικό του πρόσωπο έδειξε για ακόμη μία φορά ο Ολυμπιακός, αποδεικνύοντας πως οι πιο σημαντικές νίκες κατακτώνται μακριά από τις τέσσερις γραμμές του…",
+"also": [],
+"id": "e3e7f80e33ce"
+},
 {
 "title": "Ολυμπιακός: Ο Ελ Κααμπί, το Μαρόκο και το ρίσκο στον φορ",
 "url": "https://sportime.gr/olimpiakos/olympiakos-el-kaabi-kopa-afrika-for-ioulios?utm_source=rss&utm_medium=feed&utm_campaign=feed_all",
@@ -4975,33 +4987,6 @@
 }
 ],
 "id": "26effc40ced7"
-},
-{
-"title": "Super League: Η βαθμολογία μετά το Ολυμπιακός – ΑΕΚ",
-"url": "https://www.novasports.gr/sport/podosfairo/event/super-league-1/article/15306371/super-league-i-vathmologia-meta-to-olympiakos-aek/",
-"source": "novasports",
-"source_name": "Novasports",
-"official": false,
-"published": "2026-12-23T20:00+00:00",
-"sport": "football",
-"snippet": "Ολυμπιακός και ΑΕΚ ήρθαν ισόπαλοι 1-1. Σκόρερ ο Ρόκα για τους Πειραιώτες (25′) και ο Ρότα για την “Ένωση” στην εκπνοή! Πλέον, η ομάδα του Αλγουαθίλ απέχει έξι…",
-"also": [
-{
-"source": "sportime",
-"source_name": "Sportime",
-"url": "https://sportime.gr/podosfairo/super-league-i-vathmologia-meta-to-1-1-sto-olimpiakos-aek-ke-o-megalos-kerdismenos?utm_source=rss&utm_medium=feed&utm_campaign=feed_all",
-"title": "Super League: Η βαθμολογία μετά το 1-1 στο Ολυμπιακός – ΑΕΚ και ο μεγάλος κερδισμένος!",
-"published": "2026-12-23T20:09+00:00"
-},
-{
-"source": "sportday",
-"source_name": "Sportday",
-"url": "https://sportday.gr/podosfairo/369597_vathmologia-super-league-sto-6-o-panathinaikos-apo-ton-olympiako.html",
-"title": "Βαθμολογία Super League: Στο +6 ο Παναθηναϊκός από τον Ολυμπιακό",
-"published": "2026-12-23T20:14+00:00"
-}
-],
-"id": "51da9b7e7c1b"
 }
 ]
 }
