@@ -1,7 +1,19 @@
 {
-"generated_at": "2026-12-28T11:24:14+00:00",
+"generated_at": "2026-12-28T11:39:23+00:00",
 "count": 400,
 "items": [
+{
+"title": "Ολυμπιακός: Πήρε τον Νους, θέλει και άλλον εξτρέμ",
+"url": "https://www.metrosport.gr/olympiakos-pire-ton-noys-thelei-kai-allon-extrem-1338469",
+"source": "metrosport",
+"source_name": "Metrosport",
+"official": false,
+"published": "2026-12-28T11:25+00:00",
+"sport": "football",
+"snippet": "Σε περίοδο μεταγραφικών εργασιών βρίσκονται στον Ολυμπιακό ενόψει της περιόδου του Ιανουαρίου, με την ανάγκη για ενίσχυση να γίνεται περισσότερο ...",
+"also": [],
+"id": "7502a704b01a"
+},
 {
 "title": "Ολυμπιακός: Προχωράει τις επαφές στα μεταγραφικά",
 "url": "https://www.novasports.gr/sport/podosfairo/event/super-league-1/article/15313214/olympiakos-proxoraei-tis-epafes-sta-metagrafika/",
@@ -4990,18 +5002,6 @@
 "snippet": "Ο ΠΑΟΚ θα αντιμετωπίσει στα προημιτελικά του Κυπέλλου τον Παναθηναϊκό κι ο νικητής στα ημιτελικά τον Ολυμπιακό ή την Καλαμάτα. Οι ημερομηνίες των παιχνιδιών.",
 "also": [],
 "id": "deb20e116df3"
-},
-{
-"title": "Ο Γουόκαπ θυμήθηκε τον… Ολυμπιακό στο παιχνίδι με τον Παναθηναϊκό!",
-"url": "https://sportime.gr/basket/o-gouokap-thimithike-ton-olimpiako-sto-pechnidi-me-ton-panathinaiko?utm_source=rss&utm_medium=feed&utm_campaign=feed_all",
-"source": "sportime",
-"source_name": "Sportime",
-"official": false,
-"published": "2026-12-23T18:37+00:00",
-"sport": "basket",
-"snippet": "Ο Τόμας Γουόκαπ πραγματοποίησε την καλύτερη φετινή του εμφάνιση με την Ντουμπάι απέναντι στον Παναθηναϊκό, θυμίζοντας τις ημέρες του στον Ολυμπιακό.",
-"also": [],
-"id": "87477f8600db"
 }
 ]
 }
