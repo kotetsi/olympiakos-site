@@ -1,7 +1,19 @@
 {
-"generated_at": "2026-12-28T07:35:10+00:00",
+"generated_at": "2026-12-28T07:50:22+00:00",
 "count": 400,
 "items": [
+{
+"title": "«Δεν θα απαντήσει ο Ολυμπιακός στις δηλώσεις Μεντιλίμπαρ, αναμονή για τις μεταγραφικές κινήσεις» (audio)",
+"url": "https://www.ertsports.gr/era-spor/den-tha-apantisei-o-olympiakos-stis-diloseis-mentilimpar-anamoni-gia-tis-metagrafikes-kiniseis-audio/",
+"source": "ertsports",
+"source_name": "ERT Sports",
+"official": false,
+"published": "2026-12-28T07:30+00:00",
+"sport": "football",
+"snippet": "O πρώην προπονητής του Ολυμπιακού Χοσέ Λουίς Μεντιλίμπαρ σε δηλώσεις του παραδέχτηκε πως οι Πειραιώτες του έκαναν παρεμβάσεις, όμως η διοίκηση δεν θα του…",
+"also": [],
+"id": "d667ec421ebe"
+},
 {
 "title": "Ολυμπιακός: Τι ποσοστό κράτησε για τον Μπρούνο η Μποαβίστα",
 "url": "https://sportime.gr/olimpiakos/olympiakos-mprouno-oniemaetsi-mpoavista-pososto-yperaxia?utm_source=rss&utm_medium=feed&utm_campaign=feed_all",
@@ -27,14 +39,14 @@
 "id": "7b26507c9794"
 },
 {
-"title": "Σενάριο για Αλ Τάμαρι και Ολυμπιακό - Πώς… μπλέκεται και ο Παναθηναϊκός!",
+"title": "Σενάριο για Αλ Τάμαρι και Ολυμπιακό - Παναθηναϊκό",
 "url": "http://www.sport-fm.gr/article/5170324",
 "source": "sport-fm",
 "source_name": "Sport FM",
 "official": false,
 "published": "2026-12-28T06:59+00:00",
 "sport": "general",
-"snippet": "Ο Μούσα Αλ-Τάμαρι φέρεται να βρίσκεται στο στόχαστρο του Ολυμπιακού και η Ρεν θέλει να τον αντικαταστήσει με τον Ζούρικο Νταβιτασβίλι που έχει γραφτεί για τον…",
+"snippet": "Ο Μούσα Αλ-Τάμαρι φέρεται να βρίσκεται στο στόχαστρο του Ολυμπιακού και του Παναθηναϊκού, ενώ η Ρεν θέλει να τον αντικαταστήσει με τον Ζούρικο Νταβιτασβίλι που…",
 "also": [],
 "id": "f4e17e8d37e4"
 },
@@ -5060,18 +5072,6 @@
 }
 ],
 "id": "eb8a66d504b4"
-},
-{
-"title": "Κύπελλο Ελλάδας: Ολυμπιακός – Καλαμάτα στους «8» – Tο μονοπάτι μέχρι τον τελικό",
-"url": "https://www.novasports.gr/sport/podosfairo/event/greece-kipello-elladas/article/15306429/kypello-elladas-olympiakos-kalamata-stous-8-to-monopati-mexri-ton-teliko/",
-"source": "novasports",
-"source_name": "Novasports",
-"official": false,
-"published": "2026-12-23T17:08+00:00",
-"sport": "football",
-"snippet": "Ο Asteras AKTOR άφησε εκτός τον Κυπελλούχο ΟΦΗ και η Καλαμάτα απέκλεισε στην τελευταία φάση την Κηφισιά στα δύο ματς των 17:00, για τα πλέι-οφ του Κυπέλλου…",
-"also": [],
-"id": "a098a8129b45"
 }
 ]
 }
