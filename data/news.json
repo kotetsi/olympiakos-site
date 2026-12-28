@@ -1,7 +1,31 @@
 {
-"generated_at": "2026-12-28T21:17:58+00:00",
+"generated_at": "2026-12-28T21:33:08+00:00",
 "count": 400,
 "items": [
+{
+"title": "«Αυτοκτόνησε» από το +18 η Βιλερμπάν πριν το ματς με τον Ολυμπιακό",
+"url": "https://www.sdna.gr/mpasket/1500906_aytoktonise-apo-18-i-bilermpan-prin-mats-me-ton-olympiako",
+"source": "sdna",
+"source_name": "SDNA",
+"official": false,
+"published": "2026-12-28T21:28+00:00",
+"sport": "basket",
+"snippet": "Λίγα 24ωρα πριν αντιμετωπίσει τον Ολυμπιακό, η Βιλερμπάν υπέστη απίστευτο κάζο στην έδρα της Σαλόν, γνωρίζοντας την ήττα με 87-80, αν και προηγήθηκε...",
+"also": [],
+"id": "71c000a45bac"
+},
+{
+"title": "Τζόρνταν Λόιντ: Αυτό θα είναι το νούμερό του στον Ολυμπιακό",
+"url": "https://www.gazzetta.gr/basketball/euroleague/2598742/tzorntan-loint-ayto-tha-einai-noymero-toy-ston-olympiako",
+"source": "gazzetta",
+"source_name": "Gazzetta",
+"official": false,
+"published": "2026-12-28T21:22+00:00",
+"sport": "basket",
+"snippet": "Δείτε το νούμερο που επέλεξε ο Τζόρνταν Λόιντ στον Ολυμπιακό και δεν είναι κανένα από τα... αγαπημένα του.",
+"also": [],
+"id": "ea48a85a3632"
+},
 {
 "title": "Σαλόν-Βιλερμπάν 87-80: Ήττα στην παράταση πριν τον Ολυμπιακό",
 "url": "https://www.gazzetta.gr/basketball/mpasket-gallia/2598739/salon-bilermpan-87-80-itta-stin-paratasi-prin-ton-olympiako",
@@ -11,7 +35,15 @@
 "published": "2026-12-28T21:03+00:00",
 "sport": "basket",
 "snippet": "Στην παράταση γνώρισε την ήττα (87-80) η Βιλερμπάν εκτός έδρας από την Σαλόν για την 14η αγωνιστική του γαλλικού πρωταθλήματος πριν αναμετρηθεί με τον…",
-"also": [],
+"also": [
+{
+"source": "novasports",
+"source_name": "Novasports",
+"url": "https://www.novasports.gr/sport/mpasket/event/pro-a/article/15313852/salon-vilermpan-87-80-itta-me-anatropi-stin-paratasi-prin-apo-ton-olympiako/",
+"title": "Σαλόν – Βιλερμπάν 87-80: Ήττα με ανατροπή στην παράταση πριν από τον Ολυμπιακό",
+"published": "2026-12-28T21:20+00:00"
+}
+],
 "id": "31e67f8010cf"
 },
 {
@@ -4931,38 +4963,6 @@
 "snippet": "Αν και ο Ιμανόλ Αλγουαθίλ ανέφερε πως σε γενικές γραμμές ήταν καλή η απόδοση του Ολυμπιακού στην εντός έδρας ισοπαλία με την ΑΕΚ, ο Ισπανός τεχνικός των…",
 "also": [],
 "id": "d439741d877c"
-},
-{
-"title": "Οι ευχές Παναθηναϊκού και Ολυμπιακού στον Μπολμάρο μετά τον σοκαριστικό τραυματισμό",
-"url": "https://www.sdna.gr/mpasket/1499777_oi-eyhes-panathinaikoy-kai-olympiakoy-ston-mpolmaro-meta-ton-sokaristiko",
-"source": "sdna",
-"source_name": "SDNA",
-"official": false,
-"published": "2026-12-23T21:17+00:00",
-"sport": "basket",
-"snippet": "Παναθηναϊκός AKTOR και Ολυμπιακός ευχήθηκαν ταχεία ανάρρωση στον Λεάντρο Μπολμάρο μετά τον σοκαριστικό τραυματισμό του.",
-"also": [
-{
-"source": "novasports",
-"source_name": "Novasports",
-"url": "https://www.novasports.gr/sport/mpasket/event/euroleague/article/15307392/euroleague-oi-eyxes-olympiakou-kai-panathinaikou-ston-mpolmaro-meta-ton-traymatismo/",
-"title": "EuroLeague: Οι ευχές Ολυμπιακού και Παναθηναϊκού στον Μπολμάρο μετά τον τραυματισμό",
-"published": "2026-12-23T21:54+00:00"
-}
-],
-"id": "7612d51bdd82"
-},
-{
-"title": "Ολυμπιακός – ΑΕΚ 1-1: Τα highlights του ντέρμπι στο Καραϊσκάκης (vid)",
-"url": "https://www.sdna.gr/podosfairo/1499774_olympiakos-aek-1-1-ta-highlights-toy-ntermpi-sto-karaiskakis-vid",
-"source": "sdna",
-"source_name": "SDNA",
-"official": false,
-"published": "2026-12-23T21:12+00:00",
-"sport": "football",
-"snippet": "Ολυμπιακός και ΑΕΚ αναδείχθηκαν ισόπαλοι 1-1 στο «Γ. Καραϊσκάκης», με την Ένωση να βρίσκει το γκολ της ισοφάρισης στο έβδομο λεπτό των καθυστερήσεων.",
-"also": [],
-"id": "a1c95d79fe42"
 }
 ]
 }
