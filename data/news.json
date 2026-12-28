@@ -1,7 +1,31 @@
 {
-"generated_at": "2026-12-28T14:27:02+00:00",
+"generated_at": "2026-12-28T14:42:14+00:00",
 "count": 400,
 "items": [
+{
+"title": "Ολυμπιακός – Οι 48 ώρες που μετράνε για το νέο ΣΕΦ το 2027",
+"url": "https://sportime.gr/olimpiakos/olimpiakos-i-48-ores-pou-metrane-dipla-sto-sef-to-2027?utm_source=rss&utm_medium=feed&utm_campaign=feed_all",
+"source": "sportime",
+"source_name": "Sportime",
+"official": false,
+"published": "2026-12-28T14:33+00:00",
+"sport": "basket",
+"snippet": "Ο Ολυμπιακός περιμένει Μπαρτσελόνα και Βίρτους στις 24 και 26 Μαρτίου 2027. Τι αλλάζει για τα πλέι οφ της EuroLeague αν το ΣΕΦ ανοίξει τον Απρίλιο.",
+"also": [],
+"id": "772beb3aa67a"
+},
+{
+"title": "Ολυμπιακός: Επαφή με τη Λάτσιο για τον Λούκα Πελεγκρίνι",
+"url": "https://www.sdna.gr/podosfairo/1500825_olympiakos-epafi-me-ti-latsio-gia-ton-loyka-pelegkrini",
+"source": "sdna",
+"source_name": "SDNA",
+"official": false,
+"published": "2026-12-28T14:27+00:00",
+"sport": "football",
+"snippet": "Την περίπτωση του Λούκα Πελεγκρίνι φέρεται να εξετάζει ο Ολυμπιακός, με τους Πειραιώτες να έχουν ήδη επικοινωνήσει με τη Λάτσιο για τον 27χρονο...",
+"also": [],
+"id": "c8257f582ee1"
+},
 {
 "title": "Ολυμπιακός: Με ήττα στο ΟΑΚΑ χάνει τη δεύτερη θέση",
 "url": "https://sportime.gr/olimpiakos/olympiakos-bartzokas-oaka-defteri-thesi?utm_source=rss&utm_medium=feed&utm_campaign=feed_all",
@@ -4955,30 +4979,6 @@
 "snippet": "Απέδρασε με ισοπαλία από το Καραϊσκάκη η ΑΕΚ. Με γκολ του Ρότα στο 98’ οι «κιτρινόμαυροι» ισοφάρισαν σε 1-1 τον Ολυμπιακό και έκαναν δώρο στον πρωτοπόρο…",
 "also": [],
 "id": "d89d254751ce"
-},
-{
-"title": "Ολυμπιακός – ΑΕΚ 1-1: Ο Ρότα κράτησε όρθια την “Ένωση” στο φινάλε",
-"url": "https://www.ertsports.gr/super-league/olympiakos-aek-1-1-o-rota-kratise-orthia-tin-enosi-sto-finale/",
-"source": "ertsports",
-"source_name": "ERT Sports",
-"official": false,
-"published": "2026-12-23T20:01+00:00",
-"sport": "football",
-"snippet": "Ο Ολυμπιακός, παρά το γεγονός πως ήταν μπροστά στο σκορ μέχρι και το 90+3' στο ντέρμπι με την ΑΕΚ, δεν κατάφερε να πάρει τη νίκη, αφού ο Λάζαρος Ρότα στην…",
-"also": [],
-"id": "f06b03fbda98"
-},
-{
-"title": "Ολυμπιακός - ΑΕΚ 1-1",
-"url": "https://www.sdna.gr/podosfairo/1499747_olympiakos-aek-1-1",
-"source": "sdna",
-"source_name": "SDNA",
-"official": false,
-"published": "2026-12-23T20:01+00:00",
-"sport": "football",
-"snippet": "Η ΑΕΚ δεν άξιζε να χάσει στο Καραϊσκάκη και ο Ρότα απέδωσε δικαιοσύνη με μπάζερ μπίτερ! Το 1-1 αφήνει ζωντανή την Ένωση και στέλνει τον Παναθηναϊκό...",
-"also": [],
-"id": "3dcda3026bb0"
 }
 ]
 }
