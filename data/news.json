@@ -1,7 +1,19 @@
 {
-"generated_at": "2026-12-28T10:53:34+00:00",
+"generated_at": "2026-12-28T11:08:48+00:00",
 "count": 400,
 "items": [
+{
+"title": "Ολυμπιακός: Σε κυκλοφορία πακέτο εισιτηρίων για τους εντός έδρας αγώνες του Ιανουαρίου και του Φεβρουαρίου",
+"url": "https://www.gazzetta.gr/basketball/basket-league/2598621/olympiakos-se-kykloforia-paketo-eisitirion-gia-toys-entos-edras",
+"source": "gazzetta",
+"source_name": "Gazzetta",
+"official": false,
+"published": "2026-12-28T10:59+00:00",
+"sport": "basket",
+"snippet": "Ο Ολυμπιακός ανακοίνωσε τη διάθεση ενός ενιαίου πακέτου εννέα εισιτηρίων, που καλύπτει όλες τις εντός έδρας αναμετρήσεις του σε Stoiximan GBL και EuroLeague…",
+"also": [],
+"id": "d9ac64384b28"
+},
 {
 "title": "Ολυμπιακός – Ο Τικνιζιάν έλειψε και στον Γκονσάλες",
 "url": "https://sportime.gr/olimpiakos/olympiakos-tiknizian-gkonsales-allages?utm_source=rss&utm_medium=feed&utm_campaign=feed_all",
@@ -4990,18 +5002,6 @@
 "snippet": "Ο Γιουσούφ Γιαζίτσι βρίσκεται στο «Γ. Καραϊσκάκης» για να παρακολουθήσει το Ολυμπιακός - ΑΕΚ και να στηρίξει τους συμπαίκτες του.",
 "also": [],
 "id": "58510d02a165"
-},
-{
-"title": "Ολυμπιακός – ΑΕΚ: Ο Ρόκα με σκαστή κεφαλιά το 1-0 στο 20’ (vid)",
-"url": "https://www.sdna.gr/podosfairo/1499714_olympiakos-aek-o-roka-me-skasti-kefalia-1-0-sto-20-vid",
-"source": "sdna",
-"source_name": "SDNA",
-"official": false,
-"published": "2026-12-23T18:30+00:00",
-"sport": "football",
-"snippet": "Ο Ζοέλ Ρόκα άνοιξε το σκορ για τον Ολυμπιακό στο ντέρμπι με την ΑΕΚ, μόλις εννέα λεπτά μετά την είσοδό του στον αγωνιστικό χώρο.",
-"also": [],
-"id": "826c23bc8e52"
 }
 ]
 }
