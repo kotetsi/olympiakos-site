@@ -1,7 +1,19 @@
 {
-"generated_at": "2026-12-28T11:08:48+00:00",
+"generated_at": "2026-12-28T11:24:14+00:00",
 "count": 400,
 "items": [
+{
+"title": "Ολυμπιακός: Προχωράει τις επαφές στα μεταγραφικά",
+"url": "https://www.novasports.gr/sport/podosfairo/event/super-league-1/article/15313214/olympiakos-proxoraei-tis-epafes-sta-metagrafika/",
+"source": "novasports",
+"source_name": "Novasports",
+"official": false,
+"published": "2026-12-28T11:11+00:00",
+"sport": "football",
+"snippet": "Οι Πειραιώτες έχουν στρέψει την προσοχή του στην ενίσχυση της μεσαίας γραμμής και έχουν ήδη ξεχωρίσεις τις περιπτώσεις των Ρεχιάρδο και Σκελότο. Επίσης…",
+"also": [],
+"id": "d3e293694ed1"
+},
 {
 "title": "Ολυμπιακός: Σε κυκλοφορία πακέτο εισιτηρίων για τους εντός έδρας αγώνες του Ιανουαρίου και του Φεβρουαρίου",
 "url": "https://www.gazzetta.gr/basketball/basket-league/2598621/olympiakos-se-kykloforia-paketo-eisitirion-gia-toys-entos-edras",
@@ -4990,18 +5002,6 @@
 "snippet": "Ο Τόμας Γουόκαπ πραγματοποίησε την καλύτερη φετινή του εμφάνιση με την Ντουμπάι απέναντι στον Παναθηναϊκό, θυμίζοντας τις ημέρες του στον Ολυμπιακό.",
 "also": [],
 "id": "87477f8600db"
-},
-{
-"title": "Ολυμπιακός-ΑΕΚ: Παρών στο ντέρμπι ο Γιαζίτσι",
-"url": "https://sportday.gr/articles/369576_olympiakos-aek-paron-sto-ntermpi-o-giazitsi.html",
-"source": "sportday",
-"source_name": "Sportday",
-"official": false,
-"published": "2026-12-23T18:32+00:00",
-"sport": "football",
-"snippet": "Ο Γιουσούφ Γιαζίτσι βρίσκεται στο «Γ. Καραϊσκάκης» για να παρακολουθήσει το Ολυμπιακός - ΑΕΚ και να στηρίξει τους συμπαίκτες του.",
-"also": [],
-"id": "58510d02a165"
 }
 ]
 }
