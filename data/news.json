@@ -1,7 +1,19 @@
 {
-"generated_at": "2026-12-28T21:48:19+00:00",
+"generated_at": "2026-12-28T22:03:30+00:00",
 "count": 400,
 "items": [
+{
+"title": "Ολυμπιακός: Ο Γενάρης κρίνει πολλά σε τρεις διοργανώσεις!",
+"url": "https://sportday.gr/podosfairo/369867_olympiakos-o-genaris-krinei-polla-se-treis-diorganoseis.html",
+"source": "sportday",
+"source_name": "Sportday",
+"official": false,
+"published": "2026-12-28T22:00+00:00",
+"sport": "football",
+"snippet": "Ο Ολυμπιακός αυτές τις μέρες βρίσκεται σε φάση ξεκούρασης για τον πιο απαιτητικό μήνα της ως τώρα σεζόν...",
+"also": [],
+"id": "e5a378ff6aa9"
+},
 {
 "title": "«Αυτοκτόνησε» από το +18 η Βιλερμπάν πριν το ματς με τον Ολυμπιακό",
 "url": "https://www.sdna.gr/mpasket/1500906_aytoktonise-apo-18-i-bilermpan-prin-mats-me-ton-olympiako",
@@ -4959,18 +4971,6 @@
 "snippet": "Ο Ιμανόλ Αλγκουαθίλ δεν έκρυψε την απογοήτευσή του για την απώλεια της νίκης απέναντι στην ΑΕΚ, αφήνοντας αιχμές για την απόδοση ενός ποδοσφαιριστή...",
 "also": [],
 "id": "0435b6e5054f"
-},
-{
-"title": "Αλγουαθίλ: «Υπάρχει ένας που δεν θα πρέπει να είναι καθόλου περήφανος σήμερα ως παίκτης του Ολυμπιακού»",
-"url": "https://www.ertsports.gr/omades/olympiakos/algouathil-yparxei-enas-pou-den-tha-prepei-na-einai-katholou-perifanos-simera-os-paiktis-tou-olympiakou/",
-"source": "ertsports",
-"source_name": "ERT Sports",
-"official": false,
-"published": "2026-12-23T21:22+00:00",
-"sport": "football",
-"snippet": "Αν και ο Ιμανόλ Αλγουαθίλ ανέφερε πως σε γενικές γραμμές ήταν καλή η απόδοση του Ολυμπιακού στην εντός έδρας ισοπαλία με την ΑΕΚ, ο Ισπανός τεχνικός των…",
-"also": [],
-"id": "d439741d877c"
 }
 ]
 }
