@@ -1,7 +1,19 @@
 {
-"generated_at": "2026-12-28T19:16:11+00:00",
+"generated_at": "2026-12-28T19:31:33+00:00",
 "count": 400,
 "items": [
+{
+"title": "Ολυμπιακός: Το πρώτο «γεμάτο» παιχνίδι του Έσε με Ιμανόλ στη Λίγκα",
+"url": "https://www.gazzetta.gr/football/superleague/2598523/olympiakos-proto-gemato-paihnidi-toy-ese-me-imanol-sti-ligka",
+"source": "gazzetta",
+"source_name": "Gazzetta",
+"official": false,
+"published": "2026-12-28T19:27+00:00",
+"sport": "football",
+"snippet": "Ο Αργεντίνος, που είχε τεθεί νοκ άουτ τον Νοέμβριο λόγω τραυματισμού του, στο Ολυμπιακός - ΑΕΚ (1-1) κατέγραψε για πρώτη φορά με Ιμανόλ 101 λεπτά στο…",
+"also": [],
+"id": "084c7ad7c89a"
+},
 {
 "title": "Ο Ολυμπιακός δεν έκανε deregister τον Ντόρσεϊ από το ρόστερ της EuroLeague",
 "url": "https://www.metrosport.gr/o-olympiakos-den-ekane-deregister-ton-ntorsei-apo-to-roster-tis-euroleague-1338546",
@@ -4951,18 +4963,6 @@
 "snippet": "Το εξ αναβολής ντέρμπι του Ολυμπιακού με την ΑΕΚ, για τη 13η αγωνιστική της Stoiximan Super League, ολοκληρώθηκε χωρίς νικητή, αλλά με μεγάλο ...",
 "also": [],
 "id": "7291e19d6ddb"
-},
-{
-"title": "Ολυμπιακός - ΑΕΚ 1-1: Οι δηλώσεις του Ρέτσου μετά το ντέρμπι",
-"url": "https://www.gazzetta.gr/football/superleague/2597835/olympiakos-aek-1-1-oi-diloseis-toy-retsoy-meta-ntermpi",
-"source": "gazzetta",
-"source_name": "Gazzetta",
-"official": false,
-"published": "2026-12-23T20:40+00:00",
-"sport": "football",
-"snippet": "Οι δηλώσεις του αρχηγού του Ολυμπιακού Παναγιώτη Ρέτσου μετά το 1-1 με την ΑΕΚ.",
-"also": [],
-"id": "0d42dafb045f"
 }
 ]
 }
