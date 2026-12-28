@@ -1,7 +1,19 @@
 {
-"generated_at": "2026-12-28T22:18:40+00:00",
+"generated_at": "2026-12-28T22:33:53+00:00",
 "count": 400,
 "items": [
+{
+"title": "Με το «10» στη φανέλα του ο Λόιντ στον Ολυμπιακό",
+"url": "http://www.sport-fm.gr/article/5170439",
+"source": "sport-fm",
+"source_name": "Sport FM",
+"official": false,
+"published": "2026-12-28T22:21+00:00",
+"sport": "football",
+"snippet": "Τον αριθμό 10 επέλεξε να φορά στον Ολυμπιακό το νέο μεταγραφικό απόκτημα των Πειραιωτών, Τζόρνταν Λόιντ.",
+"also": [],
+"id": "416e5619f5d2"
+},
 {
 "title": "Ολυμπιακός: Ο Γενάρης κρίνει πολλά σε τρεις διοργανώσεις!",
 "url": "https://sportday.gr/podosfairo/369867_olympiakos-o-genaris-krinei-polla-se-treis-diorganoseis.html",
@@ -4959,18 +4971,6 @@
 "snippet": "Μεγάλη ένταση μεταξύ Παναγιώτη Ρέτσου και Λάζαρου Ρότα μετά τον πανηγυρισμό του μπακ της ΑΕΚ στο Καραϊσκάκης. Οι σχέσεις των δύο διεθνών.",
 "also": [],
 "id": "b9e23386231d"
-},
-{
-"title": "Ολυμπιακός – ΑΕΚ: Αιχμές του Ιμανόλ για ποδοσφαιριστή του μετά την ισοπαλία στο Καραϊσκάκης",
-"url": "https://www.sdna.gr/podosfairo/1499779_olympiakos-aek-aihmes-toy-imanol-gia-podosfairisti-toy-meta-tin-isopalia-sto",
-"source": "sdna",
-"source_name": "SDNA",
-"official": false,
-"published": "2026-12-23T21:27+00:00",
-"sport": "football",
-"snippet": "Ο Ιμανόλ Αλγκουαθίλ δεν έκρυψε την απογοήτευσή του για την απώλεια της νίκης απέναντι στην ΑΕΚ, αφήνοντας αιχμές για την απόδοση ενός ποδοσφαιριστή...",
-"also": [],
-"id": "0435b6e5054f"
 }
 ]
 }
