@@ -1,7 +1,31 @@
 {
-"generated_at": "2026-12-28T09:37:09+00:00",
+"generated_at": "2026-12-28T09:52:19+00:00",
 "count": 400,
 "items": [
+{
+"title": "Ολυμπιακός: Στέλνουν τον Αλ Ταμάρι στο λιμάνι (pic)",
+"url": "https://www.novasports.gr/sport/podosfairo/event/super-league-1/article/15313170/olympiakos-stelnoun-ton-al-tamari-sto-limani-pic/",
+"source": "novasports",
+"source_name": "Novasports",
+"official": false,
+"published": "2026-12-28T09:40+00:00",
+"sport": "football",
+"snippet": "Σύμφωνα με δημοσιεύματα, οι Πειραιώτες έχουν ξεχωρίσει την περίπτωση του Ιορδανού μεσοεπιθετικού, ο οποίος τη φετινή σεζόν μετράει ένα γκολ και πέντε ασίστ σε…",
+"also": [],
+"id": "784f4f080940"
+},
+{
+"title": "Παναθηναϊκός: Σέντερ και μετά το ντέρμπι με Ολυμπιακό",
+"url": "https://sportime.gr/panathinaikos/panathinaikos-obrantovits-senter-olympiakos-euroleague?utm_source=rss&utm_medium=feed&utm_campaign=feed_all",
+"source": "sportime",
+"source_name": "Sportime",
+"official": false,
+"published": "2026-12-28T09:40+00:00",
+"sport": "basket",
+"snippet": "Ο Ζέλικο Ομπράντοβιτς έχει χρόνο να δει Λεσόρ και Φαλ απέναντι στον Ολυμπιακό. Τι λήγει σήμερα για όποιον σέντερ κοιτάζει ο Παναθηναϊκός στην Ευρωλίγκα.",
+"also": [],
+"id": "d3ad2aae164a"
+},
 {
 "title": "Στο μεταγραφικό προσκήνιο του Ολυμπιακού ο Πελεγκρίνι, σύμφωνα με τους Ιταλούς",
 "url": "https://www.sdna.gr/podosfairo/1500752_sto-metagrafiko-proskinio-toy-olympiakoy-o-pelegkrini-symfona-me-toys-italoys",
@@ -4978,38 +5002,6 @@
 "snippet": "Προβάδισμα για τον Ολυμπιακό έδωσε στο 20′ ο Ζοέλ Ρόκα, στο εξ αναβολής ντέρμπι με την ΑΕΚ για τη 13η αγωνιστική της Stoiximan Super League. Ο Ισπανός άσος…",
 "also": [],
 "id": "7f4a0da0c5ad"
-},
-{
-"title": "Ολυμπιακός - ΑΕΚ: Αναγκαστική αλλαγή ο Φορτούνης, στη θέση του ο Ρόκα",
-"url": "https://www.gazzetta.gr/football/superleague/2597781/olympiakos-aek-anagkastiki-allagi-o-fortoynis-sti-thesi-toy-o-roka",
-"source": "gazzetta",
-"source_name": "Gazzetta",
-"official": false,
-"published": "2026-12-23T18:17+00:00",
-"sport": "football",
-"snippet": "Αναγκαστική αλλαγή έγινε ο Κώστας Φορτούνης στα πρώτα λεπτά του ντέρμπι Ολυμπιακός - ΑΕΚ.",
-"also": [
-{
-"source": "sdna",
-"source_name": "SDNA",
-"url": "https://www.sdna.gr/podosfairo/1499711_olympiakos-aek-anagkastiki-allagi-o-fortoynis-sto-11-vid",
-"title": "Ολυμπιακός – ΑΕΚ: Αναγκαστική αλλαγή ο Φορτούνης στο 11’ (vid)",
-"published": "2026-12-23T18:23+00:00"
-}
-],
-"id": "7d9e931b2065"
-},
-{
-"title": "Ανησυχία στον Ολυμπιακό: Αναγκαστική αλλαγή ο Φορτούνης μόλις στο 11ο λεπτό του ντέρμπι",
-"url": "http://www.sport-fm.gr/article/5169709",
-"source": "sport-fm",
-"source_name": "Sport FM",
-"official": false,
-"published": "2026-12-23T18:17+00:00",
-"sport": "general",
-"snippet": "Πλήγμα για τον Ολυμπιακό από νωρίς στο ντέρμπι, καθώς ο Κώστας Φορτούνης αποχώρησε τραυματίας μετά από σύγκρουση με τον Κοϊτά, με τον Ρόκα να περνά στη θέση…",
-"also": [],
-"id": "0a5510faebb0"
 }
 ]
 }
