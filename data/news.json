@@ -1,7 +1,19 @@
 {
-"generated_at": "2026-12-28T08:20:54+00:00",
+"generated_at": "2026-12-28T08:36:07+00:00",
 "count": 400,
 "items": [
+{
+"title": "Ολυμπιακός: Στη λίστα του Γκατούζο ο Πιρόλα",
+"url": "https://www.novasports.gr/sport/podosfairo/event/super-league-1/article/15313120/olympiakos-sti-lista-tou-gkatouzo-o-pirola/",
+"source": "novasports",
+"source_name": "Novasports",
+"official": false,
+"published": "2026-12-28T08:31+00:00",
+"sport": "football",
+"snippet": "Ο Ιταλός τεχνικός φέρεται να έδωσε τη συγκατάθεσή του για να προχωρήσουν οι διαπραγματεύσεις των «λατσιάλι» με τον Ολυμπιακό, για την αγορά του συμπατριώτη του…",
+"also": [],
+"id": "14e78665d287"
+},
 {
 "title": "Μεταγραφές: «Συνδέουν» τον Μούσα Αλ Τάμαρι με Ολυμπιακό και Παναθηναϊκό",
 "url": "https://sportday.gr/podosfairo/369901_metagrafes-syndeoun-ton-mousa-al-tamari-me-olympiako-kai-panathinaiko.html",
@@ -5022,40 +5034,6 @@
 }
 ],
 "id": "1706cfb3b0aa"
-},
-{
-"title": "Live: Ολυμπιακός - ΑΕΚ",
-"url": "https://www.sdna.gr/podosfairo/1497784_live-olympiakos-aek",
-"source": "sdna",
-"source_name": "SDNA",
-"official": false,
-"published": "2026-12-23T17:30+00:00",
-"sport": "football",
-"snippet": "Παρακολουθήστε ζωντανά στο SDNA την εξέλιξη του εξ αναβολής ντέρμπι ανάμεσα στον Ολυμπιακό και την ΑΕΚ στο Καραϊσκάκη.",
-"also": [
-{
-"source": "ertsports",
-"source_name": "ERT Sports",
-"url": "https://www.ertsports.gr/super-league/live-olympiakos-aek-0-0-audio/",
-"title": "Live: Ολυμπιακός – ΑΕΚ 0-0 (audio)",
-"published": "2026-12-23T17:45+00:00"
-},
-{
-"source": "ertsports",
-"source_name": "ERT Sports",
-"url": "https://www.ertsports.gr/super-league/live-olympiakos-aek-1-0-audio/",
-"title": "Live: Ολυμπιακός – ΑΕΚ 1-0 (audio)",
-"published": "2026-12-23T17:45+00:00"
-},
-{
-"source": "ertsports",
-"source_name": "ERT Sports",
-"url": "https://www.ertsports.gr/super-league/live-olympiakos-aek-1-1-audio/",
-"title": "Live: Ολυμπιακός – ΑΕΚ 1-1 (audio)",
-"published": "2026-12-23T17:45+00:00"
-}
-],
-"id": "20a7cf3588f0"
 }
 ]
 }
