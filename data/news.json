@@ -1,7 +1,31 @@
 {
-"generated_at": "2026-12-28T15:28:04+00:00",
+"generated_at": "2026-12-28T15:43:13+00:00",
 "count": 400,
 "items": [
+{
+"title": "Ολυμπιακός: Η παρακάμερα με τους... μποξέρ ΜακΙντάιρ-Νετζήπογλου και την «πρώτη» του Λόιντ",
+"url": "https://www.gazzetta.gr/basketball/basket-league/2598681/olympiakos-i-parakamera-me-toys-mpoxer-makintair-netzipogloy-kai",
+"source": "gazzetta",
+"source_name": "Gazzetta",
+"official": false,
+"published": "2026-12-28T15:39+00:00",
+"sport": "basket",
+"snippet": "Δείτε την παρακάμερα που δημοσίευσε η ΚΑΕ Ολυμπιακός από την αναμέτρηση της 12ης αγωνιστικής στην GBL απέναντι στην Μύκονο.",
+"also": [],
+"id": "a1d877cae131"
+},
+{
+"title": "Ολυμπιακός: Πίσω από τις λέξεις των όσων είπε ο Μεντιλίμπαρ σε σεμινάριο στην Εϊμπάρ",
+"url": "https://www.gazzetta.gr/football/superleague/2598595/olympiakos-piso-apo-tis-lexeis-ton-oson-eipe-o-mentilimpar-se",
+"source": "gazzetta",
+"source_name": "Gazzetta",
+"official": false,
+"published": "2026-12-28T15:33+00:00",
+"sport": "football",
+"snippet": "Ο Αλέξης Βιρβίλης εξηγεί στο blog του στο Gazzetta ότι η συζήτηση του Μεντιλίμπαρ με στελέχη της Εϊμπάρ είχε εντελώς διαφορετικό αντικείμενο από αυτό που…",
+"also": [],
+"id": "e8018d111429"
+},
 {
 "title": "Ολυμπιακός: Πακέτο εισιτηρίων για τα πρώτα 9 εντός έδρας ματς του 2027",
 "url": "https://www.sdna.gr/mpasket/1500771_olympiakos-paketo-eisitirion-gia-ta-prota-9-entos-edras-mats-toy-2027",
@@ -4947,30 +4971,6 @@
 "snippet": "Ολυμπιακός και ΑΕΚ μοιράστηκαν από έναν βαθμό στο εξ’ αναβολής ντέρμπι της 13ης αγωνιστικής της Stoiximan Super League. Ο Ολυμπιακός προηγήθηκε με τον Ρόκα στο…",
 "also": [],
 "id": "d95d447c406a"
-},
-{
-"title": "Ολυμπιακός – ΑΕΚ 1-1: Ρόκα και Ρότα έκριναν το ντέρμπι! (highlights)",
-"url": "https://www.novasports.gr/sport/podosfairo/event/super-league-1/article/15306925/olympiakos-aek-1-1-roka-kai-rota-ekrinan-to-ntermpi-highlights/",
-"source": "novasports",
-"source_name": "Novasports",
-"official": false,
-"published": "2026-12-23T20:06+00:00",
-"sport": "football",
-"snippet": "Ολυμπιακός και ΑΕΚ μοιράστηκαν από έναν βαθμό στο εξ’ αναβολής ντέρμπι της 13ης αγωνιστικής της Stoiximan Super League. Ο Ολυμπιακός προηγήθηκε με τον Ρόκα στο…",
-"also": [],
-"id": "d7cd28f7b1c0"
-},
-{
-"title": "Χριστουγεννιάτικο δώρο από Ρότα σε Παναθηναϊκό: Στο -6 ο Ολυμπιακός, στο -8 η ΑΕΚ μετά το Χ στο Φάληρο",
-"url": "https://www.metrosport.gr/christoygenniatiko-doro-apo-rota-se-panathinaiko-sto-6-o-olympiakos-sto-8-i-aek-meta-to-ch-sto-faliro-1338096",
-"source": "metrosport",
-"source_name": "Metrosport",
-"official": false,
-"published": "2026-12-23T20:05+00:00",
-"sport": "football",
-"snippet": "Χωρίς νικητή ολοκληρώθηκε το μεγάλο εξ αναβολής ντέρμπι της 13ης αγωνιστικής της Stoiximan Super League στο «Γ. Καραϊσκάκης», καθώς Ολυμπιακός και ΑΕΚ...",
-"also": [],
-"id": "35ce78ac8d96"
 }
 ]
 }
