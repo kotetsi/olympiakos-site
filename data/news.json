@@ -1,7 +1,43 @@
 {
-"generated_at": "2026-12-28T19:00:58+00:00",
+"generated_at": "2026-12-28T19:16:11+00:00",
 "count": 400,
 "items": [
+{
+"title": "Ο Ολυμπιακός δεν έκανε deregister τον Ντόρσεϊ από το ρόστερ της EuroLeague",
+"url": "https://www.metrosport.gr/o-olympiakos-den-ekane-deregister-ton-ntorsei-apo-to-roster-tis-euroleague-1338546",
+"source": "metrosport",
+"source_name": "Metrosport",
+"official": false,
+"published": "2026-12-28T19:10+00:00",
+"sport": "basket",
+"snippet": "Ο Τάιλερ Ντόρσεϊ βρίσκεται πλέον μπροστά σε δύο επιλογές, καθώς η μη αποδέσμευσή του από το ευρωπαϊκό ρόστερ του Ολυμπιακού τού στερεί τη δυνατότητα ...",
+"also": [],
+"id": "edc2373e5e64"
+},
+{
+"title": "Transfer Feed: «Η Τζιρόνα θέλει τον Στέφαν Ορτέγκα από τον Ολυμπιακό»",
+"url": "https://www.novasports.gr/sport/podosfairo/event/super-league-1/article/15313726/transfer-feed-i-tzirona-thelei-ton-stefan-ortegka-apo-ton-olympiako/",
+"source": "novasports",
+"source_name": "Novasports",
+"official": false,
+"published": "2026-12-28T19:08+00:00",
+"sport": "football",
+"snippet": "Όπως αναφέρει το Transfer Feed, επικαλούμενο ανάρτηση της ιστοσελίδας Exclusivas Girona FC, η Τζιρόνα ενδιαφέρεται για τον τερματοφύλακα του Ολυμπιακού, Στέφαν…",
+"also": [],
+"id": "76d79844b62c"
+},
+{
+"title": "Ολυμπιακός: Διατήρησε τον Ντόρσεϊ στη λίστα της Ευρωλίγκας",
+"url": "https://www.eurohoops.net/el/euroleague-el-2/2056768/olimpiakos-diatirise-ton-ntorsei-sti-lista-tis-evroligkas/",
+"source": "eurohoops",
+"source_name": "Eurohoops",
+"official": false,
+"published": "2026-12-28T19:04+00:00",
+"sport": "basket",
+"snippet": "Ο Ολυμπιακός διατήρησε στο ρόστερ της Ευρωλίγκας τον Τάιλερ Ντόρσεϊ. The post Ολυμπιακός: Διατήρησε τον Ντόρσεϊ στη λίστα της Ευρωλίγκας appeared first on…",
+"also": [],
+"id": "02b7f5367c5a"
+},
 {
 "title": "Ολυμπιακός: Λόιντ αντί Καραγιαννίδη στην Euroleague- Στην αποστολή για Βιλερμπάν",
 "url": "https://www.novasports.gr/sport/mpasket/event/euroleague/article/15313658/olympiakos-loint-anti-karagiannidi-stin-euroleague-stin-apostoli-gia-vilermpan/",
@@ -4927,50 +4963,6 @@
 "snippet": "Οι δηλώσεις του αρχηγού του Ολυμπιακού Παναγιώτη Ρέτσου μετά το 1-1 με την ΑΕΚ.",
 "also": [],
 "id": "0d42dafb045f"
-},
-{
-"title": "Αλγκουαθίλ: «Κάποιοι δεν στάθηκαν στο ύψος των περιστάσεων…»",
-"url": "https://www.novasports.gr/sport/podosfairo/event/super-league-1/article/15307204/algkouathil-kapoioi-den-stathikan-sto-ypsos-ton-peristaseon/",
-"source": "novasports",
-"source_name": "Novasports",
-"official": false,
-"published": "2026-12-23T20:35+00:00",
-"sport": "football",
-"snippet": "Οι δηλώσεις του Βάσκου τεχνικού των «ερυθρόλευκων» άφησαν πολλές αιχμές για το μέλλον κάποιων στον Ολυμπιακό.Αναλυτικά όσα δήλωσε: «Η αίσθηση που έχουμε είναι…",
-"also": [],
-"id": "b9497ed3f6bd"
-},
-{
-"title": "Το γκολ του Ρότα στο 98' που λύτρωσε την ΑΕΚ και πλήγωσε τον Ολυμπιακό",
-"url": "http://www.sport-fm.gr/article/5169742",
-"source": "sport-fm",
-"source_name": "Sport FM",
-"official": false,
-"published": "2026-12-23T20:31+00:00",
-"sport": "football",
-"snippet": "Τρομερό φινάλε στο ντέρμπι της ΑΕΚ με τον Ολυμπιακό, με την Ένωση να βρίσκει το γκολ της ισοφάρισης στο 90'+8' με τον Λάζαρο Ρότα.",
-"also": [],
-"id": "6ec577e54b47"
-},
-{
-"title": "Τα highlights από το συναρπαστικό ντέρμπι του Ολυμπιακού με την ΑΕΚ",
-"url": "http://www.sport-fm.gr/article/5169739",
-"source": "sport-fm",
-"source_name": "Sport FM",
-"official": false,
-"published": "2026-12-23T20:31+00:00",
-"sport": "general",
-"snippet": "Το βίντεο με τα καλύτερα στιγμιότυπα από το συναρπαστικό ντέρμπι του Ολυμπιακού με την ΑΕΚ!",
-"also": [
-{
-"source": "gazzetta",
-"source_name": "Gazzetta",
-"url": "https://www.gazzetta.gr/football/superleague/2597832/olympiakos-aek-1-1-ta-highlights-toy-sygklonistikoy-ntermpi",
-"title": "Ολυμπιακός - ΑΕΚ 1-1: Τα highlights του συγκλονιστικού ντέρμπι",
-"published": "2026-12-23T20:35+00:00"
-}
-],
-"id": "0b4b218cc202"
 }
 ]
 }
