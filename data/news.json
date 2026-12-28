@@ -1,7 +1,19 @@
 {
-"generated_at": "2026-12-28T09:52:19+00:00",
+"generated_at": "2026-12-28T10:07:31+00:00",
 "count": 400,
 "items": [
+{
+"title": "Ολυμπιακός: Ιταλικό δημοσίευμα φέρνει στο προσκήνιο τον Λούκα Πελεγκρίνι της Λάτσιο",
+"url": "https://sportday.gr/podosfairo/369906_olympiakos-italiko-dimosievma-fernei-sto-proskinio-ton-louka-pelegkrini-tis-latsio.html",
+"source": "sportday",
+"source_name": "Sportday",
+"official": false,
+"published": "2026-12-28T10:00+00:00",
+"sport": "football",
+"snippet": "Ο Ολυμπιακός φέρεται να έχει ζητήσει πληροφορίες για τον Λούκα Πελεγκρίνι της Λάτσιο. Τα δεδομένα για τον Νίκο Αθανασίου και το ενδιαφέρον του Άγιαξ.",
+"also": [],
+"id": "a1e75f2ce0f0"
+},
 {
 "title": "Ολυμπιακός: Στέλνουν τον Αλ Ταμάρι στο λιμάνι (pic)",
 "url": "https://www.novasports.gr/sport/podosfairo/event/super-league-1/article/15313170/olympiakos-stelnoun-ton-al-tamari-sto-limani-pic/",
@@ -4990,18 +5002,6 @@
 "snippet": "Προβάδισμα για τον Ολυμπιακό έδωσε στο 20′ ο Ζοέλ Ρόκα, στο εξ αναβολής ντέρμπι με την ΑΕΚ για τη 13η αγωνιστική της Stoiximan Super League. Ο Ισπανός άσος…",
 "also": [],
 "id": "446ee15430db"
-},
-{
-"title": "Ολυμπιακός – ΑΕΚ 1-0: Μπήκε αλλαγή και σκόραρε ο Ρόκα! (video)",
-"url": "https://www.novasports.gr/sport/podosfairo/event/super-league-1/article/15306762/olympiakos-aek-mpike-allagi-kai-skorare-o-roka-video/",
-"source": "novasports",
-"source_name": "Novasports",
-"official": false,
-"published": "2026-12-23T18:23+00:00",
-"sport": "football",
-"snippet": "Προβάδισμα για τον Ολυμπιακό έδωσε στο 20′ ο Ζοέλ Ρόκα, στο εξ αναβολής ντέρμπι με την ΑΕΚ για τη 13η αγωνιστική της Stoiximan Super League. Ο Ισπανός άσος…",
-"also": [],
-"id": "7f4a0da0c5ad"
 }
 ]
 }
