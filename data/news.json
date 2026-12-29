@@ -1,7 +1,43 @@
 {
-"generated_at": "2026-12-29T06:18:24+00:00",
+"generated_at": "2026-12-29T06:33:34+00:00",
 "count": 400,
 "items": [
+{
+"title": "Ολυμπιακός: Η Εσπανιόλ είπε «όχι» σε 10 εκατ. ευρώ για Ινόχο, σύμφωνα με τους Ισπανούς",
+"url": "https://www.gazzetta.gr/football/superleague/2598774/olympiakos-i-espaniol-eipe-ohi-se-10-ekat-eyro-gia-inoho-symfona-me",
+"source": "gazzetta",
+"source_name": "Gazzetta",
+"official": false,
+"published": "2026-12-29T06:31+00:00",
+"sport": "football",
+"snippet": "Σύμφωνα με ισπανικό δημοσιογράφο, η Εσπανιόλ φέρεται να απέρριψε πρόταση ύψους 10 εκατ. ευρώ του Ολυμπιακού για τον Ρότζερ Ινόχο.",
+"also": [],
+"id": "1f61b8dd12b8"
+},
+{
+"title": "Ολυμπιακός: Πόσες χειμερινές μεταγραφές κάνει επί Μαρινάκη",
+"url": "https://sportday.gr/podosfairo/369884_olympiakos-poses-cheimerines-metagrafes-kanei-epi-marinaki.html",
+"source": "sportday",
+"source_name": "Sportday",
+"official": false,
+"published": "2026-12-29T06:30+00:00",
+"sport": "football",
+"snippet": "Ο Ολυμπιακός ετοιμάζεται για έναν δυνατό Ιανουάριο μεταγραφικά και το παρελθόν παίζει τον ρόλο του.",
+"also": [],
+"id": "0881819c4c75"
+},
+{
+"title": "Ολυμπιακός: Ισπανικές «σειρήνες» για τον Ορτέγκα",
+"url": "https://www.sdna.gr/podosfairo/1501006_olympiakos-ispanikes-seirines-gia-ton-ortegka",
+"source": "sdna",
+"source_name": "SDNA",
+"official": false,
+"published": "2026-12-29T06:21+00:00",
+"sport": "football",
+"snippet": "Ενδιαφέρον της Τζιρόνα, που αγωνίζεται στην Segunda Division, για τον Στέφαν Ορτέγκα αποκαλύπτουν οι Ισπανοί.",
+"also": [],
+"id": "549b071ba085"
+},
 {
 "title": "Ολυμπιακός: Ψηλά στη λίστα ο Αλ Ταμάρι, προτεραιότητα ο Ινόχο για αριστερά",
 "url": "http://www.sport-fm.gr/article/5170448",
@@ -4935,42 +4971,6 @@
 "snippet": "Ο Ισπανός τεχνικός έπειτα από ερώτηση έδειξε να στεκεται σε έναν παίκτη από τον οποίο δεν έμεινε ευχαριστημένος μετά το Ολυμπιακός - ΑΕΚ. Τι είπε για τα…",
 "also": [],
 "id": "66fe494dd492"
-},
-{
-"title": "Ολυμπιακός: Η πρώτη εκτίμηση για τον τραυματισμό του Φορτούνη",
-"url": "https://www.novasports.gr/sport/podosfairo/event/super-league-1/article/15307384/olympiakos-i-proti-ektimisi-gia-ton-traymtismo-tou-fortouni/",
-"source": "novasports",
-"source_name": "Novasports",
-"official": false,
-"published": "2026-12-23T21:42+00:00",
-"sport": "football",
-"snippet": "Άδοξο τέλος είχε η συμμετοχή του Κώστα Φορτούνη στο εξ’ αναβολής ντέρμπι του Ολυμπιακού με την ΑΕΚ, για τη 13η αγωνιστική της Stoiximan Super League, καθώς στο…",
-"also": [],
-"id": "88bcabd91eb8"
-},
-{
-"title": "Βαθμολογία Ευρωλίγκας: Έκλεισε τον 1ο γύρο όντας μόνος πρώτος ο Ολυμπιακός, 2 νίκες μακριά του ο Παναθηναϊκός",
-"url": "http://www.sport-fm.gr/article/5169751",
-"source": "sport-fm",
-"source_name": "Sport FM",
-"official": false,
-"published": "2026-12-23T21:42+00:00",
-"sport": "basket",
-"snippet": "Δείτε πώς διαμορφώθηκε η βαθμολογία της Ευρωλίγκας, μετά από την ολοκλήρωση της 19ης αγωνιστικής και του πρώτου γύρου της regular season.",
-"also": [],
-"id": "6074e94f5fcd"
-},
-{
-"title": "Έχασε τη νίκη στο τέλος",
-"url": "https://www.olympiacos.org/2026/12/23/exase-ti-niki-sto-telos/",
-"source": "olympiacos-org",
-"source_name": "Olympiacos.org",
-"official": true,
-"published": "2026-12-23T21:40+00:00",
-"sport": "football",
-"snippet": "Ο Ολυμπιακός είχε τη νίκη μέχρι τις καθυστερήσεις του ματς με την ΑΕΚ, για τη 13η εξ αναβολής αγωνιστική της Stoiximan Super League, όμως πήρε τον βαθμό της…",
-"also": [],
-"id": "b09d1aba4be7"
 }
 ]
 }
