@@ -1,7 +1,19 @@
 {
-"generated_at": "2026-12-29T09:51:59+00:00",
+"generated_at": "2026-12-29T10:07:10+00:00",
 "count": 400,
 "items": [
+{
+"title": "Ολυμπιακός: Γενική Συνέλευση στις 8 Ιανουαρίου με θέμα την αύξηση του μετοχικού κεφαλαίου",
+"url": "http://www.sport-fm.gr/article/5170531",
+"source": "sport-fm",
+"source_name": "Sport FM",
+"official": false,
+"published": "2026-12-29T09:55+00:00",
+"sport": "general",
+"snippet": "Η ΠΑΕ Ολυμπιακός συγκάλεσε την ετήσια τακτική Γενική Συνέλευση των μετόχων για τις 8 Ιανουαρίου 2027, με την αύξηση του μετοχικού κεφαλαίου μεταξύ των βασικών…",
+"also": [],
+"id": "f5e754528d7e"
+},
 {
 "title": "Euroleague: Πρώτη ομάδα σε προσέλευση κόσμου ο Παναθηναϊκός εντός κι εκτός έδρας - Έξω από το Top 5 ο Ολυμπιακός",
 "url": "https://www.sdna.gr/mpasket/1501039_euroleague-proti-omada-se-proseleysi-kosmoy-o-panathinaikos-entos-ki-ektos-edras",
@@ -4982,18 +4994,6 @@
 "snippet": "Οι Πειραιώτες δεν κατόρθωσαν να πάρουν τη νίκη απέναντι στην ΑΕΚ (1-1) και σίγουρα υπάρχει απογοήτευση, αφού ο Ολυμπιακός δέχτηκε το γκολ στην τελευταία φάση…",
 "also": [],
 "id": "9a1c0abc152b"
-},
-{
-"title": "Ολυμπιακός: Ο απολογισμός του Αλγκουαθίλ στις έξι χειμερινές περιόδους που είχε στη Σοσιεδάδ",
-"url": "https://www.gazzetta.gr/football/superleague/2597382/olympiakos-o-apologismos-toy-algkoyathil-stis-exi-heimerines-periodoys",
-"source": "gazzetta",
-"source_name": "Gazzetta",
-"official": false,
-"published": "2026-12-24T07:00+00:00",
-"sport": "football",
-"snippet": "Συνολικά έξι χειμερινές μεταγραφικές περιόδους πέρασε στη Σοσιεδάδ ο Ιμανόλ Αλγκουαθίλ και σίγουρα καμία δεν έμοιαζε με αυτή που προμηνύεται στον Ολυμπιακό.",
-"also": [],
-"id": "38ff18139e15"
 }
 ]
 }
