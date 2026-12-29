@@ -1,7 +1,31 @@
 {
-"generated_at": "2026-12-29T19:15:53+00:00",
+"generated_at": "2026-12-29T19:31:03+00:00",
 "count": 400,
 "items": [
+{
+"title": "Γκαλίτσιος στο Gazzetta Magazino by Elabet: «Γι' αυτό έφυγα από τον Ολυμπιακό όταν ήρθε ο Βαλβέρδε»",
+"url": "https://www.gazzetta.gr/football/superleague/2598937/gkalitsios-sto-gazzetta-magazino-elabet-gi-ayto-efyga-apo-ton",
+"source": "gazzetta",
+"source_name": "Gazzetta",
+"official": false,
+"published": "2026-12-29T19:30+00:00",
+"sport": "football",
+"snippet": "Ο Γιώργος Γκαλίτσιος αποκάλυψε στο Gazzetta Magazino by Elabet το παρασκήνιο της αποχώρησης του από τον Ολυμπιακό, αλλά και το πώς βρέθηκε στη συνέχεια στο…",
+"also": [],
+"id": "431ad69acf37"
+},
+{
+"title": "«Μάχη Παναθηναϊκού - Ολυμπιακού για τον Ρεγκιάρντο»",
+"url": "https://www.sdna.gr/podosfairo/1501156_mahi-panathinaikoy-olympiakoy-gia-ton-regkiarnto",
+"source": "sdna",
+"source_name": "SDNA",
+"official": false,
+"published": "2026-12-29T19:13+00:00",
+"sport": "football",
+"snippet": "Ρεπορτάζ από τη Λατινική Αμερική εμπλέκει τον Παναθηναϊκό και τον Ολυμπιακό με την περίπτωση του Λούκα Ρεγκιάρντο.",
+"also": [],
+"id": "839e50da26e2"
+},
 {
 "title": "Ολυμπιακός: Ενδιαφέρον για Ρεντζιάρντο",
 "url": "https://www.novasports.gr/sport/podosfairo/event/super-league-1/article/15315041/olympiakos-endiaferon-gia-rentziarnto/",
@@ -4984,38 +5008,6 @@
 "snippet": "Ο Βασίλης Παπαθεοδώρου πήρε έλκηθρο (not), φόρεσε σκούφο (not) και μοιράζει Χριστουγεννιάτικα δώρα: Δυο νικητές θα πάνε court seats και VIP Lounge...",
 "also": [],
 "id": "7aabf7f0a63d"
-},
-{
-"title": "Ολυμπιακός: Τηλεοπτική πρεμιέρα του ντοκιμαντέρ “13 Years Later” την παραμονή των Χριστουγέννων",
-"url": "https://www.eurohoops.net/el/euroleague-el-2/2055022/olimpiakos-tileoptiki-premiera-tou-ntokimanter-13-years-later-tin-paramoni-ton-christougennon/",
-"source": "eurohoops",
-"source_name": "Eurohoops",
-"official": false,
-"published": "2026-12-24T13:58+00:00",
-"sport": "basket",
-"snippet": "Το βράδυ της Πέμπτης (25/12, 20:00) μέσω της Nova, η τηλεοπτική πρεμιέρα για το ντοκιμαντέρ «13 Years Later» του Ολυμπιακού. The post Ολυμπιακός: Τηλεοπτική…",
-"also": [],
-"id": "71f840ef683b"
-},
-{
-"title": "Πρεμιέρα στην τηλεόραση για το ντοκιμαντέρ «13 Years Later» του Ολυμπιακού",
-"url": "http://www.sport-fm.gr/article/5169867",
-"source": "sport-fm",
-"source_name": "Sport FM",
-"official": false,
-"published": "2026-12-24T13:47+00:00",
-"sport": "general",
-"snippet": "Απόψε, παραμονή Χριστουγέννων, θα προβληθεί το ντοκιμαντέρ του Ολυμπιακού «13 Years Later» από τη συνδρομητική τηλεόραση.",
-"also": [
-{
-"source": "sdna",
-"source_name": "SDNA",
-"url": "https://www.sdna.gr/mpasket/1499987_olympiakos-simera-i-premiera-toy-ntokimanter-13-years-later",
-"title": "Ολυμπιακός: Σήμερα η πρεμιέρα του ντοκιμαντέρ «13 Years Later»",
-"published": "2026-12-24T15:06+00:00"
-}
-],
-"id": "a3ddee824b3d"
 }
 ]
 }
