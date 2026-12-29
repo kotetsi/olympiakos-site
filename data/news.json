@@ -1,7 +1,19 @@
 {
-"generated_at": "2026-12-29T16:58:48+00:00",
+"generated_at": "2026-12-29T17:14:02+00:00",
 "count": 400,
 "items": [
+{
+"title": "Ολυμπιακός: «Δύο νέες καταγγελίες του Παναθηναϊκού στην ομάδα και στον Γιώργο Μπαρτζώκα»",
+"url": "https://www.gazzetta.gr/basketball/euroleague/2598926/olympiakos-dyo-nees-kataggelies-toy-panathinaikoy-stin-omada-kai-ston",
+"source": "gazzetta",
+"source_name": "Gazzetta",
+"official": false,
+"published": "2026-12-29T17:12+00:00",
+"sport": "basket",
+"snippet": "Η ΚΑΕ Ολυμπιακός ανακοίνωσε ότι η ΚΑΕ Παναθηναϊκός, προχώρησε σε δύο ακόμα καταγγελίες.",
+"also": [],
+"id": "d023a1bc1a51"
+},
 {
 "title": "Ολυμπιακός: “Ματιές στο αριστερό μπακ της Στρασμπούργκ”",
 "url": "https://www.novasports.gr/sport/podosfairo/event/super-league-1/article/15314817/olympiakos-maties-sto-aristero-mpak-tis-strasmpourgk/",
@@ -4981,18 +4993,6 @@
 "snippet": "Νέο σοκ στη Ρεάλ, που θα χάσει για ένα μήνα τον Φακούντο Καμπάτσο. Δεν παίζει κόντρα στον Ολυμπιακό.",
 "also": [],
 "id": "d60dc4291cc4"
-},
-{
-"title": "Ολυμπιακός – Πώς χωράει ο Ρόκα μαζί με τον Φορτούνη",
-"url": "https://sportime.gr/olimpiakos/olimpiakos-to-lathos-tha-itan-na-dialexi-fortouni-i-roka?utm_source=rss&utm_medium=feed&utm_campaign=feed_all",
-"source": "sportime",
-"source_name": "Sportime",
-"official": false,
-"published": "2026-12-24T12:35+00:00",
-"sport": "general",
-"snippet": "Ο Τζοέλ Ρόκα άλλαξε ρόλο στις σέντρες του Σάλιακα. Η φάση με τον Άρη και η κεφαλιά με την ΑΕΚ δείχνουν πώς χωράει δίπλα στον Φορτούνη.",
-"also": [],
-"id": "c164a81a0f00"
 }
 ]
 }
