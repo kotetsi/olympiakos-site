@@ -1,7 +1,31 @@
 {
-"generated_at": "2026-12-29T21:32:33+00:00",
+"generated_at": "2026-12-29T21:47:44+00:00",
 "count": 400,
 "items": [
+{
+"title": "«Δεν είναι ικανοποιημένος ξένος άσος του Ολυμπιακού, θέλει να φύγει»",
+"url": "https://www.sdna.gr/podosfairo/1501184_den-einai-ikanopoiimenos-xenos-asos-toy-olympiakoy-thelei-na-fygei",
+"source": "sdna",
+"source_name": "SDNA",
+"official": false,
+"published": "2026-12-29T21:33+00:00",
+"sport": "football",
+"snippet": "Γιατί η αποχώρηση του είναι πλέον πιθανή από τον Ολυμπιακό τον Ιανουάριο και τα νέα μεταγραφικά δεδομένα.",
+"also": [],
+"id": "3ba316c5a232"
+},
+{
+"title": "Super League: Ο Ολυμπιακός πρώτος σε βαθμούς στην Ελλάδα – Οι θέσεις Παναθηναϊκού, ΑΕΚ και ΠΑΟΚ (video)",
+"url": "https://www.novasports.gr/sport/podosfairo/event/super-league-1/article/15315071/super-league-o-olympiakos-protos-se-vathmous-stin-ellada-oi-theseis-panathinaikou-aek-kai-paok-video/",
+"source": "novasports",
+"source_name": "Novasports",
+"official": false,
+"published": "2026-12-29T21:32+00:00",
+"sport": "football",
+"snippet": "Από τη σεζόν 1992/93, όταν η νίκη άρχισε να δίνει τρεις βαθμούς στο ελληνικό πρωτάθλημα, ο Ολυμπιακός είναι ο σύλλογος που έχει συγκεντρώσει τους περισσότερους…",
+"also": [],
+"id": "78e2f1438037"
+},
 {
 "title": "Ολυμπιακός: Το μαγικό ποσό που διαχωρίζει το «ο Ντόρσεϊ φεύγει» με το «δεν πάει πουθενά»!",
 "url": "https://www.gazzetta.gr/basketball/euroleague/2598924/olympiakos-magiko-poso-poy-diahorizei-o-ntorsei-feygei-me-den-paei",
@@ -4984,30 +5008,6 @@
 "snippet": "Ο Κώστας Νικολακόπουλος άσκησε έντονη κριτική στον Μπέιλι για την παρουσία του στο ντέρμπι του Ολυμπιακού με την ΑΕΚ, με αιχμές και για τις μεταγραφές.",
 "also": [],
 "id": "d7d9d7d1c9cf"
-},
-{
-"title": "Ολυμπιακός: Ρε λες να πάρει τελικά τον Ελάιτζα Μπράιαντ;",
-"url": "https://sportime.gr/olympiakos-bc/olimpiakos-re-les-na-pari-telika-ton-elaitza-braiant?utm_source=rss&utm_medium=feed&utm_campaign=feed_all",
-"source": "sportime",
-"source_name": "Sportime",
-"official": false,
-"published": "2026-12-24T15:21+00:00",
-"sport": "basket",
-"snippet": "Ο Ελάιτζα Μπράιαντ αναλύει το μπάσκετ του Ολυμπιακού, εξηγώντας γιατί το σύστημα, οι ρόλοι και η νοοτροπία νικητή κάνουν την ομάδα να διαφέρει.",
-"also": [],
-"id": "c180c6010f07"
-},
-{
-"title": "Ελάιζα Μπράιαντ: «Γι' αυτό ο Ολυμπιακός είναι τόσο ξεχωριστή ομάδα...»",
-"url": "https://www.gazzetta.gr/basketball/euroleague/2597998/elaiza-mpraiant-gi-ayto-o-olympiakos-einai-toso-xehoristi-omada",
-"source": "gazzetta",
-"source_name": "Gazzetta",
-"official": false,
-"published": "2026-12-24T15:04+00:00",
-"sport": "basket",
-"snippet": "Ο σταρ της Χάποελ Τελ Αβίβ, Ελάιζα Μπράιαντ, τοποθετήθηκε για το ποια είναι τα χαρακτηριστικά του Ολυμπιακού που τον κάνουν να ξεχωρίζει ως ομάδα.",
-"also": [],
-"id": "ba0122028823"
 }
 ]
 }
