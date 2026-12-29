@@ -1,7 +1,19 @@
 {
-"generated_at": "2026-12-29T13:55:39+00:00",
+"generated_at": "2026-12-29T14:11:00+00:00",
 "count": 400,
 "items": [
+{
+"title": "Εντζάι: «Δεν πρέπει να υποτιμήσουμε κανέναν αντίπαλο»",
+"url": "https://www.ertsports.gr/mpasket/entzai-den-prepei-na-ypotimisoume-kanenan-antipalo/",
+"source": "ertsports",
+"source_name": "ERT Sports",
+"official": false,
+"published": "2026-12-29T13:59+00:00",
+"sport": "basket",
+"snippet": "Ο Εμπάι Εντζάι μίλησε κατά την αναχώρηση του Ολυμπιακού για τη Γαλλία για την αναμέτρηση με τη Βιλερμπάν (30/12, 21:00, ΕΡΑ ΣΠΟΡ), με τον παίκτη των…",
+"also": [],
+"id": "9f2b1767f790"
+},
 {
 "title": "Ολυμπιακός – Ο Ινόχο μίλησε για το ντέρμπι με την Μπάρτσα",
 "url": "https://sportime.gr/olimpiakos/olimpiakos-o-inocho-pai-sto-proto-tou-ntermpi-me-ti-fanela-tou-charke?utm_source=rss&utm_medium=feed&utm_campaign=feed_all",
@@ -4981,18 +4993,6 @@
 "snippet": "Το buzzer beater του Έλληνα μπακ με φυσικό ήχο δημοσίευσε η «Ένωση»…",
 "also": [],
 "id": "ec2408b8ee30"
-},
-{
-"title": "Ολυμπιακός: To 1-0 είναι γλυκό, αλλά δεν είναι κι εύκολο…",
-"url": "https://www.gazzetta.gr/football/superleague/2597957/olympiakos-1-0-einai-glyko-alla-den-einai-ki-eykolo",
-"source": "gazzetta",
-"source_name": "Gazzetta",
-"official": false,
-"published": "2026-12-24T11:30+00:00",
-"sport": "football",
-"snippet": "Ο Κώστας Νικολακόπουλος σχολιάζει στο blog του στο Gazzetta κάποια πράγματα για τον Ολυμπιακό με αφορμή το χθεσινό ντέρμπι με την ΑΕΚ.",
-"also": [],
-"id": "ef49e6cd9d19"
 }
 ]
 }
