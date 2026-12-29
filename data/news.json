@@ -1,7 +1,19 @@
 {
-"generated_at": "2026-12-29T12:09:00+00:00",
+"generated_at": "2026-12-29T12:24:12+00:00",
 "count": 400,
 "items": [
+{
+"title": "Ολυμπιακός: Όχι της Εσπανιόλ στα 10 εκατ. των ερυθρόλευκων για Ινόχο!",
+"url": "https://www.metrosport.gr/ochi-sta-10-ekat-eyro-toy-olympiakoy-gia-inocho-i-espaniol-1338572",
+"source": "metrosport",
+"source_name": "Metrosport",
+"official": false,
+"published": "2026-12-29T12:15+00:00",
+"sport": "football",
+"snippet": "Σε αναζήτηση ποδοσφαιριστή για να καλύψει το αριστερό άκρο της άμυνας φαίνεται πως βρίσκεται ο Ολυμπιακός, με μία από τις περιπτώσεις που έχει ...",
+"also": [],
+"id": "accdcdfab1e5"
+},
 {
 "title": "Ολυμπιακός: Χωρίς Λόιντ & Παπανικολάου η 13άδα για Βιλερμπάν",
 "url": "https://www.eurohoops.net/el/euroleague-el-2/2056951/olimpiakos-choris-loint-papanikolaou-i-13ada-gia-vilermpan/",
@@ -4996,26 +5008,6 @@
 "snippet": "Ο Διονύσης Βερβελές σχολίασε την αντίδραση του Ολυμπιακού στο φινάλε του ντέρμπι με την ΑΕΚ και τον έξαλλο πανηγυρισμό του Λάζαρου Ρότα.",
 "also": [],
 "id": "57ceec1b313a"
-},
-{
-"title": "Κλήθηκε σε απολογία ο Ολυμπιακός μετά το ντέρμπι με την ΑΕΚ",
-"url": "http://www.sport-fm.gr/article/5169848",
-"source": "sport-fm",
-"source_name": "Sport FM",
-"official": false,
-"published": "2026-12-24T10:51+00:00",
-"sport": "football",
-"snippet": "Η Stoiximan Super League γνωστοποίησε πως η ΠΑΕ Ολυμπιακός καλείται σε απολογία έπειτα απ' όσα αναφέρθηκαν στο φύλλο αγώνα, στο εξ αναβολής ντέρμπι του…",
-"also": [
-{
-"source": "sdna",
-"source_name": "SDNA",
-"url": "https://www.sdna.gr/podosfairo/1499941_se-apologia-gia-ex-anabolis-ntermpi-me-tin-aek-o-olympiakos",
-"title": "Σε απολογία για το εξ αναβολής ντέρμπι με την ΑΕΚ ο Ολυμπιακός",
-"published": "2026-12-24T11:12+00:00"
-}
-],
-"id": "43b664ada9f8"
 }
 ]
 }
