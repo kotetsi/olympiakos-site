@@ -1,7 +1,31 @@
 {
-"generated_at": "2026-12-29T18:15:07+00:00",
+"generated_at": "2026-12-29T18:30:19+00:00",
 "count": 400,
 "items": [
+{
+"title": "«Ο Παναθηναϊκός συζητά με τον Ρεγιάρδο της Νιούελς, που θέλει και ο Ολυμπιακός»",
+"url": "http://www.sport-fm.gr/article/5170610",
+"source": "sport-fm",
+"source_name": "Sport FM",
+"official": false,
+"published": "2026-12-29T18:27+00:00",
+"sport": "general",
+"snippet": "Δημοσίευμα από την Αργεντινή, αναφέρει ότι ο Παναθηναϊκός βρίσκεται σε συζητήσεις με τον Λούκα Ρεγιάρδο της Νιούελς Ολντ Μπόις για τον οποίον ενδιαφέρεται και…",
+"also": [],
+"id": "22ddbe221c78"
+},
+{
+"title": "Παναθηναϊκός: Ξεκίνησε συνομιλίες με τον Λούκα Ρεγκιάρντο, που θέλει και ο Ολυμπιακός, λένε οι Αργεντίνοι",
+"url": "https://www.gazzetta.gr/football/superleague/2598943/panathinaikos-xekinise-synomilies-me-ton-loyka-regkiarnto-poy-thelei",
+"source": "gazzetta",
+"source_name": "Gazzetta",
+"official": false,
+"published": "2026-12-29T18:16+00:00",
+"sport": "football",
+"snippet": "Σύμφωνα με δημοσίευμα από την Αργεντινή, ο Παναθηναϊκός μιλάει με την Νιούελς Ολντ Μπόις για τον Λούκα Ρεγκιάρντο, για τον οποίο ενδιαφέρεται και ο Ολυμπιακός.",
+"also": [],
+"id": "0eb160522217"
+},
 {
 "title": "ΚΑΕ Ολυμπιακός: «Δύο νέες καταγγελίες κατέθεσε η ΚΑΕ Παναθηναϊκός»",
 "url": "https://sportday.gr/basket/370045_kae-olympiakos-dyo-nees-katangelies-katethese-i-kae-panathinaikos.html",
@@ -4992,30 +5016,6 @@
 "snippet": "Την τελευταία του πνοή σε ηλικία 96 ετών άφησε ο Κλιντ Ίστγουντ, ένας από τους πιο εμβληματικούς ηθοποιούς και σκηνοθέτες στην ιστορία του παγκόσμιου ...",
 "also": [],
 "id": "94e6731445ba"
-},
-{
-"title": "Ολυμπιακός – Ο Μπρούνο δεν είχε μπει όταν ξέφυγε ο Ρότα",
-"url": "https://sportime.gr/olimpiakos/olimpiakos-o-brouno-den-iche-bi-otan-xefige-o-rota?utm_source=rss&utm_medium=feed&utm_campaign=feed_all",
-"source": "sportime",
-"source_name": "Sportime",
-"official": false,
-"published": "2026-12-24T13:39+00:00",
-"sport": "general",
-"snippet": "Ο Ιμανόλ Αλγουαθίλ τα έβαλε με έναν παίκτη που ήρθε από τον πάγκο. Ο Ρότα όμως είχε βγει μόνος με τον Ορτέγκα προτού μπει ο Μπρούνο.",
-"also": [],
-"id": "87ba38f098f5"
-},
-{
-"title": "ΑΕΚ: Το κοντινό πλάνο της φάσης Βάργκα όπου ζήτησε πέναλτι με τον Ολυμπιακό",
-"url": "http://www.sport-fm.gr/article/5169865",
-"source": "sport-fm",
-"source_name": "Sport FM",
-"official": false,
-"published": "2026-12-24T13:29+00:00",
-"sport": "general",
-"snippet": "Σε επαφή του Μπρούνο με το πόδι του Ούγγρου, πριν εκείνος συγκρουστεί με τον μπακ των Πειραιωτών και τον Ρόκα, επικέντρωσαν τα παράπονά τους οι «κιτρινόμαυροι».",
-"also": [],
-"id": "b0d0a473bed4"
 }
 ]
 }
