@@ -1,7 +1,31 @@
 {
-"generated_at": "2026-12-29T10:37:34+00:00",
+"generated_at": "2026-12-29T10:52:46+00:00",
 "count": 400,
 "items": [
+{
+"title": "Ολυμπιακός: Γενική Συνέλευση στις 8 Ιανουαρίου",
+"url": "https://www.novasports.gr/sport/podosfairo/event/super-league-1/article/15314421/olympiakos-geniki-syneleysi-stis-8-ianouariou/",
+"source": "novasports",
+"source_name": "Novasports",
+"official": false,
+"published": "2026-12-29T10:44+00:00",
+"sport": "football",
+"snippet": "Βασικό θέμα θα είναι η αύξηση του μετοχικού κεφαλαίου και η τροποποίηση του άρθρου 7 του καταστατικού. Επίσης, θα συζητηθεί η έγκριση των οικονομικών της σεζόν…",
+"also": [],
+"id": "3131fd7c1cf4"
+},
+{
+"title": "Γεωργάτος: «Ήταν να πάω στον Παναθηναϊκό, αλλά κατέληξα στον Ολυμπιακό - Η ιστορία με Ρονάλντο και τα ξενύχτια με Βιέρι»",
+"url": "http://www.sport-fm.gr/article/5170544",
+"source": "sport-fm",
+"source_name": "Sport FM",
+"official": false,
+"published": "2026-12-29T10:38+00:00",
+"sport": "football",
+"snippet": "Ο Γεωργάτος γυρίζει πίσω στα χρόνια που φόρεσε τη φανέλα της Ίντερ και θυμάται ιστορίες από την παρουσία του δίπλα σε Ρονάλντο και Βιέρι, καθώς επίσης και την…",
+"also": [],
+"id": "b7cbafb44352"
+},
 {
 "title": "Αυτοί θα σφυρίξουν τον Ολυμπιακό στην έδρα της Βιλερμπάν",
 "url": "https://www.ertsports.gr/mpasket/euroleague/aytoi-tha-sfyriksoun-ton-olympiako-stin-edra-tis-vilermpan/",
@@ -4985,30 +5009,6 @@
 "snippet": "Ενημέρωση της ΠΑΕ Ολυμπιακός αναφορικά με τις ημέρες και τις ώρες λειτουργίας στις γιορτές των Χριστουγέννων.",
 "also": [],
 "id": "7ed600e20648"
-},
-{
-"title": "Ο πράσινος Άγιος Βασίλης και το ροντέο στο Ολυμπιακός-ΑΕΚ! Galacticos by Elabet",
-"url": "https://www.gazzetta.gr/football/superleague/2597940/o-prasinos-agios-basilis-kai-ronteo-sto-olympiakos-aek-galacticos",
-"source": "gazzetta",
-"source_name": "Gazzetta",
-"official": false,
-"published": "2026-12-24T08:16+00:00",
-"sport": "football",
-"snippet": "Συντονιστείτε στις 13:30 στους Galacticos by Elabet για όλο το ρεπορτάζ από το ντέρμπι στο Καραϊσκάκης, μεταξύ του Ολυμπιακού και της ΑΕΚ.",
-"also": [],
-"id": "453386989031"
-},
-{
-"title": "Ολυμπιακός : Πότε θα ψάξει τον Ντόρσεϊ απέναντι στον Παναθηναϊκό",
-"url": "https://sportime.gr/olimpiakos/olimpiakos-pote-tha-psaxi-ton-ntorsei-apenanti-ston-panathinaiko?utm_source=rss&utm_medium=feed&utm_campaign=feed_all",
-"source": "sportime",
-"source_name": "Sportime",
-"official": false,
-"published": "2026-12-24T08:10+00:00",
-"sport": "general",
-"snippet": "Ο Τάιλερ Ντόρσεϊ αποβλήθηκε και στα δύο ντέρμπι του Μαρτίου με τον Παναθηναϊκό. Τι είχε ήδη προλάβει να κάνει για τον Ολυμπιακό πριν βγει από το παρκέ.",
-"also": [],
-"id": "c9ee966ed2b9"
 }
 ]
 }
