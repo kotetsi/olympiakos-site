@@ -1,7 +1,19 @@
 {
-"generated_at": "2026-12-29T21:02:10+00:00",
+"generated_at": "2026-12-29T21:17:22+00:00",
 "count": 400,
 "items": [
+{
+"title": "Ολυμπιακός: Το μαγικό ποσό που διαχωρίζει το «ο Ντόρσεϊ φεύγει» με το «δεν πάει πουθενά»!",
+"url": "https://www.gazzetta.gr/basketball/euroleague/2598924/olympiakos-magiko-poso-poy-diahorizei-o-ntorsei-feygei-me-den-paei",
+"source": "gazzetta",
+"source_name": "Gazzetta",
+"official": false,
+"published": "2026-12-29T21:03+00:00",
+"sport": "basket",
+"snippet": "Ο Ολυμπιακός δεν προτίθεται να διευκολύνει την αποχώρηση του Τάιλερ Ντόρσεϊ, έχοντας θέσει συγκεκριμένες οικονομικές απαιτήσεις για την παραχώρησή του σε ομάδα…",
+"also": [],
+"id": "4565d11fd079"
+},
 {
 "title": "Τούρκος σχολιαστής: «Με τον Παναθηναϊκό νικάς επτά, με τον Ολυμπιακό οκτώ»",
 "url": "https://sportime.gr/panathinaikos-bc/tourkos-scholiastis-me-ton-panathinaiko-nikas-epta-me-ton-olimpiako-okto?utm_source=rss&utm_medium=feed&utm_campaign=feed_all",
@@ -4996,18 +5008,6 @@
 "snippet": "Ο σταρ της Χάποελ Τελ Αβίβ, Ελάιζα Μπράιαντ, τοποθετήθηκε για το ποια είναι τα χαρακτηριστικά του Ολυμπιακού που τον κάνουν να ξεχωρίζει ως ομάδα.",
 "also": [],
 "id": "ba0122028823"
-},
-{
-"title": "Πόσα χρήματα θα μπουν στα ταμεία Ολυμπιακού και Παναθηναϊκού από τα τηλεοπτικά της EuroLeague",
-"url": "https://www.metrosport.gr/posa-chrimata-tha-mpoyn-sta-tameia-olympiakoy-kai-panathinaikoy-apo-ta-tileoptika-tis-euroleague-1338174",
-"source": "metrosport",
-"source_name": "Metrosport",
-"official": false,
-"published": "2026-12-24T14:45+00:00",
-"sport": "basket",
-"snippet": "Σε μια συμφωνία που αλλάζει τα οικονομικά δεδομένα του ευρωπαϊκού μπάσκετ προχώρησε η EuroLeague, ανακοινώνοντας τη συνεργασία της με τον ΣΚΑΪ για την...",
-"also": [],
-"id": "b8baa93202f9"
 }
 ]
 }
