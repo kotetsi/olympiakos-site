@@ -1,7 +1,19 @@
 {
-"generated_at": "2026-12-29T15:27:33+00:00",
+"generated_at": "2026-12-29T15:42:45+00:00",
 "count": 400,
 "items": [
+{
+"title": "Ολυμπιακός: Η Χιρόνα θέλει τον Στέφαν Ορτέγκα",
+"url": "https://sportime.gr/podosfairo/olimpiakos-i-chirona-theli-ton-stefan-ortegka?utm_source=rss&utm_medium=feed&utm_campaign=feed_all",
+"source": "sportime",
+"source_name": "Sportime",
+"official": false,
+"published": "2026-12-29T15:27+00:00",
+"sport": "football",
+"snippet": "Η Χιρόνα εξετάζει την περίπτωση του Στέφαν Ορτέγκα, με τον τερματοφύλακα του Ολυμπιακού να έχει συμβόλαιο μέχρι τον Ιούνιο του 2027.",
+"also": [],
+"id": "e3a2632f63c1"
+},
 {
 "title": "Ολυμπιακός: Αύξηση ΜΚ στην ΠΑΕ στις 8 Γενάρη",
 "url": "https://www.gazzetta.gr/football/superleague/2598890/olympiakos-ayxisi-mk-stin-pae-stis-8-genari",
@@ -4981,18 +4993,6 @@
 "snippet": "Ο Ολυμπιακός είναι σε μια απόσταση από την πρώτη θέση που ανατρέπεται, αλλά δεν είναι και ανύπαρκτη. Όπως ακριβώς δεν είναι κακός, αλλά δεν είναι και…",
 "also": [],
 "id": "e5f6be97b65d"
-},
-{
-"title": "Ο ΜακΚίσικ και οι μακροβιότεροι ξένοι στην ιστορία του Ολυμπιακού",
-"url": "https://www.eurohoops.net/el/trademarks-el/2054750/o-makkisik-ke-i-makrovioteri-xeni-stin-istoria-tou-olimpiakou/",
-"source": "eurohoops",
-"source_name": "Eurohoops",
-"official": false,
-"published": "2026-12-24T12:01+00:00",
-"sport": "basket",
-"snippet": "O Ολυμπιακός έφερε πίσω στο λιμάνι τον Σακίλ ΜακΚίσικ κι έτσι ο Αμερικανός G/F ανέβηκε ψηλά στη λίστα των μακροβιότερων ξένων στην ιστορία των νυν πρωταθλητών…",
-"also": [],
-"id": "0f7a38275f83"
 }
 ]
 }
