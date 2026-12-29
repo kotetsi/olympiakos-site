@@ -1,7 +1,19 @@
 {
-"generated_at": "2026-12-29T10:52:46+00:00",
+"generated_at": "2026-12-29T11:07:59+00:00",
 "count": 400,
 "items": [
+{
+"title": "Ολυμπιακός: Ο Ιμανόλ, ο Ζότα και τροφή για σκέψη…",
+"url": "https://www.gazzetta.gr/football/superleague/2598827/olympiakos-o-imanol-o-zota-kai-trofi-gia-skepsi",
+"source": "gazzetta",
+"source_name": "Gazzetta",
+"official": false,
+"published": "2026-12-29T11:00+00:00",
+"sport": "football",
+"snippet": "Ο Κ. Νικολακόπουλος γράφει στο blog του στο gazzetta για ένα πολύ σοβαρό θέμα του Ολυμπιακού.",
+"also": [],
+"id": "1888d1d6aa64"
+},
 {
 "title": "Ολυμπιακός: Γενική Συνέλευση στις 8 Ιανουαρίου",
 "url": "https://www.novasports.gr/sport/podosfairo/event/super-league-1/article/15314421/olympiakos-geniki-syneleysi-stis-8-ianouariou/",
@@ -66,6 +78,13 @@
 "url": "https://www.sdna.gr/podosfairo/1501051_olympiakos-anakoinothike-geniki-syneleysi-gia-ayxisi-metohikoy-kefalaioy",
 "title": "Ολυμπιακός: Ανακοινώθηκε Γενική Συνέλευση για αύξηση μετοχικού κεφαλαίου",
 "published": "2026-12-29T10:24+00:00"
+},
+{
+"source": "ertsports",
+"source_name": "ERT Sports",
+"url": "https://www.ertsports.gr/super-league/ayksisi-metoxikou-kefalaiou-stin-taktiki-geniki-syneleysi-tis-pae-olympiakos-stis-8-ianouariou/",
+"title": "Αύξηση Μετοχικού Κεφαλαίου στην Τακτική Γενική Συνέλευση της ΠΑΕ Ολυμπιακός στις 8 Ιανουαρίου",
+"published": "2026-12-29T10:38+00:00"
 }
 ],
 "id": "f5e754528d7e"
@@ -4997,18 +5016,6 @@
 "snippet": "Το ντέρμπι του Ολυμπιακού με την ΑΕΚ έληξε ισόπαλο και ο Τύπος αναλύει όλα όσα έγιναν στο Φάληρο.",
 "also": [],
 "id": "296db7f268de"
-},
-{
-"title": "Ενημέρωση για τη λειτουργία του Μουσείου και του Stadium Tour",
-"url": "https://www.olympiacos.org/2026/12/24/enimerosi-gia-ti-leitourgia-tou-mouseiou-kai-tou-stadium-tour/",
-"source": "olympiacos-org",
-"source_name": "Olympiacos.org",
-"official": true,
-"published": "2026-12-24T08:19+00:00",
-"sport": "general",
-"snippet": "Ενημέρωση της ΠΑΕ Ολυμπιακός αναφορικά με τις ημέρες και τις ώρες λειτουργίας στις γιορτές των Χριστουγέννων.",
-"also": [],
-"id": "7ed600e20648"
 }
 ]
 }
