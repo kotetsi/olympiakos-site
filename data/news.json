@@ -1,7 +1,19 @@
 {
-"generated_at": "2026-12-29T19:00:42+00:00",
+"generated_at": "2026-12-29T19:15:53+00:00",
 "count": 400,
 "items": [
+{
+"title": "Ολυμπιακός: Ενδιαφέρον για Ρεντζιάρντο",
+"url": "https://www.novasports.gr/sport/podosfairo/event/super-league-1/article/15315041/olympiakos-endiaferon-gia-rentziarnto/",
+"source": "novasports",
+"source_name": "Novasports",
+"official": false,
+"published": "2026-12-29T19:06+00:00",
+"sport": "football",
+"snippet": "Μία από τις θέσεις που αναμένεται να προσπαθήσει να φέρει παίκτη ο Ολυμπιακός είναι αυτή του αμυντικού χαφ. Το λεγόμενο καθαρό 6άρι, που θα δώσει έξτρα ανάσες…",
+"also": [],
+"id": "ea615ab7ce07"
+},
 {
 "title": "Ολυμπιακός: Τα 4 εκατ. ευρώ για τον Ρότζερ Ινόχο και η απάντηση της Εσπανιόλ",
 "url": "https://sportime.gr/podosfairo/olimpiakos-ta-4-ekat-evro-gia-ton-rotzer-inocho-ke-i-apantisi-tis-espaniol?utm_source=rss&utm_medium=feed&utm_campaign=feed_all",
@@ -5004,18 +5016,6 @@
 }
 ],
 "id": "a3ddee824b3d"
-},
-{
-"title": "Άναψαν τα αίματα στους Galacticos by Elabet με τη συζήτηση για τη διαιτησία στο Ολυμπιακός - ΑΕΚ",
-"url": "https://www.gazzetta.gr/football/superleague/2597984/anapsan-ta-aimata-stoys-galacticos-elabet-me-ti-syzitisi-gia-ti",
-"source": "gazzetta",
-"source_name": "Gazzetta",
-"official": false,
-"published": "2026-12-24T13:45+00:00",
-"sport": "football",
-"snippet": "Άναψαν τα αίματα στο Gazzetta Magazino by Elabet με τη διαιτησία του Γερμανού ρέφερι, Τομπίας Στίλερ, στο χθεσινό ντέρμπι στο Καραϊσκάκης ανάμεσα στον…",
-"also": [],
-"id": "9c273521c0ee"
 }
 ]
 }
