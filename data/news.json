@@ -1,7 +1,31 @@
 {
-"generated_at": "2026-12-29T11:23:13+00:00",
+"generated_at": "2026-12-29T11:38:39+00:00",
 "count": 400,
 "items": [
+{
+"title": "Ολυμπιακός: Με 13 παίκτες στη Γαλλία οι Πειραιώτες",
+"url": "https://www.gazzetta.gr/basketball/euroleague/2598832/olympiakos-me-13-paiktes-sti-gallia-oi-peiraiotes",
+"source": "gazzetta",
+"source_name": "Gazzetta",
+"official": false,
+"published": "2026-12-29T11:30+00:00",
+"sport": "basket",
+"snippet": "Με 13 παίκτες θα ταξιδέψει στη Γαλλία ο Ολυμπιακός ενόψει της αναμέτρησης με τη Βιλερμπάν (30/12, 21:00, LIVE στο Gazzetta) για την 20η αγωνιστική της…",
+"also": [],
+"id": "69802daba0ac"
+},
+{
+"title": "Ολυμπιακός – Η θέση του Μπρούνο στη Νιγηρία κινδυνεύει",
+"url": "https://sportime.gr/olimpiakos/olimpiakos-o-brouno-kindinevi-na-chasi-ti-thesi-tou-ke-sti-nigiria?utm_source=rss&utm_medium=feed&utm_campaign=feed_all",
+"source": "sportime",
+"source_name": "Sportime",
+"official": false,
+"published": "2026-12-29T11:30+00:00",
+"sport": "general",
+"snippet": "Στη Νιγηρία ανησυχούν για τα λεπτά του Μπρούνο Ονιεμαέτσι στον Ολυμπιακό. Τα δύο ματς του Μαρτίου που κρίνουν την πρόκριση στο Κύπελλο Εθνών Αφρικής.",
+"also": [],
+"id": "bfaa26af8e7d"
+},
 {
 "title": "Γεωργάτος: «Ήταν να πάω στον Παναθηναϊκό, αλλά κατέληξα στον Ολυμπιακό - Με ενέπνευσε ο Σαραβάκος»",
 "url": "https://www.sdna.gr/podosfairo/1501062_georgatos-itan-na-pao-ston-panathinaiko-alla-katelixa-ston-olympiako-me",
@@ -4992,30 +5016,6 @@
 "snippet": "Σε Χριστουγεννιάτικο mood έχουν μπει και οι παίκτες του Ολυμπιακού, ξεδιπλώνοντας και τις... ζαχαροπλαστικές τους ικανότητες.",
 "also": [],
 "id": "c78596acde6f"
-},
-{
-"title": "Ολυμπιακός: ΜακΚίσικ, Νετζήπογλου και Ντάνστον έφτιαξαν κουλούρια για τα Χριστούγεννα (video)",
-"url": "https://www.eurohoops.net/el/euroleague-el-2/2054866/olimpiakos-makkisik-netzipoglou-ke-ntanston-eftiaxan-koulouria-gia-ta-christougenna-video/",
-"source": "eurohoops",
-"source_name": "Eurohoops",
-"official": false,
-"published": "2026-12-24T08:54+00:00",
-"sport": "basket",
-"snippet": "Οι Σακίλ ΜακΚίσικ, Όμηρος Νετζήπογλου και Μπράιαντ Ντάνστον έφτιαξαν κουλούρια ενόψει Χριστουγέννων, στη \"Συνταγή της Ομάδας\" μέσω του \"ONE TEAM\". The post…",
-"also": [],
-"id": "e990d4cba9e1"
-},
-{
-"title": "Ολυμπιακός: Οι κερδισμένοι και οι «ηττημένοι» του ντέρμπι",
-"url": "https://www.gazzetta.gr/football/superleague/2597885/olympiakos-oi-kerdismenoi-kai-oi-ittimenoi-toy-ntermpi",
-"source": "gazzetta",
-"source_name": "Gazzetta",
-"official": false,
-"published": "2026-12-24T08:45+00:00",
-"sport": "football",
-"snippet": "Το Gazzetta στέκεται στο 1-1 του Ολυμπιακού με την ΑΕΚ το βράδυ της Τετάρτης αναδεικύοντας τους κερδισμένους και σε αυτούς που «έχασαν» αγωνιστικά πάντα από…",
-"also": [],
-"id": "ac06c83866ed"
 }
 ]
 }
