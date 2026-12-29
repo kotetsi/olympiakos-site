@@ -1,7 +1,19 @@
 {
-"generated_at": "2026-12-29T06:33:34+00:00",
+"generated_at": "2026-12-29T06:48:45+00:00",
 "count": 400,
 "items": [
+{
+"title": "«Η Εσπανιόλ απέρριψε πρόταση 10 εκατομμυρίων ευρώ του Ολυμπιακού για τον Ινόχο»",
+"url": "https://www.sdna.gr/podosfairo/1501009_i-espaniol-aperripse-protasi-10-ekatommyrion-eyro-toy-olympiakoy-gia-ton-inoho",
+"source": "sdna",
+"source_name": "SDNA",
+"official": false,
+"published": "2026-12-29T06:41+00:00",
+"sport": "football",
+"snippet": "Αρνητική σε προσφορά του Ολυμπιακού ύψους 10 εκατ. ευρώ για τον αριστερό μπακ Ρότζερ Ινόχο ήταν η Εσπανιόλ, σύμφωνα με τους Ισπανούς.",
+"also": [],
+"id": "af4fedc83d9f"
+},
 {
 "title": "Ολυμπιακός: Η Εσπανιόλ είπε «όχι» σε 10 εκατ. ευρώ για Ινόχο, σύμφωνα με τους Ισπανούς",
 "url": "https://www.gazzetta.gr/football/superleague/2598774/olympiakos-i-espaniol-eipe-ohi-se-10-ekat-eyro-gia-inoho-symfona-me",
@@ -4959,18 +4971,6 @@
 "snippet": "Ο Ολυμπιακός πλήρωσε στο φινάλε του ντέρμπι με την ΑΕΚ την απροσεξία του, το γεγονός πως δεν έβαλε δεύτερο γκολ, αλλά και το σοκ της πρόωρης αποχώρησης του…",
 "also": [],
 "id": "f65cc98f67e9"
-},
-{
-"title": "Ολυμπιακός: Η ατάκα Ιμανόλ για παίκτη που δεν πρέπει να νιώθει περήφανος και τι είπε για μεταγραφές",
-"url": "https://www.gazzetta.gr/football/superleague/2597880/olympiakos-i-ataka-imanol-gia-paikti-poy-den-prepei-na-niothei",
-"source": "gazzetta",
-"source_name": "Gazzetta",
-"official": false,
-"published": "2026-12-23T21:52+00:00",
-"sport": "football",
-"snippet": "Ο Ισπανός τεχνικός έπειτα από ερώτηση έδειξε να στεκεται σε έναν παίκτη από τον οποίο δεν έμεινε ευχαριστημένος μετά το Ολυμπιακός - ΑΕΚ. Τι είπε για τα…",
-"also": [],
-"id": "66fe494dd492"
 }
 ]
 }
