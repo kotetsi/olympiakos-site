@@ -1,5 +1,5 @@
 {
-"generated_at": "2026-12-29T10:22:23+00:00",
+"generated_at": "2026-12-29T10:37:34+00:00",
 "count": 400,
 "items": [
 {
@@ -35,7 +35,15 @@
 "published": "2026-12-29T09:55+00:00",
 "sport": "general",
 "snippet": "Η ΠΑΕ Ολυμπιακός συγκάλεσε την ετήσια τακτική Γενική Συνέλευση των μετόχων για τις 8 Ιανουαρίου 2027, με την αύξηση του μετοχικού κεφαλαίου μεταξύ των βασικών…",
-"also": [],
+"also": [
+{
+"source": "sdna",
+"source_name": "SDNA",
+"url": "https://www.sdna.gr/podosfairo/1501051_olympiakos-anakoinothike-geniki-syneleysi-gia-ayxisi-metohikoy-kefalaioy",
+"title": "Ολυμπιακός: Ανακοινώθηκε Γενική Συνέλευση για αύξηση μετοχικού κεφαλαίου",
+"published": "2026-12-29T10:24+00:00"
+}
+],
 "id": "f5e754528d7e"
 },
 {
