@@ -1,9 +1,72 @@
 {
-"generated_at": "2026-12-29T17:14:02+00:00",
+"generated_at": "2026-12-29T17:29:14+00:00",
 "count": 400,
 "items": [
 {
-"title": "Ολυμπιακός: «Δύο νέες καταγγελίες του Παναθηναϊκού στην ομάδα και στον Γιώργο Μπαρτζώκα»",
+"title": "ΚΑΕ Ολυμπιακός: «Δύο νέες καταγγελίες κατέθεσε η ΚΑΕ Παναθηναϊκός»",
+"url": "https://sportday.gr/basket/370045_kae-olympiakos-dyo-nees-katangelies-katethese-i-kae-panathinaikos.html",
+"source": "sportday",
+"source_name": "Sportday",
+"official": false,
+"published": "2026-12-29T17:21+00:00",
+"sport": "basket",
+"snippet": "Ανακοίνωση της «ερυθρόλευκης» ΚΑΕ",
+"also": [],
+"id": "f684751f2ffb"
+},
+{
+"title": "Η Νάπολι ανακοίνωσε Αντρέ που βρέθηκε στη λίστα του Ολυμπιακού",
+"url": "https://www.gazzetta.gr/football/serie/2598927/i-napoli-anakoinose-antre-poy-brethike-sti-lista-toy-olympiakoy",
+"source": "gazzetta",
+"source_name": "Gazzetta",
+"official": false,
+"published": "2026-12-29T17:17+00:00",
+"sport": "football",
+"snippet": "Στη Νάπολι συνεχίζει την καριέρα του ο Αντρέ Λουίζ, ο Βραζιλιάνος μέσος της Κορίνθιανς που είχε βρεθεί στη λίστα του Ολυμπιακού.",
+"also": [],
+"id": "ac6049bebb04"
+},
+{
+"title": "Ολυμπιακός: Νέα διπλή καταγγελία από Παναθηναϊκό εναντίον Μπαρτζώκα & ΚΑΕ",
+"url": "https://www.eurohoops.net/el/heba-el/2057112/olimpiakos-nea-dipli-katangelia-apo-panathinaiko-enantion-bartzoka-kae/",
+"source": "eurohoops",
+"source_name": "Eurohoops",
+"official": false,
+"published": "2026-12-29T17:17+00:00",
+"sport": "basket",
+"snippet": "Ο Ολυμπιακός ενημέρωσε ότι ο Παναθηναϊκός κατέθεσε δύο νέες καταγγελίες, εις βάρος του Γιώργου Μπαρτζώκα και της \"ερυθρόλευκης\" ΚΑΕ. The post Ολυμπιακός: Νέα…",
+"also": [],
+"id": "38cdc0cb2583"
+},
+{
+"title": "Ολυμπιακός: Νέες καταγγελίες της ΚΑΕ Παναθηναϊκός κατά Μπαρτζώκα και «ερυθρόλευκων»",
+"url": "https://www.sdna.gr/mpasket/1501138_olympiakos-nees-kataggelies-tis-kae-panathinaikos-kata-mpartzoka-kai-erythroleykon",
+"source": "sdna",
+"source_name": "SDNA",
+"official": false,
+"published": "2026-12-29T17:13+00:00",
+"sport": "basket",
+"snippet": "Η ΚΑΕ Ολυμπιακός γνωστοποίησε μέσω ανάρτησής της στα social media την κατάθεση δύο νέων καταγγελιών από την πλευρά του Παναθηναϊκού, με αφορμή τη...",
+"also": [
+{
+"source": "novasports",
+"source_name": "Novasports",
+"url": "https://www.novasports.gr/sport/mpasket/event/euroleague/article/15314925/kae-olympiakos-dyo-nees-kataggelies-tis-kae-panathinaikos-enantion-mpartzoka-kai-omadas/",
+"title": "ΚΑΕ Ολυμπιακός: «Δύο νέες καταγγελίες της ΚΑΕ Παναθηναϊκός εναντίον Μπαρτζώκα και ομάδας»",
+"published": "2026-12-29T17:20+00:00"
+},
+{
+"source": "ertsports",
+"source_name": "ERT Sports",
+"url": "https://www.ertsports.gr/omades/olympiakos/kae-olympiakos-dyo-nees-kataggelies-tis-kae-panathinaikos-enantion-mpartzoka-kai-omadas/",
+"title": "ΚΑΕ Ολυμπιακός: «Δύο νέες καταγγελίες της ΚΑΕ Παναθηναϊκός, εναντίον Μπαρτζώκα και ομάδας»",
+"published": "2026-12-29T17:24+00:00"
+}
+],
+"id": "86eff3b1f3d7"
+},
+{
+"title": "ΚΑΕ Ολυμπιακός: «Δύο νέες καταγγελίες του Παναθηναϊκού στην ομάδα και στον Γιώργο Μπαρτζώκα»",
 "url": "https://www.gazzetta.gr/basketball/euroleague/2598926/olympiakos-dyo-nees-kataggelies-toy-panathinaikoy-stin-omada-kai-ston",
 "source": "gazzetta",
 "source_name": "Gazzetta",
@@ -4945,54 +5008,6 @@
 "snippet": "Σε επαφή του Μπρούνο με το πόδι του Ούγγρου, πριν εκείνος συγκρουστεί με τον μπακ των Πειραιωτών και τον Ρόκα, επικέντρωσαν τα παράπονά τους οι «κιτρινόμαυροι».",
 "also": [],
 "id": "b0d0a473bed4"
-},
-{
-"title": "ΑΕΚ: Απαλλαγή για το περιστατικό με Μπαρτζώκα στο ματς με τον Ολυμπιακό",
-"url": "https://www.gazzetta.gr/basketball/2597985/aek-apallagi-gia-peristatiko-me-mpartzoka-sto-mats-me-ton-olympiako",
-"source": "gazzetta",
-"source_name": "Gazzetta",
-"official": false,
-"published": "2026-12-24T13:08+00:00",
-"sport": "basket",
-"snippet": "Απαλλαγή από τον αθλητικό δικαστή του ΕΣΑΚΕ για την ΑΕΚ, σε σχέση με παράβαση πρόκλησης επεισοδίων από οπαδούς της.",
-"also": [],
-"id": "2a05ca8b3524"
-},
-{
-"title": "Ρεάλ Μαδρίτης: Πρόβλημα με Καμπάτσο, δεν παίζει με Ολυμπιακό!",
-"url": "https://www.gazzetta.gr/basketball/euroleague/2597983/real-madritis-problima-me-kampatso-den-paizei-me-olympiako",
-"source": "gazzetta",
-"source_name": "Gazzetta",
-"official": false,
-"published": "2026-12-24T12:59+00:00",
-"sport": "basket",
-"snippet": "Πρόβλημα προέκυψε στην Ρεάλ με τον Φακούντο Καμπάτσο ο οποίος θα μείνει εκτός δράσης για έναν μήνα και θα χάσει το παιχνίδι με τον Ολυμπιακό στις 7 Ιανουαρίου.",
-"also": [],
-"id": "73522cc661dd"
-},
-{
-"title": "Διαιτησία Ολυμπιακός – ΑΕΚ: Υπερβολικές οι φωνές για τις καθυστερήσεις, παράλογες για το «πέναλτι» του Βάργκα",
-"url": "https://sportime.gr/epo-diaitisia/dietisia-olimpiakos-aek-ipervolikes-i-fones-gia-tis-kathisterisis-paraloges-gia-to-penalti-tou-vargka?utm_source=rss&utm_medium=feed&utm_campaign=feed_all",
-"source": "sportime",
-"source_name": "Sportime",
-"official": false,
-"published": "2026-12-24T12:55+00:00",
-"sport": "general",
-"snippet": "Οι διαμαρτυρίες Ολυμπιακού και ΑΕΚ για τις καθυστερήσεις, το «πέναλτι» του Βάργκα, το χέρι του Μπρούνο και οι αποφάσεις του Στίλερ στο ντέρμπι.",
-"also": [],
-"id": "980cb359353a"
-},
-{
-"title": "Nέο σοκ στη Ρεάλ: Εκτός για ένα μήνα ο Καμπάτσο - Δεν παίζει με τον Ολυμπιακό!",
-"url": "https://www.sdna.gr/mpasket/1499965_neo-sok-sti-real-ektos-gia-ena-mina-o-kampatso-den-paizei-me-ton-olympiako",
-"source": "sdna",
-"source_name": "SDNA",
-"official": false,
-"published": "2026-12-24T12:40+00:00",
-"sport": "basket",
-"snippet": "Νέο σοκ στη Ρεάλ, που θα χάσει για ένα μήνα τον Φακούντο Καμπάτσο. Δεν παίζει κόντρα στον Ολυμπιακό.",
-"also": [],
-"id": "d60dc4291cc4"
 }
 ]
 }
