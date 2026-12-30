@@ -1,7 +1,19 @@
 {
-"generated_at": "2026-12-30T13:01:00+00:00",
+"generated_at": "2026-12-30T13:16:12+00:00",
 "count": 400,
 "items": [
+{
+"title": "Η έκπληξη του Ολυμπιακού στον Μιλουτίνοφ στη Λιόν για τα γενέθλιά του!",
+"url": "http://www.sport-fm.gr/article/5170764",
+"source": "sport-fm",
+"source_name": "Sport FM",
+"official": false,
+"published": "2026-12-30T13:05+00:00",
+"sport": "general",
+"snippet": "Ο Ολυμπιακός έκανε ξεχωριστή έκπληξη στον Νίκολα Μιλουτίνοφ στη Λιόν, με τους «ερυθρόλευκους» να γιορτάζουν τα γενέθλια του Σέρβου σέντερ με τούρτα και ευχές!",
+"also": [],
+"id": "9ec8777d4361"
+},
 {
 "title": "Ολυμπιακός: Η έκπληξη στον Νίκολα Μιλουτίνοφ για τα γενέθλια του (Video)",
 "url": "https://www.eurohoops.net/el/euroleague-el-2/2057535/olimpiakos-i-ekplixi-ston-nikola-miloutinof-gia-ta-genethlia-tou-video/",
@@ -11,7 +23,15 @@
 "published": "2026-12-30T12:56+00:00",
 "sport": "basket",
 "snippet": "O Νίκολα Μιλουτίνοφ γιορτάζει τα γενέθλια του σε γαλλικό έδαφος... The post Ολυμπιακός: Η έκπληξη στον Νίκολα Μιλουτίνοφ για τα γενέθλια του (Video) appeared…",
-"also": [],
+"also": [
+{
+"source": "gazzetta",
+"source_name": "Gazzetta",
+"url": "https://www.gazzetta.gr/basketball/euroleague/2599090/olympiakos-i-ekplixi-ston-miloytinof-gia-ta-genethlia-toy",
+"title": "Ολυμπιακός: Η έκπληξη στον Μιλουτίνοφ για τα γενέθλιά του",
+"published": "2026-12-30T13:03+00:00"
+}
+],
 "id": "75f401163e80"
 },
 {
@@ -5012,18 +5032,6 @@
 "snippet": "Οι δηλώσεις του Ιμανόλ Αλγουαθίλ μετά το ντέρμπι με την ΑΕΚ προκαλούν συζητήσεις στο Μεξικό για τον Αρμάντο Γκονζάλες και την απόδοσή του.",
 "also": [],
 "id": "e691a39d6b98"
-},
-{
-"title": "«Ομάδα από την Κίνα διατεθειμένη να κινηθεί για την αγορά του Κλέιτον από τον Ολυμπιακό»",
-"url": "http://www.sport-fm.gr/article/5169915",
-"source": "sport-fm",
-"source_name": "Sport FM",
-"official": false,
-"published": "2026-12-24T21:43+00:00",
-"sport": "general",
-"snippet": "Σύμφωνα με δημοσιογράφο του βραζιλιάνικου ESPN, η Σανγκάι Πορτ από την Κίνα ενδιαφέρεται για τον Κλέιτον του Ολυμπιακού.",
-"also": [],
-"id": "4327b61eca2d"
 }
 ]
 }
