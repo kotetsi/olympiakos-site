@@ -1,7 +1,27 @@
 {
-"generated_at": "2026-12-30T13:16:12+00:00",
+"generated_at": "2026-12-30T13:31:24+00:00",
 "count": 400,
 "items": [
+{
+"title": "Ολυμπιακός: Γιόρτασε τα γενέθλιά του ο Μιλουτίνοφ (video)",
+"url": "https://www.novasports.gr/sport/mpasket/event/euroleague/article/15316403/olympiakos-giortase-ta-genethlia-tou-o-miloutinof-video/",
+"source": "novasports",
+"source_name": "Novasports",
+"official": false,
+"published": "2026-12-30T13:23+00:00",
+"sport": "basket",
+"snippet": "Οι «ερυθρόλευκοι» έδωσαν στη δημοσιότητα το βίντεο με την τούρτα – έκπληξη στον Σέρβο σέντερ. Οι πρωταθλητές Ευρώπης αναφέρουν στο ποσταρισμά τους: «Κάνε μια…",
+"also": [
+{
+"source": "ertsports",
+"source_name": "ERT Sports",
+"url": "https://www.ertsports.gr/omades/olympiakos/oi-eyxes-tou-olympiakou-gia-ta-genethlia-tou-miloutinof-video/",
+"title": "Οι ευχές του Ολυμπιακού για τα γενέθλια του Μιλουτίνοφ (video)",
+"published": "2026-12-30T13:24+00:00"
+}
+],
+"id": "49a0ccc4d681"
+},
 {
 "title": "Η έκπληξη του Ολυμπιακού στον Μιλουτίνοφ στη Λιόν για τα γενέθλιά του!",
 "url": "http://www.sport-fm.gr/article/5170764",
@@ -5020,18 +5040,6 @@
 "snippet": "Ο Μπάρναμπας Βάργκα αποτελεί καθοριστικό παράγοντα για την ΑΕΚ στα ντέρμπι με τον Ολυμπιακό, καθώς και στις τέσσερις αναμετρήσεις στις οποίες έχει...",
 "also": [],
 "id": "2ab489315e1d"
-},
-{
-"title": "Ολυμπιακός: Στο Μεξικό «βλέπουν» καρφί Ιμανόλ για τον Γκονζάλες",
-"url": "https://sportime.gr/podosfairo/olimpiakos-sto-mexiko-vlepoun-karfi-imanol-gia-ton-gkonzales?utm_source=rss&utm_medium=feed&utm_campaign=feed_all",
-"source": "sportime",
-"source_name": "Sportime",
-"official": false,
-"published": "2026-12-24T21:53+00:00",
-"sport": "football",
-"snippet": "Οι δηλώσεις του Ιμανόλ Αλγουαθίλ μετά το ντέρμπι με την ΑΕΚ προκαλούν συζητήσεις στο Μεξικό για τον Αρμάντο Γκονζάλες και την απόδοσή του.",
-"also": [],
-"id": "e691a39d6b98"
 }
 ]
 }
