@@ -1,7 +1,19 @@
 {
-"generated_at": "2026-12-30T17:50:43+00:00",
+"generated_at": "2026-12-30T18:05:56+00:00",
 "count": 400,
 "items": [
+{
+"title": "Καλαμάτα: Κοντά στην ομάδα βόλεϊ 30 φίλοι του Ολυμπιακού",
+"url": "https://www.sdna.gr/bolei/1501414_kalamata-konta-stin-omada-bolei-30-filoi-toy-olympiakoy",
+"source": "sdna",
+"source_name": "SDNA",
+"official": false,
+"published": "2026-12-30T18:01+00:00",
+"sport": "volley",
+"snippet": "Οι φίλοι του Ολυμπιακού στηρίζουν την ομάδα βόλεϊ στον αγώνα πρωταθλήματος που διεξάγεται στην Καλαμάτα.",
+"also": [],
+"id": "104fc272c658"
+},
 {
 "title": "Ολυμπιακός: Χωρίς Ντάνστον απέναντι στη Βιλερμπάν – Η δωδεκάδα των «ερυθρόλευκων»",
 "url": "https://sportday.gr/basket/370124_olympiakos-choris-ntanston-apenanti-sti-vilermpan-i-dodekada-ton-erythrolefkon.html",
@@ -297,8 +309,8 @@
 "source_name": "Sport FM",
 "official": false,
 "published": "2026-12-30T15:27+00:00",
-"sport": "general",
-"snippet": "Ο Κωνσταντίνος Τζολάκης μίλησε σε ντοκιμαντέρ της Nova τόσο για την απόφασή του να αποχωρήσει από τον Ολυμπιακό, όσο και για τον Μεντιλίμπαρ και για τους…",
+"sport": "football",
+"snippet": "Ο Κωνσταντίνος Τζολάκης μιλά για την αποχώρησή του από τον Ολυμπιακό, τη σχέση του με τον Μεντιλίμπαρ και στέλνει μήνυμα στήριξης στους Έλληνες ποδοσφαιριστές.",
 "also": [],
 "id": "28f5ba9e6002"
 },
@@ -5044,18 +5056,6 @@
 "snippet": "Ολυμπιακός και Παναθηναϊκός στα καλύτερα τους, πραγματοποίησαν έναν ανεπανάληπτο πρώτο γύρο στην Ευρωλίγκα με το ισχύον φορμάτ! The post Ολυμπιακός &…",
 "also": [],
 "id": "18c08faf554e"
-},
-{
-"title": "Ολυμπιακός και Πασχαλάκης: Το θέμα δείχνει να έχει κλείσει…",
-"url": "https://sportime.gr/podosfairo/olimpiakos-ke-paschalakis-to-thema-dichni-na-echi-klisi?utm_source=rss&utm_medium=feed&utm_campaign=feed_all",
-"source": "sportime",
-"source_name": "Sportime",
-"official": false,
-"published": "2026-12-25T12:24+00:00",
-"sport": "football",
-"snippet": "Ο Ολυμπιακός αναζητά Έλληνα τερματοφύλακα πίσω από τον Στεφάν Ορτέγκα, αλλά η περίπτωση επιστροφής του Αλέξανδρου Πασχαλάκη δεν αποτελεί προτεραιότητα.",
-"also": [],
-"id": "70b3ec3289e0"
 }
 ]
 }
