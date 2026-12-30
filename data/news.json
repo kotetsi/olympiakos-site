@@ -1,7 +1,19 @@
 {
-"generated_at": "2026-12-30T19:22:15+00:00",
+"generated_at": "2026-12-30T19:37:28+00:00",
 "count": 400,
 "items": [
+{
+"title": "Βιλερμπάν - Ολυμπιακός: Σκόραραν 34 πόντους οι «ερυθρόλευκοι» στο πρώτο δεκάλεπτο",
+"url": "https://www.gazzetta.gr/basketball/euroleague/2599220/bilermpan-olympiakos-skoraran-34-pontoi-oi-erythroleykoi-sto-proto",
+"source": "gazzetta",
+"source_name": "Gazzetta",
+"official": false,
+"published": "2026-12-30T19:22+00:00",
+"sport": "basket",
+"snippet": "Εντυπωσιακό ήταν το πρώτο δεκάλεπτο του Ολυμπιακού στη Γαλλία, σκοράροντας 34 πόντους στη Βιλερμπάν.",
+"also": [],
+"id": "7179d14aa15a"
+},
 {
 "title": "Ολυμπιακός Μεταγραφές: Η αναφορά της «AS» στον Βάργκας και το ανοιχτό ενδεχόμενο αποχώρησης από τη Σεβίλλη",
 "url": "https://sportday.gr/podosfairo/370133_olympiakos-metagrafes-i-anafora-tis-as-ston-vargkas-kai-to-anoichto-endechomeno-apochorisis-apo-ti-sevilli.html",
@@ -5022,33 +5034,6 @@
 "snippet": "Ο Σέρχι Καρδόνα είναι ο αριστερός μπακ που θέλει ο Αντόνιο Κορδόν στον Ολυμπιακό, με την Ατλέτικο Μαδρίτης να αποτελεί σημαντικό εμπόδιο.",
 "also": [],
 "id": "711dfd9b7898"
-},
-{
-"title": "Γιουλ: «Έχω δει το σουτ μου κόντρα στον Ολυμπιακό ένα εκατομμύριο φορές, η απόλυτη σιωπή»",
-"url": "https://www.sdna.gr/mpasket/1500217_gioyl-eho-dei-soyt-moy-kontra-ston-olympiako-ena-ekatommyrio-fores-i-apolyti-siopi",
-"source": "sdna",
-"source_name": "SDNA",
-"official": false,
-"published": "2026-12-25T15:32+00:00",
-"sport": "basket",
-"snippet": "Ο εμβληματικός αρχηγός της Ρεάλ Μαδρίτης, Σέρχιο Γιουλ, άνοιξε την καρδιά του στην κάμερα της EuroLeague και θυμήθηκε μεταξύ άλλων το μεγάλο του...",
-"also": [
-{
-"source": "novasports",
-"source_name": "Novasports",
-"url": "https://www.novasports.gr/sport/mpasket/event/euroleague/article/15309559/gioul-exo-dei-to-sout-me-ton-olympiako-ena-ekatommyrio-fores-ti-stigmi-ekeini-ti-thymamai-mesa-se-apolyti-siopi/",
-"title": "Γιουλ: «Έχω δει το σουτ με τον Ολυμπιακό ένα εκατομμύριο φορές, τη στιγμή εκείνη τη θυμάμαι μέσα σε απόλυτη σιωπή»",
-"published": "2026-12-25T18:26+00:00"
-},
-{
-"source": "gazzetta",
-"source_name": "Gazzetta",
-"url": "https://www.gazzetta.gr/basketball/euroleague/2598165/gioyl-gia-soyt-kontra-ston-olympiako-2023-eho-dei-binteo-ena",
-"title": "Γιουλ για το σουτ κόντρα στον Ολυμπιακό το 2023: «Έχω δει το βίντεο ένα εκατομμύριο φορές, η απόλυτη σιωπή»",
-"published": "2026-12-25T20:00+00:00"
-}
-],
-"id": "f8a6ec4ee86d"
 }
 ]
 }
