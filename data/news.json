@@ -1,7 +1,31 @@
 {
-"generated_at": "2026-12-30T10:13:56+00:00",
+"generated_at": "2026-12-30T10:29:07+00:00",
 "count": 400,
 "items": [
+{
+"title": "Ολυμπιακός: Εγγύηση ο Βαγγέλης Μαρινάκης",
+"url": "https://sportday.gr/podosfairo/370093_olympiakos-engyisi-o-vangelis-marinakis.html",
+"source": "sportday",
+"source_name": "Sportday",
+"official": false,
+"published": "2026-12-30T10:22+00:00",
+"sport": "football",
+"snippet": "Ο Ολυμπιακός και η επόμενη μέρα με ξεκάθαρη θέση του Βαγγέλη Μαρινάκη για το καλύτερο για τον σύλλογο",
+"also": [],
+"id": "06994c37e40a"
+},
+{
+"title": "Ολυμπιακός: Το πρώτο πράγμα που πρέπει να κάνει ο Ιμανόλ!",
+"url": "https://www.gazzetta.gr/football/superleague/2599038/olympiakos-proto-pragma-poy-prepei-na-kanei-o-imanol",
+"source": "gazzetta",
+"source_name": "Gazzetta",
+"official": false,
+"published": "2026-12-30T10:20+00:00",
+"sport": "football",
+"snippet": "Ο Κ. Νικολακόπουλος σχολιάζει στο blog του στο gazzetta κάτι που θεωρεί πιο σοβαρό για τον Ολυμπιακό κι από τις μεταγραφές.",
+"also": [],
+"id": "6ea7b1d7a7f4"
+},
 {
 "title": "Ολυμπιακός – Τι αλλάζει για τον Πουέρτα στις 31 Δεκεμβρίου",
 "url": "https://sportime.gr/olimpiakos/o-pouerta-afini-meridio-ston-olimpiako-ke-meta-tin-polisi?utm_source=rss&utm_medium=feed&utm_campaign=feed_all",
@@ -4992,30 +5016,6 @@
 "snippet": "Ο Εβάν Φουρνιέ αποτελεί έναν από τους σημαντικότερους επιθετικούς πόλους του Ολυμπιακού. Για την ακρίβεια, αν θέλουμε να είμαστε πιο συγκεκριμένοι,...",
 "also": [],
 "id": "96465e6feb4b"
-},
-{
-"title": "Τζόρνταν Λόιντ: Το ευρωπαϊκό ντεμπούτο κόντρα στον Ολυμπιακό, η 27άρα κόντρα στον Παναθηναϊκό και οι μέσοι όροι του κόντρα στο «τριφύλλι»",
-"url": "https://sportday.gr/basket/369674_tzorntan-loint-to-evropaiko-ntempouto-kontra-ston-olympiako-i-27ara-kontra-ston-panathinaiko-kai-oi-mesoi-oroi-tou-kontra-sto-trifylli.html",
-"source": "sportday",
-"source_name": "Sportday",
-"official": false,
-"published": "2026-12-24T19:55+00:00",
-"sport": "basket",
-"snippet": "Ο Τζόρνταν Λόιντ είναι ο πιθανότερος νέος γκαρντ του Ολυμπιακού και ρίχνουμε μια ματιά στο ελληνικό παρελθόν του...",
-"also": [],
-"id": "001afacb31bb"
-},
-{
-"title": "Ολυμπιακός: Τα… τζιζ ματς που μπορεί να δημιουργήσουν θέμα Ιμανόλ",
-"url": "https://sportime.gr/podosfairo/olimpiakos-ta-tziz-mats-pou-bori-na-dimiourgisoun-thema-imanol?utm_source=rss&utm_medium=feed&utm_campaign=feed_all",
-"source": "sportime",
-"source_name": "Sportime",
-"official": false,
-"published": "2026-12-24T19:52+00:00",
-"sport": "football",
-"snippet": "Ο Ιμανόλ Αλγουαθίλ έχει τη στήριξη του Ολυμπιακού, όμως τα κρίσιμα παιχνίδια του Ιανουαρίου μπορούν να αλλάξουν τα δεδομένα για τον Ισπανό.",
-"also": [],
-"id": "98bacbf10134"
 }
 ]
 }
