@@ -1,7 +1,31 @@
 {
-"generated_at": "2026-12-30T06:55:56+00:00",
+"generated_at": "2026-12-30T07:11:08+00:00",
 "count": 400,
 "items": [
+{
+"title": "Ολυμπιακός: Στη Γαλλία για το τελευταίο παιχνίδι του 2026, ξεχωρίζει το ιταλικό ντέρμπι",
+"url": "https://www.gazzetta.gr/basketball/euroleague/2598901/olympiakos-sti-gallia-gia-teleytaio-paihnidi-toy-2026-xehorizei",
+"source": "gazzetta",
+"source_name": "Gazzetta",
+"official": false,
+"published": "2026-12-30T07:00+00:00",
+"sport": "basket",
+"snippet": "Ο Ολυμπιακός αντιμετωπίζει απόψε εκτός έδρας τη Βιλερμπάν, στο τελευταίο παιχνίδι του 2026. Ξεχωρίζει και ο ιταλικός... εμφύλιος.",
+"also": [],
+"id": "f9d7bdca528c"
+},
+{
+"title": "Ολυμπιακός: Με την ουραγό Βιλερμπάν για να κλείσει πρώτος το “χρυσό” 2026",
+"url": "https://www.eurohoops.net/el/euroleague-el-2/2057434/olimpiakos-me-tin-ourago-vilermpan-gia-na-klisi-protos-to-chriso-2026/",
+"source": "eurohoops",
+"source_name": "Eurohoops",
+"official": false,
+"published": "2026-12-30T06:58+00:00",
+"sport": "basket",
+"snippet": "Ο Ολυμπιακός αντιμετωπίζει τη Βιλερμπάν απόψε στη Λυών (30/12, 21:00, Novasports Prime). The post Ολυμπιακός: Με την ουραγό Βιλερμπάν για να κλείσει πρώτος το…",
+"also": [],
+"id": "c4abc0966e99"
+},
 {
 "title": "Δοκιμασία στην Γαλλία κόντρα στην Βιλερμπάν για τον Ολυμπιακό",
 "url": "https://www.sdna.gr/mpasket/1501185_dokimasia-stin-gallia-kontra-stin-bilermpan-gia-ton-olympiako",
@@ -83,7 +107,15 @@
 "published": "2026-12-30T05:14+00:00",
 "sport": "general",
 "snippet": "Δείτε αναλυτικά το σημερινό πρόγραμμα των αθλητικών μεταδόσεων.",
-"also": [],
+"also": [
+{
+"source": "sportday",
+"source_name": "Sportday",
+"url": "https://sportday.gr/epikairotita/370083_athlitikes-metadoseis-pou-tha-deite-to-vilermpan-olympiakos-kai-to-tsentevita-olimpia-aris.html",
+"title": "Αθλητικές μεταδόσεις: Που θα δείτε το Βιλερμπάν – Ολυμπιακός και το Τσεντεβίτα Ολιμπία – Άρης",
+"published": "2026-12-30T07:01+00:00"
+}
+],
 "id": "473a64931819"
 },
 {
@@ -4984,30 +5016,6 @@
 "snippet": "Η περίπτωση του Τζόρνταν Λόιντ είναι εκείνη που έχει ξεχωρίσει ο Γιώργος Μπαρτζώκας για την ενίσχυση της περιφέρειας του Ολυμπιακού.",
 "also": [],
 "id": "9b3a29f0945d"
-},
-{
-"title": "Ολυμπιακός: Σήμερα η πρεμιέρα του ντοκιμαντέρ «13 Years Later» στο Novasports Prime",
-"url": "https://www.novasports.gr/sport/mpasket/event/euroleague/article/15308445/olympiakos-simera-i-premiera-tou-ntokimanter-13-years-later-sto-novasports-prime/",
-"source": "novasports",
-"source_name": "Novasports",
-"official": false,
-"published": "2026-12-24T16:57+00:00",
-"sport": "basket",
-"snippet": "Δεν χάνεται! Το «13 Years Later» υπόσχεται μοναδικές στιγμές, δυνατά συναισθήματα και εικόνες που έγραψαν ιστορία. Όλα αυτά στις 20:00 στο Novasports Prime!…",
-"also": [],
-"id": "9650571e2c39"
-},
-{
-"title": "Μια ανάσα από τον Ολυμπιακό ο Τζόρνταν Λόιντ!",
-"url": "https://www.sdna.gr/mpasket/1500023_mia-anasa-apo-ton-olympiako-o-tzorntan-loint",
-"source": "sdna",
-"source_name": "SDNA",
-"official": false,
-"published": "2026-12-24T16:52+00:00",
-"sport": "basket",
-"snippet": "Έτοιμος να φορέσει τα «ερυθρόλευκα» του Ολυμπιακού ο Τζόρνταν Λόιντ, καθώς απομένουν λεπτομέρειες προκειμένου να ολοκληρωθεί και τυπικά το deal των...",
-"also": [],
-"id": "91062d63f4aa"
 }
 ]
 }
