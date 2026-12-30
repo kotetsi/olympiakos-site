@@ -1,7 +1,43 @@
 {
-"generated_at": "2026-12-30T21:24:19+00:00",
+"generated_at": "2026-12-30T21:39:30+00:00",
 "count": 400,
 "items": [
+{
+"title": "Μποζίκας: «Είμαστε σε καλύτερη θέση από ό,τι περιμέναμε - Όλοι είναι ευτυχισμένοι εδώ»",
+"url": "https://www.sdna.gr/mpasket/1501454_mpozikas-eimaste-se-kalyteri-thesi-apo-oti-perimename-oloi-einai-eytyhismenoi-edo",
+"source": "sdna",
+"source_name": "SDNA",
+"official": false,
+"published": "2026-12-30T21:34+00:00",
+"sport": "basket",
+"snippet": "Μετά τη νίκη του Ολυμπιακού κόντρα στην Βιλερμπάν, ο Γιώργος Μποζίκας τόνισε ότι όλοι είναι ευτυχισμένοι στους «ερυθρολεύκους» και πως η ομάδα είναι...",
+"also": [],
+"id": "e384dc423ec8"
+},
+{
+"title": "Μπαρτζώκας για τον Ολυμπιακό: “Χαίρομαι που είμαι μέλος αυτού του μεγάλου κλαμπ”",
+"url": "https://www.eurohoops.net/el/euroleague-el-2/2057735/bartzokas-gia-ton-olimpiako-cherome-pou-ime-melos-aftou-tou-megalou-klamp/",
+"source": "eurohoops",
+"source_name": "Eurohoops",
+"official": false,
+"published": "2026-12-30T21:30+00:00",
+"sport": "basket",
+"snippet": "Ο Γιώργος Μπαρτζώκας μίλησε για τον Ολυμπιακό και τη δουλειά που κάνει το προπονητικό επιτελείο, ενώ αναφέρθηκε και στην παρουσία του Εμπάι Εντζάι. The post…",
+"also": [],
+"id": "9936d08977cf"
+},
+{
+"title": "Μπαρτζώκας: «Ας συνεχίσουμε να προκαλούμε τους εαυτούς μας, ώστε να φέρουμε ακόμη περισσότερες επιτυχίες στον Ολυμπιακό»",
+"url": "https://www.ertsports.gr/omades/olympiakos/mpartzokas-as-synexisoume-na-prokaloume-tous-eaytous-mas-oste-na-feroume-akomi-perissoteres-epityxies-ston-olympiako/",
+"source": "ertsports",
+"source_name": "ERT Sports",
+"official": false,
+"published": "2026-12-30T21:29+00:00",
+"sport": "basket",
+"snippet": "Ο Γιώργος Μπαρτζώκας ανέλυσε τα χαρακτηριστικά που κάνουν αποτελεσματικό τον Ολυμπιακό και μίλησε για την πολυετή πορεία του στον σύλλογο. The post Μπαρτζώκας…",
+"also": [],
+"id": "82d9c01918aa"
+},
 {
 "title": "Βιλερμπάν – Ολυμπιακός 83-109: Tα highlights της επιβλητικής νίκης των «ερυθρολεύκων»",
 "url": "https://sportday.gr/video/370146_vilermpan-olympiakos-83-109-ta-highlights-tis-epivlitikis-nikis-ton-erythrolefkon.html",
@@ -82,7 +118,7 @@
 "official": false,
 "published": "2026-12-30T20:58+00:00",
 "sport": "basket",
-"snippet": "Ο Ολυμπιακός πραγματοποίησε μία ιστορική επιθετική βραδιά, κόντρα στη Βιλερμπάν, καταγράφοντας την κορυφαία εκτός έδρας επίδοση της ιστορίας του στο σκοράρισμα…",
+"snippet": "Ο Ολυμπιακός διέλυσε τη Βιλερμπάν με 109-83, σημειώνοντας νέο ρεκόρ πόντων σε εκτός έδρας αγώνα της Ευρωλίγκας και παραμένοντας μόνος στην κορυφή της…",
 "also": [],
 "id": "1b341c8047aa"
 },
@@ -5021,42 +5057,6 @@
 "snippet": "Σύμφωνα με όσα αναφέρει ο ισπανικός Τύπος ο Σέρχι Καρντόνα είναι ψηλά στην μεταγραφική ατζέντα του Ολυμπιακού για την ενίσχυση του στο μεταγραφικό παράθυρο του…",
 "also": [],
 "id": "551051f09899"
-},
-{
-"title": "Ολυμπιακός: Θετικά τα νέα για τον Φορτούνη",
-"url": "https://www.novasports.gr/sport/podosfairo/event/super-league-1/article/15310292/olympiakos-thetika-ta-nea-gia-ton-fortouni/",
-"source": "novasports",
-"source_name": "Novasports",
-"official": false,
-"published": "2026-12-26T10:41+00:00",
-"sport": "football",
-"snippet": "Αρχικά, το ιατρικό επιτελείο των Πειραιωτών είχε εκφράσει ανησυχία για θλάση του έμπειρου μεσοεπιθετικού στη συγκεκριμένη αναμέτρηση, όμως όλα δείχνουν πως…",
-"also": [],
-"id": "3318e5ff2c95"
-},
-{
-"title": "Ολυμπιακός μεταγραφές: Η Λίβερπουλ κλείνει το μάτι για τον Τσιμίκα!",
-"url": "https://sportime.gr/ellines-tou-eksoterikou/olimpiakos-metagrafes-i-liverpoul-klini-to-mati-gia-ton-tsimika?utm_source=rss&utm_medium=feed&utm_campaign=feed_all",
-"source": "sportime",
-"source_name": "Sportime",
-"official": false,
-"published": "2026-12-26T10:35+00:00",
-"sport": "football",
-"snippet": "Η πρόθεση της Λίβερπουλ να παραχωρήσει τον Κώστα Τσιμίκα τον Ιανουάριο δημιουργεί μια σημαντική μεταγραφική ευκαιρία για τον Ολυμπιακό.",
-"also": [],
-"id": "9312e983df08"
-},
-{
-"title": "Ολυμπιακός: Αυτό είναι το depth chart μετά τη μεταγραφή του Τζόρνταν Λόιντ",
-"url": "https://www.metrosport.gr/olympiakos-ayto-einai-to-depth-chart-meta-ti-metagrafi-toy-tzorntan-loint-1338302",
-"source": "metrosport",
-"source_name": "Metrosport",
-"official": false,
-"published": "2026-12-26T10:20+00:00",
-"sport": "football",
-"snippet": "Ο Ολυμπιακός βρήκε τον παίκτη που κουμπώνει στα «θέλω» του Γιώργου Μπαρτζώκα, με τον Τζόρνταν Λόιντ να προβάρει τα ερυθρόλευκα, καθώς αναμένεται η ...",
-"also": [],
-"id": "712c31efa306"
 }
 ]
 }
