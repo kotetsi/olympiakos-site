@@ -1,7 +1,19 @@
 {
-"generated_at": "2026-12-30T07:11:08+00:00",
+"generated_at": "2026-12-30T07:26:18+00:00",
 "count": 400,
 "items": [
+{
+"title": "Αθλητικές μεταδόσεις σήμερα: Το Βιλερμπάν-Ολυμπιακός. Οι Galacticos, το QnA, το Magazinο και το Gazz Floor",
+"url": "https://www.gazzetta.gr/basketball/euroleague/2599021/oi-athlitikes-metadoseis-bilermpan-olympiako-oi-galacticos-qna-gia",
+"source": "gazzetta",
+"source_name": "Gazzetta",
+"official": false,
+"published": "2026-12-30T07:05+00:00",
+"sport": "basket",
+"snippet": "Δείτε την ώρα και το κανάλι μετάδοσης των σημαντικότερων αναμετρήσεων της ημέρας και των εκπομπών του Gazzetta.",
+"also": [],
+"id": "53f6e96c03db"
+},
 {
 "title": "Ολυμπιακός: Στη Γαλλία για το τελευταίο παιχνίδι του 2026, ξεχωρίζει το ιταλικό ντέρμπι",
 "url": "https://www.gazzetta.gr/basketball/euroleague/2598901/olympiakos-sti-gallia-gia-teleytaio-paihnidi-toy-2026-xehorizei",
@@ -5004,18 +5016,6 @@
 "snippet": "Η ισοπαλία του Ολυμπιακού με την ΑΕΚ στο Καραϊσκάκης ευνοεί τον Παναθηναϊκό που διατηρεί σημαντικό προβάδισμα στη μάχη για το πρωτάθλημα.",
 "also": [],
 "id": "8b058a2de8d1"
-},
-{
-"title": "Ολυμπιακός: Πάει για το μεγάλο κόλπο με τον Τζόρνταν Λόιντ",
-"url": "https://www.gazzetta.gr/basketball/euroleague/2598025/olympiakos-paei-gia-megalo-kolpo-me-ton-tzorntan-loint",
-"source": "gazzetta",
-"source_name": "Gazzetta",
-"official": false,
-"published": "2026-12-24T16:57+00:00",
-"sport": "basket",
-"snippet": "Η περίπτωση του Τζόρνταν Λόιντ είναι εκείνη που έχει ξεχωρίσει ο Γιώργος Μπαρτζώκας για την ενίσχυση της περιφέρειας του Ολυμπιακού.",
-"also": [],
-"id": "9b3a29f0945d"
 }
 ]
 }
