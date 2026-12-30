@@ -1,7 +1,31 @@
 {
-"generated_at": "2026-12-30T08:57:25+00:00",
+"generated_at": "2026-12-30T09:12:58+00:00",
 "count": 400,
 "items": [
+{
+"title": "Ολυμπιακός: Ολοκληρώνεται η μεταγραφή του Πουέρτα (pic)",
+"url": "https://www.novasports.gr/sport/podosfairo/event/super-league-1/article/15316178/olympiakos-oloklironetai-i-metagrafi-tou-pouerta-pic/",
+"source": "novasports",
+"source_name": "Novasports",
+"official": false,
+"published": "2026-12-30T09:04+00:00",
+"sport": "football",
+"snippet": "Ο Κολομβιανός παίκτης αναμένεται να υπογράψει συμβόλαιο με την αγγλική ομάδα έως το 2030, με τη ρήτρα στο συμβόλαιό του θα ορίζεται στα 80 εκατομμύρια ευρώ. Η…",
+"also": [],
+"id": "5a149b5bccd3"
+},
+{
+"title": "Σταματέλος: «Θα κοιτάξει πολύ τον Αθανασίου ο Ολυμπιακός - Δεν μπορεί να φύγει τον Ιανουάριο ο Πουέρτα»",
+"url": "http://www.sport-fm.gr/article/5170719",
+"source": "sport-fm",
+"source_name": "Sport FM",
+"official": false,
+"published": "2026-12-30T08:56+00:00",
+"sport": "football",
+"snippet": "Το ρεπορτάζ του Νίκου Σταματέλου στον bwinΣΠΟΡ FM 94,6 για τις μεταγραφικές αναζητήσεις των «ερυθρόλευκων», την ισπανική αγορά και την περίπτωση του Νίκου…",
+"also": [],
+"id": "9068584a3fc4"
+},
 {
 "title": "Ολυμπιακός – Χωρίς Παπανικολάου στην επιστροφή Εντζάι",
 "url": "https://sportime.gr/olimpiakos/olimpiakos-ti-allazi-gia-ton-entiai-sti-lion?utm_source=rss&utm_medium=feed&utm_campaign=feed_all",
@@ -4992,30 +5016,6 @@
 "snippet": "Ο Αργεντινός γκαρντ υπέστη κάταγμα στα πλευρά και θα απουσιάσει για έναν μήνα.",
 "also": [],
 "id": "89ac7fe64574"
-},
-{
-"title": "Ολυμπιακός: Τι αλλάζει στην περιφέρεια με τον Τζόρνταν Λόιντ",
-"url": "https://sportime.gr/basket/olimpiakos-ti-allazi-stin-periferia-me-ton-tzorntan-loint?utm_source=rss&utm_medium=feed&utm_campaign=feed_all",
-"source": "sportime",
-"source_name": "Sportime",
-"official": false,
-"published": "2026-12-24T18:03+00:00",
-"sport": "basket",
-"snippet": "Ο Τζόρνταν Λόιντ μπορεί να αλλάξει τις ισορροπίες στην περιφέρεια του Ολυμπιακού, προσφέροντας νέες επιλογές στον Γιώργο Μπαρτζώκα.",
-"also": [],
-"id": "a8fe30314e0d"
-},
-{
-"title": "ΑΕΚ: Σε άδεια οι παίκτες της «Ένωσης»",
-"url": "https://www.novasports.gr/sport/podosfairo/event/super-league-1/article/15308564/aek-se-adeia-oi-paiktes-tis-enosis/",
-"source": "novasports",
-"source_name": "Novasports",
-"official": false,
-"published": "2026-12-24T18:01+00:00",
-"sport": "football",
-"snippet": "Η ΑΕΚ ολοκλήρωσε τις αγωνιστικές της υποχρεώσεις για την σεζόν 2026, με τον βαθμό που πήρε εκτός έδρας κόντρα στον Ολυμπιακό, στο «Γ. Καραϊσκάκης». Ο Μάρκο…",
-"also": [],
-"id": "d89a276f6223"
 }
 ]
 }
