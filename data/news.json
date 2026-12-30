@@ -1,7 +1,19 @@
 {
-"generated_at": "2026-12-30T09:12:58+00:00",
+"generated_at": "2026-12-30T09:28:09+00:00",
 "count": 400,
 "items": [
+{
+"title": "Ολυμπιακός: Τελικά, μοιάζουν ή όχι o Τικνιζιάν με τον Ινόχο;",
+"url": "https://www.gazzetta.gr/football/superleague/2598944/olympiakos-telika-moiazoyn-i-ohi-o-tiknizian-me-ton-inoho",
+"source": "gazzetta",
+"source_name": "Gazzetta",
+"official": false,
+"published": "2026-12-30T09:25+00:00",
+"sport": "football",
+"snippet": "Ο Αλέξης Βιρβίλης εξηγεί στο blog του στο gazzetta.gr το προφίλ του 21χρονου αριστερού μπακ της Εσπανιόλ, Ρότζερ Ινόχο που απασχολεί σοβαρά τον Ολυμπιακό.",
+"also": [],
+"id": "0b9bc6ffc0f2"
+},
 {
 "title": "Ολυμπιακός: Ολοκληρώνεται η μεταγραφή του Πουέρτα (pic)",
 "url": "https://www.novasports.gr/sport/podosfairo/event/super-league-1/article/15316178/olympiakos-oloklironetai-i-metagrafi-tou-pouerta-pic/",
@@ -5004,18 +5016,6 @@
 "snippet": "Εξετάζει δύο ενδιαφέρουσες περιπτώσεις ποδοσφαιριστών για την ενίσχυση της μεσαίας γραμμής.",
 "also": [],
 "id": "a9f524580142"
-},
-{
-"title": "Ρεάλ Μαδρίτης: Νοκ άουτ ο Καμπάτσο – Χάνει και Ολυμπιακό",
-"url": "https://sportday.gr/basket/369665_real-madritis-nok-aout-o-kampatso-chanei-kai-olympiako.html",
-"source": "sportday",
-"source_name": "Sportday",
-"official": false,
-"published": "2026-12-24T18:19+00:00",
-"sport": "basket",
-"snippet": "Ο Αργεντινός γκαρντ υπέστη κάταγμα στα πλευρά και θα απουσιάσει για έναν μήνα.",
-"also": [],
-"id": "89ac7fe64574"
 }
 ]
 }
