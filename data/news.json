@@ -1,7 +1,31 @@
 {
-"generated_at": "2026-12-30T15:48:30+00:00",
+"generated_at": "2026-12-30T16:04:02+00:00",
 "count": 400,
 "items": [
+{
+"title": "LIVE TV: Καλαμάτα 80' - Ολυμπιακός",
+"url": "https://www.gazzetta.gr/volleyball/volley-league/2599164/live-tv-kalamata-80-olympiakos",
+"source": "gazzetta",
+"source_name": "Gazzetta",
+"official": false,
+"published": "2026-12-30T15:55+00:00",
+"sport": "volley",
+"snippet": "Η Καλαμάτα 80' υποδέχεται τον Ολυμπιακό για την 10η αγωνιστική της Novibet Volley League. Παρακολουθήστε μέσω live streaming την αναμέτρηση αυτή.",
+"also": [],
+"id": "828d2d688db5"
+},
+{
+"title": "Ολυμπιακός: Τρεις βελγικές ομάδες διεκδικούν τον Ρόμαν Γιάρεμτσουκ",
+"url": "https://sportime.gr/podosfairo/olimpiakos-tris-velgikes-omades-diekdikoun-ton-roman-giaremtsouk?utm_source=rss&utm_medium=feed&utm_campaign=feed_all",
+"source": "sportime",
+"source_name": "Sportime",
+"official": false,
+"published": "2026-12-30T15:43+00:00",
+"sport": "football",
+"snippet": "Άντβερπ, Άντερλεχτ και Γάνδη εξετάζουν την απόκτηση του Ρόμαν Γιάρεμτσουκ από τον Ολυμπιακό στη χειμερινή μεταγραφική περίοδο.",
+"also": [],
+"id": "24241ff66492"
+},
 {
 "title": "Με Πουρσανίδη και Τηγάνη το Παναθηναϊκός - Ολυμπιακός",
 "url": "https://www.sdna.gr/mpasket/1501392_me-poyrsanidi-kai-tigani-panathinaikos-olympiakos",
@@ -13,6 +37,26 @@
 "snippet": "Γνωστοί έγιναν οι διαιτητές του μεγάλου ντέρμπι του Παναθηναϊκού με τον Ολυμπιακό.",
 "also": [],
 "id": "54b61bd58405"
+},
+{
+"title": "Stoiximan GBL: Αυτοί είναι οι διαιτητές της 13ης αγωνιστικής - Ποιοι ορίστηκαν στο Παναθηναϊκός-Ολυμπιακός",
+"url": "http://www.sport-fm.gr/article/5170789",
+"source": "sport-fm",
+"source_name": "Sport FM",
+"official": false,
+"published": "2026-12-30T15:38+00:00",
+"sport": "basket",
+"snippet": "Γνωστοί έγιναν οι διαιτητές της 13ης αγωνιστικής της Stoiximan GBL, με τους Πουρσανίδη, Τηγάνη και Συμεωνίδη να ορίζονται στο ντέρμπι ανάμεσα σε Παναθηναϊκό…",
+"also": [
+{
+"source": "gazzetta",
+"source_name": "Gazzetta",
+"url": "https://www.gazzetta.gr/basketball/basket-league/2599181/gbl-oi-diaitites-tis-tis-13is-agonistikis-poioi-sfyrizoyn",
+"title": "GBL: Οι διαιτητές της 13ης αγωνιστικής, ποιοι σφυρίζουν Παναθηναϊκός - Ολυμπιακός",
+"published": "2026-12-30T15:53+00:00"
+}
+],
+"id": "6825d1102210"
 },
 {
 "title": "Τζολάκης: «Ο Μεντιλίμπαρ με μια λέξη ήταν κύριος - Οι φίλοι του Ολυμπιακού να στηρίζουν τα ελληνικά παιδιά»",
@@ -5004,42 +5048,6 @@
 "snippet": "Έτοιμος να ολοκληρώσει μία σπουδαία μεταγραφική κίνηση είναι ο Ολυμπιακός που έχει συμφωνήσει με τον Τζόρνταν Λόιντ, με την επίσημη ανακοίνωση ...",
 "also": [],
 "id": "f3d3ec4f2616"
-},
-{
-"title": "Ολυμπιακός: Μεξικανική γκρίνια για τον Γκονζάλες (pic)",
-"url": "https://www.novasports.gr/sport/podosfairo/event/super-league-1/article/15309173/olympiakos-meksikaniki-gkrinia-gia-ton-gkonzales-pic/",
-"source": "novasports",
-"source_name": "Novasports",
-"official": false,
-"published": "2026-12-25T08:42+00:00",
-"sport": "football",
-"snippet": "Συγκεκριμένα, οι Μεξικανοί αναφέρονται με τα καλύτερα λόγια στις έως τώρα εμφανίσεις του συμπατριώτη τους με τη φανέλα των Πειραιωτών, τονίζοντας παράλληλα πως…",
-"also": [],
-"id": "eb0ed12910c3"
-},
-{
-"title": "Ολυμπιακός: Μετά τον Ιμανόλ τελείωσαν κι αυτοί τον Μπρούνο!",
-"url": "https://sportime.gr/podosfairo/olimpiakos-meta-ton-imanol-teliosan-ki-afti-ton-brouno?utm_source=rss&utm_medium=feed&utm_campaign=feed_all",
-"source": "sportime",
-"source_name": "Sportime",
-"official": false,
-"published": "2026-12-25T08:09+00:00",
-"sport": "football",
-"snippet": "Τα πρωτοσέλιδα της SportDay και του Φωτός για τον Μπρούνο είναι ενδεικτικά του κλίματος που έχει διαμορφωθεί στον Ολυμπιακό για τον Νιγηριανό.",
-"also": [],
-"id": "8e33b3b64764"
-},
-{
-"title": "Ολυμπιακός: Κινεζικό ενδιαφέρον για τον Κλέιτον (pic)",
-"url": "https://www.novasports.gr/sport/podosfairo/event/super-league-1/article/15309161/olympiakos-kineziko-endiaferon-gia-ton-kleiton-pic/",
-"source": "novasports",
-"source_name": "Novasports",
-"official": false,
-"published": "2026-12-25T07:50+00:00",
-"sport": "football",
-"snippet": "Σύμφωνα με το «ESPN» της Βραζιλίας, οι ιθύνοντες της κινεζικής ομάδας θέλουν να αποκτήσουν τον Βραζιλιάνο επιθετικό από τον Ολυμπιακό και θα ξεκινήσουν άμεσα…",
-"also": [],
-"id": "ef2d7d28f8cf"
 }
 ]
 }
