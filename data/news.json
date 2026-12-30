@@ -1,5 +1,5 @@
 {
-"generated_at": "2026-12-30T16:19:12+00:00",
+"generated_at": "2026-12-30T16:34:24+00:00",
 "count": 400,
 "items": [
 {
@@ -23,7 +23,15 @@
 "published": "2026-12-30T16:14+00:00",
 "sport": "basket",
 "snippet": "Το μεγάλο ντέρμπι ανάμεσα στον Παναθηναϊκό και τον Ολυμπιακό στο Telekom Center Athens θα σφυρίξουν οι Πουρσανίδης, Τηγάνης και Συμεωνίδης, με τους ορισμούς να…",
-"also": [],
+"also": [
+{
+"source": "eurohoops",
+"source_name": "Eurohoops",
+"url": "https://www.eurohoops.net/el/heba-el/2057576/panathinaikos-olimpiakos-i-dietites-tou-ntermpi-eonion/",
+"title": "Παναθηναϊκός – Ολυμπιακός: Οι διαιτητές του ντέρμπι “αιωνίων”",
+"published": "2026-12-30T16:19+00:00"
+}
+],
 "id": "786e94dfb19f"
 },
 {
@@ -267,7 +275,7 @@
 "id": "75f401163e80"
 },
 {
-"title": "Ολυμπιακός: Η Γάνδη κι άλλες δύο ομάδες στο κατώπι του Γιάρεμτσουκ λένε οι Βέλγοι",
+"title": "Ολυμπιακός: Η Γάνδη κι άλλες δύο ομάδες στο κατόπι του Γιάρεμτσουκ λένε οι Βέλγοι",
 "url": "https://www.gazzetta.gr/football/superleague/2599087/olympiakos-i-gandi-ki-alles-dyo-omades-sto-katopi-toy-giaremtsoyk-lene",
 "source": "gazzetta",
 "source_name": "Gazzetta",
