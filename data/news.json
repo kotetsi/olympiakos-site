@@ -1,7 +1,31 @@
 {
-"generated_at": "2026-12-30T15:33:16+00:00",
+"generated_at": "2026-12-30T15:48:30+00:00",
 "count": 400,
 "items": [
+{
+"title": "Με Πουρσανίδη και Τηγάνη το Παναθηναϊκός - Ολυμπιακός",
+"url": "https://www.sdna.gr/mpasket/1501392_me-poyrsanidi-kai-tigani-panathinaikos-olympiakos",
+"source": "sdna",
+"source_name": "SDNA",
+"official": false,
+"published": "2026-12-30T15:41+00:00",
+"sport": "basket",
+"snippet": "Γνωστοί έγιναν οι διαιτητές του μεγάλου ντέρμπι του Παναθηναϊκού με τον Ολυμπιακό.",
+"also": [],
+"id": "54b61bd58405"
+},
+{
+"title": "Τζολάκης: «Ο Μεντιλίμπαρ με μια λέξη ήταν κύριος - Οι φίλοι του Ολυμπιακού να στηρίζουν τα ελληνικά παιδιά»",
+"url": "http://www.sport-fm.gr/article/5170781",
+"source": "sport-fm",
+"source_name": "Sport FM",
+"official": false,
+"published": "2026-12-30T15:27+00:00",
+"sport": "general",
+"snippet": "Ο Κωνσταντίνος Τζολάκης μίλησε σε ντοκιμαντέρ της Nova τόσο για την απόφασή του να αποχωρήσει από τον Ολυμπιακό, όσο και για τον Μεντιλίμπαρ και για τους…",
+"also": [],
+"id": "28f5ba9e6002"
+},
 {
 "title": "Τζολάκης: «Ο Μεντιλίμπαρ με μία λέξη είναι κύριος» – Τι ζήτησε από τους φιλάθλους του Ολυμπιακού",
 "url": "https://www.sdna.gr/podosfairo/1501375_tzolakis-o-mentilimpar-me-mia-lexi-einai-kyrios-ti-zitise-apo-toys-filathloys",
@@ -5016,30 +5040,6 @@
 "snippet": "Σύμφωνα με το «ESPN» της Βραζιλίας, οι ιθύνοντες της κινεζικής ομάδας θέλουν να αποκτήσουν τον Βραζιλιάνο επιθετικό από τον Ολυμπιακό και θα ξεκινήσουν άμεσα…",
 "also": [],
 "id": "ef2d7d28f8cf"
-},
-{
-"title": "Ολυμπιακός: Ενδιαφέρον της Σανγκάη Πορτ για Κλέιτον, σύμφωνα με το ESPN Brasil",
-"url": "https://www.gazzetta.gr/football/superleague/2598088/olympiakos-endiaferon-tis-sangkai-port-gia-kleiton-symfona-me-espn",
-"source": "gazzetta",
-"source_name": "Gazzetta",
-"official": false,
-"published": "2026-12-25T07:33+00:00",
-"sport": "football",
-"snippet": "Σύμφωνα με δημοσιογράφο του ESPN της Βραζιλίας, η Σανγκάη Πορτ φέρεται να ενδιαφέρεται για την απόκτηση του Κλέιτον.",
-"also": [],
-"id": "5a51d272905a"
-},
-{
-"title": "Ολυμπιακός: Νέος μνηστήρας για τον Κλέιτον",
-"url": "https://sportday.gr/podosfairo/369686_olympiakos-neos-mnistiras-gia-ton-kleiton.html",
-"source": "sportday",
-"source_name": "Sportday",
-"official": false,
-"published": "2026-12-25T07:10+00:00",
-"sport": "football",
-"snippet": "Ο Ολυμπιακός έχει τον Κλέιτον στην λίστα με τους υπό παραχώρηση παίκτες και μια νέα ομάδα έκανε γνωστό το ενδιαφέρον της",
-"also": [],
-"id": "54ece7b849ef"
 }
 ]
 }
