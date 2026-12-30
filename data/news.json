@@ -1,7 +1,19 @@
 {
-"generated_at": "2026-12-30T06:25:31+00:00",
+"generated_at": "2026-12-30T06:40:43+00:00",
 "count": 400,
 "items": [
+{
+"title": "Δοκιμασία στην Γαλλία κόντρα στην Βιλερμπάν για τον Ολυμπιακό",
+"url": "https://www.sdna.gr/mpasket/1501185_dokimasia-stin-gallia-kontra-stin-bilermpan-gia-ton-olympiako",
+"source": "sdna",
+"source_name": "SDNA",
+"official": false,
+"published": "2026-12-30T06:30+00:00",
+"sport": "basket",
+"snippet": "O Oλυμπιακός δοκιμάζεται εκτός έδρας κόντρα στην Βιλερμπάν (21:00), για την 20η αγωνιστική της Euroleague, με τους «ερυθρόλευκους» να θέλουν να...",
+"also": [],
+"id": "591c7f56425f"
+},
 {
 "title": "Βιλερμπάν-Ολυμπιακός: Ιδανική αυλαία για τους «ερυθρόλευκους» σε ένα ιστορικό 2026",
 "url": "http://www.sport-fm.gr/article/5170593",
@@ -4996,18 +5008,6 @@
 "snippet": "Σε πολύ καλό δρόμο βρίσκεται η προσπάθεια του Ολυμπιακού ν’ αποκτήσει τον Τζόρνταν Λόιντ από την Εφές, όπως μετέφερε στον «αέρα» του bwinΣΠΟΡ FM 94,6 ο Νίκος…",
 "also": [],
 "id": "287073d7b760"
-},
-{
-"title": "Ολυμπιακός - ΑΕΚ: Ο Ρότα δεν πανηγύρισε όπως ο Φορτούνης;",
-"url": "https://sportime.gr/podosfairo/olimpiakos-aek-o-rota-den-panigirise-opos-o-fortounis?utm_source=rss&utm_medium=feed&utm_campaign=feed_all",
-"source": "sportime",
-"source_name": "Sportime",
-"official": false,
-"published": "2026-12-24T16:39+00:00",
-"sport": "football",
-"snippet": "Ο πανηγυρισμός του Λάζαρου Ρότα στο Καραϊσκάκης επαναφέρει στη μνήμη τον τρόπο με τον οποίο είχε πανηγυρίσει ο Κώστας Φορτούνης στο ΟΑΚΑ το 2018.",
-"also": [],
-"id": "5cf9d5aa0a3c"
 }
 ]
 }
