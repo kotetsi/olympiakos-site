@@ -1,5 +1,5 @@
 {
-"generated_at": "2026-12-30T10:44:18+00:00",
+"generated_at": "2026-12-30T10:59:29+00:00",
 "count": 400,
 "items": [
 {
@@ -71,7 +71,15 @@
 "published": "2026-12-30T09:30+00:00",
 "sport": "basket",
 "snippet": "Ο Ολυμπιακός ταξιδεύει στη Γαλλία με ξεκάθαρο στόχο να συνεχίσει την πορεία του στην κορυφή της EuroLeague. The post ASVEL – Ολυμπιακός: Συνέπεια και υπεροχή…",
-"also": [],
+"also": [
+{
+"source": "sdna",
+"source_name": "SDNA",
+"url": "https://www.sdna.gr/stoihima/1501312_asvel-olympiakos-synepeia-kai-yperohi",
+"title": "ASVEL – Ολυμπιακός: Συνέπεια και υπεροχή",
+"published": "2026-12-30T10:46+00:00"
+}
+],
 "id": "c816b437d659"
 },
 {
