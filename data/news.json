@@ -1,7 +1,43 @@
 {
-"generated_at": "2026-12-30T18:05:56+00:00",
+"generated_at": "2026-12-30T18:21:29+00:00",
 "count": 400,
 "items": [
+{
+"title": "LIVE: Βιλερμπάν - Ολυμπιακός",
+"url": "https://www.gazzetta.gr/basketball/euroleague/live-vilermpan-olympiakos-perigrafi-30-12-2026",
+"source": "gazzetta",
+"source_name": "Gazzetta",
+"official": false,
+"published": "2026-12-30T18:15+00:00",
+"sport": "basket",
+"snippet": "Παρακολουθήστε LIVE μέσω του Gazzetta την εξέλιξη του αγώνα Βιλερμπάν - Ολυμπιακός, για την 20η αγωνιστική της EuroLeague. Σχολιάζουν οι Αντώνης Καλκαβούρας…",
+"also": [],
+"id": "6b099da557f0"
+},
+{
+"title": "Ολυμπιακός: Ξανά στο προσκήνιο ο Φρέντρουπ, σενάριο για Τάιτενς",
+"url": "https://www.novasports.gr/sport/podosfairo/event/super-league-1/article/15317039/olympiakos-ksana-sto-proskinio-o-frentroup-senario-gia-taitens/",
+"source": "novasports",
+"source_name": "Novasports",
+"official": false,
+"published": "2026-12-30T18:07+00:00",
+"sport": "football",
+"snippet": "Το όνομα του Μόρτεν Φρέντρουπ επαναφέρει στο μεταγραφικό ρεπορτάζ του Ολυμπιακού ο Τζανλούκα Ντι Μάρτζιο. Σύμφωνα με τον έγκυρο Ιταλό δημοσιογράφο, οι…",
+"also": [],
+"id": "dd6edc449df5"
+},
+{
+"title": "Κάιο Σέζαρ: Ο Βραζιλιάνος εξτρέμ με τα εννέα γκολ και την έφεση στο ένας εναντίον ενός αρέσει στον Ολυμπιακό και θα τρελάνει το Καραϊσκάκης",
+"url": "https://sportime.gr/podosfairo/kaio-sezar-o-vrazilianos-extrem-me-ta-ennea-gkol-ke-tin-efesi-sto-enas-enantion-enos-aresi-ston-olimpiako-ke-tha?utm_source=rss&utm_medium=feed&utm_campaign=feed_all",
+"source": "sportime",
+"source_name": "Sportime",
+"official": false,
+"published": "2026-12-30T18:04+00:00",
+"sport": "football",
+"snippet": "Ο Κάιο Σέζαρ βρίσκεται στο μεταγραφικό προσκήνιο του Ολυμπιακού, με εννέα γκολ, δύο ασίστ και εξαιρετική ικανότητα στο ένας εναντίον ενός.",
+"also": [],
+"id": "c6f174bfedfe"
+},
 {
 "title": "Καλαμάτα: Κοντά στην ομάδα βόλεϊ 30 φίλοι του Ολυμπιακού",
 "url": "https://www.sdna.gr/bolei/1501414_kalamata-konta-stin-omada-bolei-30-filoi-toy-olympiakoy",
@@ -5020,42 +5056,6 @@
 "snippet": "Ο προβληματισμός στον Ολυμπιακό για τον Στεφάν Ορτέγκα έχει οδηγήσει τους ερυθρόλευκους σε συζητήσεις με ξένο τερματοφύλακα πρώτης γραμμής.",
 "also": [],
 "id": "9e45282effee"
-},
-{
-"title": "Λεωνίδας Ανδριανόπουλος: Ο τελευταίος αγώνας του «Στραβοσουγιά» με τη φανέλα του Ολυμπιακού",
-"url": "https://sportday.gr/podosfairo/369690_leonidas-andrianopoulos-o-teleftaios-agonas-tou-stravosougia-me-ti-fanela-tou-olympiakou.html",
-"source": "sportday",
-"source_name": "Sportday",
-"official": false,
-"published": "2026-12-25T13:45+00:00",
-"sport": "football",
-"snippet": "Ο φιλικός αγώνας που έδωσε ο Ολυμπιακός κόντρα στην Ούιπεστ, στις 25 Δεκεμβρίου 1935 στο γήπεδο της Λεωφόρου Αλεξάνδρας, αποδείχθηκε ο τελευταίος που έπαιξε ο…",
-"also": [],
-"id": "fec77a8c70a5"
-},
-{
-"title": "Η δύσκολη και μελαγχολική γιορτή και η αναμενόμενα ανώτερη ΑΕΚ του Ολυμπιακού!",
-"url": "https://www.gazzetta.gr/football/superleague/2598121/i-dyskoli-kai-melagholiki-giorti-kai-i-anamenomena-anoteri-aek-toy",
-"source": "gazzetta",
-"source_name": "Gazzetta",
-"official": false,
-"published": "2026-12-25T13:15+00:00",
-"sport": "football",
-"snippet": "Ο Γιώργος Τσακίρης γράφει για τα Χριστούγεννα και την ανάγκη να μη μείνει κανείς μόνος του και τη δικαιολογημένη ανωτερότητα της πρωταθλήτριας στο Φάληρο...",
-"also": [],
-"id": "7066d25bc651"
-},
-{
-"title": "Ολυμπιακός & Παναθηναϊκός: Ιστορικός πρώτος γύρος με επιδόσεις ΡΕΚΟΡ στην Ευρωλίγκα!",
-"url": "https://www.eurohoops.net/el/euroleague-el-2/2055307/olimpiakos-panathinaikos-istorikos-protos-giros-me-epidosis-rekor-stin-evroligka/",
-"source": "eurohoops",
-"source_name": "Eurohoops",
-"official": false,
-"published": "2026-12-25T13:14+00:00",
-"sport": "basket",
-"snippet": "Ολυμπιακός και Παναθηναϊκός στα καλύτερα τους, πραγματοποίησαν έναν ανεπανάληπτο πρώτο γύρο στην Ευρωλίγκα με το ισχύον φορμάτ! The post Ολυμπιακός &…",
-"also": [],
-"id": "18c08faf554e"
 }
 ]
 }
