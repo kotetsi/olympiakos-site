@@ -1,7 +1,31 @@
 {
-"generated_at": "2026-12-30T22:55:51+00:00",
+"generated_at": "2026-12-30T23:11:10+00:00",
 "count": 400,
 "items": [
+{
+"title": "Ολυμπιακός: Στην τελική ευθεία η μετακίνηση του Πουέρτα στη Νότιγχαμ Φόρεστ σύμφωνα με τους Κολομβιανούς",
+"url": "https://www.metrosport.gr/olympiakos-stin-teliki-eytheia-i-metakinisi-toy-poyerta-sti-notigcham-forest-symfona-me-toys-kolomvianoys-1338694",
+"source": "metrosport",
+"source_name": "Metrosport",
+"official": false,
+"published": "2026-12-30T23:05+00:00",
+"sport": "general",
+"snippet": "Σημαντική εξέλιξη προκύπτει στην υπόθεση του Γκουστάβο Πουέρτα, καθώς ο Κολομβιανός μέσος βρίσκεται κοντά στο επόμενο μεγάλο βήμα της καριέρας του, με...",
+"also": [],
+"id": "9deb69a19117"
+},
+{
+"title": "Πρωτοσέλιδο Sportime (31/12): Το 2026 των δύο τίτλων του Ολυμπιακού, των ρεκόρ και της κορυφής",
+"url": "https://sportime.gr/protoselido-sportime/protoselido-sportime-3112-to-2026-ton-dio-titlon-tou-olimpiakou-ton-rekor-ke-tis-korifis?utm_source=rss&utm_medium=feed&utm_campaign=feed_all",
+"source": "sportime",
+"source_name": "Sportime",
+"official": false,
+"published": "2026-12-30T22:49+00:00",
+"sport": "basket",
+"snippet": "Ο Ολυμπιακός έκλεισε το 2026 με δύο τίτλους, ιστορικό ρεκόρ 109 πόντων εκτός έδρας και την πρώτη θέση στη EuroLeague με ρεκόρ 16-4.",
+"also": [],
+"id": "3b7da2dc335a"
+},
 {
 "title": "Γουόρντ στον bwinΣΠΟΡ FM 94,6: «Το μυστικό μας είναι τα αποδυτήρια - Θέλω να μείνω για χρόνια στον Ολυμπιακό»",
 "url": "http://www.sport-fm.gr/article/5170841",
@@ -5033,30 +5057,6 @@
 "snippet": "Ο Βραζιλιάνος χαφ της Κορίνθιανς για τον οποίο υπήρξε ουσιαστικό μεταγραφικό ενδιαφέρον από πλευράς Ολυμπιακού, βρίσκεται στην τελική ευθεία της...",
 "also": [],
 "id": "3d19ba257a5b"
-},
-{
-"title": "Ολυμπιακός: Το πρόβλημα δεν είναι μόνο το -6, αλλά και αυτό που έρχεται!",
-"url": "https://sportime.gr/podosfairo/olimpiakos-to-provlima-den-ine-mono-to-6-alla-ke-afto-pou-erchete?utm_source=rss&utm_medium=feed&utm_campaign=feed_all",
-"source": "sportime",
-"source_name": "Sportime",
-"official": false,
-"published": "2026-12-26T13:09+00:00",
-"sport": "football",
-"snippet": "Ο Ολυμπιακός έχασε μια μεγάλη ευκαιρία απέναντι στην ΑΕΚ και καλείται πλέον να κυνηγήσει τον Παναθηναϊκό έχοντας όλα τα ντέρμπι εκτός έδρας.",
-"also": [],
-"id": "38e3c710832c"
-},
-{
-"title": "Champions League: Η all time βαθμολογία, εντός 30άδας ο Ολυμπιακός",
-"url": "https://www.gazzetta.gr/football/champions-league/2598248/champions-league-i-all-time-bathmologia-entos-30adas-o-olympiakos",
-"source": "gazzetta",
-"source_name": "Gazzetta",
-"official": false,
-"published": "2026-12-26T12:56+00:00",
-"sport": "football",
-"snippet": "Το Football Meets Data παρουσίασε την All time βαθμολογία στο Champions League και μόλις μια ελληνική ομάδα είναι στις πρώτες 30.",
-"also": [],
-"id": "2eec1891f08e"
 }
 ]
 }
