@@ -1,7 +1,19 @@
 {
-"generated_at": "2026-12-30T17:35:30+00:00",
+"generated_at": "2026-12-30T17:50:43+00:00",
 "count": 400,
 "items": [
+{
+"title": "Ολυμπιακός: Χωρίς Ντάνστον απέναντι στη Βιλερμπάν – Η δωδεκάδα των «ερυθρόλευκων»",
+"url": "https://sportday.gr/basket/370124_olympiakos-choris-ntanston-apenanti-sti-vilermpan-i-dodekada-ton-erythrolefkon.html",
+"source": "sportday",
+"source_name": "Sportday",
+"official": false,
+"published": "2026-12-30T17:46+00:00",
+"sport": "basket",
+"snippet": "Ο Μπράιαντ Ντάνστον έμεινε εκτός δωδεκάδας για την αναμέτρηση του Ολυμπιακού με τη Βιλερμπάν στη Λυών (21:00), με τον Ταϊρίκ Τζόουνς να συμπεριλαμβάνεται στις…",
+"also": [],
+"id": "98766859a6b1"
+},
 {
 "title": "Ρούμπεν Βάργκας: Όλα ανοικτά για το μέλλον του Ελβετού που ενδιέφερε τον Ολυμπιακό",
 "url": "https://www.gazzetta.gr/football/la-liga/2599206/roympen-bargkas-ola-anoikta-gia-mellon-toy-elbetoy-poy-endiefere-ton",
@@ -13,6 +25,18 @@
 "snippet": "Η «AS» υποστηρίζει πως κανείς στη Σεβίλλη δεν μπορεί να αποκλείσει το σενάριο άμεσης πώλησης του Ρούμπεν Βάργκας, ο οποίος είχε συνδεθεί με τον Ολυμπιακό το…",
 "also": [],
 "id": "f1964de4db05"
+},
+{
+"title": "Ολυμπιακός: Θέλει δικό του άνθρωπο στα μπακ ο Ιμανόλ Αλγουαθίλ",
+"url": "https://sportime.gr/podosfairo/olimpiakos-theli-diko-tou-anthropo-sta-bak-o-imanol-algouathil?utm_source=rss&utm_medium=feed&utm_campaign=feed_all",
+"source": "sportime",
+"source_name": "Sportime",
+"official": false,
+"published": "2026-12-30T17:32+00:00",
+"sport": "football",
+"snippet": "Ο Ολυμπιακός εξετάζει τον Αϊέν Μουνιόθ, που έχει κοινό ατζέντη με τον Αλγουαθίλ και μένει ελεύθερος το καλοκαίρι του 2027.",
+"also": [],
+"id": "9758406698c5"
 },
 {
 "title": "Ολυμπιακός: Εκτός 12άδας με Βιλερμπάν ο Ντάνστον",
@@ -47,7 +71,15 @@
 "published": "2026-12-30T17:20+00:00",
 "sport": "football",
 "snippet": "Σύμφωνα με τον Ιταλό δημοσιογράφο Τζανλούκα Ντι Μάρτζιο ο Ολυμπιακός ενδιαφέρεται εκ νέου για την περίπτωση του Μάρτεν Φρέντρουπ.",
-"also": [],
+"also": [
+{
+"source": "sport-fm",
+"source_name": "Sport FM",
+"url": "http://www.sport-fm.gr/article/5170804",
+"title": "Ντι Μάρτζιο: «Νέο ενδιαφέρον του Ολυμπιακού για τον Φρέντρουπ της Τζένοα»",
+"published": "2026-12-30T17:34+00:00"
+}
+],
 "id": "b9c9135e4343"
 },
 {
@@ -5024,30 +5056,6 @@
 "snippet": "Ο Ολυμπιακός αναζητά Έλληνα τερματοφύλακα πίσω από τον Στεφάν Ορτέγκα, αλλά η περίπτωση επιστροφής του Αλέξανδρου Πασχαλάκη δεν αποτελεί προτεραιότητα.",
 "also": [],
 "id": "70b3ec3289e0"
-},
-{
-"title": "Νίκολα Μόρο: Τι είπε για τις φήμες που τον συνδέουν με ΑΕΚ, Ολυμπιακό και Παναθηναϊκό",
-"url": "https://www.metrosport.gr/nikola-moro-ti-eipe-gia-tis-fimes-poy-ton-syndeoyn-me-aek-olympiako-kai-panathinaiko-1338222",
-"source": "metrosport",
-"source_name": "Metrosport",
-"official": false,
-"published": "2026-12-25T12:10+00:00",
-"sport": "general",
-"snippet": "Τη δική του τοποθέτηση για όσα ακούγονται γύρω από το αγωνιστικό του μέλλον έκανε ο Νίκολα Μόρο σε μέσο της Κροατίας, ξεκαθαρίζοντας πως αυτή τη ...",
-"also": [],
-"id": "4ed7cae80323"
-},
-{
-"title": "Ολυμπιακός: Ο «ερυθρόλευκος» απολογισμός του πρώτου γύρου της EuroLeague",
-"url": "https://www.gazzetta.gr/basketball/euroleague/2598075/olympiakos-o-erythroleykos-apologismos-toy-protoy-gyroy-tis",
-"source": "gazzetta",
-"source_name": "Gazzetta",
-"official": false,
-"published": "2026-12-25T12:00+00:00",
-"sport": "basket",
-"snippet": "Ο Στέφανος Μακρής κάνει με την βοήθεια του Hudl Instat τον απολογισμό του πρώτου γύρου του Ολυμπιακού. Το δίδυμο των Φουρνιέ-Βεζενκοβ, η ισορροπία σε άμυνα και…",
-"also": [],
-"id": "0fff0a79055f"
 }
 ]
 }
