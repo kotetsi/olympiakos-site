@@ -599,5 +599,20 @@
   "b_team": false,
   "comp": "Stoiximan GBL 2026-27",
   "round": "13η αγωνιστική"
+ },
+ "2027-01-05-korydallos-olympiakos-salaminas": {
+  "title": "Κορυδαλλός - Ολυμπιακός Σαλαμίνας",
+  "home": "Κορυδαλλός",
+  "away": "Ολυμπιακός Σαλαμίνας",
+  "opp": "Κορυδαλλός",
+  "oly_home": false,
+  "start": "2027-01-05T18:00+00:00",
+  "channels": [
+   "ΕΡΤ2"
+  ],
+  "sport": "football",
+  "b_team": false,
+  "comp": "Futsal Super League 2026-27",
+  "round": "14η Αγωνιστική"
  }
 }
