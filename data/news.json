@@ -1,7 +1,43 @@
 {
-"generated_at": "2026-12-30T18:21:29+00:00",
+"generated_at": "2026-12-30T18:36:38+00:00",
 "count": 400,
 "items": [
+{
+"title": "Ολυμπιακός: Το μεγάλο μεταγραφικό «μπαμ» και το εμπόδιο της Premier League!",
+"url": "https://www.sdna.gr/podosfairo/1501394_olympiakos-megalo-metagrafiko-mpam-kai-empodio-tis-premier-league",
+"source": "sdna",
+"source_name": "SDNA",
+"official": false,
+"published": "2026-12-30T18:30+00:00",
+"sport": "football",
+"snippet": "Το μεγάλο εμπόδιο που μπορεί να μπλοκάρει τη μεταγραφή.",
+"also": [],
+"id": "d7ebb31e3a62"
+},
+{
+"title": "Live: Βιλερμπάν - Ολυμπιακός (Euroleague 2026-27)",
+"url": "https://www.sdna.gr/mpasket/1501381_live-bilermpan-olympiakos-euroleague-2026-27",
+"source": "sdna",
+"source_name": "SDNA",
+"official": false,
+"published": "2026-12-30T18:30+00:00",
+"sport": "basket",
+"snippet": "",
+"also": [],
+"id": "e343b96a691a"
+},
+{
+"title": "«Στη λίστα του Ολυμπιακού ο αριστερός μπακ της Λίνγκμπι, Ρένζο Τίτενς»",
+"url": "http://www.sport-fm.gr/article/5170809",
+"source": "sport-fm",
+"source_name": "Sport FM",
+"official": false,
+"published": "2026-12-30T18:17+00:00",
+"sport": "general",
+"snippet": "Στα ραντάρ του Ολυμπιακού βρίσκεται ο 21χρονος Βέλγος αριστερός μπακ της Λίνγκμπι, Ρένζο Τίτενς, σύμφωνα με τον γνωστό δημοσιογράφο, Σάσα Ταβολιέρι.",
+"also": [],
+"id": "31aab5c345a6"
+},
 {
 "title": "LIVE: Βιλερμπάν - Ολυμπιακός",
 "url": "https://www.gazzetta.gr/basketball/euroleague/live-vilermpan-olympiakos-perigrafi-30-12-2026",
@@ -5005,57 +5041,6 @@
 "snippet": "Το ντέρμπι με την ΑΕΚ έφερε και πάλι γκρίνια στις τάξεις των οπαδών του Ολυμπιακού, κάτι βέβαια, που ποτέ δεν ήταν δύσκολο για το συγκεκριμένο κλαμπ. Η…",
 "also": [],
 "id": "7c4f892090f9"
-},
-{
-"title": "Προβάρει τα ερυθρόλευκα της Αϊντχόφεν ο Ντε Μπρόινε",
-"url": "http://www.sport-fm.gr/article/5169981",
-"source": "sport-fm",
-"source_name": "Sport FM",
-"official": false,
-"published": "2026-12-25T14:29+00:00",
-"sport": "general",
-"snippet": "Θέμα χρόνου φαίνεται πως είναι η μετακόμιση του Κέβιν Ντε Μπρόινε από τη Νάπολι στην Αϊντχόφεν!",
-"also": [],
-"id": "9a0ae2ebe99d"
-},
-{
-"title": "Τζόρνταν Λόιντ: Πότε έρχεται στην Αθήνα για να υπογράψει με τον Ολυμπιακό",
-"url": "https://www.gazzetta.gr/basketball/euroleague/2598139/tzorntan-loint-pote-erhetai-stin-athina-gia-na-ypograpsei-me-ton",
-"source": "gazzetta",
-"source_name": "Gazzetta",
-"official": false,
-"published": "2026-12-25T14:26+00:00",
-"sport": "basket",
-"snippet": "Ο Ολυμπιακός μετρά αντίστροφα για την ολοκλήρωση της μεταγραφής του Τζόρνταν Λόιντ, ο οποίος αναμένεται να πατήσει σε ελληνικό έδαφος το Σάββατο (26/12) το…",
-"also": [
-{
-"source": "novasports",
-"source_name": "Novasports",
-"url": "https://www.novasports.gr/sport/mpasket/event/euroleague/article/15309484/tzorntan-loint-ayrio-26-12-stin-athina-gia-na-ypograpsei-me-ton-olympiako/",
-"title": "Τζόρνταν Λόιντ: Αύριο (26/12) στην Αθήνα για να υπογράψει με τον Ολυμπιακό",
-"published": "2026-12-25T15:52+00:00"
-},
-{
-"source": "metrosport",
-"source_name": "Metrosport",
-"url": "https://www.metrosport.gr/olympiakos-pote-erchetai-stin-athina-o-tzorntan-loint-1338275",
-"title": "Ολυμπιακός: Πότε έρχεται στην Αθήνα ο Τζόρνταν Λόιντ",
-"published": "2026-12-26T07:31+00:00"
-}
-],
-"id": "b936d1d9c8a4"
-},
-{
-"title": "Ολυμπιακός μεταγραφές: Ο προβληματισμός για Ορτέγκα έφερε συζητήσεις και με ξένο γκολκίπερ!",
-"url": "https://sportime.gr/podosfairo/olimpiakos-metagrafes-o-provlimatismos-gia-ortegka-efere-sizitisis-ke-me-xeno-gkolkiper?utm_source=rss&utm_medium=feed&utm_campaign=feed_all",
-"source": "sportime",
-"source_name": "Sportime",
-"official": false,
-"published": "2026-12-25T14:18+00:00",
-"sport": "football",
-"snippet": "Ο προβληματισμός στον Ολυμπιακό για τον Στεφάν Ορτέγκα έχει οδηγήσει τους ερυθρόλευκους σε συζητήσεις με ξένο τερματοφύλακα πρώτης γραμμής.",
-"also": [],
-"id": "9e45282effee"
 }
 ]
 }
