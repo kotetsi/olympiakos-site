@@ -1,7 +1,19 @@
 {
-"generated_at": "2026-12-30T09:43:21+00:00",
+"generated_at": "2026-12-30T09:58:46+00:00",
 "count": 400,
 "items": [
+{
+"title": "Ζέρβας: «Αν είναι σοβαρός κερδίζει εύκολα και πατάει γερά στο πλεονέκτημα ο Ολυμπιακός»",
+"url": "http://www.sport-fm.gr/article/5170726",
+"source": "sport-fm",
+"source_name": "Sport FM",
+"official": false,
+"published": "2026-12-30T09:39+00:00",
+"sport": "general",
+"snippet": "Ο Νίκος Ζέρβας μίλησε για την αποψινή υποχρέωση του Ολυμπιακού απέναντι στη Βιλερμπάν.",
+"also": [],
+"id": "d4124c2ff955"
+},
 {
 "title": "Ολυμπιακός: Συνεχίζει τις προσπάθειες για τον Ινόχο",
 "url": "https://www.novasports.gr/sport/podosfairo/event/super-league-1/article/15316188/olympiakos-synexizei-tis-prospatheies-gia-ton-inoxo/",
@@ -5004,18 +5016,6 @@
 "snippet": "Η Κρίσταλ Πάλας ενδιαφέρεται για τον Ναΐρ Τικνιζιάν και οι πληροφορίες από την Αρμενία κάνουν λόγο για απαιτήσεις 20 εκατ. ευρώ από Ολυμπιακό.",
 "also": [],
 "id": "51f134cf3516"
-},
-{
-"title": "Πλησιάζει σε Λόιντ ο Ολυμπιακός",
-"url": "https://www.ertsports.gr/mpasket/euroleague/plisiazei-se-loint-o-olympiakos/",
-"source": "ertsports",
-"source_name": "ERT Sports",
-"official": false,
-"published": "2026-12-24T19:04+00:00",
-"sport": "basket",
-"snippet": "Ο Ολυμπιακός είναι πολύ κοντά στο να ντύσει στα \"ερυθρόλευκα\" τον Τζόρνταν Λόιντ με λεπτομέρειες να απομένουν για την οριστική συμφωνία με την Αναντολού Εφές…",
-"also": [],
-"id": "a33226f6f3c9"
 }
 ]
 }
