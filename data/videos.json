@@ -1,12 +1,12 @@
 {
-"generated_at": "2026-12-30T11:14:40+00:00",
-"count": 118,
+"generated_at": "2026-12-30T11:29:53+00:00",
+"count": 117,
 "items": [
 {
 "id": "7fbkWLt8GbE",
 "title": "Η Superbet και η ΚΑΕ Ολυμπιακός δίπλα στα παιδιά της Παιδόπολης «Άγιος Ανδρέας»",
 "published": "2026-12-30T09:13:08+00:00",
-"views": 220,
+"views": 264,
 "channel": "olympiacos-bc",
 "channel_name": "Olympiacos BC",
 "official": true,
@@ -17,7 +17,7 @@
 "id": "SxWy58-0J4g",
 "title": "Οι δηλώσεις των Μπαρτζώκα & Εντζάι",
 "published": "2026-12-29T13:44:15+00:00",
-"views": 7507,
+"views": 7523,
 "channel": "olympiacos-bc",
 "channel_name": "Olympiacos BC",
 "official": true,
@@ -1286,17 +1286,6 @@
 "channel": "euroleague",
 "channel_name": "EuroLeague",
 "official": false,
-"sport": "basket",
-"highlights": false
-},
-{
-"id": "52NXSiwU-WM",
-"title": "Η παρακάμερα του Ολυμπιακός - Μιλάνο (30/10/26)",
-"published": "2026-10-31T11:16:00+00:00",
-"views": 26044,
-"channel": "olympiacos-bc",
-"channel_name": "Olympiacos BC",
-"official": true,
 "sport": "basket",
 "highlights": false
 }
