@@ -1,7 +1,19 @@
 {
-"generated_at": "2026-12-30T05:09:12+00:00",
+"generated_at": "2026-12-30T05:24:23+00:00",
 "count": 400,
 "items": [
+{
+"title": "Οι αθλητικές μεταδόσεις της ημέρας (30/12): Πού θα δούμε το Βιλερμπάν-Ολυμπιακός και το Τσεντεβίτα-Άρης",
+"url": "https://www.sdna.gr/monimes-stiles/metadoseis-tv/1501265_oi-athlitikes-metadoseis-tis-imeras-30/12-poy-tha-doyme",
+"source": "sdna",
+"source_name": "SDNA",
+"official": false,
+"published": "2026-12-30T05:14+00:00",
+"sport": "general",
+"snippet": "Δείτε αναλυτικά το σημερινό πρόγραμμα των αθλητικών μεταδόσεων.",
+"also": [],
+"id": "473a64931819"
+},
 {
 "title": "«Η Νότιγχαμ θα αποκτήσει τον Πουέρτα και θα τον αφήσει δανεικό στον Ολυμπιακό»!",
 "url": "https://www.sdna.gr/podosfairo/1501208_i-notigham-tha-apoktisei-ton-poyerta-kai-tha-ton-afisei-daneiko-ston-olympiako",
@@ -4996,18 +5008,6 @@
 "snippet": "Ο Ολυμπιακός συμπλήρωσε τέσσερα σερί παιχνίδια χωρίς νίκη απέναντι στην ΑΕΚ, με τρεις ισοπαλίες και μία ήττα στα τελευταία τέσσερα ντέρμπι.",
 "also": [],
 "id": "3f3a29e9a867"
-},
-{
-"title": "Στο προσκήνιο για τον Ολυμπιακό ο Τζόρνταν Λόιντ!",
-"url": "https://www.sdna.gr/mpasket/1500016_sto-proskinio-gia-ton-olympiako-o-tzorntan-loint",
-"source": "sdna",
-"source_name": "SDNA",
-"official": false,
-"published": "2026-12-24T16:12+00:00",
-"sport": "basket",
-"snippet": "Σύμφωνα με πληροφορίες του SDNA, οι Πειραιώτες έχουν στο μυαλό τους τον έμπειρο γκαρντ της Εφές, Τζόρνταν Λόιντ, προκειμένου να ενισχύσουν την...",
-"also": [],
-"id": "19ef27768433"
 }
 ]
 }
