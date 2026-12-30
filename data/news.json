@@ -1,7 +1,31 @@
 {
-"generated_at": "2026-12-30T20:07:52+00:00",
+"generated_at": "2026-12-30T20:23:04+00:00",
 "count": 400,
 "items": [
+{
+"title": "Εξοργισμένος ο Αλγκουαθίλ στον Ολυμπιακό, δεν θα το αφήσει να περάσει χωρίς… καμπάνες!",
+"url": "https://www.sdna.gr/podosfairo/1501426_exorgismenos-o-algkoyathil-ston-olympiako-den-tha-afisei-na-perasei-horis",
+"source": "sdna",
+"source_name": "SDNA",
+"official": false,
+"published": "2026-12-30T20:10+00:00",
+"sport": "football",
+"snippet": "Γιατί είναι «σκασμένος» ο Ιμανόλ Αλγκουαθίλ, τι συνέβη πριν τις διακοπές των Χριστουγέννων και όσα έρχονται για τους ποδοσφαιριστές του.",
+"also": [],
+"id": "f8a7895060a2"
+},
+{
+"title": "Αποκάλυψη Σενγκέλια: «Έφτασα πολύ κοντά στο να έρθω στην Ελλάδα» - Το ενδιαφέρον Παναθηναϊκού και Ολυμπιακού",
+"url": "https://www.sdna.gr/mpasket/1501428_apokalypsi-sengkelia-eftasa-poly-konta-sto-na-ertho-stin-ellada-endiaferon",
+"source": "sdna",
+"source_name": "SDNA",
+"official": false,
+"published": "2026-12-30T20:08+00:00",
+"sport": "basket",
+"snippet": "Ο Τόκο Σενγκέλια αποκάλυψε πως τόσο ο Παναθηναϊκός όσο και ο Ολυμπιακός είχαν κινηθεί για την απόκτησή του στο παρελθόν, ξεκαθαρίζοντας πως δεν ήταν...",
+"also": [],
+"id": "2cf0a34c1751"
+},
 {
 "title": "«Φωτιά» ο Ολυμπιακός στη Λυών: Άγγιξε το ρεκόρ του στη EuroLeague με 58 πόντους στο ημίχρονο",
 "url": "https://www.novasports.gr/sport/mpasket/event/euroleague/article/15317247/fotia-o-olympiakos-sti-lyon-aggikse-to-rekor-tou-sti-euroleague-me-58-pontous-sto-imixrono/",
@@ -5010,30 +5034,6 @@
 "snippet": "Ο Ολυμπιακός θα προχωρήσει σε σημαντικές αλλαγές στο ρόστερ του τον Ιανουάριο, ενώ στοχεύει και σε ποιοτική αναβάθμιση μέσω των μεταγραφών. Ποιοι...",
 "also": [],
 "id": "8145f8165347"
-},
-{
-"title": "Μορέιρα στον bwinΣΠΟΡ FM: «Στόχος της Καλαμάτας η οκτάδα - Η μεγαλύτερη ομάδα στην Ελλάδα ο Ολυμπιακός, ανυπομονούμε»",
-"url": "http://www.sport-fm.gr/article/5169959",
-"source": "sport-fm",
-"source_name": "Sport FM",
-"official": false,
-"published": "2026-12-25T16:00+00:00",
-"sport": "general",
-"snippet": "Ο Αχμέντ Μορέιρα μίλησε στον bwinΣΠΟΡ FM για την επιστροφή της Καλαμάτας στα προημιτελικά του Κυπέλλου, τη δική του εξαιρετική σεζόν και τις δύο διαδοχικές…",
-"also": [],
-"id": "58a53d2d560c"
-},
-{
-"title": "Ολυμπιακός: Πιο κοντά στην έξοδο ο Ζέλσον Μαρτίνς",
-"url": "https://sportime.gr/podosfairo/olimpiakos-pio-konta-stin-exodo-o-zelson-martins?utm_source=rss&utm_medium=feed&utm_campaign=feed_all",
-"source": "sportime",
-"source_name": "Sportime",
-"official": false,
-"published": "2026-12-25T15:58+00:00",
-"sport": "football",
-"snippet": "Ο Ολυμπιακός είναι πλέον πιο θετικός στην πώληση του Ζέλσον Μαρτίνς, ο οποίος έχει χάσει τον βασικό του ρόλο στα πλάνα του Ιμανόλ Αλγουαθίλ.",
-"also": [],
-"id": "6a908e27d896"
 }
 ]
 }
