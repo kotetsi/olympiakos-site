@@ -1,7 +1,31 @@
 {
-"generated_at": "2026-12-30T07:56:41+00:00",
+"generated_at": "2026-12-30T08:11:53+00:00",
 "count": 400,
 "items": [
+{
+"title": "Ολυμπιακός: Να κλείσει το 2026 με μία μεγάλη νίκη - Το τεστ με τη Βιλερμπάν στη Γαλλία",
+"url": "https://www.gazzetta.gr/basketball/euroleague/2598914/olympiakos-na-kleisei-2026-me-mia-megali-niki-test-me-ti-bilermpan",
+"source": "gazzetta",
+"source_name": "Gazzetta",
+"official": false,
+"published": "2026-12-30T08:00+00:00",
+"sport": "basket",
+"snippet": "Ο Ολυμπιακός αντιμετωπίζει τη Βιλερμπάν στη Γαλλία, με στόχο να αποχαιρετήσει το 2026 με τον καλύτερο τρόπο.",
+"also": [],
+"id": "0c9a980ab1e4"
+},
+{
+"title": "Ολυμπιακός: «Προτεραιότητα η απόκτηση αριστερού μπακ, έπεται του εξτρέμ»",
+"url": "https://www.ertsports.gr/omades/olympiakos/olympiakos-proteraiotita-i-apoktisi-aristerou-mpak-epetai-tou-ekstrem/",
+"source": "ertsports",
+"source_name": "ERT Sports",
+"official": false,
+"published": "2026-12-30T07:48+00:00",
+"sport": "general",
+"snippet": "Οι \"ερυθρόλευκοι\" προσπαθούν να ενισχυθούν ενόψει της επανέναρξης των αγωνιστικών υποχρεώσεων και πρώτος στόχος είναι να ενισχυθεί στο αριστερό άκρο της…",
+"also": [],
+"id": "767fd9a127ec"
+},
 {
 "title": "Για το διπλό στη Λιόν ο Ολυμπιακός απέναντι στη Βιλερμπάν",
 "url": "https://www.ertsports.gr/mpasket/euroleague/gia-to-diplo-sti-lion-o-olympiakos-apenanti-sti-vilermpan/",
@@ -4992,30 +5016,6 @@
 "snippet": "Τον εκλεκτό του για την ενίσχυση της περιφερειακής του γραμμής φαίνεται πως βρήκε ο Ολυμπιακός, ο οποίος βρίσκεται κοντά στην απόκτηση του Τζόρνταν ...",
 "also": [],
 "id": "57bd342f3d17"
-},
-{
-"title": "Ολυμπιακός: Παίζει δυνατά του Τζόρνταν Λόιντ",
-"url": "https://sportday.gr/basket/369671_olympiakos-paizei-dynata-tou-tzontan-loint.html",
-"source": "sportday",
-"source_name": "Sportday",
-"official": false,
-"published": "2026-12-24T17:14+00:00",
-"sport": "basket",
-"snippet": "Ο Ολυμπιακός έχει ξεχωρίσει τον Τζόρνταν Λόιντ στο... σαφάρι του για γκαρντ.",
-"also": [],
-"id": "c6b8dccd0455"
-},
-{
-"title": "Ίπσουιτς: Φαβορί για τον πάγκο της πρώην προπονητής του Ολυμπιακού",
-"url": "https://www.novasports.gr/sport/podosfairo/event/premier-league/article/15308502/ipsouits-favori-gia-ton-pagko-tis-proin-proponitis-tou-olympiakou/",
-"source": "novasports",
-"source_name": "Novasports",
-"official": false,
-"published": "2026-12-24T17:08+00:00",
-"sport": "football",
-"snippet": "Ο πρώην προπονητής του Ολυμπιακού, της Γουέστ Μπρομ και της Βαλένθια, Κάρλος Κορμπεράν, είναι πλέον το πρώτο φαβορί στις στοιχηματικές εταιρείες για να…",
-"also": [],
-"id": "b12c94136c3c"
 }
 ]
 }
