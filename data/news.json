@@ -1,7 +1,31 @@
 {
-"generated_at": "2026-12-30T14:32:27+00:00",
+"generated_at": "2026-12-30T14:47:38+00:00",
 "count": 400,
 "items": [
+{
+"title": "Ολυμπιακός: Προτεραιότητα σε αριστερό μπακ και εξτρέμ, τα δεδομένα για Αθανασίου και Πουέρτα",
+"url": "https://www.sdna.gr/podosfairo/1501364_olympiakos-proteraiotita-se-aristero-mpak-kai-extrem-ta-dedomena-gia-athanasioy",
+"source": "sdna",
+"source_name": "SDNA",
+"official": false,
+"published": "2026-12-30T14:42+00:00",
+"sport": "football",
+"snippet": "Ο Ιμανόλ Αλγκουαθίλ έχει ξεκαθαρίσει τις μεταγραφικές ανάγκες του Ολυμπιακού, την ώρα που η επιστροφή του Γκουστάβο Πουέρτα πλησιάζει.",
+"also": [],
+"id": "a1f1e0d024b9"
+},
+{
+"title": "Ολυμπιακός – Ο Νους με δύο φανέλες κόντρα στον ΠΑΟ;",
+"url": "https://sportime.gr/olimpiakos/olimpiakos-o-nous-apenanti-ston-panathinaiko-me-dio-faneles?utm_source=rss&utm_medium=feed&utm_campaign=feed_all",
+"source": "sportime",
+"source_name": "Sportime",
+"official": false,
+"published": "2026-12-30T14:28+00:00",
+"sport": "general",
+"snippet": "Ο Τιάγκο Νους προλαβαίνει να βρει τον Παναθηναϊκό ως παίκτης του ΟΦΗ και του Ολυμπιακού μέσα στον Ιανουάριο, αν ενταχθεί εγκαίρως στους Πειραιώτες.",
+"also": [],
+"id": "366b3583d3a8"
+},
 {
 "title": "Τζολάκης: «Ο Μεντιλίμπαρ με μία λέξη είναι... κύριος, γι' αυτό έφυγα από τον Ολυμπιακό»",
 "url": "https://www.metrosport.gr/tzolakis-o-mentilimpar-me-mia-lexi-einai-kyrios-1338697",
@@ -5016,30 +5040,6 @@
 "snippet": "Ο Αρμάντο Γκονζάλες συνεχίζει να γνωρίζει την αποθέωση από τους συμπατριώτες του στο Μεξικό.",
 "also": [],
 "id": "a553f200a93b"
-},
-{
-"title": "Ολυμπιακός: «Τελειώνει» ο Ονιεμαέτσι μετά την ΑΕΚ, στο προσκήνιο ο Αθανασίου",
-"url": "https://www.sdna.gr/podosfairo/1500137_olympiakos-teleionei-o-oniemaetsi-meta-tin-aek-sto-proskinio-o-athanasioy",
-"source": "sdna",
-"source_name": "SDNA",
-"official": false,
-"published": "2026-12-25T06:45+00:00",
-"sport": "football",
-"snippet": "Ο Μπρούνο Ονιεμαέτσι βγήκε στην... σέντρα από τον Αλγουαθίλ μετά το ντέρμπι με την ΑΕΚ και βρίσκεται πια στην πόρτα της εξόδου από τον Ολυμπιακό.",
-"also": [],
-"id": "b2d291588d5c"
-},
-{
-"title": "Αυτός είναι ο παίκτης για τον οποίο ο Αλγουάθιλ δεν ήταν καθόλου περήφανος",
-"url": "https://www.metrosport.gr/aytos-einai-o-paiktis-gia-ton-opoio-o-algoyathil-den-itan-katholoy-perifanos-1338134",
-"source": "metrosport",
-"source_name": "Metrosport",
-"official": false,
-"published": "2026-12-25T06:20+00:00",
-"sport": "football",
-"snippet": "Ολοκληρώθηκε και το τελευταίο ντέρμπι για την Stoiximan Super Leaugue 2026 στο «Γεώργιος Καραϊσκάκης» με τον Ολυμπιακό να προηγείται με 1-0 μέχρι το ...",
-"also": [],
-"id": "9cf3a65d9cec"
 }
 ]
 }
