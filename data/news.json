@@ -1,7 +1,31 @@
 {
-"generated_at": "2026-12-30T05:55:02+00:00",
+"generated_at": "2026-12-30T06:10:20+00:00",
 "count": 400,
 "items": [
+{
+"title": "Ολυμπιακός: Τα δεδομένα για αριστερό μπακ",
+"url": "http://www.sport-fm.gr/article/5170664",
+"source": "sport-fm",
+"source_name": "Sport FM",
+"official": false,
+"published": "2026-12-30T05:58+00:00",
+"sport": "general",
+"snippet": "Ο Μπρούνο που βρίσκεται στην πόρτα της εξόδου, ο Αθανασίου και ο Ινόχο.",
+"also": [],
+"id": "bde0fd8755dc"
+},
+{
+"title": "Ολυμπιακός – Ο Ντελ Μπλάνκο θέλει να γυρίσει στην Αργεντινή",
+"url": "https://sportime.gr/olimpiakos/olimpiakos-ne-tou-ntel-blanko-se-epafes-me-tin-boka?utm_source=rss&utm_medium=feed&utm_campaign=feed_all",
+"source": "sportime",
+"source_name": "Sportime",
+"official": false,
+"published": "2026-12-30T05:49+00:00",
+"sport": "general",
+"snippet": "Ο Ματέο Ντελ Μπλάνκο που εξετάζει ο Ολυμπιακός θέλει να επιστρέψει στην Αργεντινή, κατά το DSports. Τι συζητούν η Μπόκα Τζούνιορς και η Στρασμπούρ.",
+"also": [],
+"id": "d6706889c8fe"
+},
 {
 "title": "Σαν σήμερα 30 Δεκεμβρίου 1973: Η νύχτα που ο Άρης διέγραψε τον Χρηστίδη – Η δικαίωση στα δικαστήρια",
 "url": "https://www.novasports.gr/category/san-simera/article/15304596/san-simera-30-dekemvriou-1973-i-nyxta-pou-o-aris-diegrapse-ton-xristidi-i-dikaiosi-sta-dikastiria/",
@@ -4984,30 +5008,6 @@
 "snippet": "Οι «ερυθρόλευκοι» έχουν ξεχωρίσει την περίπτωση του έμπειρου γκαρντ της Αναντόλου Εφές και εντείνουν τις επαφές τους, με στόχο να τον ντύσουν άμεσα στα…",
 "also": [],
 "id": "77cc7a724eb4"
-},
-{
-"title": "Ολυμπιακός για Λόιντ: Σε προχωρημένες διαπραγματεύσεις με Εφές",
-"url": "https://www.eurohoops.net/el/euroleague-el-2/2055066/olimpiakos-se-prochorimenes-diapragmatefsis-gia-ton-loint/",
-"source": "eurohoops",
-"source_name": "Eurohoops",
-"official": false,
-"published": "2026-12-24T16:31+00:00",
-"sport": "basket",
-"snippet": "Ο Ολυμπιακός βρίσκεται σε προχωρημένες διαπραγματεύσεις με την Αναντολού Εφές για τον Τζόρνταν Λόιντ. The post Ολυμπιακός για Λόιντ: Σε προχωρημένες…",
-"also": [],
-"id": "5f41fb7766eb"
-},
-{
-"title": "Ο Μπράιαντ αποθέωσε τον Ολυμπιακό: «Έχουν αναπτύξει μία κουλτούρα για να βρίσκονται πάντα με συνέπεια στην κορυφή» (vid)",
-"url": "https://www.sdna.gr/mpasket/1500005_o-mpraiant-apotheose-ton-olympiako-ehoyn-anaptyxei-mia-koyltoyra-gia-na-briskontai",
-"source": "sdna",
-"source_name": "SDNA",
-"official": false,
-"published": "2026-12-24T16:23+00:00",
-"sport": "basket",
-"snippet": "Ο Ελάιζα Μπράιαντ μίλησε με τα καλύτερα λόγια για τον Ολυμπιακό, τόνισε την κουλτούρα που έχουν διαμορφώσει οι ερυθρόλευκοι, αλλά και το πώς η...",
-"also": [],
-"id": "318d7a2f2ecf"
 }
 ]
 }
