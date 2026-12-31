@@ -788,6 +788,41 @@
      "url": "https://newsit.gr/athlitika/vilermpan-olympiakos-sti-gallia-gia-kratisei-erythroleyki-tin-koryfi-tis-euroleague-sto-finale-tou-2026/4859142"
     }
    ]
+  },
+  "2027-01-03-panathinaikos-olympiakos": {
+   "stakes": "Ντέρμπι κορυφής στο Telekom Center Athens για την 13η αγωνιστική: και οι δύο έχουν 11-1, όμως ο Παναθηναϊκός είναι πρώτος με 23 βαθμούς και ο Ολυμπιακός δεύτερος με 21, επειδή κουβαλά την αφαίρεση δύο βαθμών για τα επεισόδια των περσινών τελικών (η έφεσή του απορρίφθηκε, ενώ του Παναθηναϊκού έγινε δεκτή). Με νίκη οι «ερυθρόλευκοι» μειώνουν τη διαφορά στον έναν βαθμό και παίρνουν προβάδισμα στην ισοβαθμία· στην προηγούμενη αγωνιστική ο Ολυμπιακός νίκησε 82-63 τη Μύκονο και ο Παναθηναϊκός πέρασε με 76-75 από την έδρα του ΠΑΟΚ.",
+   "absences": [
+    "Ολυμπιακός: εκτός ο Ζαν Μοντέρο (χειρουργείο στο γόνατο).",
+    "Ολυμπιακός: εκτός και ο Τάιλερ Ντόρσεϊ, που παραμένει ανενεργός με απόφαση του συλλόγου.",
+    "Παναθηναϊκός: αμφίβολοι ο Γκερσόν Γιαμπουσέλε (οστικό οίδημα στο αριστερό γόνατο) και ο Νάιτζελ Χέιζ-Ντέιβις (ενοχλήσεις στη μέση), που έχασαν και το ματς με τη Φενέρμπαχτσε· ο σύλλογος δεν έχει αποκλείσει την επιστροφή ενός από τους δύο για το ντέρμπι."
+   ],
+   "updated": "2026-12-31",
+   "sources": [
+    {
+     "name": "Eurohoops (βαθμολογία Stoiximan GBL, 27/12)",
+     "url": "https://www.eurohoops.net/el/heba-el/2056042/vathmologia-stoiximan-gbl-panathinaikos-korifis-kerdismenos-olimpiakos-prin-to-ntermpi-eonion/"
+    },
+    {
+     "name": "Eurohoops (έφεση για την αφαίρεση βαθμών)",
+     "url": "https://www.eurohoops.net/en/heba/2039982/panathinaikos-greek-standings-update-league-penalty-appeal-greece-gbl/"
+    },
+    {
+     "name": "Fosonline (Ολυμπιακός ενόψει ντέρμπι)",
+     "url": "https://www.fosonline.gr/basket/article/400197/olympiakos-me-rythmo-kai-xekoyrastos-sto-ntermpi"
+    },
+    {
+     "name": "Eurohoops (απουσίες Παναθηναϊκού)",
+     "url": "https://www.eurohoops.net/el/euroleague-el-2/2056473/panathinaikos-oute-stin-poli-i-cheiz-nteivis-giampousele-perimeni-fransisko/"
+    },
+    {
+     "name": "ΣΚΑΪ (Γιαμπουσέλε, Χέιζ-Ντέιβις για το ντέρμπι)",
+     "url": "https://www.skai.gr/news/sports/panathinaikos-trexoun-giampousele-xeiz-nteivis-na-prolavoun-olympiako"
+    },
+    {
+     "name": "Eurohoops (EuroLeague injury report 20ής αγωνιστικής)",
+     "url": "https://www.eurohoops.net/en/euroleague/2056835/injury-report-round-20-larkin-key-gtd-madar-doubtful/"
+    }
+   ]
   }
  }
 }
