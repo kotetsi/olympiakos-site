@@ -1,7 +1,31 @@
 {
-"generated_at": "2026-12-31T09:04:43+00:00",
+"generated_at": "2026-12-31T09:19:54+00:00",
 "count": 400,
 "items": [
+{
+"title": "Ολυμπιακός: «Ψάχνει αριστερό μπακ και στη συνέχεια θα σκεφτεί τις επόμενες κινήσεις του»",
+"url": "https://www.ertsports.gr/era-spor/olympiakos-psaxnei-aristero-mpak-kai-sti-synexeia-tha-skeftei-tis-epomenes-kiniseis-tou/",
+"source": "ertsports",
+"source_name": "ERT Sports",
+"official": false,
+"published": "2026-12-31T09:14+00:00",
+"sport": "general",
+"snippet": "Oι \"ερυθρόλευκοι\" συνεχίζουν να ψάχνουν για ένα αριστερό μπακ και θέλουν να τελειώνουν με αυτή την υπόθεση γρήγορα, ώστε να ενισχυθούν και σε άλλες θέσεις…",
+"also": [],
+"id": "c5a001fd7ebb"
+},
+{
+"title": "Ολυμπιακός blog: Μία 500αρα λέξεις για τον Σάσα Βεζένκοφ",
+"url": "https://www.eurohoops.net/el/editors-blogs/2057913/olimpiakos-blog-merikes-ekatontades-lexis-gia-ton-sasa-vezenkof/",
+"source": "eurohoops",
+"source_name": "Eurohoops",
+"official": false,
+"published": "2026-12-31T09:05+00:00",
+"sport": "basket",
+"snippet": "Το 2026 μας αφήνει... χρόνους και βρίσκει τον Ολυμπιακό εκεί όπου ανήκει δικαιωματικά: στην κορυφή! The post Ολυμπιακός blog: Μία 500αρα λέξεις για τον Σάσα…",
+"also": [],
+"id": "4de647c11a83"
+},
 {
 "title": "Super League: Παναθηναϊκός φαβορί για τον τίτλο, Ολυμπιακός, ΑΕΚ και ΠΑΟΚ πάντα μέσα στη μάχη!",
 "url": "https://www.sdna.gr/stoihima/1501562_super-league-panathinaikos-fabori-gia-ton-titlo-olympiakos-aek-kai-paok-panta-mesa",
@@ -5018,30 +5042,6 @@
 "snippet": "Ο Τζόρνταν Λόιντ πήρε πτήση από την Κωνσταντινούπολη κι έφθασε στην Αθήνα το βράδυ του Σαββάτου (26/12), προκειμένου να ολοκληρώσει το τυπικό σκέλος της…",
 "also": [],
 "id": "e28d19d948d7"
-},
-{
-"title": "Στην Αθήνα ο Λόιντ για τον Ολυμπιακό",
-"url": "https://www.novasports.gr/sport/mpasket/event/euroleague/article/15310770/stin-athina-o-loint-gia-ton-olympiako/",
-"source": "novasports",
-"source_name": "Novasports",
-"official": false,
-"published": "2026-12-26T18:16+00:00",
-"sport": "basket",
-"snippet": "Ο Αμερικανός γκαρντ αναμένεται να υποβληθεί στις απαραίτητες ιατρικές εξετάσεις και στη συνέχεια να υπογράψει συμβόλαιο συνεργασίας με τους «ερυθρόλευκους»…",
-"also": [],
-"id": "c04e9c54337f"
-},
-{
-"title": "Προσγειώθηκε στην Αθήνα ο Λόιντ για λογαριασμό του Ολυμπιακού",
-"url": "http://www.sport-fm.gr/article/5170108",
-"source": "sport-fm",
-"source_name": "Sport FM",
-"official": false,
-"published": "2026-12-26T18:14+00:00",
-"sport": "general",
-"snippet": "Ο Τζόρνταν Λόιντ έφτασε στην Αθήνα για λογαριασμό του Ολυμπιακού, με τον ίδιο να αναμένεται να περάσει τις επόμενες ημέρες τις απαραίτητες ιατρικές εξετάσεις…",
-"also": [],
-"id": "59fac609bffb"
 }
 ]
 }
