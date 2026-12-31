@@ -1,7 +1,31 @@
 {
-"generated_at": "2026-12-31T08:34:20+00:00",
+"generated_at": "2026-12-31T08:49:32+00:00",
 "count": 400,
 "items": [
+{
+"title": "Πρωινός Τύπος (31/12): «Ο κόουτς Ομπράντοβιτς μπορεί να βρει τη λύση - Μοιάζει ασταμάτητος ο Ολυμπιακός»",
+"url": "https://www.sdna.gr/mpasket/1501555_proinos-typos-31/12-o-kooyts-omprantobits-mporei-na-brei-ti-lysi-moiazei",
+"source": "sdna",
+"source_name": "SDNA",
+"official": false,
+"published": "2026-12-31T08:45+00:00",
+"sport": "basket",
+"snippet": "Η άνετη νίκη του Ολυμπιακού στη Λιόν αναλύεται από τον Τύπο μαζί με τον προβληματισμό στον Παναθηναϊκό για την ήττα στην Πόλη.",
+"also": [],
+"id": "1f81cc4f8260"
+},
+{
+"title": "EuroLeague: Θυμήθηκε το κατάμεστο Δημοτικό Θέατρο από τους οπαδούς του Ολυμπιακού",
+"url": "https://www.gazzetta.gr/basketball/euroleague/2599306/euroleague-thymithike-katamesto-dimotiko-theatro-apo-toys-opadoys-toy",
+"source": "gazzetta",
+"source_name": "Gazzetta",
+"official": false,
+"published": "2026-12-31T08:45+00:00",
+"sport": "basket",
+"snippet": "Η EuroLeague ανάρτησε στα social media τους πανηγυρισμούς των οπαδών του Ολυμπιακού στο Δημοτικό Θέατρο για την κατάκτηση του τροπαίου.",
+"also": [],
+"id": "4d20ac926ad8"
+},
 {
 "title": "Ολυμπιακός: Η χρονιά της απόλυτης καταξίωσης και της επιστροφής στον θρόνο της Ευρώπης!",
 "url": "https://www.novasports.gr/sport/mpasket/event/euroleague/article/15316985/olympiakos-i-xronia-tis-apolytis-kataksiosis-kai-tis-epistrofis-ston-throno-tis-eyropis/",
@@ -5018,45 +5042,6 @@
 "snippet": "Ο Αντώνης Παπακανέλλος επιστρέφει στον Ολυμπιακό το καλοκαίρι και θα διεκδικήσει θέση στο ρόστερ του Ιμανόλ Αλγουαθίλ στην προετοιμασία.",
 "also": [],
 "id": "6e2f1aad54b0"
-},
-{
-"title": "Ολυμπιακός: Έφτασε στην Αθήνα ο Τζόρνταν Λόιντ",
-"url": "https://www.sdna.gr/mpasket/1500408_olympiakos-eftase-stin-athina-o-tzorntan-loint",
-"source": "sdna",
-"source_name": "SDNA",
-"official": false,
-"published": "2026-12-26T17:57+00:00",
-"sport": "basket",
-"snippet": "O Tζόρνταν Λόιντ έφτασε στην Αθήνα για λογαριασμό του Ολυμπιακού.",
-"also": [
-{
-"source": "gazzetta",
-"source_name": "Gazzetta",
-"url": "https://www.gazzetta.gr/basketball/euroleague/2598319/olympiakos-eftase-stin-athina-o-tzorntan-loint",
-"title": "Ολυμπιακός: Έφτασε στην Αθήνα ο Τζόρνταν Λόιντ",
-"published": "2026-12-26T18:36+00:00"
-},
-{
-"source": "eurohoops",
-"source_name": "Eurohoops",
-"url": "https://www.eurohoops.net/el/euroleague-el-2/2055740/tzorntan-loint-eftase-athina-gia-ton-olimpiako/",
-"title": "Τζόρνταν Λόιντ: Έφτασε Αθήνα για τον Ολυμπιακό",
-"published": "2026-12-26T19:10+00:00"
-}
-],
-"id": "7bdb3e36629c"
-},
-{
-"title": "Μπάμπης Κωστούλας: «Συγγνώμη, οπαδοί του Ολυμπιακού»",
-"url": "https://sportime.gr/podosfairo/bampis-kostoulas-singnomi-opadi-tou-olimpiakou?utm_source=rss&utm_medium=feed&utm_campaign=feed_all",
-"source": "sportime",
-"source_name": "Sportime",
-"official": false,
-"published": "2026-12-26T17:43+00:00",
-"sport": "football",
-"snippet": "Το Brighton Buzz ζητά συγγνώμη από τους φίλους του Ολυμπιακού και χαρακτηρίζει τον Μπάμπη Κωστούλα ένα ταλέντο που εμφανίζεται μία φορά ανά γενιά.",
-"also": [],
-"id": "42a6733d2545"
 }
 ]
 }
