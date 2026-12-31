@@ -1,7 +1,43 @@
 {
-"generated_at": "2026-12-31T15:25:43+00:00",
+"generated_at": "2026-12-31T15:40:51+00:00",
 "count": 400,
 "items": [
+{
+"title": "Ολυμπιακός: Η παρακάμερα της νίκης επί της Βιλερμπάν",
+"url": "https://sportday.gr/video/370207_olympiakos-i-parakamera-tis-nikis-epi-tis-vilermpan.html",
+"source": "sportday",
+"source_name": "Sportday",
+"official": false,
+"published": "2026-12-31T15:30+00:00",
+"sport": "basket",
+"snippet": "",
+"also": [],
+"id": "24aa0de94c11"
+},
+{
+"title": "Η «ερυθρόλευκη» παρακάμερα από τη νίκη κόντρα στην Βιλερμπάν (vid)",
+"url": "https://www.sdna.gr/mpasket/1501634_i-erythroleyki-parakamera-apo-ti-niki-kontra-stin-bilermpan-vid",
+"source": "sdna",
+"source_name": "SDNA",
+"official": false,
+"published": "2026-12-31T15:26+00:00",
+"sport": "basket",
+"snippet": "Δείτε την παρακάμερα του Ολυμπιακού από το «διπλό» απέναντι στην Βιλερμπάν με 109-83.",
+"also": [],
+"id": "a6660eeb556e"
+},
+{
+"title": "Ολυμπιακός: Οι νίκες, τα γκολ και οι κορυφαίοι του 2026",
+"url": "https://www.sdna.gr/podosfairo/1501648_olympiakos-oi-nikes-ta-gkol-kai-oi-koryfaioi-toy-2026",
+"source": "sdna",
+"source_name": "SDNA",
+"official": false,
+"published": "2026-12-31T15:25+00:00",
+"sport": "football",
+"snippet": "Πενήντα αγώνες, 29 νίκες και 78 γκολ για τον Ολυμπιακό μέσα στο 2026, με τους Ζότα Σίλβα, Τσικίνιο και Ρέτσο να ξεχωρίζουν στις ατομικές στατιστικές...",
+"also": [],
+"id": "fe37b494547c"
+},
 {
 "title": "Ανασκόπηση Ολυμπιακού 2026: Ο Έφηβος και το μπάσκετ του Μπαρτζώκα… στα καλύτερά τους!",
 "url": "https://sportday.gr/basket/370053_anaskopisi-olympiakou-2026-o-efivos-kai-to-mpasket-tou-mpartzoka-sta-kalytera-tous.html",
@@ -4991,50 +5027,6 @@
 "snippet": "Με την προσθήκη του Τζόρνταν Λόιντ, ο Ολυμπιακός ενισχύει σημαντικά την περιφερειακή του γραμμή. Δείτε πώς διαμορφώθηκε το νέο depth chart των «ερυθρόλευκων».",
 "also": [],
 "id": "e412b54d5dc7"
-},
-{
-"title": "Πάει Sunel Arena ο Λόιντ, θα δει το Ολυμπιακός-Μύκονος",
-"url": "http://www.sport-fm.gr/article/5170172",
-"source": "sport-fm",
-"source_name": "Sport FM",
-"official": false,
-"published": "2026-12-27T08:25+00:00",
-"sport": "general",
-"snippet": "Ο Τζόρνταν Λόιντ θα έχει την πρώτη γνωριμία με τη νέα του ομάδα, αλλά και με τον κόσμο του Ολυμπιακού που θα βρεθεί στη Sunel Arena για το ματς με τη Μύκονο…",
-"also": [
-{
-"source": "gazzetta",
-"source_name": "Gazzetta",
-"url": "https://www.gazzetta.gr/basketball/basket-league/2598366/loint-sti-sunel-arena-gia-olympiakos-mykonos",
-"title": "Λόιντ: Στη Sunel Arena για το Ολυμπιακός – Μύκονος",
-"published": "2026-12-27T08:51+00:00"
-}
-],
-"id": "cb5e58df498d"
-},
-{
-"title": "Ολυμπιακός: Ανακοίνωσε τον Τζόρνταν Λόιντ – Το κόστος της μεταγραφής",
-"url": "https://sportday.gr/basket/369822_olympiakos-anakoinose-ton-tzorntan-loint-to-kostos-tis-metagrafis.html",
-"source": "sportday",
-"source_name": "Sportday",
-"official": false,
-"published": "2026-12-27T08:21+00:00",
-"sport": "basket",
-"snippet": "Ο Ολυμπιακός επισημοποίησε την απόκτηση του Τζόρνταν Λόιντ με συμβόλαιο διάρκειας 1,5+1 έτους. Το ποσό της συμφωνίας με την Αναντολού Εφές.",
-"also": [],
-"id": "ef8a5b03acee"
-},
-{
-"title": "Επίσημα παίκτης του Ολυμπιακού ο Τζόρνταν Λόιντ",
-"url": "https://www.sdna.gr/mpasket/1500476_episima-paiktis-toy-olympiakoy-o-tzorntan-loint",
-"source": "sdna",
-"source_name": "SDNA",
-"official": false,
-"published": "2026-12-27T08:18+00:00",
-"sport": "basket",
-"snippet": "Ο Τζόρνταν Λόιντ, το όνομα του οποίου είχε αποκαλύψει το SDNA, ανακοινώθηκε με κάθε επισημότητα από τους ερυθρόλευκους.",
-"also": [],
-"id": "9f42fbd78854"
 }
 ]
 }
