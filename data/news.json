@@ -1,7 +1,31 @@
 {
-"generated_at": "2026-12-31T17:27:04+00:00",
+"generated_at": "2026-12-31T17:42:10+00:00",
 "count": 400,
 "items": [
+{
+"title": "Ολυμπιακός: Πρωτοχρονιάτικα δώρα στην Τροχαία Πειραιά από την ΠΑΕ και τον Βαγγέλη Μαρινάκη",
+"url": "https://sportday.gr/podosfairo/370215_olympiakos-protochroniatika-dora-stin-trochaia-peiraia-apo-tin-pae-kai-ton-vangeli-marinaki.html",
+"source": "sportday",
+"source_name": "Sportday",
+"official": false,
+"published": "2026-12-31T17:40+00:00",
+"sport": "football",
+"snippet": "Η ΠΑΕ Ολυμπιακός και ο Δήμος Πειραιά προσέφεραν δώρα και αντάλλαξαν ευχές με τους ανθρώπους της Τροχαίας Πειραιά, σε μια εθιμική πρωτοβουλία ενόψει της…",
+"also": [],
+"id": "dac4f696270b"
+},
+{
+"title": "«Επιμένει για Ινόχο ο Ολυμπιακός - Οι δύο προτάσεις στην Εσπανιόλ και τα 25 εκατομμύρια ευρώ»",
+"url": "http://www.sport-fm.gr/article/5170983",
+"source": "sport-fm",
+"source_name": "Sport FM",
+"official": false,
+"published": "2026-12-31T17:36+00:00",
+"sport": "general",
+"snippet": "Ο Ολυμπιακός φέρεται να συνεχίζει να πιέζει για τον Ρότζερ Ινόχο, έχοντας καταθέσει δύο προτάσεις στην Εσπανιόλ, η οποία παραπέμπει στη ρήτρα των 25 εκατ. ευρώ.",
+"also": [],
+"id": "5920b14c657b"
+},
 {
 "title": "Μαρινάκης: «Το κάστρο μας θα γίνει η κιβωτός δόξας και των μεγάλων μελλοντικών μας θριάμβων»",
 "url": "https://www.novasports.gr/sport/podosfairo/event/super-league-1/article/15318962/marinakis-to-kastro-mas-tha-ginei-i-kivotos-doksas-kai-ton-megalon-mellontikon-mas-thriamvon/",
@@ -11,7 +35,15 @@
 "published": "2026-12-31T17:24+00:00",
 "sport": "football",
 "snippet": "Το δικό του μήνυμα για το 2027 έστειλε ο Βαγγέλης Μαρινάκης, με τον ισχυρό άνδρα του Ολυμπιακού να κάνει λόγο για ένα ένδοξο μέλλον για τον σύλλογο. Στην…",
-"also": [],
+"also": [
+{
+"source": "ertsports",
+"source_name": "ERT Sports",
+"url": "https://www.ertsports.gr/omades/olympiakos/marinakis-to-kastro-mas-tha-allaksei-morfi-kai-tha-ginei-i-kivotos-tis-doksas-kai-ton-megalon-mellontikon-mas-thriamvon/",
+"title": "Μαρινάκης: «Το κάστρο μας θα αλλάξει μορφή και θα γίνει η κιβωτός της δόξας και των μεγάλων μελλοντικών μας θριάμβων»",
+"published": "2026-12-31T17:30+00:00"
+}
+],
 "id": "88eaaf06784c"
 },
 {
@@ -5003,30 +5035,6 @@
 "snippet": "Ο Γιώργος Μπαρτζώκας έκανε γνωστές τις επιλογές του για την δωδεκάδα, ενόψει της αναμέτρησης με την Μύκονο, για την 12η αγωνιστική της GBL. The post Η δωδεκάδα…",
 "also": [],
 "id": "3d1e86ac3aa3"
-},
-{
-"title": "Ολυμπιακός: Χωρίς τον Τζόσεφ, αλλά με Μίλερ-ΜακΙντάιρ κόντρα στη Μύκονο",
-"url": "https://www.novasports.gr/sport/mpasket/event/basket-league/article/15311546/olympiakos-xoris-ton-tzosef-alla-me-miler-makintair-kontra-sti-mykono/",
-"source": "novasports",
-"source_name": "Novasports",
-"official": false,
-"published": "2026-12-27T10:00+00:00",
-"sport": "basket",
-"snippet": "Ο Γιώργος Μπαρτζώκας αποφάσισε να συμπεριλάβει στην τον Κόντι Μίλερ-ΜακΙντάιρ. Οι «ερυθρόλευκοι» θα υποδεχτούν τους νησιώτες στα Άνω Λιόσια στις 13:00. Η…",
-"also": [],
-"id": "9ab64c919ae4"
-},
-{
-"title": "Η 12άδα του Ολυμπιακού για το ματς με τη Μύκονο Betsson",
-"url": "http://www.sport-fm.gr/article/5170182",
-"source": "sport-fm",
-"source_name": "Sport FM",
-"official": false,
-"published": "2026-12-27T09:49+00:00",
-"sport": "general",
-"snippet": "Γνωστή έγινε η 12άδα του Ολυμπιακού για το εντός έδρας παιχνίδι με τη Μύκονο Betsson στη SUNEL Arena (13:00, ΣΠΟΡ FM TV 1, bwinΣΠΟΡ FM 94,6).",
-"also": [],
-"id": "c0ffaba4c254"
 }
 ]
 }
