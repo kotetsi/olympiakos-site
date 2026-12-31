@@ -1,7 +1,31 @@
 {
-"generated_at": "2026-12-31T13:54:06+00:00",
+"generated_at": "2026-12-31T14:09:18+00:00",
 "count": 400,
 "items": [
+{
+"title": "Ευχαρίστησε Ολυμπιακό ο Μαρτίνης, συνεχίζει στη Μαλτα",
+"url": "https://www.gazzetta.gr/football/superleague-2/2599377/eyharistise-olympiako-o-martinis-synehizei-sti-malta",
+"source": "gazzetta",
+"source_name": "Gazzetta",
+"official": false,
+"published": "2026-12-31T14:08+00:00",
+"sport": "football",
+"snippet": "Ο Απόστολος Μαρτίνης ευχαρίστησε τον Ολυμπιακό σε μία αποχαιρετιστήρια ανάρτησή του, αφού θα συνεχίσει την καριέρα του στη Μάλτα.",
+"also": [],
+"id": "bebc8ed61c8c"
+},
+{
+"title": "Ολυμπιακός: Η τελευταία ομιλία Μπαρτζώκα για το 2026 & το αστείο του Τζόσεφ στα αποδυτήρια (video)",
+"url": "https://www.eurohoops.net/el/euroleague-el-2/2058030/olimpiakos-i-teleftea-omilia-bartzoka-gia-to-2026-to-astio-tou-tzosef-sta-apoditiria-video/",
+"source": "eurohoops",
+"source_name": "Eurohoops",
+"official": false,
+"published": "2026-12-31T14:01+00:00",
+"sport": "basket",
+"snippet": "Η τελευταία ομιλία του Γιώργου Μπαρτζώκα για το 2026, μετά τη νίκη του Ολυμπιακού στη Γαλλία και το αστείο του Τζόσεφ. The post Ολυμπιακός: Η τελευταία ομιλία…",
+"also": [],
+"id": "6b89cf6e7675"
+},
 {
 "title": "Ολυμπιακός, Παναθηναϊκός: Τα πεπραγμένα των παικτών που αποχώρησαν το καλοκαίρι",
 "url": "https://www.gazzetta.gr/basketball/euroleague/2599325/olympiakos-panathinaikos-ta-pepragmena-ton-paikton-poy-apohorisan",
@@ -5019,30 +5043,6 @@
 "snippet": "Ο Ολυμπιακός θέλει να εντάξει άμεσα στο δυναμικό του τον Τιάγκο Νους, αλλά υπάρχει η συμφωνία με τον ΟΦΗ για την παραμονή του μέχρι τα τέλη Ιανουαρίου.",
 "also": [],
 "id": "d7daf5c6c63c"
-},
-{
-"title": "Στο κόλπο για νεαρό Βραζιλιάνο στόπερ ο Ολυμπιακός και η Σαχτάρ!",
-"url": "http://www.sport-fm.gr/article/5170163",
-"source": "sport-fm",
-"source_name": "Sport FM",
-"official": false,
-"published": "2026-12-27T07:14+00:00",
-"sport": "general",
-"snippet": "Προσφορά για τον 18χρονο κεντρικό αμυντικό της Γκρέμιο, Λουίς Εντουάρντο, φέρεται να έχει κάνει ο Ολυμπιακός.",
-"also": [],
-"id": "c93fe05254ba"
-},
-{
-"title": "«Βόμβες» Μεντιλίμπαρ για Ολυμπιακό: «Μου άλλαξαν την ευρωπαϊκή λίστα, παίρναμε τις... πέμπτες επιλογές στις μεταγραφές»",
-"url": "https://www.sdna.gr/podosfairo/1500467_bombes-mentilimpar-gia-olympiako-moy-allaxan-tin-eyropaiki-lista-pairname-tis",
-"source": "sdna",
-"source_name": "SDNA",
-"official": false,
-"published": "2026-12-27T07:07+00:00",
-"sport": "football",
-"snippet": "Δηλώσεις που θα συζητηθούν από τον Χοσέ Λουίς Μεντιλίμπαρ για την θητεία του στον Ολυμπιακό.",
-"also": [],
-"id": "1de40e2f9060"
 }
 ]
 }
