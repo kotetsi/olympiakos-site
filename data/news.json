@@ -1,7 +1,19 @@
 {
-"generated_at": "2026-12-31T08:03:58+00:00",
+"generated_at": "2026-12-31T08:19:09+00:00",
 "count": 400,
 "items": [
+{
+"title": "Ολυμπιακός: Η χρονιά της απόλυτης καταξίωσης και της επιστροφής στον θρόνο της Ευρώπης!",
+"url": "https://www.novasports.gr/sport/mpasket/event/euroleague/article/15316985/olympiakos-i-xronia-tis-apolytis-kataksiosis-kai-tis-epistrofis-ston-throno-tis-eyropis/",
+"source": "novasports",
+"source_name": "Novasports",
+"official": false,
+"published": "2026-12-31T08:12+00:00",
+"sport": "basket",
+"snippet": "Το 2026 θα γραφτεί με χρυσά γράμματα στη σύγχρονη ιστορία του μπασκετικού Ολυμπιακού. Για έναν σύλλογο που τα προηγούμενα χρόνια είχε μάθει να ζει στην κορυφή…",
+"also": [],
+"id": "66b0e5f29ea3"
+},
 {
 "title": "Ολυμπιακός: Πόσο κοντά και πόσο μακριά είναι ο Γιάρεμτσουκ από το Βέλγιο!",
 "url": "https://www.gazzetta.gr/football/superleague/2599208/olympiakos-poso-konta-kai-poso-makria-einai-o-giaremtsoyk-apo-belgio",
@@ -5045,18 +5057,6 @@
 "snippet": "Το Brighton Buzz ζητά συγγνώμη από τους φίλους του Ολυμπιακού και χαρακτηρίζει τον Μπάμπη Κωστούλα ένα ταλέντο που εμφανίζεται μία φορά ανά γενιά.",
 "also": [],
 "id": "42a6733d2545"
-},
-{
-"title": "«Ακυρώνει» μεταγραφή 8 εκατομμυρίων ο Ολυμπιακός",
-"url": "https://www.sdna.gr/podosfairo/1500404_akyronei-metagrafi-8-ekatommyrion-o-olympiakos",
-"source": "sdna",
-"source_name": "SDNA",
-"official": false,
-"published": "2026-12-26T17:15+00:00",
-"sport": "football",
-"snippet": "Μέσα σε λίγους μήνες ο σχεδιασμός των Πειραιωτών αλλάζει εκ νέου και μία πανάκριβη επένδυση ακυρώνεται. Ο ποδοσφαιριστής δεν πείθει και ήδη ψάχνουν...",
-"also": [],
-"id": "458b8c0df31c"
 }
 ]
 }
