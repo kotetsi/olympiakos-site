@@ -627,5 +627,20 @@
   "b_team": false,
   "no_time": false,
   "comp": "Super League"
+ },
+ "2027-01-06-olympiakos-zantroygka": {
+  "title": "Ολυμπιακός - Ζαντρούγκα",
+  "home": "Ολυμπιακός",
+  "away": "Ζαντρούγκα",
+  "opp": "Ζαντρούγκα",
+  "oly_home": true,
+  "start": "2027-01-06T17:00+00:00",
+  "channels": [
+   "COSMOTE SPORT 7"
+  ],
+  "sport": "volley",
+  "b_team": false,
+  "comp": "CEV Challenge Cup 2027",
+  "round": "Φάση των 32, 2η Αγωνιστική Ανδρών"
  }
 }
