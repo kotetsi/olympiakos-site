@@ -1,7 +1,31 @@
 {
-"generated_at": "2026-12-31T11:52:16+00:00",
+"generated_at": "2026-12-31T12:07:21+00:00",
 "count": 400,
 "items": [
+{
+"title": "Ρεν: Πουλάει τον Αλ Ταμάρι με 12 εκατ. ευρώ για να αποκτήσει τον Νταβιτασβίλι – Τα δεδομένα για Ολυμπιακό και Παναθηναϊκό!",
+"url": "https://www.sdna.gr/podosfairo/1501601_ren-poylaei-ton-al-tamari-me-12-ekat-eyro-gia-na-apoktisei-ton-ntabitasbili-ta",
+"source": "sdna",
+"source_name": "SDNA",
+"official": false,
+"published": "2026-12-31T12:01+00:00",
+"sport": "football",
+"snippet": "Η Ρεν φαίνεται έχει εκπονήσει το μεταγραφικό της πλάνο με τον Μούσα Αλ Ταμάρι να βρίσκεται κοντά στην πόρτα της εξόδου. Οι Γάλλοι παραχωρούν τον...",
+"also": [],
+"id": "83dad35cff43"
+},
+{
+"title": "Ολυμπιακός: Το μεγάλο «κόλπο» από την Αγγλία με μεταγραφική βόμβα!",
+"url": "https://www.sdna.gr/monimes-stiles/paraskinia/1501600_olympiakos-megalo-kolpo-apo-tin-agglia-me-metagrafiki-bomba",
+"source": "sdna",
+"source_name": "SDNA",
+"official": false,
+"published": "2026-12-31T11:53+00:00",
+"sport": "football",
+"snippet": "Ο Ολυμπιακός δεν σταματά να εξετάζει επιλογές για την περαιτέρω ενίσχυσή του.",
+"also": [],
+"id": "dff9a7df391a"
+},
 {
 "title": "Βιλερμπάν - Ολυμπιακός: Το +16 της αρχικής «ερυθρόλευκης» πεντάδας, οι 35 πόντοι που πρόσφερε ο Φουρνιέ και ο Βεζένκοβ",
 "url": "https://www.gazzetta.gr/basketball/euroleague/2599283/bilermpan-olympiakos-16-tis-arhikis-erythroleykis-pentadas-oi-35",
@@ -5026,30 +5050,6 @@
 "snippet": "Η υπόθεση του Τάιλερ Ντόρσεϊ στον Ολυμπιακό αφορά συνολικά τις ομάδες της EuroLeague και την προστασία των συμβολαίων των παικτών.",
 "also": [],
 "id": "91ea53dbef06"
-},
-{
-"title": "Νέο σενάριο για Ολυμπιακό και Καμπίγιο",
-"url": "https://www.novasports.gr/sport/podosfairo/event/super-league-1/article/15310975/neo-senario-gia-olympiako-kai-kampigio/",
-"source": "novasports",
-"source_name": "Novasports",
-"official": false,
-"published": "2026-12-26T21:34+00:00",
-"sport": "football",
-"snippet": "Σύμφωνα με τα ρεπορτάζ, τόσο οι «ερυθρόλευκοι» όσο και η Μπεσίκτας έχουν συλλέξει πληροφορίες και έχουν κάνει διερευνητικές επαφές με το περιβάλλον του…",
-"also": [],
-"id": "326425257f97"
-},
-{
-"title": "Δημοσκόπηση: Ποιοι παίκτες του δεν είναι επιπέδου Ολυμπιακού;",
-"url": "https://sportime.gr/podosfairo/dimoskopisi-pii-pektes-tou-den-ine-epipedou-olimpiakou?utm_source=rss&utm_medium=feed&utm_campaign=feed_all",
-"source": "sportime",
-"source_name": "Sportime",
-"official": false,
-"published": "2026-12-26T21:16+00:00",
-"sport": "football",
-"snippet": "Ποιοι παίκτες δεν είναι επιπέδου Ολυμπιακού και πρέπει να αντικατασταθούν τον Ιανουάριο; Ψηφίστε στη δημοσκόπηση του Sportime.",
-"also": [],
-"id": "22bbc10165bf"
 }
 ]
 }
