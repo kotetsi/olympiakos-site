@@ -1,7 +1,31 @@
 {
-"generated_at": "2026-12-31T16:26:23+00:00",
+"generated_at": "2026-12-31T16:41:31+00:00",
 "count": 400,
 "items": [
+{
+"title": "Ολυμπιακός: «Ο Τίτενς και η εξασφάλιση χρόνου συμμετοχής»",
+"url": "https://www.novasports.gr/sport/podosfairo/event/super-league-1/article/15318926/olympiakos-o-titens-kai-i-eksasfalisi-xronou-symmetoxis/",
+"source": "novasports",
+"source_name": "Novasports",
+"official": false,
+"published": "2026-12-31T16:32+00:00",
+"sport": "football",
+"snippet": "Στο μεταγραφικό προσκήνιο του Ολυμπιακού φέρεται να βρίσκεται ο Ρένζο Τίτενς, όπως υποστηρίζει ο δημοσιογράφος Ρούντι Γκαλέτι. Οι «ερυθρόλευκοι»…",
+"also": [],
+"id": "354873b8405d"
+},
+{
+"title": "Ολυμπιακός και Μαρινάκης στο πλευρό της Τροχαίας Πειραιά",
+"url": "http://www.sport-fm.gr/article/5170975",
+"source": "sport-fm",
+"source_name": "Sport FM",
+"official": false,
+"published": "2026-12-31T16:28+00:00",
+"sport": "general",
+"snippet": "Μια όμορφη πρωτοβουλία ανέλαβε ο Ολυμπιακός και ο Βαγγέλης Μαρινάκης, προσφέροντας δώρα στους τροχονόμους του Πειραιά και εκφράζοντας την ευγνωμοσύνη τους για…",
+"also": [],
+"id": "d68a0ab5d3ec"
+},
 {
 "title": "Ολυμπιακός ανασκόπηση: Να ΜΗΝ φύγει και σίγουρα να ξανάρθει το ΧΡΥΣΟ 2026",
 "url": "https://www.eurohoops.net/el/trademarks-el/2058035/olimpiakos-anaskopisi-na-min-figi-ke-sigoura-na-xanarthi-to-chriso-2026/",
@@ -5011,30 +5035,6 @@
 "snippet": "Ο Νίκολα Μόρο συνδέεται εκ νέου με Παναθηναϊκό, ΑΕΚ και Ολυμπιακό, αλλά τα μεταγραφικά δεδομένα για τις τρεις ελληνικές ομάδες έχουν αλλάξει.",
 "also": [],
 "id": "38259248b2ca"
-},
-{
-"title": "Ζέρβας: «Η επιβράβευση του Ολυμπιακού με Λόιντ και η πρόθεση για Ντόρσεϊ»",
-"url": "http://www.sport-fm.gr/article/5170176",
-"source": "sport-fm",
-"source_name": "Sport FM",
-"official": false,
-"published": "2026-12-27T08:53+00:00",
-"sport": "general",
-"snippet": "Το ρεπορτάζ του Ολυμπιακού από τον Νίκο Ζέρβα.",
-"also": [],
-"id": "6a9ee6ac7d8d"
-},
-{
-"title": "Ολυμπιακός: Στα Άνω Λιόσια ο Λόιντ",
-"url": "https://www.novasports.gr/sport/mpasket/event/basket-league/article/15311478/olympiakos-sta-ano-liosia-o-loint/",
-"source": "novasports",
-"source_name": "Novasports",
-"official": false,
-"published": "2026-12-27T08:34+00:00",
-"sport": "basket",
-"snippet": "Ο 33χρονος παίκτης θα έχει την ευκαιρία να δει από κοντά τη νέα του ομάδα, η οποία ανακοίνωσε την απόκτησή του το πρωί της Κυριακής. Ο Λόιντ θα έχει την…",
-"also": [],
-"id": "451c435437a5"
 }
 ]
 }
