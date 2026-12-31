@@ -1,7 +1,31 @@
 {
-"generated_at": "2026-12-31T16:41:31+00:00",
+"generated_at": "2026-12-31T16:56:45+00:00",
 "count": 400,
 "items": [
+{
+"title": "Ολυμπιακός: Επιμένει για τον Ρότζερ Ινόχο, σύμφωνα με τη Mundo Deportivo",
+"url": "https://www.gazzetta.gr/football/superleague/2599407/olympiakos-epimenei-gia-ton-rotzer-inoho-symfona-me-ti-mundo-deportivo",
+"source": "gazzetta",
+"source_name": "Gazzetta",
+"official": false,
+"published": "2026-12-31T16:49+00:00",
+"sport": "football",
+"snippet": "Σύμφωνα με τη «Mundo Deportivo», ο Ολυμπιακός συνεχίζει να πιέζει για την απόκτηση του Ρότζερ Ινόχο, έχοντας ήδη καταθέσει δύο προτάσεις στην Εσπανιόλ.",
+"also": [],
+"id": "a0c9cdbc22ed"
+},
+{
+"title": "Τέλος από τον Ολυμπιακό με συμφωνία Αλγκουαθίλ-διοίκησης",
+"url": "https://www.sdna.gr/podosfairo/1501671_telos-apo-ton-olympiako-me-symfonia-algkoyathil-dioikisis",
+"source": "sdna",
+"source_name": "SDNA",
+"official": false,
+"published": "2026-12-31T16:45+00:00",
+"sport": "football",
+"snippet": "Δύσκολα θα αγωνιστεί ξανά με την ερυθρόλευκη φανέλα και ήδη οι Πειραιώτες είναι στην αγορά για να βρουν τον αντικαταστάτη του. Ρεπορτάζ με ονόματα.",
+"also": [],
+"id": "7ccaad493e99"
+},
 {
 "title": "Ολυμπιακός: «Ο Τίτενς και η εξασφάλιση χρόνου συμμετοχής»",
 "url": "https://www.novasports.gr/sport/podosfairo/event/super-league-1/article/15318926/olympiakos-o-titens-kai-i-eksasfalisi-xronou-symmetoxis/",
@@ -5011,30 +5035,6 @@
 "snippet": "Στη Βραζιλία μεταδίδουν ότι ο Ολυμπιακός έχει δείξει ενδιαφέρον για την απόκτηση του 18χρονου στόπερ της Γκρέμιο, Λούις Εντουάρντο.",
 "also": [],
 "id": "a8bc7f179b2a"
-},
-{
-"title": "Ολυμπιακός: Τα πέντε λεπτά του Φουρνιέ με τη Ρεάλ το 2026",
-"url": "https://sportime.gr/olimpiakos/olimpiakos-ta-pente-lepta-tou-fournie-prin-pari-tin-koupa-apo-ti-real-to-2026?utm_source=rss&utm_medium=feed&utm_campaign=feed_all",
-"source": "sportime",
-"source_name": "Sportime",
-"official": false,
-"published": "2026-12-27T09:15+00:00",
-"sport": "basket",
-"snippet": "Ο Εβάν Φουρνιέ άντεξε πέντε λεπτά κόντρα στη Ρεάλ τον Απρίλιο. Τον Μάιο οδήγησε τον Ολυμπιακό στην τέταρτη EuroLeague της ιστορίας του.",
-"also": [],
-"id": "bda245585ea4"
-},
-{
-"title": "Μεταγραφές: Πάλι ο Μόρο για Παναθηναϊκό, ΑΕΚ και Ολυμπιακό – Τι ισχύει…",
-"url": "https://sportime.gr/podosfairo/metagrafes-pali-o-moro-gia-panathinaiko-aek-ke-olimpiako-ti-ischii?utm_source=rss&utm_medium=feed&utm_campaign=feed_all",
-"source": "sportime",
-"source_name": "Sportime",
-"official": false,
-"published": "2026-12-27T08:53+00:00",
-"sport": "football",
-"snippet": "Ο Νίκολα Μόρο συνδέεται εκ νέου με Παναθηναϊκό, ΑΕΚ και Ολυμπιακό, αλλά τα μεταγραφικά δεδομένα για τις τρεις ελληνικές ομάδες έχουν αλλάξει.",
-"also": [],
-"id": "38259248b2ca"
 }
 ]
 }
