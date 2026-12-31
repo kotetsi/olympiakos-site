@@ -1,7 +1,19 @@
 {
-"generated_at": "2026-12-31T18:42:50+00:00",
+"generated_at": "2026-12-31T18:58:01+00:00",
 "count": 400,
 "items": [
+{
+"title": "Μεγάλος διαγωνισμός SDNA: Κερδίστε 2 προσκλήσεις για το Παναθηναϊκός-Ολυμπιακός!",
+"url": "https://www.sdna.gr/mpasket/1501706_megalos-diagonismos-sdna-kerdiste-2-proskliseis-gia-panathinaikos-olympiakos",
+"source": "sdna",
+"source_name": "SDNA",
+"official": false,
+"published": "2026-12-31T18:55+00:00",
+"sport": "basket",
+"snippet": "Το μεγάλο ελληνικό ντέρμπι έρχεται και είναι sold out, αλλά το SDNA... έχει τον τρόπο του.",
+"also": [],
+"id": "985bcea67fb9"
+},
 {
 "title": "Ολυμπιακός: Το νέο σενάριο για τον Μόρτεν Φρέντρουπ της Τζένοα",
 "url": "https://sportime.gr/podosfairo/olimpiakos-to-neo-senario-gia-ton-morten-frentroup-tis-tzenoa?utm_source=rss&utm_medium=feed&utm_campaign=feed_all",
@@ -5008,33 +5020,6 @@
 "snippet": "",
 "also": [],
 "id": "4e0d3af45e6b"
-},
-{
-"title": "Λόιντ: «Να βοηθήσω τον Ολυμπιακό να κάνει το back to back»",
-"url": "https://www.gazzetta.gr/basketball/euroleague/2598384/loint-na-boithiso-ton-olympiako-na-kanei-back-back",
-"source": "gazzetta",
-"source_name": "Gazzetta",
-"official": false,
-"published": "2026-12-27T10:33+00:00",
-"sport": "basket",
-"snippet": "Τις πρώτες του δηλώσεις ως παίκτης του Ολυμπιακού, πραγματοποίησε ο Τζόρνταν Λόιντ.",
-"also": [
-{
-"source": "sport-fm",
-"source_name": "Sport FM",
-"url": "http://www.sport-fm.gr/article/5170188",
-"title": "Λόιντ: «Ελπίζω να βοηθήσω τον Ολυμπιακό να κάνει το back-to-back»!",
-"published": "2026-12-27T10:44+00:00"
-},
-{
-"source": "sdna",
-"source_name": "SDNA",
-"url": "https://www.sdna.gr/mpasket/1500501_proto-minyma-toy-loint-elpizo-na-boithiso-ton-olympiako-na-kanei-back-back",
-"title": "Το πρώτο μήνυμα του Λόιντ: «Ελπίζω να βοηθήσω τον Ολυμπιακό να κάνει το back-to-back»",
-"published": "2026-12-27T11:45+00:00"
-}
-],
-"id": "30a01c78bef3"
 }
 ]
 }
