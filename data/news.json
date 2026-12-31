@@ -1,7 +1,43 @@
 {
-"generated_at": "2026-12-31T09:50:27+00:00",
+"generated_at": "2026-12-31T10:05:37+00:00",
 "count": 400,
 "items": [
+{
+"title": "Ολυμπιακός: Έχει αλλάξει τη φύση της διοργάνωσης",
+"url": "https://sportday.gr/basket/370159_olympiakos-echei-allaksei-ti-fysi-tis-diorganosis.html",
+"source": "sportday",
+"source_name": "Sportday",
+"official": false,
+"published": "2026-12-31T10:00+00:00",
+"sport": "basket",
+"snippet": "«Ε ντάξει τώρα, πια Βιλερμπάν...»",
+"also": [],
+"id": "45af24770151"
+},
+{
+"title": "Ευρωλίγκα: Θυμήθηκε την “εμβληματική παρέλαση” του πρωταθλητή Ευρώπης, Ολυμπιακού (Video)",
+"url": "https://www.eurohoops.net/el/euroleague-el-2/2057944/evroligka-thimithike-tin-emvlimatiki-parelasi-tou-protathliti-evropis-olimpiakou-video/",
+"source": "eurohoops",
+"source_name": "Eurohoops",
+"official": false,
+"published": "2026-12-31T09:59+00:00",
+"sport": "basket",
+"snippet": "To 2026 φτάνει στη δύση του και η Ευρωλίγκα θυμήθηκε την εμβληματική όπως την χαρακτήρισε, παρέλαση του πρωταθλητή Ευρώπης, Ολυμπιακού, μετά την κατάκτηση του…",
+"also": [],
+"id": "189432d3694f"
+},
+{
+"title": "Σταματέλος: «Τι παίζει με μπακ, χαφ και εξτρέμ στον Ολυμπιακό»",
+"url": "http://www.sport-fm.gr/article/5170920",
+"source": "sport-fm",
+"source_name": "Sport FM",
+"official": false,
+"published": "2026-12-31T09:41+00:00",
+"sport": "general",
+"snippet": "Ακούστε το ρεπορτάζ του Νίκου Σταματέλου στον bwinΣΠΟΡ FM 94,6 για τον Ολυμπιακό.",
+"also": [],
+"id": "5b67d1e581cb"
+},
 {
 "title": "Ζέρβας: «Ο Ολυμπιακός πάει non-stop εδώ και 2,5 μήνες - Πολλές οι προϋποθέσεις για το back-to-back»",
 "url": "http://www.sport-fm.gr/article/5170915",
@@ -133,18 +169,6 @@
 "snippet": "Ο Παναγιώτης Ραμαντάνης γράφει για την άνετη νίκη που πήρε ο Ολυμπιακός στην έδρα της Βιλερμπάν, αλλά και τα όσα κατάφεραν οι «ερυθρόλευκοι» το 2026.",
 "also": [],
 "id": "7698adf07680"
-},
-{
-"title": "Ολυμπιακός: Έχει αλλάξει τη φύση της διοργάνωσης",
-"url": "https://sportday.gr/basket/370159_olympiakos-echei-allaksei-ti-fysi-tis-diorganosis.html",
-"source": "sportday",
-"source_name": "Sportday",
-"official": false,
-"published": "2026-12-31T06:45+00:00",
-"sport": "basket",
-"snippet": "«Ε ντάξει τώρα, πια Βιλερμπάν...»",
-"also": [],
-"id": "45af24770151"
 },
 {
 "title": "Ολυμπιακός: Και θα ζήσει αυτός καλά…",
@@ -5018,30 +5042,6 @@
 "snippet": "Οι δύο παίκτες της ομάδας του Ολυμπιακού έκαναν τις επιλογές τους για τις αγαπημένες τους χριστουγεννιάτικες ταινίες.",
 "also": [],
 "id": "b220200b3288"
-},
-{
-"title": "Ολυμπιακός Μεταγραφές: Στην Αθήνα ο Τζόρνταν Λόιντ – Στην τελική ευθεία η μεταγραφή του",
-"url": "https://sportday.gr/basket/369808_olympiakos-metagrafes-stin-athina-o-tzorntan-loint-stin-teliki-eftheia-i-metagrafi-tou.html",
-"source": "sportday",
-"source_name": "Sportday",
-"official": false,
-"published": "2026-12-26T18:46+00:00",
-"sport": "basket",
-"snippet": "Ο Αμερικανός με πολωνικό διαβατήριο θα περάσει από τις ιατρικές εξετάσεις και θα ανακοινωθεί",
-"also": [],
-"id": "47fee6a8bc7a"
-},
-{
-"title": "Ολυμπιακός: Ο Σάλιακας τραγουδά τα «Χριστούγεννα» της Βανδή, ο «Φόρτου» λέει «μόνος του» & ο Ρέτσος γελά (vid)",
-"url": "https://www.gazzetta.gr/football/superleague/2598320/olympiakos-o-saliakas-tragoyda-ta-hristoygenna-tis-bandi-o-fortoy-leei",
-"source": "gazzetta",
-"source_name": "Gazzetta",
-"official": false,
-"published": "2026-12-26T18:45+00:00",
-"sport": "football",
-"snippet": "Ένα διαφορετικού τύπου βίντεο με τους παίκτες του Ολυμπιακού να προσπαθούν να τραγουδήσουν χριστουγεννιάτικα τραγούδια ανέβασε η ΠΑΕ.",
-"also": [],
-"id": "bdcae5facf8c"
 }
 ]
 }
