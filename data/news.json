@@ -1,9 +1,33 @@
 {
-"generated_at": "2026-12-31T14:09:18+00:00",
+"generated_at": "2026-12-31T14:24:45+00:00",
 "count": 400,
 "items": [
 {
-"title": "Ευχαρίστησε Ολυμπιακό ο Μαρτίνης, συνεχίζει στη Μαλτα",
+"title": "Επίσημα στη Νάπολι ο Αντρέ Λουίζ που ήθελαν Ολυμπιακός και Νότιγχαμ",
+"url": "http://www.sport-fm.gr/article/5170961",
+"source": "sport-fm",
+"source_name": "Sport FM",
+"official": false,
+"published": "2026-12-31T14:21+00:00",
+"sport": "football",
+"snippet": "Το απόγευμα της Πέμπτης (31/12) η Νάπολι ανακοίνωσε τη μεταγραφή του Αντρέ Λουίζ από την Κορίνθιανς.",
+"also": [],
+"id": "76d7247b8260"
+},
+{
+"title": "Βιλερμπάν - Ολυμπιακός: Η «ερυθρόλευκη» παρακάμερα",
+"url": "https://www.gazzetta.gr/basketball/euroleague/2599371/bilermpan-olympiakos-i-erythroleyki-parakamera",
+"source": "gazzetta",
+"source_name": "Gazzetta",
+"official": false,
+"published": "2026-12-31T14:15+00:00",
+"sport": "basket",
+"snippet": "Δείτε την «ερυθρόλευκη» παρακάμερα από τη νίκη του Ολυμπιακού στη Γαλλία επί της Βιλερμπάν.",
+"also": [],
+"id": "5084208cb1a0"
+},
+{
+"title": "Ευχαρίστησε Ολυμπιακό ο Μαρτίνης, συνεχίζει στη Μάλτα",
 "url": "https://www.gazzetta.gr/football/superleague-2/2599377/eyharistise-olympiako-o-martinis-synehizei-sti-malta",
 "source": "gazzetta",
 "source_name": "Gazzetta",
@@ -5019,30 +5043,6 @@
 }
 ],
 "id": "89cc7234627f"
-},
-{
-"title": "Ολυμπιακός: Συνεχίζει τις προσπάθειες για τον Λουίς Εντουάρντο",
-"url": "https://www.novasports.gr/sport/podosfairo/event/super-league-1/article/15311446/olympiakos-synexizei-tis-prospatheies-gia-ton-louis-entouarnto/",
-"source": "novasports",
-"source_name": "Novasports",
-"official": false,
-"published": "2026-12-27T07:50+00:00",
-"sport": "football",
-"snippet": "Η βραζιλιάνικη εφημερίδα «Globo», αναφέρει πως οι Πειραιώτες έχουν καταθέσει ήδη πρόταση για τον 18χρονο αμυντικό, για τον οποίο υπάρχει ενδιαφέρον και από την…",
-"also": [],
-"id": "368e4863492d"
-},
-{
-"title": "Ολυμπιακός μεταγραφές: Θέλει τον Νους από τον ΟΦΗ νωρίτερα…",
-"url": "https://sportime.gr/podosfairo/olimpiakos-metagrafes-theli-ton-nous-apo-ton-ofi-noritera?utm_source=rss&utm_medium=feed&utm_campaign=feed_all",
-"source": "sportime",
-"source_name": "Sportime",
-"official": false,
-"published": "2026-12-27T07:50+00:00",
-"sport": "football",
-"snippet": "Ο Ολυμπιακός θέλει να εντάξει άμεσα στο δυναμικό του τον Τιάγκο Νους, αλλά υπάρχει η συμφωνία με τον ΟΦΗ για την παραμονή του μέχρι τα τέλη Ιανουαρίου.",
-"also": [],
-"id": "d7daf5c6c63c"
 }
 ]
 }
