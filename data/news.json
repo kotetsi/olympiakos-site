@@ -1,5 +1,5 @@
 {
-"generated_at": "2026-12-31T19:28:21+00:00",
+"generated_at": "2026-12-31T19:43:27+00:00",
 "count": 400,
 "items": [
 {
@@ -11,7 +11,15 @@
 "published": "2026-12-31T19:26+00:00",
 "sport": "basket",
 "snippet": "Ο ΕΣΑΚΕ ανακοίνωσε ότι απαλλάσεται ο Γιώργος Μπαρτζώκας από την κατηγορία της υβριστικής συμπεριφοράς στο παιχνίδι με την ΑΕΚ.",
-"also": [],
+"also": [
+{
+"source": "ertsports",
+"source_name": "ERT Sports",
+"url": "https://www.ertsports.gr/mpasket/o-mpartzokas-apallaxthike-apo-ton-athlitiko-dikasti-tou-esake-gia-to-aek-olympiakos/",
+"title": "Ο Μπαρτζώκας απαλλάχθηκε από τον Αθλητικό Δικαστή του ΕΣΑΚΕ για το ΑΕΚ – Ολυμπιακός",
+"published": "2026-12-31T19:30+00:00"
+}
+],
 "id": "e35329868381"
 },
 {
