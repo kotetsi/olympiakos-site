@@ -1,7 +1,19 @@
 {
-"generated_at": "2026-12-31T14:24:45+00:00",
+"generated_at": "2026-12-31T14:39:52+00:00",
 "count": 400,
 "items": [
+{
+"title": "Νάπολι: Ανακοίνωσε μεταγραφικό στόχο του Ολυμπιακού!",
+"url": "https://www.novasports.gr/sport/podosfairo/event/premier-league/article/15318799/napoli-anakoinose-metagrafiko-stoxo-tou-olympiakou/",
+"source": "novasports",
+"source_name": "Novasports",
+"official": false,
+"published": "2026-12-31T14:33+00:00",
+"sport": "football",
+"snippet": "Στη Νάπολι θα συνεχίσει την καριέρα του ο Αντρέ Λουίζ, με τους «παρτενοπέι» να κερδίζουν τη μάχη για την υπογραφή του 20χρονου Βραζιλιάνου μέσου, ο οποίος…",
+"also": [],
+"id": "0d5b6028bfd7"
+},
 {
 "title": "Επίσημα στη Νάπολι ο Αντρέ Λουίζ που ήθελαν Ολυμπιακός και Νότιγχαμ",
 "url": "http://www.sport-fm.gr/article/5170961",
@@ -49,6 +61,18 @@
 "snippet": "Η τελευταία ομιλία του Γιώργου Μπαρτζώκα για το 2026, μετά τη νίκη του Ολυμπιακού στη Γαλλία και το αστείο του Τζόσεφ. The post Ολυμπιακός: Η τελευταία ομιλία…",
 "also": [],
 "id": "6b89cf6e7675"
+},
+{
+"title": "Γουόρντ και Τζόζεφ κάνουν τη διαφορά στον φετινό Ολυμπιακό",
+"url": "http://www.sport-fm.gr/article/5170889",
+"source": "sport-fm",
+"source_name": "Sport FM",
+"official": false,
+"published": "2026-12-31T13:50+00:00",
+"sport": "general",
+"snippet": "Η εκτόξευση στην απόδοση των Τάισον Γουόρντ και Κόρι Τζόζεφ, κυρίως επιθετικά, κάνει τη διαφορά στον φετινό Ολυμπιακό.",
+"also": [],
+"id": "bbc5274d423e"
 },
 {
 "title": "Ολυμπιακός, Παναθηναϊκός: Τα πεπραγμένα των παικτών που αποχώρησαν το καλοκαίρι",
@@ -509,18 +533,6 @@
 "snippet": "Πρωταγωνιστής ήταν ο διεθνής εξτρέμ των «ερυθρολεύκων», Βασίλης Μποτίνος, ο οποίος ήρθε σε ευθεία σύγκρουση με τον εκπρόσωπο του δικτατορικού καθεστώτος στη…",
 "also": [],
 "id": "65be66e12255"
-},
-{
-"title": "Γουόρντ και Τζόζεφ κάνουν τη διαφορά στον φετινό Ολυμπιακό",
-"url": "http://www.sport-fm.gr/article/5170889",
-"source": "sport-fm",
-"source_name": "Sport FM",
-"official": false,
-"published": "2026-12-31T01:30+00:00",
-"sport": "general",
-"snippet": "Η εκτόξευση στην απόδοση των Τάισον Γουόρντ και Κόρι Τζόζεφ, κυρίως επιθετικά, κάνει τη διαφορά στον φετινό Ολυμπιακό.",
-"also": [],
-"id": "bbc5274d423e"
 },
 {
 "title": "Πως ο Ολυμπιακός πέρασε δια περιπάτου από την έδρα της Βιλερμπάν (vid)",
@@ -5023,26 +5035,6 @@
 "snippet": "Δείτε την ώρα και το κανάλι μετάδοσης των σημαντικότερων αναμετρήσεων της ημέρας.",
 "also": [],
 "id": "02779e8c6559"
-},
-{
-"title": "Τζόρνταν Λόιντ: Επισήμως στον Ολυμπιακό",
-"url": "https://www.eurohoops.net/el/euroleague-el-2/2055826/tzorntan-loint-episimos-ston-olimpiako/",
-"source": "eurohoops",
-"source_name": "Eurohoops",
-"official": false,
-"published": "2026-12-27T08:07+00:00",
-"sport": "basket",
-"snippet": "Ο Ολυμπιακός ανακοίνωσε τη μεταγραφή του Τζόρνταν Λόιντ από την Αναντολού Εφές. The post Τζόρνταν Λόιντ: Επισήμως στον Ολυμπιακό appeared first on Eurohoops .",
-"also": [
-{
-"source": "ertsports",
-"source_name": "ERT Sports",
-"url": "https://www.ertsports.gr/omades/olympiakos/o-tzorntan-loint-ston-olympiako/",
-"title": "Ο Τζόρνταν Λόιντ στον Ολυμπιακό",
-"published": "2026-12-27T08:17+00:00"
-}
-],
-"id": "89cc7234627f"
 }
 ]
 }
