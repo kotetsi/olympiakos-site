@@ -1,7 +1,19 @@
 {
-"generated_at": "2026-12-31T14:39:52+00:00",
+"generated_at": "2026-12-31T14:55:01+00:00",
 "count": 400,
 "items": [
+{
+"title": "Ολυμπιακός: Η παρακάμερα από τη νίκη με τη Βιλερμπάν – Η βράβευση του Εντζάι και η ομιλία του Μπαρτζώκα (video)",
+"url": "https://www.novasports.gr/sport/mpasket/event/euroleague/article/15318840/olympiakos-i-parakamera-apo-ti-niki-me-ti-vilermpan-i-vraveysi-tou-entzai-kai-i-omilia-tou-mpartzoka-video/",
+"source": "novasports",
+"source_name": "Novasports",
+"official": false,
+"published": "2026-12-31T14:51+00:00",
+"sport": "basket",
+"snippet": "Ένα σπουδαίο φινάλε στη χρονιά χάρισε ο Ολυμπιακός στον κόσμο του, φεύγοντας νικητής από την έδρα της Βιλερμπάν (30/12) για την 20ή αγωνιστική της EuroLeague…",
+"also": [],
+"id": "49d7b20a1846"
+},
 {
 "title": "Νάπολι: Ανακοίνωσε μεταγραφικό στόχο του Ολυμπιακού!",
 "url": "https://www.novasports.gr/sport/podosfairo/event/premier-league/article/15318799/napoli-anakoinose-metagrafiko-stoxo-tou-olympiakou/",
@@ -13,6 +25,18 @@
 "snippet": "Στη Νάπολι θα συνεχίσει την καριέρα του ο Αντρέ Λουίζ, με τους «παρτενοπέι» να κερδίζουν τη μάχη για την υπογραφή του 20χρονου Βραζιλιάνου μέσου, ο οποίος…",
 "also": [],
 "id": "0d5b6028bfd7"
+},
+{
+"title": "H τελευταία ομιλία Μπαρτζώκα για το 2026 και το αστείο του Τζόζεφ: Η παρακάμερα του Ολυμπιακού από τη νίκη στη Λιόν",
+"url": "http://www.sport-fm.gr/article/5170963",
+"source": "sport-fm",
+"source_name": "Sport FM",
+"official": false,
+"published": "2026-12-31T14:30+00:00",
+"sport": "general",
+"snippet": "Η παρακάμερα του Ολυμπιακού κατέγραψε την τελευταία ομιλία του Γιώργου Μπαρτζώκα για το 2026 στα αποδυτήρια, το ιστορικό ρεκόρ των «ερυθρόλευκων» και την ατάκα…",
+"also": [],
+"id": "aedda00354ea"
 },
 {
 "title": "Επίσημα στη Νάπολι ο Αντρέ Λουίζ που ήθελαν Ολυμπιακός και Νότιγχαμ",
@@ -5011,30 +5035,6 @@
 "snippet": "Ο Ολυμπιακός ανακοίνωσε την απόκτηση του Αμερικανού γκαρντ, Τζόρνταν Λόιντ.",
 "also": [],
 "id": "820d169c63f8"
-},
-{
-"title": "Ολυμπιακός: Ανακοίνωσε την απόκτηση του Τζόρνταν Λόιντ έως το 2028",
-"url": "https://www.gazzetta.gr/basketball/euroleague/2598361/olympiakos-anakoinose-tin-apoktisi-toy-tzorntan-loint-eos-2028",
-"source": "gazzetta",
-"source_name": "Gazzetta",
-"official": false,
-"published": "2026-12-27T08:09+00:00",
-"sport": "basket",
-"snippet": "Ο Ολυμπιακός επισημοποίησε την απόκτηση του Τζόρνταν Λόιντ έως το καλοκαίρι του 2028.",
-"also": [],
-"id": "3c390d6ca22e"
-},
-{
-"title": "Αθλητικές μεταδόσεις σήμερα: Το Ολυμπιακός-Μύκονος, το ΠΑΟΚ-Παναθηναϊκός και οι σημαντικότερες αναμετρήσεις της ημέρας",
-"url": "https://www.gazzetta.gr/basketball/basket-league/2598360/athlitikes-metadoseis-simera-olympiakos-mykonos-paok-panathinaikos",
-"source": "gazzetta",
-"source_name": "Gazzetta",
-"official": false,
-"published": "2026-12-27T08:08+00:00",
-"sport": "basket",
-"snippet": "Δείτε την ώρα και το κανάλι μετάδοσης των σημαντικότερων αναμετρήσεων της ημέρας.",
-"also": [],
-"id": "02779e8c6559"
 }
 ]
 }
