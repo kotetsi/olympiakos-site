@@ -1,7 +1,31 @@
 {
-"generated_at": "2026-12-31T17:11:56+00:00",
+"generated_at": "2026-12-31T17:27:04+00:00",
 "count": 400,
 "items": [
+{
+"title": "Μαρινάκης: «Το κάστρο μας θα γίνει η κιβωτός δόξας και των μεγάλων μελλοντικών μας θριάμβων»",
+"url": "https://www.novasports.gr/sport/podosfairo/event/super-league-1/article/15318962/marinakis-to-kastro-mas-tha-ginei-i-kivotos-doksas-kai-ton-megalon-mellontikon-mas-thriamvon/",
+"source": "novasports",
+"source_name": "Novasports",
+"official": false,
+"published": "2026-12-31T17:24+00:00",
+"sport": "football",
+"snippet": "Το δικό του μήνυμα για το 2027 έστειλε ο Βαγγέλης Μαρινάκης, με τον ισχυρό άνδρα του Ολυμπιακού να κάνει λόγο για ένα ένδοξο μέλλον για τον σύλλογο. Στην…",
+"also": [],
+"id": "88eaaf06784c"
+},
+{
+"title": "Παναθηναϊκός: Double score τίτλων στα 20 χρόνια των Αγγελόπουλων",
+"url": "https://www.sdna.gr/mpasket/1501686_panathinaikos-double-score-titlon-sta-20-hronia-ton-aggelopoylon",
+"source": "sdna",
+"source_name": "SDNA",
+"official": false,
+"published": "2026-12-31T17:23+00:00",
+"sport": "basket",
+"snippet": "Στο 31-15 οι τίτλοι Παναθηναϊκού – Ολυμπιακού, τα χρόνια στα οποία η νυν ιδιοκτησία της «ερυθρόλευκης» ΚΑΕ έχει στα χέρια της το μπασκετικό τμήμα.",
+"also": [],
+"id": "b0d461160201"
+},
 {
 "title": "Μαρινάκης: «Όσα κι αν προσφέρω στον Ολυμπιακό, δεν θα είναι ποτέ αρκετά - Από το καλοκαίρι ανοίγουμε νέο κεφάλαιο»",
 "url": "http://www.sport-fm.gr/article/5170979",
@@ -5003,38 +5027,6 @@
 "snippet": "Γνωστή έγινε η 12άδα του Ολυμπιακού για το εντός έδρας παιχνίδι με τη Μύκονο Betsson στη SUNEL Arena (13:00, ΣΠΟΡ FM TV 1, bwinΣΠΟΡ FM 94,6).",
 "also": [],
 "id": "c0ffaba4c254"
-},
-{
-"title": "Ολυμπιακός: Χωρίς Παπανικολάου, Τζόσεφ & Τζόουνς με Μύκονο",
-"url": "https://www.eurohoops.net/el/heba-el/2055857/olimpiakos-choris-papanikolaou-tzosef-tzoouns-me-mikono/",
-"source": "eurohoops",
-"source_name": "Eurohoops",
-"official": false,
-"published": "2026-12-27T09:45+00:00",
-"sport": "basket",
-"snippet": "Με κάθε λογής απουσίες η 12άδα του Ολυμπιακού (10-1 & -2β.) με τη Μύκονο (4-7) στη SUNEL Arena (27/12, 13:00/ΣΠΟΡ FM TV 1) για τη 12η αγωνιστική της Stoiximan…",
-"also": [
-{
-"source": "sdna",
-"source_name": "SDNA",
-"url": "https://www.sdna.gr/mpasket/1500492_horis-tzosef-kai-tzooyns-i-12ada-toy-olympiakoy-apenanti-sti-mykono",
-"title": "Χωρίς Τζόσεφ και Τζόουνς η 12άδα του Ολυμπιακού απέναντι στη Μύκονο",
-"published": "2026-12-27T10:06+00:00"
-}
-],
-"id": "74e191486e9f"
-},
-{
-"title": "Ολυμπιακός - Μύκονος: Μέσα ο ΜακΙντάιρ - Ποιος έμεινε εκτός",
-"url": "https://www.gazzetta.gr/basketball/basket-league/2598376/olympiakos-mykonos-mesa-o-makintair-poios-emeine-ektos",
-"source": "gazzetta",
-"source_name": "Gazzetta",
-"official": false,
-"published": "2026-12-27T09:43+00:00",
-"sport": "basket",
-"snippet": "Ο Ολυμπιακός θα παραταχθεί με τον Κόντι Μίλερ-ΜακΙντάιρ κόντρα στη Μύκονο. Δείτε τη δωδεκάδα και ποιος έμεινε εκτός.",
-"also": [],
-"id": "49fe9d50e003"
 }
 ]
 }
