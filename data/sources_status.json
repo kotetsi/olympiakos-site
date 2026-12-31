@@ -1,5 +1,5 @@
 {
- "checked_at": "2026-12-31T02:43:59+00:00",
+ "checked_at": "2026-12-31T02:59:09+00:00",
  "sources": {
   "olympiacos-org": {
    "name": "Olympiacos.org",
@@ -27,7 +27,7 @@
     {
      "feed": "https://www.sdna.gr/latest.xml",
      "raw": 20,
-     "newest": "2026-12-31T02:32"
+     "newest": "2026-12-31T02:55"
     }
    ]
   },
@@ -41,8 +41,8 @@
    "diag": [
     {
      "feed": "https://www.gazzetta.gr/rss",
-     "raw": 47,
-     "newest": "2026-12-31T01:50"
+     "raw": 48,
+     "newest": "2026-12-31T02:50"
     }
    ]
   },
