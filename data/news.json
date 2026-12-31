@@ -1,7 +1,19 @@
 {
-"generated_at": "2026-12-31T13:08:19+00:00",
+"generated_at": "2026-12-31T13:23:26+00:00",
 "count": 400,
 "items": [
+{
+"title": "«Το θρυλικό 2026 σε αριθμούς»: Η ανασκόπηση του Ολυμπιακού, οι 73 νίκες και οι τρεις τίτλοι μέσα στην χρονιά",
+"url": "http://www.sport-fm.gr/article/5170949",
+"source": "sport-fm",
+"source_name": "Sport FM",
+"official": false,
+"published": "2026-12-31T13:01+00:00",
+"sport": "general",
+"snippet": "Η ΚΑΕ Ολυμπιακός αποχαιρετά το ιστορικό για τον σύλλογο 2026 με την ανασκόπηση μιας θρυλικής χρονιάς σε Ελλάδα και Ευρώπη.",
+"also": [],
+"id": "2cd6d82ccf15"
+},
 {
 "title": "Ολυμπιακός: «Το 2026 ήταν θρυλικό, τα καλύτερα έρχονται στο νέο μας σπίτι!»",
 "url": "https://www.gazzetta.gr/basketball/euroleague/2599363/olympiakos-2026-itan-thryliko-ta-kalytera-erhontai-sto-neo-mas-spiti",
@@ -11,7 +23,15 @@
 "published": "2026-12-31T12:54+00:00",
 "sport": "basket",
 "snippet": "Η ΚΑΕ Ολυμπιακός έκανε την ανασκόπηση μιας θρυλικής χρονιάς, στέλνοντας θετικό μήνυμα πως τα καλύτερα έρχονται στο ΣΕΦ.",
-"also": [],
+"also": [
+{
+"source": "ertsports",
+"source_name": "ERT Sports",
+"url": "https://www.ertsports.gr/mpasket/olympiakos-to-2026-itan-thryliko-ta-kalytera-erxontai/",
+"title": "Ολυμπιακός:« Το 2026 ήταν θρυλικό, τα καλύτερα έρχονται»",
+"published": "2026-12-31T13:10+00:00"
+}
+],
 "id": "623595222486"
 },
 {
@@ -5023,33 +5043,6 @@
 "snippet": "Ο Νιγηριανός μπακ για μία ακόμη φορά έδειξε ότι δεν είναι παίκτης που μπορεί να στηριχτεί κάποιος πάνω του...",
 "also": [],
 "id": "e9b561b98640"
-},
-{
-"title": "Μεντιλίμπαρ για Ολυμπιακό: Μου άλλαξαν δύο παίκτες στην ευρωπαϊκή λίστα",
-"url": "https://sportime.gr/podosfairo/mentilimpar-gia-olimpiako-mou-allaxan-dio-pektes-stin-evropaiki-lista?utm_source=rss&utm_medium=feed&utm_campaign=feed_all",
-"source": "sportime",
-"source_name": "Sportime",
-"official": false,
-"published": "2026-12-26T22:36+00:00",
-"sport": "football",
-"snippet": "Ο Χοσέ Λουίς Μεντιλίμπαρ αποκαλύπτει τις παρεμβάσεις στις αγωνιστικές αποφάσεις του στον Ολυμπιακό και τις αλλαγές στην ευρωπαϊκή λίστα.",
-"also": [
-{
-"source": "gazzetta",
-"source_name": "Gazzetta",
-"url": "https://www.gazzetta.gr/football/superleague/2598362/aihmes-mentilimpar-gia-ti-thiteia-ston-olympiako-moy-allaxan-dyo",
-"title": "«Αιχμές» Μεντιλίμπαρ για τη θητεία στον Ολυμπιακό: «Μου άλλαξαν δύο παίκτες στην ευρωπαϊκή λίστα που είχα στείλει»",
-"published": "2026-12-27T08:15+00:00"
-},
-{
-"source": "metrosport",
-"source_name": "Metrosport",
-"url": "https://www.metrosport.gr/mentilimpar-stin-eimpar-ston-olympiako-moy-allaxan-tin-eyropaiki-lista-1338370",
-"title": "Μεντιλίμπαρ στην Εϊμπάρ: «Στον Ολυμπιακό μού άλλαξαν την ευρωπαϊκή λίστα»",
-"published": "2026-12-27T08:55+00:00"
-}
-],
-"id": "8ad4ff3058cc"
 }
 ]
 }
