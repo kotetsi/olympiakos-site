@@ -1,7 +1,31 @@
 {
-"generated_at": "2026-12-31T10:36:08+00:00",
+"generated_at": "2026-12-31T10:51:19+00:00",
 "count": 400,
 "items": [
+{
+"title": "Ολυμπιακός: Ο Μπέιλι ντύθηκε Άγιος Βασίλης και μοίρασε δώρα σε παιδιά στην Τζαμάικα",
+"url": "https://www.sdna.gr/podosfairo/1501583_olympiakos-o-mpeili-ntythike-agios-basilis-kai-moirase-dora-se-paidia-stin",
+"source": "sdna",
+"source_name": "SDNA",
+"official": false,
+"published": "2026-12-31T10:50+00:00",
+"sport": "football",
+"snippet": "Σε μια αξιέπαινη πρωτοβουλία προχώρησε ο Λέον Μπέιλι, ο οποίος εκμεταλλεύτηκε τη διακοπή του ελληνικού πρωταθλήματος για να επιστρέψει στην πατρίδα...",
+"also": [],
+"id": "ce56da87afb4"
+},
+{
+"title": "Η EuroLeague θυμήθηκε την παρέλαση του Ολυμπιακού μετά την κατάκτηση του τροπαίου στο T-Center (video)",
+"url": "https://www.novasports.gr/sport/mpasket/event/euroleague/article/15318482/i-euroleague-thymithike-tin-parelasi-tou-olympiakou-meta-tin-kataktisi-tou-tropaiou-sto-t-center-video/",
+"source": "novasports",
+"source_name": "Novasports",
+"official": false,
+"published": "2026-12-31T10:42+00:00",
+"sport": "basket",
+"snippet": "Λίγες ώρες πριν την έλευση του νέου χρόνου, η EuroLeague θυμήθηκε την επιβλητική παρέλαση του Ολυμπιακού στο Δημοτικό Θέατρο Πειραιά μετά την κατάκτηση του…",
+"also": [],
+"id": "d5b775d3880f"
+},
 {
 "title": "Παναθηναϊκός, Ολυμπιακός: Αυτός είναι ο «Ζοτς» που αγαπήσαμε, στον αυτόματο οι «ερυθρόλευκοι»!",
 "url": "https://www.gazzetta.gr/basketball/euroleague/2599312/panathinaikos-olympiakos-aytos-einai-o-zots-poy-agapisame-ston",
@@ -5018,30 +5042,6 @@
 "snippet": "Εβδομήντα δύο ώρες πριν την έναρξη του 2ου γύρου στην Euroleague, o Αντώνης Καλκαβούρας επιχειρεί τον απολογισμό του πρώτου μισού στην εφετινή σεζόν και…",
 "also": [],
 "id": "2f05caef298b"
-},
-{
-"title": "Ολυμπιακός: Ο μοναδικός ελληνικός σύλλογος στην ιστορική κατάταξη του Champions League!",
-"url": "https://sportday.gr/podosfairo/369787_olympiakos-o-monadikos-ellinikos-syllogos-stin-istoriki-katataksi-tou-champions-league.html",
-"source": "sportday",
-"source_name": "Sportday",
-"official": false,
-"published": "2026-12-26T20:04+00:00",
-"sport": "football",
-"snippet": "Οι «ερυθρόλευκοι» καταλαμβάνουν την 24η θέση στην ιστορική βαθμολογία του Champions League και του Κυπέλλου Πρωταθλητριών, αποτελώντας τη μοναδική ελληνική…",
-"also": [],
-"id": "882d28850382"
-},
-{
-"title": "Ατζούν για Τζολάκη: «Με… διέλυσε στα πέναλτι του Φενέρμπαχτσε – Ολυμπιακός, γι’ αυτό τον πήρα» (video)",
-"url": "https://www.novasports.gr/sport/podosfairo/event/premier-league/article/15310879/atzoun-gia-tzolaki-me-dielyse-sta-penalti-tou-fenermpaxtse-olympiakos-gi-ayto-ton-pira-video/",
-"source": "novasports",
-"source_name": "Novasports",
-"official": false,
-"published": "2026-12-26T19:58+00:00",
-"sport": "football",
-"snippet": "Με τα καλύτερα λόγια μίλησε ο ισχυρός άνδρας της Χαλ, Ατζούν Ιλιτζαλί, για τον Κωνσταντή Τζολάκη, στο περιθώριο της αναμέτρησης της ομάδας του με τη Λίβερπουλ…",
-"also": [],
-"id": "7ec243010283"
 }
 ]
 }
