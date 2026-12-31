@@ -1,5 +1,5 @@
 {
-"generated_at": "2026-12-31T11:36:50+00:00",
+"generated_at": "2026-12-31T11:52:16+00:00",
 "count": 400,
 "items": [
 {
@@ -59,7 +59,15 @@
 "published": "2026-12-31T10:50+00:00",
 "sport": "football",
 "snippet": "Σε μια αξιέπαινη πρωτοβουλία προχώρησε ο Λέον Μπέιλι, ο οποίος εκμεταλλεύτηκε τη διακοπή του ελληνικού πρωταθλήματος για να επιστρέψει στην πατρίδα...",
-"also": [],
+"also": [
+{
+"source": "novasports",
+"source_name": "Novasports",
+"url": "https://www.novasports.gr/sport/podosfairo/event/super-league-1/article/15318487/olympiakos-ntythike-agios-vasilis-o-mpeili-kai-moirase-dora-video/",
+"title": "Ολυμπιακός: Ντύθηκε Άγιος Βασίλης ο Μπέιλι και μοίρασε δώρα (video)",
+"published": "2026-12-31T11:47+00:00"
+}
+],
 "id": "ce56da87afb4"
 },
 {
