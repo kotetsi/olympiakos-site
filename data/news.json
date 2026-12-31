@@ -1,7 +1,19 @@
 {
-"generated_at": "2026-12-31T15:40:51+00:00",
+"generated_at": "2026-12-31T15:55:59+00:00",
 "count": 400,
 "items": [
+{
+"title": "Η παρακάμερα του Βιλερμπάν-Ολυμπιακός (video)",
+"url": "https://www.ertsports.gr/mpasket/euroleague/i-parakamera-tou-vilermpan-olympiakos-video/",
+"source": "ertsports",
+"source_name": "ERT Sports",
+"official": false,
+"published": "2026-12-31T15:51+00:00",
+"sport": "basket",
+"snippet": "Η βράβευση του Εμπάι Εντζάι, η ομιλία του Γιώργου Μπαρτζώκα και διάφορα πλάνα κατά τη διάρκεια του αγώνα συνθέτουν την παρακάμερα της αναμέτρησης του…",
+"also": [],
+"id": "c5f14e48e658"
+},
 {
 "title": "Ολυμπιακός: Η παρακάμερα της νίκης επί της Βιλερμπάν",
 "url": "https://sportday.gr/video/370207_olympiakos-i-parakamera-tis-nikis-epi-tis-vilermpan.html",
@@ -5015,18 +5027,6 @@
 "snippet": "Ο Αμερικανός παίκτης υπέγραψε το νέο του συμβόλαιο, το οποίο θα έχει χρονική διάρκεια έως το 2028. Ο Λόιντ είναι κάτοχος πολωνικού διαβατηρίου. Η ανακοίνωση…",
 "also": [],
 "id": "c9a942059159"
-},
-{
-"title": "Ολυμπιακός: Το depth chart των «ερυθρόλευκων» μετά την απόκτηση του Τζόρνταν Λόιντ",
-"url": "https://www.gazzetta.gr/basketball/euroleague/2598363/olympiakos-depth-chart-ton-erythroleykon-meta-tin-apoktisi-toy",
-"source": "gazzetta",
-"source_name": "Gazzetta",
-"official": false,
-"published": "2026-12-27T08:26+00:00",
-"sport": "basket",
-"snippet": "Με την προσθήκη του Τζόρνταν Λόιντ, ο Ολυμπιακός ενισχύει σημαντικά την περιφερειακή του γραμμή. Δείτε πώς διαμορφώθηκε το νέο depth chart των «ερυθρόλευκων».",
-"also": [],
-"id": "e412b54d5dc7"
 }
 ]
 }
