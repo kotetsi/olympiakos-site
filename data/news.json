@@ -1,7 +1,27 @@
 {
-"generated_at": "2026-12-31T15:55:59+00:00",
+"generated_at": "2026-12-31T16:11:13+00:00",
 "count": 400,
 "items": [
+{
+"title": "Ολυμπιακός: Δώρα στην τροχαία του Πειραιά",
+"url": "https://www.gazzetta.gr/football/superleague/2599401/olympiakos-dora-stin-trohaia-toy-peiraia",
+"source": "gazzetta",
+"source_name": "Gazzetta",
+"official": false,
+"published": "2026-12-31T15:56+00:00",
+"sport": "football",
+"snippet": "Η ιδιαίτερη κίνηση του Ολυμπιακού προς την τροχαία του Πειραιά.",
+"also": [
+{
+"source": "novasports",
+"source_name": "Novasports",
+"url": "https://www.novasports.gr/sport/podosfairo/event/super-league-1/article/15318885/olympiakos-dora-stin-troxaia-peiraia-gia-ti-nea-xronia/",
+"title": "Ολυμπιακός: Δώρα στην Τροχαία Πειραιά για τη νέα χρονιά",
+"published": "2026-12-31T15:58+00:00"
+}
+],
+"id": "7452a8203d42"
+},
 {
 "title": "Η παρακάμερα του Βιλερμπάν-Ολυμπιακός (video)",
 "url": "https://www.ertsports.gr/mpasket/euroleague/i-parakamera-tou-vilermpan-olympiakos-video/",
@@ -5015,18 +5035,6 @@
 "snippet": "Ο Ολυμπιακός υποδέχεται τη Μύκονο σήμερα (27/12) για τη 12η αγωνιστική της GBL. Η ώρα έναρξης και το κανάλι της ζωντανής μετάδοσης του αγώνα.",
 "also": [],
 "id": "48c6d7c539b7"
-},
-{
-"title": "Ολυμπιακός: «Ερυθρόλευκος» και επίσημα ο Λόιντ (pic)",
-"url": "https://www.novasports.gr/sport/mpasket/event/basket-league/article/15311472/olympiakos-erythroleykos-kai-episima-o-loint-pic/",
-"source": "novasports",
-"source_name": "Novasports",
-"official": false,
-"published": "2026-12-27T08:28+00:00",
-"sport": "basket",
-"snippet": "Ο Αμερικανός παίκτης υπέγραψε το νέο του συμβόλαιο, το οποίο θα έχει χρονική διάρκεια έως το 2028. Ο Λόιντ είναι κάτοχος πολωνικού διαβατηρίου. Η ανακοίνωση…",
-"also": [],
-"id": "c9a942059159"
 }
 ]
 }
