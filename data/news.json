@@ -1,7 +1,31 @@
 {
-"generated_at": "2026-12-31T16:56:45+00:00",
+"generated_at": "2026-12-31T17:11:56+00:00",
 "count": 400,
 "items": [
+{
+"title": "Μαρινάκης: «Όσα κι αν προσφέρω στον Ολυμπιακό, δεν θα είναι ποτέ αρκετά - Από το καλοκαίρι ανοίγουμε νέο κεφάλαιο»",
+"url": "http://www.sport-fm.gr/article/5170979",
+"source": "sport-fm",
+"source_name": "Sport FM",
+"official": false,
+"published": "2026-12-31T17:08+00:00",
+"sport": "general",
+"snippet": "Με μήνυμα ενότητας, πίστης και φιλοδοξίας για ακόμη μεγαλύτερες επιτυχίες υποδέχεται το 2027 ο Βαγγέλης Μαρινάκης.",
+"also": [],
+"id": "ca6ee8f3cbfb"
+},
+{
+"title": "Το μήνυμα του κ. Βαγγέλη Μαρινάκη για το 2027",
+"url": "https://www.olympiacos.org/2026/12/31/to-minyma-tou-k-vaggeli-marinaki-gia-to-2027/",
+"source": "olympiacos-org",
+"source_name": "Olympiacos.org",
+"official": true,
+"published": "2026-12-31T17:04+00:00",
+"sport": "general",
+"snippet": "Οι ευχές του Προέδρου του Ολυμπιακού, κ. Βαγγέλη Μαρινάκη, για το 2027.",
+"also": [],
+"id": "b0e380eb21ea"
+},
 {
 "title": "Ολυμπιακός: Επιμένει για τον Ρότζερ Ινόχο, σύμφωνα με τη Mundo Deportivo",
 "url": "https://www.gazzetta.gr/football/superleague/2599407/olympiakos-epimenei-gia-ton-rotzer-inoho-symfona-me-ti-mundo-deportivo",
@@ -5011,30 +5035,6 @@
 "snippet": "Ο Ολυμπιακός θα παραταχθεί με τον Κόντι Μίλερ-ΜακΙντάιρ κόντρα στη Μύκονο. Δείτε τη δωδεκάδα και ποιος έμεινε εκτός.",
 "also": [],
 "id": "49fe9d50e003"
-},
-{
-"title": "Ολυμπιακός: Τι ισχύει με τον Ελ Κααμπί και την ευρωπαϊκή λίστα!",
-"url": "https://sportime.gr/podosfairo/olimpiakos-ti-ischii-me-ton-el-kaampi-ke-tin-evropaiki-lista?utm_source=rss&utm_medium=feed&utm_campaign=feed_all",
-"source": "sportime",
-"source_name": "Sportime",
-"official": false,
-"published": "2026-12-27T09:31+00:00",
-"sport": "football",
-"snippet": "Ο Ολυμπιακός έχει τη δυνατότητα να επαναφέρει τον Ελ Κααμπί στην ευρωπαϊκή λίστα χωρίς να χάσει μία από τις τρεις αλλαγές, αλλά υπάρχουν δύο παράμετροι.",
-"also": [],
-"id": "4f237467bb81"
-},
-{
-"title": "Ολυμπιακός: Στο στόχαστρο των Πειραιωτών το ταλέντο της Γκρέμιο",
-"url": "https://www.gazzetta.gr/football/superleague/2598374/olympiakos-sto-stohastro-ton-peiraioton-talento-tis-gkremio",
-"source": "gazzetta",
-"source_name": "Gazzetta",
-"official": false,
-"published": "2026-12-27T09:20+00:00",
-"sport": "football",
-"snippet": "Στη Βραζιλία μεταδίδουν ότι ο Ολυμπιακός έχει δείξει ενδιαφέρον για την απόκτηση του 18χρονου στόπερ της Γκρέμιο, Λούις Εντουάρντο.",
-"also": [],
-"id": "a8bc7f179b2a"
 }
 ]
 }
