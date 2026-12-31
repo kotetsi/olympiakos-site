@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="el"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Φύσα & Μάσα, δείγμα παραγγελίας με QR</title>
+<meta name="robots" content="noindex"><meta name="description" content="Δείγμα ψηφιακού καταλόγου με QR για το Φύσα &amp; Μάσα."><meta property="og:title" content="Φύσα &amp; Μάσα, ψηφιακός κατάλογος"><meta property="og:description" content="Δείγμα: δες τα πιάτα και παράγγειλε από το τραπέζι."><meta property="og:image" content="https://redmadness.gr/menu/thumb.jpg"><meta property="og:url" content="https://redmadness.gr/menu/">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Commissioner:wght@400;500;700&family=Sofia+Sans+Extra+Condensed:wght@800;900&family=Alegreya:wght@800&family=Roboto+Slab:wght@800&family=Comfortaa:wght@700&family=Noto+Serif+Display:wght@800&family=Manrope:wght@800&family=Jura:wght@700&family=Literata:wght@800&family=Fira+Sans+Condensed:wght@800&family=Advent+Pro:wght@700&display=swap">
+<style>
+:root{color-scheme:light dark;--ry:#fff;--bg:light-dark(#fff,#1b1110);--ink:light-dark(#231413,#fff3ea);--soft:light-dark(#fbecea,#2c1b19);--mut:light-dark(#6d5450,#cdb0a9);--line:light-dark(#ecd3cf,#4a302c);--red:#c9281c;--yel:#ffcb2e;--tint:#e58a82;--coal:#1d1312;--link:light-dark(#b01f14,#ff9d8c)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 Commissioner,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3,.d{font-family:var(--hf,"Sofia Sans Extra Condensed","Arial Narrow",sans-serif);font-weight:900;line-height:1.02;margin:0;text-wrap:balance}
+h2{font-size:clamp(34px,6vw,48px)}h3{font-size:26px}p{margin:0}
+.w{max-width:1160px;margin:auto;padding-inline:18px}
+button,.b{font:700 16px Commissioner,sans-serif;min-height:46px;padding:10px 20px;border:0;border-radius:8px;background:var(--red);color:#fff;cursor:pointer;text-decoration:none;display:inline-flex;align-items:center;justify-content:center;gap:8px}
+button.y,.b.y{background:var(--yel);color:#231413}button.g{background:var(--soft);color:var(--ink)}
+:focus-visible{outline:3px solid #2a7de1;outline-offset:2px}button:disabled{opacity:.5}
+[hidden]{display:none!important}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style></head><body>
+<style>
+.demo{background:var(--yel);color:#231413;font-size:13px;font-weight:500;text-align:center;padding:6px 14px}
+nav{background:var(--coal);position:sticky;top:0;z-index:5}
+nav div{display:flex;gap:2px;overflow-x:auto;scrollbar-width:none}
+nav a{flex:none;color:#f3dcd5;text-decoration:none;font-weight:500;font-size:15px;padding:12px 13px;border-bottom:3px solid transparent}
+nav a.on{color:#fff;border-color:var(--yel)}
+nav .sd{flex:none;align-self:center;min-height:36px;margin-left:auto;padding:4px 12px;font-size:14px;background:#3b2825;color:#fff}
+nav i{font-style:normal;background:var(--yel);color:#231413;border-radius:9px;font-size:13px;font-weight:700;padding:0 7px;margin-left:5px}
+</style>
+<div class="demo">Δείγμα πρότασης, όχι επίσημο site του εστιατορίου. Οι πληρωμές είναι εικονικές.</div>
+<nav aria-label="Οθόνες"><div class="w" id="nav"><a href="#home">Site</a><a href="#menu">Κατάλογος</a><a href="#book">Κράτηση</a><a href="#kitchen">Κουζίνα<i id="kn" hidden></i></a><a href="#cashier">Σάλα και ταμείο<i id="cn" hidden></i></a><a href="#admin">Διαχείριση</a><a href="#stats">Στατιστικά</a><a href="#qr">QR</a><button id="side" class="sd">Προσωπικό</button><button id="who" hidden></button></div></nav>
+
+<main id="v-lock" hidden><style>#v-lock{padding:40px 18px;text-align:center}#v-lock>div{max-width:320px;margin:auto;display:grid;gap:14px}#dots{font-size:34px;letter-spacing:.3em;color:var(--link)}#pad{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}#pad button{min-height:64px;font-size:24px}#who{flex:none;align-self:center;min-height:44px;padding:4px 12px;font-size:14px;background:#3b2825}</style><div><h2>Προσωπικό</h2><p id="lkt"></p><div id="dots" aria-live="polite">○○○○</div><div id="pad"></div></div></main>
+<main id="v-home" class="v">
+<style>
+.hero{background:var(--red);color:#fff;overflow:hidden}
+.hero .w{padding-top:34px}
+.hero h1{font-size:clamp(76px,19vw,190px);line-height:.82;letter-spacing:-.01em}
+.hero h1 span{color:var(--yel)}
+.hero p{font-size:18px;max-width:34em;margin:18px 0 20px}
+.cta{display:flex;flex-wrap:wrap;gap:10px}
+.hero{position:relative}.hv video{display:block;width:100%;aspect-ratio:1;max-height:62dvh;object-fit:cover;object-position:50% 0;-webkit-mask:linear-gradient(#000 72%,#0000);mask:linear-gradient(#000 72%,#0000)}
+.hero .w{position:relative;margin-top:-64px;padding-top:0;padding-bottom:34px}
+@media(min-width:800px){.hero{display:grid;grid-template-columns:1fr 1fr;align-items:center;max-height:78vh}.hv{order:2;height:100%}.hv video{height:100%;max-height:78vh;aspect-ratio:auto;-webkit-mask:linear-gradient(90deg,#0000,#000 26%);mask:linear-gradient(90deg,#0000,#000 26%)}.hero .w{margin:0 0 0 auto;max-width:580px;padding-block:40px}#v-home .hero h1{font-size:clamp(70px,9vw,140px)}}
+.hotw{padding-block:36px;display:grid;gap:16px;justify-items:start}.hot{display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;width:100%;padding-bottom:8px}
+.hot button{flex:0 0 min(72%,270px);scroll-snap-align:start;display:flex;flex-direction:column;align-items:stretch;justify-content:flex-start;gap:0;padding:0;background:var(--soft);color:var(--ink);text-align:left;overflow:hidden;border-radius:14px}.hot video{display:block;width:100%;aspect-ratio:1;object-fit:cover}.hot span{display:flex;justify-content:space-between;gap:10px;padding:12px 14px;font-size:16px}
+.ainote{font-size:13px;color:var(--mut)}
+.cloth{height:36px;background:conic-gradient(var(--red) 25%,color-mix(in srgb,var(--red) 55%,#fff) 0 50%,#fff 0 75%,color-mix(in srgb,var(--red) 55%,#fff) 0) 0 0/36px 36px}
+.three{display:grid;gap:26px;padding-block:44px;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr))}
+.three>div{display:grid;gap:10px;align-content:start}
+dl{display:grid;grid-template-columns:auto 1fr;gap:4px 16px;margin:0}dt{font-weight:700}dd{margin:0}
+a{color:var(--link)}
+.how{background:var(--yel);color:#231413;padding-block:44px}
+.how ol{list-style:none;margin:22px 0 0;padding:0;display:grid;gap:18px;grid-template-columns:repeat(auto-fit,minmax(210px,1fr))}
+.how li{border-top:3px solid #231413;padding-top:10px}.how li b{display:block;font:900 26px/1.05 "Sofia Sans Extra Condensed",sans-serif;margin-bottom:4px}
+footer{background:var(--coal);color:#f3dcd5;padding-block:26px;font-size:14px}
+</style>
+<section class="hero"><div class="hv"><video id="hvid" src="media/p1.mp4" poster="media/p1.jpg" muted loop autoplay playsinline aria-hidden="true" tabindex="-1"></video></div><div class="w"><h1>Φύσα<br><span>& Μάσα</span></h1>
+<p data-t="tag">Κυπριακή πίτα, σουβλάκι και σιεφταλιά στα κάρβουνα, στη Λήδρας 55, στην καρδιά της Λευκωσίας.</p>
+<div class="cta"><a class="b y" href="#menu" data-t="order">Παράγγειλε τώρα</a><a class="b" style="background:var(--coal)" href="#book" data-t="book">Κράτηση τραπεζιού</a><span class="opn" id="opn"></span></div></div>
+</section>
+<section class="w hotw"><h2 data-t="hot">Ζεστά από τα κάρβουνα</h2><div class="hot" id="hot"></div><a class="b" href="#menu" data-t="see">Δες όλο τον κατάλογο</a><p class="ainote" data-t="ainote"></p></section>
+<div class="cloth"></div>
+<section class="w three">
+<div><h2 data-t="hours">Ώρες</h2><dl><dt data-w="1">Δευτέρα</dt><dd><span data-t="closed">Κλειστά</span></dd><dt data-w="2 4">Τρ. – Πέμ.</dt><dd>10:00 – 22:30</dd><dt data-w="5 6">Παρ. – Σάβ.</dt><dd>10:00 – 17:00, 19:00 – 23:00</dd><dt data-w="0">Κυριακή</dt><dd>10:00 – 16:30, 18:30 – 22:30</dd></dl></div>
+<div><h2 data-t="where">Πού είμαστε</h2><p>Λήδρας 55, Λευκωσία 1011</p><p><a href="https://maps.google.com/maps?cid=13045887482982618696" data-t="map">Άνοιγμα στον χάρτη</a></p><p><a href="https://www.instagram.com/fisa_kai_masa">Instagram</a>, <a href="https://wolt.com/en/cyp/nicosia/restaurant/fisa-masa">Wolt delivery</a></p><p><a href="tel:+35722730571">22 730571</a></p></div>
+<div><h2 data-t="live">Ζωντανή μουσική</h2><p data-t="live2">Κάθε Παρασκευή και Σάββατο βράδυ. Κλείσε τραπέζι από νωρίς, γεμίζουμε.</p></div>
+</section>
+<section class="how"><div class="w"><h2 data-t="how">Παραγγελία από το τραπέζι</h2><ol><li><b data-t="h1">Σκανάρεις</b><span data-t="h1b"></span></li><li><b data-t="h2">Διαλέγεις</b><span data-t="h2b"></span></li><li><b data-t="h3">Πληρώνεις</b><span data-t="h3b"></span></li><li><b data-t="h4">Τρως</b><span data-t="h4b"></span></li></ol></div></section><section class="w" id="hrev" style="padding-block:40px"></section>
+<footer><div class="w">Τηλέφωνο 22 730571. Στοιχεία και ωράριο από την καταχώριση του καταστήματος στο Google, Δεκέμβριος 2026.</div></footer>
+</main>
+
+<main id="v-menu" class="v" hidden>
+<style>
+.mh{background:var(--red);color:#fff;padding-block:22px}
+.mh .w{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:12px}
+.mh label{font-weight:500;font-size:14px}.mh select{display:block;font:700 16px Commissioner,sans-serif;min-height:46px;padding:0 12px;border:0;border-radius:8px;background:#fff;color:#231413;margin-top:3px}
+.cats{display:flex;gap:8px;overflow-x:auto;padding-block:12px;position:sticky;top:47px;background:var(--bg);z-index:4;scrollbar-width:none}
+.cats button{flex:none;min-height:44px;padding:6px 15px;font-size:15px}
+#list{padding-bottom:120px}#list section{scroll-margin-top:120px;padding-top:18px}
+.items{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,330px),1fr));gap:0 34px;margin-top:8px}
+.it{display:grid;grid-template-columns:74px 1fr 48px;gap:12px;align-items:center;border-bottom:1px solid var(--line);padding:10px 0}
+.it svg{width:74px;height:74px;background:var(--soft);border-radius:8px}
+.it .t{background:none;color:inherit;display:block;text-align:left;padding:4px 0;font-weight:400;font-size:14px;line-height:1.3}
+.it .t b{display:block;font-size:17px}.it .t span{color:var(--mut)}.it .t em{font-style:normal;font-weight:700;font-size:16px;display:block;margin-top:3px}
+.it .p{width:48px;height:48px;padding:0;font-size:24px}
+.it .p.has{background:var(--yel);color:#231413;font-size:18px}
+.nt{color:var(--mut);font-size:14px;margin-top:20px}
+#bar{position:fixed;inset:auto 0 0;padding:10px 16px 16px;z-index:6;pointer-events:none}
+#bar button{pointer-events:auto;width:100%;max-width:560px;margin:auto;display:flex;justify-content:space-between;min-height:56px;background:var(--yel);color:#231413;box-shadow:0 6px 24px #0006}
+#trk{background:var(--soft);border-radius:10px;padding:16px;margin-top:16px;display:grid;gap:10px}
+.st{display:grid;grid-template-columns:repeat(4,1fr);gap:5px;font-size:13px;text-align:center}.st span{border-top:6px solid var(--line);padding-top:5px}.st .ok{border-color:var(--red);font-weight:700}
+</style>
+<style>
+#v-home,#v-menu,#v-book{background:var(--bg);color:var(--ink)}#v-home .b,#v-menu button,#v-book button,#v-menu .it svg,#v-menu .it img{border-radius:var(--rad)}#v-menu .mh h2,#v-book .mh h2{color:#fff}
+.hero h1{overflow-wrap:normal;font-size:clamp(52px,16vw,170px)}
+.l-cards .items{grid-template-columns:repeat(auto-fill,minmax(155px,1fr));gap:14px}.l-cards .it{grid-template-columns:1fr auto;background:var(--soft);border:0;border-radius:var(--rad);padding:10px;align-content:start;align-items:end}.l-cards .it>:first-child{grid-column:1/-1;width:100%;height:120px}.l-cards .it .t span{font-size:13px}
+.l-photo .items{gap:20px}.l-photo .it{grid-template-columns:1fr 52px;border:0;background:var(--soft);border-radius:var(--rad);padding:0 14px 12px 0;overflow:hidden}.l-photo .it>:first-child{grid-column:1/-1;width:calc(100% + 14px);height:190px;border-radius:0!important;background:color-mix(in srgb,var(--yel) 45%,var(--bg))}.l-photo .it .t{padding-left:14px}.l-photo .it .t b{font:900 24px/1.1 var(--hf)}
+.l-lines .it{grid-template-columns:1fr 48px;border-bottom:1px dotted var(--mut)}.l-lines .it>svg,.l-lines .it>img{display:none}.l-lines .items{grid-template-columns:repeat(auto-fill,minmax(min(100%,420px),1fr))}.l-lines .it .t{display:grid;grid-template-columns:1fr auto;gap:0 12px}.l-lines .it .t>*{grid-column:1}.l-lines .it .t em{grid-column:2;grid-row:1;font-size:18px}.l-lines .it .p{background:none;border:2px solid var(--link);color:var(--link)}.l-lines .it .p.has{background:var(--yel);color:#231413}
+.l-swipe .items{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:14px;padding-bottom:12px}.l-swipe .it{flex:0 0 min(76%,300px);scroll-snap-align:start;grid-template-columns:1fr 48px;background:var(--soft);border:0;border-radius:var(--rad);padding:12px;align-content:space-between}.l-swipe .it>:first-child{grid-column:1/-1;width:100%;height:170px}
+.opn{align-self:center;font-weight:700}
+.tools{display:flex;flex-wrap:wrap;gap:8px;padding-top:14px}.tools input{flex:1 1 170px;width:auto}.tools select{font:500 15px Commissioner,sans-serif;min-height:46px;border-radius:8px;border:1px solid var(--mut);background:var(--bg);color:var(--ink);padding:0 10px;max-width:46%}
+.it img,.it video{width:74px;height:74px;object-fit:cover;border-radius:8px;background:var(--soft)}.l-list .it.vd{grid-template-columns:1fr 48px}.l-list .it.vd>video{grid-column:1/-1;width:100%;height:auto;aspect-ratio:4/3;border-radius:12px}@media(min-width:700px){.l-list .items{align-items:start}.l-list .it:has(>img){grid-template-columns:1fr 48px}.l-list .it:has(>img)>img{grid-column:1/-1;width:100%;height:auto;aspect-ratio:4/3;border-radius:12px}}.l-lines .it>video{display:none}.dv{position:relative}.dv video{display:block;width:100%;aspect-ratio:1;max-height:52dvh;object-fit:cover;border-radius:10px}.dv span{position:absolute;left:8px;bottom:8px;background:#1d1312cc;color:#fff;font-size:13px;padding:3px 9px;border-radius:6px}.it.off{opacity:.55}.tg{display:inline-block;background:var(--yel);color:#231413;border-radius:4px;padding:0 6px;font-weight:700;font-size:13px;margin-right:4px}
+.loy{background:var(--red);color:#fff;border-radius:10px;padding:14px 16px;margin-top:14px;display:grid;gap:8px}.loy div{display:flex;gap:6px;flex-wrap:wrap}.loy i{width:26px;height:26px;border-radius:50%;border:2px dashed #fff9}.loy i.f{background:var(--yel);border:0}
+.stars{display:flex;gap:4px}.stars button{background:none;color:var(--mut);font-size:34px;width:48px;padding:0;line-height:1}.stars button.f{color:#e09a00}
+.rev{border-bottom:1px solid var(--line);padding:12px 0}.rev b{color:light-dark(#a86c00,#ffcb2e)}.rev blockquote{margin:6px 0 0 14px;color:var(--mut)}
+</style>
+<div class="mh"><div class="w"><div><h2 data-t="menu">Κατάλογος</h2><p id="mavg"></p></div><label><span data-t="to">Πού θα το φέρουμε;</span><select id="tbl"></select></label></div></div>
+<div class="w"><div class="tools"><input id="qs" type="search" data-ph="search" aria-label="Αναζήτηση"><select id="lang" aria-label="Γλώσσα"></select><button class="g" id="flt" data-t="filter">Αλλεργίες</button><button class="g" id="call" data-t="call">Κάλεσε σερβιτόρο</button><button class="g" id="askm" data-t="askm" hidden>Τι να φάω;</button></div><div id="note" style="display:flex;flex-wrap:wrap;gap:8px 16px;align-items:center;padding-top:10px"></div><div id="bill"></div><div id="tracks"></div><div id="loy"></div><div class="cats" id="cats"></div><div id="list"></div></div>
+<div id="bar" hidden><button id="open"><span id="bn"></span><span id="bt"></span></button></div>
+</main>
+
+<main id="v-book" class="v" hidden>
+<style>
+.bk{display:grid;gap:26px;padding-block:28px 60px;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr))}.bk form,.bk>div{display:grid;gap:12px;align-content:start}
+.sl{display:flex;flex-wrap:wrap;gap:8px}.sl button{min-height:44px;padding:6px 13px;font-size:15px}.sl [aria-pressed=true]{background:var(--yel);color:#231413}
+.plan{width:100%;height:auto;display:block;border-radius:10px;background:light-dark(#f3e4cf,#33251c)}.plan g[data-tb]{cursor:pointer}.plan text{font:700 27px Commissioner,sans-serif;text-anchor:middle}.plan .z{font-size:20px;fill:#fff}
+textarea{font:16px Commissioner,sans-serif;width:100%;min-height:90px;border:1px solid var(--mut);border-radius:8px;padding:10px 12px;background:var(--bg);color:var(--ink)}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.fs{font:16px Commissioner,sans-serif;width:100%;min-height:46px;border:1px solid var(--mut);border-radius:8px;padding:8px 10px;background:var(--bg);color:var(--ink)}
+.card{background:var(--soft);border-radius:10px;padding:14px 16px;display:grid;gap:8px}
+</style>
+<div class="mh"><div class="w"><div><h2 data-t="book">Κράτηση τραπεζιού</h2><p data-t="bk0">Διάλεξε ώρα και τραπέζι πάνω στην κάτοψη.</p></div></div></div>
+<div class="w bk"><form id="bf"><div class="two"><label><span data-t="day">Ημέρα</span><input id="bd" type="date" required></label><label><span data-t="ppl">Άτομα</span><input id="bp" type="number" min="1" max="12" value="2" required></label></div><div class="sl" id="bs"></div>
+<label><span data-t="name">Όνομα</span><input id="bnm" maxlength="60" autocomplete="name" required></label><label><span data-t="phone">Τηλέφωνο</span><input id="bph" type="tel" maxlength="24" autocomplete="tel" required></label><label><span data-t="mail">Email</span><input id="bem" type="email" maxlength="80" autocomplete="email"></label><label><span data-t="note">Σημείωση</span><input id="bnt" maxlength="140"></label><label class="sw"><input type="checkbox" id="bmk"><span data-t="mk"></span></label><button id="bgo" data-t="ask">Ζήτα κράτηση</button><b id="bfull" data-t="wl1" hidden></b><button id="bwl" type="submit" class="y" data-t="wl" hidden></button></form>
+<div><div id="bplan"></div><p class="nt" style="margin:0" data-t="plan0">Η κάτοψη είναι δείγμα.</p><div id="bmine"></div></div></div>
+</main>
+<main id="v-kitchen" class="v" hidden>
+<style>
+#v-kitchen,#v-cashier{min-height:85vh}
+#v-kitchen{background:var(--coal);color:#fff3ea}
+.wide{max-width:1500px;margin:auto;padding:20px 18px 60px}
+.top{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-bottom:18px}.top h2{flex:1 1 200px}
+#v-kitchen .top button{background:#3b2825;color:#fff}
+.cols{display:grid;gap:18px;grid-template-columns:repeat(auto-fit,minmax(min(100%,290px),1fr))}
+.col h3{padding-bottom:8px;border-bottom:4px solid var(--c);margin-bottom:12px}
+.tk{background:#fff;color:#231413;border-radius:8px;margin-bottom:12px;overflow:hidden}
+.tk header{background:var(--c);color:var(--ci);display:flex;justify-content:space-between;align-items:center;padding:9px 14px}
+.tk header b{font:900 30px/1 "Sofia Sans Extra Condensed",sans-serif}
+.tk ul{list-style:none;margin:0;padding:10px 14px;font-size:18px}.tk li{padding:4px 0}.tk li b{color:var(--red);margin-right:6px}.tk small{display:block;font-size:15px;font-weight:700;background:#fff0bd;padding:2px 8px;border-radius:4px}
+.tk footer{background:none;color:#5d4541;padding:0 14px 14px;font-size:14px;display:grid;gap:8px}.tk footer button{width:100%;min-height:52px;font-size:17px}
+.emp{color:#cdb0a9;padding:8px 0}
+#sta button{background:#3b2825;color:#fff}#sta [aria-pressed=true]{background:var(--yel);color:#231413}
+</style>
+<div class="wide"><div class="top"><h2>Κουζίνα</h2><button id="snd">Ήχος: κλειστός</button><button id="fake">Δοκιμαστική παραγγελία</button></div><div class="ch" id="sta" style="margin-bottom:16px"><button class="g" data-sa="">Όλα</button><button class="g" data-sa="hot">Κουζίνα</button><button class="g" data-sa="bar">Μπαρ</button></div><div class="calls"></div><div class="cols" id="kb"></div></div>
+</main>
+
+<main id="v-cashier" class="v" hidden>
+<style>
+.sum{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));background:var(--red);color:#fff;border-radius:10px;margin-bottom:22px}.sum div{padding:14px 16px;font-size:14px}.sum b{display:block;font:900 clamp(28px,8vw,50px)/1 "Sofia Sans Extra Condensed",sans-serif}
+.rw{display:grid;grid-template-columns:66px 1fr auto;gap:4px 12px;border-bottom:1px solid var(--line);padding:12px 0;align-items:start}
+.rw>b{font:900 28px/1 "Sofia Sans Extra Condensed",sans-serif}.rw p{font-size:14px;color:var(--mut)}.rw div:last-child{text-align:right;font-weight:700}.rw div:last-child span{display:block;font-size:13px;font-weight:500;color:light-dark(#17693a,#7fdca2)}
+</style>
+<style>.calls{display:grid;gap:8px;margin-bottom:16px}.calls>div{background:var(--yel);color:#231413;border-radius:8px;padding:8px 8px 8px 16px;display:flex;justify-content:space-between;align-items:center;gap:10px;font-weight:700}.calls button{background:var(--coal)}
+.sg{display:grid;gap:30px;grid-template-columns:repeat(auto-fit,minmax(min(100%,380px),1fr));align-items:start}.late header{background:#c9281c;color:#fff}.sum div{padding:14px 12px;font-size:13px}</style>
+<div class="wide" style="max-width:1160px"><div class="top"><h2>Σάλα και ταμείο</h2><button class="g" id="clr">Καθαρισμός δοκιμών</button></div><div class="calls"></div><div class="sum" id="sum"></div><div class="sg"><div style="display:grid;gap:14px"><h3>Τραπέζια τώρα</h3><div id="hall"></div><h3>Κρατήσεις</h3><div id="bks"></div><h3>Σφραγίδα στο ταμείο</h3><div class="tools" style="padding:0"><input id="stc" maxlength="6" placeholder="Κωδικός κάρτας πελάτη" aria-label="Κωδικός κάρτας πελάτη" autocomplete="off"><button id="stb">Βάλε σφραγίδα</button></div></div><div><h3>Παραγγελίες</h3><div id="rows"></div></div></div></div>
+</main>
+
+<main id="v-admin" class="v" hidden>
+<style>
+.tabs{display:flex;gap:8px;overflow-x:auto;margin:14px 0 20px;scrollbar-width:none}.tabs button{flex:none}.tabs [aria-pressed=true]{background:var(--red);color:#fff}
+.ar{display:grid;grid-template-columns:1fr auto auto;gap:8px;align-items:center;border-bottom:1px solid var(--line);padding:8px 0}.ar button{padding:6px 12px;font-size:14px;min-height:44px}.ar small{display:block;color:var(--mut)}
+@media(max-width:600px){#ap .ar:has(span){grid-template-columns:1fr auto}#ap .ar:has(span)>div{grid-column:1/-1}}.pn{display:grid;gap:14px}.pg{display:grid;gap:18px;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));align-items:start}
+.al{display:grid;grid-template-columns:repeat(auto-fill,minmax(130px,1fr));gap:2px 10px}.al label,.sw{display:flex;gap:9px;align-items:center;min-height:44px;font-size:15px}input[type=checkbox]{width:22px;min-height:22px;height:22px;flex:none;accent-color:var(--red)}
+.tp{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:14px}.tp>button{display:grid;gap:2px;justify-items:stretch;justify-content:stretch;padding:0 0 6px;background:none;color:var(--ink);text-align:left;border-radius:10px;align-content:start}.tp>button[aria-pressed=true] .mini{outline:4px solid var(--red);outline-offset:2px}.tp small{font-weight:400;color:var(--mut)}
+.mini{display:grid;gap:5px;width:100%;height:230px;overflow:hidden;border-radius:10px;border:1px solid var(--line);align-content:start;margin-bottom:5px}.mini>b{background:var(--red);color:#fff;font-size:20px;line-height:1;padding:12px 9px}.mini i{font-style:normal;display:grid;grid-template-columns:32px 1fr auto;gap:6px;align-items:center;margin:0 8px;font-size:13px;line-height:1.15}.mini u{text-decoration:none;font-weight:500}.mini em{font-style:normal;font-weight:700}.mini svg,.mini img{width:100%;height:32px;object-fit:cover;background:var(--soft);border-radius:calc(var(--rad)/2)}
+.m-cards{grid-template-columns:minmax(0,1fr) minmax(0,1fr);padding-right:6px}.m-cards>b{margin-right:-6px}.m-cards>b{grid-column:1/-1}.m-cards i{grid-template-columns:1fr;background:var(--soft);margin:0 0 0 6px;padding:5px;border-radius:calc(var(--rad)/2)}.m-cards svg{height:42px}.m-photo i{grid-template-columns:1fr auto}.m-photo svg{grid-column:1/-1;height:66px;background:var(--yel)}.m-lines i{grid-template-columns:1fr auto;border-bottom:1px dotted var(--mut);padding:7px 0}.m-lines svg,.m-lines img{display:none}.m-swipe{grid-auto-flow:column;grid-template-rows:auto 1fr;grid-auto-columns:76%}.m-swipe>b{grid-column:1/3}.m-swipe i{grid-row:2;grid-template-columns:1fr;background:var(--soft);padding:7px;border-radius:calc(var(--rad)/2);margin-right:0;align-content:start}.m-swipe svg{height:84px}
+.ml{border:1px solid var(--line);border-radius:10px;overflow:hidden}.ml header{background:var(--red);color:#fff;font-weight:700;padding:9px 14px;font-size:15px}.ml div{padding:12px 14px;display:grid;gap:8px}.ml p{white-space:pre-wrap;font-size:15px}.ml small{color:var(--mut)}
+.th{display:grid;grid-template-columns:repeat(auto-fill,minmax(104px,1fr));gap:8px}.th button{color:#fff;border:4px solid transparent;font-size:14px;padding:6px}.th [aria-pressed=true]{border-color:var(--ink)}
+.out{white-space:pre-wrap;background:var(--bg);border-radius:8px;padding:12px}
+</style>
+<div class="wide" style="max-width:1000px"><h2>Διαχείριση</h2><div class="tabs" id="at"></div><div id="ap" class="pn"></div></div>
+</main>
+
+<main id="v-stats" class="v" hidden>
+<style>
+.kp{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));background:var(--red);color:#fff;border-radius:10px;margin:16px 0 24px}.kp div{padding:14px 16px;font-size:14px}.kp b{display:block;font:900 38px/1 "Sofia Sans Extra Condensed",sans-serif}
+.br{display:grid;grid-template-columns:minmax(0,9em) 1fr 5em;gap:10px;align-items:center;font-size:15px;padding:3px 0}.br i{display:block;height:20px;background:var(--red);border-radius:3px;min-width:2px}.br span:last-child{text-align:right;font-weight:700}
+</style>
+<div class="wide" style="max-width:1000px"><div class="top"><h2>Στατιστικά</h2><select class="fs" id="sr" style="width:auto" aria-label="Περίοδος"><option value="1">Σήμερα</option><option value="7" selected>7 ημέρες</option><option value="30">30 ημέρες</option><option value="365">Έτος</option></select><button class="g" id="csv">Λήψη CSV</button></div><div id="sv"></div></div>
+</main>
+
+<main id="v-qr" class="v" hidden>
+<style>
+.qg{display:grid;gap:18px;grid-template-columns:repeat(auto-fill,minmax(min(100%,230px),1fr));margin-top:22px}
+.qc{background:var(--red);color:#fff;border-radius:10px;padding:18px;text-align:center;display:grid;gap:10px;justify-items:center}
+.qc svg{background:#fff;border-radius:8px;width:100%;max-width:210px;height:auto}.qc a{color:#fff;font-size:14px}
+</style>
+<style>.qc canvas{width:100%;max-width:240px;height:auto;border-radius:8px}</style><div class="wide" style="max-width:1160px"><h2>QR για κάθε τραπέζι</h2><p style="margin:8px 0 14px;max-width:60ch">Κάθε κωδικός ανοίγει τον κατάλογο με τον αριθμό τραπεζιού έτοιμο.</p>
+<div class="tools" style="padding:0"><select id="qcol" aria-label="Χρώμα"><option value="#1d1312">Μαύρο</option><option value="#a31c12">Κόκκινο</option><option value="#14532d">Πράσινο</option><option value="#0f3b66">Μπλε</option></select><select id="qdot" aria-label="Σχήμα"><option value="0">Τετράγωνα</option><option value="1">Στρογγυλά</option></select><input id="qlab" maxlength="34" value="Σκάναρε, διάλεξε, πλήρωσε" aria-label="Κείμενο κάτω από το QR"><button id="qpdf">Όλα σε PDF</button></div><div class="qg" id="qg"></div></div>
+</main>
+
+<style>
+dialog{border:0;padding:0;background:var(--bg);color:var(--ink);width:min(560px,100%);max-width:100%;max-height:92dvh;margin:auto auto 0;border-radius:16px 16px 0 0;overflow:auto}
+@media(min-width:700px){dialog{margin:auto;border-radius:16px}}
+dialog::backdrop{background:#0009}
+.dl{padding:20px 18px 24px;display:grid;gap:14px}.hd{display:flex;justify-content:space-between;align-items:start;gap:12px}.hd button{width:46px;padding:0;flex:none}
+.ch{display:flex;flex-wrap:wrap;gap:8px}.ch button{font-weight:500;font-size:15px;min-height:44px;padding:6px 14px}.ch button[aria-pressed=true]{background:var(--yel);color:#231413;font-weight:700}
+input{font:16px Commissioner,sans-serif;width:100%;min-height:46px;border:1px solid var(--mut);border-radius:8px;padding:8px 12px;background:var(--bg);color:var(--ink)}
+.ln{display:grid;grid-template-columns:1fr auto auto;gap:10px;align-items:center;border-bottom:1px solid var(--line);padding-bottom:10px}.ln small{display:block;color:var(--mut)}
+.q{display:flex;align-items:center;gap:8px}.q button{width:44px;min-height:44px;padding:0;font-size:20px}
+.tot{display:flex;justify-content:space-between;font:900 32px/1 "Sofia Sans Extra Condensed",sans-serif}
+.pay{display:grid;gap:8px}.pay button{justify-content:flex-start}.pay button[aria-pressed=true]{outline:3px solid var(--red)}
+#msg{position:fixed;left:50%;bottom:90px;transform:translateX(-50%);background:var(--coal);color:#fff;padding:12px 18px;border-radius:8px;z-index:20;width:max-content;max-width:90vw;font-weight:500}
+</style>
+<dialog id="dlg"><div class="dl" id="dc"></div></dialog><div id="msg" role="status" hidden></div>
+<script src="qrcode.js"></script>
+<script src="data.js"></script>
+<script src="app.js"></script>
+</body></html>
