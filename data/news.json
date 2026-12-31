@@ -1,7 +1,31 @@
 {
-"generated_at": "2026-12-31T07:03:11+00:00",
+"generated_at": "2026-12-31T07:18:19+00:00",
 "count": 400,
 "items": [
+{
+"title": "Ολυμπιακός – Τι γράφουν στην Μπολόνια για Φρέντρουπ",
+"url": "https://sportime.gr/olimpiakos/olimpiakos-stin-bolonia-theoroun-aplisiasto-ton-frentroup?utm_source=rss&utm_medium=feed&utm_campaign=feed_all",
+"source": "sportime",
+"source_name": "Sportime",
+"official": false,
+"published": "2026-12-31T07:08+00:00",
+"sport": "general",
+"snippet": "Ο Ολυμπιακός ρώτησε ξανά για τον Μόρτεν Φρέντρουπ και στην Ιταλία γράφουν για 15 εκατ. ευρώ από την Παρί FC. Τι ζητά η Τζένοα για τον Δανό χαφ.",
+"also": [],
+"id": "9252b2aa1f1c"
+},
+{
+"title": "Περί μπακ, χαφ και εξτρέμ στον Ολυμπιακό",
+"url": "http://www.sport-fm.gr/article/5170878",
+"source": "sport-fm",
+"source_name": "Sport FM",
+"official": false,
+"published": "2026-12-31T07:04+00:00",
+"sport": "general",
+"snippet": "Οι περιπτώσεις που είναι στο τραπέζι για μπακ, χαφ και εξτρέμ στον Ολυμπιακό.",
+"also": [],
+"id": "89697ef014ed"
+},
 {
 "title": "Ολυμπιακός: Τελείωσε το ιστορικό 2026 όπως έπρεπε, ως πρωταθλητής Ευρώπης",
 "url": "https://www.gazzetta.gr/basketball/euroleague/2599260/olympiakos-teleiose-istoriko-2026-opos-eprepe-os-protathlitis-eyropis",
@@ -5033,30 +5057,6 @@
 "snippet": "Ο ιδιοκτήτης της Χαλ Σίτι, Ατζούν Ιλιτζαλί, μίλησε για τον Κωνσταντίνο Τζολάκη και το πόσο τον είχε εντυπωσιάσει - αλλά και εκνευρίσει - στην προ ετών πρόκριση…",
 "also": [],
 "id": "cd2bd0ddfa91"
-},
-{
-"title": "Ολυμπιακός: «Στα υπόψη του ο Καρδόνα»",
-"url": "https://sportday.gr/podosfairo/369792_olympiakos-sta-ypopsi-tou-o-kardona.html",
-"source": "sportday",
-"source_name": "Sportday",
-"official": false,
-"published": "2026-12-26T16:14+00:00",
-"sport": "football",
-"snippet": "Στην Ισπανία συνδέουν τον Ολυμπιακό με τον αριστερό μπακ, Σέρζι Καρδόνα.",
-"also": [],
-"id": "b458d5a5c34d"
-},
-{
-"title": "Βατούτιν για τελικό με Ολυμπιακό το 2012: “Δε θα άλλαζα τίποτα!”",
-"url": "https://www.eurohoops.net/el/euroleague-el-2/2055692/vatoutin-gia-teliko-me-olimpiako-to-2012-de-tha-allaza-tipota/",
-"source": "eurohoops",
-"source_name": "Eurohoops",
-"official": false,
-"published": "2026-12-26T16:00+00:00",
-"sport": "basket",
-"snippet": "Ο πρόεδρος της ΤΣΣΚΑ Μόσχας, Αντρέι Βατούτιν, δεν έχει εμμονές με το παρελθόν. The post Βατούτιν για τελικό με Ολυμπιακό το 2012: “Δε θα άλλαζα τίποτα!”…",
-"also": [],
-"id": "1facce92e507"
 }
 ]
 }
