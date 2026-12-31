@@ -1,7 +1,19 @@
 {
-"generated_at": "2026-12-31T12:53:06+00:00",
+"generated_at": "2026-12-31T13:08:19+00:00",
 "count": 400,
 "items": [
+{
+"title": "Ολυμπιακός: «Το 2026 ήταν θρυλικό, τα καλύτερα έρχονται στο νέο μας σπίτι!»",
+"url": "https://www.gazzetta.gr/basketball/euroleague/2599363/olympiakos-2026-itan-thryliko-ta-kalytera-erhontai-sto-neo-mas-spiti",
+"source": "gazzetta",
+"source_name": "Gazzetta",
+"official": false,
+"published": "2026-12-31T12:54+00:00",
+"sport": "basket",
+"snippet": "Η ΚΑΕ Ολυμπιακός έκανε την ανασκόπηση μιας θρυλικής χρονιάς, στέλνοντας θετικό μήνυμα πως τα καλύτερα έρχονται στο ΣΕΦ.",
+"also": [],
+"id": "623595222486"
+},
 {
 "title": "Ολυμπιακός – Οι δύο οψιόν για τον Κάιο Σέζαρ",
 "url": "https://sportime.gr/olimpiakos/olimpiakos-elixe-i-opsion-ki-o-kaio-sezar-ekane-chat-trik?utm_source=rss&utm_medium=feed&utm_campaign=feed_all",
@@ -5038,18 +5050,6 @@
 }
 ],
 "id": "8ad4ff3058cc"
-},
-{
-"title": "Βιλερμπάν: Εντός έδρας ήττα με 77-86 από τη Ντιζόν για την προσεχή αντίπαλο του Ολυμπιακού",
-"url": "https://www.gazzetta.gr/basketball/2598344/bilermpan-entos-edras-itta-me-apo-ti-ntizon-gia-tin-prosehi-antipalo-toy",
-"source": "gazzetta",
-"source_name": "Gazzetta",
-"official": false,
-"published": "2026-12-26T21:39+00:00",
-"sport": "basket",
-"snippet": "Εντός έδρας απώλεια στο πρωτάθλημα Γαλλίας για τη Βιλερμπαν, που ηττήθηκε με 77-86 από την Ντιζόν.",
-"also": [],
-"id": "077ad6f727d0"
 }
 ]
 }
