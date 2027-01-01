@@ -1,7 +1,31 @@
 {
-"generated_at": "2027-01-01T15:27:07+00:00",
+"generated_at": "2027-01-01T15:42:14+00:00",
 "count": 400,
 "items": [
+{
+"title": "Ολυμπιακός: Οι ευχές των παικτών για το 2027 (vid)",
+"url": "https://www.sdna.gr/podosfairo/1501905_olympiakos-oi-eyhes-ton-paikton-gia-2027-vid",
+"source": "sdna",
+"source_name": "SDNA",
+"official": false,
+"published": "2027-01-01T15:33+00:00",
+"sport": "football",
+"snippet": "Με ένα πρωτοχρονιάτικο βίντεο της ΠΑΕ Ολυμπιακός, οκτώ ποδοσφαιριστές των ερυθρόλευκων στέλνουν τις ευχές τους για το 2027.",
+"also": [],
+"id": "0105641425af"
+},
+{
+"title": "Ολυμπιακός: Τιμωρία στη Φορταλέζα για τον Γκουστάβο Μάνσα",
+"url": "https://sportime.gr/podosfairo/olimpiakos-timoria-sti-fortaleza-gia-ton-gkoustavo-mansa?utm_source=rss&utm_medium=feed&utm_campaign=feed_all",
+"source": "sportime",
+"source_name": "Sportime",
+"official": false,
+"published": "2027-01-01T15:24+00:00",
+"sport": "football",
+"snippet": "Η νέα απαγόρευση εγγραφής παικτών στη Φορταλέζα και η οφειλή προς τον Γκουστάβο Μάνσα από τη μεταγραφή του Βραζιλιάνου στόπερ στον Ολυμπιακό",
+"also": [],
+"id": "231137b7f960"
+},
 {
 "title": "«Δεν θα συνεχίσει στον Ολυμπιακό ο Γιάρεμτσουκ»",
 "url": "https://www.metrosport.gr/den-tha-synechisei-ston-olympiako-o-giaremtsoyk-1338873",
@@ -294,6 +318,13 @@
 "url": "https://www.ertsports.gr/omades/olympiakos/entzai-otan-ypegrapsa-ston-olympiako-elegan-poios-einai-aytos/",
 "title": "Εντζάι: «Όταν υπέγραψα στον Ολυμπιακό έλεγαν “ποιος είναι αυτός;”»",
 "published": "2027-01-01T10:20+00:00"
+},
+{
+"source": "gazzetta",
+"source_name": "Gazzetta",
+"url": "https://www.gazzetta.gr/basketball/euroleague/2599476/entzai-oi-opadoi-einai-treloi-einai-apisteyto",
+"title": "Εντζάι: «Όταν υπέγραψα στον Ολυμπιακό έλεγαν “ποιος είναι αυτός;” - Τώρα όλοι με αγαπούν»",
+"published": "2027-01-01T10:35+00:00"
 },
 {
 "source": "sport-fm",
@@ -5033,30 +5064,6 @@
 "snippet": "Το όνομα του επανήλθε στο ρεπορτάζ του Ολυμπιακού, μετά από τρία χρόνια απ' την πρώτη φορά. Η υπόθεση πια είναι πολύ διαφορετική.",
 "also": [],
 "id": "5e619d7bbcd3"
-},
-{
-"title": "Ολυμπιακός: Πήραν το… παναθηναϊκό μήνυμα από όσα έγιναν με τον ΠΑΟΚ",
-"url": "https://sportime.gr/basket/olimpiakos-piran-to-panathinaiko-minima-apo-osa-eginan-me-ton-paok?utm_source=rss&utm_medium=feed&utm_campaign=feed_all",
-"source": "sportime",
-"source_name": "Sportime",
-"official": false,
-"published": "2026-12-27T21:15+00:00",
-"sport": "basket",
-"snippet": "Πώς αντιμετωπίζουν στον Ολυμπιακό όσα συνέβησαν διαιτητικά στο ΠΑΟΚ – Παναθηναϊκός και τι περιμένουν ενόψει του ντέρμπι των «αιωνίων» στο ΟΑΚΑ.",
-"also": [],
-"id": "2fb604791844"
-},
-{
-"title": "SDNA: Αν στη θέση του Παναθηναϊκού ήταν ο Ολυμπιακός, θα είχαν ανακληθεί οι χριστουγεννιάτικες άδειες…",
-"url": "https://sportime.gr/media/sdna-an-sti-thesi-tou-panathinaikou-itan-o-olimpiakos-tha-ichan-anaklithi-i-christougenniatikes-adies?utm_source=rss&utm_medium=feed&utm_campaign=feed_all",
-"source": "sportime",
-"source_name": "Sportime",
-"official": false,
-"published": "2026-12-27T21:01+00:00",
-"sport": "basket",
-"snippet": "Η αντιμετώπιση της διαιτησίας στο ΠΑΟΚ – Παναθηναϊκός από το SDNA και τα ερωτήματα που προκύπτουν για τη στάση του απέναντι στον μπασκετικό ΠΑΟΚ.",
-"also": [],
-"id": "69d21999db81"
 }
 ]
 }
