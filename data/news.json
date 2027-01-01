@@ -1,7 +1,19 @@
 {
-"generated_at": "2027-01-01T11:09:12+00:00",
+"generated_at": "2027-01-01T11:24:18+00:00",
 "count": 400,
 "items": [
+{
+"title": "Οι ευχές των “ερυθρόλευκων” παικτών για το 2027 (video)",
+"url": "https://www.ertsports.gr/omades/olympiakos/oi-eyxes-ton-erythroleykon-paikton-gia-to-2027-video/",
+"source": "ertsports",
+"source_name": "ERT Sports",
+"official": false,
+"published": "2027-01-01T11:14+00:00",
+"sport": "football",
+"snippet": "Μέσα από ένα βίντεο που δημοσίευσαν οι \"ερυθρόλευκοι\" στους επίσημους λογαριασμούς τους στα Μέσα Κοινωνικής Δικτύωσης, οι παίκτες της ομάδας μετέφεραν τις…",
+"also": [],
+"id": "b2041a12e250"
+},
 {
 "title": "«Αβέβαιο το μέλλον του Γιάρεμτσουκ στον Ολυμπιακό»",
 "url": "http://www.sport-fm.gr/article/5171045",
@@ -61,6 +73,13 @@
 "url": "http://www.sport-fm.gr/article/5171044",
 "title": "Εντζάι: «Όταν ήρθα στον Ολυμπιακός έλεγαν \"ποιος είναι αυτός\", τώρα όλοι με αγαπούν»!",
 "published": "2027-01-01T10:49+00:00"
+},
+{
+"source": "novasports",
+"source_name": "Novasports",
+"url": "https://www.novasports.gr/sport/mpasket/event/euroleague/article/15319690/entzai-otan-irtha-ston-olympiakos-elegan-poios-einai-aytos-tora-oloi-me-agapoun/",
+"title": "Εντζάι: «Όταν ήρθα στον Ολυμπιακός έλεγαν “ποιος είναι αυτός”, τώρα όλοι με αγαπούν!»",
+"published": "2027-01-01T11:18+00:00"
 }
 ],
 "id": "174a55730841"
@@ -505,7 +524,7 @@
 "id": "d68a0ab5d3ec"
 },
 {
-"title": "Ολυμπιακός ανασκόπηση: Να ΜΗΝ φύγει και σίγουρα να ξανάρθει το ΧΡΥΣΟ 2026",
+"title": "Ολυμπιακός: Να ΜΗΝ φύγει και σίγουρα να ξανάρθει το ΧΡΥΣΟ 2026",
 "url": "https://www.eurohoops.net/el/trademarks-el/2058035/olimpiakos-anaskopisi-na-min-figi-ke-sigoura-na-xanarthi-to-chriso-2026/",
 "source": "eurohoops",
 "source_name": "Eurohoops",
@@ -5054,18 +5073,6 @@
 "snippet": "",
 "also": [],
 "id": "6c1621cd0d4c"
-},
-{
-"title": "Ολυμπιακός - Μύκονος 82-63: Τα highlights του αγώνα",
-"url": "https://www.gazzetta.gr/basketball/basket-league/2598406/olympiakos-mykonos-82-63-ta-highlights-toy-agona",
-"source": "gazzetta",
-"source_name": "Gazzetta",
-"official": false,
-"published": "2026-12-27T13:03+00:00",
-"sport": "basket",
-"snippet": "Δείτε τις καλύτερες φάσεις από την αναμέτρηση του Ολυμπιακού με τη Μύκονο στη Sunel Arena.",
-"also": [],
-"id": "7201031407ec"
 }
 ]
 }
