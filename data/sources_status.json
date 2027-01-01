@@ -1,5 +1,5 @@
 {
- "checked_at": "2027-01-01T21:16:07+00:00",
+ "checked_at": "2027-01-01T21:31:13+00:00",
  "sources": {
   "olympiacos-org": {
    "name": "Olympiacos.org",
@@ -27,7 +27,7 @@
     {
      "feed": "https://www.sdna.gr/latest.xml",
      "raw": 20,
-     "newest": "2027-01-01T21:05"
+     "newest": "2027-01-01T21:16"
     }
    ]
   },
@@ -42,7 +42,7 @@
     {
      "feed": "https://www.gazzetta.gr/rss",
      "raw": 49,
-     "newest": "2027-01-01T21:10"
+     "newest": "2027-01-01T21:30"
     }
    ]
   },
@@ -51,13 +51,13 @@
    "feeds": [
     "https://www.novasports.gr/feed"
    ],
-   "items": 5,
+   "items": 4,
    "errors": [],
    "diag": [
     {
      "feed": "https://www.novasports.gr/feed",
      "raw": 50,
-     "newest": "2027-01-01T21:13"
+     "newest": "2027-01-01T21:30"
     }
    ]
   },
@@ -115,12 +115,12 @@
     {
      "feed": "https://sportime.gr/feed",
      "raw": 50,
-     "newest": "2027-01-01T20:28"
+     "newest": "2027-01-01T21:16"
     },
     {
      "feed": "https://sportime.gr/feed/news",
      "raw": 50,
-     "newest": "2027-01-01T20:28"
+     "newest": "2027-01-01T21:16"
     }
    ]
   },
@@ -136,12 +136,12 @@
     {
      "feed": "https://www.metrosport.gr/feed",
      "raw": 50,
-     "newest": "2027-01-01T21:05"
+     "newest": "2027-01-01T21:20"
     },
     {
      "feed": "https://www.metrosport.gr/feed/atom",
      "raw": 50,
-     "newest": "2027-01-01T21:05"
+     "newest": "2027-01-01T21:20"
     }
    ]
   },
