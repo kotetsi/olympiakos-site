@@ -1,7 +1,19 @@
 {
-"generated_at": "2027-01-01T10:23:49+00:00",
+"generated_at": "2027-01-01T10:38:57+00:00",
 "count": 400,
 "items": [
+{
+"title": "Καραργύρης στο Gazzetta: «Ο Ολυμπιακός είναι το ιδανικό κλαμπ για να εξελιχθείς, είχα την ευκαιρία μου αλλά...»",
+"url": "https://www.gazzetta.gr/football/superleague-2/2598585/karargyris-sto-gazzetta-o-olympiakos-einai-idaniko-klamp-gia-na",
+"source": "gazzetta",
+"source_name": "Gazzetta",
+"official": false,
+"published": "2027-01-01T10:26+00:00",
+"sport": "football",
+"snippet": "Ο Ηλίας Καραργύρης μίλησε στο Gazzetta για τα χρόνια του στον Ολυμπιακό, την ευκαιρία που παραλίγο να πάρει και τη φετινή πορεία της Ελλάς Σύρου.",
+"also": [],
+"id": "ec1a1b055d69"
+},
 {
 "title": "Εντζάι: «Όταν υπέγραψα στον Ολυμπιακό έλεγαν “ποιος είναι αυτός;” - Τώρα όλοι με αγαπούν»",
 "url": "https://www.sdna.gr/mpasket/1501811_entzai-otan-ypegrapsa-ston-olympiako-elegan-poios-einai-aytos-tora-oloi-me-agapoyn",
@@ -11,7 +23,15 @@
 "published": "2027-01-01T10:13+00:00",
 "sport": "basket",
 "snippet": "Ο Εμπάι Εντζάι μίλησε για τη μεταγραφή του στον Ολυμπιακό, την αμφισβήτηση που αντιμετώπισε κατά την άφιξή του στον Πειραιά, τη συνύπαρξή του με τους...",
-"also": [],
+"also": [
+{
+"source": "ertsports",
+"source_name": "ERT Sports",
+"url": "https://www.ertsports.gr/omades/olympiakos/entzai-otan-ypegrapsa-ston-olympiako-elegan-poios-einai-aytos/",
+"title": "Εντζάι: «Όταν υπέγραψα στον Ολυμπιακό έλεγαν “ποιος είναι αυτός;”»",
+"published": "2027-01-01T10:20+00:00"
+}
+],
 "id": "174a55730841"
 },
 {
@@ -5039,18 +5059,6 @@
 "snippet": "Ο Ολυμπιακός ενδιαφέρεται για τον 16χρονο Τζιγκί Κοϊτά από το Μάλι, τον οποίο παρακολουθούν επίσης η Μάντσεστερ Γιουνάιτεντ και η Τσέλσι.",
 "also": [],
 "id": "f39e84097812"
-},
-{
-"title": "Ολυμπιακός – Μύκονος 82-63: Η κυριαρχία του Χολ και το 15-0",
-"url": "https://sportime.gr/basket/olimpiakos-mikonos-82-63-i-kiriarchia-tou-chol-ke-to-15-0?utm_source=rss&utm_medium=feed&utm_campaign=feed_all",
-"source": "sportime",
-"source_name": "Sportime",
-"official": false,
-"published": "2026-12-27T12:49+00:00",
-"sport": "basket",
-"snippet": "Ο Ολυμπιακός νίκησε τη Μύκονο με 82-63, με τον Ντόντα Χολ να κυριαρχεί στη ρακέτα και το σερί 15-0 της τρίτης περιόδου να κρίνει το ματς.",
-"also": [],
-"id": "e38778ac23a8"
 }
 ]
 }
