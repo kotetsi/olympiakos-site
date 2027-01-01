@@ -1,7 +1,19 @@
 {
-"generated_at": "2027-01-01T09:07:56+00:00",
+"generated_at": "2027-01-01T09:23:04+00:00",
 "count": 400,
 "items": [
+{
+"title": "Ολυμπιακός: Το ρεκόρ του Βεζένκοφ και το 17-16 του 2026",
+"url": "https://sportime.gr/olimpiakos/olimpiakos-bagern-17-vezenkof-16-sto-pio-trelo-dekalepto-tou-2026?utm_source=rss&utm_medium=feed&utm_campaign=feed_all",
+"source": "sportime",
+"source_name": "Sportime",
+"official": false,
+"published": "2027-01-01T09:15+00:00",
+"sport": "basket",
+"snippet": "Ο Σάσα Βεζένκοφ ξεπέρασε τον Σπανούλη στους πόντους με τον Ολυμπιακό στην EuroLeague και στο Μόναχο κόντραρε μόνος του την Μπάγερν.",
+"also": [],
+"id": "c54d5700f7d4"
+},
 {
 "title": "Ολυμπιακός: Το 2026 του Ελ Κααμπί και το «9» του Ζότα",
 "url": "https://sportime.gr/olimpiakos/olimpiakos-giati-o-zota-edixe-to-9-tou-el-kaampi-to-2026?utm_source=rss&utm_medium=feed&utm_campaign=feed_all",
@@ -5039,18 +5051,6 @@
 "snippet": "Mε γεμάτη εμφάνιση από τον Ντόντα Χολ που έκανε double double, o Ολυμπιακός είχε ένα εύκολο μεσημέρι στη Sunel Arena, επικρατώντας της Μυκόνου με σκορ 82-63…",
 "also": [],
 "id": "46810adb6043"
-},
-{
-"title": "Ολυμπιακός – Μύκονος 82-63: Τα Χριστούγεννα νικά με Μπουρνελέ, Πλώτα και Καραγιαννίδη!",
-"url": "https://sportday.gr/basket/369836_olympiakos-mykonos-82-63-ta-christougenna-nika-me-mpournele-plota-kai-karagiannidi.html",
-"source": "sportday",
-"source_name": "Sportday",
-"official": false,
-"published": "2026-12-27T12:47+00:00",
-"sport": "basket",
-"snippet": "Ο Ντόντα Χολ άκουσε Μύκονο και... τρελάθηκε, με τον Ολυμπιακό να περνά ένα άνετο χριστουγεννιάτικο μεσημεράκι στη SUNEL Arena.",
-"also": [],
-"id": "5844cf9dccb1"
 }
 ]
 }
