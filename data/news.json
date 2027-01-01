@@ -1,7 +1,31 @@
 {
-"generated_at": "2027-01-01T07:52:16+00:00",
+"generated_at": "2027-01-01T08:07:24+00:00",
 "count": 400,
 "items": [
+{
+"title": "Βούτσεβιτς στο SDNA για Ολυμπιακό, Φουρνιέ και επιστροφή στην Ευρώπη (vid)",
+"url": "https://www.sdna.gr/mpasket/1501785_boytsebits-sto-sdna-gia-olympiako-foyrnie-kai-epistrofi-stin-eyropi-vid",
+"source": "sdna",
+"source_name": "SDNA",
+"official": false,
+"published": "2027-01-01T08:00+00:00",
+"sport": "basket",
+"snippet": "Ο Μαυροβούνιος πάουερ-φόργουορντ των Ορλάντο Μάτζικ μίλησε για τους Πειραιώτες καθώς και για το ενδεχόμενο να έρθει το καλοκαίρι στην Ευρωλίγκα....",
+"also": [],
+"id": "0ebf9e139d5b"
+},
+{
+"title": "Ολυμπιακός: Ο στόχος των 27-28 νικών για την πρωτιά στη EuroLeague και τα δεδομένα της τετράδας",
+"url": "https://sportday.gr/basket/370210_olympiakos-o-stochos-ton-27-28-nikon-gia-tin-protia-sti-euroleague-kai-ta-dedomena-tis-tetradas.html",
+"source": "sportday",
+"source_name": "Sportday",
+"official": false,
+"published": "2027-01-01T08:00+00:00",
+"sport": "basket",
+"snippet": "Ο Ολυμπιακός ολοκληρώνει το 2026 στην κορυφή της EuroLeague με ρεκόρ 16-4, έχοντας μπροστά του 18 αγωνιστικές. Πόσες νίκες μπορεί να χρειαστεί για την πρώτη…",
+"also": [],
+"id": "224f8d18a6be"
+},
 {
 "title": "Ολυμπιακός – Ο Γαλάν κάλυψε το κενό του Μουνιόθ",
 "url": "https://sportime.gr/olimpiakos/olimpiakos-otan-o-imanol-echase-ton-mounioth-pire-ton-galan?utm_source=rss&utm_medium=feed&utm_campaign=feed_all",
@@ -5027,30 +5051,6 @@
 "snippet": "Επίδειξη ισχύος έκανε κόντρα στην Μύκονο ο Ολυμπιακός, κλείνοντας με νίκες τις εν Ελλάδι υποχρεώσεις του για το 2026. The post Ολυμπιακός – Μύκονος 82-63…",
 "also": [],
 "id": "9b47200584f2"
-},
-{
-"title": "Ολυμπιακός: Επιμένει για τον Λουίς Εντουάρντο παρά τα 8 εκατ. της Σαχτάρ",
-"url": "https://sportime.gr/podosfairo/olimpiakos-epimeni-gia-ton-louis-entouarnto-para-ta-8-ekat-tis-sachtar?utm_source=rss&utm_medium=feed&utm_campaign=feed_all",
-"source": "sportime",
-"source_name": "Sportime",
-"official": false,
-"published": "2026-12-27T12:39+00:00",
-"sport": "football",
-"snippet": "Ο Ολυμπιακός παραμένει στη διεκδίκηση του Λουίς Εντουάρντο, με τη Σαχτάρ Ντόνετσκ να εξετάζει προσφορά 8 εκατ. ευρώ για τον νεαρό στόπερ.",
-"also": [],
-"id": "11f950b93530"
-},
-{
-"title": "Ολυμπιακός: Εξετάζεται η περίπτωση του Κοϊτά",
-"url": "https://www.sdna.gr/podosfairo/1500518_olympiakos-exetazetai-i-periptosi-toy-koita",
-"source": "sdna",
-"source_name": "SDNA",
-"official": false,
-"published": "2026-12-27T12:09+00:00",
-"sport": "football",
-"snippet": "Ο Ολυμπιακός έχει εντάξει στη μεταγραφική του λίστα τον Τζιγκί Κοϊτά, για τον οποίο αναμένεται να κινηθεί τις επόμενες ημέρες.",
-"also": [],
-"id": "acdb41457358"
 }
 ]
 }
