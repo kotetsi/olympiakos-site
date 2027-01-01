@@ -1,7 +1,19 @@
 {
-"generated_at": "2027-01-01T07:06:54+00:00",
+"generated_at": "2027-01-01T07:22:01+00:00",
 "count": 400,
 "items": [
+{
+"title": "Ολυμπιακός – Ο Γαλάν κάλυψε το κενό του Μουνιόθ",
+"url": "https://sportime.gr/olimpiakos/olimpiakos-otan-o-imanol-echase-ton-mounioth-pire-ton-galan?utm_source=rss&utm_medium=feed&utm_campaign=feed_all",
+"source": "sportime",
+"source_name": "Sportime",
+"official": false,
+"published": "2027-01-01T07:15+00:00",
+"sport": "general",
+"snippet": "Ο Ιμανόλ έβαλε βασικό τον Γαλάν τρεις μέρες αφότου τον πήρε δανεικό η Σοσιεδάδ. Τι ξέρει για τους δύο αριστερούς μπακ που εξετάζει ο Ολυμπιακός.",
+"also": [],
+"id": "2a6aceb8ae6f"
+},
 {
 "title": "Ανασκόπηση Ολυμπιακού 2026: Η χρονιά που έκλεισε ο κύκλος και οι αξέχαστες στιγμές",
 "url": "https://sportday.gr/podosfairo/370047_anaskopisi-olympiakou-2026-i-chronia-pou-ekleise-o-kyklos-kai-oi-aksechastes-stigmes.html",
@@ -5039,18 +5051,6 @@
 "snippet": "Ο Ολυμπιακός έχει εντάξει στη μεταγραφική του λίστα τον Τζιγκί Κοϊτά, για τον οποίο αναμένεται να κινηθεί τις επόμενες ημέρες.",
 "also": [],
 "id": "acdb41457358"
-},
-{
-"title": "Ολυμπιακός: Εξετάζεται τον 16χρονο Κοϊτά που ξεχώρισε στο Παγκόσμιο του Κατάρ",
-"url": "https://www.sdna.gr/podosfairo/1500518_olympiakos-exetazetai-ton-16hrono-koita-poy-xehorise-sto-pagkosmio-toy-katar",
-"source": "sdna",
-"source_name": "SDNA",
-"official": false,
-"published": "2026-12-27T12:09+00:00",
-"sport": "football",
-"snippet": "Ο Ολυμπιακός έχει εντάξει στη μεταγραφική του λίστα τον Τζιγκί Κοϊτά, για τον οποίο αναμένεται να κινηθεί τις επόμενες ημέρες.",
-"also": [],
-"id": "6377b64bb256"
 }
 ]
 }
