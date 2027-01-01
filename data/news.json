@@ -1,7 +1,31 @@
 {
-"generated_at": "2027-01-01T10:54:04+00:00",
+"generated_at": "2027-01-01T11:09:12+00:00",
 "count": 400,
 "items": [
+{
+"title": "«Αβέβαιο το μέλλον του Γιάρεμτσουκ στον Ολυμπιακό»",
+"url": "http://www.sport-fm.gr/article/5171045",
+"source": "sport-fm",
+"source_name": "Sport FM",
+"official": false,
+"published": "2027-01-01T11:07+00:00",
+"sport": "general",
+"snippet": "Σύμφωνα με τους Ουκρανούς, κάθε άλλο παρά σίγουρο θα πρέπει να θεωρείται το μέλλον του Ρόμαν Γιάρεμτσουκ στον Ολυμπιακό, με τον έμπειρο φορ να συγκεντρώνει…",
+"also": [],
+"id": "7c5bc2f49169"
+},
+{
+"title": "Κυρίαρχος στη στατιστική της EuroLeague ο Ολυμπιακός",
+"url": "https://www.novasports.gr/sport/mpasket/event/euroleague/article/15319675/kyriarxos-sti-statistiki-tis-euroleague-o-olympiakos/",
+"source": "novasports",
+"source_name": "Novasports",
+"official": false,
+"published": "2027-01-01T11:03+00:00",
+"sport": "basket",
+"snippet": "Το 2026 αποτελεί πλέον παρελθόν και η EuroLeague οδεύει προς την ολοκλήρωση του πρώτου μισού της σεζόν, με τους παίκτες του Ολυμπιακού, Σάσα Βεζένκοφ και Κόντι…",
+"also": [],
+"id": "606b294f9024"
+},
 {
 "title": "Καραργύρης στο Gazzetta: «Ο Ολυμπιακός είναι το ιδανικό κλαμπ για να εξελιχθείς, είχα την ευκαιρία μου αλλά...»",
 "url": "https://www.gazzetta.gr/football/superleague-2/2598585/karargyris-sto-gazzetta-o-olympiakos-einai-idaniko-klamp-gia-na",
@@ -5042,30 +5066,6 @@
 "snippet": "Δείτε τις καλύτερες φάσεις από την αναμέτρηση του Ολυμπιακού με τη Μύκονο στη Sunel Arena.",
 "also": [],
 "id": "7201031407ec"
-},
-{
-"title": "Ολυμπιακός – Μύκονος 82-63: Χριστουγεννιάτικο ξεμούδιασμα (highlights)",
-"url": "https://www.novasports.gr/sport/mpasket/event/basket-league/article/15311770/olympiakos-mykonos-82-63-xristougenniatiko-ksemoudiasma-highlights/",
-"source": "novasports",
-"source_name": "Novasports",
-"official": false,
-"published": "2026-12-27T13:02+00:00",
-"sport": "basket",
-"snippet": "Η διαφορά των 19 πόντων αποτυπώνει την υπεροχή των Πειραιωτών, οι οποίοι είχαν τον έλεγχο της αναμέτρησης και κατάφεραν να περιορίσουν σημαντικά την επιθετική…",
-"also": [],
-"id": "939d2b304d59"
-},
-{
-"title": "Ολυμπιακός: Μάχη με ευρωπαϊκά μεγαθήρια για τον Τζιγκί Κοϊτά",
-"url": "https://sportime.gr/podosfairo/olimpiakos-machi-me-evropaika-megathiria-gia-ton-tzigki-koita?utm_source=rss&utm_medium=feed&utm_campaign=feed_all",
-"source": "sportime",
-"source_name": "Sportime",
-"official": false,
-"published": "2026-12-27T12:52+00:00",
-"sport": "football",
-"snippet": "Ο Ολυμπιακός ενδιαφέρεται για τον 16χρονο Τζιγκί Κοϊτά από το Μάλι, τον οποίο παρακολουθούν επίσης η Μάντσεστερ Γιουνάιτεντ και η Τσέλσι.",
-"also": [],
-"id": "f39e84097812"
 }
 ]
 }
