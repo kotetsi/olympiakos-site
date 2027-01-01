@@ -1,7 +1,31 @@
 {
-"generated_at": "2027-01-01T15:42:14+00:00",
+"generated_at": "2027-01-01T15:57:22+00:00",
 "count": 400,
 "items": [
+{
+"title": "Τομ Φίνεϊ: Ο υδραυλικός που έγινε θρύλος του αγγλικού ποδοσφαίρου χωρίς να κατακτήσει κανέναν τίτλο",
+"url": "https://sportday.gr/podosfairo/370232_tom-finei-o-ydravlikos-pou-egine-thrylos-tou-anglikou-podosfairou-choris-na-kataktisei-kanenan-titlo.html",
+"source": "sportday",
+"source_name": "Sportday",
+"official": false,
+"published": "2027-01-01T15:47+00:00",
+"sport": "football",
+"snippet": "Την Πρωτοχρονιά του 1998 το όνομα του Τομ Φίνεϊ συμπεριλήφθηκε στη λίστα των προσωπικοτήτων που έλαβαν τον τίτλο του σερ από τη Βασίλισσα Ελισάβετ της Αγγλίας…",
+"also": [],
+"id": "f0a36ff31f3e"
+},
+{
+"title": "Ολυμπιακός: Μπορεί πλέον να κλείσει τον Αϊέν Μουνιόθ",
+"url": "https://sportime.gr/podosfairo/olimpiakos-bori-pleon-na-klisi-ton-aien-mounioth?utm_source=rss&utm_medium=feed&utm_campaign=feed_all",
+"source": "sportime",
+"source_name": "Sportime",
+"official": false,
+"published": "2027-01-01T15:44+00:00",
+"sport": "football",
+"snippet": "Ο Ολυμπιακός βρίσκεται μεταξύ των βασικών ενδιαφερομένων για τον Αϊέν Μουνιόθ, ο οποίος μπορεί πλέον να διαπραγματευτεί το μέλλον του.",
+"also": [],
+"id": "317195138598"
+},
 {
 "title": "Ολυμπιακός: Οι ευχές των παικτών για το 2027 (vid)",
 "url": "https://www.sdna.gr/podosfairo/1501905_olympiakos-oi-eyhes-ton-paikton-gia-2027-vid",
@@ -25,6 +49,18 @@
 "snippet": "Η νέα απαγόρευση εγγραφής παικτών στη Φορταλέζα και η οφειλή προς τον Γκουστάβο Μάνσα από τη μεταγραφή του Βραζιλιάνου στόπερ στον Ολυμπιακό",
 "also": [],
 "id": "231137b7f960"
+},
+{
+"title": "Χάμζα στον bwinΣΠΟΡ FM 94,6: «Έχω εξελιχθεί στην Καλαμάτα - Ανυπομονώ για τα ματς με τον Ολυμπιακό»",
+"url": "http://www.sport-fm.gr/article/5171046",
+"source": "sport-fm",
+"source_name": "Sport FM",
+"official": false,
+"published": "2027-01-01T15:15+00:00",
+"sport": "general",
+"snippet": "Ο Έρικ Χάμζα, που αγωνίζεται στην Καλαμάτα ως δανεικός από τον Ολυμπιακό, μίλησε στον bwinΣΠΟΡ FM για την πορεία της ομάδας, την εξέλιξή του και τις…",
+"also": [],
+"id": "15c33535bea4"
 },
 {
 "title": "«Δεν θα συνεχίσει στον Ολυμπιακό ο Γιάρεμτσουκ»",
@@ -5028,42 +5064,6 @@
 "snippet": "Ο Ολυμπιακός έχει αποφασίσει πως δε θα «ξεφορτώνεται». Οι περιπτώσεις των Μπρούνο και Κλέιτον...",
 "also": [],
 "id": "ca64f8ce6e99"
-},
-{
-"title": "Χάνει Παναθηναϊκό, Ολυμπιακό ο Μπάλντουιν για τη Μακάμπι",
-"url": "http://www.sport-fm.gr/article/5170279",
-"source": "sport-fm",
-"source_name": "Sport FM",
-"official": false,
-"published": "2026-12-28T00:53+00:00",
-"sport": "general",
-"snippet": "Απώλεια για τη Μακάμπι Τελ Αβίβ, η οποία θα αναγκαστεί να πορευτεί χωρίς τον Καμάρ Μπάλντουιν για τους επόμενους περίπου δύο μήνες.",
-"also": [],
-"id": "dd38b9c42bf6"
-},
-{
-"title": "Ολυμπιακός μεταγραφές: Θέλουν τον Πιρόλα στη Λάτσιο, αλλά με δανεισμό!",
-"url": "https://sportime.gr/podosfairo/olimpiakos-metagrafes-theloun-ton-pirola-sti-latsio-alla-me-danismo?utm_source=rss&utm_medium=feed&utm_campaign=feed_all",
-"source": "sportime",
-"source_name": "Sportime",
-"official": false,
-"published": "2026-12-27T21:45+00:00",
-"sport": "football",
-"snippet": "Νέο δημοσίευμα στην Ιταλία συνδέει τον Λορέντζο Πιρόλα με τη Λάτσιο, βάζοντας στο τραπέζι το σενάριο δανεισμού του με οψιόν αγοράς.",
-"also": [],
-"id": "46a82508d617"
-},
-{
-"title": "Χάλασε ο ίδιος την κλεισμένη μεταγραφή του στον Ολυμπιακό και τώρα τον θέλει ξανά!",
-"url": "https://www.sdna.gr/monimes-stiles/paraskinia/1500620_halase-o-idios-tin-kleismeni-metagrafi-toy-ston-olympiako-kai",
-"source": "sdna",
-"source_name": "SDNA",
-"official": false,
-"published": "2026-12-27T21:25+00:00",
-"sport": "football",
-"snippet": "Το όνομα του επανήλθε στο ρεπορτάζ του Ολυμπιακού, μετά από τρία χρόνια απ' την πρώτη φορά. Η υπόθεση πια είναι πολύ διαφορετική.",
-"also": [],
-"id": "5e619d7bbcd3"
 }
 ]
 }
