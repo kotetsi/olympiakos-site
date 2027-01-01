@@ -1,7 +1,19 @@
 {
-"generated_at": "2027-01-01T17:13:38+00:00",
+"generated_at": "2027-01-01T17:28:45+00:00",
 "count": 400,
 "items": [
+{
+"title": "Τα... πρωτοχρονιάτικα power rankings της Euroleague: Πρώτος ο Ολυμπιακός, στην 5η θέση ο Παναθηναϊκός",
+"url": "http://www.sport-fm.gr/article/5171094",
+"source": "sport-fm",
+"source_name": "Sport FM",
+"official": false,
+"published": "2027-01-01T17:24+00:00",
+"sport": "basket",
+"snippet": "Η Euroleague δημοσίευσε τα ανανεωμένα power rankings για τη σεζόν, με τον Ολυμπιακό να βρίσκεται στην 1η θέση και τον Παναθηναϊκό να πέφτει στην 5η.",
+"also": [],
+"id": "b15786026fa8"
+},
 {
 "title": "Εντζάι για τη μεταγραφή του στον Ολυμπιακό: «Άκουγα να λένε ποιος είναι αυτός»",
 "url": "https://www.metrosport.gr/entzai-gia-ti-metagrafi-toy-ston-olympiako-akoyga-na-lene-poios-einai-aytos-1338904",
@@ -47,7 +59,15 @@
 "published": "2027-01-01T16:25+00:00",
 "sport": "football",
 "snippet": "Το μεταγραφικό παζάρι του Ιανουαρίου βρίσκεται πλέον σε εξέλιξη, με τις ελληνικές ομάδες να εξετάζουν τις διαθέσιμες επιλογές τους και τα πρώτα ονόματα να…",
-"also": [],
+"also": [
+{
+"source": "novasports",
+"source_name": "Novasports",
+"url": "https://www.novasports.gr/sport/podosfairo/event/premier-league/article/15319962/river-gia-ntomingkes-parakolouthei-tis-ekselikseis-kai-o-olympiakos/",
+"title": "«Ρίβερ για Ντομίνγκες – Παρακολουθεί τις εξελίξεις και ο Ολυμπιακός!»",
+"published": "2027-01-01T17:10+00:00"
+}
+],
 "id": "7ebc2be0c332"
 },
 {
@@ -5052,18 +5072,6 @@
 "snippet": "Συντονιστείτε στις 15:45 στο QnA του Ολυμπιακού με τους Αλέξη Βιρβίλη και Παναγιώτη Ραμαντάνη να απαντούν σε όλες τις ερωτήσεις των φιλάθλων των «Ερυθρόλευκων».",
 "also": [],
 "id": "560f5d31a361"
-},
-{
-"title": "Στο σημερινό Center Fox ζωντανά ο Παναγιώτης Φασούλας, ο Παναθηναϊκός που άλωσε την Πυλαία & ο Ολυμπιακός που πήρε Λόιντ",
-"url": "https://www.sdna.gr/genikes-eidiseis/1500734_sto-simerino-center-fox-zontana-o-panagiotis-fasoylas-o-panathinaikos-poy",
-"source": "sdna",
-"source_name": "SDNA",
-"official": false,
-"published": "2026-12-28T07:55+00:00",
-"sport": "general",
-"snippet": "Δείτε στη σημερινή εκπομπή με τον Βασίλη Βέργη, ζωντανά για όλα ο νέος πρόεδρος της ΕΟΚ, Παναγιώτης Φασούλας, ο απόηχος της νίκης του Παναθηναϊκού...",
-"also": [],
-"id": "f174c7c4f1a0"
 }
 ]
 }
