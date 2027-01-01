@@ -1,9 +1,9 @@
 {
-"generated_at": "2027-01-01T18:29:16+00:00",
+"generated_at": "2027-01-01T18:44:21+00:00",
 "count": 400,
 "items": [
 {
-"title": "EuroLeague: Πόσο άλλαξε η βαθμολογία σε σχέση με πέρυσι, πού είναι Ολυμπιακός και Παναθηναϊκός",
+"title": "EuroLeague: Πόσο άλλαξε η βαθμολογία σε σχέση με πέρυσι, πού βρίσκονταν Ολυμπιακός και Παναθηναϊκός",
 "url": "https://www.gazzetta.gr/basketball/euroleague/2599541/euroleague-poso-allaxe-i-bathmologia-se-shesi-me-perysi-poy-einai",
 "source": "gazzetta",
 "source_name": "Gazzetta",
@@ -13,6 +13,18 @@
 "snippet": "Η EuroLeague έκανε γνωστή τη βαθμολογία σε σχέση με πέρυσι. Πού βρίσκονται Ολυμπιακός και Παναθηναϊκός σήμερα.",
 "also": [],
 "id": "386dbc42cd9a"
+},
+{
+"title": "Ολυμπιακός: Ο Νικολάς Ντομίνγκες και το εμπόδιο της Ρίβερ Πλέιτ",
+"url": "https://sportime.gr/podosfairo/olimpiakos-o-nikolas-ntomingkes-ke-to-empodio-tis-river-pleit?utm_source=rss&utm_medium=feed&utm_campaign=feed_all",
+"source": "sportime",
+"source_name": "Sportime",
+"official": false,
+"published": "2027-01-01T18:24+00:00",
+"sport": "football",
+"snippet": "Ο Ολυμπιακός παρακολουθεί την περίπτωση του Νικολάς Ντομίνγκες της Νότιγχαμ Φόρεστ, με τη Ρίβερ Πλέιτ να έχει ήδη ξεκινήσει διαπραγματεύσεις.",
+"also": [],
+"id": "dc7bf2888e6f"
 },
 {
 "title": "Ολυμπιακός: Πώς δουλεύει το δίδυμο Αντόνιο Κορδόν και Τζόφρι Μονκαντά",
@@ -5060,18 +5072,6 @@
 "snippet": "Ο Ολυμπιακός νίκησε ξανά στη SUNEL Arena. Τι αξίζει να κάνει η ΑΕΚ για όσους πλήρωσαν να τη δουν με τη Δόξα Λευκάδας και τον Κολοσσό στα Λιόσια.",
 "also": [],
 "id": "a6a4c1dc2bdc"
-},
-{
-"title": "Σταματέλος: «Κοιτά για εξτρέμ ο Ολυμπιακός, ψάχνονται οι εκπρόσωποι του Μπρούνο»",
-"url": "http://www.sport-fm.gr/article/5170349",
-"source": "sport-fm",
-"source_name": "Sport FM",
-"official": false,
-"published": "2026-12-28T09:00+00:00",
-"sport": "general",
-"snippet": "Το ρεπορτάζ του Ολυμπιακού από τον Νίκο Σταματέλο.",
-"also": [],
-"id": "647ab281129d"
 }
 ]
 }
