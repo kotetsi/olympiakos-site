@@ -1,7 +1,31 @@
 {
-"generated_at": "2027-01-01T12:09:40+00:00",
+"generated_at": "2027-01-01T12:24:46+00:00",
 "count": 400,
 "items": [
+{
+"title": "ΚΑΕ Ολυμπιακός: Οι ευχές για το 2027 (video)",
+"url": "https://www.ertsports.gr/omades/olympiakos/kae-olympiakos-oi-eyxes-gia-to-2027-video/",
+"source": "ertsports",
+"source_name": "ERT Sports",
+"official": false,
+"published": "2027-01-01T12:19+00:00",
+"sport": "basket",
+"snippet": "Η ΚΑΕ Ολυμπιακός με μια ανάρτηση στα Μέσα Κοινωνικής Δικτύωσης ευχήθηκε στους φίλους της ομάδας για την νέα χρονιά και το 2027, αφήνοντας πίσω μια άκρως…",
+"also": [],
+"id": "f0c4398b511f"
+},
+{
+"title": "Ολυμπιακός: Το 2026 του Ντόρσεϊ από τους 37 στην απολογία",
+"url": "https://sportime.gr/olimpiakos/olimpiakos-i-tris-ponti-pou-chrostouse-o-ntorsei-ston-gio-tou-to-2026?utm_source=rss&utm_medium=feed&utm_campaign=feed_all",
+"source": "sportime",
+"source_name": "Sportime",
+"official": false,
+"published": "2027-01-01T12:07+00:00",
+"sport": "general",
+"snippet": "Ο πατέρας που έβαλε 37 στη Ρεάλ και ο παίκτης που έφυγε με εντολή του Ολυμπιακού. Οι δύο βραδιές του Τάιλερ Ντόρσεϊ στο ίδιο γήπεδο.",
+"also": [],
+"id": "2450eb56d78a"
+},
 {
 "title": "Ο Βαγγέλης Μαρινάκης δεν ξέχασε χρονιάρες μέρες ούτε τους οπαδούς της Νότγχαμ",
 "url": "https://www.sdna.gr/podosfairo/1501826_o-baggelis-marinakis-den-xehase-hroniares-meres-oyte-toys-opadoys-tis-notgham",
@@ -5041,38 +5065,6 @@
 "snippet": "Δείτε τα καλύτερα στιγμιότυπα από την εντός έδρας νίκη του Ολυμπιακού επί της Μυκόνου για τη 12η αγωνιστική της Stoiximan GBL.",
 "also": [],
 "id": "a1a7733755ec"
-},
-{
-"title": "Ζιάγκος: «Δεν έχουμε να κρατήσουμε απολύτως τίποτα από αυτό το παιχνίδι»",
-"url": "http://www.sport-fm.gr/article/5170208",
-"source": "sport-fm",
-"source_name": "Sport FM",
-"official": false,
-"published": "2026-12-27T14:33+00:00",
-"sport": "general",
-"snippet": "Ο Ολυμπιακός φιλοξένησε τη Μύκονο, με τους «ερυθρόλευκους» να επικρατούν 82-63. Ο προπονητής των φιλοξενούμενων, Βαγγέλης Ζιάγκος, τόνισε ότι η ομάδα του δεν…",
-"also": [],
-"id": "13f97cb6b977"
-},
-{
-"title": "Μπαρτζώκας: «Ο Λόιντ ήθελε πάρα πολύ να έρθει στην ομάδα»",
-"url": "https://www.ertsports.gr/mpasket/mpartzokas-o-loint-ithele-para-poly-na-erthei-stin-omada/",
-"source": "ertsports",
-"source_name": "ERT Sports",
-"official": false,
-"published": "2026-12-27T14:16+00:00",
-"sport": "basket",
-"snippet": "Ο Τζόρνταν Λόιντ ήταν το επίκεντρο στις δηλώσεις του Γιώργου Μπαρτζώκα στην συνέντευξη Τύπου της αναμέτρησης του Ολυμπιακού απέναντι στην Μύκονο και τη νίκη…",
-"also": [
-{
-"source": "sport-fm",
-"source_name": "Sport FM",
-"url": "http://www.sport-fm.gr/article/5170207",
-"title": "Μπαρτζώκας: «Σημαντικό ότι ο Λόιντ ήθελε πολύ να έρθει στον Ολυμπιακό»",
-"published": "2026-12-27T14:28+00:00"
-}
-],
-"id": "c3f304d423c5"
 }
 ]
 }
