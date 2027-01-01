@@ -1,7 +1,31 @@
 {
-"generated_at": "2027-01-01T11:24:18+00:00",
+"generated_at": "2027-01-01T11:39:25+00:00",
 "count": 400,
 "items": [
+{
+"title": "Ολυμπιακός: Ουκρανικό δημοσίευμα για το μέλλον του Γιάρεμτσουκ!",
+"url": "https://www.novasports.gr/sport/podosfairo/event/super-league-1/article/15319697/olympiakos-oukraniko-dimosieyma-gia-to-mellon-tou-giaremtsouk/",
+"source": "novasports",
+"source_name": "Novasports",
+"official": false,
+"published": "2027-01-01T11:33+00:00",
+"sport": "football",
+"snippet": "Εξελίξεις για το μέλλον του Ρόμαν Γιάρεμτσουκ στον Ολυμπιακό, σύμφωνα με δημοσίευμα από την Ουκρανία. Όπως υποστηρίζει το «sport.ua», ο 31χρονος σέντερ φορ…",
+"also": [],
+"id": "86363fa1bff8"
+},
+{
+"title": "ΚΑΕ Ολυμπιακός: Η ανάρτηση για το 2027 (vid)",
+"url": "https://www.gazzetta.gr/basketball/euroleague/2599483/kae-olympiakos-i-anartisi-gia-2027-vid",
+"source": "gazzetta",
+"source_name": "Gazzetta",
+"official": false,
+"published": "2027-01-01T11:28+00:00",
+"sport": "basket",
+"snippet": "Η ανάρτηση - καλωσόρισμα της ΚΑΕ Ολυμπιακός στο 2027.",
+"also": [],
+"id": "60096fd70efe"
+},
 {
 "title": "Οι ευχές των “ερυθρόλευκων” παικτών για το 2027 (video)",
 "url": "https://www.ertsports.gr/omades/olympiakos/oi-eyxes-ton-erythroleykon-paikton-gia-to-2027-video/",
@@ -5049,30 +5073,6 @@
 "snippet": "Ο Γιώργος Μπαρτζώκας αποκάλυψε πότε υπολογίζει τον Τζόρνταν Λόιντ στον Ολυμπιακό και εξήγησε τους λόγους της μεταγραφικής επιλογής του.",
 "also": [],
 "id": "522e1994b560"
-},
-{
-"title": "Μπαρτζώκας για το ντεμπούτο του Λόιντ: «Αυτά στον Ολυμπιακό δε γίνονται» – Αποκάλυψε το παιχνίδι",
-"url": "https://sportday.gr/basket/369843_mpartzokas-gia-to-ntempouto-tou-loint-afta-ston-olympiako-de-ginontai-apokalypse-to-paichnidi.html",
-"source": "sportday",
-"source_name": "Sportday",
-"official": false,
-"published": "2026-12-27T13:34+00:00",
-"sport": "basket",
-"snippet": "Ο Γιώργος Μπαρτζώκας ήταν... κάθετος για το ντεμπούτο του Τζόρνταν Λόιντ, ενώ αναφέρθηκε και στο τι θα προσφέρει στην ομάδα.",
-"also": [],
-"id": "8f2b9821cef4"
-},
-{
-"title": "Ολυμπιακός – Μύκονος 82-63: Τα highlights της νίκης των «ερυθρολεύκων»",
-"url": "https://sportday.gr/video/369844_olympiakos-mykonos-82-63-ta-highlights-tis-nikis-ton-erythrolefkon.html",
-"source": "sportday",
-"source_name": "Sportday",
-"official": false,
-"published": "2026-12-27T13:11+00:00",
-"sport": "basket",
-"snippet": "",
-"also": [],
-"id": "6c1621cd0d4c"
 }
 ]
 }
