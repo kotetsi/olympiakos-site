@@ -1,7 +1,31 @@
 {
-"generated_at": "2027-01-01T16:58:30+00:00",
+"generated_at": "2027-01-01T17:13:38+00:00",
 "count": 400,
 "items": [
+{
+"title": "Εντζάι για τη μεταγραφή του στον Ολυμπιακό: «Άκουγα να λένε ποιος είναι αυτός»",
+"url": "https://www.metrosport.gr/entzai-gia-ti-metagrafi-toy-ston-olympiako-akoyga-na-lene-poios-einai-aytos-1338904",
+"source": "metrosport",
+"source_name": "Metrosport",
+"official": false,
+"published": "2027-01-01T17:05+00:00",
+"sport": "football",
+"snippet": "Για την παρουσία του στον Ολυμπιακό και τον τρόπο με τον οποίο έχει αλλάξει η αντιμετώπιση του κόσμου προς το πρόσωπό του μίλησε ο Εμπάι Εντζάι, σε ...",
+"also": [],
+"id": "a78667772123"
+},
+{
+"title": "Ολυμπιακός: Η πρόταση για τον Αντρέ Λουίζ και η Νάπολι",
+"url": "https://sportime.gr/podosfairo/olimpiakos-i-protasi-gia-ton-antre-louiz-ke-i-napoli?utm_source=rss&utm_medium=feed&utm_campaign=feed_all",
+"source": "sportime",
+"source_name": "Sportime",
+"official": false,
+"published": "2027-01-01T17:02+00:00",
+"sport": "football",
+"snippet": "Το παρασκήνιο της μεταγραφής του Αντρέ Λουίζ στη Νάπολι και οι προσπάθειες του Ολυμπιακού και της Νότιγχαμ Φόρεστ για τον 20χρονο Βραζιλιάνο",
+"also": [],
+"id": "bb8279ea2f66"
+},
 {
 "title": "Ολυμπιακός: Μακάρι να μη λείψουν Άλεκ Πίτερς και Τάιλερ Ντόρσεϊ",
 "url": "https://sportime.gr/basket/olimpiakos-makari-na-mi-lipsoun-alek-piters-ke-tailer-ntorsei?utm_source=rss&utm_medium=feed&utm_campaign=feed_all",
@@ -5040,30 +5064,6 @@
 "snippet": "Δείτε στη σημερινή εκπομπή με τον Βασίλη Βέργη, ζωντανά για όλα ο νέος πρόεδρος της ΕΟΚ, Παναγιώτης Φασούλας, ο απόηχος της νίκης του Παναθηναϊκού...",
 "also": [],
 "id": "f174c7c4f1a0"
-},
-{
-"title": "«Δεν θα απαντήσει ο Ολυμπιακός στις δηλώσεις Μεντιλίμπαρ, αναμονή για τις μεταγραφικές κινήσεις» (audio)",
-"url": "https://www.ertsports.gr/era-spor/den-tha-apantisei-o-olympiakos-stis-diloseis-mentilimpar-anamoni-gia-tis-metagrafikes-kiniseis-audio/",
-"source": "ertsports",
-"source_name": "ERT Sports",
-"official": false,
-"published": "2026-12-28T07:38+00:00",
-"sport": "football",
-"snippet": "O πρώην προπονητής του Ολυμπιακού Χοσέ Λουίς Μεντιλίμπαρ σε δηλώσεις του παραδέχτηκε πως οι Πειραιώτες του έκαναν παρεμβάσεις, όμως η διοίκηση δεν θα του…",
-"also": [],
-"id": "d667ec421ebe"
-},
-{
-"title": "Ολυμπιακός: Τι ποσοστό κράτησε για τον Μπρούνο η Μποαβίστα",
-"url": "https://sportime.gr/olimpiakos/olympiakos-mprouno-oniemaetsi-mpoavista-pososto-yperaxia?utm_source=rss&utm_medium=feed&utm_campaign=feed_all",
-"source": "sportime",
-"source_name": "Sportime",
-"official": false,
-"published": "2026-12-28T07:05+00:00",
-"sport": "general",
-"snippet": "Ο Ολυμπιακός αγόρασε τον Μπρούνο Ονιεμαέτσι με 2,5 εκατ. ευρώ. Η ανακοίνωση της Μποαβίστα εξηγεί πότε και πώς υπολογίζεται το ποσοστό της σε πώληση.",
-"also": [],
-"id": "203bfe28383b"
 }
 ]
 }
