@@ -1,7 +1,31 @@
 {
-"generated_at": "2027-01-01T17:59:01+00:00",
+"generated_at": "2027-01-01T18:14:07+00:00",
 "count": 400,
 "items": [
+{
+"title": "Ολυμπιακός: Πώς δουλεύει το δίδυμο Αντόνιο Κορδόν και Τζόφρι Μονκαντά",
+"url": "https://sportime.gr/podosfairo/olimpiakos-pos-doulevi-to-didimo-antonio-kordon-ke-tzofri-monkanta?utm_source=rss&utm_medium=feed&utm_campaign=feed_all",
+"source": "sportime",
+"source_name": "Sportime",
+"official": false,
+"published": "2027-01-01T18:03+00:00",
+"sport": "football",
+"snippet": "Ο Αντόνιο Κορδόν και ο Τζόφρι Μονκαντά συντονίζουν τον μεταγραφικό σχεδιασμό του Ολυμπιακού. Οι αρμοδιότητές τους και η συνεργασία με τη διοίκηση.",
+"also": [],
+"id": "da66eddce610"
+},
+{
+"title": "Ολυμπιακός: Επανέρχεται στο μεταγραφικό προσκήνιο ο Νικολάς Ντομίνγκες της Νότιγχαμ",
+"url": "https://www.sdna.gr/podosfairo/1501932_olympiakos-epanerhetai-sto-metagrafiko-proskinio-o-nikolas-ntomingkes-tis",
+"source": "sdna",
+"source_name": "SDNA",
+"official": false,
+"published": "2027-01-01T18:01+00:00",
+"sport": "football",
+"snippet": "Το όνομα του Νικολάς Ντομίνγκες συνδέεται εκ νέου με τον Ολυμπιακό, την ώρα που ενδιαφέρον για τον Αργεντινό μέσο φέρεται να έχει εκδηλώσει και η...",
+"also": [],
+"id": "5c6c89800c90"
+},
 {
 "title": "Μίλησε με τον ατζέντη του ο Γιάρεμτσουκ - Αλλάζει στάση ο Ολυμπιακός",
 "url": "https://www.sdna.gr/monimes-stiles/paraskinia/1501929_milise-me-ton-atzenti-toy-o-giaremtsoyk-allazei-stasi-o",
@@ -5048,30 +5072,6 @@
 "snippet": "Ο Ταϊρίκ Τζόουνς περιμένει την πρώτη συμμετοχή του στη φετινή GBL. Πώς συνδέεται η απόφαση του Μπαρτζώκα στο ΟΑΚΑ με τη θέση του Τζόρνταν Λόιντ.",
 "also": [],
 "id": "9bd454b142fb"
-},
-{
-"title": "EuroLeague: Ελληνική υπόθεση η κορυφή της Ευρώπης: Ολυμπιακός, Παναθηναϊκός και Βεζένκοφ τα μεγάλα φαβορί!",
-"url": "https://www.sdna.gr/stoihima/1500741_euroleague-elliniki-ypothesi-i-koryfi-tis-eyropis-olympiakos-panathinaikos-kai",
-"source": "sdna",
-"source_name": "SDNA",
-"official": false,
-"published": "2026-12-28T08:43+00:00",
-"sport": "basket",
-"snippet": "Θα είναι το 2027 η χρονιά του ελληνικού μπάσκετ; Ολυμπιακός και Παναθηναϊκός φιγουράρουν στις δύο πρώτες θέσεις των...",
-"also": [],
-"id": "b977d674b61f"
-},
-{
-"title": "Ολυμπιακός: Στη λίστα του Γκατούζο ο Πιρόλα",
-"url": "https://www.novasports.gr/sport/podosfairo/event/super-league-1/article/15313120/olympiakos-sti-lista-tou-gkatouzo-o-pirola/",
-"source": "novasports",
-"source_name": "Novasports",
-"official": false,
-"published": "2026-12-28T08:31+00:00",
-"sport": "football",
-"snippet": "Ο Ιταλός τεχνικός φέρεται να έδωσε τη συγκατάθεσή του για να προχωρήσουν οι διαπραγματεύσεις των «λατσιάλι» με τον Ολυμπιακό, για την αγορά του συμπατριώτη του…",
-"also": [],
-"id": "14e78665d287"
 }
 ]
 }
