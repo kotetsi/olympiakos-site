@@ -1,7 +1,31 @@
 {
-"generated_at": "2027-01-01T14:11:11+00:00",
+"generated_at": "2027-01-01T14:26:36+00:00",
 "count": 400,
 "items": [
+{
+"title": "Ολυμπιακός: Η εντολή του Αλγουαθίλ για τις μεταγραφές",
+"url": "https://sportday.gr/podosfairo/370238_olympiakos-i-entoli-tou-algouathil-gia-tis-metagrafes.html",
+"source": "sportday",
+"source_name": "Sportday",
+"official": false,
+"published": "2027-01-01T14:18+00:00",
+"sport": "football",
+"snippet": "Ο Ολυμπιακός κινείται έντονα στην αγορά για την ενίσχυση του με τον Ιμανόλ Αλγουαθίλ να έχει δώσει το πλάνο, σε συνεργασία με Κορδόν, Μονκαντά, διοίκηση, που…",
+"also": [],
+"id": "83cab5791de7"
+},
+{
+"title": "Ολυμπιακός – Η δοκιμή που αξίζει ο Ζουγλής στο Ρέντη",
+"url": "https://sportime.gr/olimpiakos/olimpiakos-valte-apenanti-ston-zougli-ton-tiknizan?utm_source=rss&utm_medium=feed&utm_campaign=feed_all",
+"source": "sportime",
+"source_name": "Sportime",
+"official": false,
+"published": "2027-01-01T14:12+00:00",
+"sport": "football",
+"snippet": "Τι έκανε ο Νίκος Ζουγλής στα δύο παιχνίδια του Ολυμπιακού Κ23 με τον ΠΑΟΚ Β΄ και γιατί αξίζει να αλλάξει ο προσωπικός του αντίπαλος στο Ρέντη.",
+"also": [],
+"id": "5fee1b2c9210"
+},
 {
 "title": "Η δύσκολη απόφαση που έχει να πάρει ο Ολυμπιακός με τον Γιάρεμτσουκ…",
 "url": "https://sportime.gr/podosfairo/i-diskoli-apofasi-pou-echi-na-pari-o-olimpiakos-me-ton-giaremtsouk?utm_source=rss&utm_medium=feed&utm_campaign=feed_all",
@@ -215,7 +239,7 @@
 "source": "sport-fm",
 "source_name": "Sport FM",
 "url": "http://www.sport-fm.gr/article/5171044",
-"title": "Εντζάι: «Όταν ήρθα στον Ολυμπιακός έλεγαν \"ποιος είναι αυτός\", τώρα όλοι με αγαπούν»!",
+"title": "Εντζάι: «Όταν ήρθα στον Ολυμπιακό έλεγαν \"ποιος είναι αυτός\", τώρα όλοι με αγαπούν»!",
 "published": "2027-01-01T10:49+00:00"
 },
 {
@@ -5041,30 +5065,6 @@
 "snippet": "Δείτε πώς διαμορφώθηκε η βαθμολογία της GBL, μετά την ολοκλήρωση της 12ης αγωνιστικής.",
 "also": [],
 "id": "6fb8a9118ae2"
-},
-{
-"title": "Ολυμπιακός: Οι έξι βαθμοί που χάθηκαν μετά το 70' και οι απαντήσεις που καλείται να δώσει ο Ιμανόλ",
-"url": "https://www.sdna.gr/podosfairo/1500589_olympiakos-oi-exi-bathmoi-poy-hathikan-meta-70-kai-oi-apantiseis-poy-kaleitai-na",
-"source": "sdna",
-"source_name": "SDNA",
-"official": false,
-"published": "2026-12-27T18:02+00:00",
-"sport": "football",
-"snippet": "Έξι βαθμούς έχει χάσει ο Ολυμπιακός μετά το 70' ενώ προηγούνταν στο σκορ, όσους ακριβώς απέχει από την κορυφή. Ένα πρόβλημα στο οποίο καλείται να...",
-"also": [],
-"id": "5a2c5494d796"
-},
-{
-"title": "Ολυμπιακός: Σε φουλ ρυθμούς δουλεύει στο Μαρόκο για το come back του ο Ελ Καμπί",
-"url": "https://www.gazzetta.gr/football/superleague/2598288/olympiakos-se-foyl-rythmoys-doyleyei-sto-maroko-gia-come-back-toy-o-el",
-"source": "gazzetta",
-"source_name": "Gazzetta",
-"official": false,
-"published": "2026-12-27T17:18+00:00",
-"sport": "football",
-"snippet": "Ο διεθνής Μαροκινός φορ του Ολυμπιακού βρίσκεται στην πατρίδα του και υπάρχει ακόμα η εκτίμηση ότι μπορεί να γυρίσει στη δράση πριν τον Μάρτιο.",
-"also": [],
-"id": "f4ccd81d0d05"
 }
 ]
 }
