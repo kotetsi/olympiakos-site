@@ -1,7 +1,19 @@
 {
-"generated_at": "2027-01-01T18:14:07+00:00",
+"generated_at": "2027-01-01T18:29:16+00:00",
 "count": 400,
 "items": [
+{
+"title": "EuroLeague: Πόσο άλλαξε η βαθμολογία σε σχέση με πέρυσι, πού είναι Ολυμπιακός και Παναθηναϊκός",
+"url": "https://www.gazzetta.gr/basketball/euroleague/2599541/euroleague-poso-allaxe-i-bathmologia-se-shesi-me-perysi-poy-einai",
+"source": "gazzetta",
+"source_name": "Gazzetta",
+"official": false,
+"published": "2027-01-01T18:26+00:00",
+"sport": "basket",
+"snippet": "Η EuroLeague έκανε γνωστή τη βαθμολογία σε σχέση με πέρυσι. Πού βρίσκονται Ολυμπιακός και Παναθηναϊκός σήμερα.",
+"also": [],
+"id": "386dbc42cd9a"
+},
 {
 "title": "Ολυμπιακός: Πώς δουλεύει το δίδυμο Αντόνιο Κορδόν και Τζόφρι Μονκαντά",
 "url": "https://sportime.gr/podosfairo/olimpiakos-pos-doulevi-to-didimo-antonio-kordon-ke-tzofri-monkanta?utm_source=rss&utm_medium=feed&utm_campaign=feed_all",
@@ -5060,18 +5072,6 @@
 "snippet": "Το ρεπορτάζ του Ολυμπιακού από τον Νίκο Σταματέλο.",
 "also": [],
 "id": "647ab281129d"
-},
-{
-"title": "Ολυμπιακός: Τι σημαίνει για τον Λόιντ αν παίξει ο Τζόουνς",
-"url": "https://sportime.gr/olimpiakos/olympiakos-loynt-tzoouns-oktada-gbl?utm_source=rss&utm_medium=feed&utm_campaign=feed_all",
-"source": "sportime",
-"source_name": "Sportime",
-"official": false,
-"published": "2026-12-28T08:47+00:00",
-"sport": "basket",
-"snippet": "Ο Ταϊρίκ Τζόουνς περιμένει την πρώτη συμμετοχή του στη φετινή GBL. Πώς συνδέεται η απόφαση του Μπαρτζώκα στο ΟΑΚΑ με τη θέση του Τζόρνταν Λόιντ.",
-"also": [],
-"id": "9bd454b142fb"
 }
 ]
 }
