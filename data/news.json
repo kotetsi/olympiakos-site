@@ -1,7 +1,19 @@
 {
-"generated_at": "2027-01-01T13:10:39+00:00",
+"generated_at": "2027-01-01T13:25:49+00:00",
 "count": 400,
 "items": [
+{
+"title": "Ολυμπιακός – Ντάνστον και Τζόουνς σε ρόλο Βεζένκοφ",
+"url": "https://sportime.gr/olimpiakos/olimpiakos-o-bartzokas-kalipse-to-keno-tou-vezenkof-me-dio-senter?utm_source=rss&utm_medium=feed&utm_campaign=feed_all",
+"source": "sportime",
+"source_name": "Sportime",
+"official": false,
+"published": "2027-01-01T13:09+00:00",
+"sport": "general",
+"snippet": "Ο Μπαρτζώκας έβαλε δύο σέντερ στη θέση του Βεζένκοφ. Πήρε τρίποντα από τον Ντάνστον και επιθετικά ριμπάουντ από τον Τζόουνς. Τι σημαίνει αυτό για τον Εντζάι.",
+"also": [],
+"id": "ac720c702c9c"
+},
 {
 "title": "Ολυμπιακός: «Το 2026 δεν θα το ξεχάσουμε ποτέ!»",
 "url": "https://www.novasports.gr/sport/mpasket/event/euroleague/article/15319724/olympiakos-to-2026-den-tha-to-ksexasoume-pote/",
@@ -5053,18 +5065,6 @@
 "snippet": "Ο Ολυμπιακός έκανε διερευνητική επαφή για τον Ντιέγκο Καμπίγιο της Τσίβας, με την υψηλή ρήτρα και τη στάση του παίκτη να δυσκολεύουν την υπόθεση.",
 "also": [],
 "id": "8513155abb78"
-},
-{
-"title": "Ολυμπιακός: Τι συνέβη τις δύο φορές που βρέθηκε στο -6 ή χαμηλότερα στο τέλος του έτους",
-"url": "https://www.sdna.gr/podosfairo/1500555_olympiakos-ti-synebi-tis-dyo-fores-poy-brethike-sto-6-i-hamilotera-sto-telos-toy",
-"source": "sdna",
-"source_name": "SDNA",
-"official": false,
-"published": "2026-12-27T15:10+00:00",
-"sport": "football",
-"snippet": "Ο Ολυμπιακός αποχαιρετά το 2026 στο -6 από την κορυφή και καλείται να πετύχει κάτι που δεν έχει καταφέρει ποτέ στον 21ο αιώνα: να κατακτήσει το...",
-"also": [],
-"id": "f9c87c4455ea"
 }
 ]
 }
