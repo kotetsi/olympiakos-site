@@ -642,5 +642,20 @@
   "b_team": false,
   "comp": "CEV Challenge Cup 2027",
   "round": "Φάση των 32, 2η Αγωνιστική Ανδρών"
+ },
+ "2027-01-07-real-madritis-olympiakos": {
+  "title": "Ρεάλ Μαδρίτης - Ολυμπιακός",
+  "home": "Ρεάλ Μαδρίτης",
+  "away": "Ολυμπιακός",
+  "opp": "Ρεάλ Μαδρίτης",
+  "oly_home": false,
+  "start": "2027-01-07T19:45+00:00",
+  "channels": [
+   "Novasports Prime"
+  ],
+  "sport": "basket",
+  "b_team": false,
+  "comp": "EuroLeague 2026/27",
+  "round": ""
  }
 }
