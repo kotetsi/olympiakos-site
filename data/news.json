@@ -1,18 +1,42 @@
 {
-"generated_at": "2027-01-01T17:28:45+00:00",
+"generated_at": "2027-01-01T17:43:51+00:00",
 "count": 400,
 "items": [
+{
+"title": "EuroLeague Power Rankings: Στην κορυφή ο Ολυμπιακός, 5ος ο Παναθηναϊκός – Οι πρωτοχρονιάτικες ευχές της διοργάνωσης",
+"url": "https://www.novasports.gr/sport/mpasket/event/euroleague/article/15320022/euroleague-power-rankings-stin-koryfi-o-olympiakos-5os-o-panathinaikos-oi-protoxroniatikes-eyxes-tis-diorganosis/",
+"source": "novasports",
+"source_name": "Novasports",
+"official": false,
+"published": "2027-01-01T17:34+00:00",
+"sport": "basket",
+"snippet": "Με την αλλαγή του χρόνου και 20 αγωνιστικές στο ενεργητικό της, η EuroLeague αποτυπώνει τις νέες ισορροπίες στα πρώτα Power Rankings του 2027. Ο Ολυμπιακός…",
+"also": [],
+"id": "4c7dd3631bc4"
+},
 {
 "title": "Τα... πρωτοχρονιάτικα power rankings της Euroleague: Πρώτος ο Ολυμπιακός, στην 5η θέση ο Παναθηναϊκός",
 "url": "http://www.sport-fm.gr/article/5171094",
 "source": "sport-fm",
 "source_name": "Sport FM",
 "official": false,
-"published": "2027-01-01T17:24+00:00",
+"published": "2027-01-01T17:26+00:00",
 "sport": "basket",
 "snippet": "Η Euroleague δημοσίευσε τα ανανεωμένα power rankings για τη σεζόν, με τον Ολυμπιακό να βρίσκεται στην 1η θέση και τον Παναθηναϊκό να πέφτει στην 5η.",
 "also": [],
 "id": "b15786026fa8"
+},
+{
+"title": "Ολυμπιακός: Ο Ρόμαν Γιάρεμτσουκ ψάχνει ομάδα σε δύο χώρες",
+"url": "https://sportime.gr/podosfairo/olimpiakos-o-roman-giaremtsouk-psachni-omada-se-dio-chores?utm_source=rss&utm_medium=feed&utm_campaign=feed_all",
+"source": "sportime",
+"source_name": "Sportime",
+"official": false,
+"published": "2027-01-01T17:23+00:00",
+"sport": "football",
+"snippet": "Ο Ρόμαν Γιάρεμτσουκ εξετάζει επιλογές σε Βέλγιο και Ολλανδία, με τον Ολυμπιακό να δίνει προτεραιότητα στην πώληση αντί του δανεισμού.",
+"also": [],
+"id": "0b8a122e9ede"
 },
 {
 "title": "Εντζάι για τη μεταγραφή του στον Ολυμπιακό: «Άκουγα να λένε ποιος είναι αυτός»",
@@ -5048,30 +5072,6 @@
 "snippet": "Γαλλικά δημοσιεύματα συνδέουν Ολυμπιακό και Παναθηναϊκό με τον Μούσα Αλ Τάμαρι, ο οποίος εξετάζει την αποχώρησή του από τη Ρεν τον Ιανουάριο.",
 "also": [],
 "id": "b3069f055624"
-},
-{
-"title": "Ολυμπιακός: Τι να ζητήσει για τον Πιρόλα από τη Λάτσιο",
-"url": "https://sportime.gr/olimpiakos/olympiakos-pirola-deuteri-opsion-latsio?utm_source=rss&utm_medium=feed&utm_campaign=feed_all",
-"source": "sportime",
-"source_name": "Sportime",
-"official": false,
-"published": "2026-12-28T08:03+00:00",
-"sport": "general",
-"snippet": "Ο Ολυμπιακός ανανέωσε με τον Λορέντσο Πιρόλα έως το 2028. Πώς η οψιόν επέκτασης για άλλον έναν χρόνο αλλάζει τη συζήτηση για δανεισμό στη Λάτσιο.",
-"also": [],
-"id": "e7f8ba72e483"
-},
-{
-"title": "«Χαλασμός» σε πέντε θέσεις τον Γενάρη - Τα στοιχεία που φέρνει ο Λόιντ | ΟΣΦΠ Q&A by Interwetten",
-"url": "https://www.gazzetta.gr/football/superleague/2598465/halasmos-se-pente-theseis-ton-genari-ta-stoiheia-poy-fernei-o-loint",
-"source": "gazzetta",
-"source_name": "Gazzetta",
-"official": false,
-"published": "2026-12-28T08:00+00:00",
-"sport": "football",
-"snippet": "Συντονιστείτε στις 15:45 στο QnA του Ολυμπιακού με τους Αλέξη Βιρβίλη και Παναγιώτη Ραμαντάνη να απαντούν σε όλες τις ερωτήσεις των φιλάθλων των «Ερυθρόλευκων».",
-"also": [],
-"id": "560f5d31a361"
 }
 ]
 }
