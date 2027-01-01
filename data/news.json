@@ -1,5 +1,5 @@
 {
-"generated_at": "2027-01-01T05:50:35+00:00",
+"generated_at": "2027-01-01T06:05:42+00:00",
 "count": 400,
 "items": [
 {
@@ -206,7 +206,15 @@
 "published": "2026-12-31T17:36+00:00",
 "sport": "general",
 "snippet": "Ο Ολυμπιακός φέρεται να συνεχίζει να πιέζει για τον Ρότζερ Ινόχο, έχοντας καταθέσει δύο προτάσεις στην Εσπανιόλ, η οποία παραπέμπει στη ρήτρα των 25 εκατ. ευρώ.",
-"also": [],
+"also": [
+{
+"source": "sdna",
+"source_name": "SDNA",
+"url": "https://www.sdna.gr/podosfairo/1501770_dyo-protaseis-gia-ton-inoho-o-olympiakos-epimenei-sti-ritra-i-espaniol",
+"title": "«Δύο προτάσεις για τον Ινόχο ο Ολυμπιακός – Επιμένει στη ρήτρα η Εσπανιόλ»",
+"published": "2027-01-01T05:56+00:00"
+}
+],
 "id": "5920b14c657b"
 },
 {
