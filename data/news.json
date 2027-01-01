@@ -1,7 +1,31 @@
 {
-"generated_at": "2027-01-01T15:57:22+00:00",
+"generated_at": "2027-01-01T16:12:52+00:00",
 "count": 400,
 "items": [
+{
+"title": "«Ολυμπιακός και Ρίβερ Πλέιτ εξετάζουν την περίπτωση του Ντομίνγκες της Νότιγχαμ»",
+"url": "http://www.sport-fm.gr/article/5171086",
+"source": "sport-fm",
+"source_name": "Sport FM",
+"official": false,
+"published": "2027-01-01T16:09+00:00",
+"sport": "general",
+"snippet": "Δημοσιεύματα από το εξωτερικό μπλέκουν το όνομα του Ολυμπιακού, αλλά και της Ρίβερ Πλέιτ, με τον Νικολάς Ντομίνγκες της Νότιγχαμ Φόρεστ.",
+"also": [],
+"id": "7054d1c45844"
+},
+{
+"title": "Ολυμπιακός: Ο Ορμπελίν Πινέδα και το «μόνο ΑΕΚ»",
+"url": "https://sportime.gr/podosfairo/olimpiakos-o-ormpelin-pineda-ke-to-mono-aek?utm_source=rss&utm_medium=feed&utm_campaign=feed_all",
+"source": "sportime",
+"source_name": "Sportime",
+"official": false,
+"published": "2027-01-01T16:04+00:00",
+"sport": "football",
+"snippet": "Ο Ορμπελίν Πινέδα θέλει να επιστρέψει στην Ελλάδα, με την ΑΕΚ να έχει ξεχωριστή θέση στην καρδιά του και τον Ολυμπιακό στο μεταγραφικό κάδρο",
+"also": [],
+"id": "5ac6486bc970"
+},
 {
 "title": "Τομ Φίνεϊ: Ο υδραυλικός που έγινε θρύλος του αγγλικού ποδοσφαίρου χωρίς να κατακτήσει κανέναν τίτλο",
 "url": "https://sportday.gr/podosfairo/370232_tom-finei-o-ydravlikos-pou-egine-thrylos-tou-anglikou-podosfairou-choris-na-kataktisei-kanenan-titlo.html",
@@ -5040,30 +5064,6 @@
 "snippet": "Ο Μούσα Αλ-Τάμαρι φέρεται να βρίσκεται στο στόχαστρο του Ολυμπιακού και του Παναθηναϊκού, ενώ η Ρεν θέλει να τον αντικαταστήσει με τον Ζούρικο Νταβιτασβίλι που…",
 "also": [],
 "id": "f4e17e8d37e4"
-},
-{
-"title": "Ολυμπιακός: Ο Νους και ο +1 εξτρέμ, τα δεδομένα για μπακ και χαφ",
-"url": "http://www.sport-fm.gr/article/5170309",
-"source": "sport-fm",
-"source_name": "Sport FM",
-"official": false,
-"published": "2026-12-28T06:39+00:00",
-"sport": "football",
-"snippet": "Ο Ολυμπιακός ξεκαθαρίζει τους μεταγραφικούς του στόχους και κινείται για τη χειμερινή του ενίσχυση.",
-"also": [],
-"id": "1047171e4b9a"
-},
-{
-"title": "Ολυμπιακός: Το πάγιο μεταγραφικό ρίσκο των «ερυθρόλευκων»",
-"url": "https://sportday.gr/podosfairo/369814_olympiakos-to-pagio-metagrafiko-risko-ton-erythrolefkon.html",
-"source": "sportday",
-"source_name": "Sportday",
-"official": false,
-"published": "2026-12-28T06:30+00:00",
-"sport": "football",
-"snippet": "Ο Ολυμπιακός έχει αποφασίσει πως δε θα «ξεφορτώνεται». Οι περιπτώσεις των Μπρούνο και Κλέιτον...",
-"also": [],
-"id": "ca64f8ce6e99"
 }
 ]
 }
