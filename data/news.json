@@ -1,7 +1,19 @@
 {
-"generated_at": "2027-01-01T20:00:10+00:00",
+"generated_at": "2027-01-01T20:15:19+00:00",
 "count": 400,
 "items": [
+{
+"title": "Ολυμπιακός: Ο Ρότζερ Ινόχο δεν θέλει Σαουδική Αραβία",
+"url": "https://sportime.gr/podosfairo/olimpiakos-o-rotzer-inocho-den-theli-saoudiki-aravia?utm_source=rss&utm_medium=feed&utm_campaign=feed_all",
+"source": "sportime",
+"source_name": "Sportime",
+"official": false,
+"published": "2027-01-01T19:58+00:00",
+"sport": "football",
+"snippet": "Ο Ολυμπιακός επιμένει για τον Ρότζερ Ινόχο, με την Εσπανιόλ να έχει απορρίψει δύο προτάσεις και τον παίκτη να απορρίπτει τη Σαουδική Αραβία.",
+"also": [],
+"id": "1c4a80f3a667"
+},
 {
 "title": "Ολυμπιακός: Το +21,3 και η μεγαλύτερη άνοδος στη EuroLeague",
 "url": "https://sportime.gr/basket/olimpiakos-to-213-ke-i-megaliteri-anodos-sti-euroleague?utm_source=rss&utm_medium=feed&utm_campaign=feed_all",
@@ -5060,18 +5072,6 @@
 "snippet": "Σύμφωνα με δημοσιεύματα, οι Πειραιώτες έχουν ξεχωρίσει την περίπτωση του Ιορδανού μεσοεπιθετικού, ο οποίος τη φετινή σεζόν μετράει ένα γκολ και πέντε ασίστ σε…",
 "also": [],
 "id": "784f4f080940"
-},
-{
-"title": "Παναθηναϊκός: Σέντερ και μετά το ντέρμπι με Ολυμπιακό",
-"url": "https://sportime.gr/panathinaikos/panathinaikos-obrantovits-senter-olympiakos-euroleague?utm_source=rss&utm_medium=feed&utm_campaign=feed_all",
-"source": "sportime",
-"source_name": "Sportime",
-"official": false,
-"published": "2026-12-28T09:40+00:00",
-"sport": "basket",
-"snippet": "Ο Ζέλικο Ομπράντοβιτς έχει χρόνο να δει Λεσόρ και Φαλ απέναντι στον Ολυμπιακό. Τι λήγει σήμερα για όποιον σέντερ κοιτάζει ο Παναθηναϊκός στην Ευρωλίγκα.",
-"also": [],
-"id": "d3ad2aae164a"
 }
 ]
 }
