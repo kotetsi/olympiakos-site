@@ -1,7 +1,31 @@
 {
-"generated_at": "2027-01-01T11:39:25+00:00",
+"generated_at": "2027-01-01T11:54:31+00:00",
 "count": 400,
 "items": [
+{
+"title": "Ο Βαγγέλης Μαρινάκης δεν ξέχασε χρονιάρες μέρες ούτε τους οπαδούς της Νότγχαμ",
+"url": "https://www.sdna.gr/podosfairo/1501826_o-baggelis-marinakis-den-xehase-hroniares-meres-oyte-toys-opadoys-tis-notgham",
+"source": "sdna",
+"source_name": "SDNA",
+"official": false,
+"published": "2027-01-01T11:48+00:00",
+"sport": "football",
+"snippet": "Ο Βαγγέλης Μαρινάκης μετά το μήνυμα που απηύθυνε στους οπαδούς του Ολυμπιακού και στο νέο «Καραϊσκάκη», απηύθυνε μήνυμα και σε αυτούς της Νότιγχαμ...",
+"also": [],
+"id": "20d82da66d2a"
+},
+{
+"title": "ΚΑΕ Ολυμπιακός: «Το 2026 δεν θα το ξεχάσουμε ποτέ - Υποδεχόμαστε το 2027 με αισιοδοξία και πολλά όνειρα»",
+"url": "http://www.sport-fm.gr/article/5171050",
+"source": "sport-fm",
+"source_name": "Sport FM",
+"official": false,
+"published": "2027-01-01T11:46+00:00",
+"sport": "general",
+"snippet": "Η ΚΑΕ Ολυμπιακός, με μία ανάρτησή της στα social media, αποχαιρέτησε το 2026 και υποδέχθηκε με αισιοδοξία και χαρά το νέο έτος.",
+"also": [],
+"id": "da3914ca17b3"
+},
 {
 "title": "Ολυμπιακός: Ουκρανικό δημοσίευμα για το μέλλον του Γιάρεμτσουκ!",
 "url": "https://www.novasports.gr/sport/podosfairo/event/super-league-1/article/15319697/olympiakos-oukraniko-dimosieyma-gia-to-mellon-tou-giaremtsouk/",
@@ -5049,30 +5073,6 @@
 }
 ],
 "id": "c3f304d423c5"
-},
-{
-"title": "Χολ: «Τρομερός παίκτης και άνθρωπος ο Λόιντ, αυτό μας νοιάζει στον Ολυμπιακό»",
-"url": "http://www.sport-fm.gr/article/5170204",
-"source": "sport-fm",
-"source_name": "Sport FM",
-"official": false,
-"published": "2026-12-27T13:56+00:00",
-"sport": "football",
-"snippet": "Για την απόδοσή του στη νίκη του Ολυμπιακού επί της Μυκόνου στη SUNEL Arena και τη μεταγραφή του Τζόρνταν Λόιντ μίλησε ο Ντόντα Χολ.",
-"also": [],
-"id": "1c0fa3fdbb07"
-},
-{
-"title": "Ολυμπιακός: Ο Γιώργος Μπαρτζώκας αποκάλυψε πότε θα κάνει ντεμπούτο ο Τζόρνταν Λόιντ",
-"url": "https://sportime.gr/basket/olimpiakos-o-giorgos-bartzokas-apokalipse-pote-tha-kani-ntempouto-o-tzorntan-loint?utm_source=rss&utm_medium=feed&utm_campaign=feed_all",
-"source": "sportime",
-"source_name": "Sportime",
-"official": false,
-"published": "2026-12-27T13:55+00:00",
-"sport": "basket",
-"snippet": "Ο Γιώργος Μπαρτζώκας αποκάλυψε πότε υπολογίζει τον Τζόρνταν Λόιντ στον Ολυμπιακό και εξήγησε τους λόγους της μεταγραφικής επιλογής του.",
-"also": [],
-"id": "522e1994b560"
 }
 ]
 }
