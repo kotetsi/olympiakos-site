@@ -1,7 +1,31 @@
 {
-"generated_at": "2027-01-01T14:56:52+00:00",
+"generated_at": "2027-01-01T15:11:59+00:00",
 "count": 400,
 "items": [
+{
+"title": "«Δεν θα συνεχίσει στον Ολυμπιακό ο Γιάρεμτσουκ»",
+"url": "https://www.metrosport.gr/den-tha-synechisei-ston-olympiako-o-giaremtsoyk-1338873",
+"source": "metrosport",
+"source_name": "Metrosport",
+"official": false,
+"published": "2027-01-01T15:05+00:00",
+"sport": "general",
+"snippet": "Άμεση αποχώρηση του Ρόμαν Γιάρεμτσουκ από τον Ολυμπιακό προαναγγέλλουν δημοσιεύματα από την Ουκρανία, καθώς η παρουσία του έμπειρου επιθετικού δεν ...",
+"also": [],
+"id": "bbb64fb9dea4"
+},
+{
+"title": "«Έχει μετανιώσει και θέλει ΑΕΚ ο Πινέδα» – Η αναφορά σε Ηλιόπουλο και… Ολυμπιακό!",
+"url": "https://www.novasports.gr/sport/podosfairo/event/super-league-1/article/15319872/exei-metaniosei-kai-thelei-aek-o-pineda-i-anafora-se-iliopoulo-kai-olympiako/",
+"source": "novasports",
+"source_name": "Novasports",
+"official": false,
+"published": "2027-01-01T15:04+00:00",
+"sport": "football",
+"snippet": "Ανοιχτό παραμένει το ενδεχόμενο επιστροφής του Ορμπελίν Πινέδα στο ελληνικό πρωτάθλημα, με την ΑΕΚ να βρίσκεται στην κορυφή των προτιμήσεών του, σύμφωνα με όσα…",
+"also": [],
+"id": "277aefae7f08"
+},
 {
 "title": "Ολυμπιακός: Στο +255 από τον Παναθηναϊκό στη συνολική βαθμολογία του πρωταθλήματος από το 1992 μέχρι σήμερα",
 "url": "https://www.sdna.gr/podosfairo/1501884_olympiakos-sto-255-apo-ton-panathinaiko-sti-synoliki-bathmologia-toy",
@@ -5033,30 +5057,6 @@
 "snippet": "Η αντιμετώπιση της διαιτησίας στο ΠΑΟΚ – Παναθηναϊκός από το SDNA και τα ερωτήματα που προκύπτουν για τη στάση του απέναντι στον μπασκετικό ΠΑΟΚ.",
 "also": [],
 "id": "69d21999db81"
-},
-{
-"title": "Ολυμπιακός: Νέα πρόσωπα, άλλη ομάδα, ίδιοι αριθμοί, διαφορετική πραγματικότητα",
-"url": "https://www.sdna.gr/podosfairo/1500611_olympiakos-nea-prosopa-alli-omada-idioi-arithmoi-diaforetiki-pragmatikotita",
-"source": "sdna",
-"source_name": "SDNA",
-"official": false,
-"published": "2026-12-27T20:18+00:00",
-"sport": "football",
-"snippet": "Έναν χρόνο μετά, ο Ολυμπιακός έχει διαφορετικό προπονητή, ανανεωμένο ρόστερ, αλλά σχεδόν πανομοιότυπους αριθμούς στο πρωτάθλημα, με την απόσταση από...",
-"also": [],
-"id": "d7637a42729b"
-},
-{
-"title": "Ο Ολυμπιακός απέκτησε τον πιο διάσημο άγνωστο άντρα στην ιστορία του NBA!",
-"url": "https://www.sdna.gr/mpasket/1500515_o-olympiakos-apektise-ton-pio-diasimo-agnosto-antra-stin-istoria-toy-nba",
-"source": "sdna",
-"source_name": "SDNA",
-"official": false,
-"published": "2026-12-27T20:00+00:00",
-"sport": "basket",
-"snippet": "Ο «random guy in a suit».",
-"also": [],
-"id": "f1dc644a81b4"
 }
 ]
 }
