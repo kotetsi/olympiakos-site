@@ -1,7 +1,31 @@
 {
-"generated_at": "2027-01-01T21:00:41+00:00",
+"generated_at": "2027-01-01T21:16:07+00:00",
 "count": 400,
 "items": [
+{
+"title": "Εντζάι: «Συνέχεια έλεγαν πού με βρήκε ο Ολυμπιακός!»",
+"url": "https://www.novasports.gr/sport/mpasket/event/euroleague/article/15320293/entzai-synexeia-elegan-pou-me-vrike-o-olympiakos/",
+"source": "novasports",
+"source_name": "Novasports",
+"official": false,
+"published": "2027-01-01T21:13+00:00",
+"sport": "basket",
+"snippet": "Για τις πρώτες αντιδράσεις που συνόδευσαν τη μεταγραφή του στον Ολυμπιακό μίλησε ο Εμπάι Εντζάι, σε δηλώσεις του στο BeBasket. Ο φόργουορντ των Πειραιωτών…",
+"also": [],
+"id": "e822ad340695"
+},
+{
+"title": "Ολυμπιακός: «Προσπάθησε με τη Νότιγχαμ για τον Αντρέ Λουίζ»",
+"url": "https://www.gazzetta.gr/football/superleague/2599560/olympiakos-prospathise-me-ti-notigham-gia-ton-antre-loyiz",
+"source": "gazzetta",
+"source_name": "Gazzetta",
+"official": false,
+"published": "2027-01-01T21:08+00:00",
+"sport": "football",
+"snippet": "Ο μάνατζερ του Αντρέ Λουίζ αναφέρθηκε στο ενδιαφέρον του Ολυμπιακού.",
+"also": [],
+"id": "9b804d6a27ae"
+},
 {
 "title": "Ολυμπιακός: Ο Ρότζερ Ινόχο δεν θέλει Σαουδική Αραβία",
 "url": "https://sportime.gr/podosfairo/olimpiakos-o-rotzer-inocho-den-theli-saoudiki-aravia?utm_source=rss&utm_medium=feed&utm_campaign=feed_all",
@@ -37,6 +61,18 @@
 "snippet": "Ο Ραμούνας Σισκάουσκας μίλησε στο Basketball Sphere και για τον ιστορικό τελικό της EuroLeague ανάμεσα στον Ολυμπιακό και την ΤΣΣΚΑ Μόσχας, στον οποίο η…",
 "also": [],
 "id": "ff6f25dff252"
+},
+{
+"title": "Σισκάουσκας για τον χαμένο τελικό κόντρα στον Ολυμπιακό το 2012: «Άφησέ με να παίξω και ίσως να μη χρειάζονται οι τελευταίες βολές»",
+"url": "https://www.novasports.gr/sport/mpasket/event/euroleague/article/15320131/siskaouskas-gia-ton-xameno-teliko-kontra-ston-olympiako-to-2012-afise-me-na-paikso-kai-isos-na-mi-xreiazontai-oi-teleytaies-voles/",
+"source": "novasports",
+"source_name": "Novasports",
+"official": false,
+"published": "2027-01-01T19:11+00:00",
+"sport": "basket",
+"snippet": "Ο Ραμούνας Σισκάουσκας μίλησε στο Basketball Sphere και για τον ιστορικό τελικό της EuroLeague ανάμεσα στον Ολυμπιακό και την ΤΣΣΚΑ Μόσχας, στον οποίο η…",
+"also": [],
+"id": "cd649f4598f1"
 },
 {
 "title": "Ολυμπιακός: Η ουσία για τις μεταγραφές και η συνθήκη των εξτρέμ",
@@ -5036,42 +5072,6 @@
 "snippet": "Ο Ολυμπιακός έχει κάνει κίνηση για τον Λούκα Πελεγκρίνι της Λάτσιο, ο οποίος βρίσκεται στην πόρτα της εξόδου από τους Ιταλούς.",
 "also": [],
 "id": "0debedc1542b"
-},
-{
-"title": "Ολυμπιακός: Ρώτησε για τον Πελεγκρίνι η διοίκηση (pic)",
-"url": "https://www.novasports.gr/sport/podosfairo/event/super-league-1/article/15313176/olympiakos-rotise-gia-ton-pelegkrini-i-dioikisi-pic/",
-"source": "novasports",
-"source_name": "Novasports",
-"official": false,
-"published": "2026-12-28T10:10+00:00",
-"sport": "football",
-"snippet": "Σύμφωνα με δημοσιεύματα, οι Πειραιώτες έχουν εντάξει στη μεταγραφική τους λίστα το όνομα του 27χρονου μπακ της ιταλικής ομάδας και δεν αποκλείεται να κινηθούν…",
-"also": [],
-"id": "e3032ab647ae"
-},
-{
-"title": "Ολυμπιακός: Ιταλικό δημοσίευμα φέρνει στο προσκήνιο τον Λούκα Πελεγκρίνι της Λάτσιο",
-"url": "https://sportday.gr/podosfairo/369906_olympiakos-italiko-dimosievma-fernei-sto-proskinio-ton-louka-pelegkrini-tis-latsio.html",
-"source": "sportday",
-"source_name": "Sportday",
-"official": false,
-"published": "2026-12-28T10:00+00:00",
-"sport": "football",
-"snippet": "Ο Ολυμπιακός φέρεται να έχει ζητήσει πληροφορίες για τον Λούκα Πελεγκρίνι της Λάτσιο. Τα δεδομένα για τον Νίκο Αθανασίου και το ενδιαφέρον του Άγιαξ.",
-"also": [],
-"id": "a1e75f2ce0f0"
-},
-{
-"title": "Ολυμπιακός: Στέλνουν τον Αλ Ταμάρι στο λιμάνι (pic)",
-"url": "https://www.novasports.gr/sport/podosfairo/event/super-league-1/article/15313170/olympiakos-stelnoun-ton-al-tamari-sto-limani-pic/",
-"source": "novasports",
-"source_name": "Novasports",
-"official": false,
-"published": "2026-12-28T09:40+00:00",
-"sport": "football",
-"snippet": "Σύμφωνα με δημοσιεύματα, οι Πειραιώτες έχουν ξεχωρίσει την περίπτωση του Ιορδανού μεσοεπιθετικού, ο οποίος τη φετινή σεζόν μετράει ένα γκολ και πέντε ασίστ σε…",
-"also": [],
-"id": "784f4f080940"
 }
 ]
 }
