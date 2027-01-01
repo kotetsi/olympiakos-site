@@ -1,7 +1,19 @@
 {
-"generated_at": "2027-01-01T14:26:36+00:00",
+"generated_at": "2027-01-01T14:41:42+00:00",
 "count": 400,
 "items": [
+{
+"title": "Ολυμπιακός: Επιστροφή στις προπονήσεις με Πουέρτα, το δύσκολο πρόγραμμα και οι μεταγραφές",
+"url": "https://www.sdna.gr/podosfairo/1501875_olympiakos-epistrofi-stis-proponiseis-me-poyerta-dyskolo-programma-kai-oi",
+"source": "sdna",
+"source_name": "SDNA",
+"official": false,
+"published": "2027-01-01T14:37+00:00",
+"sport": "football",
+"snippet": "Στις προπονήσεις επιστρέφουν το Σάββατο (2/1) οι ποδοσφαιριστές του Ολυμπιακού, με τον Γκουστάβο Πουέρτα να βρίσκεται κοντά στην αγωνιστική του...",
+"also": [],
+"id": "42e03ae97c51"
+},
 {
 "title": "Ολυμπιακός: Η εντολή του Αλγουαθίλ για τις μεταγραφές",
 "url": "https://sportday.gr/podosfairo/370238_olympiakos-i-entoli-tou-algouathil-gia-tis-metagrafes.html",
@@ -5053,18 +5065,6 @@
 "snippet": "Ο Παναθηναϊκός εδραιώθηκε στην κορυφή, ο Ολυμπιακός πέρασε στη 2η θέση και τώρα ακολουθεί το ντέρμπι τους! The post Βαθμολογία Stoiximan GBL: Παναθηναϊκός…",
 "also": [],
 "id": "9fd36be25e7f"
-},
-{
-"title": "Βαθμολογία GBL: Στο +2 από ΠΑΟΚ, Ολυμπιακό και Περιστέρι ο Παναθηναϊκός",
-"url": "https://www.gazzetta.gr/basketball/basket-league/2598398/gbl-i-bathmologia",
-"source": "gazzetta",
-"source_name": "Gazzetta",
-"official": false,
-"published": "2026-12-27T19:30+00:00",
-"sport": "basket",
-"snippet": "Δείτε πώς διαμορφώθηκε η βαθμολογία της GBL, μετά την ολοκλήρωση της 12ης αγωνιστικής.",
-"also": [],
-"id": "6fb8a9118ae2"
 }
 ]
 }
