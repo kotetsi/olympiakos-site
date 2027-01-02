@@ -657,5 +657,20 @@
   "b_team": false,
   "comp": "EuroLeague 2026/27",
   "round": ""
+ },
+ "2027-01-08-thetida-voylas-olympiakos": {
+  "title": "Θέτιδα Βούλας - Ολυμπιακός",
+  "home": "Θέτιδα Βούλας",
+  "away": "Ολυμπιακός",
+  "opp": "Θέτιδα Βούλας",
+  "oly_home": false,
+  "start": "2027-01-08T17:15+00:00",
+  "channels": [
+   "ΕΡΤ2"
+  ],
+  "sport": "volley",
+  "b_team": false,
+  "comp": "Α1 Γυναικών Volley League 2026-27",
+  "round": "13η Αγωνιστική"
  }
 }
