@@ -1,7 +1,19 @@
 {
-"generated_at": "2027-01-02T06:37:12+00:00",
+"generated_at": "2027-01-02T06:52:19+00:00",
 "count": 400,
 "items": [
+{
+"title": "Ολυμπιακός: Φουλάρει για επιστροφή ο Πουέρτα",
+"url": "http://www.sport-fm.gr/article/5171149",
+"source": "sport-fm",
+"source_name": "Sport FM",
+"official": false,
+"published": "2027-01-02T06:47+00:00",
+"sport": "general",
+"snippet": "Ο Κολομβιανός μέσος έχει αφήσει πίσω τον τραυματισμό του και μετρά αντίστροφα για την επιστροφή του, προκειμένου να ενισχύσει ξανά τους «ερυθρόλευκους» σε ένα…",
+"also": [],
+"id": "e61d4366b906"
+},
 {
 "title": "Ολυμπιακός: Το κρίσιμο διάστημα που θα κριθούν πολλά",
 "url": "https://sportday.gr/podosfairo/370205_olympiakos-to-krisimo-diastima-pou-tha-krithoun-polla.html",
@@ -5060,18 +5072,6 @@
 "snippet": "Σε περίοδο μεταγραφικών εργασιών βρίσκονται στον Ολυμπιακό ενόψει της περιόδου του Ιανουαρίου, με την ανάγκη για ενίσχυση να γίνεται περισσότερο ...",
 "also": [],
 "id": "7502a704b01a"
-},
-{
-"title": "Ολυμπιακός: Προχωράει τις επαφές στα μεταγραφικά",
-"url": "https://www.novasports.gr/sport/podosfairo/event/super-league-1/article/15313214/olympiakos-proxoraei-tis-epafes-sta-metagrafika/",
-"source": "novasports",
-"source_name": "Novasports",
-"official": false,
-"published": "2026-12-28T11:11+00:00",
-"sport": "football",
-"snippet": "Οι Πειραιώτες έχουν στρέψει την προσοχή του στην ενίσχυση της μεσαίας γραμμής και έχουν ήδη ξεχωρίσεις τις περιπτώσεις των Ρεχιάρδο και Σκελότο. Επίσης…",
-"also": [],
-"id": "d3e293694ed1"
 }
 ]
 }
