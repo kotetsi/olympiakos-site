@@ -1,7 +1,19 @@
 {
-"generated_at": "2027-01-02T06:22:04+00:00",
+"generated_at": "2027-01-02T06:37:12+00:00",
 "count": 400,
 "items": [
+{
+"title": "Ολυμπιακός: Το κρίσιμο διάστημα που θα κριθούν πολλά",
+"url": "https://sportday.gr/podosfairo/370205_olympiakos-to-krisimo-diastima-pou-tha-krithoun-polla.html",
+"source": "sportday",
+"source_name": "Sportday",
+"official": false,
+"published": "2027-01-02T06:30+00:00",
+"sport": "football",
+"snippet": "Η ομάδα του Ιμανόλ δίνει σερί από σημαντικά ματς και πέρα από ετοιμότητα θα χρειαστεί άμεση ενίσχυση με έτοιμους παίκτες.",
+"also": [],
+"id": "d3fe36b8a9cd"
+},
 {
 "title": "Ολυμπιακός: Επιστρέφει στις προπονήσεις με... Πουέρτα – Φουλάρει ο Γιαζίτσι",
 "url": "https://www.sdna.gr/podosfairo/1502051_olympiakos-epistrefei-stis-proponiseis-me-poyerta-foylarei-o-giazitsi",
@@ -5060,18 +5072,6 @@
 "snippet": "Οι Πειραιώτες έχουν στρέψει την προσοχή του στην ενίσχυση της μεσαίας γραμμής και έχουν ήδη ξεχωρίσεις τις περιπτώσεις των Ρεχιάρδο και Σκελότο. Επίσης…",
 "also": [],
 "id": "d3e293694ed1"
-},
-{
-"title": "Ολυμπιακός: Σε κυκλοφορία πακέτο εισιτηρίων για τους εντός έδρας αγώνες του Ιανουαρίου και του Φεβρουαρίου",
-"url": "https://www.gazzetta.gr/basketball/basket-league/2598621/olympiakos-se-kykloforia-paketo-eisitirion-gia-toys-entos-edras",
-"source": "gazzetta",
-"source_name": "Gazzetta",
-"official": false,
-"published": "2026-12-28T10:59+00:00",
-"sport": "basket",
-"snippet": "Ο Ολυμπιακός ανακοίνωσε τη διάθεση ενός ενιαίου πακέτου εννέα εισιτηρίων, που καλύπτει όλες τις εντός έδρας αναμετρήσεις του σε Stoiximan GBL και EuroLeague…",
-"also": [],
-"id": "d9ac64384b28"
 }
 ]
 }
