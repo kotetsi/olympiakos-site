@@ -1,7 +1,19 @@
 {
-"generated_at": "2027-01-02T13:41:24+00:00",
+"generated_at": "2027-01-02T13:56:29+00:00",
 "count": 400,
 "items": [
+{
+"title": "Ολυμπιακός: Το τουρκικό εμπόδιο για τον Μπρούνο Ονιεμαέτσι",
+"url": "https://sportime.gr/podosfairo/olimpiakos-to-tourkiko-empodio-gia-ton-brouno-oniemaetsi?utm_source=rss&utm_medium=feed&utm_campaign=feed_all",
+"source": "sportime",
+"source_name": "Sportime",
+"official": false,
+"published": "2027-01-02T13:46+00:00",
+"sport": "football",
+"snippet": "Ο Ολυμπιακός αναζητά λύση για την αποχώρηση του Μπρούνο Ονιεμαέτσι, με την Τραμπζονσπόρ να έχει ήδη δύο λύσεις στο αριστερό άκρο της άμυνας.",
+"also": [],
+"id": "63c6a2e9f766"
+},
 {
 "title": "Αλέξανδρος Πασχαλάκης για Ατρόμητο, Λευτέρης Χουτεσιώτης για Ολυμπιακό",
 "url": "https://sportime.gr/podosfairo/alexandros-paschalakis-gia-atromito-lefteris-choutesiotis-gia-olimpiako?utm_source=rss&utm_medium=feed&utm_campaign=feed_all",
@@ -5060,18 +5072,6 @@
 "snippet": "Όπως μεταδίδει το Transfer Feed, οι «ερυθρόλευκοι» ενδιαφέρονταν για τον 21χρονο Ιβοριανό επιθετικό μέσο, Αλεξάντρ Ζαουαΐ, από τα τέλη του καλοκαιριού…",
 "also": [],
 "id": "7cf7eb676f95"
-},
-{
-"title": "Ολυμπιακός: Η Λάτσιο θέλει να αποκτήσει τον Πιρόλα",
-"url": "https://www.metrosport.gr/olympiakos-i-latsio-thelei-na-apoktisei-ton-pirola-1338464",
-"source": "metrosport",
-"source_name": "Metrosport",
-"official": false,
-"published": "2026-12-28T14:40+00:00",
-"sport": "football",
-"snippet": "Στο μεταγραφικό στόχαστρο της Λάτσιο παραμένει ο Λορέντσο Πιρόλα, καθώς τα ιταλικά Μέσα υπογραμμίζουν το έντονο ενδιαφέρον των πρωτοπόρων της Serie A ...",
-"also": [],
-"id": "ef1d52966a68"
 }
 ]
 }
