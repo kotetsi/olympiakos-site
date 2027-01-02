@@ -1,7 +1,19 @@
 {
-"generated_at": "2027-01-02T07:52:43+00:00",
+"generated_at": "2027-01-02T08:07:52+00:00",
 "count": 400,
 "items": [
+{
+"title": "Πρωινός Τύπος (2/1): «Ο Ναν μπορεί να αλλάξει τις ισορροπίες στο ντέρμπι - Χρειάζεται μπακ με αμυντική αξιοπιστία ο Ολυμπιακός»",
+"url": "https://www.sdna.gr/podosfairo/1502079_proinos-typos-2/1-o-nan-mporei-na-allaxei-tis-isorropies-sto-ntermpi-hreiazetai",
+"source": "sdna",
+"source_name": "SDNA",
+"official": false,
+"published": "2027-01-02T08:02+00:00",
+"sport": "football",
+"snippet": "Το ντέρμπι «αιωνίων» για τη GBL την Κυριακή αναλύεται από τον Τύπο, μαζί με τις μεταγραφικές ανάγκες του Ολυμπιακού και την επιστροφή του Αριάγκα...",
+"also": [],
+"id": "842c49cd466a"
+},
 {
 "title": "Ολυμπιακός: Οι επιλογές του Μπαρτζώκα για την εξάδα των ξένων και οι σκέψεις για το ντέρμπι",
 "url": "https://www.gazzetta.gr/basketball/basket-league/2599604/olympiakos-oi-epiloges-toy-mpartzoka-gia-tin-exada-ton-xenon-kai",
@@ -5060,18 +5072,6 @@
 "snippet": "Τη διάθεση του νέου πακέτου εισιτηρίων \"Combo 27\", το οποίο εξασφαλίζει στους φιλάθλους θέση σε όλους τους εντός έδρας αγώνες του Ιανουαρίου και του…",
 "also": [],
 "id": "521949449970"
-},
-{
-"title": "Πρόσφεραν δώρα και χαμόγελα οι παίκτες του Ολυμπιακού",
-"url": "http://www.sport-fm.gr/article/5170381",
-"source": "sport-fm",
-"source_name": "Sport FM",
-"official": false,
-"published": "2026-12-28T12:12+00:00",
-"sport": "general",
-"snippet": "Επίσκεψη του Ολυμπιακού στο Ιατρικό Κέντρο Αθηνών, μοιράζοντας δώρα, χαμόγελα και ευχές στους μικρούς ασθενείς.",
-"also": [],
-"id": "fdb0bedd2f0b"
 }
 ]
 }
