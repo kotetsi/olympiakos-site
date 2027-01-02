@@ -1,7 +1,19 @@
 {
-"generated_at": "2027-01-02T08:23:21+00:00",
+"generated_at": "2027-01-02T08:38:28+00:00",
 "count": 400,
 "items": [
+{
+"title": "Euroleague: Αργεί η επιστροφή των αγώνων στο Ισραήλ-Τι ισχύει για Παναθηναϊκό και Ολυμπιακό",
+"url": "https://www.metrosport.gr/euroleague-argei-i-epistrofi-ton-agonon-sto-israil-ti-ischyei-gia-panathinaiko-kai-olympiako-1338930",
+"source": "metrosport",
+"source_name": "Metrosport",
+"official": false,
+"published": "2027-01-02T08:35+00:00",
+"sport": "basket",
+"snippet": "Οι καταιγιστικές εξελίξεις στη Μέση Ανατολή με τον βομβαρδισμό του Ιράν από τις ΗΠΑ και το Ισραήλ διαφοροποιούν τα δεδομένα (και) στον αθλητισμό και ...",
+"also": [],
+"id": "fbd1fb0adb5d"
+},
 {
 "title": "Πρωινός Τύπος (2/1): «Ο Ναν μπορεί να αλλάξει τις ισορροπίες στο ντέρμπι - Χρειάζεται μπακ με αμυντική αξιοπιστία ο Ολυμπιακός»",
 "url": "https://www.sdna.gr/podosfairo/1502079_proinos-typos-2/1-o-nan-mporei-na-allaxei-tis-isorropies-sto-ntermpi-hreiazetai",
@@ -5060,18 +5072,6 @@
 "snippet": "Ο Ολυμπιακός πιέζει την Εσπανιόλ για τον 21χρονο αριστερό μπακ, Ροτζέριο Ινόχο.",
 "also": [],
 "id": "d2e164fdb7bb"
-},
-{
-"title": "ΚΑΕ Ολυμπιακός: Κυκλοφορεί το πακέτο εισιτηρίων “Combo 27” για τους αγώνες Ιανουαρίου και Φεβρουαρίου",
-"url": "https://www.ertsports.gr/mpasket/kae-olympiakos-kykloforei-to-paketo-eisitirion-combo-27-gia-tous-agones-ianouariou-kai-fevrouariou/",
-"source": "ertsports",
-"source_name": "ERT Sports",
-"official": false,
-"published": "2026-12-28T12:25+00:00",
-"sport": "basket",
-"snippet": "Τη διάθεση του νέου πακέτου εισιτηρίων \"Combo 27\", το οποίο εξασφαλίζει στους φιλάθλους θέση σε όλους τους εντός έδρας αγώνες του Ιανουαρίου και του…",
-"also": [],
-"id": "521949449970"
 }
 ]
 }
