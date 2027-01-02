@@ -1,7 +1,19 @@
 {
-"generated_at": "2027-01-02T09:38:58+00:00",
+"generated_at": "2027-01-02T09:54:14+00:00",
 "count": 400,
 "items": [
+{
+"title": "Ολυμπιακός: Μετρά αντίστροφα ο Πουέρτα!",
+"url": "https://www.novasports.gr/sport/podosfairo/event/super-league-1/article/15320838/olympiakos-metra-antistrofa-o-pouerta/",
+"source": "novasports",
+"source_name": "Novasports",
+"official": false,
+"published": "2027-01-02T09:48+00:00",
+"sport": "football",
+"snippet": "Ο Γκουστάβο Πουέρτα βρίσκεται πλέον στην τελική ευθεία για την επιστροφή του στις αγωνιστικές υποχρεώσεις του Ολυμπιακού, έχοντας ξεπεράσει πλήρως τον…",
+"also": [],
+"id": "58056eacaa3b"
+},
 {
 "title": "Ολυμπιακός πιο κυριαρχικός από ποτέ! Υπογραφή Μπαρτζώκα με ιστορικό ρεκόρ σε ανεπανάληπτη χρονιά",
 "url": "https://www.eurohoops.net/el/euroleague-el-2/2058272/olimpiakos-pio-kiriarchikos-apo-pote-ipografi-bartzoka-me-istoriko-rekor-se-anepanalipti-chronia/",
@@ -5060,18 +5072,6 @@
 "snippet": "Ο Κώστας Νικολακόπουλος ανέφερε στους Galacticos by Elabet ότι ο Ολυμπιακός έχει κάνει κρούση στην Εσπανιόλ για τον 21χρονο Ρότζερ Ινόχο.",
 "also": [],
 "id": "f9964f739c76"
-},
-{
-"title": "Στόχος του Ολυμπιακού για αριστερό μπακ ο Ροτζέριο Ινόχο!",
-"url": "http://www.sport-fm.gr/article/5170383",
-"source": "sport-fm",
-"source_name": "Sport FM",
-"official": false,
-"published": "2026-12-28T12:25+00:00",
-"sport": "general",
-"snippet": "Ο Ολυμπιακός πιέζει την Εσπανιόλ για τον 21χρονο αριστερό μπακ, Ροτζέριο Ινόχο.",
-"also": [],
-"id": "d2e164fdb7bb"
 }
 ]
 }
