@@ -1,7 +1,19 @@
 {
-"generated_at": "2027-01-02T05:51:51+00:00",
+"generated_at": "2027-01-02T06:06:57+00:00",
 "count": 400,
 "items": [
+{
+"title": "Ολυμπιακός: Επιστρέφει στις προπονήσεις με... Πουέρτα – Φουλάρει ο Γιαζίτσι",
+"url": "https://www.sdna.gr/podosfairo/1502051_olympiakos-epistrefei-stis-proponiseis-me-poyerta-foylarei-o-giazitsi",
+"source": "sdna",
+"source_name": "SDNA",
+"official": false,
+"published": "2027-01-02T05:56+00:00",
+"sport": "football",
+"snippet": "Ο Ολυμπιακός επιστρέφει στον Ρέντη σήμερα, μετά την άδεια των εορτών.",
+"also": [],
+"id": "5bc21c2ed7d1"
+},
 {
 "title": "Εντζάι: «Συνέχεια έλεγαν πού με βρήκε ο Ολυμπιακός!»",
 "url": "https://www.novasports.gr/sport/mpasket/event/euroleague/article/15320293/entzai-synexeia-elegan-pou-me-vrike-o-olympiakos/",
@@ -5060,18 +5072,6 @@
 "snippet": "Ο Ολυμπιακός ανακοίνωσε τη διάθεση ενός ενιαίου πακέτου εννέα εισιτηρίων, που καλύπτει όλες τις εντός έδρας αναμετρήσεις του σε Stoiximan GBL και EuroLeague…",
 "also": [],
 "id": "d9ac64384b28"
-},
-{
-"title": "Ολυμπιακός – Ο Τικνιζιάν έλειψε και στον Γκονσάλες",
-"url": "https://sportime.gr/olimpiakos/olympiakos-tiknizian-gkonsales-allages?utm_source=rss&utm_medium=feed&utm_campaign=feed_all",
-"source": "sportime",
-"source_name": "Sportime",
-"official": false,
-"published": "2026-12-28T10:41+00:00",
-"sport": "general",
-"snippet": "Ο Ιμανόλ έβαλε τον Γκονσάλες κι έβγαλε τον Τικνιζιάν στην ίδια διακοπή με την ΑΕΚ. Τι έχασε στην επίθεση ο Ολυμπιακός και τι αξίζει να δοκιμάσει στην Τούμπα.",
-"also": [],
-"id": "1ee0ca2eccc3"
 }
 ]
 }
