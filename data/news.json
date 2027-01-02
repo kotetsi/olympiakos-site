@@ -1,7 +1,31 @@
 {
-"generated_at": "2027-01-02T13:11:09+00:00",
+"generated_at": "2027-01-02T13:26:14+00:00",
 "count": 400,
 "items": [
+{
+"title": "Φουρνιέ: Είπε κ@λ@μπαρά τον Γουόρντ και έκανε τον Ολυμπιακό σε στυλ Peaky Blinders",
+"url": "https://www.gazzetta.gr/basketball/euroleague/2599662/foyrnie-eipe-klmpara-ton-goyornt-kai-ekane-ton-olympiako-se-styl",
+"source": "gazzetta",
+"source_name": "Gazzetta",
+"official": false,
+"published": "2027-01-02T13:16+00:00",
+"sport": "basket",
+"snippet": "Ο Εβάν Φουρνιέ έκανε μία τρομερή ανάρτηση στο Instagram, με στιγμές από το 2026.",
+"also": [],
+"id": "6c5fafd42c00"
+},
+{
+"title": "Βάργκας: Ισπανικό δημοσίευμα τον συνδέει με Παναθηναϊκό και Ολυμπιακό",
+"url": "https://www.novasports.gr/sport/podosfairo/event/super-league-1/article/15320994/vargkas-ispaniko-dimosieyma-ton-syndeei-me-panathinaiko-kai-olympiako/",
+"source": "novasports",
+"source_name": "Novasports",
+"official": false,
+"published": "2027-01-02T13:16+00:00",
+"sport": "football",
+"snippet": "Η περίπτωση του Ρούμπεν Βάργκας επανέρχεται στη μεταγραφική επικαιρότητα μέσω Ισπανίας, με το όνομα του 28χρονου Ελβετού να μπαίνει εκ νέου στο κάδρο τόσο του…",
+"also": [],
+"id": "c061e26da96b"
+},
 {
 "title": "«Παναθηναϊκός και Ολυμπιακός ενδιαφέρονται για Βάργκας» (pic)",
 "url": "https://www.sdna.gr/podosfairo/1502136_panathinaikos-kai-olympiakos-endiaferontai-gia-bargkas-pic",
@@ -5048,30 +5072,6 @@
 "snippet": "Ο Ολυμπιακός περιμένει Μπαρτσελόνα και Βίρτους στις 24 και 26 Μαρτίου 2027. Τι αλλάζει για τα πλέι οφ της EuroLeague αν το ΣΕΦ ανοίξει τον Απρίλιο.",
 "also": [],
 "id": "772beb3aa67a"
-},
-{
-"title": "Ολυμπιακός: Επαφή με τη Λάτσιο για τον Λούκα Πελεγκρίνι",
-"url": "https://www.sdna.gr/podosfairo/1500825_olympiakos-epafi-me-ti-latsio-gia-ton-loyka-pelegkrini",
-"source": "sdna",
-"source_name": "SDNA",
-"official": false,
-"published": "2026-12-28T14:27+00:00",
-"sport": "football",
-"snippet": "Την περίπτωση του Λούκα Πελεγκρίνι φέρεται να εξετάζει ο Ολυμπιακός, με τους Πειραιώτες να έχουν ήδη επικοινωνήσει με τη Λάτσιο για τον 27χρονο...",
-"also": [],
-"id": "c8257f582ee1"
-},
-{
-"title": "Ολυμπιακός: Με ήττα στο ΟΑΚΑ χάνει τη δεύτερη θέση",
-"url": "https://sportime.gr/olimpiakos/olympiakos-bartzokas-oaka-defteri-thesi?utm_source=rss&utm_medium=feed&utm_campaign=feed_all",
-"source": "sportime",
-"source_name": "Sportime",
-"official": false,
-"published": "2026-12-28T13:57+00:00",
-"sport": "general",
-"snippet": "Ο Ολυμπιακός χάνει τη δεύτερη θέση αν ηττηθεί στο ΟΑΚΑ. Πότε ο Γιώργος Μπαρτζώκας πάει στην Πυλαία και πότε στο αήττητο στην έδρα του Περιστέρι.",
-"also": [],
-"id": "8544a29843b0"
 }
 ]
 }
