@@ -1,7 +1,31 @@
 {
-"generated_at": "2027-01-02T12:56:01+00:00",
+"generated_at": "2027-01-02T13:11:09+00:00",
 "count": 400,
 "items": [
+{
+"title": "«Παναθηναϊκός και Ολυμπιακός ενδιαφέρονται για Βάργκας» (pic)",
+"url": "https://www.sdna.gr/podosfairo/1502136_panathinaikos-kai-olympiakos-endiaferontai-gia-bargkas-pic",
+"source": "sdna",
+"source_name": "SDNA",
+"official": false,
+"published": "2027-01-02T13:05+00:00",
+"sport": "football",
+"snippet": "Το όνομα του Ρούμπεν Βάργκας παραμένει στο προσκήνιο για τις ελληνικές ομάδες, με ισπανικό δημοσίευμα να τον συνδέει με τους δύο «αιώνιους».",
+"also": [],
+"id": "f12d319ab891"
+},
+{
+"title": "Η ανασκόπηση του Φουρνιέ: Οι «ερυθρόλευκοι» Peaky Blinders και ο… κ@λ@μπαράς Ουόρντ (pic)",
+"url": "https://www.sdna.gr/mpasket/1502135_i-anaskopisi-toy-foyrnie-oi-erythroleykoi-peaky-blinders-kai-o-klmparas-oyornt-pic",
+"source": "sdna",
+"source_name": "SDNA",
+"official": false,
+"published": "2027-01-02T13:01+00:00",
+"sport": "basket",
+"snippet": "Ο Εβάν Φουρνιέ έκανε τη δική του ανασκόπηση για το 2026 με τους «ερυθρόλευκους» Peaky Blinders και τον… κ@λ@μπαρά Τάισον Ουόρντ να ξεχωρίζουν.",
+"also": [],
+"id": "222be896e765"
+},
 {
 "title": "Ολυμπιακός – Από την Πορτογαλία στο ΟΑΚΑ σε 69 ώρες το 2027",
 "url": "https://sportime.gr/olimpiakos/olimpiakos-apo-tin-portogalia-sto-oaka-se-69-ores-to-2027?utm_source=rss&utm_medium=feed&utm_campaign=feed_all",
@@ -5048,30 +5072,6 @@
 "snippet": "Ο Ολυμπιακός χάνει τη δεύτερη θέση αν ηττηθεί στο ΟΑΚΑ. Πότε ο Γιώργος Μπαρτζώκας πάει στην Πυλαία και πότε στο αήττητο στην έδρα του Περιστέρι.",
 "also": [],
 "id": "8544a29843b0"
-},
-{
-"title": "Το οικογενειακό κλίμα στη SUNEL Arena που συνοδεύτηκε με «ερυθρόλευκη» νίκη: Η παρακάμερα του αγώνα Ολυμπιακός-Μύκονος",
-"url": "http://www.sport-fm.gr/article/5170394",
-"source": "sport-fm",
-"source_name": "Sport FM",
-"official": false,
-"published": "2026-12-28T13:51+00:00",
-"sport": "general",
-"snippet": "Δείτε την παρακάμερα που ανήρτησε στο κανάλι της στο Youtube η ΚΑΕ Ολυμπιακός από τη νίκη των «ερυθρόλευκων» επί της Μυκόνου.",
-"also": [],
-"id": "a87a3f3d6829"
-},
-{
-"title": "KAE Oλυμπιακός: Οι “ερυθρόλευκοι” μοίρασαν δώρα και χαμόγελα στο Ιατρικό Κέντρο Αθηνών",
-"url": "https://www.ertsports.gr/mpasket/kae-olympiakos-oi-erythroleykoi-moirasan-dora-kai-xamogela-sto-iatriko-kentro-athinon/",
-"source": "ertsports",
-"source_name": "ERT Sports",
-"official": false,
-"published": "2026-12-28T13:46+00:00",
-"sport": "basket",
-"snippet": "Το κοινωνικό του πρόσωπο έδειξε για ακόμη μία φορά ο Ολυμπιακός, αποδεικνύοντας πως οι πιο σημαντικές νίκες κατακτώνται μακριά από τις τέσσερις γραμμές του…",
-"also": [],
-"id": "e3e7f80e33ce"
 }
 ]
 }
