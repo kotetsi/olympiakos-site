@@ -1,7 +1,19 @@
 {
-"generated_at": "2027-01-02T07:37:35+00:00",
+"generated_at": "2027-01-02T07:52:43+00:00",
 "count": 400,
 "items": [
+{
+"title": "Ολυμπιακός: Οι επιλογές του Μπαρτζώκα για την εξάδα των ξένων και οι σκέψεις για το ντέρμπι",
+"url": "https://www.gazzetta.gr/basketball/basket-league/2599604/olympiakos-oi-epiloges-toy-mpartzoka-gia-tin-exada-ton-xenon-kai",
+"source": "gazzetta",
+"source_name": "Gazzetta",
+"official": false,
+"published": "2027-01-02T07:45+00:00",
+"sport": "basket",
+"snippet": "Οι επιλογές του Ολυμπιακού για την εξάδα των ξένων ενόψει του μεγάλου ντέρμπι κόντρα στον Παναθηναϊκό στο «T-Center».",
+"also": [],
+"id": "062531807ce4"
+},
 {
 "title": "Ολυμπιακός – Ο Γκονσάλες βάζει τα αριστερά μπακ σε θέση φορ",
 "url": "https://sportime.gr/olimpiakos/olimpiakos-o-gkonsales-vgazi-se-thesi-for-ke-ta-dio-aristera-bak?utm_source=rss&utm_medium=feed&utm_campaign=feed_all",
@@ -5060,18 +5072,6 @@
 "snippet": "Επίσκεψη του Ολυμπιακού στο Ιατρικό Κέντρο Αθηνών, μοιράζοντας δώρα, χαμόγελα και ευχές στους μικρούς ασθενείς.",
 "also": [],
 "id": "fdb0bedd2f0b"
-},
-{
-"title": "Νικολακόπουλος: «Η τιμωρία του Τικνιζιάν και ο αριστερός μπακ που έρχεται στον Ολυμπιακό»",
-"url": "http://www.sport-fm.gr/article/5170376",
-"source": "sport-fm",
-"source_name": "Sport FM",
-"official": false,
-"published": "2026-12-28T11:38+00:00",
-"sport": "general",
-"snippet": "Ο Κώστας Νικολακόπουλος στον bwinΣΠΟΡ FM 94,6 για την τιμωρία του Τικνιζιάν, την αναμενόμενη απόκτηση αριστερού μπακ από τον Ολυμπιακό και τις δηλώσεις του…",
-"also": [],
-"id": "e1da7a208093"
 }
 ]
 }
