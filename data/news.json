@@ -1,7 +1,19 @@
 {
-"generated_at": "2027-01-02T15:27:30+00:00",
+"generated_at": "2027-01-02T15:42:39+00:00",
 "count": 400,
 "items": [
+{
+"title": "Ολυμπιακός: Παραμονή ή δανεισμός για τον Λορέντσο Σιπιόνι",
+"url": "https://www.sdna.gr/podosfairo/1502184_olympiakos-paramoni-i-daneismos-gia-ton-lorentso-sipioni",
+"source": "sdna",
+"source_name": "SDNA",
+"official": false,
+"published": "2027-01-02T15:40+00:00",
+"sport": "football",
+"snippet": "Ο Ιμανόλ Αλγκουαθίλ καλείται να αποφασίσει αν ο Λορέντσο Σιπιόνι θα παραμείνει στο ρόστερ του Ολυμπιακού ή θα παραχωρηθεί δανεικός τον Ιανουάριο.",
+"also": [],
+"id": "36680f099533"
+},
 {
 "title": "Euroleague: Τι θα γίνει με τα παιχνίδια Παναθηναϊκού και Ολυμπιακού στο Ισραήλ",
 "url": "https://sportday.gr/basket/370302_euroleague-ti-tha-ginei-me-ta-paichnidia-panathinaikou-kai-olympiakou-sto-israil.html",
@@ -5060,18 +5072,6 @@
 "snippet": "Στο μεταγραφικό στόχαστρο του Ολυμπιακού βρίσκεται ο Λούκα Πελεγκρίνι, με τους «ερυθρόλευκους» να εξετάζουν την προοπτική απόκτησης του 27χρονου ...",
 "also": [],
 "id": "690191f5a9ca"
-},
-{
-"title": "Ολυμπιακός: Οι χειμερινές μεταγραφές που άλλαξαν την ιστορία μιας σεζόν (vid)",
-"url": "https://www.sdna.gr/podosfairo/1500852_olympiakos-oi-heimerines-metagrafes-poy-allaxan-tin-istoria-mias-sezon-vid",
-"source": "sdna",
-"source_name": "SDNA",
-"official": false,
-"published": "2026-12-28T15:43+00:00",
-"sport": "football",
-"snippet": "Από τον Βασίλη Τοροσίδη και τον Ραφίκ Τζιμπούρ μέχρι τους πρωταγωνιστές της κατάκτησης του Conference League, ο Ολυμπιακός έχει βρει τον Ιανουάριο...",
-"also": [],
-"id": "989db6ad92fa"
 }
 ]
 }
