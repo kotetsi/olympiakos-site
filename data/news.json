@@ -1,5 +1,5 @@
 {
-"generated_at": "2027-01-02T03:05:13+00:00",
+"generated_at": "2027-01-02T03:20:20+00:00",
 "count": 400,
 "items": [
 {
@@ -722,6 +722,18 @@
 "snippet": "Ο Σάσα Βεζένκοφ ξεπέρασε τον Σπανούλη στους πόντους με τον Ολυμπιακό στην EuroLeague και στο Μόναχο κόντραρε μόνος του την Μπάγερν.",
 "also": [],
 "id": "c54d5700f7d4"
+},
+{
+"title": "Ολυμπιακός πιο κυριαρχικός από ποτέ! Υπογραφή Μπαρτζώκα με ιστορικό ρεκόρ σε ανεπανάληπτη χρονιά",
+"url": "https://www.eurohoops.net/el/euroleague-el-2/2058272/olimpiakos-pio-kiriarchikos-apo-pote-ipografi-bartzoka-me-istoriko-rekor-se-anepanalipti-chronia/",
+"source": "eurohoops",
+"source_name": "Eurohoops",
+"official": false,
+"published": "2027-01-01T09:01+00:00",
+"sport": "basket",
+"snippet": "Το τεράστιο έργο του Γιώργου Μπαρτζώκα αποτυπωμένο σε αριθμούς για το ανεπανάληπτο \"ερυθρόλευκο\" 2026! The post Ολυμπιακός πιο κυριαρχικός από ποτέ! Υπογραφή…",
+"also": [],
+"id": "e7f8d817db85"
 },
 {
 "title": "Ολυμπιακός: Το 2026 του Ελ Κααμπί και το «9» του Ζότα",
@@ -5060,18 +5072,6 @@
 "snippet": "Ο Ιμανόλ έβαλε τον Γκονσάλες κι έβγαλε τον Τικνιζιάν στην ίδια διακοπή με την ΑΕΚ. Τι έχασε στην επίθεση ο Ολυμπιακός και τι αξίζει να δοκιμάσει στην Τούμπα.",
 "also": [],
 "id": "1ee0ca2eccc3"
-},
-{
-"title": "Ολυμπιακός: Ρώτησε για τον Πελεγκρίνι της Λάτσιο",
-"url": "https://www.gazzetta.gr/football/superleague/2598615/olympiakos-rotise-gia-ton-pelegkrini-tis-latsio",
-"source": "gazzetta",
-"source_name": "Gazzetta",
-"official": false,
-"published": "2026-12-28T10:15+00:00",
-"sport": "football",
-"snippet": "Ο Ολυμπιακός έχει κάνει κίνηση για τον Λούκα Πελεγκρίνι της Λάτσιο, ο οποίος βρίσκεται στην πόρτα της εξόδου από τους Ιταλούς.",
-"also": [],
-"id": "0debedc1542b"
 }
 ]
 }
