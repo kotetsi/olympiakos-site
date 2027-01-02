@@ -1,7 +1,31 @@
 {
-"generated_at": "2027-01-02T09:54:14+00:00",
+"generated_at": "2027-01-02T10:09:20+00:00",
 "count": 400,
 "items": [
+{
+"title": "Ολυμπιακός: Τι έχει γίνει με τον Σμάιλοβιτς",
+"url": "https://sportday.gr/podosfairo/370272_olympiakos-ti-echei-ginei-me-ton-smailovits.html",
+"source": "sportday",
+"source_name": "Sportday",
+"official": false,
+"published": "2027-01-02T10:00+00:00",
+"sport": "football",
+"snippet": "Πως βλέπει ο Ιμανόλ τον Ζινεντίν Σμάιλοβιτς και πως βλέπει... ο ίδιος την κατάτσαση στον Ολυμπιακό;",
+"also": [],
+"id": "1bf6e1f432a9"
+},
+{
+"title": "Παναθηναϊκός – Ολυμπιακός: Οι αριθμοί πριν το πρώτο μεγάλο ντέρμπι στην Stoiximan GBL",
+"url": "https://www.eurohoops.net/el/heba-el/2058326/panathinaikos-olimpiakos-i-arithmi-prin-to-proto-megalo-ntermpi-stin-stoiximan-gbl/",
+"source": "eurohoops",
+"source_name": "Eurohoops",
+"official": false,
+"published": "2027-01-02T09:59+00:00",
+"sport": "basket",
+"snippet": "Ο Παναθηναϊκός και ο Ολυμπιακός θα αναμετρηθούν στο πρώτο μεγάλο ντέρμπι της σεζόν για τη Stoiximan GBL. The post Παναθηναϊκός – Ολυμπιακός: Οι αριθμοί πριν το…",
+"also": [],
+"id": "405d355e19b0"
+},
 {
 "title": "Ολυμπιακός: Μετρά αντίστροφα ο Πουέρτα!",
 "url": "https://www.novasports.gr/sport/podosfairo/event/super-league-1/article/15320838/olympiakos-metra-antistrofa-o-pouerta/",
@@ -5048,30 +5072,6 @@
 "snippet": "Σε σχόλια που έγιναν για το πώς γιορτάστηκε η ισοπαλία της ΑΕΚ με τον Ολυμπιακό και σε υπαρκτά ή… υποθετικά μεταγραφικά σενάρια αναφέρθηκε στον bwinΣΠΟΡ FM ο…",
 "also": [],
 "id": "b01e83e9b06e"
-},
-{
-"title": "Ολυμπιακός: Μοίρασαν δώρα οι «ερυθρόλευκοι» (pic)",
-"url": "https://www.novasports.gr/sport/mpasket/event/basket-league/article/15313305/olympiakos-moirasan-dora-oi-erythroleykoi-pic/",
-"source": "novasports",
-"source_name": "Novasports",
-"official": false,
-"published": "2026-12-28T12:31+00:00",
-"sport": "basket",
-"snippet": "Οι πρωταθλητές Ευρώπης θέλησαν να μοιράσουν χαμόγελα, μέσα στις γιορτινές ημέρες. Αναλυτικά: «Μια επίσκεψη γεμάτη αγάπη, χαμόγελα και όμορφες στιγμές! Το πρωί…",
-"also": [],
-"id": "c65678582900"
-},
-{
-"title": "Νικολακόπουλος στους Galacticos: «Ο Ρότζερ Ινόχο είναι ο αριστερός μπακ που θέλει ο Ολυμπιακός»",
-"url": "https://www.gazzetta.gr/football/superleague/2598640/nikolakopoylos-stoys-galacticos-o-rotzer-inoho-einai-o-aristeros-mpak",
-"source": "gazzetta",
-"source_name": "Gazzetta",
-"official": false,
-"published": "2026-12-28T12:30+00:00",
-"sport": "football",
-"snippet": "Ο Κώστας Νικολακόπουλος ανέφερε στους Galacticos by Elabet ότι ο Ολυμπιακός έχει κάνει κρούση στην Εσπανιόλ για τον 21χρονο Ρότζερ Ινόχο.",
-"also": [],
-"id": "f9964f739c76"
 }
 ]
 }
