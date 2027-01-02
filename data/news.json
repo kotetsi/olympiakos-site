@@ -1,7 +1,19 @@
 {
-"generated_at": "2027-01-02T10:24:28+00:00",
+"generated_at": "2027-01-02T10:39:35+00:00",
 "count": 400,
 "items": [
+{
+"title": "EuroLeague: Ο πόλεμος στη Μέση Ανατολή ανατρέπει τα δεδομένα για Παναθηναϊκό και Ολυμπιακό",
+"url": "https://sportday.gr/basket/370284_euroleague-o-polemos-sti-mesi-anatoli-anatrepei-ta-dedomena-gia-panathinaiko-kai-olympiako.html",
+"source": "sportday",
+"source_name": "Sportday",
+"official": false,
+"published": "2027-01-02T10:35+00:00",
+"sport": "basket",
+"snippet": "Η νέα πολεμική κλιμάκωση στη Μέση Ανατολή θέτει υπό αμφισβήτηση την επιστροφή της EuroLeague στο Ισραήλ. Πώς επηρεάζονται Παναθηναϊκός και Ολυμπιακός.",
+"also": [],
+"id": "f17145476a64"
+},
 {
 "title": "Ποιον παίκτη θα έπαιρνες από Παναθηναϊκό/Ολυμπιακό; (video)",
 "url": "https://www.eurohoops.net/el/trademarks-el/2058327/pion-pekti-tha-epernes-apo-panathinaiko-olimpiako-video/",
@@ -5060,18 +5072,6 @@
 "snippet": "Ο 21χρονος παίκτης έχει συμβόλαιο έως το 2030 με την Εσπανιόλ και κοστολογείται με τέσσερα εκατομμύρια ευρώ. Τη φετινή σεζόν, ο Ισπανός μπακ έχει 15 συμμετοχές…",
 "also": [],
 "id": "1a1c87f4f8c1"
-},
-{
-"title": "Ολυμπιακός: Επιμένει για τον Ινόχο παρά την αντίσταση της Εσπανιόλ, σύμφωνα με τους Ισπανούς",
-"url": "https://www.sdna.gr/podosfairo/1500798_olympiakos-epimenei-gia-ton-inoho-para-tin-antistasi-tis-espaniol-symfona-me",
-"source": "sdna",
-"source_name": "SDNA",
-"official": false,
-"published": "2026-12-28T12:38+00:00",
-"sport": "football",
-"snippet": "Την περίπτωση του 21χρονου αριστερού μπακ της Εσπανιόλ, Ροτζέρ Ινόχο, εξετάζει ο Ολυμπιακός, σύμφωνα με όσα μεταδίδονται στην Ισπανία",
-"also": [],
-"id": "309cb610ecf5"
 }
 ]
 }
