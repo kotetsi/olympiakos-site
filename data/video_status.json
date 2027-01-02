@@ -1,12 +1,12 @@
 {
- "checked_at": "2027-01-02T04:06:04+00:00",
+ "checked_at": "2027-01-02T04:20:54+00:00",
  "channels": {
   "olympiacos-fc": {
    "name": "Olympiacos FC",
    "channel_id": "UCLf7YXb-0PWEeq59Z_q318A",
-   "ok": false,
-   "items": 0,
-   "error": "HTTP Error 503: Service Unavailable"
+   "ok": true,
+   "items": 15,
+   "error": ""
   },
   "olympiacos-bc": {
    "name": "Olympiacos BC",
